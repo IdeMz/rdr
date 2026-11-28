@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-11-27T20:45:38.822386+00:00",
   "Ciclismo": "2026-11-28T13:01:13.368766+00:00",
   "Climatización": "2026-11-27T20:15:42.816939+00:00",
-  "Colchones y almohadas": "2026-11-27T19:05:34.051750+00:00",
+  "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
   "Componentes PC": "2026-11-27T15:05:34.336700+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
   "Cuidado del cabello": "2026-11-27T15:05:34.336700+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-28T21:26:05.627455+00:00",
+ "next_at": "2026-11-28T21:59:19.900594+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2162,17 +2162,6 @@
    "title": "NESCAFÉ Dolce Gusto Café con Leche Delicato, 48 cápsulas (3x16), 561,6 g",
    "v": []
   },
-  "B0B94523BB": {
-   "c": "Herramientas",
-   "d": 42,
-   "e": "🔧",
-   "m": 300,
-   "p": 34.99,
-   "s": "ofertas",
-   "t": "2026-11-14T21:01:31.629497+00:00",
-   "title": "HOTO Juego de Destornillador Eléctrico 3.6V Inalámbrico, 4 N.m de Par",
-   "v": []
-  },
   "B0BCFGW31S": {
    "c": "Camping y montaña",
    "d": 40,
@@ -3925,6 +3914,17 @@
    "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
    "v": []
   },
+  "B0GJ5XWH52": {
+   "c": "Colchones y almohadas",
+   "d": 23,
+   "e": "🛏️",
+   "m": 733,
+   "p": 145.75,
+   "s": "ofertas",
+   "t": "2026-11-28T21:31:43.841937+00:00",
+   "title": "BedStory Colchón Híbrido 150x200 cm con Muelles Ensacados, Altura 31 cm",
+   "v": []
+  },
   "B0GJTBKGDV": {
    "c": "Impresoras",
    "d": 39,
@@ -4714,6 +4714,6 @@
  "tg_offset": 511048185,
  "x_copy": {
   "day": "2026-11-28",
-  "n": 29
+  "n": 30
  }
 }
