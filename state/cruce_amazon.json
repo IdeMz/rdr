@@ -5755,21 +5755,21 @@
    "ahorro_vs_amazon": 13,
    "amz_low30": 125.82,
    "amz_median": null,
-   "amz_price": 110.57,
+   "amz_price": 116.62,
    "amz_title": "Mobvoi TicNote Grabadora de Voz IA, Transcripción 600 Min, Resúmenes",
    "asin": "B0DY17CZ7G",
    "disponible": true,
    "ean": "6940447105149",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 110.57 frente a 109.00",
+   "motivo": "13 % por debajo del habitual en Amazon (125.82)",
    "name": "Mobvoi TicNote AI - Grabadora de voz",
    "pp_drop": 27,
    "pp_median": 149.0,
    "pp_price": 109.0,
-   "t": "2026-11-26T23:05:25.339056+00:00",
+   "t": "2026-11-28T23:20:29.132826+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "44787550158": {
    "ahorro_vs_amazon": 5,
@@ -9521,7 +9521,7 @@
    "pp_drop": 27,
    "pp_median": 156.95,
    "pp_price": 113.95,
-   "t": "2026-11-26T23:05:25.339056+00:00",
+   "t": "2026-11-28T23:20:29.132826+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12717,14 +12717,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-28T22:50:34.525466+00:00",
+ "night_at": "2026-11-28T23:20:29.132826+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
+  "amazon_mas_barato": 25,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-11-28T22:50:34.525466+00:00"
+ "updated": "2026-11-28T23:20:29.132826+00:00"
 }
