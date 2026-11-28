@@ -4081,6 +4081,13 @@
    "title": "INNO3D NVIDIA GeForce RTX 5060 Ti X3 OC 8 GB GDDR7 Gaming Graphics Card (Triple Fan, 2 Ranuras, Reflex 2 RTX AI DLSS4)",
    "via": "ean"
   },
+  "8886419334682": {
+   "a": "B0DZXRQ2RY",
+   "t": "2026-11-28T22:50:34.525466+00:00",
+   "title": "Razer Pro Click V2 Vertical - Ratón inalámbrico ergonómico Vertical para usuarios diestros - Asistencia IA Prompt - Sensor óptico 30K - Windows & Mac (hasta 6 M",
+   "v": 3,
+   "via": "ean"
+  },
   "8886419354512": {
    "a": "B0CL9T5BSH",
    "t": "2026-11-28T10:31:04.381463+00:00",
@@ -7395,6 +7402,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956991013": {
+   "ahorro_vs_amazon": 6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 106.96,
+   "amz_title": "Razer Pro Click V2 Vertical - Ratón inalámbrico ergonómico Vertical para usuarios diestros - Asistencia IA Prompt - Sensor óptico 30K - Windows & Mac (hasta 6 M",
+   "asin": "B0DZXRQ2RY",
+   "disponible": true,
+   "ean": "8886419334682",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 128.95 en PowerPlanet, pero en Amazon suele estar a 106.96",
+   "name": "Razer Pro Click V2 Vertical 6 botones Bluetooth + 2.4GHz RGB Ratón inalámbrico ergonómico",
+   "pp_drop": 22,
+   "pp_median": 128.95,
+   "pp_price": 100.95,
+   "t": "2026-11-28T22:50:34.525466+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "45956991042": {
    "ahorro_vs_amazon": -97,
    "amz_low30": null,
@@ -10615,7 +10642,7 @@
    "pp_drop": 15,
    "pp_median": 1039.0,
    "pp_price": 879.0,
-   "t": "2026-11-24T22:20:35.735761+00:00",
+   "t": "2026-11-28T22:50:34.525466+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12690,14 +12717,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-28T22:35:24.698910+00:00",
+ "night_at": "2026-11-28T22:50:34.525466+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 1,
   "no_esta": 23,
   "oferta_real": 27,
-  "pvpr_inflado": 5,
+  "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-11-28T22:35:24.698910+00:00"
+ "updated": "2026-11-28T22:50:34.525466+00:00"
 }
