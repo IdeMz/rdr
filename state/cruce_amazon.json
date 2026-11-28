@@ -7830,25 +7830,6 @@
    "t": "2026-11-17T02:36:09.802417+00:00",
    "veredicto": "amazon_mas_barato"
   },
-  "45956992517": {
-   "ahorro_vs_amazon": -3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 441.55,
-   "amz_title": "Thrustmaster T598 Direct Axial Drive Volante y Pedalier - XBOX y PC",
-   "asin": "B0F24NDP7K",
-   "disponible": true,
-   "ean": "3362934403409",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 441.55 frente a 452.95",
-   "name": "Thrustmaster T598 Xbox/PC Direct Drive 5Nm levas de cambio Volante de simulación + Servo Base + Pedales",
-   "pp_drop": 12,
-   "pp_median": 513.95,
-   "pp_price": 452.95,
-   "t": "2026-11-14T21:35:30.640432+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "45956992521": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12479,28 +12460,6 @@
    "v": 3,
    "veredicto": "dudoso"
   },
-  "46599145173": {
-   "ean": "6948052904089",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Set de Pedales PXN PD HM BT Sensor Efecto Hall PC Windows Negro",
-   "pp_drop": 18,
-   "pp_median": 83.95,
-   "pp_price": 68.95,
-   "t": "2026-11-14T21:35:30.640432+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini",
-     "Logitech G Saitek Pro Flight Rudder Pedals",
-     "Thrustmaster TFRP T.Flight Rudder Pedals - PS5, XBOX y PC"
-    ]
-   }
-  },
   "46599145192": {
    "ean": "6948052904256",
    "lista": "candidates",
@@ -12769,7 +12728,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-28T05:35:28.330938+00:00",
+ "night_at": "2026-11-28T22:05:25.194994+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 1,
@@ -12778,5 +12737,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-28T21:30:52.073231+00:00"
+ "updated": "2026-11-28T22:05:25.194994+00:00"
 }
