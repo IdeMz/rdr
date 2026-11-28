@@ -8749,7 +8749,7 @@
    "pp_drop": 28,
    "pp_median": 150.95,
    "pp_price": 108.95,
-   "t": "2026-11-26T22:20:33.778537+00:00",
+   "t": "2026-11-28T22:20:34.984682+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10599,25 +10599,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599139889": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 274.0,
-   "amz_title": "LG Smart Monitor 27U731SA-W - 27'', IPS, 4K, 60 Hz, DCI-P3-90%, Blanco",
-   "asin": "B0F38QGFFB",
-   "disponible": true,
-   "ean": "8806096444061",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 5 % por debajo del habitual en Amazon (274.00)",
-   "name": "Monitor LG MyView 27 pulgadas 4K IPS 60Hz 5 ms Blanco 27U731SA-W",
-   "pp_drop": 13,
-   "pp_median": 298.0,
-   "pp_price": 259.0,
-   "t": "2026-11-14T22:05:27.466329+00:00",
-   "veredicto": "dudoso"
-  },
   "46599139898": {
    "ahorro_vs_amazon": 11,
    "amz_low30": 990.0,
@@ -12401,25 +12382,6 @@
    "t": "2026-11-16T11:20:40.607767+00:00",
    "veredicto": "amazon_mas_barato"
   },
-  "46599144079": {
-   "ahorro_vs_amazon": -30,
-   "amz_low30": null,
-   "amz_median": 98.4,
-   "amz_price": 92.5,
-   "amz_title": "Blaupunkt Valencia 200 DAB BT | DAB+, Bluetooth, sintonizador RDS, manos libres, USB, entrada auxiliar",
-   "asin": "B08S7JHLJQ",
-   "disponible": true,
-   "ean": "4260499852344",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 92.50 frente a 127.95",
-   "name": "Blaupunkt Valencia 200 DAB BT Negro 1 DIN Autorradio",
-   "pp_drop": 15,
-   "pp_median": 150.62,
-   "pp_price": 127.95,
-   "t": "2026-11-14T22:05:27.466329+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -12728,7 +12690,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-28T22:05:25.194994+00:00",
+ "night_at": "2026-11-28T22:20:34.984682+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 1,
@@ -12737,5 +12699,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-28T22:05:25.194994+00:00"
+ "updated": "2026-11-28T22:20:34.984682+00:00"
 }
