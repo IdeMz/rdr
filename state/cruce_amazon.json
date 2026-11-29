@@ -2559,6 +2559,13 @@
     ]
    }
   },
+  "6934911796315": {
+   "a": "B0DZ1SLF67",
+   "t": "2026-11-29T19:30:54.559292+00:00",
+   "title": "Tribit StormBox Lava Altavoz Bluetooth Portátil, 80 W, IP67 impermeable",
+   "v": 3,
+   "via": "nombre"
+  },
   "6934911797435": {
    "a": "",
    "t": "2026-11-26T20:15:39.035535+00:00",
@@ -5249,6 +5256,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "41671554603": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": 109.99,
+   "amz_median": null,
+   "amz_price": 104.49,
+   "amz_title": "Tribit StormBox Lava Altavoz Bluetooth Portátil, 80 W, IP67 impermeable",
+   "asin": "B0DZ1SLF67",
+   "disponible": true,
+   "ean": "6934911796315",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (109.99)",
+   "name": "Tribit StormBox Lava 80W 24h IP67 Altavoz Bluetooth 5.4",
+   "pp_drop": 22,
+   "pp_median": 115.95,
+   "pp_price": 89.95,
+   "t": "2026-11-29T19:30:54.559292+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "41887696311": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -5404,10 +5431,10 @@
    "lista": "candidates",
    "motivo": "Amazon 125.43 frente a 123.95",
    "name": "Beats Powerbeats Fit Naranja Eléctrico TWS 30h IPX4 Auriculares inalámbricos",
-   "pp_drop": 27,
-   "pp_median": 169.94,
+   "pp_drop": 22,
+   "pp_median": 158.95,
    "pp_price": 123.95,
-   "t": "2026-11-27T19:05:34.051750+00:00",
+   "t": "2026-11-29T19:30:54.559292+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12503,9 +12530,9 @@
   "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-11-29T19:01:02.366619+00:00"
+ "updated": "2026-11-29T19:30:54.559292+00:00"
 }

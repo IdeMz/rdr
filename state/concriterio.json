@@ -5,7 +5,7 @@
   "Afeitado y depilación": "2026-11-28T21:01:01.824847+00:00",
   "Almacenamiento": "2026-11-28T20:01:06.583241+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
-  "Aspiradoras": "2026-11-27T11:05:34.014357+00:00",
+  "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
   "Auriculares": "2026-11-28T14:30:55.156579+00:00",
   "Barras de sonido": "2026-11-28T18:01:04.464191+00:00",
   "Bebé": "2026-11-29T09:30:53.426802+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T19:29:35.822180+00:00",
+ "next_at": "2026-11-29T19:56:08.982201+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3353,17 +3353,6 @@
    "title": "HUDORA Scooter Up 145 Junior - Patinete Infantil Seguro a Partir de 3 años - Patinete Urbano Plegable con Ruedas de 145 mm - Ajustable en Altura para niños y niñas de hasta 60 kg - Teal",
    "v": []
   },
-  "B0F5BTWP9T": {
-   "c": "Monitores",
-   "d": 34,
-   "e": "🖥️",
-   "m": 323,
-   "p": 228.95,
-   "s": "ofertas",
-   "t": "2026-11-15T19:16:16.104317+00:00",
-   "title": "AOC U27G4R Gaming Monitor 27 Pulgadas, Dual Mode Panel Fast IPS, 1ms GtG, HDR400, Adaptive Sync, G-Sync Comp., Altura Ajustable, (3840x2160@160Hz; 1920x1080@320Hz HDMI 2X 2.1 DP 1x 1.4 USB Hub) Negro",
-   "v": []
-  },
   "B0F5FDF1D8": {
    "c": "Tablets",
    "d": 40,
@@ -3934,6 +3923,17 @@
    "s": "busqueda",
    "t": "2026-11-20T09:31:24.680706+00:00",
    "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
+   "v": []
+  },
+  "B0GHN9DR1C": {
+   "c": "Aspiradoras",
+   "d": 41,
+   "e": "🧹",
+   "m": 761,
+   "p": 349.99,
+   "s": "ofertas",
+   "t": "2026-11-29T19:33:43.934646+00:00",
+   "title": "roborock Qrevo S Pro Robot Aspirador (Versión Mejorada del QV 35A) Succión de 18500 Pa, Base Todo en Uno, 2,7L Bolsa para Polvo, Sistema antienredos, Evitación de Obstáculos, Negro",
    "v": []
   },
   "B0GJ5XWH52": {
@@ -4782,6 +4782,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 25
+  "n": 26
  }
 }
