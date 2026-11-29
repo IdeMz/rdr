@@ -5676,22 +5676,22 @@
    "veredicto": "oferta_real"
   },
   "43985378931": {
-   "ahorro_vs_amazon": 32,
+   "ahorro_vs_amazon": 35,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 472.0,
+   "amz_price": 491.71,
    "amz_title": "HUION Kamvas Pro 16 Tablet gráfica 5080 lpi 344,16 x 193,59 mm USB Negro",
    "asin": "B0BXLZNTQ3",
    "disponible": true,
    "ean": "6930444801205",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "32 % por debajo del habitual en Amazon (472.00)",
+   "motivo": "35 % por debajo del habitual en Amazon (491.71)",
    "name": "Huion Kamvas Pro 16 GT156 Pantalla Laminada IPS 15,6\" Full HD - Tableta Gráfica",
    "pp_drop": 20,
    "pp_median": 399.0,
    "pp_price": 319.0,
-   "t": "2026-11-27T22:05:29.728384+00:00",
+   "t": "2026-11-29T22:20:41.042449+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10077,7 +10077,7 @@
    "pp_drop": 22,
    "pp_median": 257.95,
    "pp_price": 200.94,
-   "t": "2026-11-27T22:05:29.728384+00:00",
+   "t": "2026-11-29T22:20:41.042449+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12288,7 +12288,7 @@
    "pp_drop": 34,
    "pp_median": 43.95,
    "pp_price": 28.96,
-   "t": "2026-11-27T22:20:32.285749+00:00",
+   "t": "2026-11-29T22:20:41.042449+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12561,7 +12561,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-29T22:05:25.523832+00:00",
+ "night_at": "2026-11-29T22:20:41.042449+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12570,5 +12570,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-29T22:05:25.523832+00:00"
+ "updated": "2026-11-29T22:20:41.042449+00:00"
 }
