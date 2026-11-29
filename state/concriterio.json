@@ -60,14 +60,14 @@
   "Tablets": "2026-11-28T14:01:03.749514+00:00",
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-26T14:30:54.648040+00:00",
-  "Videojuegos": "2026-11-26T18:45:39.384119+00:00",
+  "Videojuegos": "2026-11-29T12:30:54.687008+00:00",
   "Zapatillas": "2026-11-29T11:31:02.302718+00:00",
   "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T12:28:32.296334+00:00",
+ "next_at": "2026-11-29T12:58:55.932917+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1146,17 +1146,6 @@
    "s": "ambas",
    "t": "2026-11-24T21:06:09.621884+00:00",
    "title": "JOTO Funda Impermeable Móvil [2 Unidades], Funda Acuática IPX8 con Cuerda Ajustable para iPhone 17/16/15/14/13/12 Air/Pro MAX, Galaxy S20+/S10e, Huawei y Otros Móviles hasta 7\" -Negro",
-   "v": []
-  },
-  "B07VG82SSM": {
-   "c": "Fitness en casa",
-   "d": 15,
-   "e": "🏋️",
-   "m": 312,
-   "p": 7.64,
-   "s": "ofertas",
-   "t": "2026-11-15T12:16:40.213015+00:00",
-   "title": "Amonax Bandas Elasticas Fitness, Cintas Elasticas Fitness Látex Natural con 4 Niveles Ejercicios en Piernas, Glúteos y Brazos, 4 Bandas Resistencia para Yoga, Pilates, Crossfit, Estiramientos, Fuerza",
    "v": []
   },
   "B07VQJ33FS": {
@@ -2968,6 +2957,17 @@
    "title": "Lepro S1 AI Tira LED 15M MagicColor Fonciona con Alexa y Google Assistant",
    "v": []
   },
+  "B0DCGC3SDW": {
+   "c": "Videojuegos",
+   "d": 25,
+   "e": "🎮",
+   "m": 747,
+   "p": 89.99,
+   "s": "ofertas",
+   "t": "2026-11-29T12:31:31.404916+00:00",
+   "title": "Thrustmaster SimTask FarmStick - Joystick Multifunción - PS5 y PC",
+   "v": []
+  },
   "B0DDDGTKCR": {
    "c": "Patinetes",
    "d": 25,
@@ -4659,10 +4659,6 @@
    "t": "2026-11-29T10:01:02.590177+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08923YLTD": {
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "why": "referencia: precio mediano 79,99€, hoy 122,95€ (54% por encima); el descuento es solo contra el PVPR"
-  },
   "B0BGSHS9FN": {
    "t": "2026-11-29T08:01:05.189292+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4679,18 +4675,6 @@
    "t": "2026-11-28T17:30:55.422804+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CT3VBDTV": {
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CWB662HK": {
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DC71V3ZD": {
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DLBD4CD1": {
    "t": "2026-11-29T07:01:05.056987+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4698,13 +4682,21 @@
   "B0DZ6WSQLC": {
    "t": "2026-11-29T11:01:07.945504+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F7ZGDDCX": {
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B0C813CQ2Y",
+   "c": "Videojuegos",
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/61aOSFQG5bL._AC_UL320_.jpg",
+   "n": 2000,
+   "op": 34.95,
+   "p": 29.99,
+   "r": 4.6,
+   "t": "2026-11-29T12:30:54.687008+00:00",
+   "title": "Grupo Erik Soporte Auriculares y Soporte Mando PS5, Mano Zombi"
+  },
   {
    "a": "B0BLH2X3NJ",
    "c": "Limpieza del hogar",
@@ -4716,30 +4708,6 @@
    "r": 4.2,
    "t": "2026-11-29T11:01:07.945504+00:00",
    "title": "Lehmann Sargo Limpiador de Cristales con Batería, Autonomía de Batería 35 min, Ancho de Lavado 25 cm, 100 m2 por Carga, Depósito Agua Sucia 100 ml, Lanza Telescópica Ajustable, Paño Microfibra"
-  },
-  {
-   "a": "B0HBRDDJWG",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/71mjUHmOfeL._AC_UL320_.jpg",
-   "n": 77,
-   "op": 184.99,
-   "p": 129.99,
-   "r": 4.6,
-   "t": "2026-11-29T09:30:53.426802+00:00",
-   "title": "Philips Avent Vigilabebés con Cámara HD – Monitorización segura sin Wi‑Fi"
-  },
-  {
-   "a": "B01CGNBM7S",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/61q5Xh52bYL._AC_UL320_.jpg",
-   "n": 7700,
-   "op": 35.7,
-   "p": 25.1,
-   "r": 4.6,
-   "t": "2026-11-29T09:01:05.706375+00:00",
-   "title": "CALVIN KLEIN EVERYONE Eau de Parfum para mujer | Fragancia femenina floral con notas de bergamota y lirio blanco | Atemporal y larga duración"
   }
  ],
  "store_skip": {
@@ -4762,6 +4730,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 11
+  "n": 12
  }
 }

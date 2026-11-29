@@ -8107,22 +8107,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46071185385": {
-   "ahorro_vs_amazon": 20,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 561.77,
+   "amz_price": 496.02,
    "amz_title": "BenQ MOBIUZ EX3210U Monitor Gaming Blanco 32” 4K UHD IPS, 144Hz 1ms, HDMI 2.1, FreeSync, HDR600, 98% P3, 99% Adobe RGB, Eye-Care, Control Remoto, Altavoces 2.1,",
    "asin": "B09QLHFRNH",
    "disponible": true,
    "ean": "4718755077098",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (561.77)",
+   "motivo": "10 % por debajo del habitual en Amazon (496.02)",
    "name": "BenQ Mobiuz EX3210U 32 pulgadas 4K IPS 144Hz 1ms Monitor",
-   "pp_drop": 36,
-   "pp_median": 699.95,
+   "pp_drop": 19,
+   "pp_median": 549.95,
    "pp_price": 447.82,
-   "t": "2026-11-27T12:05:34.336208+00:00",
+   "t": "2026-11-29T12:30:54.687008+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9864,7 +9864,7 @@
    "pp_drop": 50,
    "pp_median": 196.95,
    "pp_price": 98.95,
-   "t": "2026-11-27T12:05:34.336208+00:00",
+   "t": "2026-11-29T12:30:54.687008+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12632,5 +12632,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-29T12:01:05.566273+00:00"
+ "updated": "2026-11-29T12:30:54.687008+00:00"
 }
