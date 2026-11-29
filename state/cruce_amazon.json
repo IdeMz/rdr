@@ -4692,19 +4692,19 @@
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 177.6,
+   "amz_price": 178.26,
    "amz_title": "SJCAM Cámara Corporal A50",
    "asin": "B0B9R1YKQP",
    "disponible": true,
    "ean": "6972476162213",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (177.60)",
+   "motivo": "22 % por debajo del habitual en Amazon (178.26)",
    "name": "SJCAM A50 GPS Negro 4K 30fps WiFi Cámara deportiva",
    "pp_drop": 33,
    "pp_median": 209.0,
    "pp_price": 139.0,
-   "t": "2026-11-27T15:05:34.336700+00:00",
+   "t": "2026-11-29T15:30:55.328792+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -4766,25 +4766,6 @@
    "pp_price": 59.96,
    "t": "2026-11-19T23:35:21.890662+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "38915518299": {
-   "ahorro_vs_amazon": -13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 391.36,
-   "amz_title": "Apple AirPods Max Auriculares inalámbricos de diadema con cancelación activa de ruido de nivel profesional,modo de sonido ambiente,audio espacial personalizado,",
-   "asin": "B0DGJ74WP3",
-   "disponible": true,
-   "ean": "0195949544163",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 391.36 frente a 442.94",
-   "name": "Apple AirPods Max USB-C Blanco Estrella Diadema Bluetooth 5.0 20h Auriculares inalámbricos",
-   "pp_drop": 23,
-   "pp_median": 577.94,
-   "pp_price": 442.94,
-   "t": "2026-11-15T15:15:41.208340+00:00",
    "veredicto": "amazon_mas_barato"
   },
   "38992135779": {
@@ -5899,11 +5880,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "TCL 55C8L 55 pulgadas 4K QD-Mini LED 144Hz Dolby Vision HDR10+ Google TV",
-   "pista": "2073778 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2137994 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 999.0,
    "pp_price": 799.89,
-   "t": "2026-11-29T09:30:53.426802+00:00",
+   "t": "2026-11-29T15:30:55.328792+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12575,5 +12556,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-11-29T15:01:07.128568+00:00"
+ "updated": "2026-11-29T15:30:55.328792+00:00"
 }

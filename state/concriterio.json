@@ -45,7 +45,7 @@
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-28T17:01:04.835738+00:00",
   "Patinetes": "2026-11-27T18:35:32.648553+00:00",
-  "Pequeño electrodoméstico": "2026-11-28T08:01:01.835032+00:00",
+  "Pequeño electrodoméstico": "2026-11-29T15:30:55.328792+00:00",
   "Perfumes": "2026-11-29T09:01:05.706375+00:00",
   "Periféricos": "2026-11-27T14:05:32.612136+00:00",
   "Perros": "2026-11-25T18:30:56.405059+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T15:30:10.850235+00:00",
+ "next_at": "2026-11-29T15:58:29.300942+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -574,6 +574,17 @@
    "s": "busqueda",
    "t": "2026-11-25T10:31:45.806411+00:00",
    "title": "Brekkies Pienso para Gatos Delicious con una Selección de Aves y Verduras - 3000 gr",
+   "v": []
+  },
+  "B01J1RJH7Y": {
+   "c": "Pequeño electrodoméstico",
+   "d": 44,
+   "e": "🍞",
+   "m": 753,
+   "p": 25.98,
+   "s": "ofertas",
+   "t": "2026-11-29T15:32:51.281769+00:00",
+   "title": "Russell Hobbs Hervidor Eléctrico Retro Negro, 1,7L, 2400W,  21671-70",
    "v": []
   },
   "B01J9LPTFG": {
@@ -2171,17 +2182,6 @@
    "s": "ofertas",
    "t": "2026-11-24T07:31:40.664671+00:00",
    "title": "Qaestfy Limpia Zócalos con Mango Largo Mopa para Limpiar Azulejos y Paredes Piso Limpiacristales mopa Extensible con articulación de 360° 4 Almohadillas Reutilizables",
-   "v": []
-  },
-  "B0BPZQRWGC": {
-   "c": "Robots de cocina",
-   "d": 30,
-   "e": "🥣",
-   "m": 317,
-   "p": 70.12,
-   "s": "ofertas",
-   "t": "2026-11-15T15:16:57.926323+00:00",
-   "title": "Cecotec Batidora Amasadora Cecomixer Merengue 5L 1200 Ice-Cream Verde, 1200 W, 5 Función y Hielo, Bol de Acero de 5 L y Accesorios para Batir y Amasar, Incluye Función para Hacer Helado",
    "v": []
   },
   "B0BQRJ6Y5P": {
@@ -4717,18 +4717,6 @@
    "r": 4.6,
    "t": "2026-11-29T13:01:04.502151+00:00",
    "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo"
-  },
-  {
-   "a": "B0C813CQ2Y",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/61aOSFQG5bL._AC_UL320_.jpg",
-   "n": 2000,
-   "op": 34.95,
-   "p": 29.99,
-   "r": 4.6,
-   "t": "2026-11-29T12:30:54.687008+00:00",
-   "title": "Grupo Erik Soporte Auriculares y Soporte Mando PS5, Mano Zombi"
   }
  ],
  "store_skip": {
@@ -4749,6 +4737,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 17
+  "n": 18
  }
 }
