@@ -8,7 +8,7 @@
   "Aspiradoras": "2026-11-27T11:05:34.014357+00:00",
   "Auriculares": "2026-11-28T14:30:55.156579+00:00",
   "Barras de sonido": "2026-11-28T18:01:04.464191+00:00",
-  "Bebé": "2026-11-25T19:15:38.789832+00:00",
+  "Bebé": "2026-11-29T09:30:53.426802+00:00",
   "Bricolaje": "2026-11-29T08:01:05.189292+00:00",
   "Cafeteras": "2026-11-28T10:31:04.381463+00:00",
   "Café y cápsulas": "2026-11-27T17:05:36.166528+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T09:27:35.407403+00:00",
+ "next_at": "2026-11-29T09:56:32.787529+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1908,17 +1908,6 @@
    "title": "Luces Bicicleta Delantera Y Trasera, Luz Bicicleta Recargable USB",
    "v": []
   },
-  "B09HCGGDQD": {
-   "c": "Menaje de cocina",
-   "d": 11,
-   "e": "🍳",
-   "m": 307,
-   "p": 207.99,
-   "s": "busqueda",
-   "t": "2026-11-15T09:26:12.520712+00:00",
-   "title": "ZWILLING Simplify Batería de Cocina 5 Piezas, Colador Integrado, Inducción",
-   "v": []
-  },
   "B09M2R8JK5": {
    "c": "Cámaras de seguridad",
    "d": 48,
@@ -2391,6 +2380,17 @@
    "s": "ofertas",
    "t": "2026-11-16T20:37:21.454292+00:00",
    "title": "JUPPLIES Silla Escritorio Ergonomica - Silla Oficina con Apoyo Lumbar, Estructura de Plastico, Malla Transpirable, Ruedas Giratorias 360° Soporta hasta 110kg",
+   "v": []
+  },
+  "B0CB8MNFXF": {
+   "c": "Bebé",
+   "d": 38,
+   "e": "🍼",
+   "m": 741,
+   "p": 49.99,
+   "s": "busqueda",
+   "t": "2026-11-29T09:31:25.564183+00:00",
+   "title": "HelloBaby Cámara Vigilancia Bebé sin WiFi, Pantalla 3.2\" IPS, Cámara PTZ",
    "v": []
   },
   "B0CBPL4RKH": {
@@ -4687,6 +4687,18 @@
  },
  "reserve": [
   {
+   "a": "B0HBRDDJWG",
+   "c": "Bebé",
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/71mjUHmOfeL._AC_UL320_.jpg",
+   "n": 77,
+   "op": 184.99,
+   "p": 129.99,
+   "r": 4.6,
+   "t": "2026-11-29T09:30:53.426802+00:00",
+   "title": "Philips Avent Vigilabebés con Cámara HD – Monitorización segura sin Wi‑Fi"
+  },
+  {
    "a": "B01CGNBM7S",
    "c": "Perfumes",
    "e": "🌸",
@@ -4731,6 +4743,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 5
+  "n": 6
  }
 }
