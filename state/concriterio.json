@@ -31,7 +31,7 @@
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
   "Herramientas": "2026-11-27T09:05:33.373522+00:00",
   "Higiene personal": "2026-11-27T14:35:44.289056+00:00",
-  "Iluminación": "2026-11-27T18:05:30.612634+00:00",
+  "Iluminación": "2026-11-29T10:30:52.236634+00:00",
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
   "Jardín": "2026-11-28T11:01:13.692355+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T10:28:25.493264+00:00",
+ "next_at": "2026-11-29T11:00:10.785516+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -871,17 +871,6 @@
    "s": "ofertas",
    "t": "2026-11-18T21:31:16.882569+00:00",
    "title": "Anker 313 Estación de Cargador Inalambrico iPhone 10W Qi",
-   "v": []
-  },
-  "B07DC1YXT3": {
-   "c": "Zapatillas",
-   "d": 36,
-   "e": "👟",
-   "m": 308,
-   "p": 41.79,
-   "s": "ofertas",
-   "t": "2026-11-15T10:01:40.573396+00:00",
-   "title": "Unisex Leader Vt SL Training Shoes",
    "v": []
   },
   "B07FCLBWD9": {
@@ -2957,6 +2946,17 @@
    "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
    "v": []
   },
+  "B0DB7WNDWN": {
+   "c": "Iluminación",
+   "d": 42,
+   "e": "🪔",
+   "m": 743,
+   "p": 28.99,
+   "s": "ambas",
+   "t": "2026-11-29T10:31:26.198238+00:00",
+   "title": "Lepro S1 AI Tira LED 15M MagicColor Fonciona con Alexa y Google Assistant",
+   "v": []
+  },
   "B0DDDGTKCR": {
    "c": "Patinetes",
    "d": 25,
@@ -4758,6 +4758,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 7
+  "n": 8
  }
 }
