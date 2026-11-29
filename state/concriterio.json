@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
   "Domótica": "2026-11-28T16:30:54.179349+00:00",
-  "Droguería": "2026-11-27T16:05:35.742384+00:00",
+  "Droguería": "2026-11-29T19:01:02.366619+00:00",
   "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
   "Fotografía": "2026-11-28T17:30:55.422804+00:00",
   "Freidoras de aire": "2026-11-28T19:30:53.919598+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T18:57:20.963523+00:00",
+ "next_at": "2026-11-29T19:29:35.822180+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3551,6 +3551,17 @@
    "title": "Garmin Venu X1, Smartwatch con GPS, Negro",
    "v": []
   },
+  "B0FDQT1FVK": {
+   "c": "Droguería",
+   "d": 47,
+   "e": "🧴",
+   "m": 760,
+   "p": 19.99,
+   "s": "ofertas",
+   "t": "2026-11-29T19:03:48.946181+00:00",
+   "title": "Lenor Frescor Flores Silvestres 8x700 ml.",
+   "v": []
+  },
   "B0FDQT2KFR": {
    "c": "Droguería",
    "d": 49,
@@ -3615,17 +3626,6 @@
    "s": "busqueda",
    "t": "2026-11-20T08:01:33.957188+00:00",
    "title": "Ring Videotimbre 2K con batería (Battery Video Doorbell 2K, última gen.) | Videotimbre inalámbrico, Retinal 2K, Zoom 6x, Comunicación bidireccional, Prueba gratuita de 30 días de suscripción Ring",
-   "v": []
-  },
-  "B0FJFS513J": {
-   "c": "Afeitado y depilación",
-   "d": 33,
-   "e": "🪒",
-   "m": 322,
-   "p": 49.99,
-   "s": "ofertas",
-   "t": "2026-11-15T18:31:36.974839+00:00",
-   "title": "Afeitadora Philips Serie 8000 - Afeitadora sin cable para uso en seco y en mojado, sistema de 3 cuchillas, luz LED, para la cara, las piernas, el cuerpo y la zona del bikini, Modelo BRL159/00",
    "v": []
   },
   "B0FJG53ZS4": {
@@ -4782,6 +4782,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 24
+  "n": 25
  }
 }
