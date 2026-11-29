@@ -6423,33 +6423,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45403202116": {
-   "ean": "4711474096838",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Acer MR.JXE11.001 SVGA 800x600 4800 lúmenes ANSI DLP Lámpara altavoz 3W Proyector",
-   "pp_drop": 25,
-   "pp_median": 397.94,
-   "pp_price": 299.95,
-   "t": "2026-11-15T11:45:37.493065+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Acer X1328WI - MR.JTW11.001",
-     "PROYECTOR ACER X1329 (MR.JX711.001) DLP WXGA 4800 LM 20,000:1 EMEA 2.25",
-     "Proyector Acer MR.JSA11.001 SVGA 4000 LM 800 x 600 px 4000LM"
-    ],
-    "nombre": [
-     "Acer X1128H SVGA 4500LM 4:3 20000:1 1920X1200 HDM",
-     "Acer X1229HP Proyector ANSI DLP XGA 4800 Lúmenes Negro",
-     "Proyector Acer MR.JSA11.001 SVGA 4000 LM 800 x 600 px 4000LM"
-    ]
-   }
-  },
   "45403202117": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -7917,7 +7890,7 @@
    "pp_drop": 50,
    "pp_median": 352.94,
    "pp_price": 176.95,
-   "t": "2026-11-27T11:35:38.294873+00:00",
+   "t": "2026-11-29T12:01:05.566273+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8910,10 +8883,10 @@
    "lista": "candidates",
    "motivo": "23 % por debajo del habitual en Amazon (103.75)",
    "name": "Picadora de carne Kenwood Acero Inoxidable KAX950ME",
-   "pp_drop": 29,
-   "pp_median": 112.95,
+   "pp_drop": 23,
+   "pp_median": 102.95,
    "pp_price": 79.64,
-   "t": "2026-11-25T21:15:41.908814+00:00",
+   "t": "2026-11-29T12:01:05.566273+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12659,5 +12632,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-29T11:31:02.302718+00:00"
+ "updated": "2026-11-29T12:01:05.566273+00:00"
 }
