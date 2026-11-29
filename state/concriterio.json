@@ -36,7 +36,7 @@
   "Jardín": "2026-11-28T11:01:13.692355+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-11-27T21:45:38.691716+00:00",
-  "Limpieza del hogar": "2026-11-27T08:04:46.322734+00:00",
+  "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
   "Maquillaje": "2026-11-28T09:01:08.430266+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-29T10:01:02.590177+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T11:00:10.785516+00:00",
+ "next_at": "2026-11-29T11:26:37.371727+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3848,17 +3848,6 @@
    "title": "Cámara Digital de 44 MP, FHD 1080P cámara de Fotos, Zoom Digital de 16 x, cámara Digital portátil y Sencilla para niños, Estudiantes, Adolescentes, Principiantes Blanco",
    "v": []
   },
-  "B0G39CZ4QQ": {
-   "c": "Accesorios de coche",
-   "d": 29,
-   "e": "🚗",
-   "m": 309,
-   "p": 106.99,
-   "s": "busqueda",
-   "t": "2026-11-15T10:36:55.021469+00:00",
-   "title": "BOTSLAB 4K Cámara Doble para Salpicadero Delantera y Trasera, Sensor STARVIS 2, GPS Integrado, Control por Voz, Cámara WiFi de 5 GHz para Automóviles, Tarjeta de 64 GB Incluida.",
-   "v": []
-  },
   "B0G4RDJ2CC": {
    "c": "Camping y montaña",
    "d": 39,
@@ -3890,6 +3879,17 @@
    "s": "ambas",
    "t": "2026-11-20T10:01:23.797250+00:00",
    "title": "Cuisinart Molino eléctrico cónico café y espresso | 35 ajustes de molienda | Tecnología antiestática | Tolva 225 g con tapa sellada | Compatible con portafiltro | Selector 1–14 tazas | Incluye cuchara",
+   "v": []
+  },
+  "B0GCFH4M8Q": {
+   "c": "Limpieza del hogar",
+   "d": 29,
+   "e": "🧽",
+   "m": 744,
+   "p": 499.0,
+   "s": "ambas",
+   "t": "2026-11-29T11:01:47.040693+00:00",
+   "title": "ECOVACS WINBOT W3 OMNI Robot Limpiacristales con Estación Multifunción, Autolavado de Mopa, Limpieza Inteligente de Bordes, Atomizador Triple, Control vía App, Protección de 12 Fases",
    "v": []
   },
   "B0GF89DZYF": {
@@ -4695,12 +4695,28 @@
    "t": "2026-11-29T07:01:05.056987+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DZ6WSQLC": {
+   "t": "2026-11-29T11:01:07.945504+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F7ZGDDCX": {
    "t": "2026-11-28T12:01:08.412880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B0BLH2X3NJ",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71OQUOBDHpL._AC_UL320_.jpg",
+   "n": 497,
+   "op": 49.99,
+   "p": 32.99,
+   "r": 4.2,
+   "t": "2026-11-29T11:01:07.945504+00:00",
+   "title": "Lehmann Sargo Limpiador de Cristales con Batería, Autonomía de Batería 35 min, Ancho de Lavado 25 cm, 100 m2 por Carga, Depósito Agua Sucia 100 ml, Lanza Telescópica Ajustable, Paño Microfibra"
+  },
   {
    "a": "B0HBRDDJWG",
    "c": "Bebé",
@@ -4724,18 +4740,6 @@
    "r": 4.6,
    "t": "2026-11-29T09:01:05.706375+00:00",
    "title": "CALVIN KLEIN EVERYONE Eau de Parfum para mujer | Fragancia femenina floral con notas de bergamota y lirio blanco | Atemporal y larga duración"
-  },
-  {
-   "a": "B0DFQ4H1BD",
-   "c": "Accesorios de móvil",
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71Yq1Pb+HSL._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 29.99,
-   "p": 18.99,
-   "r": 4.4,
-   "t": "2026-11-29T07:30:55.895726+00:00",
-   "title": "Lamicall 15W Cargador Inalámbrico Coche para MagSafe - [Carga Súper Rápida]"
   }
  ],
  "store_skip": {
@@ -4758,6 +4762,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 8
+  "n": 9
  }
 }
