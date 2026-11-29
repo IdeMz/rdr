@@ -8157,7 +8157,7 @@
    "pp_drop": 43,
    "pp_median": 62.94,
    "pp_price": 35.95,
-   "t": "2026-11-27T17:35:29.806458+00:00",
+   "t": "2026-11-29T18:01:03.943475+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11635,7 +11635,7 @@
    "pp_drop": 21,
    "pp_median": 919.0,
    "pp_price": 723.99,
-   "t": "2026-11-27T17:35:29.806458+00:00",
+   "t": "2026-11-29T18:01:03.943475+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12163,25 +12163,6 @@
     ]
    }
   },
-  "46599143782": {
-   "ahorro_vs_amazon": -20,
-   "amz_low30": null,
-   "amz_median": 234.99,
-   "amz_price": 183.92,
-   "amz_title": "HP LaserJet Tank MFP 1604w 381L0A, Impresora Láser A4 Multifunción con Deposito de Toner, Impresión a Doble Cara Manual, Copiadora y Escaner, Wi-Fi, Smart App, ",
-   "asin": "B0B57F78ST",
-   "disponible": true,
-   "ean": "5715063357767",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 183.92 frente a 280.95",
-   "name": "HP LaserJet Tank 1604w monocromo WiFi 22ppm AirPrint Impresora",
-   "pp_drop": 11,
-   "pp_median": 313.95,
-   "pp_price": 280.95,
-   "t": "2026-11-15T17:40:41.406854+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143960": {
    "ahorro_vs_amazon": -100,
    "amz_low30": 38.92,
@@ -12499,5 +12480,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-11-29T17:30:54.925650+00:00"
+ "updated": "2026-11-29T18:01:03.943475+00:00"
 }

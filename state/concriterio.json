@@ -57,7 +57,7 @@
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
   "Suplementos": "2026-11-27T10:05:33.632197+00:00",
-  "Tablets": "2026-11-28T14:01:03.749514+00:00",
+  "Tablets": "2026-11-29T18:01:03.943475+00:00",
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-26T14:30:54.648040+00:00",
   "Videojuegos": "2026-11-29T12:30:54.687008+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T17:59:03.594005+00:00",
+ "next_at": "2026-11-29T18:27:29.150612+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3683,17 +3683,6 @@
    "title": "Sage Barista Express, Cafetera con Molinillo, Acero Inoxidable Cepillado",
    "v": []
   },
-  "B0FNRQQTZR": {
-   "c": "Domótica",
-   "d": 29,
-   "e": "💡",
-   "m": 321,
-   "p": 9.99,
-   "s": "ambas",
-   "t": "2026-11-15T17:41:22.235825+00:00",
-   "title": "Tapo L430P-Bombilla inteligente WiFi, 16 millones de colores, regulable,E27",
-   "v": []
-  },
   "B0FPQXQMWD": {
    "c": "",
    "d": 0,
@@ -4166,6 +4155,17 @@
    "s": "ambas",
    "t": "2026-11-20T13:31:38.235167+00:00",
    "title": "Deshumidificador Eléctrico 1800 ml 2 Modos, Deshumificadores de Humedad",
+   "v": []
+  },
+  "B0H7W61WXL": {
+   "c": "Tablets",
+   "d": 24,
+   "e": "📲",
+   "m": 758,
+   "p": 151.99,
+   "s": "ofertas",
+   "t": "2026-11-29T18:01:44.692279+00:00",
+   "title": "ALLDOCUBE Tablet 8.4 Pulgadas,Android 16,SIM 4G LTE,16GB+128GB,UNISOC T7300",
    "v": []
   },
   "B0H8BM3745": {
@@ -4697,10 +4697,6 @@
    "t": "2026-11-29T08:01:05.189292+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CKML3W6R": {
-   "t": "2026-11-28T17:30:55.422804+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CRQG9XF7": {
    "t": "2026-11-29T15:01:07.128568+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4716,9 +4712,25 @@
   "B0DZ6WSQLC": {
    "t": "2026-11-29T11:01:07.945504+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GQVH49MW": {
+   "t": "2026-11-29T18:01:03.943475+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B0H1V7X3L1",
+   "c": "Tablets",
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71Im4XdMEuL._AC_UL320_.jpg",
+   "n": 74,
+   "op": 246.99,
+   "p": 220.99,
+   "r": 4.4,
+   "t": "2026-11-29T18:01:03.943475+00:00",
+   "title": "TABWEE Tablet 12 Pulgadas con Teclado y Lapiz, 48 GB+256 GB, 10000 mAh"
+  },
   {
    "a": "B00O4BBNG6",
    "c": "Perros",
@@ -4763,6 +4775,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 22
+  "n": 23
  }
 }
