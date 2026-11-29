@@ -62,12 +62,12 @@
   "Textil hogar": "2026-11-26T14:30:54.648040+00:00",
   "Videojuegos": "2026-11-26T18:45:39.384119+00:00",
   "Zapatillas": "2026-11-25T09:01:05.992602+00:00",
-  "eReaders": "2026-11-27T10:35:40.471392+00:00"
+  "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-28T21:59:19.900594+00:00",
+ "next_at": "2026-11-29T07:27:25.024150+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -387,17 +387,6 @@
    "s": "busqueda",
    "t": "2026-11-21T20:01:36.338861+00:00",
    "title": "AMIX - Creatina Monohidratada - 500 Gramos + 250 Gramos Gratis - Complemento Alimenticio - Mejora el Rendimiento Físico - Ideal para Deportistas - 100% Micronizada - Proteína Masa Muscular",
-   "v": []
-  },
-  "B00FFYQQ8G": {
-   "c": "Ciclismo",
-   "d": 11,
-   "e": "🚴",
-   "m": 301,
-   "p": 6.19,
-   "s": "ofertas",
-   "t": "2026-11-14T21:36:06.326323+00:00",
-   "title": "CATEYE Kit-Front, Trasera y Rueda Luces y reflectores, Ciclismo – Negro, no tamaño",
    "v": []
   },
   "B00FONFFQ2": {
@@ -2758,6 +2747,17 @@
    "title": "Fairy Platinum Cápsulas Lavavajillas Para Máquina Limón, 126 Cápsulas",
    "v": []
   },
+  "B0CZXWGK79": {
+   "c": "eReaders",
+   "d": 22,
+   "e": "📖",
+   "m": 736,
+   "p": 239.0,
+   "s": "busqueda",
+   "t": "2026-11-29T07:01:43.904223+00:00",
+   "title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 GB | Resistente al Agua | Blanco",
+   "v": []
+  },
   "B0CZY23DYB": {
    "c": "Freidoras de aire",
    "d": 37,
@@ -4623,10 +4623,6 @@
  },
  "problem": {},
  "rejected": {
-  "B0009G5BRW": {
-   "t": "2026-11-28T07:01:04.551651+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B003LNXT7Y": {
    "t": "2026-11-28T18:01:04.464191+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4655,49 +4651,16 @@
    "t": "2026-11-28T12:01:08.412880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DLBD4CD1": {
+   "t": "2026-11-29T07:01:05.056987+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F7ZGDDCX": {
    "t": "2026-11-28T12:01:08.412880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "reserve": [
-  {
-   "a": "B0H4HHBHY8",
-   "c": "Almacenamiento",
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/81AU7KLC+kL._AC_UY218_.jpg",
-   "n": 244,
-   "op": 379.99,
-   "p": 309.99,
-   "r": 4.7,
-   "t": "2026-11-28T20:01:06.583241+00:00",
-   "title": "SANDISK Portable SSD 2 TB, velocidades de lectura de hasta 1000 MB/s"
-  },
-  {
-   "a": "B0GL9CPFR6",
-   "c": "Freidoras de aire",
-   "e": "🍟",
-   "img": "https://m.media-amazon.com/images/I/71nyihIRwWL._AC_UY218_.jpg",
-   "n": 244,
-   "op": 47.99,
-   "p": 36.66,
-   "r": 4.2,
-   "t": "2026-11-28T19:30:53.919598+00:00",
-   "title": "Freidora de Aire sin Aceite de 6 L, Air Fryer Caliente, 8 Programas, Pantalla Digital, Temperatura Ajustable 80-200°C, Temporizador 60 min, Fácil de Limpiar (6 L)"
-  },
-  {
-   "a": "B0H2YX72X2",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71VW4a6l2OL._AC_UY218_.jpg",
-   "n": 140,
-   "op": 399.0,
-   "p": 279.9,
-   "r": 4.3,
-   "t": "2026-11-28T19:01:05.786744+00:00",
-   "title": "TCL 32G64 Monitor Gaming QD-Mini LED QHD 31,5 Pulgadas, 180Hz, 1ms"
-  }
- ],
+ "reserve": [],
  "store_skip": {
   "ae:1005011865415932": "2026-11-28T10:01:07.327694+00:00",
   "ae:1005011872827575": "2026-11-28T20:30:56.017224+00:00",
@@ -4713,7 +4676,7 @@
  "summary_day": "2026-11-28",
  "tg_offset": 511048185,
  "x_copy": {
-  "day": "2026-11-28",
-  "n": 30
+  "day": "2026-11-29",
+  "n": 1
  }
 }
