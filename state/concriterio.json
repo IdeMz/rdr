@@ -61,13 +61,13 @@
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-26T14:30:54.648040+00:00",
   "Videojuegos": "2026-11-26T18:45:39.384119+00:00",
-  "Zapatillas": "2026-11-25T09:01:05.992602+00:00",
+  "Zapatillas": "2026-11-29T11:31:02.302718+00:00",
   "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T11:26:37.371727+00:00",
+ "next_at": "2026-11-29T11:56:33.548158+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -618,6 +618,17 @@
    "s": "ambas",
    "t": "2026-11-17T10:03:47.553003+00:00",
    "title": "Logitech G G213 Prodigy Teclado Gaming",
+   "v": []
+  },
+  "B01LZDYR7N": {
+   "c": "Zapatillas",
+   "d": 39,
+   "e": "👟",
+   "m": 745,
+   "p": 36.71,
+   "s": "busqueda",
+   "t": "2026-11-29T11:31:28.971944+00:00",
+   "title": "Mujer Graceful Get Connected Trainers",
    "v": []
   },
   "B01LZUSF8H": {
@@ -2968,17 +2979,6 @@
    "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
    "v": []
   },
-  "B0DFLGW8MF": {
-   "c": "Cargadores y baterías",
-   "d": 23,
-   "e": "🔌",
-   "m": 310,
-   "p": 23.13,
-   "s": "ofertas",
-   "t": "2026-11-15T11:11:55.893019+00:00",
-   "title": "INIU Power Bank, Pequeño 45W Carga Rápida 10000mAh USB C Bateria Externa",
-   "v": []
-  },
   "B0DHG8XRVV": {
    "c": "Proyectores",
    "d": 40,
@@ -4762,6 +4762,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 9
+  "n": 10
  }
 }

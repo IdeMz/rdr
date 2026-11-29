@@ -3841,6 +3841,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8713016091475": {
+   "a": "B07XL25Q5L",
+   "t": "2026-11-29T11:31:02.302718+00:00",
+   "title": "Princess 182026 Digital Aerofryer XXL - Freidora de Aire Caliente Fácil de Limpiar, Capacidad 4.5 Litros, Carcasa de Acero Inoxidable, 1500 W, color Negro y Pla",
+   "v": 3,
+   "via": "ean"
+  },
   "8713439229912": {
    "a": "B0C6MR81SM",
    "t": "2026-11-19T19:45:43.698458+00:00",
@@ -7149,24 +7156,24 @@
    }
   },
   "45948306832": {
-   "ahorro_vs_amazon": -6,
+   "ahorro_vs_amazon": 5,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 163.66,
+   "amz_price": 162.73,
    "amz_title": "Philips NeoPix 256, proyector portátil LCD LED Full HD 1080p, 250 lúmenes ANSI, Pantalla de hasta 80”, Wi-Fi, Bluetooth, HDMI, USB-A, Enfoque y corrección Trape",
    "asin": "B0H124RCBV",
    "disponible": true,
    "ean": "7640186963374",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 163.66 frente a 172.95",
+   "motivo": "antes 216.95 en PowerPlanet, pero en Amazon suele estar a 162.73",
    "name": "Philips NeoPix 160 Full HD 1080p 250 Lúmenes ANSI LED Android TV WiFi 6 Bluetooth autoenfoque Proyector",
-   "pp_drop": 21,
-   "pp_median": 217.95,
-   "pp_price": 172.95,
-   "t": "2026-11-27T02:05:36.542126+00:00",
+   "pp_drop": 29,
+   "pp_median": 216.95,
+   "pp_price": 153.95,
+   "t": "2026-11-29T11:31:02.302718+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "45948306857": {
    "ean": "622356301824",
@@ -7669,6 +7676,26 @@
    "t": "2026-11-25T13:30:55.439683+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45956991626": {
+   "ahorro_vs_amazon": 30,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 86.14,
+   "amz_title": "Princess 182026 Digital Aerofryer XXL - Freidora de Aire Caliente Fácil de Limpiar, Capacidad 4.5 Litros, Carcasa de Acero Inoxidable, 1500 W, color Negro y Pla",
+   "asin": "B07XL25Q5L",
+   "disponible": true,
+   "ean": "8713016091475",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "30 % por debajo del habitual en Amazon (86.14)",
+   "name": "Princess 182026 Digital XXL 4,5L 1500W 8 programas pantalla táctil Freidora de aire",
+   "pp_drop": 30,
+   "pp_median": 85.95,
+   "pp_price": 59.96,
+   "t": "2026-11-29T11:31:02.302718+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45956991724": {
    "ahorro_vs_amazon": null,
@@ -12625,12 +12652,12 @@
  },
  "night_at": "2026-11-29T03:39:06.648905+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 25,
-  "pvpr_inflado": 5,
+  "oferta_real": 26,
+  "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-29T11:01:07.945504+00:00"
+ "updated": "2026-11-29T11:31:02.302718+00:00"
 }
