@@ -20,11 +20,11 @@
   "Componentes PC": "2026-11-27T15:05:34.336700+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
   "Cuidado del cabello": "2026-11-27T15:05:34.336700+00:00",
-  "Cámaras de seguridad": "2026-11-25T17:30:57.888678+00:00",
+  "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
   "Domótica": "2026-11-28T16:30:54.179349+00:00",
   "Droguería": "2026-11-27T16:05:35.742384+00:00",
-  "Fitness en casa": "2026-11-25T16:01:12.511497+00:00",
+  "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
   "Fotografía": "2026-11-28T17:30:55.422804+00:00",
   "Freidoras de aire": "2026-11-28T19:30:53.919598+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T16:27:04.019098+00:00",
+ "next_at": "2026-11-29T16:58:56.987865+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3804,6 +3804,17 @@
    "title": "Nutribullet Pro 900 - Batidora Personal Multifunción, Blender Frutas y Verduras, Diseño Compacto, Fácil de Usar y Limpieza Rápida, Extracción de Nutrientes, 900W, Mineral Gris Paloma (NB904MASN)",
    "v": []
   },
+  "B0G14B1753": {
+   "c": "Fitness en casa",
+   "d": 42,
+   "e": "🏋️",
+   "m": 755,
+   "p": 231.79,
+   "s": "ofertas",
+   "t": "2026-11-29T16:31:34.551546+00:00",
+   "title": "Cinta de Correr Plegable, 6 en 1 Cinta de Correr con Inclinación 3 Niveles, Motor 3.0 HP, Velocidad 1-12 km/h, Manillar Extensible 15 cm, Cinta de Andar con Cinta RGB, App, Carga 150 kg",
+   "v": []
+  },
   "B0G14W2ZWW": {
    "c": "Tablets",
    "d": 30,
@@ -4705,7 +4716,20 @@
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0GWQPWTHB",
+   "c": "Fitness en casa",
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/61KI8GjKklL._AC_UL320_.jpg",
+   "n": 82,
+   "op": 139.99,
+   "p": 113.39,
+   "r": 4.5,
+   "t": "2026-11-29T16:30:55.419329+00:00",
+   "title": "Cinta de Andar con Pendiente 8KMH 130KG Electrica Escritorio Walking Pad Compacta Treadmill"
+  }
+ ],
  "store_skip": {
   "ae:1005011584722293": "2026-11-29T08:30:51.740118+00:00",
   "ae:1005011872827575": "2026-11-28T20:30:56.017224+00:00",
@@ -4724,6 +4748,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 19
+  "n": 20
  }
 }

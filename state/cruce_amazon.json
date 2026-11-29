@@ -4710,21 +4710,21 @@
   },
   "38334868147": {
    "ahorro_vs_amazon": 0,
-   "amz_low30": 33.99,
+   "amz_low30": null,
    "amz_median": 33.99,
-   "amz_price": 32.29,
+   "amz_price": 32.49,
    "amz_title": "CYCPLUS Ciclocomputador GPS Bicicleta Inalámbrico M2 Pantalla LCD 2,5\" IPX6",
    "asin": "B0CYZFP4YR",
    "disponible": true,
    "ean": "6976297860655",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 32.29 frente a 33.99",
+   "motivo": "Amazon 32.49 frente a 33.99",
    "name": "Cycplus M2 BLE/ANT+ Negro",
    "pp_drop": 43,
    "pp_median": 59.96,
    "pp_price": 33.99,
-   "t": "2026-11-27T16:05:35.742384+00:00",
+   "t": "2026-11-29T16:30:55.419329+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9670,25 +9670,6 @@
     ]
    }
   },
-  "46247661211": {
-   "ahorro_vs_amazon": -86,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 28.96,
-   "amz_title": "HP 330 Combo de Teclado y Ratón Inalámbricos - (1600 PPP, Puerto USB-A, Indicadores LED, Teclas con Atajos, Windows 10; Windows 11) QWERTY Español, Color Negro",
-   "asin": "B0C89KZ874",
-   "disponible": true,
-   "ean": "0198122955305",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 28.96 frente a 53.95",
-   "name": "HP 725 Negro Español de tijera Teclado y ratón inalámbrico",
-   "pp_drop": 33,
-   "pp_median": 79.94,
-   "pp_price": 53.95,
-   "t": "2026-11-15T16:30:50.777266+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46247661228": {
    "ean": "0196548864997",
    "lista": "candidates",
@@ -9864,11 +9845,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2383160 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2183201 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-11-29T10:30:52.236634+00:00",
+   "t": "2026-11-29T16:30:55.419329+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12537,5 +12518,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-29T16:01:06.659785+00:00"
+ "updated": "2026-11-29T16:30:55.419329+00:00"
 }
