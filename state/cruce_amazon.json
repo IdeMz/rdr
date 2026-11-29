@@ -5550,25 +5550,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "43803281748": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 529.89,
-   "amz_title": "ASUS ROG Strix OLED XG27AQWMG - Monitor Gaming de 27, 1440p TrueBlack Glossy Tandem, 280 Hz, 0,03 ms, Sensor de proximidad Neo, ASUS OLED Care Pro, ELMB, VESA D",
-   "asin": "B09CD57PMJ",
-   "disponible": true,
-   "ean": "4711636168991",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 529.89 frente a 529.00",
-   "name": "ASUS ROG Strix XG27AQWMG WOLED 27 pulgadas 2K 280Hz 3ms FreeSync Monitor",
-   "pp_drop": 10,
-   "pp_median": 589.9,
-   "pp_price": 529.0,
-   "t": "2026-11-15T00:50:26.258760+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "43812033191": {
    "ean": "4711377344272",
    "lista": "candidates",
@@ -8196,25 +8177,6 @@
    "t": "2026-11-16T22:50:28.400882+00:00",
    "veredicto": "oferta_real"
   },
-  "46093615865": {
-   "ahorro_vs_amazon": 23,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 222.82,
-   "amz_title": "DiamondClean 9000 HX9913/17",
-   "asin": "B08BF3PXPX",
-   "disponible": true,
-   "ean": "8710103936077",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (222.82)",
-   "name": "Philips Sonicare DiamondClean 9000 HX9913/17 3 velocidades Cepillo de dientes eléctrico",
-   "pp_drop": 12,
-   "pp_median": 194.96,
-   "pp_price": 171.94,
-   "t": "2026-11-15T00:50:26.258760+00:00",
-   "veredicto": "oferta_real"
-  },
   "46093615974": {
    "ean": "3307216292623",
    "lista": "candidates",
@@ -8589,19 +8551,19 @@
    "ahorro_vs_amazon": 54,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 129.05,
+   "amz_price": 128.94,
    "amz_title": "darkFlash DH360D V1.2 - Enfriador líquido todo en uno para CPU con pantalla, monitoreo de CPU, sincronización ARGB, ventiladores PWM de 360 mm AIO, radiador de ",
    "asin": "B0DRRVYJBT",
    "disponible": true,
    "ean": "4711527002151",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "54 % por debajo del habitual en Amazon (129.05)",
+   "motivo": "54 % por debajo del habitual en Amazon (128.94)",
    "name": "Darkflash 3x120mm 360mm Blanco DH360D Refrigeración líquida",
    "pp_drop": 30,
    "pp_median": 83.95,
    "pp_price": 58.95,
-   "t": "2026-11-27T00:35:32.565296+00:00",
+   "t": "2026-11-29T00:50:33.175424+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8814,25 +8776,6 @@
    "pp_price": 29.04,
    "t": "2026-11-25T23:50:34.635931+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46186025457": {
-   "ahorro_vs_amazon": -9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 139.99,
-   "amz_title": "LEGO Editions Trofeo Oficial de la Copa Mundial de la FIFA 43020",
-   "asin": "B0FPXDRR63",
-   "disponible": true,
-   "ean": "5702018069608",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 139.99 frente a 152.94",
-   "name": "Set de construcción LEGO Editions Trofeo Oficial de la Copa Mundial de la FIFA 43020 2842 piezas A partir de 12 años",
-   "pp_drop": 12,
-   "pp_median": 172.95,
-   "pp_price": 152.94,
-   "t": "2026-11-15T00:50:26.258760+00:00",
    "veredicto": "amazon_mas_barato"
   },
   "46186027797": {
@@ -12622,7 +12565,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-29T00:20:35.218174+00:00",
+ "night_at": "2026-11-29T00:50:33.175424+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 1,
@@ -12631,5 +12574,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-11-29T00:20:35.218174+00:00"
+ "updated": "2026-11-29T00:50:33.175424+00:00"
 }
