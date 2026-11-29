@@ -15,7 +15,7 @@
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
   "Cargadores y baterías": "2026-11-27T20:45:38.822386+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
-  "Climatización": "2026-11-27T20:15:42.816939+00:00",
+  "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
   "Componentes PC": "2026-11-27T15:05:34.336700+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T19:56:08.982201+00:00",
+ "next_at": "2026-11-29T20:28:21.631524+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -4058,6 +4058,17 @@
    "title": "VASAGLE Estructura Cama, Cabecero Ajustable, 160 x 200 cm",
    "v": []
   },
+  "B0GWQXHHQY": {
+   "c": "Climatización",
+   "d": 15,
+   "e": "🌬️",
+   "m": 762,
+   "p": 84.99,
+   "s": "busqueda",
+   "t": "2026-11-29T20:02:30.853447+00:00",
+   "title": "Levoit Windi Mini Pro Ventilador de Torre, Portátil USB, 20dB, LTF-F132BL",
+   "v": []
+  },
   "B0GXJRXBBG": {
    "c": "Proyectores",
    "d": 43,
@@ -4727,6 +4738,18 @@
  },
  "reserve": [
   {
+   "a": "B083WNG21H",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/414Rnd2t+-L._AC_UL320_.jpg",
+   "n": 4200,
+   "op": 110.95,
+   "p": 99.95,
+   "r": 4.2,
+   "t": "2026-11-29T20:01:01.493532+00:00",
+   "title": "CREATE / WINDCALM/Ventilador de techo ABS con luz blanco con mando / 40W, Silencioso, Ø132 cm, 6 velocidades, 3 temperaturas de luz, temporizador, función verano-invierno"
+  },
+  {
    "a": "B0H1V7X3L1",
    "c": "Tablets",
    "e": "📲",
@@ -4749,18 +4772,6 @@
    "r": 4.3,
    "t": "2026-11-29T17:30:54.925650+00:00",
    "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
-  },
-  {
-   "a": "B0GWQPWTHB",
-   "c": "Fitness en casa",
-   "e": "🏋️",
-   "img": "https://m.media-amazon.com/images/I/61KI8GjKklL._AC_UL320_.jpg",
-   "n": 82,
-   "op": 139.99,
-   "p": 113.39,
-   "r": 4.5,
-   "t": "2026-11-29T16:30:55.419329+00:00",
-   "title": "Cinta de Andar con Pendiente 8KMH 130KG Electrica Escritorio Walking Pad Compacta Treadmill"
   }
  ],
  "store_skip": {
@@ -4782,6 +4793,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 26
+  "n": 27
  }
 }

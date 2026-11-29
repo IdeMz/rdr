@@ -1955,6 +1955,13 @@
    "title": "Philips TAR1609: radio portátil FM/AM con batería interna recargable, pilas AAA y manivela de soporte, energía solar, luz LED y linterna integrada para camping,",
    "via": "ean"
   },
+  "4895248875147": {
+   "a": "B0DCJSLJT1",
+   "t": "2026-11-29T20:01:01.493532+00:00",
+   "title": "Keychron M7 Ratón inalámbrico para Ordenador, 26.000 dpi ópticos, 2,4 GHz/Bluetooth/Cable con botón Macro 63 g Ergonómico Ligero, hasta 70 Horas de Trabajo para",
+   "v": 3,
+   "via": "ean"
+  },
   "4948570114504": {
    "a": "B014NH56D6",
    "t": "2026-11-18T00:50:38.693542+00:00",
@@ -2915,6 +2922,13 @@
      "Creatorally Archivo de Corte por Láser, Cortes de Grabado de Archivos Digitales(Alcancía de Engranaj"
     ]
    }
+  },
+  "6971820280290": {
+   "a": "B08G4JBL4M",
+   "t": "2026-11-29T20:01:01.493532+00:00",
+   "title": "Robot Aspirador Xiaomi Hutt DDC55 Window",
+   "v": 3,
+   "via": "ean"
   },
   "6971889231141": {
    "a": "B0G63LXK6R",
@@ -8428,6 +8442,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46146891358": {
+   "ahorro_vs_amazon": 3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 139.9,
+   "amz_title": "Robot Aspirador Xiaomi Hutt DDC55 Window",
+   "asin": "B08G4JBL4M",
+   "disponible": true,
+   "ean": "6971820280290",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 139.90 frente a 135.99",
+   "name": "HUTT DDC55 Blanco 3800Pa 20 min Robot limpiacristales",
+   "pp_drop": 20,
+   "pp_median": 169.0,
+   "pp_price": 135.99,
+   "t": "2026-11-29T20:01:01.493532+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46146892164": {
    "ean": "8436584875093",
    "lista": "candidates",
@@ -9322,6 +9356,27 @@
      "HP 780M Ratón Inalámbrico Ergonómico con Desplazamiento Ultra Rápido, Supercondensador Recargable, 6"
     ]
    }
+  },
+  "46239682490": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Keychron M7 Ratón inalámbrico para Ordenador, 26.000 dpi ópticos, 2,4 GHz/Bluetooth/Cable con botón Macro 63 g Ergonómico Ligero, hasta 70 Horas de Trabajo para",
+   "asin": "B0DCJSLJT1",
+   "disponible": true,
+   "ean": "4895248875147",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Keychron M7 26000 DPI Blanco 5 botones 2.4GHz 66 g Ratón inalámbrico",
+   "pista": "1584325 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 25,
+   "pp_median": 67.95,
+   "pp_price": 50.95,
+   "t": "2026-11-29T20:01:01.493532+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46239683786": {
    "ahorro_vs_amazon": 6,
@@ -12527,12 +12582,12 @@
  },
  "night_at": "2026-11-29T03:39:06.648905+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 23,
   "oferta_real": 28,
   "pvpr_inflado": 6,
-  "sin_precio": 9
+  "sin_precio": 10
  },
- "updated": "2026-11-29T19:30:54.559292+00:00"
+ "updated": "2026-11-29T20:01:01.493532+00:00"
 }
