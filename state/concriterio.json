@@ -54,7 +54,7 @@
   "Redes y wifi": "2026-11-27T17:35:29.806458+00:00",
   "Relojes": "2026-11-24T14:01:02.613248+00:00",
   "Robots de cocina": "2026-11-26T19:45:40.861388+00:00",
-  "Salud": "2026-11-28T07:01:04.551651+00:00",
+  "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
   "Suplementos": "2026-11-27T10:05:33.632197+00:00",
   "Tablets": "2026-11-28T14:01:03.749514+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T12:58:55.932917+00:00",
+ "next_at": "2026-11-29T13:29:09.421466+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1633,17 +1633,6 @@
    "title": "Mysight - Mochila Para Portátil con ruedas de 17,3 Pulgadas, Mochila con ruedas de 48 cm, con funciones inteligentes, Ergonómica, 25,5 L, Negra",
    "v": []
   },
-  "B08RZZVKNZ": {
-   "c": "Cuidado de la piel",
-   "d": 55,
-   "e": "🧴",
-   "m": 313,
-   "p": 13.48,
-   "s": "ambas",
-   "t": "2026-11-15T12:51:08.771987+00:00",
-   "title": "Olay Regenerist Sérum Facial Reafirmante con Niacinamida, 50ml",
-   "v": []
-  },
   "B08SR2VJG1": {
    "c": "",
    "d": 16,
@@ -2358,6 +2347,17 @@
    "s": "ambas",
    "t": "2026-11-19T17:01:41.807787+00:00",
    "title": "Anker Nano Power Bank 5000 mAh 22,5 W con Conector USB C Plegable",
+   "v": []
+  },
+  "B0C81B434P": {
+   "c": "Salud",
+   "d": 34,
+   "e": "🩺",
+   "m": 748,
+   "p": 14.62,
+   "s": "busqueda",
+   "t": "2026-11-29T13:01:37.995333+00:00",
+   "title": "ViATOM Oxímetro de Pulso, Pulsioxímetro de Dedo Profesional, Monitor de saturación de oxígeno en sangre(SpO2/PR/PR) con pantalla OLED, Baterías y cordón incluidos",
    "v": []
   },
   "B0C8CK2TRK": {
@@ -4686,6 +4686,18 @@
  },
  "reserve": [
   {
+   "a": "B00B80JEGC",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/71yW+qFE8RL._AC_UL320_.jpg",
+   "n": 24300,
+   "op": 19.99,
+   "p": 16.9,
+   "r": 4.6,
+   "t": "2026-11-29T13:01:04.502151+00:00",
+   "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo"
+  },
+  {
    "a": "B0C813CQ2Y",
    "c": "Videojuegos",
    "e": "🎮",
@@ -4730,6 +4742,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 12
+  "n": 13
  }
 }
