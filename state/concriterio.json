@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-11-28T15:01:04.744991+00:00",
-  "Accesorios de móvil": "2026-11-26T21:15:40.564504+00:00",
+  "Accesorios de móvil": "2026-11-29T07:30:55.895726+00:00",
   "Afeitado y depilación": "2026-11-28T21:01:01.824847+00:00",
   "Almacenamiento": "2026-11-28T20:01:06.583241+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T07:27:25.024150+00:00",
+ "next_at": "2026-11-29T07:56:33.235110+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -543,17 +543,6 @@
    "title": "PIKOLIN Edredón Nórdico Cama 90 150x220cm 300gr Antiacaros Oeko-Tex",
    "v": []
   },
-  "B01EQZATNM": {
-   "c": "Perros",
-   "d": 25,
-   "e": "🐶",
-   "m": 303,
-   "p": 11.99,
-   "s": "ofertas",
-   "t": "2026-11-15T07:01:39.810191+00:00",
-   "title": "bosch HPC Maxi Junior | Alimento seco para perros de cría de razas grandes (a partir de 25 kg de peso final) | 1 x 3 kg",
-   "v": []
-  },
   "B01ERZ900O": {
    "c": "Ciclismo",
    "d": 38,
@@ -750,6 +739,17 @@
    "s": "ambas",
    "t": "2026-11-16T15:41:33.421617+00:00",
    "title": "AKASO EK7000 Cámara Deportiva 4K 20MP WiFi Cámara de Acción, Color Negro",
+   "v": []
+  },
+  "B075R5VG93": {
+   "c": "Accesorios de móvil",
+   "d": 35,
+   "e": "🤳",
+   "m": 737,
+   "p": 11.04,
+   "s": "ambas",
+   "t": "2026-11-29T07:31:30.523326+00:00",
+   "title": "UGREEN Soporte Móvil Coche por Gravedad",
    "v": []
   },
   "B075RCPZ3P": {
@@ -4660,7 +4660,20 @@
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0DFQ4H1BD",
+   "c": "Accesorios de móvil",
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/71Yq1Pb+HSL._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 29.99,
+   "p": 18.99,
+   "r": 4.4,
+   "t": "2026-11-29T07:30:55.895726+00:00",
+   "title": "Lamicall 15W Cargador Inalámbrico Coche para MagSafe - [Carga Súper Rápida]"
+  }
+ ],
  "store_skip": {
   "ae:1005011865415932": "2026-11-28T10:01:07.327694+00:00",
   "ae:1005011872827575": "2026-11-28T20:30:56.017224+00:00",
@@ -4677,6 +4690,6 @@
  "tg_offset": 511048185,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 1
+  "n": 2
  }
 }
