@@ -33,7 +33,7 @@
   "Higiene personal": "2026-11-27T14:35:44.289056+00:00",
   "Iluminación": "2026-11-29T10:30:52.236634+00:00",
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
-  "Jardín": "2026-11-28T11:01:13.692355+00:00",
+  "Jardín": "2026-11-29T14:01:02.299432+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-11-27T21:45:38.691716+00:00",
   "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T14:00:36.308252+00:00",
+ "next_at": "2026-11-29T14:26:06.798241+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -629,6 +629,17 @@
    "s": "ofertas",
    "t": "2026-11-27T11:36:05.493046+00:00",
    "title": "ZWILLING Vitality Batería de Cocina 5 Piezas, Inducción, Acero Inoxidable",
+   "v": []
+  },
+  "B01M0NYC7N": {
+   "c": "Jardín",
+   "d": 24,
+   "e": "🌱",
+   "m": 750,
+   "p": 28.99,
+   "s": "busqueda",
+   "t": "2026-11-29T14:01:27.119239+00:00",
+   "title": "Jata Gr195 Plancha de Asar Cocina Por Igual en Toda La Superficie 46 X 25 Cm Antiadherente Libre de Pfoa Muy Resistente Al Rayado Fácil Limpieza con Bandeja Colectora de Salsas, 2200 W, Color Negro",
    "v": []
   },
   "B01N1UX8RW": {
@@ -4669,10 +4680,6 @@
    "t": "2026-11-29T08:01:05.189292+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0C5M5JWN4": {
-   "t": "2026-11-28T13:30:53.661281+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CKML3W6R": {
    "t": "2026-11-28T17:30:55.422804+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4742,6 +4749,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 14
+  "n": 15
  }
 }
