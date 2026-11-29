@@ -46,7 +46,7 @@
   "Oficina": "2026-11-28T17:01:04.835738+00:00",
   "Patinetes": "2026-11-27T18:35:32.648553+00:00",
   "Pequeño electrodoméstico": "2026-11-28T08:01:01.835032+00:00",
-  "Perfumes": "2026-11-24T16:01:07.815808+00:00",
+  "Perfumes": "2026-11-29T09:01:05.706375+00:00",
   "Periféricos": "2026-11-27T14:05:32.612136+00:00",
   "Perros": "2026-11-25T18:30:56.405059+00:00",
   "Portátiles": "2026-11-27T09:35:32.611631+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T08:59:39.827755+00:00",
+ "next_at": "2026-11-29T09:27:35.407403+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3067,6 +3067,17 @@
    "title": "Split Fiction PS5 | Disco |Videojuegos | Castellano",
    "v": []
   },
+  "B0DQR94DFG": {
+   "c": "Perfumes",
+   "d": 38,
+   "e": "🌸",
+   "m": 740,
+   "p": 15.61,
+   "s": "busqueda",
+   "t": "2026-11-29T09:01:39.833592+00:00",
+   "title": "GUESS SEDUCTIVE DREAM WOMEN",
+   "v": []
+  },
   "B0DQWQJ1MY": {
    "c": "Afeitado y depilación",
    "d": 50,
@@ -4676,6 +4687,18 @@
  },
  "reserve": [
   {
+   "a": "B01CGNBM7S",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/61q5Xh52bYL._AC_UL320_.jpg",
+   "n": 7700,
+   "op": 35.7,
+   "p": 25.1,
+   "r": 4.6,
+   "t": "2026-11-29T09:01:05.706375+00:00",
+   "title": "CALVIN KLEIN EVERYONE Eau de Parfum para mujer | Fragancia femenina floral con notas de bergamota y lirio blanco | Atemporal y larga duración"
+  },
+  {
    "a": "B0DFQ4H1BD",
    "c": "Accesorios de móvil",
    "e": "🤳",
@@ -4708,6 +4731,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 4
+  "n": 5
  }
 }
