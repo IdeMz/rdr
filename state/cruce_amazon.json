@@ -7077,24 +7077,25 @@
    "veredicto": "oferta_real"
   },
   "45948306722": {
-   "ahorro_vs_amazon": 39,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 72.53,
+   "amz_price": null,
    "amz_title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
    "asin": "B0DG612SH5",
    "disponible": true,
    "ean": "4251442511296",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "39 % por debajo del habitual en Amazon (72.53)",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Endgame Gear XM2w White Frost 4K Wireless 2,4 GHz 26000 DPI 7 botones 62 g Ratón gaming inalámbrico",
+   "pista": "2715732 bytes; 31 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 63.95,
    "pp_price": 43.95,
-   "t": "2026-11-27T01:20:29.658236+00:00",
+   "t": "2026-11-29T01:20:33.494415+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "sin_precio"
   },
   "45948306723": {
    "ahorro_vs_amazon": null,
@@ -12565,14 +12566,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-29T01:05:26.163030+00:00",
+ "night_at": "2026-11-29T01:20:33.494415+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 28,
+  "oferta_real": 27,
   "pvpr_inflado": 6,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-11-29T01:05:26.163030+00:00"
+ "updated": "2026-11-29T01:20:33.494415+00:00"
 }
