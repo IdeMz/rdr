@@ -40,7 +40,7 @@
   "Maquillaje": "2026-11-28T09:01:08.430266+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-29T10:01:02.590177+00:00",
-  "Monitores": "2026-11-28T19:01:05.786744+00:00",
+  "Monitores": "2026-11-29T21:30:51.119503+00:00",
   "Móviles": "2026-11-28T14:30:55.156579+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-28T17:01:04.835738+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T21:29:07.464900+00:00",
+ "next_at": "2026-11-29T21:59:18.661483+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3331,6 +3331,17 @@
    "title": "Vileda H2Pro Sistema de Mopa Plana, Microfibra Gris y Azul",
    "v": []
   },
+  "B0F3P65X6Q": {
+   "c": "Monitores",
+   "d": 36,
+   "e": "🖥️",
+   "m": 765,
+   "p": 159.0,
+   "s": "busqueda",
+   "t": "2026-11-29T21:31:24.525908+00:00",
+   "title": "MSI mag 274QF X24, Monitor Gaming 27 Pulgadas WQHD, IPS rápida de 2560 x 1440, 240 Hz, 0,5 ms, Preparado para HDR, AMD FreeSync, Eye Care, AI Vision, inclinación Ajustable, Soporte Vesa, Negro",
+   "v": []
+  },
   "B0F45BLD1H": {
    "c": "Televisores",
    "d": 29,
@@ -4737,6 +4748,18 @@
  },
  "reserve": [
   {
+   "a": "B0FWCJYML5",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71bwuRTTK8L._AC_UL320_.jpg",
+   "n": 139,
+   "op": 219.0,
+   "p": 163.99,
+   "r": 4.6,
+   "t": "2026-11-29T21:30:51.119503+00:00",
+   "title": "Monitor Gaming LG UltraGear 27G610A-B, 27\", QHD, IPS, 200 Hz"
+  },
+  {
    "a": "B0HDBF863N",
    "c": "Cargadores y baterías",
    "e": "🔌",
@@ -4780,6 +4803,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 29
+  "n": 30
  }
 }
