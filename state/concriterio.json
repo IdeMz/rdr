@@ -13,7 +13,7 @@
   "Cafeteras": "2026-11-28T10:31:04.381463+00:00",
   "Café y cápsulas": "2026-11-27T17:05:36.166528+00:00",
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
-  "Cargadores y baterías": "2026-11-27T20:45:38.822386+00:00",
+  "Cargadores y baterías": "2026-11-29T20:30:55.402154+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T20:28:21.631524+00:00",
+ "next_at": "2026-11-29T20:57:02.303345+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -4002,18 +4002,6 @@
    "title": "Apple MacBook Air de 13,6 Pulgadas con Chip M5: Pantalla Liquid Retina, CPU de 10 núcleos, GPU de 8 núcleos, 16 GB de Memoria unificada, 512 GB de SSD, Wi-Fi 7,Teclado español; Medianoche",
    "v": []
   },
-  "B0GSS73FLQ": {
-   "c": "Freidoras de aire",
-   "d": 37,
-   "e": "🍟",
-   "m": 324,
-   "p": 94.99,
-   "pa": 109.0,
-   "s": "ambas",
-   "t": "2026-11-15T20:16:16.270800+00:00",
-   "title": "Ninja MAX PRO, Freidora de Aire sin Aceite, 6,2L, Piedra/Dorado",
-   "v": []
-  },
   "B0GSX4BP21": {
    "c": "Climatización",
    "d": 36,
@@ -4232,6 +4220,17 @@
    "s": "ambas",
    "t": "2026-11-28T16:31:19.068071+00:00",
    "title": "SwitchBot 2K Videoportero Wifi, Pantalla a color de 4,3 pulgadas",
+   "v": []
+  },
+  "B0HB9DWZT6": {
+   "c": "Cargadores y baterías",
+   "d": 48,
+   "e": "🔌",
+   "m": 763,
+   "p": 12.99,
+   "s": "busqueda",
+   "t": "2026-11-29T20:31:27.530561+00:00",
+   "title": "Externer Akku, 22,5 W, 20.000 mAh, Schnellladung, tragbarer Akku, USB C Eingang & Ausgang PD3.0 QC4.0 Power Bank, kompatibel mit iPhone 17 16 15 14 13 Pro MAX Mini Plus Smartphones",
    "v": []
   },
   "B0HCPGS988": {
@@ -4738,6 +4737,18 @@
  },
  "reserve": [
   {
+   "a": "B0HDBF863N",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/71Nez60vu-L._AC_UL320_.jpg",
+   "n": 123,
+   "op": 25.0,
+   "p": 16.99,
+   "r": 4.3,
+   "t": "2026-11-29T20:30:55.402154+00:00",
+   "title": "Power Bank 25800 mAh, 22,5 W, PD3.0 QC4.0, batería Externa para teléfono móvil, Carga rápida, Pantalla LCD, batería Externa con Cable USB-C, Salidas y entradas, Cargador portátil para Smartphone"
+  },
+  {
    "a": "B083WNG21H",
    "c": "Climatización",
    "e": "🌬️",
@@ -4760,18 +4771,6 @@
    "r": 4.4,
    "t": "2026-11-29T18:01:03.943475+00:00",
    "title": "TABWEE Tablet 12 Pulgadas con Teclado y Lapiz, 48 GB+256 GB, 10000 mAh"
-  },
-  {
-   "a": "B00O4BBNG6",
-   "c": "Perros",
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/817u3fiaNxL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 39.95,
-   "p": 34.81,
-   "r": 4.3,
-   "t": "2026-11-29T17:30:54.925650+00:00",
-   "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
   }
  ],
  "store_skip": {
@@ -4793,6 +4792,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 27
+  "n": 28
  }
 }
