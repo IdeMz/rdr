@@ -14,7 +14,7 @@
   "Café y cápsulas": "2026-11-27T17:05:36.166528+00:00",
   "Camping y montaña": "2026-11-28T13:30:53.661281+00:00",
   "Cargadores y baterías": "2026-11-27T20:45:38.822386+00:00",
-  "Ciclismo": "2026-11-28T13:01:13.368766+00:00",
+  "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
   "Climatización": "2026-11-27T20:15:42.816939+00:00",
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
   "Componentes PC": "2026-11-27T15:05:34.336700+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T14:58:22.599628+00:00",
+ "next_at": "2026-11-29T15:30:10.850235+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -684,6 +684,17 @@
    "s": "ofertas",
    "t": "2026-11-26T11:01:42.391194+00:00",
    "title": "Elizabeth Arden White Tea Gel de Baño y Ducha Mujer 390 ml",
+   "v": []
+  },
+  "B06XK8H7DM": {
+   "c": "Ciclismo",
+   "d": 55,
+   "e": "🚴",
+   "m": 752,
+   "p": 16.63,
+   "s": "ofertas",
+   "t": "2026-11-29T15:01:48.290629+00:00",
+   "title": "Fischer Urban Levin Bicicleta Casco",
    "v": []
   },
   "B06XRDTQFP": {
@@ -1840,17 +1851,6 @@
    "s": "ambas",
    "t": "2026-11-27T16:36:26.070597+00:00",
    "title": "Garnier Vitamina C Sérum AntiManchas Pieles Sensible, Nº1 del mundo, 30 ml",
-   "v": []
-  },
-  "B09BFG8NQQ": {
-   "c": "Café y cápsulas",
-   "d": 25,
-   "e": "🫘",
-   "m": 316,
-   "p": 32.99,
-   "s": "ofertas",
-   "t": "2026-11-15T14:41:14.087603+00:00",
-   "title": "Lavazza, Qualità Oro, 100 Cápsulas de Café Compatibles con las Máquinas Nespresso* Original, con Notas Aromáticas Florales y Afrutadas, 100% Arábica, Intensidad 8, Tueste Ligero",
    "v": []
   },
   "B09CTVQWK8": {
@@ -4688,6 +4688,14 @@
    "t": "2026-11-28T17:30:55.422804+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CRQG9XF7": {
+   "t": "2026-11-29T15:01:07.128568+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CVV746T9": {
+   "t": "2026-11-29T15:01:07.128568+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DLBD4CD1": {
    "t": "2026-11-29T07:01:05.056987+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4741,6 +4749,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 16
+  "n": 17
  }
 }
