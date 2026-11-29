@@ -48,7 +48,7 @@
   "Pequeño electrodoméstico": "2026-11-29T15:30:55.328792+00:00",
   "Perfumes": "2026-11-29T09:01:05.706375+00:00",
   "Periféricos": "2026-11-27T14:05:32.612136+00:00",
-  "Perros": "2026-11-25T18:30:56.405059+00:00",
+  "Perros": "2026-11-29T17:30:54.925650+00:00",
   "Portátiles": "2026-11-27T09:35:32.611631+00:00",
   "Proyectores": "2026-11-28T16:01:01.710112+00:00",
   "Redes y wifi": "2026-11-27T17:35:29.806458+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T17:29:40.952614+00:00",
+ "next_at": "2026-11-29T17:59:03.594005+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -772,6 +772,17 @@
    "s": "ambas",
    "t": "2026-11-16T15:41:33.421617+00:00",
    "title": "AKASO EK7000 Cámara Deportiva 4K 20MP WiFi Cámara de Acción, Color Negro",
+   "v": []
+  },
+  "B0757SCGR9": {
+   "c": "Perros",
+   "d": 47,
+   "e": "🐶",
+   "m": 757,
+   "p": 57.49,
+   "s": "ofertas",
+   "t": "2026-11-29T17:31:38.274234+00:00",
+   "title": "Lily's Kitchen Completo Pienso seco para perros adultos, con pato, salmón y ciervo, 12 kg",
    "v": []
   },
   "B075R5VG93": {
@@ -3903,17 +3914,6 @@
    "title": "ECOVACS WINBOT W3 OMNI Robot Limpiacristales con Estación Multifunción, Autolavado de Mopa, Limpieza Inteligente de Bordes, Atomizador Triple, Control vía App, Protección de 12 Fases",
    "v": []
   },
-  "B0GF89DZYF": {
-   "c": "Altavoces",
-   "d": 16,
-   "e": "🔊",
-   "m": 320,
-   "p": 55.99,
-   "s": "ofertas",
-   "t": "2026-11-15T17:06:18.789088+00:00",
-   "title": "Tribit StormBox Micro 3 Altavoz Bluetooth Portátil, 13 W, IP68 impermeable",
-   "v": []
-  },
   "B0GGJ9YH2D": {
    "c": "Componentes PC",
    "d": 14,
@@ -4720,6 +4720,18 @@
  },
  "reserve": [
   {
+   "a": "B00O4BBNG6",
+   "c": "Perros",
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/817u3fiaNxL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 39.95,
+   "p": 34.81,
+   "r": 4.3,
+   "t": "2026-11-29T17:30:54.925650+00:00",
+   "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
+  },
+  {
    "a": "B0GWQPWTHB",
    "c": "Fitness en casa",
    "e": "🏋️",
@@ -4751,6 +4763,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 21
+  "n": 22
  }
 }

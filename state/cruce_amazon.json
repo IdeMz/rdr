@@ -4729,24 +4729,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "38383446133": {
-   "ahorro_vs_amazon": -24,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 171.93,
+   "amz_price": null,
    "amz_title": "Samsung L310 Galaxy Watch7, 44mm, Green",
    "asin": "B0D4B3616C",
-   "disponible": true,
+   "disponible": false,
    "ean": "8806095660981",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 171.93 frente a 213.95",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Samsung Galaxy Watch7 L310 BT 44 mm Verde 1,5 pulgadas AMOLED GPS 5ATM",
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-11-27T16:35:45.254038+00:00",
+   "t": "2026-11-29T17:30:54.925650+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "sin_precio"
   },
   "38404791123": {
    "ahorro_vs_amazon": 50,
@@ -8034,17 +8034,17 @@
    "amz_price": null,
    "amz_title": "HUAWEI Watch Fit SE Black",
    "asin": "B0C6D2DH5D",
-   "disponible": true,
+   "disponible": false,
    "ean": "6941487294800",
    "encontrado_por": "ean",
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Huawei Watch Fit Special Edition Negro 1,64 pulgadas AMOLED GPS 5ATM",
-   "pista": "1782874 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1604671 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.",
    "pp_drop": 54,
    "pp_median": 139.95,
    "pp_price": 64.95,
-   "t": "2026-11-29T11:01:07.945504+00:00",
+   "t": "2026-11-29T17:30:54.925650+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10809,25 +10809,6 @@
     ]
    }
   },
-  "46599140681": {
-   "ahorro_vs_amazon": 63,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 654.2,
-   "amz_title": "acer Nitro VG271U Pbmiipx 27 pulgadas WQHD (2560 x 1440) IPS AMD Radeon FREESYNC Monitor para juegos, 144 Hz, pantalla certificada VESA HDR400, DCI-P3, (2 puert",
-   "asin": "B07NFK9XST",
-   "disponible": true,
-   "ean": "4711121527333",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "63 % por debajo del habitual en Amazon (654.20)",
-   "name": "Monitor Acer Nitro VG271U 27 pulgadas 180Hz QHD IPS Negro",
-   "pp_drop": 24,
-   "pp_median": 312.95,
-   "pp_price": 238.95,
-   "t": "2026-11-15T17:05:32.780345+00:00",
-   "veredicto": "oferta_real"
-  },
   "46599140691": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12511,12 +12492,12 @@
  },
  "night_at": "2026-11-29T03:39:06.648905+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 23,
   "oferta_real": 27,
   "pvpr_inflado": 6,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-11-29T16:30:55.419329+00:00"
+ "updated": "2026-11-29T17:30:54.925650+00:00"
 }
