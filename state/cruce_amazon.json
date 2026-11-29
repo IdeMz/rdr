@@ -4832,7 +4832,7 @@
    "pp_drop": 18,
    "pp_median": 389.9,
    "pp_price": 319.9,
-   "t": "2026-11-27T23:05:26.359502+00:00",
+   "t": "2026-11-29T23:05:26.851710+00:00",
    "v": 3,
    "veredicto": "dudoso"
   },
@@ -9175,19 +9175,19 @@
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 378.8,
+   "amz_price": 379.6,
    "amz_title": "LEXAR Carte microSDXC Silver Plus UHS-1 1TB V30 R205/W150MB/s",
    "asin": "B0DRSRHLV4",
    "disponible": true,
    "ean": "0843367135363",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (378.80)",
+   "motivo": "11 % por debajo del habitual en Amazon (379.60)",
    "name": "Lexar Professional Plus 1TB Plata 205MB/s V30 U3 A2 Tarjeta microSD",
    "pp_drop": 18,
    "pp_median": 412.95,
    "pp_price": 338.95,
-   "t": "2026-11-27T22:50:37.797029+00:00",
+   "t": "2026-11-29T23:05:26.851710+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9334,28 +9334,6 @@
    "t": "2026-11-28T16:01:01.710112+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46239682368": {
-   "ean": "0196548939664",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "HP 925 Ergonomic Vertical Mouse Negro Multidispositivo 6 botones Ratón inalámbrico",
-   "pp_drop": 45,
-   "pp_median": 92.95,
-   "pp_price": 50.95,
-   "t": "2026-11-15T23:05:20.314700+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "HP 925 - Vertikale Maus - ergonomisch - 6 Tasten - kabellos - Bluetooth 5.3, 2.4 GHz - kabelloser Em"
-    ],
-    "nombre": [
-     "HP Tilt 720M - Ratón inalámbrico ergonómico (Inclinación semivertical 21°, Bluetooth y USB Type-A, R",
-     "Logitech Lift Ratón Ergonómico Vertical - Gris",
-     "HP 780M Ratón Inalámbrico Ergonómico con Desplazamiento Ultra Rápido, Supercondensador Recargable, 6"
-    ]
-   }
   },
   "46239682490": {
    "ahorro_vs_amazon": null,
@@ -11262,9 +11240,9 @@
    "veredicto": "pvpr_inflado"
   },
   "46599141531": {
-   "ahorro_vs_amazon": 2,
+   "ahorro_vs_amazon": 1,
    "amz_low30": null,
-   "amz_median": 1202.48,
+   "amz_median": 1189.0,
    "amz_price": 1149.0,
    "amz_title": "Hisense C3 - Proyector Láser Trichroma UHD 4K Smart TV, 65-300\"",
    "asin": "B0GLR3LC89",
@@ -11277,7 +11255,7 @@
    "pp_drop": 15,
    "pp_median": 1385.95,
    "pp_price": 1172.82,
-   "t": "2026-11-27T22:50:37.797029+00:00",
+   "t": "2026-11-29T23:05:26.851710+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12539,7 +12517,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-29T22:35:27.141796+00:00",
+ "night_at": "2026-11-29T23:05:26.851710+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12548,5 +12526,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-29T22:35:27.141796+00:00"
+ "updated": "2026-11-29T23:05:26.851710+00:00"
 }
