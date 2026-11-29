@@ -11,7 +11,7 @@
   "Bebé": "2026-11-29T09:30:53.426802+00:00",
   "Bricolaje": "2026-11-29T08:01:05.189292+00:00",
   "Cafeteras": "2026-11-28T10:31:04.381463+00:00",
-  "Café y cápsulas": "2026-11-27T17:05:36.166528+00:00",
+  "Café y cápsulas": "2026-11-29T21:01:05.535624+00:00",
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
   "Cargadores y baterías": "2026-11-29T20:30:55.402154+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T20:57:02.303345+00:00",
+ "next_at": "2026-11-29T21:29:07.464900+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1633,17 +1633,6 @@
    "title": "Bosch taladro/atornillador a batería UniversalDrill 18V (2 baterías, sistema de 18 V, en maletín)",
    "v": []
   },
-  "B08PZ787ZJ": {
-   "c": "Mochilas y maletas",
-   "d": 50,
-   "e": "🎒",
-   "m": 325,
-   "p": 77.77,
-   "s": "ofertas",
-   "t": "2026-11-15T20:51:13.985296+00:00",
-   "title": "Mysight - Mochila Para Portátil con ruedas de 17,3 Pulgadas, Mochila con ruedas de 48 cm, con funciones inteligentes, Ergonómica, 25,5 L, Negra",
-   "v": []
-  },
   "B08SR2VJG1": {
    "c": "",
    "d": 16,
@@ -1862,6 +1851,17 @@
    "s": "ambas",
    "t": "2026-11-27T16:36:26.070597+00:00",
    "title": "Garnier Vitamina C Sérum AntiManchas Pieles Sensible, Nº1 del mundo, 30 ml",
+   "v": []
+  },
+  "B09BFG8NQQ": {
+   "c": "Café y cápsulas",
+   "d": 38,
+   "e": "🫘",
+   "m": 764,
+   "p": 27.16,
+   "s": "busqueda",
+   "t": "2026-11-29T21:01:42.474107+00:00",
+   "title": "Lavazza, Qualità Oro, 100 Cápsulas de Café Compatibles con las Máquinas Nespresso* Original, con Notas Aromáticas Florales y Afrutadas, 100% Arábica, Intensidad 8, Tueste Ligero",
    "v": []
   },
   "B09CTVQWK8": {
@@ -4759,18 +4759,6 @@
    "r": 4.2,
    "t": "2026-11-29T20:01:01.493532+00:00",
    "title": "CREATE / WINDCALM/Ventilador de techo ABS con luz blanco con mando / 40W, Silencioso, Ø132 cm, 6 velocidades, 3 temperaturas de luz, temporizador, función verano-invierno"
-  },
-  {
-   "a": "B0H1V7X3L1",
-   "c": "Tablets",
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/71Im4XdMEuL._AC_UL320_.jpg",
-   "n": 74,
-   "op": 246.99,
-   "p": 220.99,
-   "r": 4.4,
-   "t": "2026-11-29T18:01:03.943475+00:00",
-   "title": "TABWEE Tablet 12 Pulgadas con Teclado y Lapiz, 48 GB+256 GB, 10000 mAh"
   }
  ],
  "store_skip": {
@@ -4792,6 +4780,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 28
+  "n": 29
  }
 }
