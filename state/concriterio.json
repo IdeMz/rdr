@@ -42,7 +42,7 @@
   "Mochilas y maletas": "2026-11-29T10:01:02.590177+00:00",
   "Monitores": "2026-11-28T19:01:05.786744+00:00",
   "Móviles": "2026-11-28T14:30:55.156579+00:00",
-  "Nutrición deportiva": "2026-11-27T13:35:33.037664+00:00",
+  "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-28T17:01:04.835738+00:00",
   "Patinetes": "2026-11-27T18:35:32.648553+00:00",
   "Pequeño electrodoméstico": "2026-11-28T08:01:01.835032+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T14:26:06.798241+00:00",
+ "next_at": "2026-11-29T14:58:22.599628+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1454,17 +1454,6 @@
    "s": "ofertas",
    "t": "2026-11-25T19:16:28.797223+00:00",
    "title": "DODOT Splashers Baby Shark Talla 5-6, 80 Pañales Bebé Bañadores Desechables, 14kg+, Protección Anti-fugas En El Agua",
-   "v": []
-  },
-  "B08835Q74B": {
-   "c": "Relojes",
-   "d": 39,
-   "e": "🕰️",
-   "m": 315,
-   "p": 65.97,
-   "s": "ofertas",
-   "t": "2026-11-15T14:01:27.253350+00:00",
-   "title": "Reloj Hombre, Movimiento Cuarzo cronógrafo y Caja 44mm con Correa Silicona",
    "v": []
   },
   "B08BHYSSKM": {
@@ -2977,6 +2966,17 @@
    "s": "ofertas",
    "t": "2026-11-16T11:56:01.798665+00:00",
    "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
+   "v": []
+  },
+  "B0DFQBTJY2": {
+   "c": "Nutrición deportiva",
+   "d": 41,
+   "e": "💪",
+   "m": 751,
+   "p": 32.49,
+   "s": "ambas",
+   "t": "2026-11-29T14:31:49.325232+00:00",
+   "title": "Beverly ISOLATE CFM | Proteína Aislada de Suero Premium (Whey Isolate) | 30 g Proteína | Baja en Lactosa y Sin Azúcares Añadidos | 29 Servicios | Desarrollo Muscular (1 Kg, Chocolate Avellana)",
    "v": []
   },
   "B0DHG8XRVV": {
@@ -4672,6 +4672,10 @@
    "t": "2026-11-29T10:01:02.590177+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09N3HJGPK": {
+   "t": "2026-11-29T14:30:56.514673+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BGSHS9FN": {
    "t": "2026-11-29T08:01:05.189292+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4717,18 +4721,6 @@
    "r": 4.6,
    "t": "2026-11-29T12:30:54.687008+00:00",
    "title": "Grupo Erik Soporte Auriculares y Soporte Mando PS5, Mano Zombi"
-  },
-  {
-   "a": "B0BLH2X3NJ",
-   "c": "Limpieza del hogar",
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71OQUOBDHpL._AC_UL320_.jpg",
-   "n": 497,
-   "op": 49.99,
-   "p": 32.99,
-   "r": 4.2,
-   "t": "2026-11-29T11:01:07.945504+00:00",
-   "title": "Lehmann Sargo Limpiador de Cristales con Batería, Autonomía de Batería 35 min, Ancho de Lavado 25 cm, 100 m2 por Carga, Depósito Agua Sucia 100 ml, Lanza Telescópica Ajustable, Paño Microfibra"
   }
  ],
  "store_skip": {
@@ -4749,6 +4741,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-29",
-  "n": 15
+  "n": 16
  }
 }

@@ -4808,24 +4808,24 @@
    "veredicto": "dudoso"
   },
   "39108444502": {
-   "ahorro_vs_amazon": 9,
+   "ahorro_vs_amazon": 23,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 51.69,
+   "amz_price": 61.19,
    "amz_title": "Motorola Moto Buds: Auriculares inalámbricos, Sonido de óptima Calidad y Audio de Alta resolución, cancelación Activa de Ruido dinámica, integración óptima con ",
    "asin": "B0D3VKDQSN",
    "disponible": true,
    "ean": "0840023264559",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 88.95 en PowerPlanet, pero en Amazon suele estar a 51.69",
+   "motivo": "23 % por debajo del habitual en Amazon (61.19)",
    "name": "Motorola Moto Buds Azul Brillante TWS ANC Bluetooth 5.3 42h Auriculares inalámbricos",
    "pp_drop": 47,
    "pp_median": 88.95,
    "pp_price": 46.95,
-   "t": "2026-11-27T14:05:32.612136+00:00",
+   "t": "2026-11-29T14:30:56.514673+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "39262571673": {
    "ahorro_vs_amazon": 18,
@@ -7024,25 +7024,6 @@
      "ASUS Dual NVIDIA GeForce RTX 3060 V2 - Tarjeta gráfica Gaming (PCIe 4.0, 12 GB GDDR6, HDMI 2.1, Disp"
     ]
    }
-  },
-  "45930203409": {
-   "ahorro_vs_amazon": 12,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 629.9,
-   "amz_title": "SANDISK Extreme SSD externo Portátil 4TB (Disco duro externo SSD con velodidad de lectura de hasta 1050 MB/s, 1000 MB/s de escritura, Clasificación IP65 de resi",
-   "asin": "B08RX4QKXS",
-   "disponible": true,
-   "ean": "0619659184704",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "12 % por debajo del habitual en Amazon (629.90)",
-   "name": "SanDisk Extreme Portable V2 4TB IP55 USB 3.2 Gen 2 1050MB/s SSD externo",
-   "pp_drop": 26,
-   "pp_median": 746.95,
-   "pp_price": 552.95,
-   "t": "2026-11-15T14:01:02.981281+00:00",
-   "veredicto": "oferta_real"
   },
   "45948306649": {
    "ahorro_vs_amazon": -4,
@@ -11673,7 +11654,7 @@
    "pp_drop": 29,
    "pp_median": 1299.0,
    "pp_price": 924.99,
-   "t": "2026-11-27T13:35:33.037664+00:00",
+   "t": "2026-11-29T14:30:56.514673+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12590,9 +12571,9 @@
   "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 26,
-  "pvpr_inflado": 6,
+  "oferta_real": 27,
+  "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-11-29T14:01:02.299432+00:00"
+ "updated": "2026-11-29T14:30:56.514673+00:00"
 }
