@@ -4337,25 +4337,6 @@
     ]
    }
   },
-  "37600254906": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": 129.92,
-   "amz_median": 148.56,
-   "amz_price": 122.99,
-   "amz_title": "ASUS Placa ASUS TUF B550-PLUS Gaming AMD AM4 PCIE3.0 M.2 4DDR4 SATA3 USB3.2 ATX, Black, B550",
-   "asin": "B089HG351D",
-   "disponible": true,
-   "ean": "4718017749435",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (148.56)",
-   "name": "ASUS TUF Gaming B550-PLUS Zócalo AM4 ATX Ethernet de 2.5 Gigabit 2 ranuras M.2 Placa base",
-   "pp_drop": 21,
-   "pp_median": 141.95,
-   "pp_price": 111.88,
-   "t": "2026-11-16T11:55:31.043068+00:00",
-   "veredicto": "oferta_real"
-  },
   "37600255328": {
    "ahorro_vs_amazon": 25,
    "amz_low30": 49.99,
@@ -5450,7 +5431,7 @@
    "pp_drop": 45,
    "pp_median": 181.95,
    "pp_price": 100.95,
-   "t": "2026-11-28T11:30:56.628055+00:00",
+   "t": "2026-11-30T12:01:13.464324+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -7805,7 +7786,7 @@
    "pp_drop": 42,
    "pp_median": 270.96,
    "pp_price": 156.95,
-   "t": "2026-11-28T11:30:56.628055+00:00",
+   "t": "2026-11-30T12:01:13.464324+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12130,5 +12111,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-30T11:30:56.189058+00:00"
+ "updated": "2026-11-30T12:01:13.464324+00:00"
 }

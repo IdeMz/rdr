@@ -8,7 +8,7 @@
   "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
   "Auriculares": "2026-11-28T14:30:55.156579+00:00",
   "Barras de sonido": "2026-11-28T18:01:04.464191+00:00",
-  "Bebé": "2026-11-29T09:30:53.426802+00:00",
+  "Bebé": "2026-11-30T12:01:13.464324+00:00",
   "Bricolaje": "2026-11-29T08:01:05.189292+00:00",
   "Cafeteras": "2026-11-28T10:31:04.381463+00:00",
   "Café y cápsulas": "2026-11-29T21:01:05.535624+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T12:00:40.468808+00:00",
+ "next_at": "2026-11-30T12:28:59.291472+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2957,17 +2957,6 @@
    "title": "Thrustmaster SimTask FarmStick - Joystick Multifunción - PS5 y PC",
    "v": []
   },
-  "B0DDDGTKCR": {
-   "c": "Patinetes",
-   "d": 25,
-   "e": "🛴",
-   "m": 336,
-   "p": 149.99,
-   "s": "ofertas",
-   "t": "2026-11-16T11:56:01.798665+00:00",
-   "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
-   "v": []
-  },
   "B0DFQ4H1BD": {
    "c": "Accesorios de móvil",
    "d": 37,
@@ -3329,6 +3318,17 @@
    "s": "ambas",
    "t": "2026-11-27T15:36:06.854917+00:00",
    "title": "XIAOMI TV F Pro 75 Pulgadas (190 cm), 4K UHD QLED Smart Fire TV, L75MB-FPEU",
+   "v": []
+  },
+  "B0F4JZ3V7H": {
+   "c": "Bebé",
+   "d": 36,
+   "e": "🍼",
+   "m": 778,
+   "p": 108.99,
+   "s": "ambas",
+   "t": "2026-11-30T12:01:43.790445+00:00",
+   "title": "Bebeconfort RevolveFix 360 i-Size, Silla Coche 360°, 40–150 cm, Full Black",
    "v": []
   },
   "B0F4XD73CX": {
@@ -4788,6 +4788,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 10
+  "n": 11
  }
 }
