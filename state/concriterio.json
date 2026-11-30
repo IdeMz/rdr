@@ -29,7 +29,7 @@
   "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
-  "Herramientas": "2026-11-27T09:05:33.373522+00:00",
+  "Herramientas": "2026-11-30T15:31:05.461872+00:00",
   "Higiene personal": "2026-11-27T14:35:44.289056+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T15:30:23.060481+00:00",
+ "next_at": "2026-11-30T16:00:39.847924+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1335,6 +1335,17 @@
    "title": "Hasbro Nerf 2.0 Commander RC-6, Lanzador de Dardos de Juguete, 12 Piezas, Juegos al Aire Libre para Niños y Niñas de 8 Años o Más, Tambor Giratorio",
    "v": []
   },
+  "B0811CNVCJ": {
+   "c": "Herramientas",
+   "d": 43,
+   "e": "🔧",
+   "m": 785,
+   "p": 47.21,
+   "s": "ambas",
+   "t": "2026-11-30T15:31:48.241381+00:00",
+   "title": "HYCHIKA 18V Sierra Sable Inalámbrica, Sierra Alternativa de 2 Baterías 2.0Ah, 0-2800 SPM, 2 Hojas de sierra, Cargador Rápido, Luces LED, Ideal para Cortar Madera y Metal",
+   "v": []
+  },
   "B08153WM1C": {
    "c": "Decoración navideña",
    "d": 22,
@@ -2082,17 +2093,6 @@
    "s": "ambas",
    "t": "2026-11-24T12:35:57.131346+00:00",
    "title": "Segway-Ninebot C2 Pro E, Patinete Eléctrico para niños y Adolescentes, máximo 16 km/h, 17 km de autonomía, 3 Modos de conducción",
-   "v": []
-  },
-  "B0B4SCYCLS": {
-   "c": "Higiene personal",
-   "d": 37,
-   "e": "🪥",
-   "m": 341,
-   "p": 14.52,
-   "s": "busqueda",
-   "t": "2026-11-16T15:06:15.148614+00:00",
-   "title": "Oral-B Vitality Pro Cepillo de Dientes Eléctrico con 1 Cabezal, Negro",
    "v": []
   },
   "B0B57J6FFY": {
@@ -4753,6 +4753,18 @@
  },
  "reserve": [
   {
+   "a": "B082X4CM8X",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61+L5VqrGZL._AC_UL320_.jpg",
+   "n": 6000,
+   "op": 18.99,
+   "p": 13.59,
+   "r": 4.7,
+   "t": "2026-11-30T15:31:05.461872+00:00",
+   "title": "Goldblatt Sierra Plegable de 310mm con Hoja Bimetálica"
+  },
+  {
    "a": "B0FKSV2GW2",
    "c": "Auriculares",
    "e": "🎧",
@@ -4778,15 +4790,18 @@
   }
  ],
  "store_skip": {
+  "ae:1005011865415932": "2026-11-30T15:31:05.461872+00:00",
+  "ae:1005013107884505": "2026-11-30T15:31:05.461872+00:00",
   "pp:39108444502": "2026-11-29T17:01:02.722933+00:00",
-  "pp:46599140600": "2026-11-29T13:30:53.511287+00:00",
-  "pp:46853995958": "2026-11-29T13:30:53.511287+00:00",
+  "pp:46239684649": "2026-11-30T15:31:05.461872+00:00",
+  "pp:46599144599": "2026-11-30T15:31:05.461872+00:00",
+  "pp:46853995958": "2026-11-30T15:31:05.461872+00:00",
   "pp:46853995976": "2026-11-30T12:31:10.322091+00:00"
  },
  "summary_day": "2026-11-29",
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 17
+  "n": 18
  }
 }

@@ -3171,6 +3171,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6976297860006": {
+   "a": "",
+   "t": "2026-11-30T15:31:05.461872+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Cycplus"
+    ],
+    "nombre": [
+     "CYCPLUS Mini Bomba eléctrica Bici AS2, Carcasa Aluminio, 87g",
+     "CYCPLUS Bomba de Aire I50PSI Compresor eléctrico portátil para Bicicleta Mini Bomba de neumáticos co",
+     "CYCPLUS Mini bomba eléctrica bici AS2Ultra, carcasa magnesio, 90g"
+    ]
+   }
+  },
   "6976297860235": {
    "a": "B08R75164S",
    "t": "2026-11-29T18:30:55.528961+00:00",
@@ -5121,6 +5136,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "41102205884": {
+   "ean": "6976297860006",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cycplus A8 Gris Inflador de ruedas eléctrico",
+   "pp_drop": 38,
+   "pp_median": 59.96,
+   "pp_price": 36.99,
+   "t": "2026-11-30T15:31:05.461872+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Cycplus"
+    ],
+    "nombre": [
+     "CYCPLUS Mini Bomba eléctrica Bici AS2, Carcasa Aluminio, 87g",
+     "CYCPLUS Bomba de Aire I50PSI Compresor eléctrico portátil para Bicicleta Mini Bomba de neumáticos co",
+     "CYCPLUS Mini bomba eléctrica bici AS2Ultra, carcasa magnesio, 90g"
+    ]
+   }
+  },
   "41644272430": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -5182,24 +5219,24 @@
    "veredicto": "oferta_real"
   },
   "41887696311": {
-   "ahorro_vs_amazon": 30,
+   "ahorro_vs_amazon": 4,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 439.58,
+   "amz_price": 319.0,
    "amz_title": "Samsung Galaxy Watch8 Classic 46mm LTE Negro (Black) L505 - [Versiones italiano, húngaro, polaco, rumano, austriaco y suizo]",
    "asin": "B0G2RM5BK9",
    "disponible": true,
    "ean": "8806097480167",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "30 % por debajo del habitual en Amazon (439.58)",
+   "motivo": "antes 449.95 en PowerPlanet, pero en Amazon suele estar a 319.00",
    "name": "Samsung Galaxy Watch8 Classic L505 46 mm LTE Negro 1,34 pulgadas AMOLED GPS 5ATM",
    "pp_drop": 32,
    "pp_median": 449.95,
    "pp_price": 306.18,
-   "t": "2026-11-28T15:30:55.396586+00:00",
+   "t": "2026-11-30T15:31:05.461872+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "41887696313": {
    "ahorro_vs_amazon": 17,
@@ -12114,10 +12151,10 @@
  "resumen": {
   "amazon_mas_barato": 17,
   "dudoso": 1,
-  "no_esta": 17,
-  "oferta_real": 17,
-  "pvpr_inflado": 5,
+  "no_esta": 18,
+  "oferta_real": 16,
+  "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-11-30T15:01:22.616774+00:00"
+ "updated": "2026-11-30T15:31:05.461872+00:00"
 }
