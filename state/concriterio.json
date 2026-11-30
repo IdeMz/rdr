@@ -31,7 +31,7 @@
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
   "Herramientas": "2026-11-27T09:05:33.373522+00:00",
   "Higiene personal": "2026-11-27T14:35:44.289056+00:00",
-  "Iluminación": "2026-11-29T10:30:52.236634+00:00",
+  "Iluminación": "2026-11-30T13:30:58.482208+00:00",
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
   "Jardín": "2026-11-29T14:01:02.299432+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T13:28:52.402301+00:00",
+ "next_at": "2026-11-30T13:59:29.650518+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1875,6 +1875,17 @@
    "title": "Lavazza, Qualità Oro, 100 Cápsulas de Café Compatibles con las Máquinas Nespresso* Original, con Notas Aromáticas Florales y Afrutadas, 100% Arábica, Intensidad 8, Tueste Ligero",
    "v": []
   },
+  "B09BQQPW35": {
+   "c": "Iluminación",
+   "d": 44,
+   "e": "🪔",
+   "m": 781,
+   "p": 13.99,
+   "s": "ambas",
+   "t": "2026-11-30T13:31:25.164718+00:00",
+   "title": "Govee Tira LED 5M, Luces LED RGBIC con Control por Segmentos,Sync de Música",
+   "v": []
+  },
   "B09CTVQWK8": {
    "c": "Fitness en casa",
    "d": 49,
@@ -2579,17 +2590,6 @@
    "s": "ambas",
    "t": "2026-11-22T20:31:28.441913+00:00",
    "title": "Ninja Blast Batidora Portátil, Minibatidora sin Cable, Recargable",
-   "v": []
-  },
-  "B0CN9BC3NN": {
-   "c": "Impresoras",
-   "d": 24,
-   "e": "🖨️",
-   "m": 338,
-   "p": 145.9,
-   "s": "ambas",
-   "t": "2026-11-16T13:06:01.404806+00:00",
-   "title": "PANTUM M7108DW Impresora Multifunción Láser, 33ppm Impresión Automática a Doble Cara, impresión/Copia/escaneado, Blanco y Negro(A4, Wi-Fi Direct, Bluetooth, USB, AirPrint, Mopria)",
    "v": []
   },
   "B0CNS4SHT7": {
@@ -4746,6 +4746,18 @@
  },
  "reserve": [
   {
+   "a": "B0DHZWT4DV",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71Z6aNrqj6L._AC_UL320_.jpg",
+   "n": 704,
+   "op": 26.99,
+   "p": 16.49,
+   "r": 4.4,
+   "t": "2026-11-30T13:30:58.482208+00:00",
+   "title": "Govee RGBIC Tiras de LED Inteligente 5m, Compatible con Alexa"
+  },
+  {
    "a": "B09ZLTV28B",
    "c": "Almacenamiento",
    "e": "💾",
@@ -4768,18 +4780,6 @@
    "r": 5.0,
    "t": "2026-11-30T10:31:05.808085+00:00",
    "title": "Proyector 4K【Android14.0/Control de apps】1080P Nativo-Soporte 4K,800ANSI,Calibración Visual IA,Efecto estrellado,Proyector Portátil con soporte135°,BT bidireccional 5.4,Cine en Casa/Exterior/HDMI ARC"
-  },
-  {
-   "a": "B0G2KXV5JC",
-   "c": "Accesorios de móvil",
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71tEnbDu7RL._AC_UL320_.jpg",
-   "n": 641,
-   "op": 37.99,
-   "p": 25.26,
-   "r": 4.4,
-   "t": "2026-11-30T10:01:07.433487+00:00",
-   "title": "MSXTTLY Soporte Móvil Coche – Vmag S3 2026 Soporte Magnético al Vacío con Imanes Potentes y Brazo Doble de Aleación, Compatible con iPhone 18 Pro MAX, iPhone 17–12 y Android (con Anillo Magnético)"
   }
  ],
  "store_skip": {
@@ -4792,6 +4792,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 13
+  "n": 14
  }
 }
