@@ -4680,25 +4680,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "38195159398": {
-   "ahorro_vs_amazon": -9,
-   "amz_low30": 25.63,
-   "amz_median": 25.63,
-   "amz_price": 24.34,
-   "amz_title": "SONOFF Cabezal Termostático Inteligente Zigbee para Válvula Termostática de Radiador 1pcs. Regulador de Temperatura, Pantalla LED, Requiere Zigbee 3.0 Hub. Cont",
-   "asin": "B0CFXY26H1",
-   "disponible": true,
-   "ean": "6920075740950",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 24.34 frente a 27.99",
-   "name": "SONOFF TRVZB para Radiador Zigbee WiFi compatible con Alexa y Google Válvula termostática",
-   "pp_drop": 18,
-   "pp_median": 33.99,
-   "pp_price": 27.99,
-   "t": "2026-11-16T22:50:28.400882+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "38277783220": {
    "ahorro_vs_amazon": 73,
    "amz_low30": null,
@@ -8066,25 +8047,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46093615448": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 399.0,
-   "amz_title": "Marshall Stanmore IV Altavoz Bluetooth - Negro",
-   "asin": "B0H5CX6JHR",
-   "disponible": true,
-   "ean": "7340055416900",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (399.00)",
-   "name": "Marshall Stanmore IV Latón Negro 110W Auracast Altavoz Bluetooth 5.3",
-   "pp_drop": 10,
-   "pp_median": 369.95,
-   "pp_price": 331.95,
-   "t": "2026-11-16T22:50:28.400882+00:00",
-   "veredicto": "oferta_real"
-  },
   "46093615974": {
    "ean": "3307216292623",
    "lista": "candidates",
@@ -8870,33 +8832,6 @@
    "t": "2026-11-27T18:05:30.612634+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46186036352": {
-   "ean": "0622356294607",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ninja Detect Power Pro 2,1L 1200W 14 velocidades Negro TB401EU Batidora de vaso",
-   "pp_drop": 11,
-   "pp_median": 241.95,
-   "pp_price": 214.94,
-   "t": "2026-11-16T22:50:28.400882+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro"
-    ],
-    "modelo": [
-     "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro",
-     "Ninja Detect Power Pro Batidora y Procesador de Alimentos, Piedra/Dorado",
-     "Ninja, Batidora de Vaso 2 en 1, Jarra de 2,1L, 1200W, Negro"
-    ],
-    "nombre": [
-     "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro",
-     "Ninja Detect Power Pro, Batidora Potente de Vaso 2 en 1, 1200W, Negro",
-     "Ninja CrushBOSS Batidora estándar y de vaso portátil 2 en 1, 1200 W, SmoothSense, 3 preajustes intel"
-    ]
-   }
   },
   "46186037860": {
    "ahorro_vs_amazon": 29,
@@ -12229,7 +12164,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T22:35:30.187954+00:00",
+ "night_at": "2026-11-30T22:50:35.131431+00:00",
  "resumen": {
   "amazon_mas_barato": 17,
   "dudoso": 1,
@@ -12238,5 +12173,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-30T22:35:30.187954+00:00"
+ "updated": "2026-11-30T22:50:35.131431+00:00"
 }
