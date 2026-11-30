@@ -5997,26 +5997,6 @@
     ]
    }
   },
-  "45124316529": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "KOSPET Tank T3 Ultra 2 Reloj Inteligente Hombre GPS, Acero Inoxidable Bateria Larga Duracion Reloj Inteligente, 1,43'' AMOLED 5ATM Impermeable Smartwatch Hombre",
-   "asin": "B0FF1X7VGL",
-   "disponible": false,
-   "ean": "6974958250739",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "KOSPET Tank T3 Ultra Negro 1,43 pulgadas AMOLED GPS 15 días +170 deportes 5ATM IP69K Smartwatch",
-   "pista": "1987389 bytes; 50 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
-   "pp_drop": 31,
-   "pp_median": 110.94,
-   "pp_price": 76.96,
-   "t": "2026-11-16T05:05:25.139938+00:00",
-   "veredicto": "sin_precio"
-  },
   "45162004365": {
    "ean": "6936685224186",
    "lista": "candidates",
@@ -10309,25 +10289,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599140076": {
-   "ahorro_vs_amazon": -125,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 740.32,
-   "amz_title": "Samsung Monitor Curvo Gaming Odyssey G9 G95C Dual QHD 49\" con 240Hz y AMD Freesync Pro",
-   "asin": "B0CDTVTFFS",
-   "disponible": true,
-   "ean": "8806094972313",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 740.32 frente a 1669.00",
-   "name": "Monitor Samsung Odyssey Neo G9 G95NC 57 pulgadas Mini LED 240Hz Dual UHD Curvo Blanco",
-   "pp_drop": 12,
-   "pp_median": 1899.0,
-   "pp_price": 1669.0,
-   "t": "2026-11-16T05:05:25.139938+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599140093": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -12311,7 +12272,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T04:50:33.247656+00:00",
+ "night_at": "2026-11-30T05:09:32.511300+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12320,5 +12281,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-30T04:50:33.247656+00:00"
+ "updated": "2026-11-30T05:09:32.511300+00:00"
 }
