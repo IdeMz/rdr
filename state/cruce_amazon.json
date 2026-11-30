@@ -4756,7 +4756,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-11-30T06:20:32.595794+00:00",
+   "t": "2026-11-30T13:01:07.241942+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -4927,25 +4927,6 @@
    "t": "2026-11-26T00:20:36.495830+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "39617298309": {
-   "ahorro_vs_amazon": 19,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 167.33,
-   "amz_title": "Seasonic Netzteil 850w FocuS-GX-850 Atx3 Modular Gold (focuS-GX-850-V4)",
-   "asin": "B0CSN7KNF6",
-   "disponible": true,
-   "ean": "4711173878438",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (167.33)",
-   "name": "Seasonic Focus GX-850 ATX 3 PCIe 5.1 850W 80 Plus Gold modular Fuente de alimentación",
-   "pp_drop": 20,
-   "pp_median": 169.94,
-   "pp_price": 136.03,
-   "t": "2026-11-16T12:30:54.116656+00:00",
-   "veredicto": "oferta_real"
   },
   "39617298396": {
    "ahorro_vs_amazon": null,
@@ -9590,11 +9571,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2623487 bytes; 54 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2395200 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-11-30T06:20:32.595794+00:00",
+   "t": "2026-11-30T13:01:07.241942+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12111,5 +12092,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-30T12:01:13.464324+00:00"
+ "updated": "2026-11-30T13:01:07.241942+00:00"
 }
