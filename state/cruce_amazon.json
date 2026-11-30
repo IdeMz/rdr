@@ -8134,28 +8134,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46071185419": {
-   "ean": "6977728943794",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "MOVA V50 Ultra Complete 24000Pa LiDAR Cámara IA DuoSolution 80°C friegasuelos 6400mAh Robot aspirador",
-   "pp_drop": 19,
-   "pp_median": 639.9,
-   "pp_price": 519.9,
-   "t": "2026-11-16T00:05:22.019769+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "MOVA E50 Ultra, robot aspirador con 30 kPa de succión y 12 N descendente",
-     "MOVA Z50 Ultra, robot aspirador, negro, Powered by dreame",
-     "Para Robot Aspirador USB Recargable 6cm Perfil Bajo"
-    ]
-   }
-  },
   "46082385630": {
    "ahorro_vs_amazon": 12,
    "amz_low30": 161.5,
@@ -10125,7 +10103,7 @@
    "pp_drop": 58,
    "pp_median": 323.95,
    "pp_price": 136.95,
-   "t": "2026-11-28T00:20:34.919851+00:00",
+   "t": "2026-11-30T00:35:28.036407+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10234,7 +10212,7 @@
   "46599139604": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
-   "amz_median": 199.95,
+   "amz_median": null,
    "amz_price": null,
    "amz_title": "Procesador Intel Core Ultra 7 265K TRAY 3,9 GHz LGA1851 Boxless Fanless",
    "asin": "B0DRPRP35G",
@@ -10244,11 +10222,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Intel Core Ultra 5 225 10 Núcleos LGA1851 Tray",
-   "pista": "1092933 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1094325 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 21,
    "pp_median": 273.94,
    "pp_price": 216.95,
-   "t": "2026-11-29T18:30:55.528961+00:00",
+   "t": "2026-11-30T00:35:28.036407+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12495,7 +12473,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-29T23:35:29.526459+00:00",
+ "night_at": "2026-11-30T00:35:28.036407+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12504,5 +12482,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-29T23:35:29.526459+00:00"
+ "updated": "2026-11-30T00:35:28.036407+00:00"
 }
