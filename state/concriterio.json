@@ -26,7 +26,7 @@
   "Droguería": "2026-11-29T19:01:02.366619+00:00",
   "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
-  "Freidoras de aire": "2026-11-28T19:30:53.919598+00:00",
+  "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
   "Herramientas": "2026-11-27T09:05:33.373522+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T14:59:49.258190+00:00",
+ "next_at": "2026-11-30T15:30:23.060481+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3739,6 +3739,17 @@
    "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
    "v": []
   },
+  "B0FS5JHH27": {
+   "c": "Freidoras de aire",
+   "d": 27,
+   "e": "🍟",
+   "m": 784,
+   "p": 54.99,
+   "s": "busqueda",
+   "t": "2026-11-30T15:01:56.298317+00:00",
+   "title": "Freidora de aire VIOMI VORTEX 7L Air Fryer, 2000 W, Calor Superior e Inferior, 12 Programas De Cocción Preestablecidos Con Ventana De Visualización, Antiadherente, Apta Para Lavavajillas, Negra",
+   "v": []
+  },
   "B0FTTG6JNC": {
    "c": "Higiene personal",
    "d": 55,
@@ -4723,12 +4734,8 @@
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CRQG9XF7": {
-   "t": "2026-11-29T15:01:07.128568+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CVV746T9": {
-   "t": "2026-11-29T15:01:07.128568+00:00",
+  "B0CNSB81V6": {
+   "t": "2026-11-30T15:01:22.616774+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DN6LF6G2": {
@@ -4780,6 +4787,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 16
+  "n": 17
  }
 }

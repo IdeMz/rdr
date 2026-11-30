@@ -1626,6 +1626,13 @@
    "title": "ASUS VY249HGE - Monitor Gaming Eye Care de 24 Pulgadas FHD (1920x1080), IPS, 144 Hz, IPS, SmoothMotion, 1 ms, FreeSync Premium, Eye Care Plus, antiparpadeos, Tr",
    "via": "ean"
   },
+  "4711387140093": {
+   "a": "B0BRYG1XM7",
+   "t": "2026-11-30T15:01:22.616774+00:00",
+   "title": "ASUS ROG Strix Scope II 96 Wireless - Teclado Gaming mecánico inalámbrico",
+   "v": 3,
+   "via": "ean"
+  },
   "4711387334386": {
    "a": "B07M6J19V9",
    "t": "2026-11-28T16:01:01.710112+00:00",
@@ -6003,6 +6010,26 @@
    "pp_median": 264.95,
    "pp_price": 171.78,
    "t": "2026-11-20T12:01:02.865312+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "45283480475": {
+   "ahorro_vs_amazon": 17,
+   "amz_low30": 167.99,
+   "amz_median": 167.99,
+   "amz_price": 139.99,
+   "amz_title": "ASUS ROG Strix Scope II 96 Wireless - Teclado Gaming mecánico inalámbrico",
+   "asin": "B0BRYG1XM7",
+   "disponible": true,
+   "ean": "4711387140093",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 139.99 frente a 138.94",
+   "name": "ASUS ROG Strix Scope II 96 Wireless ROG NX Snow mecánico switch Lineal RGB 96% Teclado gaming inalámbrico",
+   "pp_drop": 28,
+   "pp_median": 192.95,
+   "pp_price": 138.94,
+   "t": "2026-11-30T15:01:22.616774+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12018,7 +12045,7 @@
    "pp_drop": 29,
    "pp_median": 619.0,
    "pp_price": 437.95,
-   "t": "2026-11-28T15:01:04.744991+00:00",
+   "t": "2026-11-30T15:01:22.616774+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12085,12 +12112,12 @@
  },
  "night_at": "2026-11-30T06:35:38.072506+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
   "no_esta": 17,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-30T14:30:59.168671+00:00"
+ "updated": "2026-11-30T15:01:22.616774+00:00"
 }
