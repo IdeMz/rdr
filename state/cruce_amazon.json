@@ -7372,25 +7372,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956991451": {
-   "ahorro_vs_amazon": 9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 823.93,
-   "amz_title": "InFocus IN0061SL 4K Beamer mit zwei HDMI-Eingänge",
-   "asin": "B0DXVY3LSF",
-   "disponible": true,
-   "ean": "0850053009525",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 9 % por debajo del habitual en Amazon (823.93)",
-   "name": "InFocus Orbital IN0061SL 4K UHD 4000 lúmenes ANSI DLP altavoz 10W 27dB Proyector",
-   "pp_drop": 12,
-   "pp_median": 848.95,
-   "pp_price": 747.95,
-   "t": "2026-11-16T08:10:40.674323+00:00",
-   "veredicto": "dudoso"
-  },
   "45956991469": {
    "ean": "0766907020021",
    "lista": "candidates",
@@ -9103,11 +9084,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Keychron M7 26000 DPI Blanco 5 botones 2.4GHz 66 g Ratón inalámbrico",
-   "pista": "1415838 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1582381 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 67.95,
    "pp_price": 50.95,
-   "t": "2026-11-30T02:05:23.866546+00:00",
+   "t": "2026-11-30T08:30:55.068405+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12183,5 +12164,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-30T08:01:06.391632+00:00"
+ "updated": "2026-11-30T08:30:55.068405+00:00"
 }

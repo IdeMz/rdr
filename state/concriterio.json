@@ -43,7 +43,7 @@
   "Monitores": "2026-11-29T21:30:51.119503+00:00",
   "Móviles": "2026-11-28T14:30:55.156579+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
-  "Oficina": "2026-11-28T17:01:04.835738+00:00",
+  "Oficina": "2026-11-30T08:30:55.068405+00:00",
   "Patinetes": "2026-11-29T16:01:06.659785+00:00",
   "Pequeño electrodoméstico": "2026-11-29T15:30:55.328792+00:00",
   "Perfumes": "2026-11-29T09:01:05.706375+00:00",
@@ -65,9 +65,24 @@
   "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
- "manual_queue": [],
+ "manual_queue": [
+  {
+   "a": "B07XW759S5",
+   "c": "",
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/51fapblXVWL._AC_SL1191_.jpg",
+   "m": 856,
+   "n": 42,
+   "op": 46.89,
+   "p": 19.95,
+   "q": "2026-11-30T08:31:48.288413+00:00",
+   "r": 3.5,
+   "t": "2026-11-30T08:30:55.068405+00:00",
+   "title": "Orbegozo RN 1000 - Radiador de aceite, 5 elementos, 1000 W, luz LED, termostato regulable, recogecables, ruedas pivotantes"
+  }
+ ],
  "manual_todo": [],
- "next_at": "2026-11-30T08:28:19.780653+00:00",
+ "next_at": "2026-11-30T08:59:27.395812+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -794,17 +809,6 @@
    "s": "ambas",
    "t": "2026-11-29T07:31:30.523326+00:00",
    "title": "UGREEN Soporte Móvil Coche por Gravedad",
-   "v": []
-  },
-  "B0767KGZ4Q": {
-   "c": "Bricolaje",
-   "d": 23,
-   "e": "🪛",
-   "m": 330,
-   "p": 26.84,
-   "s": "ofertas",
-   "t": "2026-11-16T08:11:09.624555+00:00",
-   "title": "SONGMICS Escalera Plegable, Escalera 3 Peldaños, Bloqueo de Seguridad",
    "v": []
   },
   "B076CZ6DHR": {
@@ -3892,6 +3896,17 @@
    "title": "Amazon Kindle (última generación): ahora más fino, ligero y rápido, con pantalla de 6\" | 16 GB | Sin publicidad | Morado Ube",
    "v": []
   },
+  "B0G4W7Q1F3": {
+   "c": "Oficina",
+   "d": 47,
+   "e": "🖊️",
+   "m": 771,
+   "p": 39.99,
+   "s": "busqueda",
+   "t": "2026-11-30T08:31:43.854054+00:00",
+   "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
+   "v": []
+  },
   "B0G8HQHMDS": {
    "c": "Cafeteras",
    "d": 40,
@@ -4792,9 +4807,9 @@
   "pp:46853995976": "2026-11-28T18:30:54.645779+00:00"
  },
  "summary_day": "2026-11-29",
- "tg_offset": 511048190,
+ "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 3
+  "n": 4
  }
 }
