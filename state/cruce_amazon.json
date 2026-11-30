@@ -1175,6 +1175,13 @@
    "title": "Seagate Expansion, 2 TB, External Hard Drive HDD, 2.5 Inch, USB 3.0, PC & Notebook, 2 Years Rescue Services (STKM2000400)",
    "via": "ean"
   },
+  "3660619403974": {
+   "a": "B07FDVLD2S",
+   "t": "2026-11-30T23:35:26.807301+00:00",
+   "title": "LaCie d2 Professional 10TB — USB‑C Disco duro externo de sobremesa, para Mac y Windows — incluye Rescue Data Recovery",
+   "v": 3,
+   "via": "ean"
+  },
   "3700460206840": {
    "a": "B07TJYPSKF",
    "t": "2026-11-27T22:20:32.285749+00:00",
@@ -7225,28 +7232,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45956991046": {
-   "ean": "7350071401231",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Mousetrapper Prime Bluetooth + USB 2000 DPI 8 botones Ratón ergonómico",
-   "pp_drop": 10,
-   "pp_median": 357.95,
-   "pp_price": 322.95,
-   "t": "2026-11-16T23:35:20.072320+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Genérico KYRO Ratón Inalámbrico Recargable, Bluetooth 5.2 y USB 2.4 GHz, 3 Niveles dpi 1200/1600/200",
-     "TECKNET Pro Ratón Bluetooth Inalámbrico con Dual BT 5.0 y 2,4 GHz, 6400DPI",
-     "Rapoo MT760M Wireless Mouse Silent - Ratón inalámbrico USB 2.4G y Bluetooth, hasta 4000 dpi, Clic si"
-    ]
-   }
-  },
   "45956991055": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8545,7 +8530,7 @@
    "pp_drop": 28,
    "pp_median": 150.95,
    "pp_price": 108.95,
-   "t": "2026-11-28T22:20:34.984682+00:00",
+   "t": "2026-11-30T23:35:26.807301+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -8826,25 +8811,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46186038476": {
-   "ahorro_vs_amazon": -27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 29.99,
-   "amz_title": "Joystick PXN-2113 Pro Flight Control",
-   "asin": "B0BNNMY9S5",
-   "disponible": true,
-   "ean": "6948052901026",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 29.99 frente a 37.95",
-   "name": "Joystick de Vuelo PXN Negro PXN-2113 PRO",
-   "pp_drop": 17,
-   "pp_median": 45.96,
-   "pp_price": 37.95,
-   "t": "2026-11-16T23:35:20.072320+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46212467214": {
    "ean": "6977400140022",
    "lista": "candidates",
@@ -9111,6 +9077,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46239683772": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 444.99,
+   "amz_title": "LaCie d2 Professional 10TB — USB‑C Disco duro externo de sobremesa, para Mac y Windows — incluye Rescue Data Recovery",
+   "asin": "B07FDVLD2S",
+   "disponible": true,
+   "ean": "3660619403974",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 444.99 frente a 435.95",
+   "name": "LaCie d2 Professional 10TB USB-C 7200rpm Disco duro externo",
+   "pp_drop": 18,
+   "pp_median": 531.95,
+   "pp_price": 435.95,
+   "t": "2026-11-30T23:35:26.807301+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239683786": {
    "ahorro_vs_amazon": 6,
    "amz_low30": 1699.0,
@@ -9199,7 +9185,7 @@
    "pp_drop": 27,
    "pp_median": 156.95,
    "pp_price": 113.95,
-   "t": "2026-11-28T23:20:29.132826+00:00",
+   "t": "2026-11-30T23:35:26.807301+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12118,14 +12104,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T23:20:37.214754+00:00",
+ "night_at": "2026-11-30T23:35:26.807301+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 17,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-30T23:20:37.214754+00:00"
+ "updated": "2026-11-30T23:35:26.807301+00:00"
 }
