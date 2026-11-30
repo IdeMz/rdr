@@ -9009,28 +9009,6 @@
     ]
    }
   },
-  "46239681484": {
-   "ean": "8886419377108",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Razer Kiyo Full HD Micrófono USB Negro 60fps autoenfoque Webcam",
-   "pp_drop": 21,
-   "pp_median": 70.95,
-   "pp_price": 55.95,
-   "t": "2026-11-16T05:50:30.678743+00:00",
-   "v": 2,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Razer Kiyo - Cámara de transmisión con Anillo de luz (cámara Web USB, vídeo HD 720p, 60 FPS, Compati"
-    ],
-    "nombre": [
-     "Razer Kiyo - Cámara de transmisión con Anillo de luz (cámara Web USB, vídeo HD 720p, 60 FPS, Compati",
-     "Razer Kiyo X - cámara web Full HD en streaming 1080p 30 fps/720p 60 fps con puesta en punto automáti",
-     "Razer Kiyo V2 X - Full-HD-Webcam 1080p, 60 FPS para Creadores - Enfoque automático - Objetivo Gran A"
-    ]
-   }
-  },
   "46239681513": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -9710,25 +9688,6 @@
    "pp_price": 293.95,
    "t": "2026-11-28T16:30:54.179349+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46256205935": {
-   "ahorro_vs_amazon": -10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 103.99,
-   "amz_title": "LEGO One Piece Barco Pirata Going Merry 75639",
-   "asin": "B0DWDQYB87",
-   "disponible": true,
-   "ean": "5702017818023",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 103.99 frente a 113.95",
-   "name": "Set de construcción LEGO One Piece Barco Pirata Going Merry 75639 1376 piezas A partir de 10 años",
-   "pp_drop": 18,
-   "pp_median": 138.94,
-   "pp_price": 113.95,
-   "t": "2026-11-16T05:50:30.678743+00:00",
    "veredicto": "amazon_mas_barato"
   },
   "46265356484": {
@@ -11158,25 +11117,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599142100": {
-   "ahorro_vs_amazon": -3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 65.0,
-   "amz_title": "Tefal Easy Fry Silence, Freidora de aire caliente, hasta un 99% menos de grasa, nueva tecnología silenciosa, capacidad de 5 l, con rejilla de cocción antiadhere",
-   "asin": "B0DT9SW2LH",
-   "disponible": true,
-   "ean": "3045387293741",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 65.00 frente a 66.95",
-   "name": "Tefal Easy Fry Silence XL EY5528 5L 10 Programas pantalla táctil Freidora de aire",
-   "pp_drop": 20,
-   "pp_median": 83.95,
-   "pp_price": 66.95,
-   "t": "2026-11-16T05:50:30.678743+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599142114": {
    "ean": "0622356384926",
    "lista": "candidates",
@@ -12253,7 +12193,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T05:35:28.318408+00:00",
+ "night_at": "2026-11-30T05:50:38.590521+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12262,5 +12202,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-30T05:35:28.318408+00:00"
+ "updated": "2026-11-30T05:50:38.590521+00:00"
 }
