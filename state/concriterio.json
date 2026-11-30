@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T21:28:48.719623+00:00",
+ "next_at": "2026-11-30T21:40:58.840778+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -530,17 +530,6 @@
    "s": "ofertas",
    "t": "2026-11-26T19:46:09.351236+00:00",
    "title": "Bosch - Robot de cocina, Serie 4, MUM 5, 1000 W, Rojo, MUM58720",
-   "v": []
-  },
-  "B01C8ONNPE": {
-   "c": "Textil hogar",
-   "d": 30,
-   "e": "🧺",
-   "m": 349,
-   "p": 29.99,
-   "s": "ofertas",
-   "t": "2026-11-16T21:11:11.865507+00:00",
-   "title": "PIKOLIN Edredón Nórdico Cama 90 150x220cm 300gr Antiacaros Oeko-Tex",
    "v": []
   },
   "B01ERZ900O": {
@@ -4776,7 +4765,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00064H44K": {
    "t": "2026-11-30T20:01:20.578655+00:00",
