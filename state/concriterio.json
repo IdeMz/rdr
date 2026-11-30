@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-11-28T15:01:04.744991+00:00",
-  "Accesorios de móvil": "2026-11-29T07:30:55.895726+00:00",
+  "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
   "Afeitado y depilación": "2026-11-28T21:01:01.824847+00:00",
   "Almacenamiento": "2026-11-28T20:01:06.583241+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T10:00:49.424530+00:00",
+ "next_at": "2026-11-30T10:27:08.671118+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2581,17 +2581,6 @@
    "title": "Ninja Blast Batidora Portátil, Minibatidora sin Cable, Recargable",
    "v": []
   },
-  "B0CM8Q7WX5": {
-   "c": "Juguetes",
-   "d": 33,
-   "e": "🧸",
-   "m": 333,
-   "p": 20.19,
-   "s": "ofertas",
-   "t": "2026-11-16T09:56:12.759743+00:00",
-   "title": "Paw Patrol Patrulla Canina Pack 6 Coches Pup Squad Racers Juguetes niños",
-   "v": []
-  },
   "B0CN9BC3NN": {
    "c": "Impresoras",
    "d": 24,
@@ -2977,6 +2966,17 @@
    "s": "ofertas",
    "t": "2026-11-16T11:56:01.798665+00:00",
    "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
+   "v": []
+  },
+  "B0DFQ4H1BD": {
+   "c": "Accesorios de móvil",
+   "d": 37,
+   "e": "🤳",
+   "m": 774,
+   "p": 18.99,
+   "s": "busqueda",
+   "t": "2026-11-30T10:01:42.648939+00:00",
+   "title": "Lamicall 15W Cargador Inalámbrico Coche para MagSafe - [Carga Súper Rápida]",
    "v": []
   },
   "B0DFQBTJY2": {
@@ -4695,10 +4695,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00N9QH8XY": {
-   "t": "2026-11-29T10:01:02.590177+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07M69276N": {
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4730,6 +4726,18 @@
  },
  "reserve": [
   {
+   "a": "B0G2KXV5JC",
+   "c": "Accesorios de móvil",
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/71tEnbDu7RL._AC_UL320_.jpg",
+   "n": 641,
+   "op": 37.99,
+   "p": 25.26,
+   "r": 4.4,
+   "t": "2026-11-30T10:01:07.433487+00:00",
+   "title": "MSXTTLY Soporte Móvil Coche – Vmag S3 2026 Soporte Magnético al Vacío con Imanes Potentes y Brazo Doble de Aleación, Compatible con iPhone 18 Pro MAX, iPhone 17–12 y Android (con Anillo Magnético)"
+  },
+  {
    "a": "B0FTZ47JX8",
    "c": "Suplementos",
    "e": "💊",
@@ -4752,18 +4760,6 @@
    "r": 4.5,
    "t": "2026-11-30T07:30:57.126416+00:00",
    "title": "Herren Analog Eco-Drive Armbanduhr"
-  },
-  {
-   "a": "B0DFW5XGYN",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/611Mcl61uWL._AC_UL320_.jpg",
-   "n": 3500,
-   "op": 39.99,
-   "p": 28.25,
-   "r": 4.6,
-   "t": "2026-11-30T07:01:03.735317+00:00",
-   "title": "K&F CONCEPT Trípode Cámara 190cm"
   }
  ],
  "store_skip": {
@@ -4785,6 +4781,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 6
+  "n": 7
  }
 }
