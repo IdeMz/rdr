@@ -41,7 +41,7 @@
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-11-29T21:30:51.119503+00:00",
-  "Móviles": "2026-11-28T14:30:55.156579+00:00",
+  "Móviles": "2026-11-30T14:30:59.168671+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-30T08:30:55.068405+00:00",
   "Patinetes": "2026-11-29T16:01:06.659785+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T14:27:01.744737+00:00",
+ "next_at": "2026-11-30T14:59:49.258190+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3739,17 +3739,6 @@
    "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
    "v": []
   },
-  "B0FT3ZCKNG": {
-   "c": "",
-   "d": 49,
-   "e": "",
-   "m": 340,
-   "manual": true,
-   "p": 61.2,
-   "t": "2026-11-16T14:30:57.944524+00:00",
-   "title": "adidas Men's Zapatilla de Senderismo Terrex Skychaser AX5 Gore-Tex",
-   "v": []
-  },
   "B0FTTG6JNC": {
    "c": "Higiene personal",
    "d": 55,
@@ -4177,6 +4166,17 @@
    "s": "ambas",
    "t": "2026-11-20T13:31:38.235167+00:00",
    "title": "Deshumidificador Eléctrico 1800 ml 2 Modos, Deshumificadores de Humedad",
+   "v": []
+  },
+  "B0H6XR2DZN": {
+   "c": "Móviles",
+   "d": 33,
+   "e": "📱",
+   "m": 783,
+   "p": 807.4,
+   "s": "ofertas",
+   "t": "2026-11-30T14:31:32.600496+00:00",
+   "title": "POCO F9 Ultra, 16+512, Negro, 8050mAh, carga 100 W",
    "v": []
   },
   "B0H7W61WXL": {
@@ -4723,10 +4723,6 @@
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09N3HJGPK": {
-   "t": "2026-11-29T14:30:56.514673+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CRQG9XF7": {
    "t": "2026-11-29T15:01:07.128568+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4737,6 +4733,10 @@
   },
   "B0DN6LF6G2": {
    "t": "2026-11-30T07:30:57.126416+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0G3TSD4FD": {
+   "t": "2026-11-30T14:30:59.168671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GQVH49MW": {
@@ -4768,18 +4768,6 @@
    "r": 4.4,
    "t": "2026-11-30T13:30:58.482208+00:00",
    "title": "Govee RGBIC Tiras de LED Inteligente 5m, Compatible con Alexa"
-  },
-  {
-   "a": "B09ZLTV28B",
-   "c": "Almacenamiento",
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/81o2ypXqkPL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 150.99,
-   "p": 129.0,
-   "r": 4.5,
-   "t": "2026-11-30T11:01:12.886236+00:00",
-   "title": "LaCie Mobile Drive Moon, 2TB, HDD portátil externa, PC Mac iPad & iPhone, Adobe All Apps Plan, Data Rescue Service (STLP2000400)"
   }
  ],
  "store_skip": {
@@ -4792,6 +4780,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 15
+  "n": 16
  }
 }
