@@ -51,8 +51,8 @@
   "Perros": "2026-11-29T17:30:54.925650+00:00",
   "Portátiles": "2026-11-27T09:35:32.611631+00:00",
   "Proyectores": "2026-11-28T16:01:01.710112+00:00",
-  "Redes y wifi": "2026-11-27T17:35:29.806458+00:00",
-  "Relojes": "2026-11-24T14:01:02.613248+00:00",
+  "Redes y wifi": "2026-11-30T07:30:57.126416+00:00",
+  "Relojes": "2026-11-30T07:30:57.126416+00:00",
   "Robots de cocina": "2026-11-26T19:45:40.861388+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T07:27:07.747724+00:00",
+ "next_at": "2026-11-30T07:57:33.956812+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -211,17 +211,6 @@
    "s": "ofertas",
    "t": "2026-11-16T10:46:23.287304+00:00",
    "title": "Texas Instruments TI 36 X PRO - Calculadora científica, negro",
-   "v": []
-  },
-  "B004PGM9KY": {
-   "c": "Barras de sonido",
-   "d": 31,
-   "e": "🎶",
-   "m": 328,
-   "p": 239.99,
-   "s": "ambas",
-   "t": "2026-11-16T07:02:13.013829+00:00",
-   "title": "Logitech Z906 5.1 Sistema de Altavoces Sonido Envolvente THX",
    "v": []
   },
   "B0051E16LW": {
@@ -695,6 +684,17 @@
    "s": "ofertas",
    "t": "2026-11-26T11:01:42.391194+00:00",
    "title": "Elizabeth Arden White Tea Gel de Baño y Ducha Mujer 390 ml",
+   "v": []
+  },
+  "B06XBX156R": {
+   "c": "Relojes",
+   "d": 36,
+   "e": "🕰️",
+   "m": 769,
+   "p": 72.14,
+   "s": "ambas",
+   "t": "2026-11-30T07:31:50.261898+00:00",
+   "title": "Pro Diver - Reloj automático para Hombre con Correa de Acero Inoxidable, Color Negro, 19 (Modelo: 23678)",
    "v": []
   },
   "B06XK8H7DM": {
@@ -4713,6 +4713,10 @@
    "t": "2026-11-29T10:01:02.590177+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07M69276N": {
+   "t": "2026-11-30T07:30:57.126416+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09N3HJGPK": {
    "t": "2026-11-29T14:30:56.514673+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4733,8 +4737,8 @@
    "t": "2026-11-29T15:01:07.128568+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DLBD4CD1": {
-   "t": "2026-11-29T07:01:05.056987+00:00",
+  "B0DN6LF6G2": {
+   "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DZ6WSQLC": {
@@ -4747,6 +4751,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B07HB72ZG9",
+   "c": "Relojes",
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/71DcV-F7VfL._AC_UL320_.jpg",
+   "n": 171,
+   "op": 149.9,
+   "p": 127.41,
+   "r": 4.5,
+   "t": "2026-11-30T07:30:57.126416+00:00",
+   "title": "Herren Analog Eco-Drive Armbanduhr"
+  },
   {
    "a": "B0DFW5XGYN",
    "c": "Fotografía",
@@ -4779,6 +4795,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 1
+  "n": 2
  }
 }
