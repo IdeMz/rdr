@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-11-28T15:01:04.744991+00:00",
   "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
-  "Afeitado y depilación": "2026-11-28T21:01:01.824847+00:00",
+  "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
   "Almacenamiento": "2026-11-30T11:01:12.886236+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
   "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T21:40:58.840778+00:00",
+ "next_at": "2026-11-30T22:15:12.930050+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -4201,6 +4201,17 @@
    "title": "POCO F9 Ultra, 16+512, Negro, 8050mAh, carga 100 W",
    "v": []
   },
+  "B0H7R5MFMF": {
+   "c": "Afeitado y depilación",
+   "d": 44,
+   "e": "🪒",
+   "m": 797,
+   "p": 89.99,
+   "s": "ofertas",
+   "t": "2026-11-30T21:46:45.918672+00:00",
+   "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Dorado",
+   "v": []
+  },
   "B0H7W61WXL": {
    "c": "Tablets",
    "d": 24,
@@ -4765,10 +4776,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00064H44K": {
    "t": "2026-11-30T20:01:20.578655+00:00",
@@ -4793,6 +4801,18 @@
  },
  "reserve": [
   {
+   "a": "B0G4CNSZ35",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81HcZeCd5EL._AC_UL320_.jpg",
+   "n": 362,
+   "op": 669.0,
+   "p": 349.99,
+   "r": 4.2,
+   "t": "2026-11-30T21:45:42.003178+00:00",
+   "title": "Braun Depiladora Luz Pulsada Silk·Expert Pro 5, PL5321, Blanco/Oro"
+  },
+  {
    "a": "B0FXMNMTL2",
    "c": "Perfumes",
    "e": "🌸",
@@ -4803,30 +4823,6 @@
    "r": 4.5,
    "t": "2026-11-30T20:01:20.578655+00:00",
    "title": "Calvin Klein Euphoria Bold Elixir Parfum Intense para Mujer"
-  },
-  {
-   "a": "B00KLXFUW4",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/61qiMY67OTL._AC_UL320_.jpg",
-   "n": 30800,
-   "op": 10.3,
-   "p": 6.79,
-   "r": 4.5,
-   "t": "2026-11-30T18:31:07.346769+00:00",
-   "title": "Maybelline New York Instant Anti-Age Corrector de Ojeras, 01 Light"
-  },
-  {
-   "a": "B01J5FFW9Y",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61LnPHVPHvL._AC_UL320_.jpg",
-   "n": 7300,
-   "op": 39.99,
-   "p": 26.99,
-   "r": 4.5,
-   "t": "2026-11-30T17:30:59.997456+00:00",
-   "title": "Philips Viva Collection Tostadora, 2 Ranuras Extraanchas, Función para Panecillos Integrada, 7 Intensidades, Bandeja Recogemigas Desmontable, Gris (Metal) (HD2637/90)"
   }
  ],
  "store_skip": {
@@ -4845,6 +4841,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 27
+  "n": 28
  }
 }

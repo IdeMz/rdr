@@ -4456,25 +4456,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "37600255998": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 66.95,
-   "amz_title": "Logitech C922 Pro Stream Cámara Web, Webcam para Streaming, Negro",
-   "asin": "B01L6L52K4",
-   "disponible": true,
-   "ean": "5099206066977",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (66.95)",
-   "name": "Logitech C922 Pro Full HD Webcam",
-   "pp_drop": 17,
-   "pp_median": 68.95,
-   "pp_price": 57.37,
-   "t": "2026-11-16T21:10:41.415586+00:00",
-   "veredicto": "oferta_real"
-  },
   "37600256447": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8602,7 +8583,7 @@
    "pp_drop": 28,
    "pp_median": 158.95,
    "pp_price": 114.95,
-   "t": "2026-11-28T21:30:52.073231+00:00",
+   "t": "2026-11-30T21:45:42.003178+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11144,7 +11125,7 @@
    "pp_drop": 35,
    "pp_median": 55.0,
    "pp_price": 35.99,
-   "t": "2026-11-28T19:30:53.919598+00:00",
+   "t": "2026-11-30T21:45:42.003178+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12257,5 +12238,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-30T20:01:20.578655+00:00"
+ "updated": "2026-11-30T21:45:42.003178+00:00"
 }
