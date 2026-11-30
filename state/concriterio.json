@@ -56,7 +56,7 @@
   "Robots de cocina": "2026-11-26T19:45:40.861388+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
-  "Suplementos": "2026-11-27T10:05:33.632197+00:00",
+  "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-11-29T18:01:03.943475+00:00",
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-26T14:30:54.648040+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T07:57:33.956812+00:00",
+ "next_at": "2026-11-30T08:28:19.780653+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1611,6 +1611,17 @@
    "title": "VASAGLE Mesa de Consola, Tablero de Vidrio Templado, Marco de Metal",
    "v": []
   },
+  "B08JZ6MPF3": {
+   "c": "Suplementos",
+   "d": 37,
+   "e": "💊",
+   "m": 770,
+   "p": 12.63,
+   "s": "busqueda",
+   "t": "2026-11-30T08:01:39.926635+00:00",
+   "title": "Moller’s ® | Cápsulas de omega 3 | Aceite de pescado | Suplemento dietético nórdico con omega 3 y EPA, DHA, vitaminas A, D y E | Marca con 166 años de historia | Daily Health | 112 cápsulas",
+   "v": []
+  },
   "B08LFYYWNR": {
    "c": "Decoración navideña",
    "d": 30,
@@ -3076,17 +3087,6 @@
    "s": "ambas",
    "t": "2026-11-27T14:36:14.784852+00:00",
    "title": "Colgate Total Prevención Activa Cuidado de Encías 4x75ml",
-   "v": []
-  },
-  "B0DP7K72L5": {
-   "c": "Bebé",
-   "d": 40,
-   "e": "🍼",
-   "m": 329,
-   "p": 32.48,
-   "s": "ambas",
-   "t": "2026-11-16T07:36:06.223878+00:00",
-   "title": "Dodot Toallitas Pure Aqua Para Bebé, 1152 Toallitas (24 Packs x 48 uds)",
    "v": []
   },
   "B0DQ5WMN4H": {
@@ -4705,10 +4705,6 @@
  },
  "problem": {},
  "rejected": {
-  "B000MQ7E38": {
-   "t": "2026-11-29T08:01:05.189292+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00N9QH8XY": {
    "t": "2026-11-29T10:01:02.590177+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4719,14 +4715,6 @@
   },
   "B09N3HJGPK": {
    "t": "2026-11-29T14:30:56.514673+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BGSHS9FN": {
-   "t": "2026-11-29T08:01:05.189292+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BJCVBFVB": {
-   "t": "2026-11-29T08:01:05.189292+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CRQG9XF7": {
@@ -4751,6 +4739,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B0FTZ47JX8",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71NrjImpAML._AC_UL320_.jpg",
+   "n": 489,
+   "op": 29.97,
+   "p": 18.86,
+   "r": 4.5,
+   "t": "2026-11-30T08:01:06.391632+00:00",
+   "title": "Omega 3 Capsulas Premium - 1000 mg EPA y 500 mg DHA - 150 Cápsulas"
+  },
   {
    "a": "B07HB72ZG9",
    "c": "Relojes",
@@ -4795,6 +4795,6 @@
  "tg_offset": 511048190,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 2
+  "n": 3
  }
 }
