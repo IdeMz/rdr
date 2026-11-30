@@ -45,7 +45,7 @@
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-30T08:30:55.068405+00:00",
   "Patinetes": "2026-11-29T16:01:06.659785+00:00",
-  "Pequeño electrodoméstico": "2026-11-29T15:30:55.328792+00:00",
+  "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-11-29T09:01:05.706375+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
   "Perros": "2026-11-29T17:30:54.925650+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T17:28:33.025643+00:00",
+ "next_at": "2026-11-30T17:57:57.468377+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -497,6 +497,17 @@
    "s": "ambas",
    "t": "2026-11-17T14:31:21.891010+00:00",
    "title": "Optimum Nutrition Amino Energy Polvo Pre Entrenamiento, Bebida Energética con Aminoácidos, BCAA, L-Glutamina y L-Leucina, Complemento con Vitamina C y Cafeína, Sabor Fruit Fusion, 30 Porciones, 270 g",
+   "v": []
+  },
+  "B01B0YVKBW": {
+   "c": "Pequeño electrodoméstico",
+   "d": 51,
+   "e": "🍞",
+   "m": 789,
+   "p": 28.14,
+   "s": "ambas",
+   "t": "2026-11-30T17:31:42.648965+00:00",
+   "title": "Russell Hobbs Tostadora Colours Plus+ Crema, Ranura Larga, 21395-56",
    "v": []
   },
   "B01B7HVRC4": {
@@ -4753,6 +4764,18 @@
  },
  "reserve": [
   {
+   "a": "B01J5FFW9Y",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61LnPHVPHvL._AC_UL320_.jpg",
+   "n": 7300,
+   "op": 39.99,
+   "p": 26.99,
+   "r": 4.5,
+   "t": "2026-11-30T17:30:59.997456+00:00",
+   "title": "Philips Viva Collection Tostadora, 2 Ranuras Extraanchas, Función para Panecillos Integrada, 7 Intensidades, Bandeja Recogemigas Desmontable, Gris (Metal) (HD2637/90)"
+  },
+  {
    "a": "B0FHXVX9W9",
    "c": "Domótica",
    "e": "💡",
@@ -4778,9 +4801,11 @@
   }
  ],
  "store_skip": {
+  "ae:1005011584722293": "2026-11-30T17:30:59.997456+00:00",
   "ae:1005011865415932": "2026-11-30T15:31:05.461872+00:00",
+  "ae:1005012793773424": "2026-11-30T17:30:59.997456+00:00",
+  "ae:1005012793917941": "2026-11-30T17:30:59.997456+00:00",
   "ae:1005013107884505": "2026-11-30T15:31:05.461872+00:00",
-  "pp:39108444502": "2026-11-29T17:01:02.722933+00:00",
   "pp:46239684649": "2026-11-30T15:31:05.461872+00:00",
   "pp:46599144599": "2026-11-30T15:31:05.461872+00:00",
   "pp:46853995958": "2026-11-30T15:31:05.461872+00:00",
@@ -4790,6 +4815,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 21
+  "n": 22
  }
 }

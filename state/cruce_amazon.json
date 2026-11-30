@@ -2388,6 +2388,13 @@
    "title": "ECOINKO Cartucho 308XL Negro - 730+ Páginas, Reemplazo para Tinta HP 308 Negro, Tinta Impresora 308 XL para HP Envy 6100e 6120e 6122e 6132e 6152e 6520e 6530e 65",
    "via": "modelo"
   },
+  "5901292529925": {
+   "a": "B0GVT5HYB3",
+   "t": "2026-11-30T17:30:59.997456+00:00",
+   "title": "TCL 85C7L 85 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
+   "v": 3,
+   "via": "ean"
+  },
   "5901292531508": {
    "a": "B0H32W1VGZ",
    "t": "2026-11-18T12:01:05.181336+00:00",
@@ -5862,6 +5869,26 @@
    "t": "2026-11-23T13:05:32.398802+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "44873504573": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1799.0,
+   "amz_title": "TCL 85C7L 85 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
+   "asin": "B0GVT5HYB3",
+   "disponible": true,
+   "ean": "5901292529925",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (1799.00)",
+   "name": "TCL 85C7L 85 pulgadas 4K QD-Mini LED 144Hz Dolby Vision HDR10+ Google TV",
+   "pp_drop": 18,
+   "pp_median": 1769.0,
+   "pp_price": 1449.0,
+   "t": "2026-11-30T17:30:59.997456+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "44905996777": {
    "ahorro_vs_amazon": null,
@@ -11582,7 +11609,7 @@
    "pp_drop": 16,
    "pp_median": 5647.95,
    "pp_price": 4740.95,
-   "t": "2026-11-28T17:30:55.422804+00:00",
+   "t": "2026-11-30T17:30:59.997456+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12153,9 +12180,9 @@
   "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 16,
+  "oferta_real": 17,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-11-30T17:01:14.065160+00:00"
+ "updated": "2026-11-30T17:30:59.997456+00:00"
 }
