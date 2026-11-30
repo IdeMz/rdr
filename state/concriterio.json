@@ -9,7 +9,7 @@
   "Auriculares": "2026-11-30T14:01:10.924681+00:00",
   "Barras de sonido": "2026-11-28T18:01:04.464191+00:00",
   "Bebé": "2026-11-30T12:01:13.464324+00:00",
-  "Bricolaje": "2026-11-29T08:01:05.189292+00:00",
+  "Bricolaje": "2026-11-30T19:31:00.023252+00:00",
   "Cafeteras": "2026-11-30T16:30:58.025262+00:00",
   "Café y cápsulas": "2026-11-29T21:01:05.535624+00:00",
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T19:30:49.624674+00:00",
+ "next_at": "2026-11-30T19:58:02.072424+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1036,6 +1036,17 @@
    "s": "busqueda",
    "t": "2026-11-30T16:01:37.794157+00:00",
    "title": "MIULEE Cortinas Salon Modernas con Ojales 2 Piezas Blanco 140x245 cm",
+   "v": []
+  },
+  "B07K769CY2": {
+   "c": "Bricolaje",
+   "d": 42,
+   "e": "🪛",
+   "m": 793,
+   "p": 10.95,
+   "s": "ambas",
+   "t": "2026-11-30T19:31:49.946075+00:00",
+   "title": "Brennenstuhl Ecolor regleta enchufes con 4 Tomas de Corriente y función de Carga USB (2 Puertos de Carga USB, Interruptor, 1,5m Cable) Blanco",
    "v": []
   },
   "B07L5BKBZV": {
@@ -4822,6 +4833,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 25
+  "n": 26
  }
 }
