@@ -1730,19 +1730,18 @@ def maybe_send_x_copy(
         return False
     text = build_x_text(p, p.url or affiliate_url(p.asin, tag), ch, cat)
     link = x_intent_url(text) if ch.x_button else None
-    markup = {"inline_keyboard": [[{"text": "𝕏 Abrir en X con el texto", "url": link}]]} if link else None
-    how = (
-        "Pulsa el botón para abrir X con el texto ya escrito (guarda antes la foto para añadirla) o copia el texto"
-        if markup else "Toca el texto para copiarlo y guarda la foto"
-    )
-    caption = f"📝 <b>Para X</b> ({sent_today + 1}/{ch.x_max_per_day} de hoy). {how}:\n\n<code>{escape(text)}</code>"
+    count = f"{sent_today + 1}/{ch.x_max_per_day}"
+    markup = {"inline_keyboard": [[{"text": f"𝕏 Abrir en X ({count} de hoy)", "url": link}]]} if link else None
+    # Solo el texto: al copiar el mensaje entero (para X o para WhatsApp) no se cuela ninguna explicacion. El
+    # contador del dia va en el boton.
+    caption = f"<code>{escape(text)}</code>"
     if len(caption) > 1024:
         # No cabe en el pie de foto (tope 1024), sobre todo por los enlaces largos de AliExpress. Antes se
         # recortaba y el corte rompia la etiqueta <code>: Telegram lo rechazaba y no llegaba nada. Ahora la foto
         # va sola y el texto, entero, en un mensaje aparte (tope 4096).
         if photo is not None or photo_url:
             try:
-                send_deal(token, alert_chat, "📝 <b>Para X</b>: foto de la oferta (el texto va en el siguiente mensaje)",
+                send_deal(token, alert_chat, f"📝 <b>Para X</b> ({count}): foto de la oferta, el texto va en el siguiente mensaje",
                           photo, photo_url)
             except TelegramError as exc:
                 log.warning("%s: no se pudo enviar la foto para X (%s)", ch.name, exc)

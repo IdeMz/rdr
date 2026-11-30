@@ -2293,7 +2293,7 @@ def test_x_copy_is_sent_privately_with_the_text_in_a_code_block(tmp_path, monkey
     deals.run_channel(channel(x_copy=True, x_min_discount=10), state_dir=tmp_path, now=NOW_IN)
     sent = x_sent(tg)
     assert len(sent) == 1
-    assert "<code>" in sent[0]["caption"] and "tag=tag-21" in sent[0]["caption"] and "1/6" in sent[0]["caption"]
+    assert "<code>" in sent[0]["caption"] and "tag=tag-21" in sent[0]["caption"] and "1/6" in json.loads(sent[0]["reply_markup"])["inline_keyboard"][0][0]["text"]
     assert "🛒" in sent[0]["caption"] and "❌" in sent[0]["caption"]
     assert [d for m, d in tg.calls if m == "sendPhoto" and d.get("chat_id") == "@canal"]  # y el canal, como siempre
 
@@ -2311,8 +2311,8 @@ def test_x_copy_with_a_very_long_link_sends_photo_and_whole_text_apart(tmp_path,
     path = tmp_path / "c.json"
     assert deals.maybe_send_x_copy(ch, path, p, None, "tag-21", b"jpg", "https://img/a.jpg", NOW_IN)
     (_, _, first, photo1, _), (_, _, text, photo2, url2, *_) = calls[0][:5], calls[1]
-    assert photo1 == b"jpg" and "<code>" not in first
-    assert photo2 is None and url2 is None and long_url in text and text.endswith("</code>")
+    assert photo1 == b"jpg" and "<code>" not in first and "1/6" in first
+    assert photo2 is None and url2 is None and long_url in text and text.startswith("<code>") and text.endswith("</code>")
     assert json.loads(path.read_text())["x_copy"]["n"] == 1
 
 
@@ -2375,14 +2375,14 @@ def test_x_copy_has_a_button_that_opens_x_with_the_text(tmp_path, monkeypatch):
     button = json.loads(sent["reply_markup"])["inline_keyboard"][0][0]
     text = parse_qs(urlparse(button["url"]).query)["text"][0]
     assert "tag=tag-21" in text and "🛒" in text and button["url"].startswith("https://x.com/intent/post?text=")
-    assert f"<code>{deals.escape(text)}</code>" in sent["caption"] and "Pulsa el botón" in sent["caption"]
+    assert sent["caption"] == f"<code>{deals.escape(text)}</code>"  # solo el texto: se copia limpio
 
 
 def test_x_button_can_be_turned_off(tmp_path, monkeypatch):
     tg = x_env(monkeypatch)
     deals.run_channel(channel(x_copy=True, x_min_discount=10, x_button=False), state_dir=tmp_path, now=NOW_IN)
     sent = x_sent(tg)[0]
-    assert "reply_markup" not in sent and "Toca el texto" in sent["caption"]
+    assert "reply_markup" not in sent and sent["caption"].startswith("<code>") and "Para X" not in sent["caption"]
 
 
 def test_x_copy_is_resent_without_the_button_if_telegram_refuses_it(tmp_path, monkeypatch, caplog):
@@ -2978,7 +2978,7 @@ def test_manual_publication_also_sends_the_x_text_even_below_the_minimum_discoun
     press(tg, "B0CT8W3Y29", "mpub")
     deals.process_votes(ch, path, state, "tag-21", NOW_IN + timedelta(minutes=5))
     assert [a[1] for a in sent] == ["@canal", "777"]                       # el canal y, ademas, tu chat privado
-    assert "Para X" in sent[1][2] and "PVPR" in sent[1][2] and "59,99€" in sent[1][2]
+    assert sent[1][2].startswith("<code>") and "PVPR" in sent[1][2] and "59,99€" in sent[1][2]
     assert json.loads(path.read_text())["x_copy"]["n"] == 1
 
 
@@ -2996,7 +2996,7 @@ def test_reserve_offer_button_also_sends_the_x_text(tmp_path, monkeypatch):
     monkeypatch.setattr(deals, "send_deal", lambda *a: sent.append(a) or 555)
     press(tg, asin, "pub")
     deals.run_channel(channel(x_copy=True, x_min_discount=99), state_dir=tmp_path, now=NOW_IN + timedelta(minutes=70))
-    assert [a[1] for a in sent] == ["@canal", "777"] and "Para X" in sent[1][2]
+    assert [a[1] for a in sent] == ["@canal", "777"] and sent[1][2].startswith("<code>")
 
 
 def test_channel_posts_every_25_to_30_minutes():
