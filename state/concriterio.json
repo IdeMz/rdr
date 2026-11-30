@@ -37,7 +37,7 @@
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-11-30T09:35:34.516856+00:00",
   "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
-  "Maquillaje": "2026-11-28T09:01:08.430266+00:00",
+  "Maquillaje": "2026-11-30T18:31:07.346769+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-11-29T21:30:51.119503+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T18:29:12.277164+00:00",
+ "next_at": "2026-11-30T19:01:02.081452+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2747,6 +2747,17 @@
    "title": "PHILIPS 24E1N1100A Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, Altavoces, (1920x1080 HDMI 1x 1.4) Negro",
    "v": []
   },
+  "B0CZ5VPJ81": {
+   "c": "Maquillaje",
+   "d": 40,
+   "e": "💄",
+   "m": 791,
+   "p": 5.97,
+   "s": "ambas",
+   "t": "2026-11-30T18:31:40.076029+00:00",
+   "title": "NYX PROFESSIONAL MAKEUP Rubor en polvo Buttermelt, resistente a la decoloración y a la transferencia, hasta 12 horas de uso, fórmula vegana - Feeling Butta",
+   "v": []
+  },
   "B0CZ7GFP9C": {
    "c": "Droguería",
    "d": 43,
@@ -4760,6 +4771,18 @@
  },
  "reserve": [
   {
+   "a": "B00KLXFUW4",
+   "c": "Maquillaje",
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/61qiMY67OTL._AC_UL320_.jpg",
+   "n": 30800,
+   "op": 10.3,
+   "p": 6.79,
+   "r": 4.5,
+   "t": "2026-11-30T18:31:07.346769+00:00",
+   "title": "Maybelline New York Instant Anti-Age Corrector de Ojeras, 01 Light"
+  },
+  {
    "a": "B01J5FFW9Y",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -4782,18 +4805,6 @@
    "r": 4.2,
    "t": "2026-11-30T17:01:14.065160+00:00",
    "title": "Tapo D205 - Videoportero 2K 3 MP, Campo de visión 160°, batería de 5200 mAh"
-  },
-  {
-   "a": "B082X4CM8X",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/61+L5VqrGZL._AC_UL320_.jpg",
-   "n": 6000,
-   "op": 18.99,
-   "p": 13.59,
-   "r": 4.7,
-   "t": "2026-11-30T15:31:05.461872+00:00",
-   "title": "Goldblatt Sierra Plegable de 310mm con Hoja Bimetálica"
   }
  ],
  "store_skip": {
@@ -4811,6 +4822,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 23
+  "n": 24
  }
 }

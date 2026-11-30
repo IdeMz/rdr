@@ -3926,6 +3926,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8713016094445": {
+   "a": "B088P59T6H",
+   "t": "2026-11-30T18:31:07.346769+00:00",
+   "title": "Princess Exprimidor de Cítricos, 300 W, Brazo de Palanca, Acero Inoxidable",
+   "v": 3,
+   "via": "ean"
+  },
   "8713439229912": {
    "a": "B0C6MR81SM",
    "t": "2026-11-19T19:45:43.698458+00:00",
@@ -4017,6 +4024,21 @@
      "Seagate Exos X22 - Disco duro interno (22 TB, ST22000NM001E, 3,5\", SATA3, 512 MB) (Reacondicionado)",
      "Seagate EXOS X22 22TB SATA 3.5 Pulgadas 7200RPM 6GB/S 512E/4K",
      "Seagate Exos X22 22 a 3,5p"
+    ]
+   }
+  },
+  "8720389034329": {
+   "a": "",
+   "t": "2026-11-30T18:31:07.346769+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "FRIGGITRICE AD ARIA MULTI XXL 7.2 LITRI CON FINESTRA 16 PROGRAMMI"
+    ],
+    "nombre": [
+     "Philips 3000 Airfryer - Freidora de Aire 7,2L, 16 en 1, Táctil, Negro",
+     "Philips 3000 Airfryer - Freidora de Aire doble cesta 9L, Kit Desayuno",
+     "Philips 5000 Airfryer - Freidora de Aire con Vapor, 7,2L, Negro"
     ]
    }
   },
@@ -7060,6 +7082,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45948306865": {
+   "ean": "8720389034329",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Philips Airfryer Serie 3000 7,2L 2000W 12 Programas pantalla táctil Freidora de aire",
+   "pp_drop": 23,
+   "pp_median": 195.95,
+   "pp_price": 150.95,
+   "t": "2026-11-30T18:31:07.346769+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "FRIGGITRICE AD ARIA MULTI XXL 7.2 LITRI CON FINESTRA 16 PROGRAMMI"
+    ],
+    "nombre": [
+     "Philips 3000 Airfryer - Freidora de Aire 7,2L, 16 en 1, Táctil, Negro",
+     "Philips 3000 Airfryer - Freidora de Aire doble cesta 9L, Kit Desayuno",
+     "Philips 5000 Airfryer - Freidora de Aire con Vapor, 7,2L, Negro"
+    ]
+   }
+  },
   "45948306885": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -8943,6 +8987,26 @@
    "pp_median": 49.99,
    "pp_price": 34.99,
    "t": "2026-11-20T19:30:58.727153+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46217685484": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 62.99,
+   "amz_title": "Princess Exprimidor de Cítricos, 300 W, Brazo de Palanca, Acero Inoxidable",
+   "asin": "B088P59T6H",
+   "disponible": true,
+   "ean": "8713016094445",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 62.99 frente a 66.99",
+   "name": "Princess Master Juicer Pro 300W 1 Velocidad Negro/Acero Inoxidable 201860 Exprimidor",
+   "pp_drop": 27,
+   "pp_median": 91.95,
+   "pp_price": 66.99,
+   "t": "2026-11-30T18:31:07.346769+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12177,12 +12241,12 @@
  },
  "night_at": "2026-11-30T06:35:38.072506+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
-  "no_esta": 18,
+  "no_esta": 19,
   "oferta_real": 17,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-11-30T18:01:07.715647+00:00"
+ "updated": "2026-11-30T18:31:07.346769+00:00"
 }
