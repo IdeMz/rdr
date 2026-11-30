@@ -1035,6 +1035,13 @@
     ]
    }
   },
+  "195950464474": {
+   "a": "B0FQGLL2HL",
+   "t": "2026-11-30T11:30:56.189058+00:00",
+   "title": "Apple Watch Series 11 GPS con Caja de Aluminio en Plata de 46 mm y Correa Deportiva Color Niebla-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Pantal",
+   "v": 3,
+   "via": "ean"
+  },
   "195950476798": {
    "a": "B0FQG21TCY",
    "t": "2026-11-30T11:01:12.886236+00:00",
@@ -4860,7 +4867,7 @@
    "pp_drop": 57,
    "pp_median": 69.99,
    "pp_price": 29.9,
-   "t": "2026-11-28T11:01:13.692355+00:00",
+   "t": "2026-11-30T11:30:56.189058+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -7890,6 +7897,26 @@
    "pp_median": 700.99,
    "pp_price": 486.99,
    "t": "2026-11-30T11:01:12.886236+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46071185325": {
+   "ahorro_vs_amazon": -9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 385.11,
+   "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Plata de 46 mm y Correa Deportiva Color Niebla-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Pantal",
+   "asin": "B0FQGLL2HL",
+   "disponible": true,
+   "ean": "195950464474",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 385.11 frente a 419.00",
+   "name": "Apple Watch Series 11 GPS 46mm Plata NFC SpO2 Temperatura corporal",
+   "pp_drop": 24,
+   "pp_median": 550.95,
+   "pp_price": 419.0,
+   "t": "2026-11-30T11:30:56.189058+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11805,25 +11832,6 @@
     ]
    }
   },
-  "46599143960": {
-   "ahorro_vs_amazon": -100,
-   "amz_low30": 38.92,
-   "amz_median": null,
-   "amz_price": 36.97,
-   "amz_title": "ECOINKO Cartucho 308XL Negro - 730+ Páginas, Reemplazo para Tinta HP 308 Negro, Tinta Impresora 308 XL para HP Envy 6100e 6120e 6122e 6132e 6152e 6520e 6530e 65",
-   "asin": "B0H7HB8VB3",
-   "disponible": true,
-   "ean": "5715328328174",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 36.97 frente a 77.95",
-   "name": "HP Envy 6122e Multifunción Color WiFi Dúplex Automático Blanco Crepúsculo 10ppm AirPrint Impresora",
-   "pp_drop": 23,
-   "pp_median": 100.95,
-   "pp_price": 77.95,
-   "t": "2026-11-16T11:20:40.607767+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -12115,12 +12123,12 @@
  },
  "night_at": "2026-11-30T06:35:38.072506+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 17,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-11-30T11:01:12.886236+00:00"
+ "updated": "2026-11-30T11:30:56.189058+00:00"
 }

@@ -39,7 +39,7 @@
   "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
   "Maquillaje": "2026-11-28T09:01:08.430266+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
-  "Mochilas y maletas": "2026-11-29T10:01:02.590177+00:00",
+  "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-11-29T21:30:51.119503+00:00",
   "Móviles": "2026-11-28T14:30:55.156579+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T11:27:12.948898+00:00",
+ "next_at": "2026-11-30T12:00:40.468808+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -794,6 +794,17 @@
    "s": "ambas",
    "t": "2026-11-24T14:31:28.782985+00:00",
    "title": "Netro Sprite 6 Zone Programador Riego WiFi Para Césped Con App, Con 24 CA",
+   "v": []
+  },
+  "B0771ND3VV": {
+   "c": "Mochilas y maletas",
+   "d": 55,
+   "e": "🎒",
+   "m": 777,
+   "p": 83.0,
+   "s": "ambas",
+   "t": "2026-11-30T11:31:30.437542+00:00",
+   "title": "TRANVERZ M Maleta, 67 x 35.5 x 30 cm, 78 L",
    "v": []
   },
   "B0775PGLD7": {
@@ -2127,17 +2138,6 @@
    "s": "ambas",
    "t": "2026-11-22T07:01:33.467499+00:00",
    "title": "NESCAFÉ Dolce Gusto Café con Leche Delicato, 48 cápsulas (3x16), 561,6 g",
-   "v": []
-  },
-  "B0BCFGW31S": {
-   "c": "Camping y montaña",
-   "d": 40,
-   "e": "🏕️",
-   "m": 335,
-   "p": 46.77,
-   "s": "ofertas",
-   "t": "2026-11-16T11:21:12.986415+00:00",
-   "title": "OLIGHT Perun 2 Mini Linterna Frontal USB Recargable 1100 Lumens 10 Días Máx",
    "v": []
   },
   "B0BCKHQGJN": {
@@ -4788,6 +4788,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 9
+  "n": 10
  }
 }
