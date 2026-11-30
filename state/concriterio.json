@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-11-28T15:01:04.744991+00:00",
   "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
   "Afeitado y depilación": "2026-11-28T21:01:01.824847+00:00",
-  "Almacenamiento": "2026-11-28T20:01:06.583241+00:00",
+  "Almacenamiento": "2026-11-30T11:01:12.886236+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
   "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
   "Auriculares": "2026-11-28T14:30:55.156579+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T10:56:42.916168+00:00",
+ "next_at": "2026-11-30T11:27:12.948898+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -200,17 +200,6 @@
    "s": "ambas",
    "t": "2026-11-26T16:01:30.722327+00:00",
    "title": "HUDORA BigWheel Scooter 205 I Scooter Robusto de Aluminio I Scooter Urbano Regulable en Altura y Plegable I Scooter para niños y Adultos de hasta 100 kg I Scooter a Pedales con Pata de Cabra",
-   "v": []
-  },
-  "B004NBZB2Y": {
-   "c": "Oficina",
-   "d": 15,
-   "e": "🖊️",
-   "m": 334,
-   "p": 35.95,
-   "s": "ofertas",
-   "t": "2026-11-16T10:46:23.287304+00:00",
-   "title": "Texas Instruments TI 36 X PRO - Calculadora científica, negro",
    "v": []
   },
   "B0051E16LW": {
@@ -1168,6 +1157,17 @@
    "s": "ambas",
    "t": "2026-11-24T21:06:09.621884+00:00",
    "title": "JOTO Funda Impermeable Móvil [2 Unidades], Funda Acuática IPX8 con Cuerda Ajustable para iPhone 17/16/15/14/13/12 Air/Pro MAX, Galaxy S20+/S10e, Huawei y Otros Móviles hasta 7\" -Negro",
+   "v": []
+  },
+  "B07VP5X239": {
+   "c": "Almacenamiento",
+   "d": 12,
+   "e": "💾",
+   "m": 776,
+   "p": 169.15,
+   "s": "busqueda",
+   "t": "2026-11-30T11:01:45.040233+00:00",
+   "title": "WD 5TB My Passport Disco Duro Externo Portátil, USB 3.2 Gen 1/USB 3.0, Copia de seguridad y protección con contraseña, Formateado para Windows, ChromeOS y MacOS, Negro",
    "v": []
   },
   "B07VQJ33FS": {
@@ -4726,16 +4726,24 @@
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DZ6WSQLC": {
-   "t": "2026-11-29T11:01:07.945504+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GQVH49MW": {
    "t": "2026-11-29T18:01:03.943475+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B09ZLTV28B",
+   "c": "Almacenamiento",
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/81o2ypXqkPL._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 150.99,
+   "p": 129.0,
+   "r": 4.5,
+   "t": "2026-11-30T11:01:12.886236+00:00",
+   "title": "LaCie Mobile Drive Moon, 2TB, HDD portátil externa, PC Mac iPad & iPhone, Adobe All Apps Plan, Data Rescue Service (STLP2000400)"
+  },
   {
    "a": "B0HJPNLC2Y",
    "c": "Proyectores",
@@ -4759,18 +4767,6 @@
    "r": 4.4,
    "t": "2026-11-30T10:01:07.433487+00:00",
    "title": "MSXTTLY Soporte Móvil Coche – Vmag S3 2026 Soporte Magnético al Vacío con Imanes Potentes y Brazo Doble de Aleación, Compatible con iPhone 18 Pro MAX, iPhone 17–12 y Android (con Anillo Magnético)"
-  },
-  {
-   "a": "B0FTZ47JX8",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/71NrjImpAML._AC_UL320_.jpg",
-   "n": 489,
-   "op": 29.97,
-   "p": 18.86,
-   "r": 4.5,
-   "t": "2026-11-30T08:01:06.391632+00:00",
-   "title": "Omega 3 Capsulas Premium - 1000 mg EPA y 500 mg DHA - 150 Cápsulas"
   }
  ],
  "store_skip": {
@@ -4792,6 +4788,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 8
+  "n": 9
  }
 }

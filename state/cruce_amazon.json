@@ -153,6 +153,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0195950478303": {
+   "a": "B0FQGRFZ4M",
+   "t": "2026-11-30T11:01:12.886236+00:00",
+   "title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 46 mm y Correa Deportiva Gris Piedra-Talla S/M.Calidad del Sueño,monitores de entreno y Salud,",
+   "v": 3,
+   "via": "ean"
+  },
   "0195950687569": {
    "a": "B0GR1N7ND2",
    "t": "2026-11-14T07:35:33.414859+00:00",
@@ -1027,6 +1034,13 @@
      "Gafas VITURE Pro 2 XR + Neckband 256GB + Pack Pro Mobile Dock"
     ]
    }
+  },
+  "195950476798": {
+   "a": "B0FQG21TCY",
+   "t": "2026-11-30T11:01:12.886236+00:00",
+   "title": "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Sa",
+   "v": 3,
+   "via": "ean"
   },
   "196388599943": {
    "a": "",
@@ -4435,25 +4449,6 @@
    "t": "2026-11-19T09:35:35.003414+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "37600256508": {
-   "ahorro_vs_amazon": 32,
-   "amz_low30": null,
-   "amz_median": 119.99,
-   "amz_price": 115.5,
-   "amz_title": "Seagate Expansion, 2 TB, External Hard Drive HDD, 2.5 Inch, USB 3.0, PC & Notebook, 2 Years Rescue Services (STKM2000400)",
-   "asin": "B08ZJG6TVT",
-   "disponible": true,
-   "ean": "3660619040247",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "32 % por debajo del habitual en Amazon (119.99)",
-   "name": "Seagate Expansion STKM2000400 2TB USB 3.2 Disco duro externo",
-   "pp_drop": 35,
-   "pp_median": 124.94,
-   "pp_price": 81.24,
-   "t": "2026-11-16T10:45:46.172773+00:00",
-   "veredicto": "oferta_real"
   },
   "37600256521": {
    "ahorro_vs_amazon": 4,
@@ -7878,6 +7873,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46071185324": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 479.0,
+   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Sa",
+   "asin": "B0FQG21TCY",
+   "disponible": true,
+   "ean": "195950476798",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 479.00 frente a 486.99",
+   "name": "Apple Watch Series 11 46mm Gris Espacial 5G/LTE NFC 38h Aluminio 5ATM",
+   "pp_drop": 31,
+   "pp_median": 700.99,
+   "pp_price": 486.99,
+   "t": "2026-11-30T11:01:12.886236+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46071185385": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -8306,6 +8321,26 @@
      "(sin resultados)"
     ]
    }
+  },
+  "46186022547": {
+   "ahorro_vs_amazon": 11,
+   "amz_low30": 749.0,
+   "amz_median": null,
+   "amz_price": 636.65,
+   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 46 mm y Correa Deportiva Gris Piedra-Talla S/M.Calidad del Sueño,monitores de entreno y Salud,",
+   "asin": "B0FQGRFZ4M",
+   "disponible": true,
+   "ean": "0195950478303",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 636.65 frente a 669.00",
+   "name": "Apple Watch Series 11 GPS + Cellular 46mm Titanio Natural Correa Deportiva Gris Piedra S/M",
+   "pp_drop": 23,
+   "pp_median": 866.95,
+   "pp_price": 669.0,
+   "t": "2026-11-30T11:01:12.886236+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46186022867": {
    "ahorro_vs_amazon": 28,
@@ -12080,12 +12115,12 @@
  },
  "night_at": "2026-11-30T06:35:38.072506+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 15,
   "dudoso": 1,
-  "no_esta": 23,
-  "oferta_real": 28,
-  "pvpr_inflado": 6,
-  "sin_precio": 10
+  "no_esta": 17,
+  "oferta_real": 17,
+  "pvpr_inflado": 5,
+  "sin_precio": 6
  },
- "updated": "2026-11-30T10:31:05.808085+00:00"
+ "updated": "2026-11-30T11:01:12.886236+00:00"
 }
