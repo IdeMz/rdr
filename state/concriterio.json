@@ -25,7 +25,7 @@
   "Domótica": "2026-11-28T16:30:54.179349+00:00",
   "Droguería": "2026-11-29T19:01:02.366619+00:00",
   "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
-  "Fotografía": "2026-11-28T17:30:55.422804+00:00",
+  "Fotografía": "2026-11-30T07:01:03.735317+00:00",
   "Freidoras de aire": "2026-11-28T19:30:53.919598+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-29T21:59:18.661483+00:00",
+ "next_at": "2026-11-30T07:27:07.747724+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1710,17 +1710,6 @@
    "title": "Bang & Olufsen Beosound Explore 360 Grados Altavoz portátil inalámbrico Bluetooth de 360 Grados,Alta Gama Duradera,Hogar y Viajes,IP67 Resistente al Agua y al Polvo,hasta 27 Horas - Black",
    "v": []
   },
-  "B08ZFKB8ZK": {
-   "c": "Perfumes",
-   "d": 15,
-   "e": "🌸",
-   "m": 326,
-   "p": 48.9,
-   "s": "ambas",
-   "t": "2026-11-15T21:41:16.235854+00:00",
-   "title": "Azzaro",
-   "v": []
-  },
   "B092DB8RFH": {
    "c": "Café y cápsulas",
    "d": 31,
@@ -1884,6 +1873,17 @@
    "s": "ofertas",
    "t": "2026-11-26T09:01:45.430560+00:00",
    "title": "TECLAST P50T Tablet 11\" 90Hz Android 16, 128GB+5TB 8000mAh BT 5.2 WiFi 6",
+   "v": []
+  },
+  "B09GKLCP95": {
+   "c": "Fotografía",
+   "d": 43,
+   "e": "📷",
+   "m": 768,
+   "p": 16.99,
+   "s": "busqueda",
+   "t": "2026-11-30T07:01:34.133899+00:00",
+   "title": "Manfrotto PIXI Minitrípode, para Cámaras CSC,DSLR de Nivel de Entrada, Material Adapto, Negro, MTPIXIMII-B",
    "v": []
   },
   "B09H5MT5GG": {
@@ -4748,40 +4748,16 @@
  },
  "reserve": [
   {
-   "a": "B0FWCJYML5",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71bwuRTTK8L._AC_UL320_.jpg",
-   "n": 139,
-   "op": 219.0,
-   "p": 163.99,
+   "a": "B0DFW5XGYN",
+   "c": "Fotografía",
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/611Mcl61uWL._AC_UL320_.jpg",
+   "n": 3500,
+   "op": 39.99,
+   "p": 28.25,
    "r": 4.6,
-   "t": "2026-11-29T21:30:51.119503+00:00",
-   "title": "Monitor Gaming LG UltraGear 27G610A-B, 27\", QHD, IPS, 200 Hz"
-  },
-  {
-   "a": "B0HDBF863N",
-   "c": "Cargadores y baterías",
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/71Nez60vu-L._AC_UL320_.jpg",
-   "n": 123,
-   "op": 25.0,
-   "p": 16.99,
-   "r": 4.3,
-   "t": "2026-11-29T20:30:55.402154+00:00",
-   "title": "Power Bank 25800 mAh, 22,5 W, PD3.0 QC4.0, batería Externa para teléfono móvil, Carga rápida, Pantalla LCD, batería Externa con Cable USB-C, Salidas y entradas, Cargador portátil para Smartphone"
-  },
-  {
-   "a": "B083WNG21H",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/414Rnd2t+-L._AC_UL320_.jpg",
-   "n": 4200,
-   "op": 110.95,
-   "p": 99.95,
-   "r": 4.2,
-   "t": "2026-11-29T20:01:01.493532+00:00",
-   "title": "CREATE / WINDCALM/Ventilador de techo ABS con luz blanco con mando / 40W, Silencioso, Ø132 cm, 6 velocidades, 3 temperaturas de luz, temporizador, función verano-invierno"
+   "t": "2026-11-30T07:01:03.735317+00:00",
+   "title": "K&F CONCEPT Trípode Cámara 190cm"
   }
  ],
  "store_skip": {
@@ -4802,7 +4778,7 @@
  "summary_day": "2026-11-29",
  "tg_offset": 511048190,
  "x_copy": {
-  "day": "2026-11-29",
-  "n": 30
+  "day": "2026-11-30",
+  "n": 1
  }
 }
