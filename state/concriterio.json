@@ -35,7 +35,7 @@
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
   "Jardín": "2026-11-29T14:01:02.299432+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
-  "Lego": "2026-11-27T21:45:38.691716+00:00",
+  "Lego": "2026-11-30T09:35:34.516856+00:00",
   "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
   "Maquillaje": "2026-11-28T09:01:08.430266+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T09:31:07.550224+00:00",
+ "next_at": "2026-11-30T10:00:49.424530+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3111,17 +3111,6 @@
    "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro",
    "v": []
   },
-  "B0DR2L1L3G": {
-   "c": "Proyectores",
-   "d": 32,
-   "e": "📽️",
-   "m": 332,
-   "p": 270.74,
-   "s": "ofertas",
-   "t": "2026-11-16T09:21:31.894002+00:00",
-   "title": "Aurzen BOOM mini Proyector para exterior con Google TV, Dolby Audio de 20 W",
-   "v": []
-  },
   "B0DR34N25V": {
    "c": "",
    "d": 27,
@@ -3696,12 +3685,13 @@
   },
   "B0FPXDXXYR": {
    "c": "Lego",
-   "d": 20,
+   "d": 32,
    "e": "🧱",
-   "m": 397,
-   "p": 22.39,
-   "s": "ambas",
-   "t": "2026-11-18T13:31:35.284065+00:00",
+   "m": 773,
+   "p": 18.99,
+   "pa": 22.39,
+   "s": "busqueda",
+   "t": "2026-11-30T09:36:02.551879+00:00",
    "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
    "v": []
   },
@@ -4795,6 +4785,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 5
+  "n": 6
  }
 }
