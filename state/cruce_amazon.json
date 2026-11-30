@@ -6531,25 +6531,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45403214501": {
-   "ahorro_vs_amazon": 48,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 157.76,
-   "amz_title": "Bowers & Wilkins Pi6 - Verde Bosque",
-   "asin": "B0DCPW2SP5",
-   "disponible": true,
-   "ean": "714346345854",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "48 % por debajo del habitual en Amazon (157.76)",
-   "name": "Bowers & Wilkins Pi6 Verde TWS ANC Bluetooth 5.4 24h IP54 Multipunto Auriculares inalámbricos",
-   "pp_drop": 15,
-   "pp_median": 96.95,
-   "pp_price": 81.95,
-   "t": "2026-11-16T02:50:25.725813+00:00",
-   "veredicto": "oferta_real"
-  },
   "45410578656": {
    "ahorro_vs_amazon": 6,
    "amz_low30": 151.95,
@@ -10142,11 +10123,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "MSI GeForce RTX 5090 SUPRIM SOC 32GB GDDR7 Negro",
-   "pista": "1647017 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1719208 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 11389.95,
    "pp_price": 9056.95,
-   "t": "2026-11-29T21:30:51.119503+00:00",
+   "t": "2026-11-30T03:35:30.090942+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12372,7 +12353,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T02:31:48.319069+00:00",
+ "night_at": "2026-11-30T03:35:30.090942+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12381,5 +12362,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-30T02:31:48.319069+00:00"
+ "updated": "2026-11-30T03:35:30.090942+00:00"
 }
