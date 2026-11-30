@@ -4792,7 +4792,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-11-29T23:35:29.526459+00:00",
+   "t": "2026-11-30T06:20:32.595794+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -5894,25 +5894,6 @@
    "t": "2026-11-30T04:05:40.711513+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "44927881022": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 179.0,
-   "amz_title": "HUAWEI FreeClip 2 Auriculares Bluetooth, hasta 38h Autonomía, Oro Rosa",
-   "asin": "B0G49SJTZT",
-   "disponible": true,
-   "ean": "6942103178733",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (179.00)",
-   "name": "Huawei FreeClip 2 Dorado Rose Bluetooth 6.0 38h IP57 Multipunto Auriculares inalámbricos",
-   "pp_drop": 16,
-   "pp_median": 191.95,
-   "pp_price": 161.95,
-   "t": "2026-11-16T06:05:25.856364+00:00",
-   "veredicto": "oferta_real"
   },
   "44993315825": {
    "ahorro_vs_amazon": 15,
@@ -7945,11 +7926,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Huawei Watch Fit Special Edition Negro 1,64 pulgadas AMOLED GPS 5ATM",
-   "pista": "1690178 bytes; 38 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "1632307 bytes; 13 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 54,
    "pp_median": 139.95,
    "pp_price": 64.95,
-   "t": "2026-11-29T23:35:29.526459+00:00",
+   "t": "2026-11-30T06:20:32.595794+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9662,11 +9643,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2169727 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2623487 bytes; 54 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-11-29T22:35:27.141796+00:00",
+   "t": "2026-11-30T06:20:32.595794+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12193,7 +12174,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T06:05:25.266817+00:00",
+ "night_at": "2026-11-30T06:20:32.595794+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 1,
@@ -12202,5 +12183,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-11-30T06:05:25.266817+00:00"
+ "updated": "2026-11-30T06:20:32.595794+00:00"
 }
