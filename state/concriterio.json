@@ -53,7 +53,7 @@
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
   "Redes y wifi": "2026-11-30T07:30:57.126416+00:00",
   "Relojes": "2026-11-30T07:30:57.126416+00:00",
-  "Robots de cocina": "2026-11-26T19:45:40.861388+00:00",
+  "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T19:01:02.081452+00:00",
+ "next_at": "2026-11-30T19:30:49.624674+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1038,17 +1038,6 @@
    "title": "MIULEE Cortinas Salon Modernas con Ojales 2 Piezas Blanco 140x245 cm",
    "v": []
   },
-  "B07JZ5V5LG": {
-   "c": "Pequeño electrodoméstico",
-   "d": 28,
-   "e": "🍞",
-   "m": 346,
-   "p": 51.9,
-   "s": "ambas",
-   "t": "2026-11-16T18:56:28.250492+00:00",
-   "title": "Cecotec Microondas ProClean 3030. 700 W, Capacidad 20L, Revestimiento Ready2Clean, 6 Niveles Funcionamiento, Temporizador 30 min, Modo Descongelar, Color Negro",
-   "v": []
-  },
   "B07L5BKBZV": {
    "c": "Menaje de cocina",
    "d": 36,
@@ -1520,6 +1509,17 @@
    "s": "ofertas",
    "t": "2026-11-25T19:16:28.797223+00:00",
    "title": "DODOT Splashers Baby Shark Talla 5-6, 80 Pañales Bebé Bañadores Desechables, 14kg+, Protección Anti-fugas En El Agua",
+   "v": []
+  },
+  "B089KTWM77": {
+   "c": "Robots de cocina",
+   "d": 42,
+   "e": "🥣",
+   "m": 792,
+   "p": 109.9,
+   "s": "ambas",
+   "t": "2026-11-30T19:03:40.244334+00:00",
+   "title": "Girmi IM46 Batidora amasadora 1400 W, bol inox 8 L, gris antracita",
    "v": []
   },
   "B08BHYSSKM": {
@@ -4822,6 +4822,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 24
+  "n": 25
  }
 }
