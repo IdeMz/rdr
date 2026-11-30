@@ -3385,6 +3385,13 @@
    "title": "Marshall Minor IV Auriculares Inalámbricos Bluetooth, Auriculares Inalámbricos - Negro",
    "via": "ean"
   },
+  "7340055402255": {
+   "a": "B0DDCJMDJC",
+   "t": "2026-11-30T23:50:32.271003+00:00",
+   "title": "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 32 Horas de Tiempo de reproducción",
+   "v": 3,
+   "via": "ean"
+  },
   "7340055402279": {
    "a": "B0DDCJMDJC",
    "t": "2026-11-24T22:05:26.610187+00:00",
@@ -5365,6 +5372,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "42676547024": {
+   "ahorro_vs_amazon": -8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 117.37,
+   "amz_title": "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 32 Horas de Tiempo de reproducción",
+   "asin": "B0DDCJMDJC",
+   "disponible": true,
+   "ean": "7340055402255",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 117.37 frente a 126.95",
+   "name": "Marshall Emberton III Negro Brass IP67 Altavoz Bluetooth 5.3",
+   "pp_drop": 22,
+   "pp_median": 161.95,
+   "pp_price": 126.95,
+   "t": "2026-11-30T23:50:32.271003+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "42729794985": {
    "ahorro_vs_amazon": 56,
    "amz_low30": null,
@@ -6377,25 +6404,6 @@
    "t": "2026-11-22T05:50:32.939635+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "45403202125": {
-   "ahorro_vs_amazon": -24,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.99,
-   "amz_title": "Bellissima Imetec My Pro Diffon Ceramic, Difusor de aire caliente para cabello rizado, tecnología cerámica, 700 W, 2 combinaciones aire/temperatura, secado deli",
-   "asin": "B08LVXG2V1",
-   "disponible": true,
-   "ean": "8007403119683",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 49.99 frente a 61.95",
-   "name": "Imetec Bellissima Diffon Ion Ceramic 700W iónico 2 velocidades Secador de pelo",
-   "pp_drop": 14,
-   "pp_median": 71.95,
-   "pp_price": 61.95,
-   "t": "2026-11-16T23:50:25.846029+00:00",
-   "veredicto": "amazon_mas_barato"
   },
   "45403204187": {
    "ahorro_vs_amazon": 48,
@@ -9161,19 +9169,19 @@
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 267.87,
+   "amz_price": 267.77,
    "amz_title": "ACER Odkurzacz piorÄ…cy Aqua Wash&Clean BWD41740",
    "asin": "B0BRB7JXR5",
    "disponible": true,
    "ean": "4242005162000",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (267.87)",
+   "motivo": "17 % por debajo del habitual en Amazon (267.77)",
    "name": "Bosch AquaWash&Clean BWD41740 Violeta 1700W Aspirador en seco y húmedo",
    "pp_drop": 20,
    "pp_median": 276.94,
    "pp_price": 221.7,
-   "t": "2026-11-28T21:01:01.824847+00:00",
+   "t": "2026-11-30T23:50:32.271003+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10177,8 +10185,8 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599139898": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": 990.0,
+   "ahorro_vs_amazon": -10,
+   "amz_low30": null,
    "amz_median": null,
    "amz_price": 799.0,
    "amz_title": "LG 25G590B - Monitor Gaming UltraGear 25'' IPS, FHD, 1000Hz",
@@ -10192,7 +10200,7 @@
    "pp_drop": 15,
    "pp_median": 1039.0,
    "pp_price": 879.0,
-   "t": "2026-11-28T22:50:34.525466+00:00",
+   "t": "2026-11-30T23:50:32.271003+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12104,14 +12112,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-11-30T23:35:26.807301+00:00",
+ "night_at": "2026-11-30T23:50:32.271003+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 17,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-11-30T23:35:26.807301+00:00"
+ "updated": "2026-11-30T23:50:32.271003+00:00"
 }
