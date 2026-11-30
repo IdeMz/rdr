@@ -22,7 +22,7 @@
   "Cuidado del cabello": "2026-11-27T15:05:34.336700+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
-  "Domótica": "2026-11-28T16:30:54.179349+00:00",
+  "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-11-29T19:01:02.366619+00:00",
   "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T16:56:07.501915+00:00",
+ "next_at": "2026-11-30T17:28:33.025643+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1710,17 +1710,6 @@
    "title": "D-Link DGS-105GL Switch Gigabit 5 Puertos, sin gestión, 1000 megas por Puerto, Ethernet LAN, RJ-45, Plug&Play, Perfil bajo, metálico, conmutador, hub, sobremesa, sin Ventiladores, 802.3az EEE, Negro",
    "v": []
   },
-  "B08WPRCV9Z": {
-   "c": "Salud",
-   "d": 25,
-   "e": "🩺",
-   "m": 344,
-   "p": 22.49,
-   "s": "ambas",
-   "t": "2026-11-16T16:51:09.258914+00:00",
-   "title": "Braun YK-81CEU - Pulsioxímetro Braun 1 (Saturación de Oxígeno, Niveles de Oxígeno en Sangre, Dispositivo Médico Certificado Clínicamente Preciso) Yk-81Ceu",
-   "v": []
-  },
   "B08X6DCJT2": {
    "c": "Cámaras de seguridad",
    "d": 28,
@@ -2093,6 +2082,17 @@
    "s": "ambas",
    "t": "2026-11-24T12:35:57.131346+00:00",
    "title": "Segway-Ninebot C2 Pro E, Patinete Eléctrico para niños y Adolescentes, máximo 16 km/h, 17 km de autonomía, 3 Modos de conducción",
+   "v": []
+  },
+  "B0B4KCSZ2M": {
+   "c": "Domótica",
+   "d": 25,
+   "e": "💡",
+   "m": 788,
+   "p": 89.99,
+   "s": "ambas",
+   "t": "2026-11-30T17:01:44.452904+00:00",
+   "title": "Reolink Timbre inalámbrico exterior PoE 2K+, Video Doorbell PoE",
    "v": []
   },
   "B0B57J6FFY": {
@@ -4753,6 +4753,18 @@
  },
  "reserve": [
   {
+   "a": "B0FHXVX9W9",
+   "c": "Domótica",
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/514FAKtvDtL._AC_UL320_.jpg",
+   "n": 1100,
+   "op": 62.99,
+   "p": 48.27,
+   "r": 4.2,
+   "t": "2026-11-30T17:01:14.065160+00:00",
+   "title": "Tapo D205 - Videoportero 2K 3 MP, Campo de visión 160°, batería de 5200 mAh"
+  },
+  {
    "a": "B082X4CM8X",
    "c": "Herramientas",
    "e": "🔧",
@@ -4763,30 +4775,6 @@
    "r": 4.7,
    "t": "2026-11-30T15:31:05.461872+00:00",
    "title": "Goldblatt Sierra Plegable de 310mm con Hoja Bimetálica"
-  },
-  {
-   "a": "B0FKSV2GW2",
-   "c": "Auriculares",
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/51oANfCPfVL._AC_UL320_.jpg",
-   "n": 3800,
-   "op": 69.99,
-   "p": 37.99,
-   "r": 4.6,
-   "t": "2026-11-30T14:01:10.924681+00:00",
-   "title": "Soundcore C50i de Anker, Auriculares Abiertos con Clip, diseño FlexiClip"
-  },
-  {
-   "a": "B0DHZWT4DV",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71Z6aNrqj6L._AC_UL320_.jpg",
-   "n": 704,
-   "op": 26.99,
-   "p": 16.49,
-   "r": 4.4,
-   "t": "2026-11-30T13:30:58.482208+00:00",
-   "title": "Govee RGBIC Tiras de LED Inteligente 5m, Compatible con Alexa"
   }
  ],
  "store_skip": {
@@ -4802,6 +4790,6 @@
  "tg_offset": 511048192,
  "x_copy": {
   "day": "2026-11-30",
-  "n": 20
+  "n": 21
  }
 }
