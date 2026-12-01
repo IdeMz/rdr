@@ -13,7 +13,7 @@
   "Cafeteras": "2026-11-30T16:30:58.025262+00:00",
   "Café y cápsulas": "2026-11-29T21:01:05.535624+00:00",
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
-  "Cargadores y baterías": "2026-11-29T20:30:55.402154+00:00",
+  "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T08:27:06.015798+00:00",
+ "next_at": "2026-12-01T08:57:49.977582+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2957,6 +2957,17 @@
    "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
    "v": []
   },
+  "B0DB26KDSF": {
+   "c": "Cargadores y baterías",
+   "d": 52,
+   "e": "🔌",
+   "m": 803,
+   "p": 29.05,
+   "s": "busqueda",
+   "t": "2026-12-01T08:31:41.167554+00:00",
+   "title": "Xiaomi 120W HyperCharge Combo (Type-A) - Cargador de 120W, Puerto USB, Cable USB-C, identificación Inteligente de Dispositivos, Blanco (Versión ES)",
+   "v": []
+  },
   "B0DB7WNDWN": {
    "c": "Iluminación",
    "d": 42,
@@ -4047,17 +4058,6 @@
    "title": "TCL 55C8L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
    "v": []
   },
-  "B0GVKBF3JR": {
-   "c": "Auriculares",
-   "d": 42,
-   "e": "🎧",
-   "m": 354,
-   "p": 23.32,
-   "s": "ofertas",
-   "t": "2026-11-17T08:01:44.305659+00:00",
-   "title": "OPPO Enco Buds3 Pro Auriculares Inalámbricos, Enco Master EQ, Glaze White",
-   "v": []
-  },
   "B0GWDF2BT4": {
    "c": "Colchones y almohadas",
    "d": 24,
@@ -4794,6 +4794,10 @@
    "t": "2026-11-30T15:01:22.616774+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DZCSGLX5": {
+   "t": "2026-12-01T08:30:55.737497+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F14X81KY": {
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4804,6 +4808,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B0DB4S5475",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/51Vh8chuixL._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 13.99,
+   "p": 9.78,
+   "r": 4.3,
+   "t": "2026-12-01T08:30:55.737497+00:00",
+   "title": "Cargador USB C 50W, Cargador Múltiple Puertos con 2 USBC y 3 USBA"
+  },
   {
    "a": "B08R9NZ65K",
    "c": "Higiene personal",
@@ -4845,6 +4861,6 @@
  "tg_offset": 511048199,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 3
+  "n": 4
  }
 }
