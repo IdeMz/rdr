@@ -2553,6 +2553,26 @@
     ]
    }
   },
+  "5905156103511": {
+   "a": "",
+   "t": "2026-12-01T17:45:42.125049+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MERACH T31 Cinta de Correr 46*120 CM/46*140 CM, 18% Inclinación Automática",
+     "MERACH T25 Cinta de Correr, 10%/12% Inclinación Automática Cinta de Andar",
+     "MERACH Cinta de Correr Plegable con Estructura de Acero Reforzado"
+    ],
+    "nombre": [
+     "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación",
+     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
+     "6 en 1 Cinta de Correr Plegable, 9% Inclinación, 12KM/H, 2.5HP Cinta Andar"
+    ]
+   }
+  },
   "5905156109643": {
    "a": "",
    "t": "2026-11-26T21:15:40.564504+00:00",
@@ -7563,7 +7583,7 @@
    "pp_drop": 30,
    "pp_median": 85.95,
    "pp_price": 59.96,
-   "t": "2026-11-29T11:31:02.302718+00:00",
+   "t": "2026-12-01T17:45:42.125049+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12074,16 +12094,43 @@
    "t": "2026-11-27T16:35:45.254038+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46897587661": {
+   "ean": "5905156103511",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cinta de correr Merach Negro Plegable 2.5HP 12km/h MR-T12B1",
+   "pp_drop": 21,
+   "pp_median": 520.95,
+   "pp_price": 409.95,
+   "t": "2026-12-01T17:45:42.125049+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MERACH T31 Cinta de Correr 46*120 CM/46*140 CM, 18% Inclinación Automática",
+     "MERACH T25 Cinta de Correr, 10%/12% Inclinación Automática Cinta de Andar",
+     "MERACH Cinta de Correr Plegable con Estructura de Acero Reforzado"
+    ],
+    "nombre": [
+     "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación",
+     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
+     "6 en 1 Cinta de Correr Plegable, 9% Inclinación, 12KM/H, 2.5HP Cinta Andar"
+    ]
+   }
   }
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 2,
-  "no_esta": 24,
+  "no_esta": 25,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T17:15:41.734421+00:00"
+ "updated": "2026-12-01T17:45:42.125049+00:00"
 }
