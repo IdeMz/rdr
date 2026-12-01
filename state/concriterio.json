@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-01T09:01:12.768129+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
-  "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
+  "Decoración navideña": "2026-12-01T19:20:45.800728+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-12-01T08:01:17.396948+00:00",
   "Fitness en casa": "2026-12-01T16:15:45.740644+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T19:16:07.364910+00:00",
+ "next_at": "2026-12-01T19:47:49.864246+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1808,17 +1808,6 @@
    "title": "Razer BlackWidow V3 Tenkeyless (Yellow Switch) - Teclado Compacto para Juegos con interruptores mecánicos (Teclas ABS, iluminación RGB Chroma) QWERTY Teclado ES | Negro",
    "v": []
   },
-  "B099DXRF1G": {
-   "c": "Cargadores y baterías",
-   "d": 41,
-   "e": "🔌",
-   "m": 376,
-   "p": 21.18,
-   "s": "ofertas",
-   "t": "2026-11-17T19:16:31.786783+00:00",
-   "title": "VRURC Bateria Externa 20000mAh Carga Rapida Powerbank con 4 Cable Integrado",
-   "v": []
-  },
   "B09B13XFGY": {
    "c": "Barras de sonido",
    "d": 31,
@@ -2435,17 +2424,6 @@
    "s": "ambas",
    "t": "2026-11-24T16:01:38.919471+00:00",
    "title": "Nenuco Agua de Colonia, Fragancia Original, con Menos Alcohol, Formato Ahorro 1100 ml",
-   "v": []
-  },
-  "B0CDHC6HXX": {
-   "c": "Domótica",
-   "d": 33,
-   "e": "💡",
-   "m": 375,
-   "p": 66.99,
-   "s": "ofertas",
-   "t": "2026-11-17T18:48:48.388803+00:00",
-   "title": "Philips Hue Enchufes Inteligentes para Lámparas No Inteligentes, Pack de 3",
    "v": []
   },
   "B0CF8X4H77": {
@@ -3614,6 +3592,17 @@
    "s": "ofertas",
    "t": "2026-11-18T20:31:30.460320+00:00",
    "title": "Samsung Galaxy S25 FE 512GB, Teléfono Móvil con IA, Marco Ligero 7,5mm, Pantalla FHD+ 6,7\", Cámara 50MP, Exynos 2400, 8GB RAM, Garantía Fabricante 3 Años+1 Año Extra, Negro Intenso (Versión Española)",
+   "v": []
+  },
+  "B0FLPVY5GZ": {
+   "c": "Decoración navideña",
+   "d": 25,
+   "e": "🎄",
+   "m": 824,
+   "p": 29.99,
+   "s": "ofertas",
+   "t": "2026-12-01T19:21:28.525064+00:00",
+   "title": "Calendario Adviento 2026 Mujer, Chakra Velas Aromáticas Con Minerales, Calendario Adviento Piedras Naturales para Yoga Meditacion Reiki, Navidad Regalos para Friends Mujeres Novias Mamás",
    "v": []
   },
   "B0FLQDCR7X": {
@@ -4894,18 +4883,6 @@
    "r": 4.6,
    "t": "2026-12-01T16:45:47.324544+00:00",
    "title": "e.l.f. SKIN - Hidratante de gel hidratante, hidrata e hidrata la piel, fácil y de rápida absorción, vegano y no testado en animales"
-  },
-  {
-   "a": "B0FWCTL8CW",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71JwSTiCNoL._AC_UL320_.jpg",
-   "n": 60,
-   "op": 131.99,
-   "p": 99.0,
-   "r": 4.7,
-   "t": "2026-12-01T16:15:45.740644+00:00",
-   "title": "MSI PRO MP273WA E14A Monitor profesional de 27\" FHD"
   }
  ],
  "store_skip": {
@@ -4925,6 +4902,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 24
+  "n": 25
  }
 }
