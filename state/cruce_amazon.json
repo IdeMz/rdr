@@ -4659,26 +4659,6 @@
     ]
    }
   },
-  "37600255328": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": 49.99,
-   "amz_median": null,
-   "amz_price": 36.09,
-   "amz_title": "Logitech G G402 Hyperion Fury Ratón Gaming con Cable",
-   "asin": "B00LFBEOUA",
-   "disponible": true,
-   "ean": "5099206051775",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 36.09 frente a 37.67",
-   "name": "Logitech Hyperion Fury G402 4000 DPI Ratón gaming",
-   "pp_drop": 23,
-   "pp_median": 48.94,
-   "pp_price": 37.67,
-   "t": "2026-11-17T22:50:28.729529+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "37600255358": {
    "ahorro_vs_amazon": -35,
    "amz_low30": null,
@@ -5048,24 +5028,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "38992135779": {
-   "ahorro_vs_amazon": 9,
+   "ahorro_vs_amazon": 13,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 349.99,
+   "amz_price": 367.95,
    "amz_title": "TCL NXTPAPER 14 WiFi - Tablet de 14.25\" 2.4K, Octa-Core, 8GB de RAM (+8GB Extensión RAM), Memoria de 256GB, 10000 mAh de Batería, Carga rápida 33W, Android 14, ",
    "asin": "B0DB1NG88R",
    "disponible": true,
    "ean": "4894461994673",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "solo 9 % por debajo del habitual en Amazon (349.99)",
+   "motivo": "13 % por debajo del habitual en Amazon (367.95)",
    "name": "TCL NXTPAPER 14 WiFi 8GB/256GB Gris 14,3 pulgadas 8MP 10000mAh Tablet",
    "pp_drop": 18,
    "pp_median": 389.9,
    "pp_price": 319.9,
-   "t": "2026-11-29T23:05:26.851710+00:00",
+   "t": "2026-12-01T23:05:38.724927+00:00",
    "v": 3,
-   "veredicto": "dudoso"
+   "veredicto": "oferta_real"
   },
   "39108444502": {
    "ahorro_vs_amazon": 23,
@@ -5463,26 +5443,6 @@
    "t": "2026-11-30T15:31:05.461872+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "41887696313": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 305.0,
-   "amz_title": "Samsung Galaxy Watch8 (44 mm, LTE) Graphite",
-   "asin": "B0FK1XJBD9",
-   "disponible": true,
-   "ean": "8806097480921",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (305.00)",
-   "name": "Samsung Galaxy Watch8 L335 44 mm LTE Gris Oscuro 1,47 pulgadas AMOLED GPS 5ATM",
-   "pp_drop": 15,
-   "pp_median": 299.95,
-   "pp_price": 253.95,
-   "t": "2026-11-17T23:05:21.933104+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "41955007624": {
    "ahorro_vs_amazon": 24,
@@ -8468,26 +8428,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186022867": {
-   "ahorro_vs_amazon": 28,
-   "amz_low30": 73.79,
-   "amz_median": 81.99,
-   "amz_price": 65.59,
-   "amz_title": "EMEET Cámara Web 4K S600L, 4 Modos de Iluminación, Efecto Arcoíris, Sensor de 1/2\", Imágenes con IA, PDAF de 0.2 s, 2 Micrófonos, Control Giratorio, Webcam 4K c",
-   "asin": "B0GCBLLVYC",
-   "disponible": true,
-   "ean": "6971337725901",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (81.99)",
-   "name": "EMEET SmartCam S600L con Aro de Luz 4K 30fps 2 Micrófonos Negro autoenfoque Webcam",
-   "pp_drop": 21,
-   "pp_median": 74.95,
-   "pp_price": 59.35,
-   "t": "2026-11-17T22:50:28.729529+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46186023051": {
    "ahorro_vs_amazon": 54,
    "amz_low30": null,
@@ -9252,26 +9192,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239685068": {
-   "ahorro_vs_amazon": 38,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 599.99,
-   "amz_title": "SIEMENS, Cafetera superautomática EQ500 iAroma, Negro, TP551E07",
-   "asin": "B0GZL6RZ7Z",
-   "disponible": true,
-   "ean": "4242003927786",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "38 % por debajo del habitual en Amazon (599.99)",
-   "name": "Siemens EQ500 TP511R01 Molinillo Cerámico Integrado Negro 1500W 1,9 L 15 bares Cafetera superautomática",
-   "pp_drop": 14,
-   "pp_median": 428.99,
-   "pp_price": 369.0,
-   "t": "2026-11-17T23:05:21.933104+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46239685084": {
    "ahorro_vs_amazon": -22,
    "amz_low30": null,
@@ -10006,28 +9926,6 @@
    "t": "2026-11-27T00:20:32.263469+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599139490": {
-   "ean": "0199251521225",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Mini PC HP Z2 G1a Wolf Pro Security Edition 32GB/1TB Negro SSD WiFi 7",
-   "pp_drop": 11,
-   "pp_median": 2527.94,
-   "pp_price": 2243.95,
-   "t": "2026-11-17T22:50:28.729529+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "HP EliteDesk 800 G5 Mini+Monitor, Core i5, 8 GB, 256 GB (Reacondicionado)",
-     "HP Mini PC Ordenador de Sobremesa Z2 Mini G3, Procesador Core i7‑7700, Memoria RAM 16GB DDR4, SSD 51",
-     "HP Pro Mini 400 G9 Intel? Core? i7-13700T (A1JT7ES#ABD)"
-    ]
-   }
   },
   "46599139604": {
    "ahorro_vs_amazon": null,
@@ -10955,7 +10853,7 @@
    "pp_drop": 15,
    "pp_median": 1385.95,
    "pp_price": 1172.82,
-   "t": "2026-11-29T23:05:26.851710+00:00",
+   "t": "2026-12-01T23:05:38.724927+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12175,14 +12073,14 @@
    }
   }
  },
- "night_at": "2026-12-01T22:35:27.612114+00:00",
+ "night_at": "2026-12-01T23:05:38.724927+00:00",
  "resumen": {
   "amazon_mas_barato": 23,
-  "dudoso": 2,
+  "dudoso": 1,
   "no_esta": 26,
-  "oferta_real": 18,
+  "oferta_real": 19,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T22:35:27.612114+00:00"
+ "updated": "2026-12-01T23:05:38.724927+00:00"
 }
