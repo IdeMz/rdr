@@ -3239,6 +3239,13 @@
     ]
    }
   },
+  "6972467714698": {
+   "a": "B0D78NVZWJ",
+   "t": "2026-12-01T20:20:44.623296+00:00",
+   "title": "AOCHUAN XE AI Gimbal Estabilizador para Móvil, Seguimiento IA sin App, Estabilizador Plegable de 3 Ejes, Modo Inception 360°, Control de Gestos, para iPhone y A",
+   "v": 3,
+   "via": "nombre"
+  },
   "6972476160066": {
    "a": "",
    "t": "2026-11-27T21:15:42.612919+00:00",
@@ -7341,26 +7348,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45956991042": {
-   "ahorro_vs_amazon": -97,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 14.21,
-   "amz_title": "SteelSeries Rival 3 Gen 2 - Raton Gaming - Sensor óptico TrueMove Core de 8500 dpi - Durabilidad de 60 M de clics - Baja latencia - 77g de Peso - Deslizadores 1",
-   "asin": "B0F5QBSRDR",
-   "disponible": true,
-   "ean": "5707119059961",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 14.21 frente a 27.95",
-   "name": "SteelSeries Rival 3 Gen 2 Interruptores Mecánicos 8500 DPI 6 botones USB 106 g Ratón gaming",
-   "pp_drop": 28,
-   "pp_median": 38.95,
-   "pp_price": 27.95,
-   "t": "2026-11-17T20:15:50.874512+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45956991055": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9681,11 +9668,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2368499 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2132902 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-12-01T14:15:39.627620+00:00",
+   "t": "2026-12-01T20:20:44.623296+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9862,6 +9849,26 @@
      "Mibro GS Pro 2 Smartwatch Hombre Correr, GPS, Batería de 20 Días, Dark Gray"
     ]
    }
+  },
+  "46599139067": {
+   "ahorro_vs_amazon": 59,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 119.0,
+   "amz_title": "AOCHUAN XE AI Gimbal Estabilizador para Móvil, Seguimiento IA sin App, Estabilizador Plegable de 3 Ejes, Modo Inception 360°, Control de Gestos, para iPhone y A",
+   "asin": "B0D78NVZWJ",
+   "disponible": true,
+   "ean": "6972467714698",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "59 % por debajo del habitual en Amazon (119.00)",
+   "name": "Gimbal AOCHUAN Smart X2 Blanco 3 Ejes Sensor IA Seguimiento Facial Plegable",
+   "pp_drop": 27,
+   "pp_median": 66.99,
+   "pp_price": 48.99,
+   "t": "2026-12-01T20:20:44.623296+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599139072": {
    "ean": "6972467710218",
@@ -10107,26 +10114,6 @@
    "pp_median": 118.96,
    "pp_price": 50.95,
    "t": "2026-11-27T13:05:37.929990+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46599139844": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
-   "amz_median": 48.99,
-   "amz_price": 44.2,
-   "amz_title": "ASUS ROG Gladius II Core - Ratón de Gaming por Cable Ligero y ergonómico Equipado con un Sensor de 6200 PPP, interruptores Desmontables e iluminación Aura Sync",
-   "asin": "B07V6WWGST",
-   "disponible": true,
-   "ean": "4718017329729",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 44.20 frente a 50.95",
-   "name": "ASUS ROG Gladius II Core 6200 DPI RGB Negro 6 botones USB 92 g Ratón gaming",
-   "pp_drop": 24,
-   "pp_median": 66.95,
-   "pp_price": 50.95,
-   "t": "2026-11-17T20:15:50.874512+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12178,9 +12165,9 @@
   "amazon_mas_barato": 22,
   "dudoso": 2,
   "no_esta": 26,
-  "oferta_real": 17,
+  "oferta_real": 18,
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-01T19:50:45.712000+00:00"
+ "updated": "2026-12-01T20:20:44.623296+00:00"
 }
