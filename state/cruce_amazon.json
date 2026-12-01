@@ -5023,7 +5023,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-12-01T15:45:51.080649+00:00",
+   "t": "2026-12-01T22:05:26.519923+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -6826,26 +6826,6 @@
    "pp_median": 897.95,
    "pp_price": 584.95,
    "t": "2026-11-19T11:05:31.132875+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "45626822190": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 2431.41,
-   "amz_title": "Palit GeForce RTX 5080 Infinity 3 (16GB GDDR7/PCI Express 5.0/2617MHz/30000MHz)",
-   "asin": "B0H41J37CR",
-   "disponible": true,
-   "ean": "4710562245769",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (2431.41)",
-   "name": "Palit GeForce RTX 5080 Infinity 3 16GB GDDR7 Tarjeta gráfica",
-   "pp_drop": 12,
-   "pp_median": 2285.94,
-   "pp_price": 2011.95,
-   "t": "2026-11-17T22:05:22.962766+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12215,7 +12195,7 @@
    }
   }
  },
- "night_at": "2026-12-01T06:50:36.931537+00:00",
+ "night_at": "2026-12-01T22:05:26.519923+00:00",
  "resumen": {
   "amazon_mas_barato": 23,
   "dudoso": 2,
@@ -12224,5 +12204,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T21:30:56.111618+00:00"
+ "updated": "2026-12-01T22:05:26.519923+00:00"
 }
