@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
-  "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
+  "Colchones y almohadas": "2026-12-01T13:45:40.541569+00:00",
   "Componentes PC": "2026-12-01T07:01:06.197106+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
   "Cuidado del cabello": "2026-12-01T09:01:12.768129+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T13:44:12.022382+00:00",
+ "next_at": "2026-12-01T14:12:10.319750+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -981,17 +981,6 @@
    "s": "ambas",
    "t": "2026-11-27T12:36:08.346185+00:00",
    "title": "Philips Lumea serie 8000, dispositivo de depilación IPL, alternativa de depilación láser, tecnología SenseIQ, 4 accesorios para el cuerpo, lápiz recortador compacto satén, BRI949/00",
-   "v": []
-  },
-  "B07J9N9ZP4": {
-   "c": "",
-   "d": 24,
-   "e": "",
-   "m": 365,
-   "manual": true,
-   "p": 82.19,
-   "t": "2026-11-17T13:30:56.570674+00:00",
-   "title": "Bering 14526 Reloj de Cuarzo para Mujer con Caja de Acero Inoxidable de 26 mm y Esfera, Correa milanesa, Cristal de Zafiro y Resistencia al Agua de 3 ATM",
    "v": []
   },
   "B07JHL9L89": {
@@ -2801,6 +2790,17 @@
    "s": "ofertas",
    "t": "2026-11-27T21:16:24.447096+00:00",
    "title": "Beats Pill Altavoz Bluetooth - 24 h de batería - Champán",
+   "v": []
+  },
+  "B0D4YZ3WQ7": {
+   "c": "Colchones y almohadas",
+   "d": 20,
+   "e": "🛏️",
+   "m": 813,
+   "p": 20.89,
+   "s": "ambas",
+   "t": "2026-12-01T13:46:14.495729+00:00",
+   "title": "DUÉRMETE ONLINE - Almohada Viscoelástica Aloe Vera Visco | Máximo Confort y Excelente Adaptabilidad con Propiedades Antiestrés | 90 x 40 cm",
    "v": []
   },
   "B0D6FY1MKJ": {
@@ -4818,6 +4818,18 @@
  },
  "reserve": [
   {
+   "a": "B0DTJ32XXM",
+   "c": "Colchones y almohadas",
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/81gu42jgmBL._AC_UL320_.jpg",
+   "n": 153,
+   "op": 35.95,
+   "p": 29.99,
+   "r": 4.5,
+   "t": "2026-12-01T13:45:40.541569+00:00",
+   "title": "Almohada Viscoelástica 70x50 cm Rellenable Ajusta Firmeza y Altura"
+  },
+  {
    "a": "B0F7ZGDDCX",
    "c": "Smartwatch",
    "e": "⌚",
@@ -4859,6 +4871,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 13
+  "n": 14
  }
 }

@@ -9575,24 +9575,24 @@
    "veredicto": "sin_precio"
   },
   "46256205688": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": 121.14,
+   "ahorro_vs_amazon": 25,
+   "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.99,
+   "amz_price": 131.27,
    "amz_title": "Corsair Scimitar Elite Wireless SE MMO Ratón para Juegos – Gunmetal",
    "asin": "B0F6NGCDFN",
    "disponible": true,
    "ean": "0840440492276",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 99.99 frente a 98.95",
+   "motivo": "25 % por debajo del habitual en Amazon (131.27)",
    "name": "Corsair Scimitar Elite Wireless SE 33000 DPI RGB Blanco 16 botones Ratón gaming inalámbrico",
-   "pp_drop": 50,
-   "pp_median": 196.95,
+   "pp_drop": 48,
+   "pp_median": 191.95,
    "pp_price": 98.95,
-   "t": "2026-11-29T12:30:54.687008+00:00",
+   "t": "2026-12-01T13:45:40.541569+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46256205834": {
    "ahorro_vs_amazon": 3,
@@ -11373,7 +11373,7 @@
    "pp_drop": 31,
    "pp_median": 1681.95,
    "pp_price": 1168.94,
-   "t": "2026-11-29T13:01:04.502151+00:00",
+   "t": "2026-12-01T13:45:40.541569+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12077,12 +12077,12 @@
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 20,
   "dudoso": 2,
   "no_esta": 22,
-  "oferta_real": 16,
+  "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T13:15:38.211540+00:00"
+ "updated": "2026-12-01T13:45:40.541569+00:00"
 }
