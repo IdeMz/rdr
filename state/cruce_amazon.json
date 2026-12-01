@@ -4617,26 +4617,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "37600256522": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "WD Elements 8 TB Disco duro externo de escritorio, Compatibilidad USB 3.0, Plug-and-Play solución para un fácil almacenamiento adicional de tus fotos, música, v",
-   "asin": "B07FNK6QMT",
-   "disponible": true,
-   "ean": "0718037863634",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "WD Elements 8TB Negro USB 3.0 3,5 pulgadas Disco duro externo",
-   "pista": "2351022 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 13,
-   "pp_median": 290.94,
-   "pp_price": 252.38,
-   "t": "2026-11-17T06:05:20.554247+00:00",
-   "veredicto": "sin_precio"
-  },
   "37600256580": {
    "ean": "8434388361248",
    "lista": "to_verify",
@@ -9137,11 +9117,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Keychron M7 26000 DPI Blanco 5 botones 2.4GHz 66 g Ratón inalámbrico",
-   "pista": "1370763 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1539482 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 67.95,
    "pp_price": 50.95,
-   "t": "2026-12-01T00:05:26.678171+00:00",
+   "t": "2026-12-01T06:05:26.722508+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12108,7 +12088,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-01T05:35:29.736606+00:00",
+ "night_at": "2026-12-01T06:05:26.722508+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 2,
@@ -12117,5 +12097,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T05:35:29.736606+00:00"
+ "updated": "2026-12-01T06:05:26.722508+00:00"
 }
