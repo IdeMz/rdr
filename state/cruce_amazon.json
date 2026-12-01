@@ -2573,6 +2573,21 @@
     ]
    }
   },
+  "5905156109506": {
+   "a": "",
+   "t": "2026-12-01T18:46:08.919617+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "MERACH T25 Cinta de Correr, 10%/12% Inclinación Automática Cinta de Andar",
+     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
+     "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación"
+    ]
+   }
+  },
   "5905156109643": {
    "a": "",
    "t": "2026-11-26T21:15:40.564504+00:00",
@@ -5441,26 +5456,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "41887696317": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": 389.99,
-   "amz_price": 347.99,
-   "amz_title": "Samsung Galaxy LTE (2025) Ultra Smart Watch, tamaño de caja de 47 mm, azul - [Versiones italiano, húngaro, polaco, rumano, austriaco y suizo]",
-   "asin": "B0G6F2724R",
-   "disponible": true,
-   "ean": "8806097625285",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 347.99 frente a 359.95",
-   "name": "Samsung Galaxy Watch Ultra 2025 47 mm LTE Azul Titanio 1,5 pulgadas AMOLED GPS 8 días 10ATM",
-   "pp_drop": 17,
-   "pp_median": 432.95,
-   "pp_price": 359.95,
-   "t": "2026-11-17T18:45:48.491889+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "41955007624": {
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
@@ -7853,11 +7848,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Ultra 3 49mm GPS + Cellular Negro ECG NFC pagos Batería 72h",
-   "pista": "1483042 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1443838 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 912.95,
    "pp_price": 759.0,
-   "t": "2026-12-01T07:30:55.130195+00:00",
+   "t": "2026-12-01T18:46:08.919617+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12148,16 +12143,38 @@
      "6 en 1 Cinta de Correr Plegable, 9% Inclinación, 12KM/H, 2.5HP Cinta Andar"
     ]
    }
+  },
+  "46897587664": {
+   "ean": "5905156109506",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cinta de andar MERACH Negro 2.5HP 6.1km/h Inclinación 9% MR-T14",
+   "pp_drop": 19,
+   "pp_median": 394.94,
+   "pp_price": 319.95,
+   "t": "2026-12-01T18:46:08.919617+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "MERACH T25 Cinta de Correr, 10%/12% Inclinación Automática Cinta de Andar",
+     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
+     "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación"
+    ]
+   }
   }
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 2,
-  "no_esta": 25,
+  "no_esta": 26,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T18:15:55.448961+00:00"
+ "updated": "2026-12-01T18:46:08.919617+00:00"
 }
