@@ -3260,6 +3260,26 @@
    "title": "KOSPET Tank T3 Ultra 2 Reloj Inteligente Hombre GPS, Acero Inoxidable Bateria Larga Duracion Reloj Inteligente, 1,43'' AMOLED 5ATM Impermeable Smartwatch Hombre",
    "via": "nombre"
   },
+  "6975069309002": {
+   "a": "",
+   "t": "2026-12-01T15:45:51.080649+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "PETKIT Pura MAX 2 Arenero Gatos Autolimpiable, Inodoro para Gato, Arenero Autolimpiable para Gatos, ",
+     "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5",
+     "PETKIT PUROBOT MAX Pro 2 Arenero Gatos Autolimpiable, Entrada Mayor, Cámara AI, Arenero Autolimpiabl"
+    ],
+    "nombre": [
+     "PETKIT Forro de Inodoro para Gatos, para PUROBOT Ultra Arenero Gatos Autolimpiable, Alto Rendimiento",
+     "Alfombrilla de arena para gatos de repuesto para bandeja de gato automática – Repelente al agua, ant",
+     "NewKe Paquete de 2 almohadillas de arena para gatos PETKIT PURAMAX 2 caja"
+    ]
+   }
+  },
   "6975165000599": {
    "a": "",
    "t": "2026-12-01T01:20:36.581772+00:00",
@@ -4906,7 +4926,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-12-01T08:01:17.396948+00:00",
+   "t": "2026-12-01T15:45:51.080649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9700,6 +9720,33 @@
     ]
    }
   },
+  "46599138621": {
+   "ean": "6975069309002",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Alfombrilla para arenero Petkit Purobot Ultra Impermeable Oxford 300D",
+   "pp_drop": 50,
+   "pp_median": 59.99,
+   "pp_price": 29.95,
+   "t": "2026-12-01T15:45:51.080649+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "PETKIT Pura MAX 2 Arenero Gatos Autolimpiable, Inodoro para Gato, Arenero Autolimpiable para Gatos, ",
+     "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5",
+     "PETKIT PUROBOT MAX Pro 2 Arenero Gatos Autolimpiable, Entrada Mayor, Cámara AI, Arenero Autolimpiabl"
+    ],
+    "nombre": [
+     "PETKIT Forro de Inodoro para Gatos, para PUROBOT Ultra Arenero Gatos Autolimpiable, Alto Rendimiento",
+     "Alfombrilla de arena para gatos de repuesto para bandeja de gato automática – Repelente al agua, ant",
+     "NewKe Paquete de 2 almohadillas de arena para gatos PETKIT PURAMAX 2 caja"
+    ]
+   }
+  },
   "46599138672": {
    "ahorro_vs_amazon": 17,
    "amz_low30": 229.99,
@@ -11999,10 +12046,10 @@
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 2,
-  "no_esta": 22,
+  "no_esta": 23,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T15:15:41.901304+00:00"
+ "updated": "2026-12-01T15:45:51.080649+00:00"
 }
