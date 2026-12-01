@@ -17,7 +17,7 @@
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
-  "Componentes PC": "2026-11-27T15:05:34.336700+00:00",
+  "Componentes PC": "2026-12-01T07:01:06.197106+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
   "Cuidado del cabello": "2026-11-27T15:05:34.336700+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-11-30T22:15:12.930050+00:00",
+ "next_at": "2026-12-01T07:28:51.602204+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -871,6 +871,17 @@
    "s": "busqueda",
    "t": "2026-11-21T13:01:40.444581+00:00",
    "title": "Moulinex Blend & Go, Batidora de vaso 300 W, Jarra de 1,3 L",
+   "v": []
+  },
+  "B07BLR16PB": {
+   "c": "Componentes PC",
+   "d": 30,
+   "e": "🧩",
+   "m": 800,
+   "p": 20.24,
+   "s": "ofertas",
+   "t": "2026-12-01T07:01:43.755995+00:00",
+   "title": "12V 30A Fuente de alimentación DC 30A 360W Adaptador Transformador Alimentación Conmutada para Impresoras 3D, CCTV, Tira LED Luces, Industrial",
    "v": []
   },
   "B07CPXXK91": {
@@ -2756,17 +2767,6 @@
    "s": "ambas",
    "t": "2026-11-30T18:31:40.076029+00:00",
    "title": "NYX PROFESSIONAL MAKEUP Rubor en polvo Buttermelt, resistente a la decoloración y a la transferencia, hasta 12 horas de uso, fórmula vegana - Feeling Butta",
-   "v": []
-  },
-  "B0CZ7GFP9C": {
-   "c": "Droguería",
-   "d": 43,
-   "e": "🧴",
-   "m": 350,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-11-16T21:46:05.418340+00:00",
-   "title": "Fairy Platinum Cápsulas Lavavajillas Para Máquina Limón, 126 Cápsulas",
    "v": []
   },
   "B0CZXWGK79": {
@@ -4801,28 +4801,16 @@
  },
  "reserve": [
   {
-   "a": "B0G4CNSZ35",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81HcZeCd5EL._AC_UL320_.jpg",
-   "n": 362,
-   "op": 669.0,
-   "p": 349.99,
-   "r": 4.2,
-   "t": "2026-11-30T21:45:42.003178+00:00",
-   "title": "Braun Depiladora Luz Pulsada Silk·Expert Pro 5, PL5321, Blanco/Oro"
-  },
-  {
-   "a": "B0FXMNMTL2",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/61zwQTgA92L._AC_UL320_.jpg",
-   "n": 299,
-   "op": 66.45,
-   "p": 47.49,
-   "r": 4.5,
-   "t": "2026-11-30T20:01:20.578655+00:00",
-   "title": "Calvin Klein Euphoria Bold Elixir Parfum Intense para Mujer"
+   "a": "B00KDC1PK4",
+   "c": "Componentes PC",
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71dGpOLDeaL._AC_UY218_.jpg",
+   "n": 368,
+   "op": 12.09,
+   "p": 8.71,
+   "r": 4.6,
+   "t": "2026-12-01T07:01:06.197106+00:00",
+   "title": "StarTech Alargador Alimentación 1m, C14 a C13, 10A, 18AWG, Negro (PXT1001M)"
   }
  ],
  "store_skip": {
@@ -4840,7 +4828,7 @@
  "summary_day": "2026-11-30",
  "tg_offset": 511048192,
  "x_copy": {
-  "day": "2026-11-30",
-  "n": 28
+  "day": "2026-12-01",
+  "n": 1
  }
 }
