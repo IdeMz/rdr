@@ -30,7 +30,7 @@
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-11-28T07:30:51.960611+00:00",
   "Herramientas": "2026-11-30T15:31:05.461872+00:00",
-  "Higiene personal": "2026-11-27T14:35:44.289056+00:00",
+  "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
   "Impresoras": "2026-11-28T08:30:57.743236+00:00",
   "Jardín": "2026-11-29T14:01:02.299432+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T07:28:51.602204+00:00",
+ "next_at": "2026-12-01T07:59:33.951203+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -156,6 +156,17 @@
    "s": "ambas",
    "t": "2026-11-25T18:02:12.913835+00:00",
    "title": "Brennenstuhl Super-Solid, Regleta de 8 Tomas con protección contra sobretensión (Regleta de enchufes múltiples con Cable de 2,5m e Interruptor - de policarbonato inastillable) Plata",
+   "v": []
+  },
+  "B001HK04BW": {
+   "c": "Higiene personal",
+   "d": 43,
+   "e": "🪥",
+   "m": 801,
+   "p": 7.98,
+   "s": "busqueda",
+   "t": "2026-12-01T07:31:47.951726+00:00",
+   "title": "Vichy Homme, Desodorante Roll-On Anti-Transpirante 72 H, 50 ml (Paquete de 4)",
    "v": []
   },
   "B002EX2Y6E": {
@@ -1994,17 +2005,6 @@
    "s": "ambas",
    "t": "2026-11-20T12:01:33.282153+00:00",
    "title": "INIU Cable USB C a USB C 100W, 2m Cable USB C PD QC Carga Rapida Cargador",
-   "v": []
-  },
-  "B09NQG78ND": {
-   "c": "Maquillaje",
-   "d": 36,
-   "e": "💄",
-   "m": 352,
-   "p": 7.99,
-   "s": "ofertas",
-   "t": "2026-11-17T07:01:49.849143+00:00",
-   "title": "Maybelline New York SuperStay Vinyl Ink Efecto Vinilo Fijo, 35 Cheeky",
    "v": []
   },
   "B09PV7LM3T": {
@@ -4782,6 +4782,10 @@
    "t": "2026-11-30T20:01:20.578655+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00763AAUO": {
+   "t": "2026-12-01T07:30:55.130195+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07M69276N": {
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4794,12 +4798,28 @@
    "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F14X81KY": {
+   "t": "2026-12-01T07:30:55.130195+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0G3TSD4FD": {
    "t": "2026-11-30T14:30:59.168671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B08R9NZ65K",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71CU32aTfPL._AC_UL320_.jpg",
+   "n": 2400,
+   "op": 18.6,
+   "p": 13.08,
+   "r": 4.7,
+   "t": "2026-12-01T07:30:55.130195+00:00",
+   "title": "Axe Dark Temptation Desodorante - 150 ml - Pack de 6, El embalaje puede variar"
+  },
   {
    "a": "B00KDC1PK4",
    "c": "Componentes PC",
@@ -4829,6 +4849,6 @@
  "tg_offset": 511048199,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 1
+  "n": 2
  }
 }
