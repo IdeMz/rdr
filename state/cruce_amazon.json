@@ -5811,22 +5811,22 @@
    "veredicto": "oferta_real"
   },
   "43985378931": {
-   "ahorro_vs_amazon": 35,
+   "ahorro_vs_amazon": 33,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 491.71,
+   "amz_price": 473.0,
    "amz_title": "HUION Kamvas Pro 16 Tablet gráfica 5080 lpi 344,16 x 193,59 mm USB Negro",
    "asin": "B0BXLZNTQ3",
    "disponible": true,
    "ean": "6930444801205",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "35 % por debajo del habitual en Amazon (491.71)",
+   "motivo": "33 % por debajo del habitual en Amazon (473.00)",
    "name": "Huion Kamvas Pro 16 GT156 Pantalla Laminada IPS 15,6\" Full HD - Tableta Gráfica",
    "pp_drop": 20,
    "pp_median": 399.0,
    "pp_price": 319.0,
-   "t": "2026-11-29T22:20:41.042449+00:00",
+   "t": "2026-12-01T22:35:27.612114+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -7676,26 +7676,6 @@
    "pp_median": 211.96,
    "pp_price": 174.95,
    "t": "2026-11-20T00:05:25.220828+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "45956992058": {
-   "ahorro_vs_amazon": 1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 76.59,
-   "amz_title": "Genesis Volante Gaming SEABORG 350 PC PS3 PS4 Xbox One Xbox 360 Switch",
-   "asin": "B08593L2ZQ",
-   "disponible": true,
-   "ean": "5901969425376",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 76.59 frente a 75.95",
-   "name": "Genesis Seaborg 350 Vibración 2 motores PC/PS4/Xbox/Switch Volante",
-   "pp_drop": 20,
-   "pp_median": 94.95,
-   "pp_price": 75.95,
-   "t": "2026-11-17T22:35:22.842725+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9782,7 +9762,7 @@
    "pp_drop": 22,
    "pp_median": 257.95,
    "pp_price": 200.94,
-   "t": "2026-11-29T22:20:41.042449+00:00",
+   "t": "2026-12-01T22:35:27.612114+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11870,7 +11850,7 @@
    "pp_drop": 34,
    "pp_median": 43.95,
    "pp_price": 28.96,
-   "t": "2026-11-29T22:20:41.042449+00:00",
+   "t": "2026-12-01T22:35:27.612114+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12195,7 +12175,7 @@
    }
   }
  },
- "night_at": "2026-12-01T22:05:26.519923+00:00",
+ "night_at": "2026-12-01T22:35:27.612114+00:00",
  "resumen": {
   "amazon_mas_barato": 23,
   "dudoso": 2,
@@ -12204,5 +12184,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T22:05:26.519923+00:00"
+ "updated": "2026-12-01T22:35:27.612114+00:00"
 }
