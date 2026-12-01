@@ -1953,6 +1953,13 @@
    "title": "GIGABYTE GeForce RTX 5070 WINDFORCE OC SFF 12G Tarjeta Gráfica - 12GB GDDR7, 192 bits, PCI-E 5.0, 2542 MHz Core Clock, 3 x DP 2.1a, 1 x HDMI 2.1b, NVIDIA DLSS 4",
    "via": "nombre"
   },
+  "4719331880743": {
+   "a": "B0GVZCM5S7",
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "title": "GIGABYTE A520M DS3H WIFI6E Placa Base – Compatible con CPUs AMD Ryzen 5000 Series AM4, hasta 4733 MHz DDR4 (OC), 1x PCIe 3.0 M.2, Wi-Fi 6E, LAN GbE, USB 3.2 Gen",
+   "v": 3,
+   "via": "ean"
+  },
   "4719692019981": {
    "a": "B08176M1KG",
    "t": "2026-11-20T23:35:25.778791+00:00",
@@ -3226,16 +3233,16 @@
   },
   "6975165000599": {
    "a": "",
-   "t": "2026-11-14T11:05:31.708608+00:00",
-   "v": 2,
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "v": 3,
    "vistos": {
     "ean": [
      "(sin resultados)"
     ],
     "nombre": [
+     "UREVO Foldi Mini 2 Cinta de Correr Plegable, Motor Sin Escobillas de 2,5 CV, hasta 10 km/h, Capacida",
      "UREVO Cinta de Correr Plegable 2 en 1 con aplicación para el hogar",
-     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
-     "UREVO CyberPad Smart Walking Pad - Cinta de correr de escritorio con inclinación automática del 14% "
+     "UREVO Walking Pad, Cinta de Andar, Cinta de Correr Debajo Escritorio, Ultra Delgado y Silencioso par"
     ]
    }
   },
@@ -3251,6 +3258,21 @@
    "title": "Linsoul Kiwi Ears Cadenza Controlador Dinámico de Berlilio de 10Mm IEM",
    "v": 3,
    "via": "ean"
+  },
+  "6975755967486": {
+   "a": "",
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "FLEXTAILGEAR Zero Lantern, Linterna Portátil para Camping de 56g Superligera, Recargable de 1100 mAh",
+     "FLEXTAILGEAR MAX Pump 3 Bomba Eléctrica con Linterna de 3 Niveles, 500 l/min, 5,0 kPa, 6 Boquillas, ",
+     "FLEXTAILGEAR Tiny Helio Linterna Frontal LED Recargable, 600 Lúmenes Ultrabrillantes, 6 Modos, Haz A"
+    ]
+   }
   },
   "6976057790239": {
    "a": "B0H2DMTC5Z",
@@ -5966,25 +5988,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45030146601": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 99.0,
-   "amz_title": "Nothing Ear (Open) Auriculares inalambricos Bluetooth con Tecnología Open Sound, Dos micrófonos + Clear Voice por IA, 30 Horas de reproducción de música y EQ av",
-   "asin": "B0DBJ2CRV4",
-   "disponible": true,
-   "ean": "6974434223448",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (99.00)",
-   "name": "Nothing Ear (open) Bluetooth 5.3 30h IP54 Auriculares inalámbricos",
-   "pp_drop": 12,
-   "pp_median": 96.99,
-   "pp_price": 84.99,
-   "t": "2026-11-17T01:20:27.817734+00:00",
-   "veredicto": "oferta_real"
-  },
   "45075379265": {
    "ean": "4894461950730",
    "lista": "candidates",
@@ -6922,6 +6925,26 @@
      "ASUS Dual NVIDIA GeForce RTX 3060 V2 - Tarjeta gráfica Gaming (PCIe 4.0, 12 GB GDDR6, HDMI 2.1, Disp"
     ]
    }
+  },
+  "45948306619": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 95.8,
+   "amz_title": "GIGABYTE A520M DS3H WIFI6E Placa Base – Compatible con CPUs AMD Ryzen 5000 Series AM4, hasta 4733 MHz DDR4 (OC), 1x PCIe 3.0 M.2, Wi-Fi 6E, LAN GbE, USB 3.2 Gen",
+   "asin": "B0GVZCM5S7",
+   "disponible": true,
+   "ean": "4719331880743",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (95.80)",
+   "name": "Gigabyte A520M DS3H WIFI6E AMD A520 AM4 DDR4 Micro ATX Placa base",
+   "pp_drop": 22,
+   "pp_median": 94.95,
+   "pp_price": 74.43,
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45948306649": {
    "ahorro_vs_amazon": -3,
@@ -9384,6 +9407,28 @@
    "t": "2026-11-30T14:01:10.924681+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46239685496": {
+   "ean": "6975755967486",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Flextail Zero 1200 Negra USB-C IP67 1200 lúmenes 900mAh Linterna LED recargable",
+   "pp_drop": 27,
+   "pp_median": 43.95,
+   "pp_price": 31.94,
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "FLEXTAILGEAR Zero Lantern, Linterna Portátil para Camping de 56g Superligera, Recargable de 1100 mAh",
+     "FLEXTAILGEAR MAX Pump 3 Bomba Eléctrica con Linterna de 3 Niveles, 500 l/min, 5,0 kPa, 6 Boquillas, ",
+     "FLEXTAILGEAR Tiny Helio Linterna Frontal LED Recargable, 600 Lúmenes Ultrabrillantes, 6 Modos, Haz A"
+    ]
+   }
   },
   "46239685512": {
    "ahorro_vs_amazon": 1,
@@ -12028,25 +12073,25 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46693747965": {
-   "ean": "4260499852771",
+  "46725327773": {
+   "ean": "6975165000599",
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Subwoofer de coche Blaupunkt GTw 190 A-24 Activo 80W RMS Negro",
-   "pp_drop": 10,
-   "pp_median": 219.95,
-   "pp_price": 198.95,
-   "t": "2026-11-17T01:20:27.817734+00:00",
-   "v": 2,
+   "name": "Cinta de correr UREVO Strol 2E Negro Plegable 2,5CV 10km/h",
+   "pp_drop": 17,
+   "pp_median": 299.0,
+   "pp_price": 248.99,
+   "t": "2026-12-01T01:20:36.581772+00:00",
+   "v": 3,
    "veredicto": "no_esta",
    "vistos": {
     "ean": [
-     "Blaupunkt GTW190A-24V, Altavoz de subgraves Activo bajo el Asiento de 150 vatios"
+     "(sin resultados)"
     ],
     "nombre": [
-     "Blaupunkt GTw 190 A | Subwoofer Activo de 150 W de Potencia máxima, Compacto, subwoofer bajo el Suel",
-     "Blaupunkt GTB 8200 A - Subwoofer para Coche (Activo, 75W, 30-200 Hz, RCA, MDF, 25 cm)",
-     "Subwoofer Activo Bajo Asiento 1200 W, 10\", RGB"
+     "UREVO Foldi Mini 2 Cinta de Correr Plegable, Motor Sin Escobillas de 2,5 CV, hasta 10 km/h, Capacida",
+     "UREVO Cinta de Correr Plegable 2 en 1 con aplicación para el hogar",
+     "UREVO Walking Pad, Cinta de Andar, Cinta de Correr Debajo Escritorio, Ultra Delgado y Silencioso par"
     ]
    }
   },
@@ -12171,14 +12216,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-01T01:05:30.149594+00:00",
+ "night_at": "2026-12-01T01:20:36.581772+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 2,
-  "no_esta": 21,
-  "oferta_real": 19,
+  "no_esta": 23,
+  "oferta_real": 20,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T01:05:30.149594+00:00"
+ "updated": "2026-12-01T01:20:36.581772+00:00"
 }
