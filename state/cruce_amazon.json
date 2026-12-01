@@ -1180,6 +1180,21 @@
    "title": "Thrustmaster T16000M FCS HOTAS - Pack Joystick y Acelerador - PC",
    "via": "ean"
   },
+  "3362934004620": {
+   "a": "",
+   "t": "2026-12-01T00:50:39.361931+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Thrustmaster TFRP T.Flight Rudder Pedals - PS5, XBOX y PC",
+     "Thrustmaster Pedales Raceline III LC Load Cell - PS5, XBOX y PC, Raceline Pedals III LC Edition",
+     "Logitech G Saitek Pro Flight Rudder Pedals"
+    ]
+   }
+  },
   "3362934112295": {
    "a": "B09834HL7F",
    "t": "2026-11-22T00:05:27.168899+00:00",
@@ -5447,24 +5462,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "42910824055": {
-   "ahorro_vs_amazon": 9,
+   "ahorro_vs_amazon": 25,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 58.35,
+   "amz_price": 71.07,
    "amz_title": "Pokémon Legends: Z-A - Nintendo Switch 2 Edition",
    "asin": "B0FBMC37JM",
    "disponible": true,
    "ean": "0045496513016",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "antes 69.95 en PowerPlanet, pero en Amazon suele estar a 58.35",
+   "motivo": "25 % por debajo del habitual en Amazon (71.07)",
    "name": "Leyendas Pokémon: Z-A - Nintendo Switch",
    "pp_drop": 24,
    "pp_median": 69.95,
    "pp_price": 53.39,
-   "t": "2026-11-24T01:05:24.134016+00:00",
+   "t": "2026-12-01T00:50:39.361931+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "43041482733": {
    "ahorro_vs_amazon": 59,
@@ -8518,7 +8533,7 @@
    "pp_drop": 30,
    "pp_median": 83.95,
    "pp_price": 58.95,
-   "t": "2026-11-29T00:50:33.175424+00:00",
+   "t": "2026-12-01T00:50:39.361931+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9602,25 +9617,6 @@
    "t": "2026-11-22T10:30:56.212290+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46247662107": {
-   "ahorro_vs_amazon": 4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 73.65,
-   "amz_title": "JABRA Link 370 UC ACCS",
-   "asin": "B074PM991B",
-   "disponible": true,
-   "ean": "5706991019599",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 4 % por debajo del habitual en Amazon (73.65)",
-   "name": "Adaptador Jabra Link 370 UC Bluetooth 4.2 USB Dongle",
-   "pp_drop": 13,
-   "pp_median": 81.95,
-   "pp_price": 70.95,
-   "t": "2026-11-17T00:50:28.547812+00:00",
-   "veredicto": "dudoso"
   },
   "46256205677": {
    "ahorro_vs_amazon": 31,
@@ -11216,25 +11212,6 @@
     ]
    }
   },
-  "46599142124": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 59.88,
-   "amz_title": "JATA JEEX1236 - Exprimidor de Naranjas Eléctrico Doble Cono 1100 W | Cuerpo de acero inoxidable | Sistema antigoteo | Piezas desmontables y lavables | Brazo art",
-   "asin": "B0FY3RB7T8",
-   "disponible": true,
-   "ean": "8421078040040",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (59.88)",
-   "name": "Jata JEEX1236 Dual con Brazo 1100W 2 conos simultáneos Exprimidor",
-   "pp_drop": 14,
-   "pp_median": 58.95,
-   "pp_price": 50.95,
-   "t": "2026-11-17T00:50:28.547812+00:00",
-   "veredicto": "oferta_real"
-  },
   "46599142366": {
    "ean": "4020628540203",
    "lista": "candidates",
@@ -12002,6 +11979,28 @@
    "v": 3,
    "veredicto": "dudoso"
   },
+  "46599145177": {
+   "ean": "3362934004620",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Kit de célula de carga para pedales Thrustmaster Raceline LC Upgrade Negro",
+   "pp_drop": 19,
+   "pp_median": 182.95,
+   "pp_price": 148.95,
+   "t": "2026-12-01T00:50:39.361931+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Thrustmaster TFRP T.Flight Rudder Pedals - PS5, XBOX y PC",
+     "Thrustmaster Pedales Raceline III LC Load Cell - PS5, XBOX y PC, Raceline Pedals III LC Edition",
+     "Logitech G Saitek Pro Flight Rudder Pedals"
+    ]
+   }
+  },
   "46599145192": {
    "ean": "6948052904256",
    "lista": "candidates",
@@ -12232,14 +12231,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-01T00:35:29.824380+00:00",
+ "night_at": "2026-12-01T00:50:39.361931+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 2,
-  "no_esta": 20,
-  "oferta_real": 18,
-  "pvpr_inflado": 6,
+  "no_esta": 21,
+  "oferta_real": 19,
+  "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T00:35:29.824380+00:00"
+ "updated": "2026-12-01T00:50:39.361931+00:00"
 }
