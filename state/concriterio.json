@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-11-28T15:01:04.744991+00:00",
   "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
   "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
-  "Almacenamiento": "2026-11-30T11:01:12.886236+00:00",
+  "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
   "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
   "Auriculares": "2026-11-30T14:01:10.924681+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T20:47:35.703527+00:00",
+ "next_at": "2026-12-01T21:19:24.387042+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1995,6 +1995,17 @@
    "title": "Govee Lámpara de Pie LED, RGBIC Lámpara Regulable 2700-6500K, Color Negro",
    "v": []
   },
+  "B09X7CXWQQ": {
+   "c": "Almacenamiento",
+   "d": 19,
+   "e": "💾",
+   "m": 827,
+   "p": 20.99,
+   "s": "busqueda",
+   "t": "2026-12-01T20:51:04.634608+00:00",
+   "title": "SanDisk 64 GB Extreme tarjeta de memoria microSDXC para drones y cámaras de acción+adaptador SD+RescuePRO Deluxe, hasta 170 MB/s, Clase A2 de rendimiento de las aplicaciones, UHS-I, Class 10, U3 y V30",
+   "v": []
+  },
   "B09X7DNF6G": {
    "c": "Almacenamiento",
    "d": 31,
@@ -2578,18 +2589,6 @@
    "s": "busqueda",
    "t": "2026-12-01T14:16:22.358679+00:00",
    "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
-   "v": []
-  },
-  "B0CQ53RVTW": {
-   "c": "Altavoces",
-   "d": 38,
-   "e": "🔊",
-   "m": 379,
-   "p": 79.99,
-   "pa": 89.99,
-   "s": "ambas",
-   "t": "2026-11-17T20:46:20.012059+00:00",
-   "title": "Soundcore Boom 2 Altavoz Bluetooth Potente 80 W, 24 h, IPX7",
    "v": []
   },
   "B0CQ5FYZY3": {
@@ -4906,6 +4905,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 27
+  "n": 28
  }
 }

@@ -3178,6 +3178,13 @@
     ]
    }
   },
+  "6971974622403": {
+   "a": "B07G4HWRQM",
+   "t": "2026-12-01T20:50:38.497965+00:00",
+   "title": "Dangbei N3 MAX - Proyector de vídeo 4K con soporte, Smart 1080P Full HD, 1000 ANSI, proyector doméstico portátil oficial Netflix para exterior/montaje en techo,",
+   "v": 3,
+   "via": "ean"
+  },
   "6972147076948": {
    "a": "B0FFT2ZCBP",
    "t": "2026-11-14T17:55:30.798523+00:00",
@@ -5411,22 +5418,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "41671554603": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": 109.99,
+   "ahorro_vs_amazon": 32,
+   "amz_low30": null,
    "amz_median": null,
-   "amz_price": 104.49,
+   "amz_price": 131.99,
    "amz_title": "Tribit StormBox Lava Altavoz Bluetooth Portátil, 80 W, IP67 impermeable",
    "asin": "B0DZ1SLF67",
    "disponible": true,
    "ean": "6934911796315",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (109.99)",
+   "motivo": "32 % por debajo del habitual en Amazon (131.99)",
    "name": "Tribit StormBox Lava 80W 24h IP67 Altavoz Bluetooth 5.4",
    "pp_drop": 22,
    "pp_median": 115.95,
    "pp_price": 89.95,
-   "t": "2026-11-29T19:30:54.559292+00:00",
+   "t": "2026-12-01T20:50:38.497965+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -6465,6 +6472,27 @@
      "Kingston FURY Renegade 2000G PCIe 4.0 NVMe SSD W/Disipador térmico, Para jugadores, entusiastas y su"
     ]
    }
+  },
+  "45403202074": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Dangbei N3 MAX - Proyector de vídeo 4K con soporte, Smart 1080P Full HD, 1000 ANSI, proyector doméstico portátil oficial Netflix para exterior/montaje en techo,",
+   "asin": "B07G4HWRQM",
+   "disponible": true,
+   "ean": "6971974622403",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Dangbei N3 Max 1080p Full HD 1000 ISO Lúmenes DLP LED VIDAA OS Netflix corrección trapezoidal automática 26dB Proyector",
+   "pista": "1566646 bytes; 30 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 17,
+   "pp_median": 428.95,
+   "pp_price": 353.95,
+   "t": "2026-12-01T20:50:38.497965+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "45403202111": {
    "ahorro_vs_amazon": -1,
@@ -12167,7 +12195,7 @@
   "no_esta": 26,
   "oferta_real": 18,
   "pvpr_inflado": 5,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-01T20:20:44.623296+00:00"
+ "updated": "2026-12-01T20:50:38.497965+00:00"
 }
