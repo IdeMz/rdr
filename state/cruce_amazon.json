@@ -4806,7 +4806,7 @@
    "pp_drop": 44,
    "pp_median": 251.95,
    "pp_price": 139.95,
-   "t": "2026-11-29T13:01:04.502151+00:00",
+   "t": "2026-12-01T14:15:39.627620+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8582,26 +8582,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186025334": {
-   "ahorro_vs_amazon": -38,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 36.8,
-   "amz_title": "Moulinex Inicio Compact, plancha de paninis y grill, placas de cocción antiadherentes, fácil de guardar, fácil de lavar, GI270D10",
-   "asin": "B0DH8HYC7P",
-   "disponible": true,
-   "ean": "3045380026261",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 36.80 frente a 50.95",
-   "name": "Parrilla eléctrica Moulinex Inicio Compact 1000W 2 personas Negro GI270D",
-   "pp_drop": 51,
-   "pp_median": 103.95,
-   "pp_price": 50.95,
-   "t": "2026-11-17T14:01:04.582833+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186025386": {
    "ahorro_vs_amazon": -6,
    "amz_low30": null,
@@ -9647,11 +9627,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2283793 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2368499 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-12-01T08:01:17.396948+00:00",
+   "t": "2026-12-01T14:15:39.627620+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12084,5 +12064,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T13:45:40.541569+00:00"
+ "updated": "2026-12-01T14:15:39.627620+00:00"
 }

@@ -32,7 +32,7 @@
   "Herramientas": "2026-11-30T15:31:05.461872+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
-  "Impresoras": "2026-11-28T08:30:57.743236+00:00",
+  "Impresoras": "2026-12-01T14:15:39.627620+00:00",
   "Jardín": "2026-11-29T14:01:02.299432+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-11-30T09:35:34.516856+00:00",
@@ -44,7 +44,7 @@
   "Móviles": "2026-11-30T14:30:59.168671+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-30T08:30:55.068405+00:00",
-  "Patinetes": "2026-11-29T16:01:06.659785+00:00",
+  "Patinetes": "2026-12-01T14:15:39.627620+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-11-30T20:01:20.578655+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T14:12:10.319750+00:00",
+ "next_at": "2026-12-01T14:41:59.667275+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2603,6 +2603,17 @@
    "title": "Hasbro Spidey and His Amazing Friends Pack de Amigos y Enemigos de Spidey, 5 Figuras de Acción de Superhéroes y Villanos de 10 cm, Juguete de Superhéroes, Niños y Niñas de 3 Años o Más",
    "v": []
   },
+  "B0CPPLD6B2": {
+   "c": "Impresoras",
+   "d": 17,
+   "e": "🖨️",
+   "m": 814,
+   "p": 189.89,
+   "s": "busqueda",
+   "t": "2026-12-01T14:16:22.358679+00:00",
+   "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
+   "v": []
+  },
   "B0CQ53RVTW": {
    "c": "Altavoces",
    "d": 38,
@@ -3417,17 +3428,6 @@
    "s": "ambas",
    "t": "2026-11-27T19:06:04.369128+00:00",
    "title": "Novilla Topper Colchón 150x190 7.5cm Viscoelástica Espuma Alta Densidad",
-   "v": []
-  },
-  "B0FB3GM1R1": {
-   "c": "Suplementos",
-   "d": 44,
-   "e": "💊",
-   "m": 366,
-   "p": 19.49,
-   "s": "ambas",
-   "t": "2026-11-17T14:01:38.426466+00:00",
-   "title": "Colageno con Magnesio y Vitamina C - 200 Cápsulas - Colageno Hidrolizado",
    "v": []
   },
   "B0FB3YQKVJ": {
@@ -4871,6 +4871,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 14
+  "n": 15
  }
 }
