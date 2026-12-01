@@ -11,7 +11,7 @@
   "Bebé": "2026-11-30T12:01:13.464324+00:00",
   "Bricolaje": "2026-11-30T19:31:00.023252+00:00",
   "Cafeteras": "2026-11-30T16:30:58.025262+00:00",
-  "Café y cápsulas": "2026-11-29T21:01:05.535624+00:00",
+  "Café y cápsulas": "2026-12-01T16:15:45.740644+00:00",
   "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
   "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-11-29T15:01:07.128568+00:00",
@@ -24,7 +24,7 @@
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-12-01T08:01:17.396948+00:00",
-  "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
+  "Fitness en casa": "2026-12-01T16:15:45.740644+00:00",
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
   "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
@@ -40,7 +40,7 @@
   "Maquillaje": "2026-11-30T18:31:07.346769+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
-  "Monitores": "2026-11-29T21:30:51.119503+00:00",
+  "Monitores": "2026-12-01T16:15:45.740644+00:00",
   "Móviles": "2026-11-30T14:30:59.168671+00:00",
   "Nutrición deportiva": "2026-11-29T14:30:56.514673+00:00",
   "Oficina": "2026-11-30T08:30:55.068405+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T16:13:52.004712+00:00",
+ "next_at": "2026-12-01T16:41:00.251741+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2891,17 +2891,6 @@
    "title": "KRUPS Authentic, Cafetera Espresso Manual, Depósito de 2L, Inox",
    "v": []
   },
-  "B0D947FZQX": {
-   "c": "Tablets",
-   "d": 32,
-   "e": "📲",
-   "m": 370,
-   "p": 115.99,
-   "s": "ofertas",
-   "t": "2026-11-17T16:01:42.815485+00:00",
-   "title": "SKYEGG Tablet 10 Pulgadas Android 15 con Gemini AI, 22GB RAM + 128GB ROM (Ampliable 2TB), Tablet con Teclado y Ratón, Widevine L1, WiFi 5G, Batería 8000mAh, Pantalla IPS HD, Cuerpo Metálico – Gris",
-   "v": []
-  },
   "B0D9B67WJS": {
    "c": "Menaje de cocina",
    "d": 42,
@@ -3582,6 +3571,17 @@
    "s": "busqueda",
    "t": "2026-11-21T20:31:17.587285+00:00",
    "title": "SHARP TV 40 pulgadas LED Full HD – 40HA1305E",
+   "v": []
+  },
+  "B0FK56N7Q6": {
+   "c": "Monitores",
+   "d": 40,
+   "e": "🖥️",
+   "m": 818,
+   "p": 84.0,
+   "s": "ambas",
+   "t": "2026-12-01T16:16:47.800284+00:00",
+   "title": "Lenovo L27-4e - Monitor FHD 27\" (IPS, HDMI 1.4 - VGA, 16:9, Tasa de Refresco 100 Hz, Tiempo de Respuesta 4ms, 99% sRGB, Montaje VESA 100 mm, Soporte Inclinable) Negro",
    "v": []
   },
   "B0FKN1WNMS": {
@@ -4791,8 +4791,16 @@
    "t": "2026-12-01T08:01:17.396948+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01MQRYBHY": {
+   "t": "2026-12-01T16:15:45.740644+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B085HKXGZ5": {
    "t": "2026-12-01T10:30:51.144857+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09N3SXY4C": {
+   "t": "2026-12-01T16:15:45.740644+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B77N1QCR": {
@@ -4813,6 +4821,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B0FWCTL8CW",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71JwSTiCNoL._AC_UL320_.jpg",
+   "n": 60,
+   "op": 131.99,
+   "p": 99.0,
+   "r": 4.7,
+   "t": "2026-12-01T16:15:45.740644+00:00",
+   "title": "MSI PRO MP273WA E14A Monitor profesional de 27\" FHD"
+  },
   {
    "a": "B00O4BBNG6",
    "c": "Perros",
@@ -4836,18 +4856,6 @@
    "r": 4.5,
    "t": "2026-12-01T13:45:40.541569+00:00",
    "title": "Almohada Viscoelástica 70x50 cm Rellenable Ajusta Firmeza y Altura"
-  },
-  {
-   "a": "B0F7ZGDDCX",
-   "c": "Smartwatch",
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/61VNq3XoxBL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 169.99,
-   "p": 114.49,
-   "r": 4.6,
-   "t": "2026-12-01T13:15:38.211540+00:00",
-   "title": "Garmin HRM-600, Monitor de Frecuencia Cardiaca Premium, Datos HRV, Dinámica de Carrera, Pasos, Velocidad, Distancia, Registra y sincroniza Datos sin Reloj, Correa Lavable a máquina, Talla M-XL"
   }
  ],
  "store_skip": {
@@ -4867,6 +4875,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 18
+  "n": 19
  }
 }
