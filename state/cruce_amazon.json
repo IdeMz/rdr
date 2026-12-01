@@ -1052,6 +1052,13 @@
     ]
    }
   },
+  "195949566257": {
+   "a": "B0HJB8F1TG",
+   "t": "2026-12-01T01:50:36.971255+00:00",
+   "title": "Apple Watch Series 12 GPS 46 mm, Caja de Aluminio en Gris Espacial",
+   "v": 3,
+   "via": "nombre"
+  },
   "195950464474": {
    "a": "B0FQGLL2HL",
    "t": "2026-11-30T11:30:56.189058+00:00",
@@ -3776,6 +3783,21 @@
    "title": "SaveFamily Slim 4G | Reloj Inteligente Niño/a con Localizador GPS",
    "via": "ean"
   },
+  "8434388253512": {
+   "a": "",
+   "t": "2026-12-01T01:50:36.971255+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "iGPSPORT BSC100S Ciclocomputador GPS,Pantalla de 2,6\" y 40+ Datos",
+     "Magene C706 Ciclocomputador GPS, Pantalla Táctil en Color de 3,3\" con Navegación con Mapas, GNSS de ",
+     "CYCPLUS Ciclocomputador GPS M1, Pantalla LCD 2,9\", IPX6"
+    ]
+   }
+  },
   "8434388284110": {
    "a": "",
    "t": "2026-11-18T14:01:13.022640+00:00",
@@ -4632,6 +4654,28 @@
     ],
     "nombre": [
      "Acer H6816ATV - Proyector de TV DLP Android (4K UHD (3840 x 2160 píxeles) 4000 lúmenes ANSI, Contras"
+    ]
+   }
+  },
+  "37600257937": {
+   "ean": "8434388253512",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ciclocomputador XOSS Sprint Bike con GPS y ANT+",
+   "pp_drop": 21,
+   "pp_median": 89.0,
+   "pp_price": 69.99,
+   "t": "2026-12-01T01:50:36.971255+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "iGPSPORT BSC100S Ciclocomputador GPS,Pantalla de 2,6\" y 40+ Datos",
+     "Magene C706 Ciclocomputador GPS, Pantalla Táctil en Color de 3,3\" con Navegación con Mapas, GNSS de ",
+     "CYCPLUS Ciclocomputador GPS M1, Pantalla LCD 2,9\", IPX6"
     ]
    }
   },
@@ -6554,25 +6598,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45454760431": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 129.0,
-   "amz_title": "Edifier T5s Active Subwoofer – woofer de 8 pulgadas – 70 W – Filtro de paso bajo – Frecuencia hasta 35 Hz – Carcasa MDF para reducir la resonancia – En espera –",
-   "asin": "B0F6NMB536",
-   "disponible": true,
-   "ean": "6923520216925",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (129.00)",
-   "name": "Edifier T5s Marrón 70W Subwoofer",
-   "pp_drop": 11,
-   "pp_median": 125.99,
-   "pp_price": 111.95,
-   "t": "2026-11-17T01:35:36.075081+00:00",
-   "veredicto": "oferta_real"
-  },
   "45454760434": {
    "ahorro_vs_amazon": 7,
    "amz_low30": 249.0,
@@ -8064,6 +8089,26 @@
    "pp_median": 550.95,
    "pp_price": 419.0,
    "t": "2026-11-30T11:30:56.189058+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46071185336": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 449.0,
+   "amz_title": "Apple Watch Series 12 GPS 46 mm, Caja de Aluminio en Gris Espacial",
+   "asin": "B0HJB8F1TG",
+   "disponible": true,
+   "ean": "195949566257",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 449.00 frente a 439.90",
+   "name": "Apple Watch Series 10 46mm GPS + Cellular Negro Azabache",
+   "pp_drop": 15,
+   "pp_median": 515.0,
+   "pp_price": 439.9,
+   "t": "2026-12-01T01:50:36.971255+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11294,25 +11339,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599142725": {
-   "ahorro_vs_amazon": -24,
-   "amz_low30": null,
-   "amz_median": 59.0,
-   "amz_price": 50.9,
-   "amz_title": "Ajax Sirena de interior Home Siren",
-   "asin": "B073VK799Q",
-   "disponible": true,
-   "ean": "0856963007286",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 50.90 frente a 72.95",
-   "name": "Sirena de alarma Ajax HomeSiren Blanco Inalámbrica de Interior",
-   "pp_drop": 12,
-   "pp_median": 82.95,
-   "pp_price": 72.95,
-   "t": "2026-11-17T01:35:36.075081+00:00",
-   "veredicto": "amazon_mas_barato"
-  },
   "46599142750": {
    "ean": "4823114073267",
    "lista": "candidates",
@@ -12253,14 +12279,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-01T01:35:24.792682+00:00",
+ "night_at": "2026-12-01T01:50:36.971255+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 2,
-  "no_esta": 24,
+  "no_esta": 25,
   "oferta_real": 20,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T01:35:24.792682+00:00"
+ "updated": "2026-12-01T01:50:36.971255+00:00"
 }
