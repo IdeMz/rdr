@@ -3246,6 +3246,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "6972476164712": {
+   "a": "B0GRMYP972",
+   "t": "2026-12-01T18:15:55.448961+00:00",
+   "title": "SJCAM C400 64G Camara Vlog 4K 7 Horas Autonomía",
+   "v": 3,
+   "via": "modelo"
+  },
   "6972596104797": {
    "a": "",
    "t": "2026-11-27T18:35:32.648553+00:00",
@@ -5881,6 +5888,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "44787548799": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 172.99,
+   "amz_title": "SJCAM C400 64G Camara Vlog 4K 7 Horas Autonomía",
+   "asin": "B0GRMYP972",
+   "disponible": true,
+   "ean": "6972476164712",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 172.99 frente a 169.00",
+   "name": "SJCAM C400 Blanco EIS WiFi Cámara deportiva",
+   "pp_drop": 23,
+   "pp_median": 219.0,
+   "pp_price": 169.0,
+   "t": "2026-12-01T18:15:55.448961+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "44787548911": {
    "ahorro_vs_amazon": 51,
    "amz_low30": 89.99,
@@ -8154,7 +8181,7 @@
    "pp_drop": 43,
    "pp_median": 62.94,
    "pp_price": 35.95,
-   "t": "2026-11-29T18:01:03.943475+00:00",
+   "t": "2026-12-01T18:15:55.448961+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12125,12 +12152,12 @@
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 2,
   "no_esta": 25,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T17:45:42.125049+00:00"
+ "updated": "2026-12-01T18:15:55.448961+00:00"
 }
