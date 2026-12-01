@@ -4899,7 +4899,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-12-01T01:35:24.792682+00:00",
+   "t": "2026-12-01T08:01:17.396948+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8360,26 +8360,6 @@
     ]
    }
   },
-  "46146892943": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "FiiO RR13 Radio FM estéreo portátil Retro, Altavoz de Cinco imanes, batería de Litio 450mAh extraíble, Antena telescópica, Color Plata",
-   "asin": "B0H6P3KHJ8",
-   "disponible": true,
-   "ean": "6953175761563",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "FiiO RR13 Batería Li-ion extraíble FM 87–108 MHz 7h 450mAh Radio recargable",
-   "pista": "1060665 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 12,
-   "pp_median": 66.99,
-   "pp_price": 58.95,
-   "t": "2026-11-17T08:01:10.979640+00:00",
-   "veredicto": "sin_precio"
-  },
   "46165551706": {
    "ean": "3838783014481",
    "lista": "candidates",
@@ -9680,11 +9660,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2376294 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2283793 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-12-01T01:35:24.792682+00:00",
+   "t": "2026-12-01T08:01:17.396948+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12097,5 +12077,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T07:30:55.130195+00:00"
+ "updated": "2026-12-01T08:01:17.396948+00:00"
 }

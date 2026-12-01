@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
-  "Droguería": "2026-11-29T19:01:02.366619+00:00",
+  "Droguería": "2026-12-01T08:01:17.396948+00:00",
   "Fitness en casa": "2026-11-29T16:30:55.419329+00:00",
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
   "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T07:59:33.951203+00:00",
+ "next_at": "2026-12-01T08:27:06.015798+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -486,17 +486,6 @@
    "s": "busqueda",
    "t": "2026-11-18T18:33:18.236468+00:00",
    "title": "Princess 182020 Aerofryer XL - Aerofreidora, Panel de Control Digital Táctil, Fácil de Limpiar, 1500 W, 3.2 Litros",
-   "v": []
-  },
-  "B00Z83DJVG": {
-   "c": "Ciclismo",
-   "d": 38,
-   "e": "🚴",
-   "m": 353,
-   "p": 7.39,
-   "s": "ambas",
-   "t": "2026-11-17T07:31:28.243354+00:00",
-   "title": "Performance Headband – Diadema para Hombre",
    "v": []
   },
   "B010S5VXKC": {
@@ -3496,6 +3485,17 @@
    "title": "Amazon Kindle Scribe Colorsoft (última gen.): fino, ligero y rápido, con pantalla a color de 11\" similar al papel y luz frontal; escribe en cuadernos integrados, documentos y libros (64 GB, grafito)",
    "v": []
   },
+  "B0FC2FML2L": {
+   "c": "Droguería",
+   "d": 39,
+   "e": "🧴",
+   "m": 802,
+   "p": 21.99,
+   "s": "ofertas",
+   "t": "2026-12-01T08:01:49.240054+00:00",
+   "title": "Lenor Perlas De Perfume para la Ropa, 89 Lavados (4 x 270g), Brisa Marina Y Jazmín, Edición Limitada Costa Mediterránea, Frescor Ininterrumpido Hasta 12 Semanas",
+   "v": []
+  },
   "B0FCFRKLLM": {
    "c": "Redes y wifi",
    "d": 43,
@@ -4786,16 +4786,12 @@
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07M69276N": {
-   "t": "2026-11-30T07:30:57.126416+00:00",
+  "B00WUZEL9Y": {
+   "t": "2026-12-01T08:01:17.396948+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CNSB81V6": {
    "t": "2026-11-30T15:01:22.616774+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DN6LF6G2": {
-   "t": "2026-11-30T07:30:57.126416+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F14X81KY": {
@@ -4849,6 +4845,6 @@
  "tg_offset": 511048199,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 2
+  "n": 3
  }
 }
