@@ -65,24 +65,9 @@
   "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0G7TKZS21",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71BMC57eW7L._AC_SL1500_.jpg",
-   "m": 906,
-   "n": 1064,
-   "op": 699.99,
-   "p": 219.99,
-   "q": "2026-12-01T14:26:05.273818+00:00",
-   "r": 4.2,
-   "t": "2026-12-01T14:25:34.720379+00:00",
-   "title": "Lefant M210 Pro Omni Robot Aspirador y Fregasuelo, Rodillo Autolimpiante"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T14:41:59.667275+00:00",
+ "next_at": "2026-12-01T15:15:17.740514+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -512,17 +497,6 @@
    "s": "ambas",
    "t": "2026-11-18T14:01:43.983565+00:00",
    "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
-   "v": []
-  },
-  "B013AYGHT0": {
-   "c": "Nutrición deportiva",
-   "d": 45,
-   "e": "💪",
-   "m": 367,
-   "p": 14.99,
-   "s": "ambas",
-   "t": "2026-11-17T14:31:21.891010+00:00",
-   "title": "Optimum Nutrition Amino Energy Polvo Pre Entrenamiento, Bebida Energética con Aminoácidos, BCAA, L-Glutamina y L-Leucina, Complemento con Vitamina C y Cafeína, Sabor Fruit Fusion, 30 Porciones, 270 g",
    "v": []
   },
   "B01B0YVKBW": {
@@ -3897,6 +3871,17 @@
    "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
    "v": []
   },
+  "B0G7TKZS21": {
+   "c": "",
+   "d": 69,
+   "e": "",
+   "m": 815,
+   "manual": true,
+   "p": 219.99,
+   "t": "2026-12-01T14:45:42.755472+00:00",
+   "title": "Lefant M210 Pro Omni Robot Aspirador y Fregasuelo, Rodillo Autolimpiante",
+   "v": []
+  },
   "B0G8HQHMDS": {
    "c": "Cafeteras",
    "d": 40,
@@ -4825,10 +4810,6 @@
   "B0F14X81KY": {
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0G3TSD4FD": {
-   "t": "2026-11-30T14:30:59.168671+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
@@ -4886,6 +4867,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 15
+  "n": 16
  }
 }
