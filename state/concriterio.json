@@ -65,24 +65,9 @@
   "eReaders": "2026-11-29T07:01:05.056987+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0HBW5SM2M",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/61iEckxdeML._AC_SL1500_.jpg",
-   "m": 894,
-   "n": 427,
-   "op": 59.99,
-   "p": 21.99,
-   "q": "2026-12-01T10:01:55.764067+00:00",
-   "r": 4.4,
-   "t": "2026-12-01T10:01:03.669374+00:00",
-   "title": "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth Negro"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T10:59:46.613227+00:00",
+ "next_at": "2026-12-01T11:30:18.039438+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2031,17 +2016,6 @@
    "s": "ofertas",
    "t": "2026-11-19T11:36:22.589397+00:00",
    "title": "Expedition Acadia",
-   "v": []
-  },
-  "B09R89BLYH": {
-   "c": "Cuidado de la piel",
-   "d": 54,
-   "e": "🧴",
-   "m": 359,
-   "p": 11.03,
-   "s": "ambas",
-   "t": "2026-11-17T10:31:38.435517+00:00",
-   "title": "L'Oréal Paris Revitalift Filler Sérum Ojos con Cafeína Antiarrugas, 20ml",
    "v": []
   },
   "B09RZQN4QQ": {
@@ -4293,6 +4267,17 @@
    "title": "Externer Akku, 22,5 W, 20.000 mAh, Schnellladung, tragbarer Akku, USB C Eingang & Ausgang PD3.0 QC4.0 Power Bank, kompatibel mit iPhone 17 16 15 14 13 Pro MAX Mini Plus Smartphones",
    "v": []
   },
+  "B0HBW5SM2M": {
+   "c": "",
+   "d": 63,
+   "e": "",
+   "m": 808,
+   "manual": true,
+   "p": 21.99,
+   "t": "2026-12-01T11:01:19.489127+00:00",
+   "title": "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth Negro",
+   "v": []
+  },
   "B0HCPGS988": {
    "c": "Decoración navideña",
    "d": 39,
@@ -4880,6 +4865,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 8
+  "n": 9
  }
 }
