@@ -51,7 +51,7 @@
   "Perros": "2026-11-29T17:30:54.925650+00:00",
   "Portátiles": "2026-11-30T16:30:58.025262+00:00",
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
-  "Redes y wifi": "2026-11-30T07:30:57.126416+00:00",
+  "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
   "Relojes": "2026-12-01T10:30:51.144857+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T11:30:18.039438+00:00",
+ "next_at": "2026-12-01T11:58:02.877362+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -200,17 +200,6 @@
    "s": "ambas",
    "t": "2026-11-26T12:31:27.901133+00:00",
    "title": "Marcilla Gran Aroma Café en Grano Mezcla | 1000g",
-   "v": []
-  },
-  "B0041W2VIM": {
-   "c": "Perros",
-   "d": 39,
-   "e": "🐶",
-   "m": 360,
-   "p": 27.79,
-   "s": "ambas",
-   "t": "2026-11-17T11:01:42.805962+00:00",
-   "title": "Julius-K9, Arnés IDC Power, Tamaño: L / 1, Rosa",
    "v": []
   },
   "B00465S2PU": {
@@ -2314,6 +2303,17 @@
    "s": "ambas",
    "t": "2026-11-27T20:16:19.297459+00:00",
    "title": "Philips Purificador de Aire Serie 600 Ultrasilencioso y de bajo consumo, para alérgicos, el filtro HEPA elimina el 99,97% de los contaminantes, cubre hasta 44m2, controlado por app, blanco (AC0650/10)",
+   "v": []
+  },
+  "B0BXNCRVRC": {
+   "c": "Redes y wifi",
+   "d": 35,
+   "e": "📶",
+   "m": 809,
+   "p": 51.37,
+   "s": "ofertas",
+   "t": "2026-12-01T11:34:03.572916+00:00",
+   "title": "Cudy AX3000 Wi-Fi 6 2.5G Router VPN de Viaje, 6 Modos, OpenWRT, TR3000",
    "v": []
   },
   "B0BYWMLVG1": {
@@ -4825,28 +4825,16 @@
  },
  "reserve": [
   {
-   "a": "B0DB4S5475",
-   "c": "Cargadores y baterías",
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/51Vh8chuixL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 13.99,
-   "p": 9.78,
-   "r": 4.3,
-   "t": "2026-12-01T08:30:55.737497+00:00",
-   "title": "Cargador USB C 50W, Cargador Múltiple Puertos con 2 USBC y 3 USBA"
-  },
-  {
-   "a": "B08R9NZ65K",
-   "c": "Higiene personal",
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/71CU32aTfPL._AC_UL320_.jpg",
-   "n": 2400,
-   "op": 18.6,
-   "p": 13.08,
-   "r": 4.7,
-   "t": "2026-12-01T07:30:55.130195+00:00",
-   "title": "Axe Dark Temptation Desodorante - 150 ml - Pack de 6, El embalaje puede variar"
+   "a": "B0GJ84DBJW",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/51+-48vW5UL._AC_UY218_.jpg",
+   "n": 58,
+   "op": 119.9,
+   "p": 76.74,
+   "r": 4.9,
+   "t": "2026-12-01T11:30:55.983637+00:00",
+   "title": "Cudy Router Wi-Fi industrial 4G LTE Cat 4 N150, RS232/485, E/S, IR02"
   }
  ],
  "store_skip": {
@@ -4865,6 +4853,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 9
+  "n": 10
  }
 }

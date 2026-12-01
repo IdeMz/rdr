@@ -46,6 +46,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0194644243814": {
+   "a": "B0BJ6PGFPM",
+   "t": "2026-12-01T11:30:55.983637+00:00",
+   "title": "Anker eufy HomeBase 3, S380 Memoria expandibl, Para cámara de vigilancia",
+   "v": 3,
+   "via": "modelo"
+  },
   "0194644279967": {
    "a": "",
    "t": "2026-11-25T11:01:10.670462+00:00",
@@ -5121,7 +5128,7 @@
    "pp_drop": 54,
    "pp_median": 64.95,
    "pp_price": 29.95,
-   "t": "2026-11-29T11:01:07.945504+00:00",
+   "t": "2026-12-01T11:30:55.983637+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10740,6 +10747,26 @@
     ]
    }
   },
+  "46599141331": {
+   "ahorro_vs_amazon": -193,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 149.99,
+   "amz_title": "Anker eufy HomeBase 3, S380 Memoria expandibl, Para cámara de vigilancia",
+   "asin": "B0BJ6PGFPM",
+   "disponible": true,
+   "ean": "0194644243814",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 149.99 frente a 439.99",
+   "name": "Cámara de Vigilancia Eufy SoloCam E42 + HomeBase S380 WiFi 4K Exterior IP65 Blanco",
+   "pp_drop": 29,
+   "pp_median": 619.0,
+   "pp_price": 439.99,
+   "t": "2026-12-01T11:30:55.983637+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599141412": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12050,12 +12077,12 @@
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
+  "amazon_mas_barato": 21,
   "dudoso": 2,
-  "no_esta": 25,
-  "oferta_real": 20,
+  "no_esta": 22,
+  "oferta_real": 16,
   "pvpr_inflado": 5,
-  "sin_precio": 9
+  "sin_precio": 7
  },
- "updated": "2026-12-01T10:30:51.144857+00:00"
+ "updated": "2026-12-01T11:30:55.983637+00:00"
 }
