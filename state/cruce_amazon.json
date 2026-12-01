@@ -4966,7 +4966,7 @@
    "pp_drop": 47,
    "pp_median": 88.95,
    "pp_price": 46.95,
-   "t": "2026-11-29T14:30:56.514673+00:00",
+   "t": "2026-12-01T15:15:41.901304+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8225,26 +8225,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46146891071": {
-   "ahorro_vs_amazon": 35,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 46.81,
-   "amz_title": "Equip 650315 - Soporte de Pared para televisores de 32\" a 55\" (Acero, articulado, Plano/Curve)",
-   "asin": "B01LFOIFYW",
-   "disponible": true,
-   "ean": "4015867198926",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "35 % por debajo del habitual en Amazon (46.81)",
-   "name": "Soporte TV Equip Negro Pared Doble Brazo Articulado 650315",
-   "pp_drop": 39,
-   "pp_median": 49.95,
-   "pp_price": 30.65,
-   "t": "2026-11-17T15:01:35.153027+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46146891358": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -9960,11 +9940,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "MSI GeForce RTX 5090 SUPRIM SOC 32GB GDDR7 Negro",
-   "pista": "1705973 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2296166 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 11389.95,
    "pp_price": 9056.95,
-   "t": "2026-12-01T05:35:29.736606+00:00",
+   "t": "2026-12-01T15:15:41.901304+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10068,26 +10048,6 @@
    "t": "2026-11-29T09:30:53.426802+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599139855": {
-   "ahorro_vs_amazon": -25,
-   "amz_low30": null,
-   "amz_median": 35.99,
-   "amz_price": 29.99,
-   "amz_title": "SteelSeries Rival 3 Wireless Gen 2 - Raton Gaming - 2,4GHz y Bluetooth - Sensor óptico TrueMove Air de 18000 dpi - Durabilidad de 60 M de clics - Ligero - Desli",
-   "asin": "B0F5QF2JQQ",
-   "disponible": true,
-   "ean": "5707119059985",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 29.99 frente a 44.95",
-   "name": "SteelSeries Rival 3 Wireless Gen 2 18000 DPI RGB Negro Mate 6 botones 84 g Ratón gaming inalámbrico",
-   "pp_drop": 46,
-   "pp_median": 82.95,
-   "pp_price": 44.95,
-   "t": "2026-11-17T14:30:58.598858+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599139876": {
    "ahorro_vs_amazon": 16,
@@ -10255,26 +10215,6 @@
    "t": "2026-11-25T20:45:41.682692+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599140285": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 299.49,
-   "amz_title": "ViewSonic Monitor VG2741V-2K MNTN24-C-307",
-   "asin": "B0F8MHRHLP",
-   "disponible": true,
-   "ean": "0766907033052",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 438.99 en PowerPlanet, pero en Amazon suele estar a 299.49",
-   "name": "Monitor ViewSonic 27 pulgadas QHD IPS 120Hz 4 ms Negro VG2741V-2K",
-   "pp_drop": 35,
-   "pp_median": 438.99,
-   "pp_price": 285.95,
-   "t": "2026-11-17T14:30:58.598858+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46599140294": {
    "ahorro_vs_amazon": 6,
@@ -12064,5 +12004,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T14:15:39.627620+00:00"
+ "updated": "2026-12-01T15:15:41.901304+00:00"
 }

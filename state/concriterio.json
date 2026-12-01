@@ -48,7 +48,7 @@
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-11-30T20:01:20.578655+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
-  "Perros": "2026-11-29T17:30:54.925650+00:00",
+  "Perros": "2026-12-01T15:15:41.901304+00:00",
   "Portátiles": "2026-11-30T16:30:58.025262+00:00",
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
   "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T15:15:17.740514+00:00",
+ "next_at": "2026-12-01T15:43:48.963449+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1730,17 +1730,6 @@
    "s": "ambas",
    "t": "2026-11-19T11:05:58.911891+00:00",
    "title": "Lavazza, Crema e Gusto Classico, Café en Grano Natural, 1 kg",
-   "v": []
-  },
-  "B092J7CGXT": {
-   "c": "Climatización",
-   "d": 33,
-   "e": "🌬️",
-   "m": 368,
-   "p": 74.9,
-   "s": "ambas",
-   "t": "2026-11-17T15:02:02.984875+00:00",
-   "title": "Cecotec Ventilador de Pie con Mando a Distancia y Temporizador EnergySilence 1030 SmartExtreme. 28 W, 10 Aspas 40cm de Diámetro, Oscilante, 24 Velocidades, Ajustable 115-135cm, Motor DC, Blanco",
    "v": []
   },
   "B093BVQYYM": {
@@ -3728,6 +3717,17 @@
    "title": "Freidora de aire VIOMI VORTEX 7L Air Fryer, 2000 W, Calor Superior e Inferior, 12 Programas De Cocción Preestablecidos Con Ventana De Visualización, Antiadherente, Apta Para Lavavajillas, Negra",
    "v": []
   },
+  "B0FTG9TQYN": {
+   "c": "Perros",
+   "d": 18,
+   "e": "🐶",
+   "m": 816,
+   "p": 46.49,
+   "s": "busqueda",
+   "t": "2026-12-01T15:16:29.609108+00:00",
+   "title": "EUKANUBA Alimento Seco para Perros de Razas Grandes sin Cereales, 12kg",
+   "v": []
+  },
   "B0FTTG6JNC": {
    "c": "Higiene personal",
    "d": 55,
@@ -4783,6 +4783,10 @@
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B008SANRAY": {
+   "t": "2026-12-01T15:15:41.901304+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00WUZEL9Y": {
    "t": "2026-12-01T08:01:17.396948+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4799,10 +4803,6 @@
    "t": "2026-12-01T09:01:12.768129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CNSB81V6": {
-   "t": "2026-11-30T15:01:22.616774+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DZCSGLX5": {
    "t": "2026-12-01T08:30:55.737497+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4813,6 +4813,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B00O4BBNG6",
+   "c": "Perros",
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/817u3fiaNxL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 39.95,
+   "p": 34.81,
+   "r": 4.3,
+   "t": "2026-12-01T15:15:41.901304+00:00",
+   "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
+  },
   {
    "a": "B0DTJ32XXM",
    "c": "Colchones y almohadas",
@@ -4836,18 +4848,6 @@
    "r": 4.6,
    "t": "2026-12-01T13:15:38.211540+00:00",
    "title": "Garmin HRM-600, Monitor de Frecuencia Cardiaca Premium, Datos HRV, Dinámica de Carrera, Pasos, Velocidad, Distancia, Registra y sincroniza Datos sin Reloj, Correa Lavable a máquina, Talla M-XL"
-  },
-  {
-   "a": "B0GJ84DBJW",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/51+-48vW5UL._AC_UY218_.jpg",
-   "n": 58,
-   "op": 119.9,
-   "p": 76.74,
-   "r": 4.9,
-   "t": "2026-12-01T11:30:55.983637+00:00",
-   "title": "Cudy Router Wi-Fi industrial 4G LTE Cat 4 N150, RS232/485, E/S, IR02"
   }
  ],
  "store_skip": {
@@ -4867,6 +4867,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 16
+  "n": 17
  }
 }
