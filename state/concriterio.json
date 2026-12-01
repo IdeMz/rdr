@@ -28,7 +28,7 @@
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
   "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
-  "Gatos": "2026-11-28T07:30:51.960611+00:00",
+  "Gatos": "2026-12-01T09:31:10.447254+00:00",
   "Herramientas": "2026-11-30T15:31:05.461872+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T09:30:13.418389+00:00",
+ "next_at": "2026-12-01T09:57:12.791789+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -343,6 +343,17 @@
    "s": "ofertas",
    "t": "2026-11-28T20:33:00.940442+00:00",
    "title": "Kiehl's Creamy Eye Treatment with Avocado crema contorno de ojos hidratante 28 gr",
+   "v": []
+  },
+  "B0095SMIUS": {
+   "c": "Gatos",
+   "d": 25,
+   "e": "🐱",
+   "m": 805,
+   "p": 10.49,
+   "s": "ambas",
+   "t": "2026-12-01T09:31:40.546822+00:00",
+   "title": "Vitakraft Magic Clean Classic, arena gatos, no aglomerante (1x 8,4l)",
    "v": []
   },
   "B009SIVCNE": {
@@ -3177,17 +3188,6 @@
    "title": "Dreamzie - Edredón Ligero 150g/m² - 220x240 cm - para Cama 135/150",
    "v": []
   },
-  "B0DSWJBFM2": {
-   "c": "Videojuegos",
-   "d": 34,
-   "e": "🎮",
-   "m": 356,
-   "p": 32.99,
-   "s": "ofertas",
-   "t": "2026-11-17T09:01:54.185617+00:00",
-   "title": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
-   "v": []
-  },
   "B0DSZKKJTK": {
    "c": "Cargadores y baterías",
    "d": 38,
@@ -3483,17 +3483,6 @@
    "s": "ofertas",
    "t": "2026-11-27T18:06:04.255058+00:00",
    "title": "Lámpara Escritorio,Flexo Led Escritorio,5 Modos,10 Niveles de Brillo",
-   "v": []
-  },
-  "B0FBSB1V4L": {
-   "c": "",
-   "d": 43,
-   "e": "",
-   "m": 357,
-   "manual": true,
-   "p": 37.04,
-   "t": "2026-11-17T09:30:55.984159+00:00",
-   "title": "Reebok Court Advance Vegano ZapatillasMujer",
    "v": []
   },
   "B0FC1K5QZ9": {
@@ -4865,6 +4854,6 @@
  "tg_offset": 511048199,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 5
+  "n": 6
  }
 }
