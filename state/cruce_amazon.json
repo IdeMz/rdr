@@ -2206,6 +2206,13 @@
    "title": "Proyector Panasonic PT-LMZ420 4200 LM",
    "via": "ean"
   },
+  "5028965847534": {
+   "a": "B0774RDWC3",
+   "t": "2026-12-01T21:30:56.111618+00:00",
+   "title": "Ufixt & # 174; 2 x Numatic AS200, as200b, GVE370, HENRY, HETTY y paño de reutilizable lavable HVR200 aspiradora bolsas de polvo",
+   "v": 3,
+   "via": "modelo"
+  },
   "5030943125466": {
    "a": "",
    "t": "2026-11-17T19:45:42.626266+00:00",
@@ -8372,7 +8379,7 @@
    "pp_drop": 20,
    "pp_median": 169.0,
    "pp_price": 135.99,
-   "t": "2026-11-29T20:01:01.493532+00:00",
+   "t": "2026-12-01T21:30:56.111618+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9660,6 +9667,26 @@
    "pp_median": 270.96,
    "pp_price": 212.95,
    "t": "2026-11-25T22:50:31.304790+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46256205846": {
+   "ahorro_vs_amazon": -4023,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 9.49,
+   "amz_title": "Ufixt & # 174; 2 x Numatic AS200, as200b, GVE370, HENRY, HETTY y paño de reutilizable lavable HVR200 aspiradora bolsas de polvo",
+   "asin": "B0774RDWC3",
+   "disponible": true,
+   "ean": "5028965847534",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 9.49 frente a 391.30",
+   "name": "Numatic GVE370-2 Seca y húmeda Verde 1000W Aspiradora cilíndrica",
+   "pp_drop": 16,
+   "pp_median": 467.96,
+   "pp_price": 391.3,
+   "t": "2026-12-01T21:30:56.111618+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12190,12 +12217,12 @@
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
+  "amazon_mas_barato": 23,
   "dudoso": 2,
   "no_esta": 26,
   "oferta_real": 18,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-01T21:20:48.448121+00:00"
+ "updated": "2026-12-01T21:30:56.111618+00:00"
 }

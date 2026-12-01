@@ -29,7 +29,7 @@
   "Freidoras de aire": "2026-12-01T17:15:41.734421+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-12-01T09:31:10.447254+00:00",
-  "Herramientas": "2026-11-30T15:31:05.461872+00:00",
+  "Herramientas": "2026-12-01T21:30:56.111618+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
   "Impresoras": "2026-12-01T14:15:39.627620+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T21:30:48.448121+00:00",
+ "next_at": "2026-12-01T22:00:23.621504+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -90,6 +90,17 @@
    "s": "ofertas",
    "t": "2026-11-18T17:31:29.892637+00:00",
    "title": "Bosch pistola de pegar PKP 18 E (1 boquilla extralarga, adhesivo termofundible, 240 V)",
+   "v": []
+  },
+  "B0001IW8TW": {
+   "c": "Herramientas",
+   "d": 25,
+   "e": "🔧",
+   "m": 828,
+   "p": 8.99,
+   "s": "ambas",
+   "t": "2026-12-01T21:31:36.352544+00:00",
+   "title": "STANLEY Sierra de arco con empuñadura de pistola 4 posiciones, 1-15-122",
    "v": []
   },
   "B00080XCIE": {
@@ -4756,10 +4767,7 @@
    "v": []
   }
  },
- "problem": {
-  "empties": 1,
-  "last": "sin candidatos"
- },
+ "problem": {},
  "rejected": {
   "B000FV8QJ6": {
    "t": "2026-12-01T10:30:51.144857+00:00",
@@ -4803,6 +4811,10 @@
   },
   "B085HKXGZ5": {
    "t": "2026-12-01T10:30:51.144857+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09K7NSGKX": {
+   "t": "2026-12-01T21:30:56.111618+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09N3SXY4C": {
@@ -4864,6 +4876,18 @@
  },
  "reserve": [
   {
+   "a": "B004AEVIJE",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61tG0CSOesL._AC_UL320_.jpg",
+   "n": 2400,
+   "op": 33.21,
+   "p": 25.45,
+   "r": 4.5,
+   "t": "2026-12-01T21:30:56.111618+00:00",
+   "title": "STANLEY FATMAX Sierra multifunción, Capacidad de corte 120mm, 2 ángulos de corte 45° y 90°, Cuchillas almacenables en la herramienta, Mango revólver bimaterial y apoyo para los dedos - 0-20-108"
+  },
+  {
    "a": "B0GYNPHK2W",
    "c": "Limpieza del hogar",
    "e": "🧽",
@@ -4874,18 +4898,6 @@
    "r": 4.4,
    "t": "2026-12-01T19:50:45.712000+00:00",
    "title": "Cecotec Limpiatapicerías Conga 7000 Carpet&Spot Clean Steam XXL Pro. 1700W, Función 3 en 1, Limpieza con Vapor y Agua Caliente, Radio de 9 Metros, 15 Accesorios, Limpiacristales, Autolimpieza"
-  },
-  {
-   "a": "B0BKLCKT91",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/816ByF-WczL._AC_UL320_.jpg",
-   "n": 332,
-   "op": 32.95,
-   "p": 18.95,
-   "r": 4.6,
-   "t": "2026-12-01T18:15:55.448961+00:00",
-   "title": "Calcetines Ciclismo Lana Merino, Transpirables y Térmicos, 2 Pack, Negro"
   }
  ],
  "store_skip": {
@@ -4905,6 +4917,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 28
+  "n": 29
  }
 }
