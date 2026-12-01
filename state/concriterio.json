@@ -52,7 +52,7 @@
   "Portátiles": "2026-11-30T16:30:58.025262+00:00",
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
   "Redes y wifi": "2026-11-30T07:30:57.126416+00:00",
-  "Relojes": "2026-11-30T07:30:57.126416+00:00",
+  "Relojes": "2026-12-01T10:30:51.144857+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-11-28T12:01:08.412880+00:00",
@@ -82,7 +82,7 @@
   }
  ],
  "manual_todo": [],
- "next_at": "2026-12-01T10:29:02.828307+00:00",
+ "next_at": "2026-12-01T10:59:46.613227+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -633,17 +633,6 @@
    "s": "ofertas",
    "t": "2026-11-20T18:32:43.836079+00:00",
    "title": "Philips Classic Foco LED PAR16 GU10 2700K 355lm 4.6W/50W Blanco, Pack de 6",
-   "v": []
-  },
-  "B01L6L44NU": {
-   "c": "Periféricos",
-   "d": 50,
-   "e": "⌨️",
-   "m": 358,
-   "p": 34.99,
-   "s": "ambas",
-   "t": "2026-11-17T10:03:47.553003+00:00",
-   "title": "Logitech G G213 Prodigy Teclado Gaming",
    "v": []
   },
   "B01LZDYR7N": {
@@ -2252,6 +2241,17 @@
    "s": "ofertas",
    "t": "2026-11-22T18:02:26.267506+00:00",
    "title": "Electronic Arts It Takes Two | Nintendo Switch |Videojuegos Castellano",
+   "v": []
+  },
+  "B0BG6DH4NY": {
+   "c": "Relojes",
+   "d": 40,
+   "e": "🕰️",
+   "m": 807,
+   "p": 101.88,
+   "s": "ofertas",
+   "t": "2026-12-01T10:31:42.347845+00:00",
+   "title": "Reloj Neutra para Hombre, Movimiento cronógrafo de Cuarzo con Correa de Piel",
    "v": []
   },
   "B0BNZ8CH3W": {
@@ -4797,12 +4797,24 @@
    "t": "2026-11-30T20:01:20.578655+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B000FV8QJ6": {
+   "t": "2026-12-01T10:30:51.144857+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00763AAUO": {
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B00WUZEL9Y": {
    "t": "2026-12-01T08:01:17.396948+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B085HKXGZ5": {
+   "t": "2026-12-01T10:30:51.144857+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0B77N1QCR": {
+   "t": "2026-12-01T10:30:51.144857+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BPZT9BLL": {
@@ -4850,18 +4862,6 @@
    "r": 4.7,
    "t": "2026-12-01T07:30:55.130195+00:00",
    "title": "Axe Dark Temptation Desodorante - 150 ml - Pack de 6, El embalaje puede variar"
-  },
-  {
-   "a": "B00KDC1PK4",
-   "c": "Componentes PC",
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71dGpOLDeaL._AC_UY218_.jpg",
-   "n": 368,
-   "op": 12.09,
-   "p": 8.71,
-   "r": 4.6,
-   "t": "2026-12-01T07:01:06.197106+00:00",
-   "title": "StarTech Alargador Alimentación 1m, C14 a C13, 10A, 18AWG, Negro (PXT1001M)"
   }
  ],
  "store_skip": {
@@ -4880,6 +4880,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 7
+  "n": 8
  }
 }
