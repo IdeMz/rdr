@@ -19,7 +19,7 @@
   "Colchones y almohadas": "2026-11-28T21:30:52.073231+00:00",
   "Componentes PC": "2026-12-01T07:01:06.197106+00:00",
   "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
-  "Cuidado del cabello": "2026-11-27T15:05:34.336700+00:00",
+  "Cuidado del cabello": "2026-12-01T09:01:12.768129+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T08:57:49.977582+00:00",
+ "next_at": "2026-12-01T09:30:13.418389+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -3408,6 +3408,17 @@
    "title": "Amazon Fire TV Stick 4K Plus, compatible con Wi-Fi 6, Dolby Vision, Dolby Atmos y HDR10+, encuentra series más rápido con Alexa+",
    "v": []
   },
+  "B0F84455ZV": {
+   "c": "Cuidado del cabello",
+   "d": 30,
+   "e": "💇",
+   "m": 804,
+   "p": 59.89,
+   "s": "busqueda",
+   "t": "2026-12-01T09:01:47.501047+00:00",
+   "title": "Cecotec Plancha de Pelo con Aire AirLisse 2in1 ForceDry Champagne",
+   "v": []
+  },
   "B0F84KSKLY": {
    "c": "Zapatillas",
    "d": 37,
@@ -3516,17 +3527,6 @@
    "s": "ambas",
    "t": "2026-11-22T08:01:25.737459+00:00",
    "title": "Tenda A18 AC1200 Repetidor WiFi, Extensor Amplificador Doble Banda 2.4/5 GHz, Cobertura hasta 150 m², Puerto Ethernet, Modo Ap, Indicador LED, WPS, WPA2",
-   "v": []
-  },
-  "B0FCG24X9S": {
-   "c": "Portátiles",
-   "d": 14,
-   "e": "💻",
-   "m": 355,
-   "p": 299.0,
-   "s": "busqueda",
-   "t": "2026-11-17T08:31:40.105899+00:00",
-   "title": "HP 15 Ordenador portátil 15.6\", Intel N100, 4GB, 128GB, Windows 11",
    "v": []
   },
   "B0FCG4B4C7": {
@@ -4790,6 +4790,10 @@
    "t": "2026-12-01T08:01:17.396948+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BPZT9BLL": {
+   "t": "2026-12-01T09:01:12.768129+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CNSB81V6": {
    "t": "2026-11-30T15:01:22.616774+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4861,6 +4865,6 @@
  "tg_offset": 511048199,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 4
+  "n": 5
  }
 }
