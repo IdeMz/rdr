@@ -18,7 +18,7 @@
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-12-01T13:45:40.541569+00:00",
   "Componentes PC": "2026-12-01T07:01:06.197106+00:00",
-  "Cuidado de la piel": "2026-11-28T20:30:56.017224+00:00",
+  "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-01T09:01:12.768129+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
   "Decoración navideña": "2026-11-29T12:01:05.566273+00:00",
@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-01T14:15:39.627620+00:00",
   "Jardín": "2026-12-01T15:45:51.080649+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
-  "Lego": "2026-11-30T09:35:34.516856+00:00",
+  "Lego": "2026-12-01T16:45:47.324544+00:00",
   "Limpieza del hogar": "2026-11-29T11:01:07.945504+00:00",
   "Maquillaje": "2026-11-30T18:31:07.346769+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T16:41:00.251741+00:00",
+ "next_at": "2026-12-01T17:15:23.523374+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -541,6 +541,17 @@
    "s": "ofertas",
    "t": "2026-11-21T10:01:24.262895+00:00",
    "title": "JOSERA NatureCat (1 x 10 kg) | Adultos | Pienso seco de Primera Calidad para Gatos Adultos | Salmón y Aves | Hierbas selectas y Frutas saludables | Sin Cereales | Comida para Gatos | Pack 1",
+   "v": []
+  },
+  "B01H5VO9QM": {
+   "c": "Cuidado de la piel",
+   "d": 42,
+   "e": "🧴",
+   "m": 819,
+   "p": 6.5,
+   "s": "busqueda",
+   "t": "2026-12-01T16:47:11.788706+00:00",
+   "title": "L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro Retinol, 30ml",
    "v": []
   },
   "B01HP3C2T6": {
@@ -2259,17 +2270,6 @@
    "s": "ambas",
    "t": "2026-11-28T14:32:00.977434+00:00",
    "title": "JBL Auriculares Tune 520 BT, inálambricos por Bluetooth, 57 horas de reproducción con JBL Pure Bass, plegables, negro",
-   "v": []
-  },
-  "B0BZYP24JC": {
-   "c": "Monitores",
-   "d": 41,
-   "e": "🖥️",
-   "m": 371,
-   "p": 218.48,
-   "s": "ofertas",
-   "t": "2026-11-17T16:31:30.124922+00:00",
-   "title": "Monitor gaming curvo ultrawide KOORUI 34\", 180Hz, HDR400, 34E6UC",
    "v": []
   },
   "B0C288NXTF": {
@@ -4787,12 +4787,20 @@
    "t": "2026-12-01T15:15:41.901304+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00EBIGSBW": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00WUZEL9Y": {
    "t": "2026-12-01T08:01:17.396948+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B01MQRYBHY": {
    "t": "2026-12-01T16:15:45.740644+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B078K44BP9": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B085HKXGZ5": {
@@ -4811,6 +4819,14 @@
    "t": "2026-12-01T09:01:12.768129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CM4B43DZ": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DWDQGXLF": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DZCSGLX5": {
    "t": "2026-12-01T08:30:55.737497+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4818,9 +4834,33 @@
   "B0F14X81KY": {
    "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FPXBMY57": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FPXH4F66": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FPXJ7MGT": {
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "reserve": [
+  {
+   "a": "B0985MD3TR",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/51SzInI71tL._AC_UL320_.jpg",
+   "n": 2700,
+   "op": 14.0,
+   "p": 8.4,
+   "r": 4.6,
+   "t": "2026-12-01T16:45:47.324544+00:00",
+   "title": "e.l.f. SKIN - Hidratante de gel hidratante, hidrata e hidrata la piel, fácil y de rápida absorción, vegano y no testado en animales"
+  },
   {
    "a": "B0FWCTL8CW",
    "c": "Monitores",
@@ -4844,18 +4884,6 @@
    "r": 4.3,
    "t": "2026-12-01T15:15:41.901304+00:00",
    "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
-  },
-  {
-   "a": "B0DTJ32XXM",
-   "c": "Colchones y almohadas",
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/81gu42jgmBL._AC_UL320_.jpg",
-   "n": 153,
-   "op": 35.95,
-   "p": 29.99,
-   "r": 4.5,
-   "t": "2026-12-01T13:45:40.541569+00:00",
-   "title": "Almohada Viscoelástica 70x50 cm Rellenable Ajusta Firmeza y Altura"
   }
  ],
  "store_skip": {
@@ -4875,6 +4903,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 19
+  "n": 20
  }
 }
