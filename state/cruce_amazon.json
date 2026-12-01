@@ -2949,6 +2949,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6942351437149": {
+   "a": "B0GT2MQNKD",
+   "t": "2026-12-01T17:15:41.734421+00:00",
+   "title": "Hisense 55U7S PRO - MiniLED Pro 55 pulgadas Smart TV 4K, 165 Hz",
+   "v": 3,
+   "via": "ean"
+  },
   "6942785108035": {
    "a": "",
    "t": "2026-11-14T02:50:24.306324+00:00",
@@ -6078,6 +6085,26 @@
      "Moto Buds Loop - Verde"
     ]
    }
+  },
+  "45172493559": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 599.0,
+   "amz_title": "Hisense 55U7S PRO - MiniLED Pro 55 pulgadas Smart TV 4K, 165 Hz",
+   "asin": "B0GT2MQNKD",
+   "disponible": true,
+   "ean": "6942351437149",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 599.00 frente a 589.00",
+   "name": "Hisense 55U7S PRO 55 pulgadas 4K Mini LED 165Hz Dolby Vision HDR10+ Smart TV",
+   "pp_drop": 22,
+   "pp_median": 758.98,
+   "pp_price": 589.0,
+   "t": "2026-12-01T17:15:41.734421+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45227024753": {
    "ahorro_vs_amazon": 29,
@@ -9648,11 +9675,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2132000 bytes; 8 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2148302 bytes; 8 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 390.95,
    "pp_price": 293.95,
-   "t": "2026-12-01T05:35:29.736606+00:00",
+   "t": "2026-12-01T17:15:41.734421+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12051,12 +12078,12 @@
  },
  "night_at": "2026-12-01T06:50:36.931537+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 21,
   "dudoso": 2,
   "no_esta": 24,
   "oferta_real": 17,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-01T16:45:47.324544+00:00"
+ "updated": "2026-12-01T17:15:41.734421+00:00"
 }

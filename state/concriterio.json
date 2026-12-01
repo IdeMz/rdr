@@ -26,7 +26,7 @@
   "Droguería": "2026-12-01T08:01:17.396948+00:00",
   "Fitness en casa": "2026-12-01T16:15:45.740644+00:00",
   "Fotografía": "2026-11-30T07:01:03.735317+00:00",
-  "Freidoras de aire": "2026-11-30T15:01:22.616774+00:00",
+  "Freidoras de aire": "2026-12-01T17:15:41.734421+00:00",
   "Gaming": "2026-11-28T11:30:56.628055+00:00",
   "Gatos": "2026-12-01T09:31:10.447254+00:00",
   "Herramientas": "2026-11-30T15:31:05.461872+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T17:15:23.523374+00:00",
+ "next_at": "2026-12-01T17:42:47.833759+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -2029,6 +2029,17 @@
    "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
    "v": []
   },
+  "B09ZF2X1HP": {
+   "c": "Freidoras de aire",
+   "d": 50,
+   "e": "🍟",
+   "m": 820,
+   "p": 30.0,
+   "s": "busqueda",
+   "t": "2026-12-01T17:16:09.468809+00:00",
+   "title": "JATA JEFR1222 - Freidora de Aire 2 L sin Aceite 200ºC, Air Fryer Compacta, Termostato Regulable, Temporizador 30 min, Cestillo Antiadherente sin BPA, Cocina Saludable para 2-3 Personas",
+   "v": []
+  },
   "B0B1DBB1NJ": {
    "c": "Fotografía",
    "d": 35,
@@ -2524,17 +2535,6 @@
    "s": "ofertas",
    "t": "2026-11-17T17:31:48.778628+00:00",
    "title": "Nebula Mars 3 Air Proyector Portátil 1080p, Wi‑Fi, 400 Lúmenes",
-   "v": []
-  },
-  "B0CKJTVR1Z": {
-   "c": "Zapatillas",
-   "d": 37,
-   "e": "👟",
-   "m": 372,
-   "p": 37.9,
-   "s": "ofertas",
-   "t": "2026-11-17T17:01:55.476971+00:00",
-   "title": "St Runner V3 Nl Zapatillas Deportivas, Unisex Adulto",
    "v": []
   },
   "B0CL6KNT72": {
@@ -4903,6 +4903,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 20
+  "n": 21
  }
 }
