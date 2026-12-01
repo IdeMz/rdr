@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T11:58:02.877362+00:00",
+ "next_at": "2026-12-01T12:26:58.673245+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -1589,17 +1589,6 @@
    "title": "Remington Secador de Pelo Ionic Dry 2200, Iónico, Cabello Sin Encrespamiento, 2200 W, Concentrador y Difusor, 3 Temperaturas, 2 Velocidades, Rejilla Trasera Desmontable, Gancho Para Colgar, D3198",
    "v": []
   },
-  "B08FCFC8B1": {
-   "c": "",
-   "d": 47,
-   "e": "",
-   "m": 361,
-   "manual": true,
-   "p": 26.99,
-   "t": "2026-11-17T11:30:56.030322+00:00",
-   "title": "Tognana Big Family - Sartén (36 cm)",
-   "v": []
-  },
   "B08FHXNT8X": {
    "c": "Videojuegos",
    "d": 46,
@@ -2127,17 +2116,6 @@
    "s": "ambas",
    "t": "2026-11-19T10:36:16.790100+00:00",
    "title": "Cecotec Colchón Viscoelástico Flow PureVital 1900 Medida 90x190. Multicapa, Altura 21cm, Firmeza Alta, Núcleo FoamVital, Doble Cara Dual System para Invierno y Verano",
-   "v": []
-  },
-  "B0B5GCY7T3": {
-   "c": "",
-   "d": 63,
-   "e": "",
-   "m": 362,
-   "manual": true,
-   "p": 29.99,
-   "t": "2026-11-17T12:01:06.762869+00:00",
-   "title": "JACK & JONES Jjimike Jjoriginal JJ 111 Noos - Jeans Hombre",
    "v": []
   },
   "B0B5MG6PHQ": {
@@ -4606,6 +4584,19 @@
    "u": "https://www.awin1.com/pclick.php?p=41955007624&a=3134713&m=77138",
    "v": []
   },
+  "pp:43126889727": {
+   "auto": true,
+   "c": "",
+   "d": 50,
+   "e": "",
+   "m": 810,
+   "p": 100.95,
+   "st": "POWERPLANET",
+   "t": "2026-12-01T12:01:14.161197+00:00",
+   "title": "Huawei FreeBuds 5 Plata Bluetooth 5.2 30h IP54 Auriculares inalámbricos",
+   "u": "https://www.awin1.com/pclick.php?p=43126889727&a=3134713&m=77138",
+   "v": []
+  },
   "pp:43856947347": {
    "auto": true,
    "c": "",
@@ -4853,6 +4844,6 @@
  "tg_offset": 511048201,
  "x_copy": {
   "day": "2026-12-01",
-  "n": 10
+  "n": 11
  }
 }
