@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-01T18:15:55.448961+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-12-01T13:45:40.541569+00:00",
-  "Componentes PC": "2026-12-01T07:01:06.197106+00:00",
+  "Componentes PC": "2026-12-02T11:01:21.816170+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
@@ -59,7 +59,7 @@
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-12-02T08:30:53.207752+00:00",
   "Televisores": "2026-12-02T10:31:02.910775+00:00",
-  "Textil hogar": "2026-11-30T16:01:09.053226+00:00",
+  "Textil hogar": "2026-12-02T11:01:21.816170+00:00",
   "Videojuegos": "2026-12-02T08:01:05.618309+00:00",
   "Zapatillas": "2026-12-02T09:30:56.948549+00:00",
   "eReaders": "2026-12-01T17:45:42.125049+00:00"
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T10:59:40.314501+00:00",
+ "next_at": "2026-12-02T11:28:45.118482+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -378,17 +378,6 @@
    "title": "S'Cure Maleta Trolley de Cabina, 55 cm",
    "v": []
   },
-  "B009WQCIX0": {
-   "c": "Almacenamiento",
-   "d": 17,
-   "e": "💾",
-   "m": 391,
-   "p": 10.73,
-   "s": "busqueda",
-   "t": "2026-11-18T10:31:48.560176+00:00",
-   "title": "Intenso Alu Line - Memoria USB 2.0 de 4 GB, color antracita",
-   "v": []
-  },
   "B00BD1DKIE": {
    "c": "Menaje de cocina",
    "d": 55,
@@ -519,6 +508,17 @@
    "s": "ambas",
    "t": "2026-11-18T14:01:43.983565+00:00",
    "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
+   "v": []
+  },
+  "B019JNA68O": {
+   "c": "Textil hogar",
+   "d": 27,
+   "e": "🧺",
+   "m": 839,
+   "p": 21.4,
+   "s": "ambas",
+   "t": "2026-12-02T11:02:07.824421+00:00",
+   "title": "Deconovo Cortinas Opacas Térmicas para Dormitorio y Salón, 2 Piezas",
    "v": []
   },
   "B01B0YVKBW": {
@@ -4845,6 +4845,10 @@
    "t": "2026-12-01T18:46:08.919617+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BXH2DLZ6": {
+   "t": "2026-12-02T11:01:21.816170+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BZPQ5WX9": {
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4904,6 +4908,18 @@
  },
  "reserve": [
   {
+   "a": "B07DYJK9D9",
+   "c": "Textil hogar",
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/61B+zwaEYlL._AC_UL320_.jpg",
+   "n": 12700,
+   "op": 18.04,
+   "p": 15.43,
+   "r": 4.4,
+   "t": "2026-12-02T11:01:21.816170+00:00",
+   "title": "MIULEE Visillos Salon Rayas Blanco y Gris con Ojales Set 2 140x245 cm"
+  },
+  {
    "a": "B086R7Q97D",
    "c": "Menaje de cocina",
    "e": "🍳",
@@ -4933,6 +4949,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 8
+  "n": 9
  }
 }
