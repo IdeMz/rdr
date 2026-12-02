@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
   "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
-  "Altavoces": "2026-11-27T21:15:42.612919+00:00",
+  "Altavoces": "2026-12-02T12:45:50.339285+00:00",
   "Aspiradoras": "2026-12-02T12:30:57.263924+00:00",
   "Auriculares": "2026-11-30T14:01:10.924681+00:00",
   "Barras de sonido": "2026-12-01T10:01:03.669374+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T12:40:57.263924+00:00",
+ "next_at": "2026-12-02T13:15:07.032336+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -3285,17 +3285,6 @@
    "title": "Bebeconfort RevolveFix 360 i-Size, Silla Coche 360°, 40–150 cm, Full Black",
    "v": []
   },
-  "B0F4XD73CX": {
-   "c": "Patinetes",
-   "d": 51,
-   "e": "🛴",
-   "m": 395,
-   "p": 33.99,
-   "s": "ambas",
-   "t": "2026-11-18T12:31:39.547845+00:00",
-   "title": "HUDORA Scooter Up 145 Junior - Patinete Infantil Seguro a Partir de 3 años - Patinete Urbano Plegable con Ruedas de 145 mm - Ajustable en Altura para niños y niñas de hasta 60 kg - Teal",
-   "v": []
-  },
   "B0F5FDF1D8": {
    "c": "Tablets",
    "d": 40,
@@ -3746,6 +3735,17 @@
    "s": "ambas",
    "t": "2026-11-25T13:01:37.979561+00:00",
    "title": "Nutribullet Pro 900 - Batidora Personal Multifunción, Blender Frutas y Verduras, Diseño Compacto, Fácil de Usar y Limpieza Rápida, Extracción de Nutrientes, 900W, Mineral Gris Paloma (NB904MASN)",
+   "v": []
+  },
+  "B0FZT1XB5L": {
+   "c": "Altavoces",
+   "d": 32,
+   "e": "🔊",
+   "m": 842,
+   "p": 27.07,
+   "s": "ambas",
+   "t": "2026-12-02T12:46:17.862459+00:00",
+   "title": "RIENOK Altavoz Bluetooth 40W Portátil Potente Impermeable IPX7 Negro",
    "v": []
   },
   "B0G14B1753": {
@@ -4758,10 +4758,7 @@
    "v": []
   }
  },
- "problem": {
-  "empties": 1,
-  "last": "sin candidatos"
- },
+ "problem": {},
  "rejected": {
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
@@ -4906,6 +4903,18 @@
  },
  "reserve": [
   {
+   "a": "B07TFGZ33M",
+   "c": "Altavoces",
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/61dLqr3xwhL._AC_UL320_.jpg",
+   "n": 7300,
+   "op": 24.99,
+   "p": 17.9,
+   "r": 4.2,
+   "t": "2026-12-02T12:45:50.339285+00:00",
+   "title": "Energy Sistem Urban box 2 Ocean"
+  },
+  {
    "a": "B0CZ11JN9F",
    "c": "Gaming",
    "e": "🕹️",
@@ -4940,6 +4949,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 11
+  "n": 12
  }
 }

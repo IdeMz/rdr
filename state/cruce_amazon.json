@@ -10284,24 +10284,24 @@
    }
   },
   "46599141816": {
-   "ahorro_vs_amazon": -41,
+   "ahorro_vs_amazon": 35,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 39.0,
+   "amz_price": 69.35,
    "amz_title": "Panasonic ER-GC71 - Cortador de barba / cabello con 39 configuraciones de longitud, para hombres, peinado y cuidado para cabello y barba",
    "asin": "B01G8JR3TM",
    "disponible": true,
    "ean": "5025232838363",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 39.00 frente a 54.90",
+   "motivo": "35 % por debajo del habitual en Amazon (69.35)",
    "name": "Panasonic ER-GC71 seco y mojado Plata inalámbrico 40 min Cortapelos",
-   "pp_drop": 31,
+   "pp_drop": 44,
    "pp_median": 79.9,
-   "pp_price": 54.9,
-   "t": "2026-12-01T00:35:29.824380+00:00",
+   "pp_price": 44.95,
+   "t": "2026-12-02T12:45:50.339285+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46599141843": {
    "ahorro_vs_amazon": -31,
@@ -11273,19 +11273,19 @@
    "ahorro_vs_amazon": -2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 449.0,
+   "amz_price": 449.99,
    "amz_title": "Corsair TC500 Luxe Silla para Juegos – Tejido Transpirable Premium – Asientos Anchos – Reposabrazos Ajustables en 5 Direcciones – Soporte Lumbar Ajustable – Rec",
    "asin": "B0D47FMZH3",
    "disponible": true,
    "ean": "0840006678427",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 449.00 frente a 459.95",
+   "motivo": "Amazon 449.99 frente a 459.95",
    "name": "Silla Gaming Corsair TC500 LUXE Negro Tela Transpirable Reposabrazos 3D 120kg",
    "pp_drop": 27,
    "pp_median": 627.95,
    "pp_price": 459.95,
-   "t": "2026-11-27T14:35:44.289056+00:00",
+   "t": "2026-12-02T12:45:50.339285+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11381,12 +11381,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 11,
+  "oferta_real": 12,
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T12:30:57.263924+00:00"
+ "updated": "2026-12-02T12:45:50.339285+00:00"
 }
