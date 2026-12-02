@@ -28,7 +28,7 @@
   "Fotografía": "2026-12-01T17:45:42.125049+00:00",
   "Freidoras de aire": "2026-12-01T17:15:41.734421+00:00",
   "Gaming": "2026-12-02T12:01:08.136673+00:00",
-  "Gatos": "2026-12-01T09:31:10.447254+00:00",
+  "Gatos": "2026-12-02T19:04:43.981389+00:00",
   "Herramientas": "2026-12-01T21:30:56.111618+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T18:42:52.187397+00:00",
+ "next_at": "2026-12-02T19:30:35.948124+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -486,17 +486,6 @@
    "s": "ambas",
    "t": "2026-11-21T08:01:47.942937+00:00",
    "title": "Logitech K400 Teclado Táctil Inalámbrico Plus para TV",
-   "v": []
-  },
-  "B00Y4SN790": {
-   "c": "Freidoras de aire",
-   "d": 34,
-   "e": "🍟",
-   "m": 407,
-   "p": 27.45,
-   "s": "busqueda",
-   "t": "2026-11-18T18:33:18.236468+00:00",
-   "title": "Princess 182020 Aerofryer XL - Aerofreidora, Panel de Control Digital Táctil, Fácil de Limpiar, 1500 W, 3.2 Litros",
    "v": []
   },
   "B015FYOD8K": {
@@ -1390,17 +1379,6 @@
    "title": "Keter Iowa Conjunto de jardín, terraza o balcón Exterior 2 plazas con Cojines incluidos y Mesa de almacenaje Auxiliar, Resina con Acabado ratán Plano, Color Capuchino",
    "v": []
   },
-  "B082N3H868": {
-   "c": "Bebé",
-   "d": 35,
-   "e": "🍼",
-   "m": 408,
-   "p": 52.59,
-   "s": "ambas",
-   "t": "2026-11-18T19:01:55.164841+00:00",
-   "title": "Dodot Pañales Bebé Sensitive, Talla 2 (4-8 kg), 240 Pañales + Regalo de 40 Toallitas Aqua Pure 99% Agua, Hasta 12 h De Protección Antifugas y Cuidado de la Piel, Pack Mensual",
-   "v": []
-  },
   "B082YRCL4T": {
    "c": "Periféricos",
    "d": 48,
@@ -1718,6 +1696,17 @@
    "s": "ambas",
    "t": "2026-11-28T20:01:36.134161+00:00",
    "title": "Seagate Expansion Desktop 6TB, Unidad De Disco Duro Externa HDD, 3.5 Pulgadas, USB 3.0, PC & Notebook, Rescue Services (STKP6000400)",
+   "v": []
+  },
+  "B094DHCY2G": {
+   "c": "Gatos",
+   "d": 24,
+   "e": "🐱",
+   "m": 852,
+   "p": 9.36,
+   "s": "ambas",
+   "t": "2026-12-02T19:05:24.121805+00:00",
+   "title": "Brekkies Pienso para Gatos con Salmon, Atun y Verduras 3,5kg",
    "v": []
   },
   "B094WRT8PD": {
@@ -4759,6 +4748,10 @@
    "t": "2026-12-01T19:50:45.712000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01LN4D17A": {
+   "t": "2026-12-02T19:04:43.981389+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01N4RN5YZ": {
    "t": "2026-12-01T19:50:45.712000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4801,10 +4794,6 @@
   },
   "B09K7NSGKX": {
    "t": "2026-12-01T21:30:56.111618+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B09V5M8N52": {
-   "t": "2026-12-01T18:46:08.919617+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BXH2DLZ6": {
@@ -4882,6 +4871,18 @@
  },
  "reserve": [
   {
+   "a": "B0DC74YRY7",
+   "c": "Gatos",
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/61Zhw1356nL._AC_UL320_.jpg",
+   "n": 50,
+   "op": 23.88,
+   "p": 19.49,
+   "r": 4.5,
+   "t": "2026-12-02T19:04:43.981389+00:00",
+   "title": "Purina Comida para Gato One 12 x 85 g"
+  },
+  {
    "a": "B0FRN6T4GH",
    "c": "Lego",
    "e": "🧱",
@@ -4892,18 +4893,6 @@
    "r": 4.3,
    "t": "2026-12-02T18:14:32.143617+00:00",
    "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
-  },
-  {
-   "a": "B00O4BBNG6",
-   "c": "Perros",
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/817u3fiaNxL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 39.95,
-   "p": 34.81,
-   "r": 4.3,
-   "t": "2026-12-02T15:45:41.056628+00:00",
-   "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
   }
  ],
  "store_skip": {
@@ -4916,6 +4905,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 21
+  "n": 22
  }
 }

@@ -1074,6 +1074,13 @@
    "v": 3,
    "via": "ean"
   },
+  "1200130004599": {
+   "a": "B0C844QDC8",
+   "t": "2026-12-02T19:04:43.981389+00:00",
+   "title": "JBL Tune 770NC Auriculares híbridos de cancelación de Ruido inalámbricos supraaurales con aplicación, Controlador multipunto de 40 mm (Negro)",
+   "v": 3,
+   "via": "modelo"
+  },
   "1200130008368": {
    "a": "B0DDCQSYGM",
    "t": "2026-11-16T22:24:54.934328+00:00",
@@ -5916,6 +5923,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "44885204989": {
+   "ahorro_vs_amazon": -40,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 81.4,
+   "amz_title": "JBL Tune 770NC Auriculares híbridos de cancelación de Ruido inalámbricos supraaurales con aplicación, Controlador multipunto de 40 mm (Negro)",
+   "asin": "B0C844QDC8",
+   "disponible": true,
+   "ean": "1200130004599",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 81.40 frente a 113.95",
+   "name": "JBL Live 770NC Blanco Diadema ANC Bluetooth 5.3 65h Multipunto Auriculares inalámbricos",
+   "pp_drop": 31,
+   "pp_median": 165.95,
+   "pp_price": 113.95,
+   "t": "2026-12-02T19:04:43.981389+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "44905996777": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -6507,26 +6534,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45605440213": {
-   "ahorro_vs_amazon": 71,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 7584.25,
-   "amz_title": "ZOTAC Tarjeta gráfica Gaming GeForce RTX 5080 AMP Extreme Infinity de 16 GB GDDR7, iluminación RGB, triple ventilador",
-   "asin": "B0DTZ441G7",
-   "disponible": true,
-   "ean": "8886307700032",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "71 % por debajo del habitual en Amazon (7584.25)",
-   "name": "ZOTAC GAMING GeForce RTX 5080 AMP Extreme Infinity 16GB Tarjeta gráfica",
-   "pp_drop": 11,
-   "pp_median": 2501.95,
-   "pp_price": 2222.95,
-   "t": "2026-11-18T19:01:22.092208+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45626822142": {
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
@@ -7084,25 +7091,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "45956991406": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 25,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 116.86,
    "amz_title": "Toshiba Canvio Basics 2TB Disco Externo Portátil USB 3.2 Negro",
    "asin": "B0BMGTK46D",
    "disponible": true,
    "ean": "4260557511275",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "25 % por debajo del habitual en Amazon (116.86)",
    "name": "Toshiba Canvio Advance 2TB Rojo USB 3.2 2,5 pulgadas Disco duro externo",
-   "pista": "1870348 bytes; 5 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 38,
    "pp_median": 141.95,
    "pp_price": 88.05,
-   "t": "2026-12-02T12:30:57.263924+00:00",
+   "t": "2026-12-02T19:04:43.981389+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "oferta_real"
   },
   "45956991411": {
    "ahorro_vs_amazon": 31,
@@ -11390,12 +11396,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 19,
-  "oferta_real": 14,
+  "oferta_real": 15,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 5
  },
- "updated": "2026-12-02T18:14:32.143617+00:00"
+ "updated": "2026-12-02T19:04:43.981389+00:00"
 }
