@@ -61,26 +61,15 @@
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-30T16:01:09.053226+00:00",
   "Videojuegos": "2026-12-02T08:01:05.618309+00:00",
-  "Zapatillas": "2026-11-29T11:31:02.302718+00:00",
+  "Zapatillas": "2026-12-02T09:30:56.948549+00:00",
   "eReaders": "2026-12-01T17:45:42.125049+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T09:30:03.923403+00:00",
+ "next_at": "2026-12-02T09:58:27.249609+00:00",
  "offer": null,
  "posted": {
-  "B0000D8472": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 389,
-   "manual": true,
-   "p": 151.88,
-   "t": "2026-11-18T09:30:54.362032+00:00",
-   "title": "Unold M 160 G Gourmet, Antracita, Blanco, 160 W, 230 V, 50 Hz, 72 x 72 x 348 mm - Licuadora",
-   "v": []
-  },
   "B0001D1Q72": {
    "c": "Bricolaje",
    "d": 31,
@@ -2381,6 +2370,17 @@
    "title": "RUIMEN Reloj Inteligente Mujer Hombre con Llamada,1,83\" Smartwatch con Pulsómetro,Podómetro,Oxímetro,Monitor Sueño,Esfera de reloj personalizada,Impermeable IP68 Pulsera de actividad para iOS Android",
    "v": []
   },
+  "B0CB1T51C2": {
+   "c": "Zapatillas",
+   "d": 40,
+   "e": "👟",
+   "m": 836,
+   "p": 48.3,
+   "s": "ofertas",
+   "t": "2026-12-02T09:31:29.747990+00:00",
+   "title": "Mujer Bobs Squad Chaos In Color Slip-In Entrenador",
+   "v": []
+  },
   "B0CB8MNFXF": {
    "c": "Bebé",
    "d": 38,
@@ -3030,17 +3030,6 @@
    "s": "ofertas",
    "t": "2026-11-25T11:01:51.929400+00:00",
    "title": "LEGO Speed Champions Coche de Carreras Williams Racing FW46 F1 77249",
-   "v": []
-  },
-  "B0DL65SRTR": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 388,
-   "manual": true,
-   "p": 127.19,
-   "t": "2026-11-18T09:01:10.352196+00:00",
-   "title": "AIROH WRAAAP Paint Matt XS",
    "v": []
   },
   "B0DMWL2XDY": {
@@ -4857,10 +4846,6 @@
    "t": "2026-12-01T10:30:51.144857+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BPZT9BLL": {
-   "t": "2026-12-01T09:01:12.768129+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BZPQ5WX9": {
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4969,6 +4954,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 5
+  "n": 6
  }
 }
