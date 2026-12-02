@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-02T11:01:21.816170+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
-  "Cámaras de seguridad": "2026-11-29T16:30:55.419329+00:00",
+  "Cámaras de seguridad": "2026-12-02T17:03:48.593873+00:00",
   "Decoración navideña": "2026-12-01T19:20:45.800728+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-12-01T08:01:17.396948+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T16:56:40.547683+00:00",
+ "next_at": "2026-12-02T17:30:59.962073+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -1080,17 +1080,6 @@
    "s": "ambas",
    "t": "2026-11-22T21:31:32.297176+00:00",
    "title": "RCB Hoverboard 6.5\" Overboard Hover Borad con LED Luces/Bluetooth Regalo para Adultos y Niños Monopatín Hoverboards, Regalo para niños",
-   "v": []
-  },
-  "B07MM4V7NR": {
-   "c": "Periféricos",
-   "d": 44,
-   "e": "⌨️",
-   "m": 404,
-   "p": 56.0,
-   "s": "ambas",
-   "t": "2026-11-18T17:01:56.922129+00:00",
-   "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p",
    "v": []
   },
   "B07ND8MYKY": {
@@ -3979,6 +3968,17 @@
    "title": "Apple MacBook Air de 13,6 Pulgadas con Chip M5: Pantalla Liquid Retina, CPU de 10 núcleos, GPU de 8 núcleos, 16 GB de Memoria unificada, 512 GB de SSD, Wi-Fi 7,Teclado español; Medianoche",
    "v": []
   },
+  "B0GR46LKX5": {
+   "c": "Cámaras de seguridad",
+   "d": 15,
+   "e": "📹",
+   "m": 849,
+   "p": 424.99,
+   "s": "ofertas",
+   "t": "2026-12-02T17:04:23.495954+00:00",
+   "title": "Reolink 5MP Kit Camara Vigilancia Sin Cable 360° PTZ Seguimiento Automático",
+   "v": []
+  },
   "B0GSX4BP21": {
    "c": "Climatización",
    "d": 36,
@@ -4751,10 +4751,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00EBIGSBW": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00KHFOBPS": {
    "t": "2026-12-02T09:01:06.989062+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4769,10 +4765,6 @@
   },
   "B074CRFKRS": {
    "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B078K44BP9": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07BCCRWVT": {
@@ -4827,10 +4819,6 @@
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CM4B43DZ": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CPHWL3QR": {
    "t": "2026-12-02T10:31:02.910775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4855,10 +4843,6 @@
    "t": "2026-12-01T21:20:48.448121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DWDQGXLF": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DX1T5FHC": {
    "t": "2026-12-02T16:31:06.764722+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4867,20 +4851,12 @@
    "t": "2026-12-02T14:45:47.871092+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FDQTRVSZ": {
+   "t": "2026-12-02T17:03:48.593873+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FKT76TYY": {
    "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FPXBMY57": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FPXH4F66": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FPXJ7MGT": {
-   "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GFP3LW6X": {
@@ -4920,6 +4896,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 18
+  "n": 19
  }
 }

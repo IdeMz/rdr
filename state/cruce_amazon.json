@@ -2037,6 +2037,21 @@
    "v": 3,
    "via": "modelo"
   },
+  "4823114015342": {
+   "a": "",
+   "t": "2026-12-02T17:03:48.593873+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax AJ-MOTIONCAM-W",
+     "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
+     "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+    ]
+   }
+  },
   "4823114073267": {
    "a": "",
    "t": "2026-11-20T11:01:13.526266+00:00",
@@ -6518,33 +6533,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45605440268": {
-   "ean": "6971974621826",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Dangbei N2 Mini 1080p Full HD 200lúmenes ISO LED LCD WiFi 6 Bluetooth 5.2 altavoz 6W 27dB Proyector",
-   "pp_drop": 17,
-   "pp_median": 300.95,
-   "pp_price": 248.95,
-   "t": "2026-11-18T17:01:08.637572+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "101st Airborne Ranger Tabs - Gorra de béisbol retro para mujer, visera solar"
-    ],
-    "modelo": [
-     "Dangbei DBOX02 Pro, Proyector 4K con Google TV, 2000 Lúmenes ISO, Soporte Integrado, 3D, Auto Keysto",
-     "Dangbei N3 Max Proyector 4K Soporte, 1000 ISO Lumen Projetor Portatil,【VIDAA OS, Netflix & App Contr",
-     "Dangbei MP1 MAX, Proyector 4K, 3100 Lúmenes ISO, 110% BT.2020, HDR10+, 3D, Dolby Audio, Pantalla de "
-    ],
-    "nombre": [
-     "Dangbei N2 Mini Proyector 1080p, Proyector Portatil Full HD, Ajustable Soporte y Rotación de 190°, E",
-     "AURZEN Eazze D1 Proyector 4K con Netflix, Dolby, Auto Focus, 1080P Nativo",
-     "Proyector Portatil【Netflix Ready+TV Directo】 Proyector 4K App Integrada Auto Focus/Keystone 1080P FH"
-    ]
-   }
-  },
   "45626822142": {
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
@@ -7704,24 +7692,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46071185325": {
-   "ahorro_vs_amazon": -9,
+   "ahorro_vs_amazon": 6,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 385.11,
+   "amz_price": 429.0,
    "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Plata de 46 mm y Correa Deportiva Color Niebla-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Pantal",
    "asin": "B0FQGLL2HL",
    "disponible": true,
    "ean": "195950464474",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 385.11 frente a 419.00",
+   "motivo": "antes 550.95 en PowerPlanet, pero en Amazon suele estar a 429.00",
    "name": "Apple Watch Series 11 GPS 46mm Plata NFC SpO2 Temperatura corporal",
-   "pp_drop": 24,
+   "pp_drop": 27,
    "pp_median": 550.95,
-   "pp_price": 419.0,
-   "t": "2026-11-30T11:30:56.189058+00:00",
+   "pp_price": 403.95,
+   "t": "2026-12-02T17:03:48.593873+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "46071185336": {
    "ahorro_vs_amazon": 2,
@@ -10572,6 +10560,28 @@
     ]
    }
   },
+  "46599142791": {
+   "ean": "4823114015342",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Sensor de movimiento Ajax MotionCam Outdoor Blanco Inalámbrico",
+   "pp_drop": 28,
+   "pp_median": 380.94,
+   "pp_price": 273.94,
+   "t": "2026-12-02T17:03:48.593873+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax AJ-MOTIONCAM-W",
+     "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
+     "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+    ]
+   }
+  },
   "46599143027": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11346,12 +11356,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 15,
   "dudoso": 1,
-  "no_esta": 18,
+  "no_esta": 19,
   "oferta_real": 14,
-  "pvpr_inflado": 2,
+  "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T16:31:06.764722+00:00"
+ "updated": "2026-12-02T17:03:48.593873+00:00"
 }
