@@ -43,7 +43,7 @@
   "Monitores": "2026-12-01T16:15:45.740644+00:00",
   "Móviles": "2026-12-02T07:30:56.371409+00:00",
   "Nutrición deportiva": "2026-12-01T21:20:48.448121+00:00",
-  "Oficina": "2026-11-30T08:30:55.068405+00:00",
+  "Oficina": "2026-12-02T10:01:05.001786+00:00",
   "Patinetes": "2026-12-01T14:15:39.627620+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-12-02T07:30:56.371409+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T09:58:27.249609+00:00",
+ "next_at": "2026-12-02T10:28:13.709427+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -629,6 +629,17 @@
    "s": "ofertas",
    "t": "2026-11-20T18:32:43.836079+00:00",
    "title": "Philips Classic Foco LED PAR16 GU10 2700K 355lm 4.6W/50W Blanco, Pack de 6",
+   "v": []
+  },
+  "B01L9A7188": {
+   "c": "Oficina",
+   "d": 20,
+   "e": "🖊️",
+   "m": 837,
+   "p": 12.91,
+   "s": "ofertas",
+   "t": "2026-12-02T10:01:34.187435+00:00",
+   "title": "Exerz organizador de escritorio 7 compartimentos malla metálica",
    "v": []
   },
   "B01LZDYR7N": {
@@ -3087,17 +3098,6 @@
    "title": "GUESS SEDUCTIVE DREAM WOMEN",
    "v": []
   },
-  "B0DR34N25V": {
-   "c": "",
-   "d": 27,
-   "e": "",
-   "m": 390,
-   "manual": true,
-   "p": 72.8,
-   "t": "2026-11-18T10:00:22.118374+00:00",
-   "title": "Clarks Hombre Newford Mid Botas",
-   "v": []
-  },
   "B0DRP2852D": {
    "c": "Colchones y almohadas",
    "d": 19,
@@ -4954,6 +4954,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 6
+  "n": 7
  }
 }
