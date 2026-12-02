@@ -5845,26 +5845,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "44787550158": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 399.0,
-   "amz_title": "Dyson Supersonic r™ Secador de Pelo. Secado Rápido, sin daños por calor",
-   "asin": "B0F7LW48NQ",
-   "disponible": true,
-   "ean": "5025155118078",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 5 % por debajo del habitual en Amazon (399.00)",
-   "name": "Dyson Supersonic R Rosa/Oro Secador de pelo",
-   "pp_drop": 11,
-   "pp_median": 428.99,
-   "pp_price": 379.9,
-   "t": "2026-11-18T02:50:27.531463+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "44787550480": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -6347,11 +6327,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dangbei N3 Max 1080p Full HD 1000 ISO Lúmenes DLP LED VIDAA OS Netflix corrección trapezoidal automática 26dB Proyector",
-   "pista": "1566646 bytes; 30 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1055788 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 428.95,
    "pp_price": 353.95,
-   "t": "2026-12-01T20:50:38.497965+00:00",
+   "t": "2026-12-02T03:05:27.656729+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8505,26 +8485,6 @@
      "Honor Earbuds A Pro True - Auriculares in-Ear inalámbricos, Color Blanco"
     ]
    }
-  },
-  "46212467215": {
-   "ahorro_vs_amazon": 27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 81.26,
-   "amz_title": "Philips TAT3216WT/00, Auriculares Bluetooth inalámbricos, Controles táctiles, Resistentes al Agua, 24 Horas de reproducción, Fundas de Silicona en 3 tamaños, mi",
-   "asin": "B093HJMFDW",
-   "disponible": true,
-   "ean": "4895229117495",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (81.26)",
-   "name": "Philips TAT3216WT/00 Blanco TWS Bluetooth 5.0 24h IPX5 Auriculares inalámbricos",
-   "pp_drop": 16,
-   "pp_median": 69.95,
-   "pp_price": 58.95,
-   "t": "2026-11-18T02:50:27.531463+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46212467221": {
    "ahorro_vs_amazon": 13,
@@ -11495,7 +11455,7 @@
    }
   }
  },
- "night_at": "2026-12-02T02:35:24.565920+00:00",
+ "night_at": "2026-12-02T03:05:27.656729+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 1,
@@ -11504,5 +11464,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-02T02:35:24.565920+00:00"
+ "updated": "2026-12-02T03:05:27.656729+00:00"
 }
