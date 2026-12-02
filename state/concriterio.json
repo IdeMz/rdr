@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-02T17:03:48.593873+00:00",
   "Decoración navideña": "2026-12-01T19:20:45.800728+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
-  "Droguería": "2026-12-01T08:01:17.396948+00:00",
+  "Droguería": "2026-12-02T17:48:10.330377+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
   "Fotografía": "2026-12-01T17:45:42.125049+00:00",
   "Freidoras de aire": "2026-12-01T17:15:41.734421+00:00",
@@ -40,11 +40,11 @@
   "Maquillaje": "2026-12-02T07:01:11.334754+00:00",
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
-  "Monitores": "2026-12-01T16:15:45.740644+00:00",
+  "Monitores": "2026-12-02T17:48:10.330377+00:00",
   "Móviles": "2026-12-02T07:30:56.371409+00:00",
   "Nutrición deportiva": "2026-12-01T21:20:48.448121+00:00",
   "Oficina": "2026-12-02T10:01:05.001786+00:00",
-  "Patinetes": "2026-12-01T14:15:39.627620+00:00",
+  "Patinetes": "2026-12-02T17:48:10.330377+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-12-02T07:30:56.371409+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
@@ -67,20 +67,9 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T17:30:59.962073+00:00",
+ "next_at": "2026-12-02T18:14:11.305479+00:00",
  "offer": null,
  "posted": {
-  "B0001D1Q72": {
-   "c": "Bricolaje",
-   "d": 31,
-   "e": "🪛",
-   "m": 405,
-   "p": 23.99,
-   "s": "ofertas",
-   "t": "2026-11-18T17:31:29.892637+00:00",
-   "title": "Bosch pistola de pegar PKP 18 E (1 boquilla extralarga, adhesivo termofundible, 240 V)",
-   "v": []
-  },
   "B0001IW8TW": {
    "c": "Herramientas",
    "d": 25,
@@ -3682,6 +3671,17 @@
    "title": "Oral-B Pro 3D White Clinical Dentífrico Blanqueante, 3x75ml",
    "v": []
   },
+  "B0FWCTL8CW": {
+   "c": "Monitores",
+   "d": 25,
+   "e": "🖥️",
+   "m": 850,
+   "p": 99.0,
+   "s": "ambas",
+   "t": "2026-12-02T17:49:25.106308+00:00",
+   "title": "MSI PRO MP273WA E14A Monitor profesional de 27\" FHD",
+   "v": []
+  },
   "B0FWKDS8S4": {
    "c": "Proyectores",
    "d": 43,
@@ -4779,10 +4779,6 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07FTG84SW": {
-   "t": "2026-12-01T17:45:42.125049+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07P6QCPS8": {
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4831,6 +4827,10 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DF7K6VDM": {
+   "t": "2026-12-02T17:48:10.330377+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DFD3S5LM": {
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4851,6 +4851,10 @@
    "t": "2026-12-02T14:45:47.871092+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F54F2BTB": {
+   "t": "2026-12-02T17:48:10.330377+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FDQTRVSZ": {
    "t": "2026-12-02T17:03:48.593873+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4863,8 +4867,12 @@
    "t": "2026-12-02T12:30:57.263924+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GX1G31S7": {
-   "t": "2026-12-01T17:45:42.125049+00:00",
+  "B0GJ6VM6TR": {
+   "t": "2026-12-02T17:48:10.330377+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0HC1H13GR": {
+   "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HNNXH8ZB": {
@@ -4896,6 +4904,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 19
+  "n": 20
  }
 }

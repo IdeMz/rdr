@@ -1870,6 +1870,13 @@
    "title": "Ducky Mecha Pro SF Teclado Mecánico Gaming 65% Aluminio RGB Switch MX Blue",
    "via": "nombre"
   },
+  "4711394396230": {
+   "a": "B0H94XPBG6",
+   "t": "2026-12-02T17:48:10.330377+00:00",
+   "title": "Ducky Mecha Pro SF Teclado Mecánico 65% Aluminio RGB Hot-Swap MX Blue (ES)",
+   "v": 3,
+   "via": "nombre"
+  },
   "4711474096838": {
    "a": "",
    "t": "2026-11-15T11:45:37.493065+00:00",
@@ -5019,7 +5026,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-12-02T04:05:29.775955+00:00",
+   "t": "2026-12-02T17:48:10.330377+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -6978,6 +6985,26 @@
    "pp_median": 298.95,
    "pp_price": 200.94,
    "t": "2026-11-30T16:30:58.025262+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "45956990977": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 62.9,
+   "amz_title": "Ducky Mecha Pro SF Teclado Mecánico 65% Aluminio RGB Hot-Swap MX Blue (ES)",
+   "asin": "B0H94XPBG6",
+   "disponible": true,
+   "ean": "4711394396230",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 62.90 frente a 63.95",
+   "name": "Ducky Mecha Pro SF Cherry MX Blue RGB Español 65% Teclado gaming mecánico",
+   "pp_drop": 37,
+   "pp_median": 100.95,
+   "pp_price": 63.95,
+   "t": "2026-12-02T17:48:10.330377+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11356,12 +11383,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 14,
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T17:03:48.593873+00:00"
+ "updated": "2026-12-02T17:48:10.330377+00:00"
 }
