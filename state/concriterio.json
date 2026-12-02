@@ -57,7 +57,7 @@
   "Salud": "2026-11-29T13:01:04.502151+00:00",
   "Smartwatch": "2026-12-01T13:15:38.211540+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
-  "Tablets": "2026-11-29T18:01:03.943475+00:00",
+  "Tablets": "2026-12-02T08:30:53.207752+00:00",
   "Televisores": "2026-11-27T15:35:41.315716+00:00",
   "Textil hogar": "2026-11-30T16:01:09.053226+00:00",
   "Videojuegos": "2026-12-02T08:01:05.618309+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T08:29:33.362195+00:00",
+ "next_at": "2026-12-02T09:00:20.905071+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -948,17 +948,6 @@
    "s": "ofertas",
    "t": "2026-12-01T18:16:27.424649+00:00",
    "title": "Gepäckträgerkorb School, Fahrradkorb, engmaschig, diebstahlsicher, für E-Bikes geeignet, Tragkraft 25 kg, Negro",
-   "v": []
-  },
-  "B07GPWY8S6": {
-   "c": "Barras de sonido",
-   "d": 38,
-   "e": "🎶",
-   "m": 386,
-   "p": 18.59,
-   "s": "ofertas",
-   "t": "2026-11-18T08:01:44.635110+00:00",
-   "title": "Trust Arys Barra de Sonido para PC/Ordenador Portátil, 12 W, Negro",
    "v": []
   },
   "B07GPYLNKN": {
@@ -3637,17 +3626,6 @@
    "title": "Sage Barista Express, Cafetera con Molinillo, Acero Inoxidable Cepillado",
    "v": []
   },
-  "B0FPQXQMWD": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 387,
-   "manual": true,
-   "p": 27.17,
-   "t": "2026-11-18T08:30:52.707124+00:00",
-   "title": "Trevi RDA 70 BR Radio portátil inalámbrica Multibanda FM Am SW con USB, Micro SD, MP3 y batería Recargable de Litio, compacta, versátil e Ideal para Viajes, Rojo",
-   "v": []
-  },
   "B0FPXDXXYR": {
    "c": "Lego",
    "d": 32,
@@ -3999,6 +3977,17 @@
    "s": "busqueda",
    "t": "2026-11-25T14:31:33.002496+00:00",
    "title": "Xiaomi Redmi Watch 6, smartwatch hombre y mujer, 24 días, negro",
+   "v": []
+  },
+  "B0GQVLW917": {
+   "c": "Tablets",
+   "d": 11,
+   "e": "📲",
+   "m": 834,
+   "p": 709.0,
+   "s": "ambas",
+   "t": "2026-12-02T08:31:21.106697+00:00",
+   "title": "Apple iPad Air de 11 Pulgadas (M4): Pantalla Liquid Retina, 128 GB, cámaras Frontal/Trasera de 12 Mpx, Wi‑Fi 7 con el Chip N1 de Apple, Touch ID — Gris Espacial",
    "v": []
   },
   "B0GR1SB84G": {
@@ -4785,10 +4774,6 @@
    "t": "2026-12-01T19:50:45.712000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00WUZEL9Y": {
-   "t": "2026-12-01T08:01:17.396948+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01MQRYBHY": {
    "t": "2026-12-01T16:15:45.740644+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4961,6 +4946,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 3
+  "n": 4
  }
 }
