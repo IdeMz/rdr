@@ -24,7 +24,7 @@
   "Decoración navideña": "2026-12-01T19:20:45.800728+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-12-01T08:01:17.396948+00:00",
-  "Fitness en casa": "2026-12-01T16:15:45.740644+00:00",
+  "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
   "Fotografía": "2026-12-01T17:45:42.125049+00:00",
   "Freidoras de aire": "2026-12-01T17:15:41.734421+00:00",
   "Gaming": "2026-12-02T12:01:08.136673+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T16:26:33.509026+00:00",
+ "next_at": "2026-12-02T16:56:40.547683+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -1071,17 +1071,6 @@
    "title": "BRA Efficient | Batería 7 Piezas Aluminio Fundido, con antiadherente",
    "v": []
   },
-  "B07L9WNYRZ": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 402,
-   "manual": true,
-   "p": 64.76,
-   "t": "2026-11-18T16:01:07.217823+00:00",
-   "title": "Itek Case Dark Cave DS - Torre Gaming, ATX, Ventilador ARGB 3x12cm, 2xUSB3, Tipo-C, Panel Frontal y Lateral Temp Glass",
-   "v": []
-  },
   "B07M63LBWP": {
    "c": "Patinetes",
    "d": 15,
@@ -1687,17 +1676,6 @@
    "title": "Bosch taladro/atornillador a batería UniversalDrill 18V (2 baterías, sistema de 18 V, en maletín)",
    "v": []
   },
-  "B08SR2VJG1": {
-   "c": "",
-   "d": 16,
-   "e": "",
-   "m": 403,
-   "manual": true,
-   "p": 27.7,
-   "t": "2026-11-18T16:30:58.262697+00:00",
-   "title": "Instant Pot Vortex 4 en 1 Freidora de Aire Digital Antiadherente con Temporizador y Función de Horno y Calentador, 1.700 W – 5,7 L",
-   "v": []
-  },
   "B08TN1P3L2": {
    "c": "Zapatillas",
    "d": 40,
@@ -2280,6 +2258,17 @@
    "s": "ofertas",
    "t": "2026-12-01T11:34:03.572916+00:00",
    "title": "Cudy AX3000 Wi-Fi 6 2.5G Router VPN de Viaje, 6 Modos, OpenWRT, TR3000",
+   "v": []
+  },
+  "B0BYP2R4VN": {
+   "c": "Fitness en casa",
+   "d": 17,
+   "e": "🏋️",
+   "m": 848,
+   "p": 14.1,
+   "s": "ofertas",
+   "t": "2026-12-02T16:31:53.965655+00:00",
+   "title": "Yes4All Juego de mancuernas hexagonales de neopreno",
    "v": []
   },
   "B0BYWMLVG1": {
@@ -4774,10 +4763,6 @@
    "t": "2026-12-01T19:50:45.712000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01MQRYBHY": {
-   "t": "2026-12-01T16:15:45.740644+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01N4RN5YZ": {
    "t": "2026-12-01T19:50:45.712000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4830,10 +4815,6 @@
    "t": "2026-12-01T21:30:56.111618+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09N3SXY4C": {
-   "t": "2026-12-01T16:15:45.740644+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09V5M8N52": {
    "t": "2026-12-01T18:46:08.919617+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4866,12 +4847,20 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DG3TJ356": {
+   "t": "2026-12-02T16:31:06.764722+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DS6DR1R9": {
    "t": "2026-12-01T21:20:48.448121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DWDQGXLF": {
    "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DX1T5FHC": {
+   "t": "2026-12-02T16:31:06.764722+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F2GKDF8S": {
@@ -4931,6 +4920,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 17
+  "n": 18
  }
 }
