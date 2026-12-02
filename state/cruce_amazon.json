@@ -4287,6 +4287,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8715946738604": {
+   "a": "B0FTFNJR5N",
+   "t": "2026-12-02T15:45:41.056628+00:00",
+   "title": "Epson EH-TW840",
+   "v": 3,
+   "via": "ean"
+  },
   "8715946741536": {
    "a": "B0FXBBBHNZ",
    "t": "2026-11-21T13:01:04.571347+00:00",
@@ -5398,24 +5405,24 @@
    "veredicto": "oferta_real"
   },
   "41887696311": {
-   "ahorro_vs_amazon": 4,
+   "ahorro_vs_amazon": 22,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 319.0,
+   "amz_price": 392.53,
    "amz_title": "Samsung Galaxy Watch8 Classic 46mm LTE Negro (Black) L505 - [Versiones italiano, húngaro, polaco, rumano, austriaco y suizo]",
    "asin": "B0G2RM5BK9",
    "disponible": true,
    "ean": "8806097480167",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 449.95 en PowerPlanet, pero en Amazon suele estar a 319.00",
+   "motivo": "22 % por debajo del habitual en Amazon (392.53)",
    "name": "Samsung Galaxy Watch8 Classic L505 46 mm LTE Negro 1,34 pulgadas AMOLED GPS 5ATM",
    "pp_drop": 32,
    "pp_median": 449.95,
    "pp_price": 306.18,
-   "t": "2026-11-30T15:31:05.461872+00:00",
+   "t": "2026-12-02T15:45:41.056628+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "41955007624": {
    "ahorro_vs_amazon": 21,
@@ -6451,26 +6458,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45463833398": {
-   "ean": "1230000160872",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "VITURE Pro Neckband 256GB Android 4 horas Banda para el cuello 170 g",
-   "pp_drop": 17,
-   "pp_median": 375.95,
-   "pp_price": 310.95,
-   "t": "2026-11-18T15:31:00.962603+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Gafas VITURE Pro 2 XR + Neckband 256GB + Pack Pro Mobile Dock"
-    ]
-   }
-  },
   "45570747727": {
    "ahorro_vs_amazon": 37,
    "amz_low30": 499.0,
@@ -7221,6 +7208,26 @@
    "t": "2026-11-23T13:35:33.211339+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "45956991506": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": 617.99,
+   "amz_price": 544.14,
+   "amz_title": "Epson EH-TW840",
+   "asin": "B0FTFNJR5N",
+   "disponible": true,
+   "ean": "8715946738604",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (617.99)",
+   "name": "Epson EH-TW840 1080p 4000 Lúmenes ANSI 3LCD Sin Smart TV altavoz 2W 37dB Proyector",
+   "pp_drop": 26,
+   "pp_median": 700.95,
+   "pp_price": 518.94,
+   "t": "2026-12-02T15:45:41.056628+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45956991606": {
    "ahorro_vs_amazon": -1,
@@ -11342,9 +11349,9 @@
   "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 12,
-  "pvpr_inflado": 3,
+  "oferta_real": 14,
+  "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-02T14:45:47.871092+00:00"
+ "updated": "2026-12-02T15:45:41.056628+00:00"
 }

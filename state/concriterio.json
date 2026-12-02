@@ -48,7 +48,7 @@
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-12-02T07:30:56.371409+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
-  "Perros": "2026-12-01T15:15:41.901304+00:00",
+  "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
   "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T15:40:59.908482+00:00",
+ "next_at": "2026-12-02T16:10:54.208667+00:00",
  "offer": {
   "a": "B07YSQX8MY",
   "m": 940,
@@ -325,6 +325,17 @@
    "s": "ambas",
    "t": "2026-11-30T13:01:34.970308+00:00",
    "title": "Logitech C920 HD Pro Webcam 1080p, para PC, Negro",
+   "v": []
+  },
+  "B007XPB79I": {
+   "c": "Perros",
+   "d": 20,
+   "e": "🐶",
+   "m": 846,
+   "p": 19.99,
+   "s": "busqueda",
+   "t": "2026-12-02T15:47:31.942703+00:00",
+   "title": "Advance Mini Senior, Pienso para Perros Senior de Razas Pequeñas con Pollo, 3kg",
    "v": []
   },
   "B0083F2XCW": {
@@ -3620,17 +3631,6 @@
    "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
    "v": []
   },
-  "B0FR981Z25": {
-   "c": "Gaming",
-   "d": 24,
-   "e": "🕹️",
-   "m": 401,
-   "p": 129.99,
-   "s": "ambas",
-   "t": "2026-11-18T15:31:42.151853+00:00",
-   "title": "CLOUVOU Silla de Oficina Ergonomica con Ruedas [GANADORA DE PUREBAS] Negro",
-   "v": []
-  },
   "B0FRFQC6PT": {
    "c": "Fotografía",
    "d": 27,
@@ -4753,10 +4753,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00EBIGSBW": {
    "t": "2026-12-01T16:45:47.324544+00:00",
@@ -4901,6 +4898,18 @@
  },
  "reserve": [
   {
+   "a": "B00O4BBNG6",
+   "c": "Perros",
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/817u3fiaNxL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 39.95,
+   "p": 34.81,
+   "r": 4.3,
+   "t": "2026-12-02T15:45:41.056628+00:00",
+   "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
+  },
+  {
    "a": "B07YSQX8MY",
    "c": "Café y cápsulas",
    "e": "🫘",
@@ -4923,18 +4932,6 @@
    "r": 4.2,
    "t": "2026-12-02T12:45:50.339285+00:00",
    "title": "Energy Sistem Urban box 2 Ocean"
-  },
-  {
-   "a": "B0CZ11JN9F",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/71iFyNWstwL._AC_UL320_.jpg",
-   "n": 119,
-   "op": 49.99,
-   "p": 28.9,
-   "r": 4.5,
-   "t": "2026-12-02T12:01:08.136673+00:00",
-   "title": "GXTrust Acira Teclado Mecánico 60% Español QWERTY, Negro/Gris"
   }
  ],
  "store_skip": {
@@ -4947,6 +4944,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 15
+  "n": 16
  }
 }
