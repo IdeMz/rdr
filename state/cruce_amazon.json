@@ -1784,6 +1784,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711387335949": {
+   "a": "B07M6J19TK",
+   "t": "2026-12-02T19:31:01.499520+00:00",
+   "title": "ASUS TUF Gaming K3 Gen II - Teclado Gaming mecánico",
+   "v": 3,
+   "via": "ean"
+  },
   "4711387418680": {
    "a": "B0D58PZ1V6",
    "t": "2026-11-16T21:45:41.113869+00:00",
@@ -6111,7 +6118,7 @@
   },
   "45283480475": {
    "ahorro_vs_amazon": 17,
-   "amz_low30": 167.99,
+   "amz_low30": null,
    "amz_median": 167.99,
    "amz_price": 139.99,
    "amz_title": "ASUS ROG Strix Scope II 96 Wireless - Teclado Gaming mecánico inalámbrico",
@@ -6125,7 +6132,7 @@
    "pp_drop": 28,
    "pp_median": 192.95,
    "pp_price": 138.94,
-   "t": "2026-11-30T15:01:22.616774+00:00",
+   "t": "2026-12-02T19:31:01.499520+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -7916,6 +7923,26 @@
      "Tribit StormBox Micro 2 Altavoz Bluetooth Portátil, 10 W, IP67 Impermeable"
     ]
    }
+  },
+  "46146890961": {
+   "ahorro_vs_amazon": 3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.9,
+   "amz_title": "ASUS TUF Gaming K3 Gen II - Teclado Gaming mecánico",
+   "asin": "B07M6J19TK",
+   "disponible": true,
+   "ean": "4711387335949",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 69.90 frente a 67.95",
+   "name": "ASUS TUF Gaming K3 Gen II Switch Optomecánico RGB 96% QWERTY Negro Teclado",
+   "pp_drop": 33,
+   "pp_median": 100.95,
+   "pp_price": 67.95,
+   "t": "2026-12-02T19:31:01.499520+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46146890964": {
    "ahorro_vs_amazon": 13,
@@ -11396,12 +11423,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-02T19:04:43.981389+00:00"
+ "updated": "2026-12-02T19:31:01.499520+00:00"
 }

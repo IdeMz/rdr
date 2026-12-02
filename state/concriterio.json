@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-12-02T17:03:48.593873+00:00",
-  "Decoración navideña": "2026-12-01T19:20:45.800728+00:00",
+  "Decoración navideña": "2026-12-02T19:31:01.499520+00:00",
   "Domótica": "2026-11-30T17:01:14.065160+00:00",
   "Droguería": "2026-12-02T17:48:10.330377+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T19:30:35.948124+00:00",
+ "next_at": "2026-12-02T20:00:17.549103+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1993,6 +1993,17 @@
    "s": "ambas",
    "t": "2026-11-23T15:31:52.099834+00:00",
    "title": "SMALLRIG Trípode/monopié para cámara de 72\", Carga Máxima 15kg - 3935",
+   "v": []
+  },
+  "B0B2QPR65W": {
+   "c": "Decoración navideña",
+   "d": 42,
+   "e": "🎄",
+   "m": 853,
+   "p": 75.99,
+   "s": "ofertas",
+   "t": "2026-12-02T19:31:34.548089+00:00",
+   "title": "SHareconn 180 cm Arbol de Navidad con Luces Incorporadas, Árbol Navidad",
    "v": []
   },
   "B0B2VQ462Z": {
@@ -4871,6 +4882,18 @@
  },
  "reserve": [
   {
+   "a": "B0H8NQ85D6",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/81YlG4kPBtL._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 29.99,
+   "p": 22.99,
+   "r": 4.4,
+   "t": "2026-12-02T19:31:01.499520+00:00",
+   "title": "Copa Árbol, 31cm Decoración Copo Cristal Iluminada"
+  },
+  {
    "a": "B0DC74YRY7",
    "c": "Gatos",
    "e": "🐱",
@@ -4905,6 +4928,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 22
+  "n": 23
  }
 }
