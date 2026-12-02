@@ -31,7 +31,7 @@
   "Gatos": "2026-12-02T19:04:43.981389+00:00",
   "Herramientas": "2026-12-01T21:30:56.111618+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
-  "Iluminación": "2026-11-30T13:30:58.482208+00:00",
+  "Iluminación": "2026-12-02T21:45:39.598726+00:00",
   "Impresoras": "2026-12-02T10:31:02.910775+00:00",
   "Jardín": "2026-12-01T15:45:51.080649+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T21:45:25.836172+00:00",
+ "next_at": "2026-12-02T22:13:48.991332+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -893,17 +893,6 @@
    "s": "ofertas",
    "t": "2026-11-20T17:31:29.315166+00:00",
    "title": "Pyper Watch for Women",
-   "v": []
-  },
-  "B07DBXZZN3": {
-   "c": "Accesorios de móvil",
-   "d": 40,
-   "e": "🤳",
-   "m": 413,
-   "p": 14.99,
-   "s": "ofertas",
-   "t": "2026-11-18T21:31:16.882569+00:00",
-   "title": "Anker 313 Estación de Cargador Inalambrico iPhone 10W Qi",
    "v": []
   },
   "B07FK76SLQ": {
@@ -2889,6 +2878,17 @@
    "title": "Garmin fēnix 8, 51mm, Reloj de Alto Rendimiento GPS Multideporte, Negro",
    "v": []
   },
+  "B0DCBHR3W7": {
+   "c": "Iluminación",
+   "d": 37,
+   "e": "🪔",
+   "m": 857,
+   "p": 8.21,
+   "s": "ofertas",
+   "t": "2026-12-02T21:46:30.274421+00:00",
+   "title": "Plafon LED Techo,15W 1500LM Bajo Consumo lampara techo,3000K/4000K/6500K regulableØIP44 Impermeable Ultra Delgado Plafones Para Techo Led,Adecuado para Baño cocina Ø18CM",
+   "v": []
+  },
   "B0DCGC3SDW": {
    "c": "Videojuegos",
    "d": 25,
@@ -4786,10 +4786,6 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09K7NSGKX": {
-   "t": "2026-12-01T21:30:56.111618+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BXH2DLZ6": {
    "t": "2026-12-02T11:01:21.816170+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4810,6 +4806,10 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D87LPS7T": {
+   "t": "2026-12-02T21:45:39.598726+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DF7K6VDM": {
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4820,10 +4820,6 @@
   },
   "B0DG3TJ356": {
    "t": "2026-12-02T16:31:06.764722+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DS6DR1R9": {
-   "t": "2026-12-01T21:20:48.448121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DX1T5FHC": {
@@ -4844,6 +4840,10 @@
   },
   "B0FKT76TYY": {
    "t": "2026-12-02T08:01:05.618309+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FL811R8R": {
+   "t": "2026-12-02T21:45:39.598726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GF9MXR7D": {
@@ -4868,6 +4868,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B08NX1XTJF",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/51IjuMAmygL._AC_UL320_.jpg",
+   "n": 2600,
+   "op": 33.99,
+   "p": 27.45,
+   "r": 4.5,
+   "t": "2026-12-02T21:45:39.598726+00:00",
+   "title": "Comely Moderna Lámpara de Techo LED, 22W Plafón LED Techo Blanca Moderno"
+  },
   {
    "a": "B0H8NQ85D6",
    "c": "Decoración navideña",
@@ -4903,6 +4915,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 26
+  "n": 27
  }
 }
