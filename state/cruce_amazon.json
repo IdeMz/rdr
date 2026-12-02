@@ -7779,28 +7779,6 @@
     ]
    }
   },
-  "46124217652": {
-   "ean": "0840268989538",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Amazon Kindle Paperwhite 12ª Gen 16GB Negro 7 pulgadas",
-   "pp_drop": 13,
-   "pp_median": 205.0,
-   "pp_price": 179.0,
-   "t": "2026-11-18T22:20:27.614650+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Kindle Paperwhite (16 GB) de Amazon (modelo de 2024): pantalla de 7\" sin reflejos y semanas de auton",
-     "Kindle Paperwhite (16 GB) de Amazon (modelo de 2024): pantalla de 7\" sin reflejos y semanas de auton",
-     "Amazon Kindle Paperwhite (última generación): ahora más fino y ligero, con pantalla de 7\" y luz cáli"
-    ]
-   }
-  },
   "46124217668": {
    "ean": "8806097711032",
    "lista": "candidates",
@@ -9235,28 +9213,6 @@
    "t": "2026-11-27T22:20:32.285749+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599138766": {
-   "ean": "6976367680916",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Mibro Watch GT Acero inoxidable Plata 1,43 pulgadas AMOLED GPS 10 días +100 deportes 5ATM",
-   "pp_drop": 17,
-   "pp_median": 74.95,
-   "pp_price": 61.95,
-   "t": "2026-11-18T22:20:27.614650+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Mibro GT Reloj Inteligente Hombre para Correr, Pantalla AMOLED 1.43\"",
-     "Mibro Reloj inteligente GS Pro (negro) - Pantalla Amoled de 1.4 pulgadas, llamadas Bluetooth, duraci",
-     "Mibro GS Pro 2 Smartwatch Hombre Correr, GPS, Batería de 20 Días, Dark Gray"
-    ]
-   }
   },
   "46599139067": {
    "ahorro_vs_amazon": 59,
@@ -11421,7 +11377,7 @@
    }
   }
  },
- "night_at": "2026-12-02T22:05:37.661984+00:00",
+ "night_at": "2026-12-02T22:20:36.313991+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 1,
@@ -11430,5 +11386,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T22:05:37.661984+00:00"
+ "updated": "2026-12-02T22:20:36.313991+00:00"
 }
