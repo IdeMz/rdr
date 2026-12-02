@@ -4741,26 +4741,6 @@
     ]
    }
   },
-  "37600258284": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 101.11,
-   "amz_title": "Kingston FURY Beast 8GB 3200MHz DDR4 CL16 Memoria para Ordenadores de sobremesa Módulo único KF432C16BB/8",
-   "asin": "B097K5J1SB",
-   "disponible": true,
-   "ean": "0740617319910",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (101.11)",
-   "name": "Kingston FURY Beast 8GB DDR4 3200 MHz CL16 Memoria RAM",
-   "pp_drop": 15,
-   "pp_median": 100.95,
-   "pp_price": 85.95,
-   "t": "2026-11-18T02:35:23.555406+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "37600259089": {
    "ean": "0619659171520",
    "lista": "candidates",
@@ -6172,26 +6152,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45368123049": {
-   "ahorro_vs_amazon": 28,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 269.0,
-   "amz_title": "WiiM Sound Lite, altavoz inteligente multiroom inalámbrico, Blanco",
-   "asin": "B0G2LRC883",
-   "disponible": true,
-   "ean": "0741365254638",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (269.00)",
-   "name": "Wiim Sound Lite 100W WiFi 6E AirPlay Chromecast compatible con Alexa Altavoz Bluetooth",
-   "pp_drop": 13,
-   "pp_median": 222.95,
-   "pp_price": 194.96,
-   "t": "2026-11-18T02:20:29.775184+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45368123358": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -7090,26 +7050,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956990832": {
-   "ahorro_vs_amazon": 6,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 59.9,
-   "amz_title": "ASUS GeForce GT 710 2GB GDDR5 EVO - Tarjeta gráfica",
-   "asin": "B0D58PZ1V6",
-   "disponible": true,
-   "ean": "4711387418680",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 6 % por debajo del habitual en Amazon (59.90)",
-   "name": "ASUS GeForce GT 710 EVO 2GB GDDR5 Low Profile Tarjeta gráfica",
-   "pp_drop": 17,
-   "pp_median": 67.95,
-   "pp_price": 56.39,
-   "t": "2026-11-18T02:20:29.775184+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "45956990875": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -7324,26 +7264,6 @@
      "ViewSonic PA503W Proyector, 4000 ANSI Lumen, WXGA 1280x800, Contraste 22.000:1, Imagen hasta 300\", H"
     ]
    }
-  },
-  "45956991485": {
-   "ahorro_vs_amazon": 6,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 267.26,
-   "amz_title": "HP Projektor MC475 200 ISO-Lumen FullHD (C42LPAA)",
-   "asin": "B0GGGZYZ8M",
-   "disponible": true,
-   "ean": "0850039905544",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 6 % por debajo del habitual en Amazon (267.26)",
-   "name": "HP MC475 Tiro Corto 0.8:1 1080p LCD 200lúmenes ANSI Android 13 WiFi Bluetooth autoenfoque Proyector",
-   "pp_drop": 12,
-   "pp_median": 285.95,
-   "pp_price": 251.95,
-   "t": "2026-11-18T02:35:23.555406+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
   },
   "45956991486": {
    "ahorro_vs_amazon": 5,
@@ -9036,26 +8956,6 @@
     ]
    }
   },
-  "46239687126": {
-   "ahorro_vs_amazon": -17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 429.0,
-   "amz_title": "Ninja Woodfire Pro Connect XL Parrilla Eléctrica de Exterior, Negro",
-   "asin": "B0CXDTMM28",
-   "disponible": true,
-   "ean": "0622356276573",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 429.00 frente a 500.95",
-   "name": "Barbacoa eléctrica Ninja Woodfire Pro Connect XL 1700W Negro OG901EU",
-   "pp_drop": 11,
-   "pp_median": 559.95,
-   "pp_price": 500.95,
-   "t": "2026-11-18T02:20:29.775184+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239687234": {
    "ean": "0622356376938",
    "lista": "candidates",
@@ -9285,11 +9185,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2132902 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2271648 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 109.95,
    "pp_price": 56.95,
-   "t": "2026-12-01T20:20:44.623296+00:00",
+   "t": "2026-12-02T02:35:24.565920+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10521,26 +10421,6 @@
     ]
    }
   },
-  "46599141768": {
-   "ahorro_vs_amazon": 26,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 112.64,
-   "amz_title": "HX7403 Cepillo de Dientes Eléctrico Recargable 3 Velocidades Temporizador Azul",
-   "asin": "B0H3C1DRDZ",
-   "disponible": true,
-   "ean": "8720689044011",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "26 % por debajo del habitual en Amazon (112.64)",
-   "name": "Philips Sonicare 6100 HX7403/05 Sónico 21 días 3 velocidades Cepillo de dientes eléctrico",
-   "pp_drop": 15,
-   "pp_median": 97.95,
-   "pp_price": 83.62,
-   "t": "2026-11-18T02:35:23.555406+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599141816": {
    "ahorro_vs_amazon": -41,
    "amz_low30": null,
@@ -11615,7 +11495,7 @@
    }
   }
  },
- "night_at": "2026-12-02T02:05:25.711994+00:00",
+ "night_at": "2026-12-02T02:35:24.565920+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 1,
@@ -11624,5 +11504,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-02T02:05:25.711994+00:00"
+ "updated": "2026-12-02T02:35:24.565920+00:00"
 }
