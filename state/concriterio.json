@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T13:15:07.032336+00:00",
+ "next_at": "2026-12-02T13:25:41.034320+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -1245,17 +1245,6 @@
    "s": "ofertas",
    "t": "2026-11-22T12:01:40.665557+00:00",
    "title": "LaCie 5TB Rugged Mini Disco Duro Portátil | USB 3.0 (STJJ5000400)",
-   "v": []
-  },
-  "B07X3X9ZCD": {
-   "c": "Mochilas y maletas",
-   "d": 55,
-   "e": "🎒",
-   "m": 396,
-   "p": 18.0,
-   "s": "ambas",
-   "t": "2026-11-18T13:01:43.416089+00:00",
-   "title": "MAVIS Neceser, 6 L - Black (Negro)",
    "v": []
   },
   "B07X5DGGMQ": {
@@ -4758,7 +4747,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
