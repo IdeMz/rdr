@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T21:00:39.759968+00:00",
+ "next_at": "2026-12-02T21:11:13.718373+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3516,17 +3516,6 @@
    "title": "LG 27LX6TDGA - Smart Monitor StanbyMe 2, Pantalla Táctil, QHD, 27\"",
    "v": []
   },
-  "B0FLDLRG94": {
-   "c": "Móviles",
-   "d": 29,
-   "e": "📱",
-   "m": 411,
-   "p": 669.0,
-   "s": "ofertas",
-   "t": "2026-11-18T20:31:30.460320+00:00",
-   "title": "Samsung Galaxy S25 FE 512GB, Teléfono Móvil con IA, Marco Ligero 7,5mm, Pantalla FHD+ 6,7\", Cámara 50MP, Exynos 2400, 8GB RAM, Garantía Fabricante 3 Años+1 Año Extra, Negro Intenso (Versión Española)",
-   "v": []
-  },
   "B0FLPVY5GZ": {
    "c": "Decoración navideña",
    "d": 25,
@@ -4751,7 +4740,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00KHFOBPS": {
    "t": "2026-12-02T09:01:06.989062+00:00",
