@@ -1503,6 +1503,13 @@
     ]
    }
   },
+  "4260557511275": {
+   "a": "B0BMGTK46D",
+   "t": "2026-12-02T12:30:57.263924+00:00",
+   "title": "Toshiba Canvio Basics 2TB Disco Externo Portátil USB 3.2 Negro",
+   "v": 3,
+   "via": "nombre"
+  },
   "4262533460331": {
    "a": "B0DCGF1RBF",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -5370,26 +5377,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "41644272477": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 179.99,
-   "amz_title": "Ninja Foodi FlexDrawer, Freidora de Aire con Zona Flex, Blanco",
-   "asin": "B0D7RR2QWV",
-   "disponible": true,
-   "ean": "0622356303842",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 179.99 frente a 175.60",
-   "name": "Ninja Foodi FlexDrawer 10,4 L 2470W 7 programas doble cesta pantalla táctil Freidora de aire",
-   "pp_drop": 23,
-   "pp_median": 228.94,
-   "pp_price": 175.6,
-   "t": "2026-11-18T12:30:56.291132+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "41671554603": {
    "ahorro_vs_amazon": 32,
    "amz_low30": null,
@@ -5625,10 +5612,10 @@
    "lista": "candidates",
    "motivo": "12 % por debajo del habitual en Amazon (114.99)",
    "name": "Huawei FreeBuds 5 Plata Bluetooth 5.2 30h IP54 Auriculares inalámbricos",
-   "pp_drop": 45,
-   "pp_median": 181.95,
+   "pp_drop": 44,
+   "pp_median": 179.95,
    "pp_price": 100.95,
-   "t": "2026-11-30T12:01:13.464324+00:00",
+   "t": "2026-12-02T12:30:57.263924+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -7127,6 +7114,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956991406": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Toshiba Canvio Basics 2TB Disco Externo Portátil USB 3.2 Negro",
+   "asin": "B0BMGTK46D",
+   "disponible": true,
+   "ean": "4260557511275",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Toshiba Canvio Advance 2TB Rojo USB 3.2 2,5 pulgadas Disco duro externo",
+   "pista": "1870348 bytes; 5 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 38,
+   "pp_median": 141.95,
+   "pp_price": 88.05,
+   "t": "2026-12-02T12:30:57.263924+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "45956991411": {
    "ahorro_vs_amazon": 31,
    "amz_low30": null,
@@ -7233,26 +7241,6 @@
    "t": "2026-11-23T13:35:33.211339+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45956991487": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": 835.82,
-   "amz_price": 811.95,
-   "amz_title": "Epson EH-TW6250 | Proyector 4K Pro-UHD | 2800 lúmenes | 3LCD | Android TV | Pantallas de hasta 500'' | Fácil configuración con corrección Keystone | Uso domésti",
-   "asin": "B0B984BLMZ",
-   "disponible": true,
-   "ean": "8715946710631",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 811.95 frente a 820.95",
-   "name": "Epson EH-TW6250 4K+ (5120x3200) 2800 Lúmenes ANSI 3LCD Android TV WiFi 5 altavoz 10W 36dB Proyector",
-   "pp_drop": 18,
-   "pp_median": 999.94,
-   "pp_price": 820.95,
-   "t": "2026-11-18T12:30:56.291132+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45956991606": {
    "ahorro_vs_amazon": -1,
@@ -11398,7 +11386,7 @@
   "no_esta": 18,
   "oferta_real": 11,
   "pvpr_inflado": 3,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-02T12:01:08.136673+00:00"
+ "updated": "2026-12-02T12:30:57.263924+00:00"
 }

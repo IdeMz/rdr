@@ -5,7 +5,7 @@
   "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-11-27T21:15:42.612919+00:00",
-  "Aspiradoras": "2026-11-29T19:30:54.559292+00:00",
+  "Aspiradoras": "2026-12-02T12:30:57.263924+00:00",
   "Auriculares": "2026-11-30T14:01:10.924681+00:00",
   "Barras de sonido": "2026-12-01T10:01:03.669374+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T12:30:33.439868+00:00",
+ "next_at": "2026-12-02T12:40:57.263924+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -1916,17 +1916,6 @@
    "s": "ambas",
    "t": "2026-11-19T12:36:00.431123+00:00",
    "title": "Luces Bicicleta Delantera Y Trasera, Luz Bicicleta Recargable USB",
-   "v": []
-  },
-  "B09M2R8JK5": {
-   "c": "Cámaras de seguridad",
-   "d": 48,
-   "e": "📹",
-   "m": 394,
-   "p": 28.49,
-   "s": "busqueda",
-   "t": "2026-11-18T12:01:32.504359+00:00",
-   "title": "Tenda Cámara Vigilancia WiFi Exterior 6MP",
    "v": []
   },
   "B09MQ4KZ27": {
@@ -4769,7 +4758,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "empties": 1,
+  "last": "sin candidatos"
+ },
  "rejected": {
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
@@ -4897,6 +4889,10 @@
   },
   "B0FPXJ7MGT": {
    "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GFP3LW6X": {
+   "t": "2026-12-02T12:30:57.263924+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GX1G31S7": {
