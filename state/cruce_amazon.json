@@ -378,6 +378,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0198828944610": {
+   "a": "B0HJQL7HW6",
+   "t": "2026-12-02T23:20:33.263473+00:00",
+   "title": "HyperX Origins 2 65, Teclado Gaming Mecánico Compacto, RGB por tecla, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0199251426322": {
    "a": "B0G4SJQSZV",
    "t": "2026-11-19T21:15:40.155765+00:00",
@@ -1547,6 +1554,13 @@
    "a": "B0BV2L3WM7",
    "t": "2026-11-13T19:20:42.278458+00:00",
    "title": "instax Square Link. Impresora para teléfonos, Color Blanco. & Fujifilm Square Black, película instantanea, 10 Fotos",
+   "via": "ean"
+  },
+  "4548736166950": {
+   "a": "B0FLQ1MF47",
+   "t": "2026-12-02T23:20:33.263473+00:00",
+   "title": "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power zoom 16-50 mm f/3.5-5.6 II (24 MP, vídeo 4K, Eye AF en tiemp",
+   "v": 3,
    "via": "ean"
   },
   "4549292238457": {
@@ -5838,6 +5852,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "44787548785": {
+   "ahorro_vs_amazon": 14,
+   "amz_low30": null,
+   "amz_median": 696.5,
+   "amz_price": 646.5,
+   "amz_title": "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power zoom 16-50 mm f/3.5-5.6 II (24 MP, vídeo 4K, Eye AF en tiemp",
+   "asin": "B0FLQ1MF47",
+   "disponible": true,
+   "ean": "4548736166950",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "14 % por debajo del habitual en Amazon (696.50)",
+   "name": "Sony ZV-E10 + E PZ 16-50mm F3.5-5.6 OSS II Vlogging APS-C 24.2 MP estabilizador WiFi Bluetooth 4.1 Cámara EVIL",
+   "pp_drop": 18,
+   "pp_median": 729.0,
+   "pp_price": 599.95,
+   "t": "2026-12-02T23:20:33.263473+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "44787548799": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -6411,7 +6445,7 @@
    "veredicto": "amazon_mas_barato"
   },
   "45410578654": {
-   "ahorro_vs_amazon": -4,
+   "ahorro_vs_amazon": 1,
    "amz_low30": null,
    "amz_median": 66.59,
    "amz_price": 59.99,
@@ -6421,12 +6455,12 @@
    "ean": "4711387891971",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 59.99 frente a 68.99",
+   "motivo": "Amazon 59.99 frente a 65.99",
    "name": "ASUS RT-AX52 Pro AX3000 WiFi 6 compatible con AiMesh 4 puertos Gigabit 4 antenas Router de doble banda",
-   "pp_drop": 23,
+   "pp_drop": 27,
    "pp_median": 89.99,
-   "pp_price": 68.99,
-   "t": "2026-12-01T00:20:31.415312+00:00",
+   "pp_price": 65.99,
+   "t": "2026-12-02T23:20:33.263473+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -8592,6 +8626,26 @@
    "t": "2026-12-02T18:14:32.143617+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46239682323": {
+   "ahorro_vs_amazon": 17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 94.04,
+   "amz_title": "HyperX Origins 2 65, Teclado Gaming Mecánico Compacto, RGB por tecla, Negro",
+   "asin": "B0HJQL7HW6",
+   "disponible": true,
+   "ean": "0198828944610",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "17 % por debajo del habitual en Amazon (94.04)",
+   "name": "HyperX Alloy Origins 2 65% Switch Red RGB Layout ES Negro Teclado gaming mecánico",
+   "pp_drop": 26,
+   "pp_median": 104.96,
+   "pp_price": 77.95,
+   "t": "2026-12-02T23:20:33.263473+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46239682490": {
    "ahorro_vs_amazon": 11,
@@ -11405,14 +11459,14 @@
    }
   }
  },
- "night_at": "2026-12-02T23:05:25.419538+00:00",
+ "night_at": "2026-12-02T23:20:33.263473+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 1,
   "no_esta": 19,
-  "oferta_real": 15,
+  "oferta_real": 17,
   "pvpr_inflado": 3,
   "sin_precio": 7
  },
- "updated": "2026-12-02T23:05:25.419538+00:00"
+ "updated": "2026-12-02T23:20:33.263473+00:00"
 }
