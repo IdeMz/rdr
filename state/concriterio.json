@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-01T21:20:48.448121+00:00",
-  "Accesorios de móvil": "2026-11-30T10:01:07.433487+00:00",
+  "Accesorios de móvil": "2026-12-02T14:45:47.871092+00:00",
   "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-12-02T12:45:50.339285+00:00",
@@ -11,7 +11,7 @@
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-11-30T19:31:00.023252+00:00",
   "Cafeteras": "2026-12-01T20:20:44.623296+00:00",
-  "Café y cápsulas": "2026-12-01T16:15:45.740644+00:00",
+  "Café y cápsulas": "2026-12-02T14:45:47.871092+00:00",
   "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
   "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-12-01T18:15:55.448961+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T14:40:46.886676+00:00",
+ "next_at": "2026-12-02T15:11:53.615456+00:00",
  "offer": {
   "a": "B07TFGZ33M",
   "m": 936,
@@ -501,6 +501,17 @@
    "s": "busqueda",
    "t": "2026-11-18T18:33:18.236468+00:00",
    "title": "Princess 182020 Aerofryer XL - Aerofreidora, Panel de Control Digital Táctil, Fácil de Limpiar, 1500 W, 3.2 Litros",
+   "v": []
+  },
+  "B015FYOD8K": {
+   "c": "Café y cápsulas",
+   "d": 31,
+   "e": "🫘",
+   "m": 845,
+   "p": 21.9,
+   "s": "busqueda",
+   "t": "2026-12-02T14:46:43.913019+00:00",
+   "title": "Granos de Café Enteros Kimbo Espresso Napoletano, Bolsa 1kg",
    "v": []
   },
   "B019JNA68O": {
@@ -2086,17 +2097,6 @@
    "s": "busqueda",
    "t": "2026-11-28T09:01:35.841859+00:00",
    "title": "e.l.f. Cosmetics Halo Glow Liquid Filter, iluminador líquido brillo Booster para una tez radiante, infundido con ácido hialurónico, luz justa",
-   "v": []
-  },
-  "B0B5RR9264": {
-   "c": "Camping y montaña",
-   "d": 40,
-   "e": "🏕️",
-   "m": 399,
-   "p": 64.77,
-   "s": "ofertas",
-   "t": "2026-11-18T14:32:18.862247+00:00",
-   "title": "OLIGHT Perun 2 Linterna Frontal Recargable 2500 Lumen 12 Días Máx 166 Metro",
    "v": []
   },
   "B0B68Y8PLD": {
@@ -4878,6 +4878,10 @@
    "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F2GKDF8S": {
+   "t": "2026-12-02T14:45:47.871092+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FKT76TYY": {
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4909,6 +4913,18 @@
  },
  "reserve": [
   {
+   "a": "B07YSQX8MY",
+   "c": "Café y cápsulas",
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71pGqxqM2zL._AC_UL320_.jpg",
+   "n": 1100,
+   "op": 21.94,
+   "p": 18.69,
+   "r": 4.5,
+   "t": "2026-12-02T14:45:47.871092+00:00",
+   "title": "Delta Cafés Lote Superior - Café en Grano Natural - 1 Kg"
+  },
+  {
    "a": "B07TFGZ33M",
    "c": "Altavoces",
    "e": "🔊",
@@ -4931,18 +4947,6 @@
    "r": 4.5,
    "t": "2026-12-02T12:01:08.136673+00:00",
    "title": "GXTrust Acira Teclado Mecánico 60% Español QWERTY, Negro/Gris"
-  },
-  {
-   "a": "B07DYJK9D9",
-   "c": "Textil hogar",
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/61B+zwaEYlL._AC_UL320_.jpg",
-   "n": 12700,
-   "op": 18.04,
-   "p": 15.43,
-   "r": 4.4,
-   "t": "2026-12-02T11:01:21.816170+00:00",
-   "title": "MIULEE Visillos Salon Rayas Blanco y Gris con Ojales Set 2 140x245 cm"
   }
  ],
  "store_skip": {
@@ -4955,6 +4959,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 14
+  "n": 15
  }
 }

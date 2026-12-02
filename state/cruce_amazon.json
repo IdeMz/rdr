@@ -5418,22 +5418,22 @@
    "veredicto": "pvpr_inflado"
   },
   "41955007624": {
-   "ahorro_vs_amazon": 24,
+   "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 182.23,
+   "amz_price": 175.55,
    "amz_title": "Ecouteurs sans fil Shokz OpenFit 2 à conduction aérienne Noir",
    "asin": "B0FCD9YRC2",
    "disponible": true,
    "ean": "0810160666967",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "24 % por debajo del habitual en Amazon (182.23)",
+   "motivo": "21 % por debajo del habitual en Amazon (175.55)",
    "name": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
    "pp_drop": 37,
    "pp_median": 221.95,
    "pp_price": 138.94,
-   "t": "2026-11-30T14:30:59.168671+00:00",
+   "t": "2026-12-02T14:45:47.871092+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -6641,26 +6641,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45626822434": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 158.0,
-   "amz_title": "Impresora Multifunción HP Smart Tank 5106",
-   "asin": "B0C34DBDRR",
-   "disponible": true,
-   "ean": "196786567667",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 158.00 frente a 157.95",
-   "name": "HP Smart Tank 5106 Multifunción Color WiFi Dúplex Manual 5ppm Impresora de tinta",
-   "pp_drop": 21,
-   "pp_median": 200.94,
-   "pp_price": 157.95,
-   "t": "2026-11-18T14:30:58.889249+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45699875504": {
    "ahorro_vs_amazon": 62,
    "amz_low30": null,
@@ -6794,22 +6774,22 @@
    "veredicto": "oferta_real"
   },
   "45948306649": {
-   "ahorro_vs_amazon": -3,
+   "ahorro_vs_amazon": -2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 49.23,
+   "amz_price": 49.72,
    "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
    "asin": "B0CNY34TS1",
    "disponible": true,
    "ean": "840006681410",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 49.23 frente a 50.95",
+   "motivo": "Amazon 49.72 frente a 50.95",
    "name": "Corsair K55 Core RGB 10 zonas Portugués Teclado gaming",
    "pp_drop": 50,
    "pp_median": 100.95,
    "pp_price": 50.95,
-   "t": "2026-11-30T14:01:10.924681+00:00",
+   "t": "2026-12-02T14:45:47.871092+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11366,5 +11346,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T13:45:42.283098+00:00"
+ "updated": "2026-12-02T14:45:47.871092+00:00"
 }
