@@ -37,7 +37,7 @@
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-12-01T16:45:47.324544+00:00",
   "Limpieza del hogar": "2026-12-01T19:50:45.712000+00:00",
-  "Maquillaje": "2026-11-30T18:31:07.346769+00:00",
+  "Maquillaje": "2026-12-02T07:01:11.334754+00:00",
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-12-01T16:15:45.740644+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-01T22:00:23.621504+00:00",
+ "next_at": "2026-12-02T07:26:41.524380+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -422,17 +422,6 @@
    "title": "Rexona Desodorante Stick Antitranspirante para hombre Cobalt Dry 50ml - Pack de 6",
    "v": []
   },
-  "B00KIDBV0M": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 381,
-   "manual": true,
-   "p": 35.95,
-   "t": "2026-11-17T21:45:43.210677+00:00",
-   "title": "Columbia Steens Mountain Full Zip",
-   "v": []
-  },
   "B00MYL9CUW": {
    "c": "Maquillaje",
    "d": 39,
@@ -453,6 +442,17 @@
    "s": "busqueda",
    "t": "2026-11-20T20:31:40.774312+00:00",
    "title": "COSRX Snail Mucin 96% Power Face Serum 3.38 fl oz 100ml, Serum Hidratante para el Rostro, Cuidado Personal, Piel Brillante bajo el Maquillaje, Cuidado de la Piel Coreano, Belleza Coreana",
+   "v": []
+  },
+  "B00T0C9XRK": {
+   "c": "Maquillaje",
+   "d": 29,
+   "e": "💄",
+   "m": 831,
+   "p": 2.98,
+   "s": "ambas",
+   "t": "2026-12-02T07:01:47.730065+00:00",
+   "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
    "v": []
   },
   "B00WEODURK": {
@@ -4876,28 +4876,16 @@
  },
  "reserve": [
   {
-   "a": "B004AEVIJE",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/61tG0CSOesL._AC_UL320_.jpg",
-   "n": 2400,
-   "op": 33.21,
-   "p": 25.45,
-   "r": 4.5,
-   "t": "2026-12-01T21:30:56.111618+00:00",
-   "title": "STANLEY FATMAX Sierra multifunción, Capacidad de corte 120mm, 2 ángulos de corte 45° y 90°, Cuchillas almacenables en la herramienta, Mango revólver bimaterial y apoyo para los dedos - 0-20-108"
-  },
-  {
-   "a": "B0GYNPHK2W",
-   "c": "Limpieza del hogar",
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/815xTqE1zPL._AC_UL320_.jpg",
-   "n": 68,
-   "op": 169.0,
-   "p": 119.0,
+   "a": "B0C78G8ZPR",
+   "c": "Maquillaje",
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/615+9hGuxvL._AC_UL320_.jpg",
+   "n": 8400,
+   "op": 4.19,
+   "p": 2.68,
    "r": 4.4,
-   "t": "2026-12-01T19:50:45.712000+00:00",
-   "title": "Cecotec Limpiatapicerías Conga 7000 Carpet&Spot Clean Steam XXL Pro. 1700W, Función 3 en 1, Limpieza con Vapor y Agua Caliente, Radio de 9 Metros, 15 Accesorios, Limpiacristales, Autolimpieza"
+   "t": "2026-12-02T07:01:11.334754+00:00",
+   "title": "essence MÁSCARA WITHOUT LIMITS EXTREME LENGTHENING & VOLUME, de larga duración, dar volumen, Ultranegro, alargar (13ml)"
   }
  ],
  "store_skip": {
@@ -4916,7 +4904,7 @@
  "summary_day": "2026-12-01",
  "tg_offset": 511048203,
  "x_copy": {
-  "day": "2026-12-01",
-  "n": 29
+  "day": "2026-12-02",
+  "n": 1
  }
 }
