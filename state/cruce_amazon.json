@@ -4796,11 +4796,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple TV 4K 3ª Gen 128GB WiFi 6 Bluetooth 5.0 A15 Gigabit",
-   "pista": "1731489 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1744588 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 47,
    "pp_median": 637.95,
    "pp_price": 339.95,
-   "t": "2026-12-01T19:20:45.800728+00:00",
+   "t": "2026-12-02T01:35:27.825225+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -5623,28 +5623,6 @@
    "t": "2026-11-30T12:01:13.464324+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "43261031997": {
-   "ean": "6978252854587",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Soundcore Sleep A30 para dormir Blanco TWS ANC Bluetooth 5.3 45h IPX4 Auriculares inalámbricos",
-   "pp_drop": 15,
-   "pp_median": 159.95,
-   "pp_price": 135.96,
-   "t": "2026-11-18T01:05:24.851799+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Anker Soundcore Sleep A30 Auriculares para dormir con cancelación de ruido",
-     "Soundcore Auriculares Sleep A30 de Anker: con Cancelación Activa de Ruido, Sistema Adaptativo para B",
-     "Anker soundcore Sleep A30 Auriculares para dormir con cancelación de ruido"
-    ]
-   }
   },
   "43310049323": {
    "ahorro_vs_amazon": 43,
@@ -6478,26 +6456,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45403212384": {
-   "ahorro_vs_amazon": -9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 62.99,
-   "amz_title": "SteelSeries Arctis Nova 3P Wireless Auriculares Gaming multiplataforma - App - Batería 40h - Controladores magnéticos de neodimio - 2,4 GHz/Bluetooth - Micro ex",
-   "asin": "B0F5GKLH1P",
-   "disponible": true,
-   "ean": "5707119059534",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 62.99 frente a 68.95",
-   "name": "SteelSeries Arctis Nova 3P Diadema Bluetooth 5.3 40h Auriculares inalámbricos",
-   "pp_drop": 17,
-   "pp_median": 82.95,
-   "pp_price": 68.95,
-   "t": "2026-11-18T01:35:20.319820+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45403212401": {
    "ahorro_vs_amazon": 7,
    "amz_low30": 99.9,
@@ -6872,33 +6830,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45790863679": {
-   "ean": "0622356281096",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Shark STYLE iQ HP150EU 66 dB 26 W Blanco 60m² filtro HEPA Purificador de aire",
-   "pp_drop": 14,
-   "pp_median": 199.95,
-   "pp_price": 171.95,
-   "t": "2026-11-18T01:20:27.102268+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Shark NeverChange, Purificador de Aire MAX, Alcance 130 m², Blanco",
-     "Shark BreatheClear Compact Purificador de aire con NeverChange hasta 6 años*, filtro HEPA, Detección",
-     "Shark NeverChange, Purificador de Aire, Alcance 23 m², Silencioso, Gris"
-    ],
-    "nombre": [
-     "Shark STYLE iQ Secador de pelo y moldeador, 1600 W, secado rápido sin dañar el cabello, iónico, conc",
-     "Shark STYLE iQ Secador de pelo y moldeador, 3 en 1, con concentrador, difusor y cepillo de peinado, ",
-     "Shark FlexStyle, Secador de Pelo y Moldeador, Limited Edition Glacial Blue"
-    ]
-   }
-  },
   "45858364586": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -7159,26 +7090,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956990791": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1627.22,
-   "amz_title": "MSI Gaming RTX 5070 Ti 16G Gaming Trio OC Tarjeta gráfica (16 GB GDDR7, 256 bits, rendimiento extremo: 2580, DisplayPort x 3 2.1a, HDMI 2.1b, NVIDIA Blackwell A",
-   "asin": "B0F11KQQF4",
-   "disponible": true,
-   "ean": "4711377301541",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "solo 8 % por debajo del habitual en Amazon (1627.22)",
-   "name": "MSI GeForce RTX 5070 Ti Gaming Trio OC 16GB GDDR7 3 ventiladores HDMI 2.1 Tarjeta gráfica",
-   "pp_drop": 10,
-   "pp_median": 1661.95,
-   "pp_price": 1498.95,
-   "t": "2026-11-18T01:05:24.851799+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "45956990832": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -7236,26 +7147,6 @@
    "pp_median": 298.95,
    "pp_price": 200.94,
    "t": "2026-11-30T16:30:58.025262+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "45956991003": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 33.99,
-   "amz_title": "Logitech Ergo M575S ratón con trackball inalámbrico",
-   "asin": "B0DB5G5QC5",
-   "disponible": true,
-   "ean": "5099206111615",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 33.99 frente a 35.36",
-   "name": "Trackball Logitech Ergo M575S 2000 DPI 5 botones Ratón inalámbrico ergonómico",
-   "pp_drop": 21,
-   "pp_median": 44.95,
-   "pp_price": 35.36,
-   "t": "2026-11-18T00:50:38.693542+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9024,46 +8915,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239684625": {
-   "ahorro_vs_amazon": -22,
-   "amz_low30": 64.9,
-   "amz_median": null,
-   "amz_price": 60.9,
-   "amz_title": "Cecotec Aspirador de Trineo sin Bolsa Conga Rockstar Multicyclonic XXL Animal. 800 W, Multiciclónico, 20 kPa, 4 L, Filtros de Alta Eficiencia, Tubo Telescópico,",
-   "asin": "B0BPYTWFHL",
-   "disponible": true,
-   "ean": "8435484085922",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 60.90 frente a 79.00",
-   "name": "Cecotec Conga Rockstar Multicyclonic XL Animal Negro 20kPa 800W 9m cable Aspirador de trineo",
-   "pp_drop": 17,
-   "pp_median": 95.0,
-   "pp_price": 79.0,
-   "t": "2026-11-18T00:50:38.693542+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46239684647": {
-   "ahorro_vs_amazon": -2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 692.9,
-   "amz_title": "KÄRCHER NT 30/1 Tact Te M Aspirador Multiuso en seco y húmedo, Elimina de Forma Segura los Polvos Respirables de Clase M, Gris",
-   "asin": "B0794VJ2J1",
-   "disponible": true,
-   "ean": "4054278048215",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 692.90 frente a 705.95",
-   "name": "Kärcher NT 30/1 Tact Te M 25,4 kPa Negro/Gris 1380W Aspirador",
-   "pp_drop": 11,
-   "pp_median": 788.94,
-   "pp_price": 705.95,
-   "t": "2026-11-18T01:20:27.102268+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239684649": {
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
@@ -9314,26 +9165,6 @@
    "pp_median": 112.99,
    "pp_price": 73.96,
    "t": "2026-11-21T16:01:07.900587+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46239687571": {
-   "ahorro_vs_amazon": -8,
-   "amz_low30": 28.75,
-   "amz_median": null,
-   "amz_price": 24.29,
-   "amz_title": "Soundcore Anker V20i Auriculares Open-Ear, Ganchos Ajustables, IPX5, Negro",
-   "asin": "B0D2XRXNGY",
-   "disponible": true,
-   "ean": "0194644037574",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 24.29 frente a 30.95",
-   "name": "Anker Soundcore V20i Open-Ear Blanco Bluetooth Auriculares de oído abierto",
-   "pp_drop": 21,
-   "pp_median": 38.95,
-   "pp_price": 30.95,
-   "t": "2026-11-18T01:35:20.319820+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10153,26 +9984,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46599140358": {
-   "ahorro_vs_amazon": 9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 330.99,
-   "amz_title": "Iiyama Prolite T1531sr, 38,1cm (15\"), Wei? Touchmonitor (4:3), 38,1cm (15\"), Resistiv (5-Draht), 1024x768 Pixel, 8ms, Helligkeit: 350cd, Blickwinkel:",
-   "asin": "B014NH56D6",
-   "disponible": true,
-   "ean": "4948570114504",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 9 % por debajo del habitual en Amazon (330.99)",
-   "name": "Monitor táctil iiyama ProLite 15 pulgadas XGA 8 ms Blanco T1531SR-W3",
-   "pp_drop": 13,
-   "pp_median": 345.95,
-   "pp_price": 299.95,
-   "t": "2026-11-18T00:50:38.693542+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "46599140415": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -10924,27 +10735,6 @@
     ]
    }
   },
-  "46599142366": {
-   "ean": "4020628540203",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Videojuego Milestone MotoGP 26 Nintendo Switch 2 Estándar",
-   "pp_drop": 20,
-   "pp_median": 48.94,
-   "pp_price": 38.95,
-   "t": "2026-11-18T01:05:24.851799+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "MotoGP 26 - Switch 2"
-    ],
-    "nombre": [
-     "MotoGP 26 - Switch 2",
-     "MotoGP 26 (Nintendo Switch 2)"
-    ]
-   }
-  },
   "46599142618": {
    "ean": "0194644279967",
    "lista": "candidates",
@@ -11434,31 +11224,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599143437": {
-   "ean": "7630997902846",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "SoFlow SO One Pro 10 Ah 1200W máx 65km 22km/h 10 pulgadas Verde 120kg 480Wh IPX5 plegable Patinete eléctrico",
-   "pp_drop": 12,
-   "pp_median": 469.0,
-   "pp_price": 413.95,
-   "t": "2026-11-18T01:20:27.102268+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Enerpower Cargador CC 12 V-24 V Li-Ion a 54,6 V (48 V Li-Ion) 1,5 A para SoFlow SO4 PRO 2ND GEN, SoF",
-     "Cargador 54,6V 2A para E-Scooter con 6 Conectores – Adaptador Universal 48V para Baterías de Litio, ",
-     "Puerto de carga con cubierta antipolvo para Kugoo M4 repuesto scooter eléctrico accesorios patinetes"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "46599143448": {
    "ean": "7630997900071",
    "lista": "candidates",
@@ -11915,7 +11680,7 @@
    }
   }
  },
- "night_at": "2026-12-02T00:50:31.566192+00:00",
+ "night_at": "2026-12-02T01:35:27.825225+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 1,
@@ -11924,5 +11689,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-02T00:50:31.566192+00:00"
+ "updated": "2026-12-02T01:35:27.825225+00:00"
 }
