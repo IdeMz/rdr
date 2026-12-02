@@ -5509,26 +5509,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "42656073016": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 239.99,
-   "amz_title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 ",
-   "asin": "B0CZXWGK79",
-   "disponible": true,
-   "ean": "0681495009480",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 239.99 frente a 249.90",
-   "name": "Rakuten Kobo Libra Colour 32GB Blanco 7 pulgadas WiFi eBook",
-   "pp_drop": 14,
-   "pp_median": 289.9,
-   "pp_price": 249.9,
-   "t": "2026-11-18T20:01:08.859046+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "42676547024": {
    "ahorro_vs_amazon": -8,
    "amz_low30": null,
@@ -5970,26 +5950,6 @@
    "t": "2026-11-30T04:05:40.711513+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "44993315825": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 453.99,
-   "amz_title": "Thrustmaster T598 Direct Axial Drive Volante y Pedalier - PS5 y PC",
-   "asin": "B0D3MRRD92",
-   "disponible": true,
-   "ean": "3362934112370",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (453.99)",
-   "name": "Thrustmaster T598 PS5/PS4/PC con pedalera Direct Drive 5Nm levas de cambio sensores magnéticos Volante de simulación",
-   "pp_drop": 13,
-   "pp_median": 441.95,
-   "pp_price": 385.24,
-   "t": "2026-11-18T20:01:08.859046+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "45075379265": {
    "ean": "4894461950730",
@@ -8532,7 +8492,7 @@
    "pp_drop": 43,
    "pp_median": 52.99,
    "pp_price": 29.95,
-   "t": "2026-11-30T20:01:20.578655+00:00",
+   "t": "2026-12-02T20:30:54.071766+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10548,7 +10508,7 @@
    "pp_drop": 37,
    "pp_median": 69.99,
    "pp_price": 43.99,
-   "t": "2026-11-30T20:01:20.578655+00:00",
+   "t": "2026-12-02T20:30:54.071766+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11430,5 +11390,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-02T19:31:01.499520+00:00"
+ "updated": "2026-12-02T20:30:54.071766+00:00"
 }
