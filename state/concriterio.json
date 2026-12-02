@@ -67,12 +67,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T16:10:54.208667+00:00",
- "offer": {
-  "a": "B07YSQX8MY",
-  "m": 940,
-  "t": "2026-12-02T15:30:59.908482+00:00"
- },
+ "next_at": "2026-12-02T16:26:33.509026+00:00",
+ "offer": null,
  "posted": {
   "B0001D1Q72": {
    "c": "Bricolaje",
@@ -1315,6 +1311,17 @@
    "s": "ambas",
    "t": "2026-11-19T21:46:25.272278+00:00",
    "title": "Lepro Linterna Cabeza LED Pila 1300lux (2 Pack), Frontal LED Alta Potencia",
+   "v": []
+  },
+  "B07YSQX8MY": {
+   "c": "Café y cápsulas",
+   "d": 15,
+   "e": "🫘",
+   "m": 847,
+   "manual": true,
+   "p": 18.69,
+   "t": "2026-12-02T15:57:18.580246+00:00",
+   "title": "Delta Cafés Lote Superior - Café en Grano Natural - 1 Kg",
    "v": []
   },
   "B07ZHNJN7Z": {
@@ -4807,6 +4814,10 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07TFGZ33M": {
+   "t": "2026-12-02T15:57:18.580246+00:00",
+   "why": "descartada a mano"
+  },
   "B07V25CN6C": {
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4908,30 +4919,6 @@
    "r": 4.3,
    "t": "2026-12-02T15:45:41.056628+00:00",
    "title": "Dog Chow Pienso pienso perro digestión Sensible 14 kg"
-  },
-  {
-   "a": "B07YSQX8MY",
-   "c": "Café y cápsulas",
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71pGqxqM2zL._AC_UL320_.jpg",
-   "n": 1100,
-   "op": 21.94,
-   "p": 18.69,
-   "r": 4.5,
-   "t": "2026-12-02T14:45:47.871092+00:00",
-   "title": "Delta Cafés Lote Superior - Café en Grano Natural - 1 Kg"
-  },
-  {
-   "a": "B07TFGZ33M",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/61dLqr3xwhL._AC_UL320_.jpg",
-   "n": 7300,
-   "op": 24.99,
-   "p": 17.9,
-   "r": 4.2,
-   "t": "2026-12-02T12:45:50.339285+00:00",
-   "title": "Energy Sistem Urban box 2 Ocean"
   }
  ],
  "store_skip": {
@@ -4941,9 +4928,9 @@
   "pp:46853995976": "2026-12-01T12:45:38.115902+00:00"
  },
  "summary_day": "2026-12-01",
- "tg_offset": 511048207,
+ "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 16
+  "n": 17
  }
 }
