@@ -1016,6 +1016,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0840440498193": {
+   "a": "B0FKJ2J2R8",
+   "t": "2026-12-02T23:05:25.419538+00:00",
+   "title": "Corsair Sabre v2 Pro - Ratón inalámbrico Ultraligero para Juegos FPS, 33.000 dpi, Peso de 36 g, Hyper-Polling 8000 Hz, interruptores mecánicos, duración inalámb",
+   "v": 3,
+   "via": "ean"
+  },
   "0843367134168": {
    "a": "B0DJC6KPJJ",
    "t": "2026-11-27T01:50:42.494749+00:00",
@@ -6138,6 +6145,27 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "45368123293": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Corsair Sabre v2 Pro - Ratón inalámbrico Ultraligero para Juegos FPS, 33.000 dpi, Peso de 36 g, Hyper-Polling 8000 Hz, interruptores mecánicos, duración inalámb",
+   "asin": "B0FKJ2J2R8",
+   "disponible": true,
+   "ean": "0840440498193",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Corsair Sabre Pro V2 Ultralight Wireless 2,4 GHz 6 botones RGB 36 g Ratón gaming inalámbrico",
+   "pista": "2059013 bytes; 24 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 29,
+   "pp_median": 100.95,
+   "pp_price": 71.95,
+   "t": "2026-12-02T23:05:25.419538+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "45368123358": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -6896,7 +6924,7 @@
    "pp_drop": 23,
    "pp_median": 195.95,
    "pp_price": 150.95,
-   "t": "2026-11-30T18:31:07.346769+00:00",
+   "t": "2026-12-02T23:05:25.419538+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -7432,7 +7460,7 @@
    "veredicto": "oferta_real"
   },
   "45992962773": {
-   "ahorro_vs_amazon": 5,
+   "ahorro_vs_amazon": 8,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 799.0,
@@ -7442,12 +7470,12 @@
    "ean": "195950608953",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "solo 5 % por debajo del habitual en Amazon (799.00)",
+   "motivo": "solo 8 % por debajo del habitual en Amazon (799.00)",
    "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Titanio Natural NFC 72 horas",
-   "pp_drop": 15,
+   "pp_drop": 18,
    "pp_median": 897.95,
-   "pp_price": 759.0,
-   "t": "2026-12-01T00:05:26.678171+00:00",
+   "pp_price": 732.95,
+   "t": "2026-12-02T23:05:25.419538+00:00",
    "v": 3,
    "veredicto": "dudoso"
   },
@@ -11377,14 +11405,14 @@
    }
   }
  },
- "night_at": "2026-12-02T22:50:44.830425+00:00",
+ "night_at": "2026-12-02T23:05:25.419538+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 15,
   "pvpr_inflado": 3,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-02T22:50:44.830425+00:00"
+ "updated": "2026-12-02T23:05:25.419538+00:00"
 }
