@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-01T21:30:56.111618+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-11-30T13:30:58.482208+00:00",
-  "Impresoras": "2026-12-01T14:15:39.627620+00:00",
+  "Impresoras": "2026-12-02T10:31:02.910775+00:00",
   "Jardín": "2026-12-01T15:45:51.080649+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-12-01T16:45:47.324544+00:00",
@@ -58,7 +58,7 @@
   "Smartwatch": "2026-12-01T13:15:38.211540+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-12-02T08:30:53.207752+00:00",
-  "Televisores": "2026-11-27T15:35:41.315716+00:00",
+  "Televisores": "2026-12-02T10:31:02.910775+00:00",
   "Textil hogar": "2026-11-30T16:01:09.053226+00:00",
   "Videojuegos": "2026-12-02T08:01:05.618309+00:00",
   "Zapatillas": "2026-12-02T09:30:56.948549+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T10:28:13.709427+00:00",
+ "next_at": "2026-12-02T10:59:40.314501+00:00",
  "offer": null,
  "posted": {
   "B0001D1Q72": {
@@ -3384,6 +3384,17 @@
    "title": "Novilla Topper Colchón 150x190 7.5cm Viscoelástica Espuma Alta Densidad",
    "v": []
   },
+  "B0F8QFTXW9": {
+   "c": "Televisores",
+   "d": 17,
+   "e": "📺",
+   "m": 838,
+   "p": 274.0,
+   "s": "busqueda",
+   "t": "2026-12-02T10:31:43.989165+00:00",
+   "title": "TCL 43T69C 43 Pulgadas QLED 4K HDR10+ Smart TV, Google TV, Dolby Atmos",
+   "v": []
+  },
   "B0FB3YQKVJ": {
    "c": "Impresoras",
    "d": 43,
@@ -4758,10 +4769,6 @@
  },
  "problem": {},
  "rejected": {
-  "B000FV8QJ6": {
-   "t": "2026-12-01T10:30:51.144857+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4822,10 +4829,6 @@
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B085HKXGZ5": {
-   "t": "2026-12-01T10:30:51.144857+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08HK3STN4": {
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4842,16 +4845,16 @@
    "t": "2026-12-01T18:46:08.919617+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0B77N1QCR": {
-   "t": "2026-12-01T10:30:51.144857+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BZPQ5WX9": {
    "t": "2026-12-02T07:30:56.371409+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CM4B43DZ": {
    "t": "2026-12-01T16:45:47.324544+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CPHWL3QR": {
+   "t": "2026-12-02T10:31:02.910775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CRHKNQRB": {
@@ -4911,30 +4914,6 @@
    "r": 4.5,
    "t": "2026-12-02T09:01:06.989062+00:00",
    "title": "Tefal Unlimited On - Sartén 20 cm, Aluminio"
-  },
-  {
-   "a": "B07H9B7D8F",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/51Z5pNFSH3L._AC_UL320_.jpg",
-   "n": 5200,
-   "op": 29.49,
-   "p": 19.55,
-   "r": 4.4,
-   "t": "2026-12-02T07:30:56.371409+00:00",
-   "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist"
-  },
-  {
-   "a": "B0C78G8ZPR",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/615+9hGuxvL._AC_UL320_.jpg",
-   "n": 8400,
-   "op": 4.19,
-   "p": 2.68,
-   "r": 4.4,
-   "t": "2026-12-02T07:01:11.334754+00:00",
-   "title": "essence MÁSCARA WITHOUT LIMITS EXTREME LENGTHENING & VOLUME, de larga duración, dar volumen, Ultranegro, alargar (13ml)"
   }
  ],
  "store_skip": {
@@ -4954,6 +4933,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 7
+  "n": 8
  }
 }
