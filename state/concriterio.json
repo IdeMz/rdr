@@ -12,7 +12,7 @@
   "Bricolaje": "2026-11-30T19:31:00.023252+00:00",
   "Cafeteras": "2026-12-01T20:20:44.623296+00:00",
   "Café y cápsulas": "2026-12-01T16:15:45.740644+00:00",
-  "Camping y montaña": "2026-11-29T18:30:55.528961+00:00",
+  "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
   "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-12-01T18:15:55.448961+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
@@ -41,12 +41,12 @@
   "Menaje de cocina": "2026-11-28T15:30:55.396586+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-12-01T16:15:45.740644+00:00",
-  "Móviles": "2026-11-30T14:30:59.168671+00:00",
+  "Móviles": "2026-12-02T07:30:56.371409+00:00",
   "Nutrición deportiva": "2026-12-01T21:20:48.448121+00:00",
   "Oficina": "2026-11-30T08:30:55.068405+00:00",
   "Patinetes": "2026-12-01T14:15:39.627620+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
-  "Perfumes": "2026-11-30T20:01:20.578655+00:00",
+  "Perfumes": "2026-12-02T07:30:56.371409+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
   "Perros": "2026-12-01T15:15:41.901304+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T07:26:41.524380+00:00",
+ "next_at": "2026-12-02T07:57:13.920197+00:00",
  "offer": null,
  "posted": {
   "B0000D8472": {
@@ -112,6 +112,17 @@
    "s": "ambas",
    "t": "2026-11-28T15:31:21.893735+00:00",
    "title": "WMF - Olla Alta para Sopa de Verduras de Inducción de 28 cm, Tapa de Metal con Apertura de Vapor, Cacerola Grande de 14 l, Acero Inoxidable Cromargan Mate, Sin Recubrimiento, Apta para Hornos",
+   "v": []
+  },
+  "B000C21BK4": {
+   "c": "Perfumes",
+   "d": 40,
+   "e": "🌸",
+   "m": 832,
+   "p": 42.53,
+   "s": "ofertas",
+   "t": "2026-12-02T07:31:56.077112+00:00",
+   "title": "Ghost Eau De Toilette for Women, 100 ml",
    "v": []
   },
   "B000CCZ7ZE": {
@@ -3186,17 +3197,6 @@
    "title": "Russell Hobbs Freidora de Aire Satisfry, 8,3L XXL, Compacta, 27632-56",
    "v": []
   },
-  "B0DX1XK7ZJ": {
-   "c": "Limpieza del hogar",
-   "d": 35,
-   "e": "🧽",
-   "m": 384,
-   "p": 12.99,
-   "s": "ambas",
-   "t": "2026-11-18T07:01:43.260564+00:00",
-   "title": "Swiffer Mopa Seco Y Húmedo Kit (1 Mopa, 8 Paños Secos, 3 Paños Húmedos)",
-   "v": []
-  },
   "B0DY1JKTRD": {
    "c": "Smartwatch",
    "d": 47,
@@ -4773,10 +4773,6 @@
    "t": "2026-12-01T10:30:51.144857+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00763AAUO": {
-   "t": "2026-12-01T07:30:55.130195+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4809,6 +4805,10 @@
    "t": "2026-12-01T17:45:42.125049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07V25CN6C": {
+   "t": "2026-12-02T07:30:56.371409+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B085HKXGZ5": {
    "t": "2026-12-01T10:30:51.144857+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4833,6 +4833,10 @@
    "t": "2026-12-01T09:01:12.768129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BZPQ5WX9": {
+   "t": "2026-12-02T07:30:56.371409+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CM4B43DZ": {
    "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4847,10 +4851,6 @@
   },
   "B0DZCSGLX5": {
    "t": "2026-12-01T08:30:55.737497+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F14X81KY": {
-   "t": "2026-12-01T07:30:55.130195+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FPXBMY57": {
@@ -4875,6 +4875,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B07H9B7D8F",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/51Z5pNFSH3L._AC_UL320_.jpg",
+   "n": 5200,
+   "op": 29.49,
+   "p": 19.55,
+   "r": 4.4,
+   "t": "2026-12-02T07:30:56.371409+00:00",
+   "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist"
+  },
   {
    "a": "B0C78G8ZPR",
    "c": "Maquillaje",
@@ -4905,6 +4917,6 @@
  "tg_offset": 511048203,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 1
+  "n": 2
  }
 }
