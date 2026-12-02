@@ -7924,21 +7924,21 @@
   },
   "46146890964": {
    "ahorro_vs_amazon": 13,
-   "amz_low30": 272.99,
+   "amz_low30": null,
    "amz_median": 219.99,
-   "amz_price": 192.99,
+   "amz_price": 195.99,
    "amz_title": "ASUS ROG Azoth - Teclado Gaming mecánico inalámbrico de 75%",
    "asin": "B0BRB3TWKC",
    "disponible": true,
    "ean": "4711081875369",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 192.99 frente a 191.95",
+   "motivo": "Amazon 195.99 frente a 191.95",
    "name": "ASUS ROG Azoth 75% RGB QWERTY Inglés Negro Teclado gaming inalámbrico mecánico",
    "pp_drop": 39,
    "pp_median": 312.95,
    "pp_price": 191.95,
-   "t": "2026-11-30T13:30:58.482208+00:00",
+   "t": "2026-12-02T13:45:42.283098+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -7981,28 +7981,6 @@
    "t": "2026-12-01T21:30:56.111618+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46146892164": {
-   "ean": "8436584875093",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Salicru SPS ONE 2000 VA 1200W Línea Interactiva Negro 4 tomas SAI",
-   "pp_drop": 22,
-   "pp_median": 207.95,
-   "pp_price": 161.95,
-   "t": "2026-11-18T13:30:55.857399+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Salicru SPS 2000 ADVANCE T – Sistema de Alimentación Ininterrumpida (SAI/UPS) de 2000 VA Line-intera",
-     "Salicru SPS Advance RT2 SAI 1800W 2000 VA",
-     "Master U-Power SAI UPS 2000VA 1200W Line Interactive AVR 4 Schuko"
-    ]
-   }
   },
   "46146892179": {
    "ahorro_vs_amazon": 18,
@@ -10931,7 +10909,7 @@
    "pp_drop": 46,
    "pp_median": 619.96,
    "pp_price": 335.94,
-   "t": "2026-11-30T13:30:58.482208+00:00",
+   "t": "2026-12-02T13:45:42.283098+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11388,5 +11366,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-02T12:45:50.339285+00:00"
+ "updated": "2026-12-02T13:45:42.283098+00:00"
 }

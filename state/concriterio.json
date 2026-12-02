@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
   "Ciclismo": "2026-12-01T18:15:55.448961+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
-  "Colchones y almohadas": "2026-12-01T13:45:40.541569+00:00",
+  "Colchones y almohadas": "2026-12-02T13:45:42.283098+00:00",
   "Componentes PC": "2026-12-02T11:01:21.816170+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T13:40:55.607287+00:00",
+ "next_at": "2026-12-02T14:14:48.286356+00:00",
  "offer": {
   "a": "B07TFGZ33M",
   "m": 936,
@@ -2063,6 +2063,17 @@
    "s": "ambas",
    "t": "2026-11-30T17:01:44.452904+00:00",
    "title": "Reolink Timbre inalámbrico exterior PoE 2K+, Video Doorbell PoE",
+   "v": []
+  },
+  "B0B52QRYVG": {
+   "c": "Colchones y almohadas",
+   "d": 20,
+   "e": "🛏️",
+   "m": 843,
+   "p": 15.99,
+   "s": "ofertas",
+   "t": "2026-12-02T13:46:26.285132+00:00",
+   "title": "Aoihrraan 40x40cm Juego de 4 Fundas de Cojin Negro Blanco Moderno Geométrico Patrón Cuadrado Decorativo Corto De Felpa Suave Funda De Almohada Dormitorio Exterior Jardín Canapé Patio Sofá",
    "v": []
   },
   "B0B57J6FFY": {
@@ -4751,10 +4762,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B008SANRAY": {
    "t": "2026-12-01T15:15:41.901304+00:00",
@@ -4945,6 +4953,6 @@
  "tg_offset": 511048207,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 12
+  "n": 13
  }
 }
