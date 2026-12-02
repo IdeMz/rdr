@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T15:11:53.615456+00:00",
+ "next_at": "2026-12-02T15:25:49.252525+00:00",
  "offer": {
   "a": "B07TFGZ33M",
   "m": 936,
@@ -3796,17 +3796,6 @@
    "title": "Gel-Nimbus 28 SneakerHombre",
    "v": []
   },
-  "B0G34BYXH1": {
-   "c": "Fotografía",
-   "d": 20,
-   "e": "📷",
-   "m": 400,
-   "p": 42.99,
-   "s": "busqueda",
-   "t": "2026-11-18T15:02:16.501302+00:00",
-   "title": "Cámara Digital de 44 MP, FHD 1080P cámara de Fotos, Zoom Digital de 16 x, cámara Digital portátil y Sencilla para niños, Estudiantes, Adolescentes, Principiantes Blanco",
-   "v": []
-  },
   "B0G4RDJ2CC": {
    "c": "Camping y montaña",
    "d": 39,
@@ -4764,12 +4753,11 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
-  "B008SANRAY": {
-   "t": "2026-12-01T15:15:41.901304+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00EBIGSBW": {
    "t": "2026-12-01T16:45:47.324544+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
