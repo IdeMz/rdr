@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-01T21:20:48.448121+00:00",
   "Accesorios de móvil": "2026-12-02T14:45:47.871092+00:00",
-  "Afeitado y depilación": "2026-11-30T21:45:42.003178+00:00",
+  "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-12-02T12:45:50.339285+00:00",
   "Aspiradoras": "2026-12-02T12:30:57.263924+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T21:11:13.718373+00:00",
+ "next_at": "2026-12-02T21:45:25.836172+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1564,17 +1564,6 @@
    "s": "ambas",
    "t": "2026-11-20T14:01:40.744399+00:00",
    "title": "OLIGHT RN 120C LED Linterna de Bici Trasera 120 Lúmenes MAX Recargable USB",
-   "v": []
-  },
-  "B08GYKLWVR": {
-   "c": "Salud",
-   "d": 46,
-   "e": "🩺",
-   "m": 412,
-   "p": 7.59,
-   "s": "ofertas",
-   "t": "2026-11-18T21:01:29.823888+00:00",
-   "title": "SwitchBot - Termohigrómetro Digital con Pantalla LCD | Sensor Digital de Temperatura y Humedad | Bluetooth | Alerta Inteligente | Almacenamiento de Datos",
    "v": []
   },
   "B08HLY9X21": {
@@ -3792,6 +3781,17 @@
    "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
    "v": []
   },
+  "B0G5ZVY78T": {
+   "c": "Afeitado y depilación",
+   "d": 32,
+   "e": "🪒",
+   "m": 856,
+   "p": 15.26,
+   "s": "ambas",
+   "t": "2026-12-02T21:16:14.896786+00:00",
+   "title": "Gillette Fusion5 Maquinilla de Afeitar Hombre con 5 Recambios, Azul/Negro",
+   "v": []
+  },
   "B0G7TKZS21": {
    "c": "",
    "d": 69,
@@ -4740,10 +4740,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KHFOBPS": {
    "t": "2026-12-02T09:01:06.989062+00:00",
@@ -4849,6 +4846,10 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GF9MXR7D": {
+   "t": "2026-12-02T21:15:40.179233+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GFP3LW6X": {
    "t": "2026-12-02T12:30:57.263924+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4890,18 +4891,6 @@
    "r": 4.5,
    "t": "2026-12-02T19:04:43.981389+00:00",
    "title": "Purina Comida para Gato One 12 x 85 g"
-  },
-  {
-   "a": "B0FRN6T4GH",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81p99LJoz9L._AC_UL320_.jpg",
-   "n": 351,
-   "op": 29.99,
-   "p": 17.14,
-   "r": 4.3,
-   "t": "2026-12-02T18:14:32.143617+00:00",
-   "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
   }
  ],
  "store_skip": {
@@ -4914,6 +4903,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 25
+  "n": 26
  }
 }
