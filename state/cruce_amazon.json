@@ -415,6 +415,13 @@
     ]
    }
   },
+  "0619659184650": {
+   "a": "B08DG7FB61",
+   "t": "2026-12-02T12:01:08.136673+00:00",
+   "title": "SANDISK Tarjeta microSD 512 GB, lectura hasta 100 MB/s, Animal Crossing",
+   "v": 3,
+   "via": "ean"
+  },
   "0619659184704": {
    "a": "B08RX4QKXS",
    "t": "2026-11-13T14:01:00.760700+00:00",
@@ -1638,6 +1645,21 @@
    "t": "2026-11-13T22:35:19.548446+00:00",
    "title": "AOPEN QH12a Proyector LED portátil HD 1280x720, 135 lúmenes, Entrada de Gama, Blanco",
    "via": "ean"
+  },
+  "4711148598682": {
+   "a": "",
+   "t": "2026-12-02T12:01:08.136673+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "G.Skill Ripjaws X - Kit de Memoria RAM de 16 GB (2 x 8 GB DDR3 SDRAM, PC3-12800, 1600 MHz, 1.5 V), A"
+    ],
+    "nombre": [
+     "G-Skill Ripjaws - Memoria RAM (16 GB, DDR3 1600MHz SO-DIMM, CL 9, 2X 8 GB)",
+     "G.Skill 16GB DDR3-1600 módulo de memoria 2 x 8 GB 1600 MHz",
+     "Patriot Memory Viper 3 Black Mamba DDR3 1600 16GB (2x8GB) C9 Kit Memoria de Juego XMP 1.3 Negro PV31"
+    ]
+   }
   },
   "4711173878438": {
    "a": "B0CSN7KNF6",
@@ -5120,6 +5142,26 @@
    "t": "2026-11-26T00:20:36.495830+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "39633852791": {
+   "ahorro_vs_amazon": 30,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 123.99,
+   "amz_title": "SANDISK Tarjeta microSD 512 GB, lectura hasta 100 MB/s, Animal Crossing",
+   "asin": "B08DG7FB61",
+   "disponible": true,
+   "ean": "0619659184650",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "30 % por debajo del habitual en Amazon (123.99)",
+   "name": "SanDisk SDSQXAO-512G-GNCZN 512GB 100MB/s Tarjeta microSD",
+   "pp_drop": 40,
+   "pp_median": 144.95,
+   "pp_price": 86.95,
+   "t": "2026-12-02T12:01:08.136673+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "39633853398": {
    "ahorro_vs_amazon": 30,
@@ -10382,6 +10424,28 @@
     ]
    }
   },
+  "46599142511": {
+   "ean": "4711148598682",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "G.Skill Ripjaws X DDR3 1600MHz 16GB (2×8GB) CL9 DIMM Memoria RAM",
+   "pp_drop": 37,
+   "pp_median": 170.95,
+   "pp_price": 106.95,
+   "t": "2026-12-02T12:01:08.136673+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "G.Skill Ripjaws X - Kit de Memoria RAM de 16 GB (2 x 8 GB DDR3 SDRAM, PC3-12800, 1600 MHz, 1.5 V), A"
+    ],
+    "nombre": [
+     "G-Skill Ripjaws - Memoria RAM (16 GB, DDR3 1600MHz SO-DIMM, CL 9, 2X 8 GB)",
+     "G.Skill 16GB DDR3-1600 módulo de memoria 2 x 8 GB 1600 MHz",
+     "Patriot Memory Viper 3 Black Mamba DDR3 1600 16GB (2x8GB) C9 Kit Memoria de Juego XMP 1.3 Negro PV31"
+    ]
+   }
+  },
   "46599142618": {
    "ean": "0194644279967",
    "lista": "candidates",
@@ -11331,10 +11395,10 @@
  "resumen": {
   "amazon_mas_barato": 17,
   "dudoso": 1,
-  "no_esta": 17,
-  "oferta_real": 10,
+  "no_esta": 18,
+  "oferta_real": 11,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-02T11:01:21.816170+00:00"
+ "updated": "2026-12-02T12:01:08.136673+00:00"
 }
