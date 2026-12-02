@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-02T10:31:02.910775+00:00",
   "Jardín": "2026-12-01T15:45:51.080649+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
-  "Lego": "2026-12-01T16:45:47.324544+00:00",
+  "Lego": "2026-12-02T18:14:32.143617+00:00",
   "Limpieza del hogar": "2026-12-01T19:50:45.712000+00:00",
   "Maquillaje": "2026-12-02T07:01:11.334754+00:00",
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T18:14:11.305479+00:00",
+ "next_at": "2026-12-02T18:42:52.187397+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3296,17 +3296,6 @@
    "title": "NEW'C Protector Pantalla para iPhone 17, 17 Pro/16 Pro",
    "v": []
   },
-  "B0F7ZFWVTC": {
-   "c": "Televisores",
-   "d": 55,
-   "e": "📺",
-   "m": 406,
-   "p": 37.99,
-   "s": "busqueda",
-   "t": "2026-11-18T18:02:13.452206+00:00",
-   "title": "Amazon Fire TV Stick 4K Plus, compatible con Wi-Fi 6, Dolby Vision, Dolby Atmos y HDR10+, encuentra series más rápido con Alexa+",
-   "v": []
-  },
   "B0F84455ZV": {
    "c": "Cuidado del cabello",
    "d": 30,
@@ -3603,6 +3592,17 @@
    "s": "busqueda",
    "t": "2026-11-30T09:36:02.551879+00:00",
    "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
+   "v": []
+  },
+  "B0FPXDY3X2": {
+   "c": "Lego",
+   "d": 33,
+   "e": "🧱",
+   "m": 851,
+   "p": 9.99,
+   "s": "busqueda",
+   "t": "2026-12-02T18:15:14.383608+00:00",
+   "title": "LEGO Botanicals Margaritas 11508",
    "v": []
   },
   "B0FRFQC6PT": {
@@ -4882,6 +4882,18 @@
  },
  "reserve": [
   {
+   "a": "B0FRN6T4GH",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81p99LJoz9L._AC_UL320_.jpg",
+   "n": 351,
+   "op": 29.99,
+   "p": 17.14,
+   "r": 4.3,
+   "t": "2026-12-02T18:14:32.143617+00:00",
+   "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
+  },
+  {
    "a": "B00O4BBNG6",
    "c": "Perros",
    "e": "🐶",
@@ -4904,6 +4916,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-02",
-  "n": 20
+  "n": 21
  }
 }

@@ -4587,6 +4587,13 @@
     ]
    }
   },
+  "8886419354932": {
+   "a": "B0CL9T5BSH",
+   "t": "2026-12-02T18:14:32.143617+00:00",
+   "title": "Razer Iskur V2 - Silla para Gamers con Soporte Lumbar adaptativo (Cojines de Espuma de Alta Densidad, Cuero sintético de Calidad EPU, Reposabrazos 4D) Negro",
+   "v": 3,
+   "via": "nombre"
+  },
   "8886419377108": {
    "a": "",
    "t": "2026-11-14T05:35:19.499764+00:00",
@@ -5303,26 +5310,6 @@
    "t": "2026-11-25T23:18:49.346459+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "40773835746": {
-   "ahorro_vs_amazon": -106,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 16.95,
-   "amz_title": "SensoryBoost DPS Glides (2 Juegos) – Compatible con Razer Viper 8khz",
-   "asin": "B0CY21PP3D",
-   "disponible": true,
-   "ean": "0810056140830",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 16.95 frente a 34.97",
-   "name": "Razer Viper 8KHz 20000 DPI Ratón gaming",
-   "pp_drop": 26,
-   "pp_median": 46.95,
-   "pp_price": 34.97,
-   "t": "2026-11-18T18:01:04.377917+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "40832391954": {
    "ahorro_vs_amazon": 25,
@@ -8587,24 +8574,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46239682305": {
-   "ahorro_vs_amazon": 4,
+   "ahorro_vs_amazon": 1,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 146.25,
+   "amz_price": 142.79,
    "amz_title": "ASUS ROG Falchion RX Low Profile - Teclado Gaming Óptico Inalámbrico",
    "asin": "B07M6J19V9",
    "disponible": true,
    "ean": "4711387334386",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 199.95 en PowerPlanet, pero en Amazon suele estar a 146.25",
+   "motivo": "Amazon 142.79 frente a 140.95",
    "name": "ASUS ROG Falchion RX Low Profile RGB Blanco 65% Teclado gaming inalámbrico",
    "pp_drop": 30,
    "pp_median": 199.95,
    "pp_price": 140.95,
-   "t": "2026-11-30T16:30:58.025262+00:00",
+   "t": "2026-12-02T18:14:32.143617+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "amazon_mas_barato"
   },
   "46239682490": {
    "ahorro_vs_amazon": 11,
@@ -11291,6 +11278,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46853995973": {
+   "ahorro_vs_amazon": -17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 556.86,
+   "amz_title": "Razer Iskur V2 - Silla para Gamers con Soporte Lumbar adaptativo (Cojines de Espuma de Alta Densidad, Cuero sintético de Calidad EPU, Reposabrazos 4D) Negro",
+   "asin": "B0CL9T5BSH",
+   "disponible": true,
+   "ean": "8886419354932",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 556.86 frente a 652.95",
+   "name": "Silla Gaming Razer Iskur V2 NewGen Negro/Gris Claro Cuero Reposabrazos 4D 136kg",
+   "pp_drop": 23,
+   "pp_median": 842.95,
+   "pp_price": 652.95,
+   "t": "2026-12-02T18:14:32.143617+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46853995976": {
    "ahorro_vs_amazon": 14,
    "amz_low30": null,
@@ -11383,12 +11390,12 @@
  },
  "night_at": "2026-12-02T06:50:34.504170+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 19,
   "oferta_real": 14,
-  "pvpr_inflado": 3,
+  "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-02T17:48:10.330377+00:00"
+ "updated": "2026-12-02T18:14:32.143617+00:00"
 }
