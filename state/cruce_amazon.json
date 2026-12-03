@@ -1134,6 +1134,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0850014119737": {
+   "a": "B09ZWBT355",
+   "t": "2026-12-03T21:30:55.274471+00:00",
+   "title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
+   "v": 3,
+   "via": "ean"
+  },
   "0850033806298": {
    "a": "B09BW29FJS",
    "t": "2026-11-17T22:20:31.920357+00:00",
@@ -3504,6 +3511,21 @@
    "t": "2026-11-17T01:35:36.075081+00:00",
    "title": "FiiO RR13 Radio FM estéreo portátil Retro, Altavoz de Cinco imanes, batería de Litio 450mAh extraíble, Antena telescópica, Color Plata",
    "via": "ean"
+  },
+  "6953175761631": {
+   "a": "",
+   "t": "2026-12-03T21:30:55.274471+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reproductor de música FiiO SNOWSKY Echo Nano Retro HiFi (Negro)",
+     "FiiO - Reproductor de música SNOWSKY Echo, nano retro, HiFi (azul cielo)",
+     "SnowSky/FiiO Echo, Mini reproductor de MP3 HiFi Bluetooth, reproducción de 15 horas, control de volu"
+    ]
+   }
   },
   "6953175761853": {
    "a": "B0H6NQ6J8M",
@@ -10967,26 +10989,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140953": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1124.88,
-   "amz_title": "HP EliteBook 6 G1i, Intel Ultra 5 225U 1.5GHz, 13.3\" WUXGA, 16GB RAM, 512GB SSD, WiFi, Bluetooth, Webcam, Lector de Huellas, Teclado Retroiluminado, Windows 11 ",
-   "asin": "B0G4SJQSZV",
-   "disponible": true,
-   "ean": "0199251426322",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (1124.88)",
-   "name": "Portátil HP EliteBook 6 G1i Wolf Pro Security Edition 16GB/512GB 13,3 pulgadas WUXGA Intel Core Ultra 5 225U SSD Plata",
-   "pp_drop": 15,
-   "pp_median": 1186.95,
-   "pp_price": 1008.95,
-   "t": "2026-11-19T21:15:40.155765+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599141089": {
    "ahorro_vs_amazon": -17,
    "amz_low30": null,
@@ -12079,6 +12081,26 @@
     ]
    }
   },
+  "46599144130": {
+   "ahorro_vs_amazon": 43,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.67,
+   "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
+   "asin": "B09ZWBT355",
+   "disponible": true,
+   "ean": "0850014119737",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "43 % por debajo del habitual en Amazon (99.67)",
+   "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
+   "pp_drop": 47,
+   "pp_median": 107.94,
+   "pp_price": 56.95,
+   "t": "2026-12-03T21:30:55.274471+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144431": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -12638,16 +12660,38 @@
      "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación"
     ]
    }
+  },
+  "46951850342": {
+   "ean": "6953175761631",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Reproductor MP3 FiiO Snowsky Echo Nano Hi-Res Titanio",
+   "pp_drop": 45,
+   "pp_median": 119.0,
+   "pp_price": 64.95,
+   "t": "2026-12-03T21:30:55.274471+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reproductor de música FiiO SNOWSKY Echo Nano Retro HiFi (Negro)",
+     "FiiO - Reproductor de música SNOWSKY Echo, nano retro, HiFi (azul cielo)",
+     "SnowSky/FiiO Echo, Mini reproductor de MP3 HiFi Bluetooth, reproducción de 15 horas, control de volu"
+    ]
+   }
   }
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
-  "no_esta": 17,
-  "oferta_real": 17,
+  "no_esta": 18,
+  "oferta_real": 18,
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T20:45:44.281191+00:00"
+ "updated": "2026-12-03T21:30:55.274471+00:00"
 }

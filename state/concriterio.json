@@ -31,7 +31,7 @@
   "Gatos": "2026-12-02T19:04:43.981389+00:00",
   "Herramientas": "2026-12-03T13:15:45.398726+00:00",
   "Higiene personal": "2026-12-03T16:45:44.412720+00:00",
-  "Iluminación": "2026-12-02T21:45:39.598726+00:00",
+  "Iluminación": "2026-12-03T21:30:55.274471+00:00",
   "Impresoras": "2026-12-02T10:31:02.910775+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T21:25:47.234598+00:00",
+ "next_at": "2026-12-03T21:59:34.143271+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1511,17 +1511,6 @@
    "title": "OLIGHT RN 120C LED Linterna de Bici Trasera 120 Lúmenes MAX Recargable USB",
    "v": []
   },
-  "B08HLY9X21": {
-   "c": "Videojuegos",
-   "d": 23,
-   "e": "🎮",
-   "m": 443,
-   "p": 35.24,
-   "s": "ofertas",
-   "t": "2026-11-19T21:16:28.494035+00:00",
-   "title": "VASAGLE Mesa de Consola, Tablero de Vidrio Templado, Marco de Metal",
-   "v": []
-  },
   "B08JZ6MPF3": {
    "c": "Suplementos",
    "d": 37,
@@ -1652,6 +1641,17 @@
    "s": "ambas",
    "t": "2026-11-25T21:46:03.639567+00:00",
    "title": "Razer BlackWidow V3 Tenkeyless (Yellow Switch) - Teclado Compacto para Juegos con interruptores mecánicos (Teclas ABS, iluminación RGB Chroma) QWERTY Teclado ES | Negro",
+   "v": []
+  },
+  "B097NFHRPN": {
+   "c": "Iluminación",
+   "d": 55,
+   "e": "🪔",
+   "m": 888,
+   "p": 8.0,
+   "s": "ofertas",
+   "t": "2026-12-03T21:31:48.220580+00:00",
+   "title": "OSRAM DULUX D/E 13 Lámpara LED para casquillo G24Q-2, 6 vatios, 660 lúmenes, blanco frío (4000K), giratoria, sustituye a la lámpara Dulux convencional de 13W",
    "v": []
   },
   "B09B13XFGY": {
@@ -4738,10 +4738,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00552K0GM": {
    "t": "2026-12-03T18:45:39.922342+00:00",
@@ -4886,6 +4883,18 @@
  },
  "reserve": [
   {
+   "a": "B0749V31DX",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/61OGpmmB0zL._AC_UL320_.jpg",
+   "n": 625,
+   "op": 12.17,
+   "p": 7.5,
+   "r": 4.5,
+   "t": "2026-12-03T21:30:55.274471+00:00",
+   "title": "LUCIDE G95 - Lámpara de filamento - Ø 9,5 cm - LED Regul. - E27-1x4,9W 2200K - Ámbar"
+  },
+  {
    "a": "B0H6J3WYZF",
    "c": "Tablets",
    "e": "📲",
@@ -4908,18 +4917,6 @@
    "r": 4.2,
    "t": "2026-12-03T19:15:46.065308+00:00",
    "title": "Taurus New Gobi Calefactor Eléctrico 2000W, 2 Potencias, Termostato"
-  },
-  {
-   "a": "B0H1H9TCYJ",
-   "c": "Decoración navideña",
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/71NxNZVolWL._AC_UL320_.jpg",
-   "n": 63,
-   "op": 23.99,
-   "p": 15.99,
-   "r": 4.3,
-   "t": "2026-12-03T18:00:23.387363+00:00",
-   "title": "Luces para Árbol de Navidad,  2m x 12 Cadena Blanco Cálido"
   }
  ],
  "store_skip": {
@@ -4933,6 +4930,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 28
+  "n": 29
  }
 }
