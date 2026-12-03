@@ -949,6 +949,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0840006678748": {
+   "a": "B0DG37NWCJ",
+   "t": "2026-12-03T18:15:44.145116+00:00",
+   "title": "CORSAIR K70 CORE TKL RGB Teclado Tenkeyless para Juegos – Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0840023264559": {
    "a": "B0D3VKDQSN",
    "t": "2026-11-27T14:05:32.612136+00:00",
@@ -5345,22 +5352,22 @@
    "veredicto": "oferta_real"
   },
   "38135637657": {
-   "ahorro_vs_amazon": 35,
+   "ahorro_vs_amazon": 36,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 214.41,
+   "amz_price": 219.72,
    "amz_title": "JBL Charge 5 Altavoz inalámbrico portátil con Bluetooth y batería integrada, resistente al agua (IP67), con PartyBoost para subir el nivel de la fiesta, hasta 2",
    "asin": "B08VD857CR",
    "disponible": true,
    "ean": "6925281982088",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "35 % por debajo del habitual en Amazon (214.41)",
+   "motivo": "36 % por debajo del habitual en Amazon (219.72)",
    "name": "JBL Charge 5 Negro 40W 20h IP67 7500mAh PartyBoost Altavoz Bluetooth",
    "pp_drop": 44,
    "pp_median": 251.95,
    "pp_price": 139.95,
-   "t": "2026-12-01T14:15:39.627620+00:00",
+   "t": "2026-12-03T18:15:44.145116+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9586,6 +9593,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46247661216": {
+   "ahorro_vs_amazon": -37,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 79.99,
+   "amz_title": "CORSAIR K70 CORE TKL RGB Teclado Tenkeyless para Juegos – Negro",
+   "asin": "B0DG37NWCJ",
+   "disponible": true,
+   "ean": "0840006678748",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 79.99 frente a 109.95",
+   "name": "Corsair K70 CORE TKL MLX Red RGB Negro Teclado gaming mecánico",
+   "pp_drop": 46,
+   "pp_median": 201.95,
+   "pp_price": 109.95,
+   "t": "2026-12-03T18:15:44.145116+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46247661684": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -12454,12 +12481,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 10,
+  "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 16,
   "oferta_real": 16,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T18:00:23.387363+00:00"
+ "updated": "2026-12-03T18:15:44.145116+00:00"
 }

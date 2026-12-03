@@ -7,7 +7,7 @@
   "Altavoces": "2026-12-03T14:15:51.445065+00:00",
   "Aspiradoras": "2026-12-02T12:30:57.263924+00:00",
   "Auriculares": "2026-12-03T15:46:02.165845+00:00",
-  "Barras de sonido": "2026-12-02T20:30:54.071766+00:00",
+  "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-03T11:01:14.024576+00:00",
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-03T08:30:55.448641+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
-  "Colchones y almohadas": "2026-12-02T13:45:42.283098+00:00",
+  "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T18:13:27.389638+00:00",
+ "next_at": "2026-12-03T18:43:08.389577+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2855,6 +2855,17 @@
    "title": "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 32 Horas de Tiempo de reproducción - Negro y latón",
    "v": []
   },
+  "B0DDY4LY35": {
+   "c": "Barras de sonido",
+   "d": 36,
+   "e": "🎶",
+   "m": 882,
+   "p": 17.99,
+   "s": "ambas",
+   "t": "2026-12-03T18:17:50.994783+00:00",
+   "title": "Trust Liro Barra de Sonido PC 12W, Soundbar con Iluminación LED, Negro",
+   "v": []
+  },
   "B0DF2651JN": {
    "c": "Fotografía",
    "d": 24,
@@ -4739,11 +4750,7 @@
    "v": []
   }
  },
- "problem": {
-  "empties": 1,
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B014EMPU9A": {
    "t": "2026-12-03T16:45:44.412720+00:00",
@@ -4755,6 +4762,10 @@
   },
   "B01MQRYBHY": {
    "t": "2026-12-03T18:00:23.387363+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B073RGPJZW": {
+   "t": "2026-12-03T18:15:44.145116+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B075Y6SRMG": {
@@ -4920,12 +4931,13 @@
   "pp:38142731041": "2026-12-03T18:03:27.389638+00:00",
   "pp:44787548785": "2026-12-03T09:01:11.189063+00:00",
   "pp:45956991506": "2026-12-03T09:01:11.189063+00:00",
-  "pp:46239682323": "2026-12-03T09:01:11.189063+00:00"
+  "pp:46239682323": "2026-12-03T09:01:11.189063+00:00",
+  "pp:46599139249": "2026-12-03T18:15:44.145116+00:00"
  },
  "summary_day": "2026-12-02",
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 22
+  "n": 23
  }
 }
