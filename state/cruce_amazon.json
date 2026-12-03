@@ -1580,6 +1580,13 @@
     ]
    }
   },
+  "4251442511289": {
+   "a": "B0DG5XM5JQ",
+   "t": "2026-12-03T13:45:43.147414+00:00",
+   "title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
+   "v": 3,
+   "via": "modelo"
+  },
   "4251442511296": {
    "a": "B0DG612SH5",
    "t": "2026-11-22T17:30:50.627813+00:00",
@@ -2374,6 +2381,13 @@
    "a": "B0B2CP8722",
    "t": "2026-11-18T18:30:58.613853+00:00",
    "title": "JVC HA-NP35T Auricolare True Wireless Stereo (TWS) In-ear Musica e Chiamate Bluetooth Bianco",
+   "v": 3,
+   "via": "ean"
+  },
+  "4975769480317": {
+   "a": "B0D4DYCL3B",
+   "t": "2026-12-03T13:45:43.147414+00:00",
+   "title": "JVC Auriculares Inalambricos Bluetooth | 27 Horas de batería | Ultraligero | Auriculares Bluetooth Cancelación Ruido y Modo Corte de Viento | Resistente al Sudo",
    "v": 3,
    "via": "ean"
   },
@@ -7068,6 +7082,26 @@
     ]
    }
   },
+  "45948306736": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 59.53,
+   "amz_title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
+   "asin": "B0DG5XM5JQ",
+   "disponible": true,
+   "ean": "4251442511289",
+   "encontrado_por": "modelo",
+   "lista": "to_verify",
+   "motivo": "16 % por debajo del habitual en Amazon (59.53)",
+   "name": "Endgame Gear XM2w Dark Frost 4K Wireless 2,4 GHz 26000 DPI 7 botones 63 g Ratón gaming inalámbrico",
+   "pp_drop": 54,
+   "pp_median": 108.95,
+   "pp_price": 49.95,
+   "t": "2026-12-03T13:45:43.147414+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45948306832": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -8728,28 +8762,6 @@
    "t": "2026-11-25T22:35:27.695284+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46212467214": {
-   "ean": "6977400140022",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Honor Choice Headphones Pro Negro Diadema ANC Bluetooth 5.4 80h Multipunto Auriculares inalámbricos",
-   "pp_drop": 40,
-   "pp_median": 59.99,
-   "pp_price": 35.95,
-   "t": "2026-11-19T13:35:35.066412+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Honor Auriculares Bluetooth Choice Earbuds Clip con Estuche de Carga- Autonomía 7h- Negros",
-     "Honor Choice Earbuds S8 Auriculares Bluetooth ANC 50dB LDAC",
-     "Honor Earbuds A Pro True - Auriculares in-Ear inalámbricos, Color Blanco"
-    ]
-   }
   },
   "46212467221": {
    "ahorro_vs_amazon": 13,
@@ -11645,6 +11657,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144995": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 35.98,
+   "amz_title": "JVC Auriculares Inalambricos Bluetooth | 27 Horas de batería | Ultraligero | Auriculares Bluetooth Cancelación Ruido y Modo Corte de Viento | Resistente al Sudo",
+   "asin": "B0D4DYCL3B",
+   "disponible": true,
+   "ean": "4975769480317",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "Amazon 35.98 frente a 39.95",
+   "name": "Auriculares JVC TWS Bluetooth 27h Blanco HA-A30T2-W-U",
+   "pp_drop": 58,
+   "pp_median": 95.95,
+   "pp_price": 39.95,
+   "t": "2026-12-03T13:45:43.147414+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144997": {
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
@@ -12068,12 +12100,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 7,
+  "amazon_mas_barato": 8,
   "dudoso": 0,
   "no_esta": 10,
-  "oferta_real": 9,
+  "oferta_real": 10,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T13:15:45.398726+00:00"
+ "updated": "2026-12-03T13:45:43.147414+00:00"
 }
