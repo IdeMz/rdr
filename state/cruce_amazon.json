@@ -1190,6 +1190,21 @@
     ]
    }
   },
+  "194644270452": {
+   "a": "",
+   "t": "2026-12-03T15:46:02.165845+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "eufy C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa",
+     "eufy Anker C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa,Blanco",
+     "Anker eufy Omni E25 Robot Aspirador y fregador 20.000 Pa, Negro"
+    ]
+   }
+  },
   "195949566257": {
    "a": "B0HJB8F1TG",
    "t": "2026-12-01T01:50:36.971255+00:00",
@@ -6894,6 +6909,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45626822243": {
+   "ean": "194644270452",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Eufy Omni C28 15000Pa LiDAR friegasuelos autovaciado autolimpieza 5200mAh compatible con Alexa y Google Robot aspirador",
+   "pp_drop": 48,
+   "pp_median": 837.95,
+   "pp_price": 431.95,
+   "t": "2026-12-03T15:46:02.165845+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "eufy C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa",
+     "eufy Anker C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa,Blanco",
+     "Anker eufy Omni E25 Robot Aspirador y fregador 20.000 Pa, Negro"
+    ]
+   }
+  },
   "45626822264": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -6907,11 +6944,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1396112 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1291914 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-03T05:09:24.362697+00:00",
+   "t": "2026-12-03T15:46:02.165845+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12119,10 +12156,10 @@
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 11,
+  "no_esta": 12,
   "oferta_real": 13,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T15:15:44.086356+00:00"
+ "updated": "2026-12-03T15:46:02.165845+00:00"
 }
