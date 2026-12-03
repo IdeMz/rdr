@@ -41,7 +41,7 @@
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-12-02T17:48:10.330377+00:00",
-  "Móviles": "2026-12-02T07:30:56.371409+00:00",
+  "Móviles": "2026-12-03T08:01:07.185522+00:00",
   "Nutrición deportiva": "2026-12-01T21:20:48.448121+00:00",
   "Oficina": "2026-12-02T10:01:05.001786+00:00",
   "Patinetes": "2026-12-02T17:48:10.330377+00:00",
@@ -54,7 +54,7 @@
   "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
   "Relojes": "2026-12-01T10:30:51.144857+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
-  "Salud": "2026-11-29T13:01:04.502151+00:00",
+  "Salud": "2026-12-03T08:01:07.185522+00:00",
   "Smartwatch": "2026-12-03T07:01:10.484928+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-12-02T08:30:53.207752+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T07:56:22.049456+00:00",
+ "next_at": "2026-12-03T08:28:36.344743+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -376,6 +376,17 @@
    "s": "ambas",
    "t": "2026-11-24T17:31:24.919603+00:00",
    "title": "S'Cure Maleta Trolley de Cabina, 55 cm",
+   "v": []
+  },
+  "B00B80JEGC": {
+   "c": "Salud",
+   "d": 15,
+   "e": "🩺",
+   "m": 862,
+   "p": 16.9,
+   "s": "ambas",
+   "t": "2026-12-03T08:02:03.720898+00:00",
+   "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
    "v": []
   },
   "B00BD1DKIE": {
@@ -2126,17 +2137,6 @@
    "s": "ambas",
    "t": "2026-11-19T14:01:36.830595+00:00",
    "title": "Dove Advanced Care Desodorante Roll-On 48h Original Sin Alcohol para Mujer, con Aceite Nutritivo 100% Natural y Antitranspirante, Pack de 6 x 50 ml",
-   "v": []
-  },
-  "B0BTDLSQH8": {
-   "c": "Perfumes",
-   "d": 35,
-   "e": "🌸",
-   "m": 417,
-   "p": 26.99,
-   "s": "ambas",
-   "t": "2026-11-19T07:36:09.127167+00:00",
-   "title": "Yves Rocher Eau de Parfum para Mujeres Verte Envolée PLEINES NATURES 100 ml",
    "v": []
   },
   "B0BV288KNZ": {
@@ -4761,30 +4761,6 @@
    "t": "2026-12-02T19:04:43.981389+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B074CRFKRS": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07BCCRWVT": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07D37PQGL": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07DGTHNTD": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07P6QCPS8": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07R5FJ1QJ": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07RXT2JZB": {
    "t": "2026-12-03T07:01:10.484928+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4793,32 +4769,12 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B07V25CN6C": {
-   "t": "2026-12-02T07:30:56.371409+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B08HK3STN4": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BXH2DLZ6": {
    "t": "2026-12-02T11:01:21.816170+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BZPQ5WX9": {
-   "t": "2026-12-02T07:30:56.371409+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CPHWL3QR": {
    "t": "2026-12-02T10:31:02.910775+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CRHKNQRB": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0D7D9BN9J": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D87LPS7T": {
@@ -4827,10 +4783,6 @@
   },
   "B0DF7K6VDM": {
    "t": "2026-12-02T17:48:10.330377+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DFD3S5LM": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DG3TJ356": {
@@ -4853,10 +4805,6 @@
    "t": "2026-12-02T17:03:48.593873+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0FKT76TYY": {
-   "t": "2026-12-02T08:01:05.618309+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FL811R8R": {
    "t": "2026-12-02T21:45:39.598726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4873,6 +4821,14 @@
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GPDRTBFQ": {
+   "t": "2026-12-03T08:01:07.185522+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GZHSTD1S": {
+   "t": "2026-12-03T08:01:07.185522+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HC1H13GR": {
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4883,6 +4839,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B086QRL7TH",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
+   "n": 118,
+   "op": 53.95,
+   "p": 45.95,
+   "r": 4.4,
+   "t": "2026-12-03T08:01:07.185522+00:00",
+   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
+  },
   {
    "a": "B0HDP4SP9K",
    "c": "Smartwatch",
@@ -4906,6 +4874,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 2
+  "n": 3
  }
 }

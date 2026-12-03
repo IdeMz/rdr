@@ -6228,27 +6228,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45243451387": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Intel Core Ultra 5 250kf Plus - 4.2 Ghz - 18",
-   "asin": "B0GZWCX9TK",
-   "disponible": true,
-   "ean": "8592978840310",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Intel Core Ultra 5 250KF Plus 18 Núcleos LGA1851 Tray 18 hilos 5,3GHz Procesador",
-   "pista": "1015034 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 15,
-   "pp_median": 217.95,
-   "pp_price": 186.11,
-   "t": "2026-11-19T07:35:31.217586+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45243451754": {
    "ahorro_vs_amazon": -1,
    "amz_low30": null,
@@ -6486,11 +6465,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dangbei N3 Max 1080p Full HD 1000 ISO Lúmenes DLP LED VIDAA OS Netflix corrección trapezoidal automática 26dB Proyector",
-   "pista": "1051940 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "1053044 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 428.95,
    "pp_price": 353.95,
-   "t": "2026-12-03T01:50:37.912806+00:00",
+   "t": "2026-12-03T08:01:07.185522+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11845,5 +11824,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-03T07:30:54.768876+00:00"
+ "updated": "2026-12-03T08:01:07.185522+00:00"
 }
