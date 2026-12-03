@@ -46,7 +46,7 @@
   "Oficina": "2026-12-02T10:01:05.001786+00:00",
   "Patinetes": "2026-12-02T17:48:10.330377+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
-  "Perfumes": "2026-12-02T07:30:56.371409+00:00",
+  "Perfumes": "2026-12-03T12:30:58.235498+00:00",
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T12:26:21.194308+00:00",
+ "next_at": "2026-12-03T13:00:26.187260+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -970,6 +970,17 @@
    "s": "busqueda",
    "t": "2026-11-28T11:31:30.122455+00:00",
    "title": "Logitech G G502 Hero Ratón Gaming con Cable, 25,600 dpi, Negro",
+   "v": []
+  },
+  "B07H9B7D8F": {
+   "c": "Perfumes",
+   "d": 34,
+   "e": "🌸",
+   "m": 871,
+   "p": 19.55,
+   "s": "ambas",
+   "t": "2026-12-03T12:32:57.061541+00:00",
+   "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist",
    "v": []
   },
   "B07HGFBXT8": {
@@ -4066,17 +4077,6 @@
    "title": "Google Pixel 11 - Smartphone Android libre - Pistacho, 256GB",
    "v": []
   },
-  "B0H6DZJX44": {
-   "c": "Aspiradoras",
-   "d": 50,
-   "e": "🧹",
-   "m": 426,
-   "p": 99.99,
-   "s": "ambas",
-   "t": "2026-11-19T12:05:58.295976+00:00",
-   "title": "FAMIVAC R10 Robot Aspirador con Fregona,6000Pa Succión Potente,Anti-Enredo",
-   "v": []
-  },
   "B0H6XJRGZQ": {
    "c": "Climatización",
    "d": 45,
@@ -4828,10 +4828,6 @@
    "t": "2026-12-02T21:15:40.179233+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GFP3LW6X": {
-   "t": "2026-12-02T12:30:57.263924+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GJ6VM6TR": {
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4854,6 +4850,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B00IOEEOCE",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/51HKQRi7E8L._AC_UL320_.jpg",
+   "n": 16100,
+   "op": 27.65,
+   "p": 22.52,
+   "r": 4.6,
+   "t": "2026-12-03T12:30:58.235498+00:00",
+   "title": "Diesel Only The Brave Eau De Toilette de hombre en Vaporizador"
+  },
   {
    "a": "B0HMC1WDDH",
    "c": "Proyectores",
@@ -4890,6 +4898,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 11
+  "n": 12
  }
 }

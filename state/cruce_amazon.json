@@ -1442,6 +1442,13 @@
     ]
    }
   },
+  "4032661295101": {
+   "a": "B0GJ5KVW23",
+   "t": "2026-12-03T12:30:58.235498+00:00",
+   "title": "Albrecht DMR-100 Walkie Talkie Digital y Analógico 32 Canales",
+   "v": 3,
+   "via": "ean"
+  },
   "4038986183147": {
    "a": "B0FR9M5NL6",
    "t": "2026-11-19T23:20:27.090054+00:00",
@@ -1623,6 +1630,13 @@
    "a": "B0BV2L3WM7",
    "t": "2026-11-13T19:20:42.278458+00:00",
    "title": "instax Square Link. Impresora para teléfonos, Color Blanco. & Fujifilm Square Black, película instantanea, 10 Fotos",
+   "via": "ean"
+  },
+  "4548736155671": {
+   "a": "B0CJ3H9XD9",
+   "t": "2026-12-03T12:30:58.235498+00:00",
+   "title": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
+   "v": 3,
    "via": "ean"
   },
   "4548736166950": {
@@ -6894,26 +6908,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45858364586": {
-   "ahorro_vs_amazon": 30,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 85.95,
-   "amz_title": "Corsair Scimitar Elite RGB Óptico MOBA/MMO Ratón para Juegos - Negro",
-   "asin": "B083JL8CLF",
-   "disponible": true,
-   "ean": "0840006616214",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "30 % por debajo del habitual en Amazon (85.95)",
-   "name": "Corsair Scimitar RGB Elite USB 18000 DPI Negro 17 botones 122 g Ratón gaming",
-   "pp_drop": 40,
-   "pp_median": 100.95,
-   "pp_price": 60.11,
-   "t": "2026-11-19T12:05:32.674217+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45912508461": {
    "ean": "4711387430323",
    "lista": "candidates",
@@ -11431,6 +11425,26 @@
     ]
    }
   },
+  "46599143623": {
+   "ahorro_vs_amazon": 9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.9,
+   "amz_title": "Albrecht DMR-100 Walkie Talkie Digital y Analógico 32 Canales",
+   "asin": "B0GJ5KVW23",
+   "disponible": true,
+   "ean": "4032661295101",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "antes 148.99 en PowerPlanet, pero en Amazon suele estar a 69.90",
+   "name": "Midland PMR446 32 Canales Individual DMR-100 10km Walkie-talkie",
+   "pp_drop": 57,
+   "pp_median": 148.99,
+   "pp_price": 63.95,
+   "t": "2026-12-03T12:30:58.235498+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599143629": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -11729,6 +11743,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46693748466": {
+   "ahorro_vs_amazon": 35,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 138.62,
+   "amz_title": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
+   "asin": "B0CJ3H9XD9",
+   "disponible": true,
+   "ean": "4548736155671",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "35 % por debajo del habitual en Amazon (138.62)",
+   "name": "Auriculares Gaming Sony INZONE H5 Inalámbrico con Micrófono Negro",
+   "pp_drop": 55,
+   "pp_median": 199.0,
+   "pp_price": 89.95,
+   "t": "2026-12-03T12:30:58.235498+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46725327773": {
    "ean": "6975165000599",
    "lista": "candidates",
@@ -11946,9 +11980,9 @@
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 9,
-  "oferta_real": 6,
-  "pvpr_inflado": 3,
+  "oferta_real": 7,
+  "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T12:01:12.374977+00:00"
+ "updated": "2026-12-03T12:30:58.235498+00:00"
 }
