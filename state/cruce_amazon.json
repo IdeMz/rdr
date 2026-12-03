@@ -3853,6 +3853,36 @@
    "title": "NIIMBOT B31 Impresora de etiquetas con etiquetas, Bluetooth gris y blanco",
    "via": "nombre"
   },
+  "6977390120479": {
+   "a": "",
+   "t": "2026-12-03T17:45:42.625176+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Magnético 5 Piezas Polarizadas Clip en Gafas de Sol Marco Plástico Para Conducción Nocturna",
+     "Clip magnético en gafas de sol polarizadas moda conjunto de gafas de sol ojo de gato grande gafas ga",
+     "Sportswear - Gafas de sol imantadas (4 clips, unisex)"
+    ]
+   }
+  },
+  "6977390120516": {
+   "a": "",
+   "t": "2026-12-03T17:45:42.625176+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Juego de gafas de sol magnéticas polarizadas con clip para gafas de sol cuadradas multifunctional",
+     "Gafas de Sol Magnéticas – Lentes Polarizadas con Clip Imanes Ocultos | Protección UV400 Ligera para ",
+     "Magnético 5 Piezas Polarizado Clip En Gafas De Sol Marco De Plástico Para Paseo Nocturno, Gafas Anti"
+    ]
+   }
+  },
   "6977400140022": {
    "a": "",
    "t": "2026-11-19T13:35:35.066412+00:00",
@@ -10946,6 +10976,50 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599141672": {
+   "ean": "6977390120516",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Even Realities G2B Clip-On Clip magnético Verde Visera solar",
+   "pp_drop": 49,
+   "pp_median": 198.98,
+   "pp_price": 100.95,
+   "t": "2026-12-03T17:45:42.625176+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Juego de gafas de sol magnéticas polarizadas con clip para gafas de sol cuadradas multifunctional",
+     "Gafas de Sol Magnéticas – Lentes Polarizadas con Clip Imanes Ocultos | Protección UV400 Ligera para ",
+     "Magnético 5 Piezas Polarizado Clip En Gafas De Sol Marco De Plástico Para Paseo Nocturno, Gafas Anti"
+    ]
+   }
+  },
+  "46599141676": {
+   "ean": "6977390120479",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Even Realities G2 Clip A Magnético clip-on Marrón Con funda protectora Gafas inteligentes",
+   "pp_drop": 49,
+   "pp_median": 198.98,
+   "pp_price": 100.95,
+   "t": "2026-12-03T17:45:42.625176+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Magnético 5 Piezas Polarizadas Clip en Gafas de Sol Marco Plástico Para Conducción Nocturna",
+     "Clip magnético en gafas de sol polarizadas moda conjunto de gafas de sol ojo de gato grande gafas ga",
+     "Sportswear - Gafas de sol imantadas (4 clips, unisex)"
+    ]
+   }
+  },
   "46599141816": {
    "ahorro_vs_amazon": 35,
    "amz_low30": null,
@@ -12308,10 +12382,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
-  "no_esta": 13,
+  "no_esta": 15,
   "oferta_real": 15,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T17:15:59.345905+00:00"
+ "updated": "2026-12-03T17:45:42.625176+00:00"
 }

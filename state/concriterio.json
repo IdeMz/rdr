@@ -13,7 +13,7 @@
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
   "Café y cápsulas": "2026-12-02T14:45:47.871092+00:00",
   "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
-  "Cargadores y baterías": "2026-12-01T08:30:55.737497+00:00",
+  "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-03T08:30:55.448641+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-12-02T13:45:42.283098+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T17:44:34.963972+00:00",
+ "next_at": "2026-12-03T17:55:42.625176+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1355,17 +1355,6 @@
    "s": "ambas",
    "t": "2026-11-23T15:05:57.742255+00:00",
    "title": "SteelSeries Apex 3 - Teclado Gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTY Español",
-   "v": []
-  },
-  "B083ZJZ8K2": {
-   "c": "Cuidado del cabello",
-   "d": 38,
-   "e": "💇",
-   "m": null,
-   "p": 129.18,
-   "s": "ambas",
-   "t": "2026-11-19T17:31:25.992402+00:00",
-   "title": "ghd Curve - Rizador de Pelo Profesional - Rizos y Ondas Duraderas",
    "v": []
   },
   "B084QXY478": {
@@ -4739,7 +4728,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "empties": 1,
+  "last": "sin candidatos"
+ },
  "rejected": {
   "B014EMPU9A": {
    "t": "2026-12-03T16:45:44.412720+00:00",
@@ -4781,6 +4773,10 @@
    "t": "2026-12-03T08:30:55.448641+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09FZF3TQH": {
+   "t": "2026-12-03T17:45:42.625176+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0B1QPMNYR": {
    "t": "2026-12-03T14:15:51.445065+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4815,6 +4811,10 @@
   },
   "B0DF7K6VDM": {
    "t": "2026-12-02T17:48:10.330377+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DJFJFFKG": {
+   "t": "2026-12-03T17:45:42.625176+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DP1GJB7P": {
