@@ -1238,6 +1238,13 @@
     ]
    }
   },
+  "19048241368": {
+   "a": "B0DMPCFZL1",
+   "t": "2026-12-03T23:50:37.865737+00:00",
+   "title": "Kenwood CR-M33DAB-B - Radio portátil Dab+ con Bluetooth, batería de Iones de Litio integrada y Pantalla a Color de 6,1 cm, Puerto de Carga USB-C, Salida de Auri",
+   "v": 3,
+   "via": "modelo"
+  },
   "194644270452": {
    "a": "",
    "t": "2026-12-03T15:46:02.165845+00:00",
@@ -2673,6 +2680,13 @@
    "a": "B01L6L52K4",
    "t": "2026-11-16T21:10:41.415586+00:00",
    "title": "Logitech C922 Pro Stream Cámara Web, Webcam para Streaming, Negro",
+   "via": "ean"
+  },
+  "5099206086081": {
+   "a": "B07W7M8CLV",
+   "t": "2026-12-03T23:50:37.865737+00:00",
+   "title": "Logitech G G512 Teclado Gaming Mecánico, QWERTY ES",
+   "v": 3,
    "via": "ean"
   },
   "5099206087316": {
@@ -5645,24 +5659,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "38383446133": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 14,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 234.99,
    "amz_title": "Samsung L310 Galaxy Watch7, 44mm, Green",
    "asin": "B0D4B3616C",
-   "disponible": false,
+   "disponible": true,
    "ean": "8806095660981",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "14 % por debajo del habitual en Amazon (234.99)",
    "name": "Samsung Galaxy Watch7 L310 BT 44 mm Verde 1,5 pulgadas AMOLED GPS 5ATM",
-   "pp_drop": 29,
+   "pp_drop": 33,
    "pp_median": 302.95,
-   "pp_price": 213.95,
-   "t": "2026-12-03T06:05:28.698207+00:00",
+   "pp_price": 202.95,
+   "t": "2026-12-03T23:50:37.865737+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "oferta_real"
   },
   "38992135779": {
    "ahorro_vs_amazon": 13,
@@ -6993,26 +7007,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45454760411": {
-   "ahorro_vs_amazon": 30,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 849.99,
-   "amz_title": "CATLINK Scoop Robot Pro Arenero Gatos Autolimpiable, Arenero Automático con Doble Cámara IA y App, Interior 82 L, Depósito 15 L, 30 dB, para Gatos Grandes y Var",
-   "asin": "B0H7HZTXYC",
-   "disponible": true,
-   "ean": "6972884752242",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "30 % por debajo del habitual en Amazon (849.99)",
-   "name": "CATLINK Scoop Robot Pro Con Doble Cámara IA ( Interior y Exterior ) Control APP Capacidad extragrande Arenero automático",
-   "pp_drop": 14,
-   "pp_median": 699.0,
-   "pp_price": 599.0,
-   "t": "2026-11-19T23:50:26.107609+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45524178908": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -7461,6 +7455,26 @@
    "t": "2026-11-30T10:31:05.808085+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "45956990878": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 85.9,
+   "amz_title": "Logitech G G512 Teclado Gaming Mecánico, QWERTY ES",
+   "asin": "B07W7M8CLV",
+   "disponible": true,
+   "ean": "5099206086081",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (85.90)",
+   "name": "Logitech G G512 Carbon RGB USB Negro mecánico Teclado gaming",
+   "pp_drop": 40,
+   "pp_median": 124.94,
+   "pp_price": 74.95,
+   "t": "2026-12-03T23:50:37.865737+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45956990939": {
    "ahorro_vs_amazon": -15,
@@ -8954,6 +8968,26 @@
     ]
    }
   },
+  "46186036016": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 84.99,
+   "amz_title": "Kenwood CR-M33DAB-B - Radio portátil Dab+ con Bluetooth, batería de Iones de Litio integrada y Pantalla a Color de 6,1 cm, Puerto de Carga USB-C, Salida de Auri",
+   "asin": "B0DMPCFZL1",
+   "disponible": true,
+   "ean": "19048241368",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (84.99)",
+   "name": "Kenwood Batería recargable DAB+, FM Bluetooth Blanco CR-M33DAB 6h 2000mAh Radio portátil",
+   "pp_drop": 41,
+   "pp_median": 119.0,
+   "pp_price": 69.95,
+   "t": "2026-12-03T23:50:37.865737+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46186036317": {
    "ahorro_vs_amazon": -12,
    "amz_low30": null,
@@ -10106,26 +10140,6 @@
      "NewKe Paquete de 2 almohadillas de arena para gatos PETKIT PURAMAX 2 caja"
     ]
    }
-  },
-  "46599138672": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": 229.99,
-   "amz_median": null,
-   "amz_price": 194.99,
-   "amz_title": "XIAOMI Watch S5 41mm Smartwatch, AMOLED, 14 Días de Batería, GPS, Azul",
-   "asin": "B0HJZ5ZL6D",
-   "disponible": true,
-   "ean": "6932554402914",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 194.99 frente a 191.00",
-   "name": "Xiaomi Watch S5 41 mm Azul Claro Versión global 1,48 pulgadas AMOLED GPS doble banda Mapas offline Llamadas Bluetooth 21 días 5ATM",
-   "pp_drop": 17,
-   "pp_median": 229.0,
-   "pp_price": 191.0,
-   "t": "2026-11-19T23:50:26.107609+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599138677": {
    "ahorro_vs_amazon": 18,
@@ -12789,14 +12803,14 @@
    }
   }
  },
- "night_at": "2026-12-03T23:35:27.491349+00:00",
+ "night_at": "2026-12-03T23:50:37.865737+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 21,
+  "oferta_real": 24,
   "pvpr_inflado": 6,
-  "sin_precio": 7
+  "sin_precio": 6
  },
- "updated": "2026-12-03T23:35:27.491349+00:00"
+ "updated": "2026-12-03T23:50:37.865737+00:00"
 }
