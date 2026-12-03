@@ -6677,26 +6677,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45368123358": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1333.64,
-   "amz_title": "WD Red Pro 24TB NAS Disco Duro Interno 3,5\" – 7200 RPM, SATA 6Gb/s, CMR, 512MB Caché",
-   "asin": "B0DZY2TN8T",
-   "disponible": true,
-   "ean": "0718037905464",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 1333.64 frente a 1306.95",
-   "name": "WD Red Pro WD241KFGX 24TB SATA 3,5 pulgadas 7200rpm Disco duro",
-   "pp_drop": 14,
-   "pp_median": 1520.95,
-   "pp_price": 1306.95,
-   "t": "2026-11-19T22:20:31.563817+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45368123613": {
    "ahorro_vs_amazon": 0,
    "amz_low30": 48.36,
@@ -12644,7 +12624,7 @@
    }
   }
  },
- "night_at": "2026-12-03T22:05:26.501913+00:00",
+ "night_at": "2026-12-03T22:20:36.656828+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
@@ -12653,5 +12633,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T22:05:26.501913+00:00"
+ "updated": "2026-12-03T22:20:36.656828+00:00"
 }
