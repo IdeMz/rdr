@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T21:14:42.239255+00:00",
+ "next_at": "2026-12-03T21:25:47.234598+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -475,17 +475,6 @@
    "s": "ambas",
    "t": "2026-12-02T07:01:47.730065+00:00",
    "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
-   "v": []
-  },
-  "B00WEODURK": {
-   "c": "Suplementos",
-   "d": 54,
-   "e": "💊",
-   "m": 442,
-   "p": 6.85,
-   "s": "ambas",
-   "t": "2026-11-19T20:46:14.279727+00:00",
-   "title": "Multicentrum Hombre 50+, Multivitamínico Multimineral, 30 Comprimidos",
    "v": []
   },
   "B00XA6O95I": {
@@ -4749,7 +4738,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00552K0GM": {
    "t": "2026-12-03T18:45:39.922342+00:00",
@@ -4869,10 +4861,6 @@
   },
   "B0G5YH4J92": {
    "t": "2026-12-03T16:45:44.412720+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GF9MXR7D": {
-   "t": "2026-12-02T21:15:40.179233+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GPDRTBFQ": {
