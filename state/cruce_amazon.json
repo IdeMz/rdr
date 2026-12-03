@@ -3757,6 +3757,26 @@
    "title": "Reolink Argus Series B320 2K telecamera di sicurezza",
    "via": "ean"
   },
+  "6975377554965": {
+   "a": "",
+   "t": "2026-12-03T18:00:23.387363+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "RingConn Gen 2 Anillo Inteligente - Plateado - Talla 9",
+     "RingConn Gen 2 Anillo Inteligente - Dorado - Talla 8",
+     "RingConn Gen 2 Anillo Inteligente - Negro - Talla 10"
+    ],
+    "nombre": [
+     "RingConn Gen 2 Air Anillo Inteligente - Plata Galaxia - Talla 14",
+     "RingConn Gen 3, Primer Anillo Inteligente del Mundo con Tendencias Vasculares, Sin Suscripción, Aler",
+     "RingConn Gen 2 Anillo Inteligente - Plateado - Talla 9"
+    ]
+   }
+  },
   "6975485160584": {
    "a": "B0BKT8N1Z9",
    "t": "2026-11-20T19:30:58.727153+00:00",
@@ -4267,6 +4287,13 @@
    "title": "Corsair K70 Core Tkl Rgb - Tastatur - Tkl - Hintergrundbeleuchtet - Usb - Qwertz - Deutsch - Tastenschalter: Corsair Mlx Red V2 - Schwarz (cH-911911e",
    "v": 3,
    "via": "nombre"
+  },
+  "840353931473": {
+   "a": "B0FJFS8KTY",
+   "t": "2026-12-03T18:00:23.387363+00:00",
+   "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Salud y el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Corr",
+   "v": 3,
+   "via": "ean"
   },
   "840353956629": {
    "a": "",
@@ -9446,6 +9473,33 @@
     ]
    }
   },
+  "46239686416": {
+   "ean": "6975377554965",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ringconn Gen2 Air Talla 14 Plata Bluetooth Anillo inteligente",
+   "pp_drop": 43,
+   "pp_median": 324.95,
+   "pp_price": 184.95,
+   "t": "2026-12-03T18:00:23.387363+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "RingConn Gen 2 Anillo Inteligente - Plateado - Talla 9",
+     "RingConn Gen 2 Anillo Inteligente - Dorado - Talla 8",
+     "RingConn Gen 2 Anillo Inteligente - Negro - Talla 10"
+    ],
+    "nombre": [
+     "RingConn Gen 2 Air Anillo Inteligente - Plata Galaxia - Talla 14",
+     "RingConn Gen 3, Primer Anillo Inteligente del Mundo con Tendencias Vasculares, Sin Suscripción, Aler",
+     "RingConn Gen 2 Anillo Inteligente - Plateado - Talla 9"
+    ]
+   }
+  },
   "46239687011": {
    "ean": "9120072379628",
    "lista": "to_verify",
@@ -10012,6 +10066,26 @@
    "t": "2026-12-02T00:35:42.880469+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46599139249": {
+   "ahorro_vs_amazon": 32,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 362.19,
+   "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Salud y el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Corr",
+   "asin": "B0FJFS8KTY",
+   "disponible": true,
+   "ean": "840353931473",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "32 % por debajo del habitual en Amazon (362.19)",
+   "name": "Google Pixel Watch 4 45 mm Negro Correa Obsidiana AMOLED 5ATM",
+   "pp_drop": 41,
+   "pp_median": 416.95,
+   "pp_price": 245.94,
+   "t": "2026-12-03T18:00:23.387363+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599139445": {
    "ahorro_vs_amazon": 25,
@@ -12382,10 +12456,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
-  "no_esta": 15,
-  "oferta_real": 15,
+  "no_esta": 16,
+  "oferta_real": 16,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T17:45:42.625176+00:00"
+ "updated": "2026-12-03T18:00:23.387363+00:00"
 }

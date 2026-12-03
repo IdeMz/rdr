@@ -11,7 +11,7 @@
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-03T11:01:14.024576+00:00",
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
-  "Café y cápsulas": "2026-12-02T14:45:47.871092+00:00",
+  "Café y cápsulas": "2026-12-03T18:00:23.387363+00:00",
   "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-03T08:30:55.448641+00:00",
@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
-  "Decoración navideña": "2026-12-02T19:31:01.499520+00:00",
+  "Decoración navideña": "2026-12-03T18:00:23.387363+00:00",
   "Domótica": "2026-12-03T13:01:13.764563+00:00",
   "Droguería": "2026-12-03T16:15:40.459926+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T17:55:42.625176+00:00",
+ "next_at": "2026-12-03T18:29:30.009242+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -4165,6 +4165,17 @@
    "title": "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth Negro",
    "v": []
   },
+  "B0HCTBBS6G": {
+   "c": "Decoración navideña",
+   "d": 40,
+   "e": "🎄",
+   "m": 881,
+   "p": 18.04,
+   "s": "ofertas",
+   "t": "2026-12-03T18:02:49.379789+00:00",
+   "title": "Cortina Luces Navidad Exterior Cortina Luces de Navidad Exterior Balcon 10M 400 LED Luz navidad Cascada Interior Adornos Navideños Decoración Home Decoration Guirnalda Christmas Light Hogar",
+   "v": []
+  },
   "B0HCZT6663": {
    "c": "Fotografía",
    "d": 34,
@@ -4728,10 +4739,7 @@
    "v": []
   }
  },
- "problem": {
-  "empties": 1,
-  "last": "sin candidatos"
- },
+ "problem": {},
  "rejected": {
   "B014EMPU9A": {
    "t": "2026-12-03T16:45:44.412720+00:00",
@@ -4739,6 +4747,10 @@
   },
   "B01LN4D17A": {
    "t": "2026-12-02T19:04:43.981389+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B01MQRYBHY": {
+   "t": "2026-12-03T18:00:23.387363+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B075Y6SRMG": {
@@ -4809,10 +4821,6 @@
    "t": "2026-12-03T14:45:40.252770+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DF7K6VDM": {
-   "t": "2026-12-02T17:48:10.330377+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DJFJFFKG": {
    "t": "2026-12-03T17:45:42.625176+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4827,10 +4835,6 @@
   },
   "B0F4DP5FSY": {
    "t": "2026-12-03T11:30:54.267322+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F54F2BTB": {
-   "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FL811R8R": {
@@ -4849,20 +4853,12 @@
    "t": "2026-12-02T21:15:40.179233+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GJ6VM6TR": {
-   "t": "2026-12-02T17:48:10.330377+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GPDRTBFQ": {
    "t": "2026-12-03T08:01:07.185522+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GZHSTD1S": {
    "t": "2026-12-03T08:01:07.185522+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0HC1H13GR": {
-   "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HJZ33LR5": {
@@ -4879,6 +4875,18 @@
   }
  },
  "reserve": [
+  {
+   "a": "B0H1H9TCYJ",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71NxNZVolWL._AC_UL320_.jpg",
+   "n": 63,
+   "op": 23.99,
+   "p": 15.99,
+   "r": 4.3,
+   "t": "2026-12-03T18:00:23.387363+00:00",
+   "title": "Luces para Árbol de Navidad,  2m x 12 Cadena Blanco Cálido"
+  },
   {
    "a": "B0CT92YS6C",
    "c": "Cámaras de seguridad",
@@ -4902,31 +4910,18 @@
    "r": 4.4,
    "t": "2026-12-03T15:46:02.165845+00:00",
    "title": "DOQAUS auriculares inalambricos diadema Con App,Negro"
-  },
-  {
-   "a": "B0D62NSX2G",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71e8PEOtvyL._AC_UL320_.jpg",
-   "n": 75,
-   "op": 159.99,
-   "p": 109.99,
-   "r": 4.3,
-   "t": "2026-12-03T14:45:40.252770+00:00",
-   "title": "Batidora Amasadora Reposteria Profesional 2000W 6.5L Robot de Cocina"
   }
  ],
  "store_skip": {
-  "pp:39108444502": "2026-12-02T11:30:51.647729+00:00",
+  "pp:38142731041": "2026-12-03T18:00:23.387363+00:00",
   "pp:44787548785": "2026-12-03T09:01:11.189063+00:00",
   "pp:45956991506": "2026-12-03T09:01:11.189063+00:00",
-  "pp:46239682323": "2026-12-03T09:01:11.189063+00:00",
-  "pp:46599144599": "2026-12-02T11:30:51.647729+00:00"
+  "pp:46239682323": "2026-12-03T09:01:11.189063+00:00"
  },
  "summary_day": "2026-12-02",
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 21
+  "n": 22
  }
 }
