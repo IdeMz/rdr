@@ -385,6 +385,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0198701343424": {
+   "a": "B0DXQ9XTN8",
+   "t": "2026-12-03T14:15:51.445065+00:00",
+   "title": "HyperX Cloud Jet - Auriculares Gaming inalámbricos, Dual Bluetooth + dongle USB, Mic Monitoring/sidetone Siempre Activo, 25h de batería, para PC/PS5/Nintendo Sw",
+   "v": 3,
+   "via": "ean"
+  },
   "0198828944610": {
    "a": "B0HJQL7HW6",
    "t": "2026-12-02T23:20:33.263473+00:00",
@@ -6999,24 +7006,24 @@
    "veredicto": "oferta_real"
   },
   "45948306649": {
-   "ahorro_vs_amazon": -2,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 49.72,
+   "amz_price": 49.79,
    "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
    "asin": "B0CNY34TS1",
    "disponible": true,
    "ean": "840006681410",
    "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 49.72 frente a 50.95",
+   "lista": "to_verify",
+   "motivo": "10 % por debajo del habitual en Amazon (49.79)",
    "name": "Corsair K55 Core RGB 10 zonas Portugués Teclado gaming",
-   "pp_drop": 50,
+   "pp_drop": 55,
    "pp_median": 100.95,
-   "pp_price": 50.95,
-   "t": "2026-12-02T14:45:47.871092+00:00",
+   "pp_price": 44.95,
+   "t": "2026-12-03T14:15:51.445065+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "45948306722": {
    "ahorro_vs_amazon": null,
@@ -9391,6 +9398,27 @@
    "t": "2026-11-22T10:30:56.212290+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46247662349": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "HyperX Cloud Jet - Auriculares Gaming inalámbricos, Dual Bluetooth + dongle USB, Mic Monitoring/sidetone Siempre Activo, 25h de batería, para PC/PS5/Nintendo Sw",
+   "asin": "B0DXQ9XTN8",
+   "disponible": true,
+   "ean": "0198701343424",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
+   "pista": "2384995 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 58,
+   "pp_median": 82.95,
+   "pp_price": 34.94,
+   "t": "2026-12-03T14:15:51.445065+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46247662358": {
    "ahorro_vs_amazon": 56,
@@ -12100,12 +12128,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 8,
+  "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 10,
-  "oferta_real": 10,
+  "oferta_real": 11,
   "pvpr_inflado": 4,
-  "sin_precio": 4
+  "sin_precio": 5
  },
- "updated": "2026-12-03T13:45:43.147414+00:00"
+ "updated": "2026-12-03T14:15:51.445065+00:00"
 }
