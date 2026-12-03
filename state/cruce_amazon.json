@@ -2256,6 +2256,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4718755080647": {
+   "a": "B084GW7XJY",
+   "t": "2026-12-03T22:50:33.062400+00:00",
+   "title": "Benq LU930 videoproyector 5000 lúmenes ANSI DLP WUXGA (1920x1200) Proyector para Escritorio Blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "4718755090394": {
    "a": "B0BS43H3HX",
    "t": "2026-11-18T11:30:52.353700+00:00",
@@ -5119,6 +5126,13 @@
     ]
    }
   },
+  "8887910000526": {
+   "a": "B0FK4WK9WF",
+   "t": "2026-12-03T22:50:33.062400+00:00",
+   "title": "Razer Kiyo V2 - cámara Web 4K 30fps Encuadre automático basado en IA, 1080p 60fps, Cubierta integrada, HDR Lente Ultra Gran Angular, Compatible MS Teams, Zoom y",
+   "v": 3,
+   "via": "ean"
+  },
   "8887910000601": {
    "a": "B0FK4KHF2L",
    "t": "2026-11-27T20:45:38.822386+00:00",
@@ -7001,26 +7015,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45593688850": {
-   "ahorro_vs_amazon": 20,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 150.95,
-   "amz_title": "Samsung PRO Ultimate Tarjeta de Memoria MicroSD con Adaptador SD, 512 GB, 200 MB/s y 130 MB/s, UHS-I, C10, U3, V30, A2, 4K UHD, Apta para Smartphone, Tablet, Go",
-   "asin": "B0CBMFJF7V",
-   "disponible": true,
-   "ean": "8806094957228",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (150.95)",
-   "name": "Samsung PRO Ultimate 512GB 200MB/s V30 U3 A2 Tarjeta microSD",
-   "pp_drop": 20,
-   "pp_median": 150.95,
-   "pp_price": 121.17,
-   "t": "2026-11-19T22:50:30.836320+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45626822202": {
    "ean": "6959422615818",
    "lista": "candidates",
@@ -7118,11 +7112,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1291914 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1298671 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-03T15:46:02.165845+00:00",
+   "t": "2026-12-03T22:50:33.062400+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8666,6 +8660,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46186022871": {
+   "ahorro_vs_amazon": 30,
+   "amz_low30": null,
+   "amz_median": 160.99,
+   "amz_price": 133.78,
+   "amz_title": "Razer Kiyo V2 - cámara Web 4K 30fps Encuadre automático basado en IA, 1080p 60fps, Cubierta integrada, HDR Lente Ultra Gran Angular, Compatible MS Teams, Zoom y",
+   "asin": "B0FK4WK9WF",
+   "disponible": true,
+   "ean": "8887910000526",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "30 % por debajo del habitual en Amazon (160.99)",
+   "name": "Razer Kiyo V2 4K Micrófono 60fps USB-C Negro autoenfoque Webcam",
+   "pp_drop": 39,
+   "pp_median": 182.95,
+   "pp_price": 111.95,
+   "t": "2026-12-03T22:50:33.062400+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46186023051": {
    "ahorro_vs_amazon": 54,
    "amz_low30": null,
@@ -8685,6 +8699,26 @@
    "t": "2026-12-01T00:50:39.361931+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46186024135": {
+   "ahorro_vs_amazon": -17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2634.03,
+   "amz_title": "Benq LU930 videoproyector 5000 lúmenes ANSI DLP WUXGA (1920x1200) Proyector para Escritorio Blanco",
+   "asin": "B084GW7XJY",
+   "disponible": true,
+   "ean": "4718755080647",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 2634.03 frente a 3077.95",
+   "name": "BenQ Láser WUXGA 1920x1200 5000 lúmenes ANSI DLP Blanco LU930 altavoz 10W 37dB Proyector",
+   "pp_drop": 23,
+   "pp_median": 3973.95,
+   "pp_price": 3077.95,
+   "t": "2026-12-03T22:50:33.062400+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46186024138": {
    "ahorro_vs_amazon": 2,
@@ -9152,26 +9186,6 @@
      "Amazfit T-Rex Ultra 2 - Reloj Inteligente GPS de Doble Banda para Exteriores, Cuerpo Ti de 51 mm, Pa"
     ]
    }
-  },
-  "46239681513": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 663.0,
-   "amz_title": "Asus Rog Strix X870E-H Gaming Wifi7 - Hatsune Miku Edition - Motherboard - Atx - Socket Am5 - Amd X870e Chipsatz - Usb4, UsB-C 3.2 Gen 2x2, UsB-C 3.2",
-   "asin": "B09CL8BDSY",
-   "disponible": true,
-   "ean": "4711636174640",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (663.00)",
-   "name": "ASUS ROG Strix X870E-H Gaming WiFi 7 Hatsune Miku Edition AMD AM5 Negro DDR5 ATX 4 ranuras M.2 Placa base",
-   "pp_drop": 15,
-   "pp_median": 700.95,
-   "pp_price": 593.95,
-   "t": "2026-11-19T22:50:30.836320+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46239681542": {
    "ahorro_vs_amazon": -16,
@@ -12604,14 +12618,14 @@
    }
   }
  },
- "night_at": "2026-12-03T22:35:32.810434+00:00",
+ "night_at": "2026-12-03T22:50:33.062400+00:00",
  "resumen": {
-  "amazon_mas_barato": 12,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 18,
+  "oferta_real": 19,
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T22:35:32.810434+00:00"
+ "updated": "2026-12-03T22:50:33.062400+00:00"
 }
