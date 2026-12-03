@@ -685,6 +685,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0725882053929": {
+   "a": "B08411DQ96",
+   "t": "2026-12-03T00:05:24.450919+00:00",
+   "title": "Polar H9 Sensor de Frecuencia Cardíaca Bluetooth y ANT+",
+   "v": 3,
+   "via": "ean"
+  },
   "0740617207781": {
    "a": "B008CP5R8K",
    "t": "2026-11-14T00:51:58.629494+00:00",
@@ -3140,6 +3147,25 @@
    "title": "Joystick PXN-2113 Pro Flight Control",
    "via": "ean"
   },
+  "6948052903440": {
+   "a": "",
+   "t": "2026-12-03T00:05:24.450919+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, "
+    ],
+    "modelo": [
+     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, ",
+     "Cocoarm Caja de Botones Sim Racing, 30 Teclas Programables, 184mm",
+     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini"
+    ],
+    "nombre": [
+     "Plyisty Caja De Botones CB1 Racing, Control De Conducción Simulada Con 19 Botones, 30 Opciones Progr",
+     "Halearo RGB Racing Control Box Simulator con Teclas Programables para PC"
+    ]
+   }
+  },
   "6948052904089": {
    "a": "",
    "t": "2026-11-14T21:35:30.640432+00:00",
@@ -5096,7 +5122,7 @@
    "pp_drop": 29,
    "pp_median": 302.95,
    "pp_price": 213.95,
-   "t": "2026-12-02T17:48:10.330377+00:00",
+   "t": "2026-12-03T00:05:24.450919+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -6550,6 +6576,26 @@
    "t": "2026-11-19T22:35:22.253874+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45524178908": {
+   "ahorro_vs_amazon": 6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 42.99,
+   "amz_title": "Polar H9 Sensor de Frecuencia Cardíaca Bluetooth y ANT+",
+   "asin": "B08411DQ96",
+   "disponible": true,
+   "ean": "0725882053929",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 57.45 en PowerPlanet, pero en Amazon suele estar a 42.99",
+   "name": "Polar H9 ANT+ M-XXL Negro para el pecho",
+   "pp_drop": 29,
+   "pp_median": 57.45,
+   "pp_price": 40.52,
+   "t": "2026-12-03T00:05:24.450919+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "45570747727": {
    "ahorro_vs_amazon": 37,
@@ -8551,6 +8597,32 @@
    "t": "2026-11-29T23:05:26.851710+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46217685799": {
+   "ean": "6948052903440",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Panel de Botones PXN CB1 RGB 7 efectos 184x144x78,5mm Negro",
+   "pp_drop": 26,
+   "pp_median": 100.95,
+   "pp_price": 74.95,
+   "t": "2026-12-03T00:05:24.450919+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, "
+    ],
+    "modelo": [
+     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, ",
+     "Cocoarm Caja de Botones Sim Racing, 30 Teclas Programables, 184mm",
+     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini"
+    ],
+    "nombre": [
+     "Plyisty Caja De Botones CB1 Racing, Control De Conducción Simulada Con 19 Botones, 30 Opciones Progr",
+     "Halearo RGB Racing Control Box Simulator con Teclas Programables para PC"
+    ]
+   }
   },
   "46239681210": {
    "ean": "6934399224638",
@@ -11486,14 +11558,14 @@
    }
   }
  },
- "night_at": "2026-12-02T23:50:42.899371+00:00",
+ "night_at": "2026-12-03T00:05:24.450919+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 1,
-  "no_esta": 19,
+  "no_esta": 20,
   "oferta_real": 17,
-  "pvpr_inflado": 3,
+  "pvpr_inflado": 4,
   "sin_precio": 7
  },
- "updated": "2026-12-02T23:50:42.899371+00:00"
+ "updated": "2026-12-03T00:05:24.450919+00:00"
 }
