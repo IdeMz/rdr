@@ -1064,6 +1064,13 @@
     ]
    }
   },
+  "0840440484219": {
+   "a": "B0DYV9NTG5",
+   "t": "2026-12-03T12:01:12.374977+00:00",
+   "title": "Corsair Void v2 Auriculares Inalámbricos para Juegos – Blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "0840440492276": {
    "a": "B0F6NGCDFN",
    "t": "2026-11-27T12:05:34.336208+00:00",
@@ -4852,6 +4859,24 @@
    "title": "Razer Huntsman V3 HE Magnetic Tenkeyless 8 kHz - Teclado magnético para Gaming y e-Sports con Efecto Hall - Snap Tap - HyperPolling a 8000 Hz - Prioridad de Dob",
    "v": 3,
    "via": "ean"
+  },
+  "9120072379628": {
+   "a": "",
+   "t": "2026-12-03T12:01:12.374977+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "STRONG Leap-Neve 4K UHD Streaming TV Stick, Android 12, Puerto Ethernet"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Strong Leap-Neve Stick De Streaming Google TV 4K UHD con Puerto Ethernet, 2GB RAM + 8GB Almacenamien",
+     "STRONG SRT420 TV Box Android TV 4K Con Puerto Ethernet",
+     "STRONG LEAP-S4-X 4K Streaming TV Box con 64GB Memoria, AI-SR2, Android 14"
+    ]
+   }
   },
   "9120134280183": {
    "a": "B0DS4141DJ",
@@ -9199,6 +9224,31 @@
     ]
    }
   },
+  "46239687011": {
+   "ean": "9120072379628",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Strong LEAP-NEVE 2GB/8GB Blanco Android 12 4K Dolby Vision HDR10+ WiFi 6 Bluetooth 5.0 RTD1325 TV Stick",
+   "pp_drop": 61,
+   "pp_median": 180.96,
+   "pp_price": 69.95,
+   "t": "2026-12-03T12:01:12.374977+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "STRONG Leap-Neve 4K UHD Streaming TV Stick, Android 12, Puerto Ethernet"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Strong Leap-Neve Stick De Streaming Google TV 4K UHD con Puerto Ethernet, 2GB RAM + 8GB Almacenamien",
+     "STRONG SRT420 TV Box Android TV 4K Con Puerto Ethernet",
+     "STRONG LEAP-S4-X 4K Streaming TV Box con 64GB Memoria, AI-SR2, Android 14"
+    ]
+   }
+  },
   "46239687260": {
    "ahorro_vs_amazon": -6,
    "amz_low30": 69.99,
@@ -11470,6 +11520,26 @@
     ]
    }
   },
+  "46599144450": {
+   "ahorro_vs_amazon": -19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 89.89,
+   "amz_title": "Corsair Void v2 Auriculares Inalámbricos para Juegos – Blanco",
+   "asin": "B0DYV9NTG5",
+   "disponible": true,
+   "ean": "0840440484219",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "Amazon 89.89 frente a 106.95",
+   "name": "Auriculares Gaming Corsair VOID WIRELESS v2 Inalámbrico RGB con Micrófono Blanco",
+   "pp_drop": 57,
+   "pp_median": 246.95,
+   "pp_price": 106.95,
+   "t": "2026-12-03T12:01:12.374977+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -11873,12 +11943,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 6,
+  "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 8,
+  "no_esta": 9,
   "oferta_real": 6,
   "pvpr_inflado": 3,
   "sin_precio": 4
  },
- "updated": "2026-12-03T11:30:54.267322+00:00"
+ "updated": "2026-12-03T12:01:12.374977+00:00"
 }

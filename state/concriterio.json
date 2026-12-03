@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-03T08:30:55.448641+00:00",
   "Climatización": "2026-11-29T20:01:01.493532+00:00",
   "Colchones y almohadas": "2026-12-02T13:45:42.283098+00:00",
-  "Componentes PC": "2026-12-02T11:01:21.816170+00:00",
+  "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-12-02T17:03:48.593873+00:00",
@@ -50,7 +50,7 @@
   "Periféricos": "2026-11-30T13:01:07.241942+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
-  "Proyectores": "2026-11-30T10:31:05.808085+00:00",
+  "Proyectores": "2026-12-03T12:01:12.374977+00:00",
   "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
   "Relojes": "2026-12-03T09:01:11.189063+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T12:00:34.616729+00:00",
+ "next_at": "2026-12-03T12:26:21.194308+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1852,17 +1852,6 @@
    "title": "INIU Cable USB C a USB C 100W, 2m Cable USB C PD QC Carga Rapida Cargador",
    "v": []
   },
-  "B09PV7LM3T": {
-   "c": "Relojes",
-   "d": 32,
-   "e": "🕰️",
-   "m": 425,
-   "p": 33.49,
-   "s": "ofertas",
-   "t": "2026-11-19T11:36:22.589397+00:00",
-   "title": "Expedition Acadia",
-   "v": []
-  },
   "B09RZQN4QQ": {
    "c": "Café y cápsulas",
    "d": 48,
@@ -3161,6 +3150,17 @@
    "s": "ambas",
    "t": "2026-11-20T16:31:39.479069+00:00",
    "title": "Fisher-Price Peluche Nutria Rosa Snooth ´n Snuggle",
+   "v": []
+  },
+  "B0F1N2K3QW": {
+   "c": "Proyectores",
+   "d": 38,
+   "e": "📽️",
+   "m": 870,
+   "p": 218.49,
+   "s": "ofertas",
+   "t": "2026-12-03T12:01:57.908938+00:00",
+   "title": "【Google TV Oficial】HAPPRUN Smart Proyector Google TV, Soporte 4K, Proyector Full HD Nativo con Dolby Audio, WiFi6 Bluetooth5.2 Projector Cine en Casa, Control de Voz, con Netflix, Prime Video, Youtube",
    "v": []
   },
   "B0F1T8Z4DN": {
@@ -4855,6 +4855,18 @@
  },
  "reserve": [
   {
+   "a": "B0HMC1WDDH",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/81o1UTz8t+L._AC_UY218_.jpg",
+   "n": 65,
+   "op": 399.99,
+   "p": 269.99,
+   "r": 4.7,
+   "t": "2026-12-03T12:01:12.374977+00:00",
+   "title": "Proyector 4K 2500 ANSI Gira 360 °, Official Apps, Bluetooth Proyectores"
+  },
+  {
    "a": "B0CR927C89",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -4865,18 +4877,6 @@
    "r": 4.7,
    "t": "2026-12-03T11:30:54.267322+00:00",
    "title": "PADDED PAK'R Mochila, 24 L - Blue Downtown (Azul)"
-  },
-  {
-   "a": "B0CR6JND4M",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/71IIesnbOrL._AC_UL320_.jpg",
-   "n": 4400,
-   "op": 59.99,
-   "p": 42.74,
-   "r": 4.4,
-   "t": "2026-12-03T08:30:55.448641+00:00",
-   "title": "UGREEN 9 en 1 Docking Station USB C y Soporte para Consolas Portátils"
   }
  ],
  "store_skip": {
@@ -4890,6 +4890,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 10
+  "n": 11
  }
 }
