@@ -1043,6 +1043,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0840353933828": {
+   "a": "B0FJFW5WZV",
+   "t": "2026-12-03T20:15:44.071276+00:00",
+   "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
+   "v": 3,
+   "via": "ean"
+  },
   "0840353957022": {
    "a": "",
    "t": "2026-12-01T00:35:29.824380+00:00",
@@ -6407,6 +6414,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "44863297596": {
+   "ahorro_vs_amazon": -273,
+   "amz_low30": null,
+   "amz_median": 65.88,
+   "amz_price": 310.12,
+   "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
+   "asin": "B0FJFW5WZV",
+   "disponible": true,
+   "ean": "0840353933828",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.88",
+   "name": "Google Pixel Watch 4 45 mm Piedra Lunar AMOLED GPS NFC 5ATM",
+   "pp_drop": 35,
+   "pp_median": 378.98,
+   "pp_price": 245.94,
+   "t": "2026-12-03T20:15:44.071276+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "44873504573": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -11332,10 +11359,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "G.Skill Ripjaws X DDR3 1600MHz 16GB (2×8GB) CL9 DIMM Memoria RAM",
-   "pp_drop": 37,
+   "pp_drop": 42,
    "pp_median": 170.95,
-   "pp_price": 106.95,
-   "t": "2026-12-02T12:01:08.136673+00:00",
+   "pp_price": 99.95,
+   "t": "2026-12-03T20:15:44.071276+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12602,8 +12629,8 @@
   "dudoso": 0,
   "no_esta": 16,
   "oferta_real": 17,
-  "pvpr_inflado": 5,
+  "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T19:45:41.137733+00:00"
+ "updated": "2026-12-03T20:15:44.071276+00:00"
 }
