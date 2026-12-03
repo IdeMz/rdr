@@ -442,6 +442,13 @@
    "title": "SANDISK Extreme SSD externo Portátil 4TB (Disco duro externo SSD con velodidad de lectura de hasta 1050 MB/s, 1000 MB/s de escritura, Clasificación IP65 de resi",
    "via": "ean"
   },
+  "0619659194376": {
+   "a": "B0DN688B7V",
+   "t": "2026-12-03T01:50:37.912806+00:00",
+   "title": "SANDISK Extreme Pro SSD Externo Portátil con USB4, 2TB (40 GB/s, hasta 3800 MB/s de Velocidad de Lectura y hasta 3700 MB/s de Velocidad de Escritura) Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0622356272551": {
    "a": "",
    "t": "2026-11-17T03:20:26.617762+00:00",
@@ -6479,11 +6486,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dangbei N3 Max 1080p Full HD 1000 ISO Lúmenes DLP LED VIDAA OS Netflix corrección trapezoidal automática 26dB Proyector",
-   "pista": "1053268 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "1051940 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 428.95,
    "pp_price": 353.95,
-   "t": "2026-12-02T09:30:56.948549+00:00",
+   "t": "2026-12-03T01:50:37.912806+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -7303,6 +7310,26 @@
      "Dell Pro Qvs1260 Intel? Core? I5 I5-14400 16 Gb Ddr5-Sdram 512 Gb Ssd Windows 11 Pro Slim Pc Pc Nero"
     ]
    }
+  },
+  "45956991232": {
+   "ahorro_vs_amazon": -17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 442.99,
+   "amz_title": "SANDISK Extreme Pro SSD Externo Portátil con USB4, 2TB (40 GB/s, hasta 3800 MB/s de Velocidad de Lectura y hasta 3700 MB/s de Velocidad de Escritura) Negro",
+   "asin": "B0DN688B7V",
+   "disponible": true,
+   "ean": "0619659194376",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 442.99 frente a 518.94",
+   "name": "SanDisk Extreme PRO USB4 2TB 3800MB/s IP65 SSD externo",
+   "pp_drop": 16,
+   "pp_median": 616.77,
+   "pp_price": 518.94,
+   "t": "2026-12-03T01:50:37.912806+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45956991395": {
    "ahorro_vs_amazon": 1,
@@ -8500,7 +8527,7 @@
    "pp_drop": 30,
    "pp_median": 36.95,
    "pp_price": 25.95,
-   "t": "2026-12-01T00:20:31.415312+00:00",
+   "t": "2026-12-03T01:50:37.912806+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11809,14 +11836,14 @@
    }
   }
  },
- "night_at": "2026-12-03T01:35:27.504367+00:00",
+ "night_at": "2026-12-03T01:50:37.912806+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 29,
   "dudoso": 2,
   "no_esta": 20,
   "oferta_real": 18,
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-03T01:35:27.504367+00:00"
+ "updated": "2026-12-03T01:50:37.912806+00:00"
 }
