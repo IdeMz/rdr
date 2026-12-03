@@ -1401,6 +1401,21 @@
    "v": 3,
    "via": "ean"
   },
+  "3700546710278": {
+   "a": "",
+   "t": "2026-12-03T15:15:44.086356+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2, Azul",
+     "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2,Negro",
+     "Withings ScanWatch 2, Smartwatch Híbrido, ECG, 42mm, Negro"
+    ]
+   }
+  },
   "3760265541812": {
    "a": "B08D6QYBN3",
    "t": "2026-11-20T11:30:53.381638+00:00",
@@ -7054,25 +7069,24 @@
    "veredicto": "sin_precio"
   },
   "45948306723": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 47,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 54.97,
    "amz_title": "Endgame Gear XM2 8k Ratón Gaming con Cable",
    "asin": "B0DG5YKCDT",
    "disponible": true,
    "ean": "4251442511203",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "47 % por debajo del habitual en Amazon (54.97)",
    "name": "Endgame Gear XM2 8k 30000 DPI 51,5g 6 botones Ratón gaming",
-   "pista": "2177932 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 54,
-   "pp_median": 69.95,
-   "pp_price": 31.94,
-   "t": "2026-11-30T09:35:34.516856+00:00",
+   "pp_drop": 53,
+   "pp_median": 61.95,
+   "pp_price": 28.96,
+   "t": "2026-12-03T15:15:44.086356+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "oferta_real"
   },
   "45948306728": {
    "ean": "4251442511210",
@@ -9736,6 +9750,28 @@
     ]
    }
   },
+  "46599138783": {
+   "ean": "3700546710278",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Withings ScanWatch Nova Brilliant 39 mm Dorado 0,63 pulgadas OLED 35 días 5ATM Smartwatch",
+   "pp_drop": 48,
+   "pp_median": 955.98,
+   "pp_price": 492.95,
+   "t": "2026-12-03T15:15:44.086356+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2, Azul",
+     "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2,Negro",
+     "Withings ScanWatch 2, Smartwatch Híbrido, ECG, 42mm, Negro"
+    ]
+   }
+  },
   "46599139067": {
    "ahorro_vs_amazon": 59,
    "amz_low30": null,
@@ -10334,33 +10370,6 @@
    "t": "2026-11-27T14:35:44.289056+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599140633": {
-   "ean": "4711474702432",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Monitor gaming Acer Nitro 31.5 pulgadas 240Hz Curvo FHD VA Negro ED320QW0bmiipx",
-   "pp_drop": 25,
-   "pp_median": 255.95,
-   "pp_price": 190.95,
-   "t": "2026-11-19T15:01:09.213912+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz"
-    ],
-    "modelo": [
-     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
-     "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo d",
-     "Acer Nitro ED320QUS3bmiipx (UM.JE0EE.318)"
-    ],
-    "nombre": [
-     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
-     "Acer Nitro Monitor Gaming 27\" FHD IPS, 200 Hz, AMD FreeSync Premium",
-     "Acer Nitro XZ2 XZ322QU V3, Monitor Gaming Curvo 31,5\" WQHD 180 Hz (2560x1440, 16:9, 400 Nits, Tiempo"
-    ]
-   }
   },
   "46599140691": {
    "ahorro_vs_amazon": null,
@@ -12110,10 +12119,10 @@
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 10,
-  "oferta_real": 12,
+  "no_esta": 11,
+  "oferta_real": 13,
   "pvpr_inflado": 4,
-  "sin_precio": 5
+  "sin_precio": 4
  },
- "updated": "2026-12-03T14:45:40.252770+00:00"
+ "updated": "2026-12-03T15:15:44.086356+00:00"
 }
