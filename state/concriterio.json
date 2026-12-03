@@ -52,7 +52,7 @@
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
   "Proyectores": "2026-11-30T10:31:05.808085+00:00",
   "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
-  "Relojes": "2026-12-01T10:30:51.144857+00:00",
+  "Relojes": "2026-12-03T09:01:11.189063+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
   "Salud": "2026-12-03T08:01:07.185522+00:00",
   "Smartwatch": "2026-12-03T07:01:10.484928+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T08:59:56.745818+00:00",
+ "next_at": "2026-12-03T09:29:27.390696+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1819,6 +1819,17 @@
    "title": "Fokky Gomas Elasticas Musculacion [Set de 5], Látex Natural",
    "v": []
   },
+  "B09DG1HKJT": {
+   "c": "Relojes",
+   "d": 37,
+   "e": "🕰️",
+   "m": 864,
+   "p": 11.96,
+   "s": "ofertas",
+   "t": "2026-12-03T09:01:43.163942+00:00",
+   "title": "Reloj Digital Infantil para Niños y Niñas 5-16 Años con Alarma",
+   "v": []
+  },
   "B09FL1YCW6": {
    "c": "Tablets",
    "d": 21,
@@ -2236,17 +2247,6 @@
    "s": "ambas",
    "t": "2026-11-28T07:31:20.848136+00:00",
    "title": "PETKIT CYBERTAIL Fuente de Agua para Gatos, con Bomba de Agua inalámbrica, Menos de 25 dB, Filtro 3.0, con Luces LED, Capacidad de 1,8 l, para Gatos, Perros y Otras Mascotas, Gris",
-   "v": []
-  },
-  "B0C2S2J7JP": {
-   "c": "Domótica",
-   "d": 50,
-   "e": "💡",
-   "m": 419,
-   "p": 59.99,
-   "s": "ambas",
-   "t": "2026-11-19T08:36:02.214919+00:00",
-   "title": "Amazon Echo Spot (última generación) | Despertador inteligente con sonido de calidad| Negro, con Acceso Anticipado a Alexa+",
    "v": []
   },
   "B0C3HCD34R": {
@@ -4753,10 +4753,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00KHFOBPS": {
-   "t": "2026-12-02T09:01:06.989062+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01LN4D17A": {
    "t": "2026-12-02T19:04:43.981389+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4890,14 +4886,15 @@
  ],
  "store_skip": {
   "pp:39108444502": "2026-12-02T11:30:51.647729+00:00",
-  "pp:46239685110": "2026-12-01T12:45:38.115902+00:00",
-  "pp:46599144599": "2026-12-02T11:30:51.647729+00:00",
-  "pp:46853995976": "2026-12-01T12:45:38.115902+00:00"
+  "pp:44787548785": "2026-12-03T09:01:11.189063+00:00",
+  "pp:45956991506": "2026-12-03T09:01:11.189063+00:00",
+  "pp:46239682323": "2026-12-03T09:01:11.189063+00:00",
+  "pp:46599144599": "2026-12-02T11:30:51.647729+00:00"
  },
  "summary_day": "2026-12-02",
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 4
+  "n": 5
  }
 }
