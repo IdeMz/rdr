@@ -6981,26 +6981,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45454760434": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": 249.0,
-   "amz_median": null,
-   "amz_price": 211.6,
-   "amz_title": "Edifier MR5 - Altavoz de Estudio (3 vías, 110 W, Crossover Tri-Amped), Color Blanco",
-   "asin": "B0F19B8FHY",
-   "disponible": true,
-   "ean": "6923520216765",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 211.60 frente a 231.94",
-   "name": "Edifier MR5 Bluetooth 6.0 LDAC 110W Monitor de estudio",
-   "pp_drop": 18,
-   "pp_median": 283.99,
-   "pp_price": 231.94,
-   "t": "2026-11-19T22:35:22.253874+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45524178908": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -12624,7 +12604,7 @@
    }
   }
  },
- "night_at": "2026-12-03T22:20:36.656828+00:00",
+ "night_at": "2026-12-03T22:35:32.810434+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
@@ -12633,5 +12613,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T22:20:36.656828+00:00"
+ "updated": "2026-12-03T22:35:32.810434+00:00"
 }
