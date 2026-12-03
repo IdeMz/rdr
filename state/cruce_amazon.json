@@ -875,6 +875,13 @@
    "title": "SHOKZ Openfit Air Auriculares Open-Ear Bluetooth Rosas",
    "via": "ean"
   },
+  "0810145320365": {
+   "a": "B0DK622V14",
+   "t": "2026-12-03T13:15:45.398726+00:00",
+   "title": "Skullcandy Icon ANC Wireless On-Ear Bluetooth Headphones, Active Noise Cancelling, Up to 60 Hours Battery, Sweat Water Resistant, Foldable and Durable, Micropho",
+   "v": 3,
+   "via": "ean"
+  },
   "0810160666967": {
    "a": "B0FCD9YRC2",
    "t": "2026-11-25T11:01:10.670462+00:00",
@@ -5851,7 +5858,7 @@
    "veredicto": "oferta_real"
   },
   "43126889727": {
-   "ahorro_vs_amazon": 12,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 114.99,
@@ -5860,13 +5867,13 @@
    "disponible": true,
    "ean": "6941487277506",
    "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "12 % por debajo del habitual en Amazon (114.99)",
+   "lista": "to_verify",
+   "motivo": "27 % por debajo del habitual en Amazon (114.99)",
    "name": "Huawei FreeBuds 5 Plata Bluetooth 5.2 30h IP54 Auriculares inalámbricos",
-   "pp_drop": 44,
+   "pp_drop": 53,
    "pp_median": 179.95,
-   "pp_price": 100.95,
-   "t": "2026-12-02T12:30:57.263924+00:00",
+   "pp_price": 83.95,
+   "t": "2026-12-03T13:15:45.398726+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11618,6 +11625,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144914": {
+   "ahorro_vs_amazon": 28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 49.99,
+   "amz_title": "Skullcandy Icon ANC Wireless On-Ear Bluetooth Headphones, Active Noise Cancelling, Up to 60 Hours Battery, Sweat Water Resistant, Foldable and Durable, Micropho",
+   "asin": "B0DK622V14",
+   "disponible": true,
+   "ean": "0810145320365",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "28 % por debajo del habitual en Amazon (49.99)",
+   "name": "Auriculares de diadema Skullcandy Icon Cancelación de Ruido Bluetooth 5.3 50h ANC Negro",
+   "pp_drop": 64,
+   "pp_median": 98.95,
+   "pp_price": 35.95,
+   "t": "2026-12-03T13:15:45.398726+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144997": {
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
@@ -12044,9 +12071,9 @@
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 10,
-  "oferta_real": 8,
+  "oferta_real": 9,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T13:01:13.764563+00:00"
+ "updated": "2026-12-03T13:15:45.398726+00:00"
 }

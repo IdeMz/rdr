@@ -29,7 +29,7 @@
   "Freidoras de aire": "2026-12-03T13:01:13.764563+00:00",
   "Gaming": "2026-12-02T12:01:08.136673+00:00",
   "Gatos": "2026-12-02T19:04:43.981389+00:00",
-  "Herramientas": "2026-12-01T21:30:56.111618+00:00",
+  "Herramientas": "2026-12-03T13:15:45.398726+00:00",
   "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
   "Iluminación": "2026-12-02T21:45:39.598726+00:00",
   "Impresoras": "2026-12-02T10:31:02.910775+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T13:11:13.764563+00:00",
+ "next_at": "2026-12-03T13:43:51.974692+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1410,17 +1410,6 @@
    "s": "ofertas",
    "t": "2026-12-03T08:31:52.812069+00:00",
    "title": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
-   "v": []
-  },
-  "B085MMH9QS": {
-   "c": "Oficina",
-   "d": 27,
-   "e": "🖊️",
-   "m": 428,
-   "p": 19.38,
-   "s": "ofertas",
-   "t": "2026-11-19T13:06:19.985065+00:00",
-   "title": "Netuno 100 hojas de cartulina verjurada color blanco A4 210x297 mm 220g Aster Laid White papel de calidad con textura para invitaciones portadas certificados documentos creativos",
    "v": []
   },
   "B086RF6YJQ": {
@@ -4231,6 +4220,17 @@
    "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
    "v": []
   },
+  "B0HMWQHJ2N": {
+   "c": "Herramientas",
+   "d": 51,
+   "e": "🔧",
+   "m": 872,
+   "p": 34.19,
+   "s": "ofertas",
+   "t": "2026-12-03T13:17:50.224080+00:00",
+   "title": "Taladro Atornillador 21V, Taladro Inalámbrico con 2 Batería 2,0Ah",
+   "v": []
+  },
   "ae:1005005212504555": {
    "auto": true,
    "c": "",
@@ -4739,10 +4739,7 @@
    "v": []
   }
  },
- "problem": {
-  "empties": 1,
-  "last": "sin candidatos"
- },
+ "problem": {},
  "rejected": {
   "B01LN4D17A": {
    "t": "2026-12-02T19:04:43.981389+00:00",
@@ -4898,6 +4895,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 12
+  "n": 13
  }
 }
