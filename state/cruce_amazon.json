@@ -1197,6 +1197,13 @@
    "v": 3,
    "via": "ean"
   },
+  "197192120224": {
+   "a": "B0CQ53QFRT",
+   "t": "2026-12-03T01:05:33.542996+00:00",
+   "title": "HyperX Pulsefire Haste 2 Mini Wireless - Ratón gaming inalámbrico de tamaño reducido, ultraligero 61g, batería 100h, bluetooth, color blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "3045380026261": {
    "a": "B0DH8HYC7P",
    "t": "2026-11-17T14:01:04.582833+00:00",
@@ -9485,7 +9492,7 @@
    "pp_drop": 27,
    "pp_median": 119.95,
    "pp_price": 87.95,
-   "t": "2026-12-01T01:05:30.149594+00:00",
+   "t": "2026-12-03T01:05:33.542996+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9681,6 +9688,26 @@
    "t": "2026-11-25T23:50:34.635931+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46599139830": {
+   "ahorro_vs_amazon": 17,
+   "amz_low30": null,
+   "amz_median": 69.99,
+   "amz_price": 49.99,
+   "amz_title": "HyperX Pulsefire Haste 2 Mini Wireless - Ratón gaming inalámbrico de tamaño reducido, ultraligero 61g, batería 100h, bluetooth, color blanco",
+   "asin": "B0CQ53QFRT",
+   "disponible": true,
+   "ean": "197192120224",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 49.99 frente a 57.95",
+   "name": "HyperX Pulsefire Haste 2 Mini Wireless 26000 DPI 6 botones Bluetooth + 2.4GHz RGB 59 g Ratón gaming inalámbrico",
+   "pp_drop": 26,
+   "pp_median": 77.95,
+   "pp_price": 57.95,
+   "t": "2026-12-03T01:05:33.542996+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599139841": {
    "ahorro_vs_amazon": -11,
@@ -10832,7 +10859,7 @@
   "46599143092": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
-   "amz_median": null,
+   "amz_median": 675.89,
    "amz_price": null,
    "amz_title": "Apple iPad Pro de 11″ (M5): Pantalla Ultra Retina XDR, cámara Frontal de 12 Mpx en Horizontal y cámara Trasera de 12 Mpx, Wi-Fi y Redes 5G, 512 GB, autonomía pa",
    "asin": "B0FWD5JRTF",
@@ -10842,11 +10869,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple iPad Pro 11 pulgadas M5 Wi-Fi + Cellular 512GB Negro OLED 120Hz 5G + LTE",
-   "pista": "1602049 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1721422 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 14,
    "pp_median": 2164.94,
    "pp_price": 1857.99,
-   "t": "2026-12-02T08:30:53.207752+00:00",
+   "t": "2026-12-03T01:05:33.542996+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11640,14 +11667,14 @@
    }
   }
  },
- "night_at": "2026-12-03T00:50:47.891002+00:00",
+ "night_at": "2026-12-03T01:05:33.542996+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 25,
   "dudoso": 1,
   "no_esta": 20,
   "oferta_real": 17,
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-03T00:50:47.891002+00:00"
+ "updated": "2026-12-03T01:05:33.542996+00:00"
 }
