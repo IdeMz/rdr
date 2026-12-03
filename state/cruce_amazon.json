@@ -468,6 +468,13 @@
    "title": "Ninja Woodfire Pro Connect XL Parrilla Eléctrica de Exterior, Negro",
    "via": "ean"
   },
+  "0622356280822": {
+   "a": "B0CZPJ1HFP",
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "title": "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Gris",
+   "v": 3,
+   "via": "ean"
+  },
   "0622356281096": {
    "a": "",
    "t": "2026-11-18T01:20:27.102268+00:00",
@@ -2125,6 +2132,13 @@
      "CENTRAL INCENDIOS CONVENCIONAL 2 ZONAS COFEM"
     ]
    }
+  },
+  "4894461807454": {
+   "a": "B0FPM1PJ58",
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "title": "TCL Proyector A1s MTV, 600 lúmenes ISO, proyector portátil 1080P, Licencia de Netflix, WiFi y Bluetooth, 30.000 Horas de Vida útil, Enfoque automático",
+   "v": 3,
+   "via": "ean"
   },
   "4894461950730": {
    "a": "",
@@ -4323,6 +4337,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8712836319950": {
+   "a": "B00P8VIN64",
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "title": "Princess Raclette y Parrilla de Piedra, 43 x 30 cm, 1200 W, para 8 Personas",
+   "v": 3,
+   "via": "ean"
+  },
   "8712836972476": {
    "a": "B0B5GHCHWV",
    "t": "2026-11-27T20:45:38.822386+00:00",
@@ -5703,6 +5724,27 @@
    "t": "2026-12-02T12:30:57.263924+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "43177838376": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Gris",
+   "asin": "B0CZPJ1HFP",
+   "disponible": true,
+   "ean": "0622356280822",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Ninja SL400EU Doble Vertical 9,5L Negro/Gris 2470W 6 programas Freidora de aire caliente",
+   "pista": "2137881 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 21,
+   "pp_median": 204.95,
+   "pp_price": 160.95,
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "43310049323": {
    "ahorro_vs_amazon": 43,
@@ -8434,6 +8476,26 @@
      "Razer Enki - Silla de Juego con Soporte Lumbar Integrado, Silla de Oficina (Cuero sintético Multicap"
     ]
    }
+  },
+  "46186036317": {
+   "ahorro_vs_amazon": -12,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 45.5,
+   "amz_title": "Princess Raclette y Parrilla de Piedra, 43 x 30 cm, 1200 W, para 8 Personas",
+   "asin": "B00P8VIN64",
+   "disponible": true,
+   "ean": "8712836319950",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 45.50 frente a 50.95",
+   "name": "Princess Oval Stone Grill & Raclette Party 1200W 8 personas Negro 162720",
+   "pp_drop": 27,
+   "pp_median": 70.11,
+   "pp_price": 50.95,
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46186036324": {
    "ahorro_vs_amazon": 2,
@@ -11286,6 +11348,26 @@
     ]
    }
   },
+  "46680832680": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 359.99,
+   "amz_title": "TCL Proyector A1s MTV, 600 lúmenes ISO, proyector portátil 1080P, Licencia de Netflix, WiFi y Bluetooth, 30.000 Horas de Vida útil, Enfoque automático",
+   "asin": "B0FPM1PJ58",
+   "disponible": true,
+   "ean": "4894461807454",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 359.99 frente a 358.95",
+   "name": "Proyector TCL A1S 1080p Full HD 600 Lúmenes ISO LCD LED Google TV Autoenfoque",
+   "pp_drop": 18,
+   "pp_median": 438.95,
+   "pp_price": 358.95,
+   "t": "2026-12-03T00:35:41.002214+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46680832971": {
    "ahorro_vs_amazon": 16,
    "amz_low30": 149.99,
@@ -11558,14 +11640,14 @@
    }
   }
  },
- "night_at": "2026-12-03T00:20:33.558244+00:00",
+ "night_at": "2026-12-03T00:35:41.002214+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
+  "amazon_mas_barato": 24,
   "dudoso": 1,
   "no_esta": 20,
   "oferta_real": 17,
   "pvpr_inflado": 4,
-  "sin_precio": 7
+  "sin_precio": 8
  },
- "updated": "2026-12-03T00:20:33.558244+00:00"
+ "updated": "2026-12-03T00:35:41.002214+00:00"
 }
