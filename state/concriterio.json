@@ -57,7 +57,7 @@
   "Salud": "2026-12-03T08:01:07.185522+00:00",
   "Smartwatch": "2026-12-03T07:01:10.484928+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
-  "Tablets": "2026-12-02T08:30:53.207752+00:00",
+  "Tablets": "2026-12-03T20:45:44.281191+00:00",
   "Televisores": "2026-12-03T15:15:44.086356+00:00",
   "Textil hogar": "2026-12-03T13:01:13.764563+00:00",
   "Videojuegos": "2026-12-03T08:30:55.448641+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T20:44:41.385740+00:00",
+ "next_at": "2026-12-03T21:14:42.239255+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2248,18 +2248,6 @@
    "title": "Gritin 19 LED Luz de Lectura, 360° Flexible Ajustable Lámpara de Lectura",
    "v": []
   },
-  "B0CCDNJS75": {
-   "c": "Auriculares",
-   "d": 54,
-   "e": "🎧",
-   "m": 441,
-   "p": 22.79,
-   "pa": 25.99,
-   "s": "busqueda",
-   "t": "2026-11-19T20:16:14.308255+00:00",
-   "title": "Auriculares Inalámbricos Bluetooth, Auriculares Bluetooth 5.3, 4 Mic con Reducción de Ruido ENC, 50H con Graves, Cascos Inalambricos Bluetooth IP7 Impermeable, Carga Rápida USB-C, Ajuste Cómodo",
-   "v": []
-  },
   "B0CCRDYSNS": {
    "c": "Barras de sonido",
    "d": 36,
@@ -4231,6 +4219,17 @@
    "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
    "v": []
   },
+  "B0HM7QFR5L": {
+   "c": "Tablets",
+   "d": 33,
+   "e": "📲",
+   "m": 887,
+   "p": 119.99,
+   "s": "ofertas",
+   "t": "2026-12-03T20:47:48.352237+00:00",
+   "title": "Último Android 17 Tablet, 8000mAh, Tablet 10.1 Pulgadas con Teclado y Ratón",
+   "v": []
+  },
   "B0HMWQHJ2N": {
    "c": "Herramientas",
    "d": 51,
@@ -4899,6 +4898,18 @@
  },
  "reserve": [
   {
+   "a": "B0H6J3WYZF",
+   "c": "Tablets",
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71joI5ewYHL._AC_UY218_.jpg",
+   "n": 157,
+   "op": 139.99,
+   "p": 94.23,
+   "r": 4.3,
+   "t": "2026-12-03T20:45:44.281191+00:00",
+   "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado"
+  },
+  {
    "a": "B0935ZLBLQ",
    "c": "Climatización",
    "e": "🌬️",
@@ -4921,18 +4932,6 @@
    "r": 4.3,
    "t": "2026-12-03T18:00:23.387363+00:00",
    "title": "Luces para Árbol de Navidad,  2m x 12 Cadena Blanco Cálido"
-  },
-  {
-   "a": "B0CT92YS6C",
-   "c": "Cámaras de seguridad",
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/71CXmXQptlL._AC_UL320_.jpg",
-   "n": 101,
-   "op": 189.0,
-   "p": 165.0,
-   "r": 4.4,
-   "t": "2026-12-03T17:15:59.345905+00:00",
-   "title": "LEGRAND EasyKit Essential Kit Videoportero, Monitor Interior, Placa Calle B"
   }
  ],
  "store_skip": {
@@ -4946,6 +4945,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 27
+  "n": 28
  }
 }

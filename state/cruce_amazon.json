@@ -3366,6 +3366,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6942711310655": {
+   "a": "",
+   "t": "2026-12-03T20:45:44.281191+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "HUAWEI MatePad 11.5 S 2026 Tablet 2.8K Pantalla PaperMatte Ultranítida,Gris",
+     "HUAWEI MatePad Air Tablet 12\" PaperMatte con Teclado Magnético M-Pencil Pro",
+     "HUAWEI MatePad 12 X 2025 Tablet, 12'' Pantalla PaperMatte Ultraclara, Verde"
+    ]
+   }
+  },
   "6942785105249": {
    "a": "B0H5Q67726",
    "t": "2026-12-03T19:15:46.065308+00:00",
@@ -9750,11 +9765,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
-   "pista": "2384995 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2235567 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 82.95,
    "pp_price": 34.94,
-   "t": "2026-12-03T14:15:51.445065+00:00",
+   "t": "2026-12-03T20:45:44.281191+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11100,26 +11115,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599141457": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 812.54,
-   "amz_title": "DELL TECHNOLOGIES Discos Duros Marca Modelo 480GB SSD SATA RI 6GBPS 512E",
-   "asin": "B09L544CK3",
-   "disponible": true,
-   "ean": "5397184688090",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (812.54)",
-   "name": "SSD Dell 480GB 2.5 pulgadas SATA 345-BDZZ",
-   "pp_drop": 16,
-   "pp_median": 830.96,
-   "pp_price": 700.95,
-   "t": "2026-11-19T20:45:42.101471+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599141521": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11652,6 +11647,28 @@
    "t": "2026-12-03T01:35:27.504367+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599143170": {
+   "ean": "6942711310655",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Huawei MatePad Air 12 WiFi 12GB/256GB Azul Claro M-Pencil Pro OLED PaperMatte 144Hz 12 pulgadas",
+   "pp_drop": 29,
+   "pp_median": 990.95,
+   "pp_price": 703.95,
+   "t": "2026-12-03T20:45:44.281191+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "HUAWEI MatePad 11.5 S 2026 Tablet 2.8K Pantalla PaperMatte Ultranítida,Gris",
+     "HUAWEI MatePad Air Tablet 12\" PaperMatte con Teclado Magnético M-Pencil Pro",
+     "HUAWEI MatePad 12 X 2025 Tablet, 12'' Pantalla PaperMatte Ultraclara, Verde"
+    ]
+   }
   },
   "46599143175": {
    "ean": "6942103179631",
@@ -12627,10 +12644,10 @@
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
-  "no_esta": 16,
+  "no_esta": 17,
   "oferta_real": 17,
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T20:15:44.071276+00:00"
+ "updated": "2026-12-03T20:45:44.281191+00:00"
 }
