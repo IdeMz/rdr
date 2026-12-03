@@ -2953,6 +2953,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "691991035722": {
+   "a": "B07MLRD8GG",
+   "t": "2026-12-03T16:15:40.459926+00:00",
+   "title": "JBL 306P MKII Studio reference monitor",
+   "v": 3,
+   "via": "ean"
+  },
   "6920075740950": {
    "a": "B0CFXY26H1",
    "t": "2026-11-16T22:50:28.400882+00:00",
@@ -3882,6 +3889,21 @@
    "title": "NIIMBOT M3 Impresora de Etiquetas Transferencia Térmica",
    "v": 3,
    "via": "nombre"
+  },
+  "6978099570053": {
+   "a": "",
+   "t": "2026-12-03T16:15:40.459926+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Amazfit Cheetah 2 Ultra Reloj Inteligente GPS Running 47mm, Batería 30 Días",
+     "Amazfit T-Rex Ultra 2 Reloj Inteligente Outdoor, Batería 30 Días, Linterna",
+     "Amazfit T-Rex Ultra 2 - Reloj Inteligente GPS de Doble Banda para Exteriores, Cuerpo Ti de 51 mm, Pa"
+    ]
+   }
   },
   "6978252854587": {
    "a": "",
@@ -6015,26 +6037,6 @@
    "t": "2026-11-27T23:05:26.359502+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "43757357888": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 107.55,
-   "amz_title": "Oral-B iO Series 4 Cepillo de dientes eléctrico – Cepillo de dientes eléctrico, incluye 1 cepillo, tecnología magnética, estuche de viaje, 4 modos de cepillado ",
-   "asin": "B0B4SGW9YW",
-   "disponible": true,
-   "ean": "4210201415022",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (107.55)",
-   "name": "Oral-B iO Series 4 Negro Cepillo de dientes eléctrico",
-   "pp_drop": 28,
-   "pp_median": 111.74,
-   "pp_price": 80.63,
-   "t": "2026-11-19T16:01:05.937931+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "43856947347": {
    "ahorro_vs_amazon": 21,
@@ -8957,6 +8959,28 @@
     ]
    }
   },
+  "46239681324": {
+   "ean": "6978099570053",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Amazfit Cheetah 2 Ultra Titanio 1,5 pulgadas AMOLED GPS 30 días 5ATM Smartwatch",
+   "pp_drop": 40,
+   "pp_median": 955.95,
+   "pp_price": 569.95,
+   "t": "2026-12-03T16:15:40.459926+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Amazfit Cheetah 2 Ultra Reloj Inteligente GPS Running 47mm, Batería 30 Días",
+     "Amazfit T-Rex Ultra 2 Reloj Inteligente Outdoor, Batería 30 Días, Linterna",
+     "Amazfit T-Rex Ultra 2 - Reloj Inteligente GPS de Doble Banda para Exteriores, Cuerpo Ti de 51 mm, Pa"
+    ]
+   }
+  },
   "46239681513": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -9808,6 +9832,26 @@
      "Withings ScanWatch 2, Smartwatch Híbrido, ECG, 42mm, Negro"
     ]
    }
+  },
+  "46599138920": {
+   "ahorro_vs_amazon": -1,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 198.0,
+   "amz_title": "JBL 306P MKII Studio reference monitor",
+   "asin": "B07MLRD8GG",
+   "disponible": true,
+   "ean": "691991035722",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 198.00 frente a 200.94",
+   "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
+   "pp_drop": 50,
+   "pp_median": 399.0,
+   "pp_price": 200.94,
+   "t": "2026-12-03T16:15:40.459926+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599139067": {
    "ahorro_vs_amazon": 59,
@@ -12154,12 +12198,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 7,
+  "amazon_mas_barato": 8,
   "dudoso": 0,
-  "no_esta": 12,
+  "no_esta": 13,
   "oferta_real": 13,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T15:46:02.165845+00:00"
+ "updated": "2026-12-03T16:15:40.459926+00:00"
 }
