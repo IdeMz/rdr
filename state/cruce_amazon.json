@@ -2778,6 +2778,21 @@
     ]
    }
   },
+  "5904238486054": {
+   "a": "",
+   "t": "2026-12-03T13:01:13.764563+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Garrett - ACE 300i Detector de metales",
+     "Garette 1140900 - Detector de metales",
+     "Garrett Vortex VX9 - Detector de metales profesional - Tecnología MD-MF, resistente al agua hasta 16"
+    ]
+   }
+  },
   "5905156103511": {
    "a": "",
    "t": "2026-12-01T17:45:42.125049+00:00",
@@ -4136,6 +4151,13 @@
    "a": "B0DKLFHZDH",
    "t": "2026-11-25T22:50:31.304790+00:00",
    "title": "Amazon Echo Dot Max (última generación): altavoz con sonido envolvente y controlador de Hogar digital integrado, Grafito, con Acceso Anticipado a Alexa+",
+   "v": 3,
+   "via": "ean"
+  },
+  "840493613628": {
+   "a": "B0GP24SCNN",
+   "t": "2026-12-03T13:01:13.764563+00:00",
+   "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
    "v": 3,
    "via": "ean"
   },
@@ -9665,6 +9687,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599138750": {
+   "ean": "5904238486054",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Garett GRC Activity 2 Plata Mate 1,78 pulgadas AMOLED Llamadas Bluetooth 7 días +100 deportes IP67 Smartwatch",
+   "pp_drop": 64,
+   "pp_median": 109.99,
+   "pp_price": 39.95,
+   "t": "2026-12-03T13:01:13.764563+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Garrett - ACE 300i Detector de metales",
+     "Garette 1140900 - Detector de metales",
+     "Garrett Vortex VX9 - Detector de metales profesional - Tecnología MD-MF, resistente al agua hasta 16"
+    ]
+   }
+  },
   "46599139067": {
    "ahorro_vs_amazon": 59,
    "amz_low30": null,
@@ -11574,6 +11618,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144997": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 40.79,
+   "amz_title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
+   "asin": "B0GP24SCNN",
+   "disponible": true,
+   "ean": "840493613628",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "24 % por debajo del habitual en Amazon (40.79)",
+   "name": "Motorola Moto Buds 2 Carbon TWS ANC Bluetooth 6.0 48h IP54 Auriculares inalámbricos",
+   "pp_drop": 69,
+   "pp_median": 98.95,
+   "pp_price": 30.95,
+   "t": "2026-12-03T13:01:13.764563+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599145141": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -11979,10 +12043,10 @@
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 9,
-  "oferta_real": 7,
+  "no_esta": 10,
+  "oferta_real": 8,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T12:30:58.235498+00:00"
+ "updated": "2026-12-03T13:01:13.764563+00:00"
 }
