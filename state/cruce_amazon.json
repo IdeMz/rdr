@@ -1036,6 +1036,26 @@
    "v": 3,
    "via": "ean"
   },
+  "0840353900349": {
+   "a": "",
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Google Pixel Watch 2 - Carcasa de Aluminio, Color Negro Mate"
+    ],
+    "modelo": [
+     "Google Pixel Watch - Reloj inteligente Android con seguimiento de actividad - Reloj de seguimiento d",
+     "Google Pixel Watch 5 (45 mm) - Smartwatch - Pirita Satinada/Oliva, Wi-Fi",
+     "Google Fitbit Charge 6 Pulsera de actividad con 3 meses de suscripción al servicio Google Health Pre"
+    ],
+    "nombre": [
+     "Google Pixel Watch 5 (41 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi",
+     "Google Pixel Watch 5 (41 mm) - Smartwatch - Negro Mate/Obsidianaa, Wi-Fi",
+     "Google Pixel Watch 5 (45 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi"
+    ]
+   }
+  },
   "0840353933811": {
    "a": "B0FJFXL111",
    "t": "2026-11-19T10:35:44.498929+00:00",
@@ -2807,6 +2827,13 @@
    "title": "Jabra Evolve2 65 Auriculares Inalámbricos Monoaurales PC con Cancelación de Ruido - Certificados para Microsoft Teams - Batería de Larga Duración - Adaptador Bl",
    "via": "ean"
   },
+  "5706991024746": {
+   "a": "B08V99X5HN",
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "title": "Jabra Evolve2 30 - Auriculares Monoaurales con Cancelación de Ruido y Tecnología de Llamada de 2 Micrófonos - Certificados para Microsoft Teams - Cable USB-C - ",
+   "v": 3,
+   "via": "ean"
+  },
   "5706991026481": {
    "a": "B09Z2Q8Q43",
    "t": "2026-12-03T23:05:31.935509+00:00",
@@ -3372,6 +3399,13 @@
      "HUAWEI MatePad 11.5 2025 Tablet, Pantalla FullView de 2.5K 120 Hz, 8+128 GB"
     ]
    }
+  },
+  "6942103185588": {
+   "a": "B0CG9N58HW",
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "title": "HUAWEI WATCH GT 4 46mm Smartwatch, hasta 2 semanas de batería, iOS & Android, gestión de calorías, seguimiento profesional de la salud, SpO2, GPS, versión españ",
+   "v": 3,
+   "via": "modelo"
   },
   "6942351409405": {
    "a": "B0DHHWGY8T",
@@ -5832,26 +5866,6 @@
     ]
    }
   },
-  "40045392284": {
-   "ahorro_vs_amazon": -3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 152.0,
-   "amz_title": "ASUS VY249HGE - Monitor Gaming Eye Care de 24 Pulgadas FHD (1920x1080), IPS, 144 Hz, IPS, SmoothMotion, 1 ms, FreeSync Premium, Eye Care Plus, antiparpadeos, Tr",
-   "asin": "B0C4FY8DC6",
-   "disponible": true,
-   "ean": "4711387078389",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 152.00 frente a 156.99",
-   "name": "ASUS VY249HGE Negro 23,8 pulgadas Full HD IPS 144Hz 1ms FreeSync Premium Monitor",
-   "pp_drop": 18,
-   "pp_median": 190.45,
-   "pp_price": 156.99,
-   "t": "2026-11-19T23:20:27.090054+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "40543773419": {
    "ahorro_vs_amazon": 48,
    "amz_low30": 79.98,
@@ -7417,26 +7431,6 @@
      "Philips 5000 Airfryer - Freidora de Aire con Vapor, 7,2L, Negro"
     ]
    }
-  },
-  "45948307222": {
-   "ahorro_vs_amazon": 36,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 702.58,
-   "amz_title": "Samsung Galaxy Tab S10 FE, Tableta Android, Pantalla LCD de 10,9 Pulgadas, WiFi, RAM 8 GB, 128 GB, 8000 mAh, S Pen, Android 15, IP68, Azul [versión Italiana]",
-   "asin": "B0F19836RP",
-   "disponible": true,
-   "ean": "8806097195290",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "36 % por debajo del habitual en Amazon (702.58)",
-   "name": "Samsung Galaxy Tab S10 FE WiFi 8GB/128GB Plata 10,9 pulgadas LCD 90Hz 13MP 8000mAh",
-   "pp_drop": 15,
-   "pp_median": 529.9,
-   "pp_price": 449.9,
-   "t": "2026-11-19T23:20:27.090054+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "45956990462": {
    "ahorro_vs_amazon": -18,
@@ -9681,6 +9675,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46239687762": {
+   "ahorro_vs_amazon": 31,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 79.5,
+   "amz_title": "Jabra Evolve2 30 - Auriculares Monoaurales con Cancelación de Ruido y Tecnología de Llamada de 2 Micrófonos - Certificados para Microsoft Teams - Cable USB-C - ",
+   "asin": "B08V99X5HN",
+   "disponible": true,
+   "ean": "5706991024746",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "31 % por debajo del habitual en Amazon (79.50)",
+   "name": "Jabra Evolve2 30 Mono USB-C Diadema con micrófono Auriculares",
+   "pp_drop": 45,
+   "pp_median": 99.95,
+   "pp_price": 54.95,
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46247660852": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -10263,6 +10277,33 @@
    "t": "2026-12-03T18:00:23.387363+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599139253": {
+   "ean": "0840353900349",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Google Pixel Watch 2 41mm 4G 32GB Negro LTE NFC Pagos SpO2 Temperatura Piel",
+   "pp_drop": 35,
+   "pp_median": 273.94,
+   "pp_price": 176.95,
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Google Pixel Watch 2 - Carcasa de Aluminio, Color Negro Mate"
+    ],
+    "modelo": [
+     "Google Pixel Watch - Reloj inteligente Android con seguimiento de actividad - Reloj de seguimiento d",
+     "Google Pixel Watch 5 (45 mm) - Smartwatch - Pirita Satinada/Oliva, Wi-Fi",
+     "Google Fitbit Charge 6 Pulsera de actividad con 3 meses de suscripción al servicio Google Health Pre"
+    ],
+    "nombre": [
+     "Google Pixel Watch 5 (41 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi",
+     "Google Pixel Watch 5 (41 mm) - Smartwatch - Negro Mate/Obsidianaa, Wi-Fi",
+     "Google Pixel Watch 5 (45 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi"
+    ]
+   }
   },
   "46599139445": {
    "ahorro_vs_amazon": 25,
@@ -12601,6 +12642,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46897584770": {
+   "ahorro_vs_amazon": -100,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 97.97,
+   "amz_title": "HUAWEI WATCH GT 4 46mm Smartwatch, hasta 2 semanas de batería, iOS & Android, gestión de calorías, seguimiento profesional de la salud, SpO2, GPS, versión españ",
+   "asin": "B0CG9N58HW",
+   "disponible": true,
+   "ean": "6942103185588",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 97.97 frente a 195.95",
+   "name": "Huawei Watch GT Runner 2 GPS Pulsómetro y SpO2 Titanio",
+   "pp_drop": 34,
+   "pp_median": 299.0,
+   "pp_price": 195.95,
+   "t": "2026-12-03T23:20:33.874507+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46897587661": {
    "ean": "5905156103511",
    "lista": "candidates",
@@ -12673,14 +12734,14 @@
    }
   }
  },
- "night_at": "2026-12-03T23:05:31.935509+00:00",
+ "night_at": "2026-12-03T23:20:33.874507+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 15,
   "dudoso": 0,
-  "no_esta": 18,
-  "oferta_real": 19,
+  "no_esta": 19,
+  "oferta_real": 20,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-03T23:05:31.935509+00:00"
+ "updated": "2026-12-03T23:20:33.874507+00:00"
 }
