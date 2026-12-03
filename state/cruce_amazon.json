@@ -7428,26 +7428,6 @@
     ]
    }
   },
-  "45948306858": {
-   "ahorro_vs_amazon": -7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 47.67,
-   "amz_title": "Russell Hobbs Freidora de Aire Satisfry, 4,3L, 9 Programas,1300W, 27610-56",
-   "asin": "B0DWS7SR2C",
-   "disponible": true,
-   "ean": "5038061168112",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 47.67 frente a 50.95",
-   "name": "Russell Hobbs SatisFry 4,3L 1300W 9 programas Freidora de aire",
-   "pp_drop": 26,
-   "pp_median": 68.95,
-   "pp_price": 50.95,
-   "t": "2026-11-19T22:05:23.802139+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45948306865": {
    "ean": "8720389034329",
    "lista": "candidates",
@@ -10854,26 +10834,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140761": {
-   "ahorro_vs_amazon": 20,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 289.51,
-   "amz_title": "Acer PE160Wsmiuux",
-   "asin": "B0HCZJLQNV",
-   "disponible": true,
-   "ean": "4711474905253",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (289.51)",
-   "name": "Monitor Portátil Acer ProDesigner PE160W S 16 pulgadas WUXGA Plata",
-   "pp_drop": 19,
-   "pp_median": 284.96,
-   "pp_price": 230.95,
-   "t": "2026-11-19T21:45:51.469863+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140767": {
    "ean": "6940017323171",
    "lista": "candidates",
@@ -12684,7 +12644,7 @@
    }
   }
  },
- "night_at": "2026-12-03T06:50:34.749952+00:00",
+ "night_at": "2026-12-03T22:05:26.501913+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
@@ -12693,5 +12653,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 6
  },
- "updated": "2026-12-03T21:30:55.274471+00:00"
+ "updated": "2026-12-03T22:05:26.501913+00:00"
 }
