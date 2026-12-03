@@ -1,6 +1,6 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-01T21:20:48.448121+00:00",
+  "Accesorios de coche": "2026-12-03T07:30:54.768876+00:00",
   "Accesorios de móvil": "2026-12-02T14:45:47.871092+00:00",
   "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T07:29:17.812565+00:00",
+ "next_at": "2026-12-03T07:56:22.049456+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3968,17 +3968,6 @@
    "title": "Reolink 5MP Kit Camara Vigilancia Sin Cable 360° PTZ Seguimiento Automático",
    "v": []
   },
-  "B0GSX4BP21": {
-   "c": "Climatización",
-   "d": 36,
-   "e": "🌬️",
-   "m": 416,
-   "p": 102.59,
-   "s": "busqueda",
-   "t": "2026-11-19T07:02:10.057083+00:00",
-   "title": "Devola Deshumidificador 12L de Bajo Consumo con Filtro de Carbón",
-   "v": []
-  },
   "B0GTZS35X6": {
    "c": "Televisores",
    "d": 38,
@@ -4153,6 +4142,17 @@
    "s": "ambas",
    "t": "2026-11-25T07:01:46.370031+00:00",
    "title": "Palo Selfie y Trípode para Móvi 170cm Tripe Telemovel Portátil",
+   "v": []
+  },
+  "B0H97FQXKV": {
+   "c": "Accesorios de coche",
+   "d": 28,
+   "e": "🚗",
+   "m": 861,
+   "p": 23.46,
+   "s": "ambas",
+   "t": "2026-12-03T07:31:28.214314+00:00",
+   "title": "SCOVEE Aspiradora de Mano,Aspiradora de Teclado,26000Pa Fuerza de succión Fuerte con Motor sin Cepillo,4 en 1 portátil sin Cable,2 etapas Mini Aspirateur Fácil Llevar módem (Negro)",
    "v": []
   },
   "B0H9YW4LLT": {
@@ -4906,6 +4906,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 1
+  "n": 2
  }
 }
