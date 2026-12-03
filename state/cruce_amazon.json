@@ -1149,6 +1149,13 @@
    "v": 3,
    "via": "ean"
   },
+  "195950466775": {
+   "a": "B0FQG4F5Q5",
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "title": "Apple Watch Series 11 GPS con caja de aluminio en negro azabache de 42 mm y correa deportiva negra-Talla S/M.Calidad del Sueño,monitores de entreno y salud,pant",
+   "v": 3,
+   "via": "ean"
+  },
   "195950476798": {
    "a": "B0FQG21TCY",
    "t": "2026-11-30T11:01:12.886236+00:00",
@@ -2044,6 +2051,13 @@
    "a": "B0H2NC3X1X",
    "t": "2026-11-22T14:01:03.209389+00:00",
    "title": "PE320QXTBMIIPHCUZX",
+   "v": 3,
+   "via": "ean"
+  },
+  "4713294231338": {
+   "a": "B09VM9DRFC",
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "title": "Ddr5 32gb Pc 6400 Cl32 G.skill Kit (2x16gb) 32-Tz5s (f5-6400j3239g16gx2-Tz5s)",
    "v": 3,
    "via": "ean"
   },
@@ -4762,6 +4776,13 @@
    "v": 3,
    "via": "ean"
   },
+  "9120134280183": {
+   "a": "B0DS4141DJ",
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "title": "Polaroid - Now Generation 3 - Cámara instantánea - Negro (9154)",
+   "v": 3,
+   "via": "ean"
+  },
   "9331911828744": {
    "a": "",
    "t": "2026-11-26T22:20:33.778537+00:00",
@@ -7114,6 +7135,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956990462": {
+   "ahorro_vs_amazon": -18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.99,
+   "amz_title": "Polaroid - Now Generation 3 - Cámara instantánea - Negro (9154)",
+   "asin": "B0DS4141DJ",
+   "disponible": true,
+   "ean": "9120134280183",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 99.99 frente a 117.95",
+   "name": "Polaroid Now Generation 3 Negro Bluetooth app Cámara instantánea",
+   "pp_drop": 22,
+   "pp_median": 150.95,
+   "pp_price": 117.95,
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45956990875": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -7470,6 +7511,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "45956991806": {
+   "ahorro_vs_amazon": 9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1118.55,
+   "amz_title": "Ddr5 32gb Pc 6400 Cl32 G.skill Kit (2x16gb) 32-Tz5s (f5-6400j3239g16gx2-Tz5s)",
+   "asin": "B09VM9DRFC",
+   "disponible": true,
+   "ean": "4713294231338",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 9 % por debajo del habitual en Amazon (1118.55)",
+   "name": "G.Skill Trident Z5 F5-6400J3239G16GX2-TZ5S 32GB (2x16GB) DDR5 CL32 Memoria RAM",
+   "pp_drop": 15,
+   "pp_median": 1194.95,
+   "pp_price": 1014.95,
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
+  },
   "45956991831": {
    "ahorro_vs_amazon": -8,
    "amz_low30": null,
@@ -7655,6 +7716,26 @@
    "t": "2026-12-02T06:50:34.504170+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "45992962788": {
+   "ahorro_vs_amazon": -8,
+   "amz_low30": null,
+   "amz_median": 374.49,
+   "amz_price": 463.54,
+   "amz_title": "Apple Watch Series 11 GPS con caja de aluminio en negro azabache de 42 mm y correa deportiva negra-Talla S/M.Calidad del Sueño,monitores de entreno y salud,pant",
+   "asin": "B0FQG4F5Q5",
+   "disponible": true,
+   "ean": "195950466775",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 488.99 en PowerPlanet, pero en Amazon suele estar a 374.49",
+   "name": "Apple Watch Series 11 GPS 42mm Negro Azabache NFC 38 horas Aluminio 5ATM",
+   "pp_drop": 17,
+   "pp_median": 488.99,
+   "pp_price": 405.96,
+   "t": "2026-12-03T01:20:34.107419+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "45992962816": {
    "ean": "6973014172275",
@@ -11667,14 +11748,14 @@
    }
   }
  },
- "night_at": "2026-12-03T01:05:33.542996+00:00",
+ "night_at": "2026-12-03T01:20:34.107419+00:00",
  "resumen": {
-  "amazon_mas_barato": 25,
-  "dudoso": 1,
+  "amazon_mas_barato": 26,
+  "dudoso": 2,
   "no_esta": 20,
   "oferta_real": 17,
-  "pvpr_inflado": 4,
+  "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-03T01:05:33.542996+00:00"
+ "updated": "2026-12-03T01:20:34.107419+00:00"
 }
