@@ -1322,7 +1322,7 @@
   },
   "3307216292623": {
    "a": "",
-   "t": "2026-11-25T17:01:09.744818+00:00",
+   "t": "2026-12-03T14:45:40.252770+00:00",
    "v": 3,
    "vistos": {
     "ean": [
@@ -3411,6 +3411,13 @@
     ]
    }
   },
+  "6971085310497": {
+   "a": "B08H8HW1H7",
+   "t": "2026-12-03T14:45:40.252770+00:00",
+   "title": "IMILab KW 66 Reloj Inteligente TFT de 1.28 '', IP68 Pantalla táctil a Prueba de Agua Monitor de sueño Entrenamiento Rastreador de Ejercicios Podómetro con notif",
+   "v": 3,
+   "via": "ean"
+  },
   "6971337724577": {
    "a": "B0DLVYRSDT",
    "t": "2026-11-17T17:01:11.572901+00:00",
@@ -5012,6 +5019,26 @@
      "Amazfit Bip MAX Smartwatch Reloj Inteligente 50mm, Batería 20 Días, 4 GB"
     ]
    }
+  },
+  "37600252683": {
+   "ahorro_vs_amazon": 36,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 56.18,
+   "amz_title": "IMILab KW 66 Reloj Inteligente TFT de 1.28 '', IP68 Pantalla táctil a Prueba de Agua Monitor de sueño Entrenamiento Rastreador de Ejercicios Podómetro con notif",
+   "asin": "B08H8HW1H7",
+   "disponible": true,
+   "ean": "6971085310497",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "36 % por debajo del habitual en Amazon (56.18)",
+   "name": "Imilab KW66 Negro 1,28 pulgadas TFT 30 días IP68 Smartwatch",
+   "pp_drop": 51,
+   "pp_median": 73.96,
+   "pp_price": 35.95,
+   "t": "2026-12-03T14:45:40.252770+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "37600255358": {
    "ahorro_vs_amazon": -35,
@@ -6770,26 +6797,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45570747727": {
-   "ahorro_vs_amazon": 37,
-   "amz_low30": 499.0,
-   "amz_median": null,
-   "amz_price": 395.87,
-   "amz_title": "Sonos Sub Mini - Subwoofer inalámbrico Compacto - Negro",
-   "asin": "B0BF7MD3TS",
-   "disponible": true,
-   "ean": "8717755779090",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "37 % por debajo del habitual en Amazon (499.00)",
-   "name": "Sonos Sub Mini 2x6 pulgadas WiFi Subwoofer",
-   "pp_drop": 23,
-   "pp_median": 406.95,
-   "pp_price": 314.95,
-   "t": "2026-11-19T14:30:58.584339+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45593688850": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -8149,13 +8156,13 @@
   },
   "46093615974": {
    "ean": "3307216292623",
-   "lista": "candidates",
+   "lista": "to_verify",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Assassin's Creed Shadows Edición Estándar PS5",
-   "pp_drop": 43,
+   "pp_drop": 54,
    "pp_median": 62.94,
-   "pp_price": 35.95,
-   "t": "2026-12-01T18:15:55.448961+00:00",
+   "pp_price": 28.96,
+   "t": "2026-12-03T14:45:40.252770+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9351,33 +9358,6 @@
    "t": "2026-11-27T06:20:34.547635+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46247661146": {
-   "ean": "8592978595500",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "AMD EPYC 9475F 48 Núcleos Socket SP5 Tray 96 hilos 4,8GHz Procesador",
-   "pp_drop": 24,
-   "pp_median": 6366.95,
-   "pp_price": 4840.96,
-   "t": "2026-11-19T14:30:58.584339+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Processore - Amd - Ryzen 7 9800x3d - 4,7 Ghz, 8 Core, 104 Mb L2 E L3, Am5",
-     "AMD Ryzen 7 5800X Procesador (8 núcleos/16 threads, 105W DTP, Socket AM4, 36 MB Caché, Reloj de aume",
-     "AMD RYZEN™ 7 9850X3D"
-    ],
-    "nombre": [
-     "AMD Epyc 9224-2,5 GHz - 24 Core - 48 Hilos",
-     "Amd Epyc 7413 - 2,65 Ghz - 24 Core - 48 Thread",
-     "AMD EPYC 4564P 16 x 4,5 GHz 64 MB L3 Cache CPU socket AM5 Boxed sin radiador"
-    ]
-   }
   },
   "46247661684": {
    "ahorro_vs_amazon": 22,
@@ -12131,9 +12111,9 @@
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 10,
-  "oferta_real": 11,
+  "oferta_real": 12,
   "pvpr_inflado": 4,
   "sin_precio": 5
  },
- "updated": "2026-12-03T14:15:51.445065+00:00"
+ "updated": "2026-12-03T14:45:40.252770+00:00"
 }
