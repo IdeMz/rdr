@@ -2028,6 +2028,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "4711549511112": {
+   "a": "B09R5YWZJW",
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "title": "G.Skill DDR5 32GB PC 6400 CL32 KIT (2x16GB) 32-TZ5RK",
+   "v": 3,
+   "via": "modelo"
+  },
   "4711636059459": {
    "a": "B0F94H18X8",
    "t": "2026-11-20T14:01:07.067138+00:00",
@@ -2346,6 +2353,13 @@
    "a": "B0BXMN8VN8",
    "t": "2026-11-14T04:50:24.590570+00:00",
    "title": "Proyector Panasonic PT-LMZ420 4200 LM",
+   "via": "ean"
+  },
+  "5026555439312": {
+   "a": "B0FH6XFMZV",
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "title": "PS5 NBA 2K26 EU",
+   "v": 3,
    "via": "ean"
   },
   "5028965847534": {
@@ -4645,6 +4659,13 @@
     ]
    }
   },
+  "8806097712046": {
+   "a": "B0G2RQ6CLZ",
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "title": "Samsung Galaxy Tab S11 11\" 12GB/128GB WiFi Plata (Platinum Silver) X730 [versión Rumana]",
+   "v": 3,
+   "via": "ean"
+  },
   "8806097712169": {
    "a": "B0G2RPG83D",
    "t": "2026-11-14T03:20:26.477658+00:00",
@@ -5014,26 +5035,6 @@
    "t": "2026-11-20T06:35:32.446519+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "37600261186": {
-   "ahorro_vs_amazon": -27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 51.29,
-   "amz_title": "Soundcore de Anker Liberty 4 NC Auriculares Bluetooth, 50 h",
-   "asin": "B0BZV4QFP8",
-   "disponible": true,
-   "ean": "0194644126124",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 51.29 frente a 64.95",
-   "name": "Soundcore Liberty 4 NC Negro ANC Bluetooth 5.3 50h IPX4 Auriculares inalámbricos",
-   "pp_drop": 19,
-   "pp_median": 79.94,
-   "pp_price": 64.95,
-   "t": "2026-11-19T01:35:21.806157+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "37690389189": {
    "ahorro_vs_amazon": 14,
@@ -5612,6 +5613,26 @@
      "SJCAM SJ4K Cámara Deportiva 4K,40MP Camara de Acción 32G Tarjeta,170°Gran Angular,Estabilización EIS"
     ]
    }
+  },
+  "42520354621": {
+   "ahorro_vs_amazon": -10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 29.02,
+   "amz_title": "PS5 NBA 2K26 EU",
+   "asin": "B0FH6XFMZV",
+   "disponible": true,
+   "ean": "5026555439312",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 29.02 frente a 31.94",
+   "name": "PS5 NBA 2K26",
+   "pp_drop": 29,
+   "pp_median": 45.04,
+   "pp_price": 31.94,
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "42562965747": {
    "ahorro_vs_amazon": -11,
@@ -7530,6 +7551,26 @@
    "t": "2026-12-03T01:20:34.107419+00:00",
    "v": 3,
    "veredicto": "dudoso"
+  },
+  "45956991810": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 793.87,
+   "amz_title": "G.Skill DDR5 32GB PC 6400 CL32 KIT (2x16GB) 32-TZ5RK",
+   "asin": "B09R5YWZJW",
+   "disponible": true,
+   "ean": "4711549511112",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 793.87 frente a 818.95",
+   "name": "G.Skill Trident Z5 RGB F5-5200J4040A32GX1-TZ5RK 32GB DDR5 CL40 DIMM Memoria RAM",
+   "pp_drop": 15,
+   "pp_median": 960.95,
+   "pp_price": 818.95,
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45956991831": {
    "ahorro_vs_amazon": -8,
@@ -10958,6 +10999,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599143125": {
+   "ahorro_vs_amazon": 14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1009.95,
+   "amz_title": "Samsung Galaxy Tab S11 11\" 12GB/128GB WiFi Plata (Platinum Silver) X730 [versión Rumana]",
+   "asin": "B0G2RQ6CLZ",
+   "disponible": true,
+   "ean": "8806097712046",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "14 % por debajo del habitual en Amazon (1009.95)",
+   "name": "Samsung Galaxy Tab S11 WiFi 12GB/128GB Plata 11 pulgadas AMOLED 120Hz 13MP 8400mAh",
+   "pp_drop": 15,
+   "pp_median": 1029.0,
+   "pp_price": 869.95,
+   "t": "2026-12-03T01:35:27.504367+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143175": {
    "ean": "6942103179631",
    "lista": "candidates",
@@ -11748,14 +11809,14 @@
    }
   }
  },
- "night_at": "2026-12-03T01:20:34.107419+00:00",
+ "night_at": "2026-12-03T01:35:27.504367+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
+  "amazon_mas_barato": 28,
   "dudoso": 2,
   "no_esta": 20,
-  "oferta_real": 17,
+  "oferta_real": 18,
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-03T01:20:34.107419+00:00"
+ "updated": "2026-12-03T01:35:27.504367+00:00"
 }
