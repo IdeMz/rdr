@@ -55,7 +55,7 @@
   "Relojes": "2026-12-01T10:30:51.144857+00:00",
   "Robots de cocina": "2026-11-30T19:01:07.068372+00:00",
   "Salud": "2026-11-29T13:01:04.502151+00:00",
-  "Smartwatch": "2026-12-01T13:15:38.211540+00:00",
+  "Smartwatch": "2026-12-03T07:01:10.484928+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-12-02T08:30:53.207752+00:00",
   "Televisores": "2026-12-02T10:31:02.910775+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-02T22:13:48.991332+00:00",
+ "next_at": "2026-12-03T07:29:17.812565+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3274,6 +3274,17 @@
    "title": "NEW'C Protector Pantalla para iPhone 17, 17 Pro/16 Pro",
    "v": []
   },
+  "B0F7ZGDDCX": {
+   "c": "Smartwatch",
+   "d": 33,
+   "e": "⌚",
+   "m": 860,
+   "p": 114.49,
+   "s": "busqueda",
+   "t": "2026-12-03T07:01:50.192968+00:00",
+   "title": "Garmin HRM-600, Monitor de Frecuencia Cardiaca Premium, Datos HRV, Dinámica de Carrera, Pasos, Velocidad, Distancia, Registra y sincroniza Datos sin Reloj, Correa Lavable a máquina, Talla M-XL",
+   "v": []
+  },
   "B0F84455ZV": {
    "c": "Cuidado del cabello",
    "d": 30,
@@ -4774,6 +4785,10 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07RXT2JZB": {
+   "t": "2026-12-03T07:01:10.484928+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07TFGZ33M": {
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
@@ -4869,40 +4884,16 @@
  },
  "reserve": [
   {
-   "a": "B08NX1XTJF",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/51IjuMAmygL._AC_UL320_.jpg",
-   "n": 2600,
-   "op": 33.99,
-   "p": 27.45,
-   "r": 4.5,
-   "t": "2026-12-02T21:45:39.598726+00:00",
-   "title": "Comely Moderna Lámpara de Techo LED, 22W Plafón LED Techo Blanca Moderno"
-  },
-  {
-   "a": "B0H8NQ85D6",
-   "c": "Decoración navideña",
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/81YlG4kPBtL._AC_UL320_.jpg",
-   "n": 1400,
-   "op": 29.99,
-   "p": 22.99,
+   "a": "B0HDP4SP9K",
+   "c": "Smartwatch",
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/81jKzEwsJFL._AC_UY218_.jpg",
+   "n": 145,
+   "op": 69.99,
+   "p": 42.55,
    "r": 4.4,
-   "t": "2026-12-02T19:31:01.499520+00:00",
-   "title": "Copa Árbol, 31cm Decoración Copo Cristal Iluminada"
-  },
-  {
-   "a": "B0DC74YRY7",
-   "c": "Gatos",
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/61Zhw1356nL._AC_UL320_.jpg",
-   "n": 50,
-   "op": 23.88,
-   "p": 19.49,
-   "r": 4.5,
-   "t": "2026-12-02T19:04:43.981389+00:00",
-   "title": "Purina Comida para Gato One 12 x 85 g"
+   "t": "2026-12-03T07:01:10.484928+00:00",
+   "title": "FOSMET Reloj Inteligente Mujer Salud ECG/HRV/BMI Presión Arterial, Rosa Oro"
   }
  ],
  "store_skip": {
@@ -4914,7 +4905,7 @@
  "summary_day": "2026-12-02",
  "tg_offset": 511048212,
  "x_copy": {
-  "day": "2026-12-02",
-  "n": 27
+  "day": "2026-12-03",
+  "n": 1
  }
 }
