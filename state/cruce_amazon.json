@@ -1686,6 +1686,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "4260752333993": {
+   "a": "B0H1YDZJQP",
+   "t": "2026-12-03T18:45:39.922342+00:00",
+   "title": "Sennheiser Momentum 5 Auriculares Inalámbricos con cancelación de Ruido",
+   "v": 3,
+   "via": "ean"
+  },
   "4262533460331": {
    "a": "B0DCGF1RBF",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -4868,6 +4875,13 @@
      "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control"
     ]
    }
+  },
+  "8806095687964": {
+   "a": "B0F2HD29SK",
+   "t": "2026-12-03T18:45:39.922342+00:00",
+   "title": "Samsung Galaxy Watch Ultra 3,81 cm [1.5] AMOLED 47 mm Digitale 480 x 480 Pixel Touch screen 4G Grigio Wi-Fi GPS [satellitare] (Samsung SM-L705F Galaxy Watch Ult",
+   "v": 3,
+   "via": "ean"
   },
   "8806096444061": {
    "a": "B0F38QGFFB",
@@ -9901,6 +9915,26 @@
     ]
    }
   },
+  "46265357279": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 389.99,
+   "amz_title": "Samsung Galaxy Watch Ultra 3,81 cm [1.5] AMOLED 47 mm Digitale 480 x 480 Pixel Touch screen 4G Grigio Wi-Fi GPS [satellitare] (Samsung SM-L705F Galaxy Watch Ult",
+   "asin": "B0F2HD29SK",
+   "disponible": true,
+   "ean": "8806095687964",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 581.95 en PowerPlanet, pero en Amazon suele estar a 389.99",
+   "name": "Samsung Galaxy Watch Ultra 47 mm Gris Titanio 1,5 pulgadas AMOLED Tensión Arterial 10ATM",
+   "pp_drop": 36,
+   "pp_median": 581.95,
+   "pp_price": 372.95,
+   "t": "2026-12-03T18:45:39.922342+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599138621": {
    "ean": "6975069309002",
    "lista": "candidates",
@@ -11938,6 +11972,26 @@
     ]
    }
   },
+  "46599144431": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 322.0,
+   "amz_title": "Sennheiser Momentum 5 Auriculares Inalámbricos con cancelación de Ruido",
+   "asin": "B0H1YDZJQP",
+   "disponible": true,
+   "ean": "4260752333993",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 322.00 frente a 322.95",
+   "name": "Auriculares de diadema Sennheiser Momentum 5 Wireless Cancelación de Ruido Negro",
+   "pp_drop": 36,
+   "pp_median": 507.99,
+   "pp_price": 322.95,
+   "t": "2026-12-03T18:45:39.922342+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144450": {
    "ahorro_vs_amazon": -19,
    "amz_low30": null,
@@ -12481,12 +12535,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 16,
   "oferta_real": 16,
-  "pvpr_inflado": 4,
+  "pvpr_inflado": 5,
   "sin_precio": 4
  },
- "updated": "2026-12-03T18:15:44.145116+00:00"
+ "updated": "2026-12-03T18:45:39.922342+00:00"
 }

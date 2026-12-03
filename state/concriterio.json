@@ -43,11 +43,11 @@
   "Monitores": "2026-12-02T17:48:10.330377+00:00",
   "Móviles": "2026-12-03T08:01:07.185522+00:00",
   "Nutrición deportiva": "2026-12-03T13:45:43.147414+00:00",
-  "Oficina": "2026-12-02T10:01:05.001786+00:00",
+  "Oficina": "2026-12-03T18:45:39.922342+00:00",
   "Patinetes": "2026-12-02T17:48:10.330377+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
   "Perfumes": "2026-12-03T12:30:58.235498+00:00",
-  "Periféricos": "2026-11-30T13:01:07.241942+00:00",
+  "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
   "Proyectores": "2026-12-03T12:01:12.374977+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T18:43:08.389577+00:00",
+ "next_at": "2026-12-03T19:13:11.087840+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -145,6 +145,17 @@
    "s": "ambas",
    "t": "2026-11-27T10:06:06.616215+00:00",
    "title": "Solgar Omega 3 Triple Potencia | Apoya Cerebro y Ojos | 100 Cápsulas",
+   "v": []
+  },
+  "B000OZEY3A": {
+   "c": "Oficina",
+   "d": 29,
+   "e": "🖊️",
+   "m": 883,
+   "p": 8.99,
+   "s": "busqueda",
+   "t": "2026-12-03T18:46:34.728167+00:00",
+   "title": "Double A 3613630000042 - Pack de 500 hojas papel folio, 80 gr",
    "v": []
   },
   "B000YBXU6G": {
@@ -827,17 +838,6 @@
    "s": "ambas",
    "t": "2026-11-25T16:02:03.380327+00:00",
    "title": "SONGMICS 2 mancuernas hexagonales con revestimiento de neopreno para entrenamiento de fuerza, fitness y hogar",
-   "v": []
-  },
-  "B077S4TX92": {
-   "c": "Cuidado de la piel",
-   "d": 51,
-   "e": "🧴",
-   "m": 437,
-   "p": 10.95,
-   "s": "ofertas",
-   "t": "2026-11-19T18:18:10.633810+00:00",
-   "title": "Neutrogena Rutina Hydro Boost, Gel de Agua 50 ml + Contorno de ojos 15 ml",
    "v": []
   },
   "B078WTSHCF": {
@@ -4752,6 +4752,10 @@
  },
  "problem": {},
  "rejected": {
+  "B00552K0GM": {
+   "t": "2026-12-03T18:45:39.922342+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B014EMPU9A": {
    "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4814,6 +4818,10 @@
   },
   "B0BKL9DMD6": {
    "t": "2026-12-03T13:01:13.764563+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0BT4VRZGV": {
+   "t": "2026-12-03T18:45:39.922342+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CN34KGYM": {
@@ -4938,6 +4946,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 23
+  "n": 24
  }
 }
