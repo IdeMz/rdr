@@ -9,7 +9,7 @@
   "Auriculares": "2026-11-30T14:01:10.924681+00:00",
   "Barras de sonido": "2026-12-02T20:30:54.071766+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
-  "Bricolaje": "2026-11-30T19:31:00.023252+00:00",
+  "Bricolaje": "2026-12-03T11:01:14.024576+00:00",
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
   "Café y cápsulas": "2026-12-02T14:45:47.871092+00:00",
   "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T10:57:35.335996+00:00",
+ "next_at": "2026-12-03T11:30:46.762785+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -684,6 +684,17 @@
    "s": "ofertas",
    "t": "2026-11-30T16:31:31.833557+00:00",
    "title": "WACACO Minipresso NS Cafetera portatil para cápsulas Nespresso, Negro",
+   "v": []
+  },
+  "B01MUGZN2D": {
+   "c": "Bricolaje",
+   "d": 16,
+   "e": "🪛",
+   "m": 868,
+   "p": 73.14,
+   "s": "ambas",
+   "t": "2026-12-03T11:01:41.838292+00:00",
+   "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
    "v": []
   },
   "B01N1UX8RW": {
@@ -2015,18 +2026,6 @@
    "s": "ofertas",
    "t": "2026-12-02T13:46:26.285132+00:00",
    "title": "Aoihrraan 40x40cm Juego de 4 Fundas de Cojin Negro Blanco Moderno Geométrico Patrón Cuadrado Decorativo Corto De Felpa Suave Funda De Almohada Dormitorio Exterior Jardín Canapé Patio Sofá",
-   "v": []
-  },
-  "B0B57J6FFY": {
-   "c": "Colchones y almohadas",
-   "d": 36,
-   "e": "🛏️",
-   "m": 423,
-   "p": 89.9,
-   "pa": 109.0,
-   "s": "ambas",
-   "t": "2026-11-19T10:36:16.790100+00:00",
-   "title": "Cecotec Colchón Viscoelástico Flow PureVital 1900 Medida 90x190. Multicapa, Altura 21cm, Firmeza Alta, Núcleo FoamVital, Doble Cara Dual System para Invierno y Verano",
    "v": []
   },
   "B0B5MG6PHQ": {
@@ -4781,10 +4780,6 @@
    "t": "2026-12-02T11:01:21.816170+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CPHWL3QR": {
-   "t": "2026-12-02T10:31:02.910775+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D87LPS7T": {
    "t": "2026-12-02T21:45:39.598726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4858,18 +4853,6 @@
    "r": 4.4,
    "t": "2026-12-03T08:30:55.448641+00:00",
    "title": "UGREEN 9 en 1 Docking Station USB C y Soporte para Consolas Portátils"
-  },
-  {
-   "a": "B086QRL7TH",
-   "c": "Salud",
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
-   "n": 118,
-   "op": 53.95,
-   "p": 45.95,
-   "r": 4.4,
-   "t": "2026-12-03T08:01:07.185522+00:00",
-   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
   }
  ],
  "store_skip": {
@@ -4883,6 +4866,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 8
+  "n": 9
  }
 }

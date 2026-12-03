@@ -414,6 +414,26 @@
    "v": 3,
    "via": "modelo"
   },
+  "0199896824279": {
+   "a": "",
+   "t": "2026-12-03T11:01:14.024576+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "HP Z2 MINI G1I CU7 265K RTX A400 - Workstation - Core Ultra 7 (A40LSET#ABD)",
+     "HP Z2 Mini G1i A40LRET Core Ultra 7 265 RTX A400 - Workstation - Core Ultra 7 (A40LRET#ABD)",
+     "HP ELITEDESK 8 SFF G1I U7-265 - 32G 512G W11P RTX A400 4G W6E 3Y - Versione Tedesca"
+    ],
+    "nombre": [
+     "HP ProDesk 400 G4 Mini Tower Ordenador de sobremesa, procesador Intel Core i5-7500T, 8 GB de RAM, SS",
+     "HP Pro Tower 400 G9 i5-14500 16GB DDR5 512GB SSD Windows 11 Pro Negro (9H7M8ET#AKD)",
+     "HP Pro 400 G9 Mini PC Intel Core i7-14700T 16GB 512GB Windows 11 Pro"
+    ]
+   }
+  },
   "0619659171520": {
    "a": "",
    "t": "2026-11-24T20:05:32.905580+00:00",
@@ -4605,6 +4625,21 @@
    "v": 3,
    "via": "modelo"
   },
+  "8806095684352": {
+   "a": "",
+   "t": "2026-12-03T11:01:14.024576+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Samsung Galaxy Watch Ultra LTE 47mm + Cargador - Smartwatch, Control de Salud, Seguimiento Deportivo"
+    ],
+    "nombre": [
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control",
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control",
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control"
+    ]
+   }
+  },
   "8806096444061": {
    "a": "B0F38QGFFB",
    "t": "2026-11-14T22:05:27.466329+00:00",
@@ -8508,6 +8543,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46186033849": {
+   "ean": "8806095684352",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Samsung Galaxy Watch Ultra 47 mm 32GB LTE Titanio Gris/Naranja 1,5 pulgadas AMOLED GPS Tensión Arterial 10ATM",
+   "pp_drop": 55,
+   "pp_median": 1012.95,
+   "pp_price": 451.95,
+   "t": "2026-12-03T11:01:14.024576+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Samsung Galaxy Watch Ultra LTE 47mm + Cargador - Smartwatch, Control de Salud, Seguimiento Deportivo"
+    ],
+    "nombre": [
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control",
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control",
+     "Samsung Galaxy Watch Ultra 2025 47mm - Smartwatch LTE con IA, Titanio, Botón Personalizable, Control"
+    ]
+   }
+  },
   "46186034906": {
    "ahorro_vs_amazon": -31,
    "amz_low30": null,
@@ -10326,6 +10383,33 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599140858": {
+   "ean": "0199896824279",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ordenador sobremesa HP Pro Tower 400 G9 16GB/512GB Negro Intel Core i7-14700 SSD NVIDIA RTX A400",
+   "pp_drop": 55,
+   "pp_median": 1324.95,
+   "pp_price": 591.94,
+   "t": "2026-12-03T11:01:14.024576+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "HP Z2 MINI G1I CU7 265K RTX A400 - Workstation - Core Ultra 7 (A40LSET#ABD)",
+     "HP Z2 Mini G1i A40LRET Core Ultra 7 265 RTX A400 - Workstation - Core Ultra 7 (A40LRET#ABD)",
+     "HP ELITEDESK 8 SFF G1I U7-265 - 32G 512G W11P RTX A400 4G W6E 3Y - Versione Tedesca"
+    ],
+    "nombre": [
+     "HP ProDesk 400 G4 Mini Tower Ordenador de sobremesa, procesador Intel Core i5-7500T, 8 GB de RAM, SS",
+     "HP Pro Tower 400 G9 i5-14500 16GB DDR5 512GB SSD Windows 11 Pro Negro (9H7M8ET#AKD)",
+     "HP Pro 400 G9 Mini PC Intel Core i7-14700T 16GB 512GB Windows 11 Pro"
+    ]
+   }
+  },
   "46599140920": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -11775,12 +11859,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 29,
-  "dudoso": 2,
-  "no_esta": 20,
-  "oferta_real": 18,
-  "pvpr_inflado": 5,
-  "sin_precio": 8
+  "amazon_mas_barato": 5,
+  "dudoso": 0,
+  "no_esta": 8,
+  "oferta_real": 5,
+  "pvpr_inflado": 3,
+  "sin_precio": 4
  },
- "updated": "2026-12-03T10:30:53.117910+00:00"
+ "updated": "2026-12-03T11:01:14.024576+00:00"
 }
