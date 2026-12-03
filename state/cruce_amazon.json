@@ -1587,6 +1587,13 @@
    "title": "KÄRCHER NT 30/1 Tact Te M Aspirador Multiuso en seco y húmedo, Elimina de Forma Segura los Polvos Respirables de Clase M, Gris",
    "via": "ean"
   },
+  "4061275233445": {
+   "a": "B0DNQM68M5",
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "title": "MEDION S66822 Mini Radio Dab+ portátil con Bluetooth (batería Recargable, Pantalla a Color Regulable, Antena telescópica, Temporizador de Apagado, Despertador, ",
+   "v": 3,
+   "via": "ean"
+  },
   "4210201415022": {
    "a": "B0B4SGW9YW",
    "t": "2026-11-17T11:01:06.148601+00:00",
@@ -2718,6 +2725,13 @@
    "a": "B0FJ25ZDNQ",
    "t": "2026-11-19T15:30:55.803469+00:00",
    "title": "Logitech G Astro A20 X LIGHTSPEED auriculares inalámbricos gaming - Negro",
+   "v": 3,
+   "via": "ean"
+  },
+  "5099206133433": {
+   "a": "B0FV36G69P",
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "title": "Logitech Zone Wired 2: Auriculares con Cancelación de Ruido, Rosa",
    "v": 3,
    "via": "ean"
   },
@@ -4748,6 +4762,24 @@
    "v": 3,
    "via": "ean"
   },
+  "8712581799960": {
+   "a": "",
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "WIFI 5/6 + BT ACCS 3650Q QE AND 4650D"
+    ],
+    "modelo": [
+     "Philips TAZ2200 Lettore CD portatile con lettore cassette"
+    ],
+    "nombre": [
+     "AX900Mbs Adaptador Bluetooth 5.4 WLAN Stick WiFi6 para PC, Plug and Play 5,8 GHz/2,4 GHz Win10/11",
+     "Anadol Gold Line AWL150 - Memoria USB Wifi Micro 150 Mbps, color negro para OpenATV Enigma 2, Gigabl",
+     "CARGADOR ESP Cargador Corriente 9V Compatible con reemplazo para Altavoz Philips Fidelio DS3020/12 D"
+    ]
+   }
+  },
   "8712836319950": {
    "a": "B00P8VIN64",
    "t": "2026-12-03T00:35:41.002214+00:00",
@@ -5632,26 +5664,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "38404791123": {
-   "ahorro_vs_amazon": 50,
-   "amz_low30": 119.0,
-   "amz_median": null,
-   "amz_price": 59.42,
-   "amz_title": "Amazon Echo Spot (última generación) | Despertador inteligente con sonido de calidad| Blanco, con Acceso Anticipado a Alexa+",
-   "asin": "B0C2RSK776",
-   "disponible": true,
-   "ean": "0840268970314",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 59.42 frente a 59.96",
-   "name": "Amazon Echo Spot 2024 Blanco Bluetooth 5.0 WiFi Altavoz inteligente Alexa",
-   "pp_drop": 22,
-   "pp_median": 76.99,
-   "pp_price": 59.96,
-   "t": "2026-11-19T23:35:21.890662+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "38992135779": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -5736,28 +5748,6 @@
      "Hipen H7 - Lápiz capacitivo para UBook X, 4096 Pressure",
      "Metapen M2 Lápiz para Surface Stylus Pen con 4096 Nivel de Presión",
      "Lápiz MoKo MPP 2.0 Inclinable Para Portátiles 2en1 HP,4096 Niveles Presión"
-    ]
-   }
-  },
-  "39471821088": {
-   "ean": "0197498115399",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "HP HyperX Pulsefire Haste 2 Core Blanco/Verde/Púrpura 3600 DPI 6 botones USB 59 g Ratón inalámbricos",
-   "pp_drop": 26,
-   "pp_median": 44.95,
-   "pp_price": 33.07,
-   "t": "2026-11-19T23:35:21.890662+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Ratón Hyperx Blanco"
-    ],
-    "nombre": [
-     "HyperX Haste 2 – Ratón gaming con cable, ultraligero 53g, sensor preciso HyperX 26K, cable HyperFlex",
-     "HyperX Haste 2 Wireless – Ratón gaming inalámbrico, ultraligero 61g, batería 100h, sensor preciso Hy",
-     "Ratón Hyperx Blanco"
     ]
    }
   },
@@ -9961,6 +9951,31 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46256206119": {
+   "ean": "8712581799960",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Adaptador Philips CRD22 WiFi 6 Bluetooth Inalámbrico",
+   "pp_drop": 48,
+   "pp_median": 75.0,
+   "pp_price": 38.95,
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "WIFI 5/6 + BT ACCS 3650Q QE AND 4650D"
+    ],
+    "modelo": [
+     "Philips TAZ2200 Lettore CD portatile con lettore cassette"
+    ],
+    "nombre": [
+     "AX900Mbs Adaptador Bluetooth 5.4 WLAN Stick WiFi6 para PC, Plug and Play 5,8 GHz/2,4 GHz Win10/11",
+     "Anadol Gold Line AWL150 - Memoria USB Wifi Micro 150 Mbps, color negro para OpenATV Enigma 2, Gigabl",
+     "CARGADOR ESP Cargador Corriente 9V Compatible con reemplazo para Altavoz Philips Fidelio DS3020/12 D"
+    ]
+   }
+  },
   "46265356484": {
    "ahorro_vs_amazon": 11,
    "amz_low30": 89.99,
@@ -12002,6 +12017,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46599143626": {
+   "ahorro_vs_amazon": 28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 58.46,
+   "amz_title": "MEDION S66822 Mini Radio Dab+ portátil con Bluetooth (batería Recargable, Pantalla a Color Regulable, Antena telescópica, Temporizador de Apagado, Despertador, ",
+   "asin": "B0DNQM68M5",
+   "disponible": true,
+   "ean": "4061275233445",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "28 % por debajo del habitual en Amazon (58.46)",
+   "name": "Radio MEDION LIFE DAB+, FM Bluetooth 5.3 TFT 1.47 pulgadas Gris S66822",
+   "pp_drop": 48,
+   "pp_median": 79.99,
+   "pp_price": 41.95,
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143629": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -12110,6 +12145,26 @@
    "t": "2026-12-03T21:30:55.274471+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599144258": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 101.21,
+   "amz_title": "Logitech Zone Wired 2: Auriculares con Cancelación de Ruido, Rosa",
+   "asin": "B0FV36G69P",
+   "disponible": true,
+   "ean": "5099206133433",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 101.21 frente a 98.95",
+   "name": "Auriculares Logitech Zone Wired 2 Diadema USB-C / USB-A Rosa",
+   "pp_drop": 39,
+   "pp_median": 160.95,
+   "pp_price": 98.95,
+   "t": "2026-12-03T23:35:27.491349+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599144431": {
    "ahorro_vs_amazon": 0,
@@ -12734,14 +12789,14 @@
    }
   }
  },
- "night_at": "2026-12-03T23:20:33.874507+00:00",
+ "night_at": "2026-12-03T23:35:27.491349+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 19,
-  "oferta_real": 20,
+  "no_esta": 20,
+  "oferta_real": 21,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-03T23:20:33.874507+00:00"
+ "updated": "2026-12-03T23:35:27.491349+00:00"
 }
