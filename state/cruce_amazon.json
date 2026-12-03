@@ -378,6 +378,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0198415435569": {
+   "a": "B0F6NYQTJP",
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "title": "HyperX Cloud III S, Auriculares Gaming inalámbricos, Para PC, PS5, Xbox",
+   "v": 3,
+   "via": "ean"
+  },
   "0198828944610": {
    "a": "B0HJQL7HW6",
    "t": "2026-12-02T23:20:33.263473+00:00",
@@ -4825,6 +4832,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8887910061053": {
+   "a": "B0FBWX8SPT",
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "title": "Razer Kraken Kitty V3 Pro - Auriculares inalámbricos RGB Kitty para Juegos - Orejas de Gato reactivas para Streaming - Diafragma 40mm - Hyperspeed Wireless y Bl",
+   "v": 3,
+   "via": "ean"
+  },
   "8887910073490": {
    "a": "B0CVS74DSZ",
    "t": "2026-11-28T16:01:01.710112+00:00",
@@ -6707,26 +6721,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45626822142": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 660.29,
-   "amz_title": "Lenovo NVIDIA GeForce RTX 5060 8 GB 8 GB DP*3+HDMI*1 GDDR7",
-   "asin": "B0H2YRHZSL",
-   "disponible": true,
-   "ean": "0195892131847",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (660.29)",
-   "name": "Lenovo GeForce RTX 5060 8GB GDDR7 2 ventiladores HDMI 2.1 Tarjeta gráfica",
-   "pp_drop": 35,
-   "pp_median": 897.95,
-   "pp_price": 584.95,
-   "t": "2026-11-19T11:05:31.132875+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45626822202": {
    "ean": "6959422615818",
    "lista": "candidates",
@@ -8565,26 +8559,6 @@
     ]
    }
   },
-  "46186034906": {
-   "ahorro_vs_amazon": -31,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 44.99,
-   "amz_title": "KRUPS Control Line, Tostador 2 Ranuras, 6 Niveles tostado, Inox",
-   "asin": "B00MIKJ4MU",
-   "disponible": true,
-   "ean": "3045385782698",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 44.99 frente a 58.95",
-   "name": "Krups Control Line 850W 2 Ranuras Acero Inoxidable KH442D Tostadora",
-   "pp_drop": 58,
-   "pp_median": 141.95,
-   "pp_price": 58.95,
-   "t": "2026-11-19T11:05:31.132875+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186036000": {
    "ahorro_vs_amazon": 23,
    "amz_low30": 99.19,
@@ -9245,6 +9219,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239687452": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 94.99,
+   "amz_title": "HyperX Cloud III S, Auriculares Gaming inalámbricos, Para PC, PS5, Xbox",
+   "asin": "B0F6NYQTJP",
+   "disponible": true,
+   "ean": "0198415435569",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "Amazon 94.99 frente a 97.95",
+   "name": "HyperX Cloud III S Negro/Rojo Diadema Bluetooth 5.3 Auriculares gaming inalámbricos",
+   "pp_drop": 70,
+   "pp_median": 327.95,
+   "pp_price": 97.95,
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46247661145": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9310,6 +9304,26 @@
    "pp_median": 162.95,
    "pp_price": 73.93,
    "t": "2026-11-22T10:30:56.212290+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46247662358": {
+   "ahorro_vs_amazon": 56,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 151.99,
+   "amz_title": "Razer Kraken Kitty V3 Pro - Auriculares inalámbricos RGB Kitty para Juegos - Orejas de Gato reactivas para Streaming - Diafragma 40mm - Hyperspeed Wireless y Bl",
+   "asin": "B0FBWX8SPT",
+   "disponible": true,
+   "ean": "8887910061053",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "56 % por debajo del habitual en Amazon (151.99)",
+   "name": "Razer Kraken Kitty V3 Pro Chroma RGB Diadema Bluetooth 5.3 Auriculares gaming inalámbricos",
+   "pp_drop": 65,
+   "pp_median": 192.95,
+   "pp_price": 66.95,
+   "t": "2026-12-03T11:30:54.267322+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11859,12 +11873,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 5,
+  "amazon_mas_barato": 6,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 5,
+  "oferta_real": 6,
   "pvpr_inflado": 3,
   "sin_precio": 4
  },
- "updated": "2026-12-03T11:01:14.024576+00:00"
+ "updated": "2026-12-03T11:30:54.267322+00:00"
 }

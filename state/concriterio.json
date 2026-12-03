@@ -39,7 +39,7 @@
   "Limpieza del hogar": "2026-12-01T19:50:45.712000+00:00",
   "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
-  "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
+  "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
   "Monitores": "2026-12-02T17:48:10.330377+00:00",
   "Móviles": "2026-12-03T08:01:07.185522+00:00",
   "Nutrición deportiva": "2026-12-01T21:20:48.448121+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T11:30:46.762785+00:00",
+ "next_at": "2026-12-03T12:00:34.616729+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1643,17 +1643,6 @@
    "title": "Bang & Olufsen Beosound Explore 360 Grados Altavoz portátil inalámbrico Bluetooth de 360 Grados,Alta Gama Duradera,Hogar y Viajes,IP67 Resistente al Agua y al Polvo,hasta 27 Horas - Black",
    "v": []
   },
-  "B092DB8RFH": {
-   "c": "Café y cápsulas",
-   "d": 31,
-   "e": "🫘",
-   "m": 424,
-   "p": 17.99,
-   "s": "ambas",
-   "t": "2026-11-19T11:05:58.911891+00:00",
-   "title": "Lavazza, Crema e Gusto Classico, Café en Grano Natural, 1 kg",
-   "v": []
-  },
   "B093BVQYYM": {
    "c": "Almacenamiento",
    "d": 29,
@@ -2224,6 +2213,17 @@
    "s": "ambas",
    "t": "2026-11-28T14:32:00.977434+00:00",
    "title": "JBL Auriculares Tune 520 BT, inálambricos por Bluetooth, 57 horas de reproducción con JBL Pure Bass, plegables, negro",
+   "v": []
+  },
+  "B0BZJRFSYJ": {
+   "c": "Mochilas y maletas",
+   "d": 55,
+   "e": "🎒",
+   "m": 869,
+   "p": 22.45,
+   "s": "ofertas",
+   "t": "2026-12-03T11:31:50.524027+00:00",
+   "title": "B-Out, Mochila Escolar Unisex",
    "v": []
   },
   "B0C288NXTF": {
@@ -4756,6 +4756,10 @@
    "t": "2026-12-02T19:04:43.981389+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B075Y6SRMG": {
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07RXT2JZB": {
    "t": "2026-12-03T07:01:10.484928+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4776,8 +4780,12 @@
    "t": "2026-12-03T08:30:55.448641+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BXH2DLZ6": {
-   "t": "2026-12-02T11:01:21.816170+00:00",
+  "B0CN34KGYM": {
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CZLMYN8M": {
+   "t": "2026-12-03T11:30:54.267322+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D87LPS7T": {
@@ -4798,6 +4806,10 @@
   },
   "B0F2GKDF8S": {
    "t": "2026-12-02T14:45:47.871092+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F4DP5FSY": {
+   "t": "2026-12-03T11:30:54.267322+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F54F2BTB": {
@@ -4843,6 +4855,18 @@
  },
  "reserve": [
   {
+   "a": "B0CR927C89",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/81EQ9ZpBa7L._AC_UL320_.jpg",
+   "n": 70700,
+   "op": 26.95,
+   "p": 19.99,
+   "r": 4.7,
+   "t": "2026-12-03T11:30:54.267322+00:00",
+   "title": "PADDED PAK'R Mochila, 24 L - Blue Downtown (Azul)"
+  },
+  {
    "a": "B0CR6JND4M",
    "c": "Videojuegos",
    "e": "🎮",
@@ -4866,6 +4890,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 9
+  "n": 10
  }
 }
