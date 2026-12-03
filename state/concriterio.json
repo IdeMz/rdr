@@ -30,7 +30,7 @@
   "Gaming": "2026-12-02T12:01:08.136673+00:00",
   "Gatos": "2026-12-02T19:04:43.981389+00:00",
   "Herramientas": "2026-12-03T13:15:45.398726+00:00",
-  "Higiene personal": "2026-12-01T07:30:55.130195+00:00",
+  "Higiene personal": "2026-12-03T16:45:44.412720+00:00",
   "Iluminación": "2026-12-02T21:45:39.598726+00:00",
   "Impresoras": "2026-12-02T10:31:02.910775+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
@@ -61,13 +61,13 @@
   "Televisores": "2026-12-03T15:15:44.086356+00:00",
   "Textil hogar": "2026-12-03T13:01:13.764563+00:00",
   "Videojuegos": "2026-12-03T08:30:55.448641+00:00",
-  "Zapatillas": "2026-12-02T09:30:56.948549+00:00",
+  "Zapatillas": "2026-12-03T16:45:44.412720+00:00",
   "eReaders": "2026-12-01T17:45:42.125049+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T16:43:27.540556+00:00",
+ "next_at": "2026-12-03T17:12:33.716702+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2392,6 +2392,17 @@
    "title": "Mercusys MR1500X - Router WiFi 6, AX1500, Doble Banda, Puerto multigigabit",
    "v": []
   },
+  "B0CJJ1R4H3": {
+   "c": "Zapatillas",
+   "d": 28,
+   "e": "👟",
+   "m": 879,
+   "p": 30.77,
+   "s": "ofertas",
+   "t": "2026-12-03T16:47:15.740153+00:00",
+   "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
+   "v": []
+  },
   "B0CJZF9VBD": {
    "c": "Ciclismo",
    "d": 36,
@@ -2754,17 +2765,6 @@
    "s": "ofertas",
    "t": "2026-11-27T20:46:24.216793+00:00",
    "title": "CUKTECH CP25 Power Bank 20.000mAh, Batería Portátil con Cable USB-C Integrado, PD 45W powerbank con 1 x USB-A, Batería Externa Carga Rápida Compatible iPhone 17 Pro MAX, Galaxy, Xiaomi, MacBook",
-   "v": []
-  },
-  "B0D8LJWZPB": {
-   "c": "Gaming",
-   "d": 43,
-   "e": "🕹️",
-   "m": 435,
-   "p": 39.99,
-   "s": "ambas",
-   "t": "2026-11-19T16:31:36.419391+00:00",
-   "title": "Mando inalámbrico Luna",
    "v": []
   },
   "B0D92CZC7Z": {
@@ -4741,6 +4741,10 @@
  },
  "problem": {},
  "rejected": {
+  "B014EMPU9A": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01LN4D17A": {
    "t": "2026-12-02T19:04:43.981389+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4769,12 +4773,20 @@
    "t": "2026-12-03T08:30:55.448641+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B096KP8CFF": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09FTVWWQJ": {
    "t": "2026-12-03T08:30:55.448641+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B1QPMNYR": {
    "t": "2026-12-03T14:15:51.445065+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0B699VBF8": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BKL9DMD6": {
@@ -4793,6 +4805,10 @@
    "t": "2026-12-02T21:45:39.598726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D94DKL8F": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DDCQ72W6": {
    "t": "2026-12-03T14:45:40.252770+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4801,12 +4817,12 @@
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DG3TJ356": {
-   "t": "2026-12-02T16:31:06.764722+00:00",
+  "B0DP1GJB7P": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DX1T5FHC": {
-   "t": "2026-12-02T16:31:06.764722+00:00",
+  "B0F2FF1JLW": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F4DP5FSY": {
@@ -4823,6 +4839,14 @@
   },
   "B0FL811R8R": {
    "t": "2026-12-02T21:45:39.598726+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FT37D6K5": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0G5YH4J92": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GF9MXR7D": {
@@ -4895,6 +4919,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 19
+  "n": 20
  }
 }

@@ -1526,6 +1526,13 @@
     ]
    }
   },
+  "4044155083446": {
+   "a": "B00FXWK2HQ",
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "title": "Sennheiser EPOS Impact SC 660 - Auriculares Profesionales de Doble Cara, Optimizados para Teléfonos de Escritorio y Certificados para Microsoft Teams",
+   "v": 3,
+   "via": "nombre"
+  },
   "4054278048215": {
    "a": "B0794VJ2J1",
    "t": "2026-11-14T22:05:27.466329+00:00",
@@ -1950,6 +1957,13 @@
    "a": "B07M6J19TK",
    "t": "2026-12-02T19:31:01.499520+00:00",
    "title": "ASUS TUF Gaming K3 Gen II - Teclado Gaming mecánico",
+   "v": 3,
+   "via": "ean"
+  },
+  "4711387348154": {
+   "a": "B07MB83BZ2",
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
    "v": 3,
    "via": "ean"
   },
@@ -11735,6 +11749,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144863": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 184.73,
+   "amz_title": "Sennheiser EPOS Impact SC 660 - Auriculares Profesionales de Doble Cara, Optimizados para Teléfonos de Escritorio y Certificados para Microsoft Teams",
+   "asin": "B00FXWK2HQ",
+   "disponible": true,
+   "ean": "4044155083446",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (184.73)",
+   "name": "Auriculares EPOS IMPACT SC 660 Diadema Cable USB Negro",
+   "pp_drop": 49,
+   "pp_median": 325.99,
+   "pp_price": 165.95,
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144914": {
    "ahorro_vs_amazon": 28,
    "amz_low30": null,
@@ -11754,6 +11788,26 @@
    "t": "2026-12-03T13:15:45.398726+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599144954": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 170.99,
+   "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
+   "asin": "B07MB83BZ2",
+   "disponible": true,
+   "ean": "4711387348154",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 170.99 frente a 189.95",
+   "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
+   "pp_drop": 46,
+   "pp_median": 349.94,
+   "pp_price": 189.95,
+   "t": "2026-12-03T16:45:44.412720+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599144995": {
    "ahorro_vs_amazon": -11,
@@ -12198,12 +12252,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 8,
+  "amazon_mas_barato": 9,
   "dudoso": 0,
   "no_esta": 13,
-  "oferta_real": 13,
+  "oferta_real": 14,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T16:15:40.459926+00:00"
+ "updated": "2026-12-03T16:45:44.412720+00:00"
 }
