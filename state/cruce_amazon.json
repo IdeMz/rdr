@@ -705,6 +705,13 @@
    "title": "WD 5TB My Passport Disco Duro Externo Portátil, USB 3.2 Gen 1/USB 3.0, Copia de seguridad y protección con contraseña, Formateado para Windows, ChromeOS y MacOS",
    "via": "ean"
   },
+  "0718037872131": {
+   "a": "B07W5V8GC9",
+   "t": "2026-12-03T17:15:59.345905+00:00",
+   "title": "WD 24TB My Book Duo Disco Duro RAID de Escritorio, USB-C/USB 3.2 Gen 1, Copia de seguridad y protección con contraseña, RAID 0/1, JBOD, Formateado para Windows ",
+   "v": 3,
+   "via": "ean"
+  },
   "0718037884660": {
    "a": "B0CFLSHNL3",
    "t": "2026-11-28T13:30:53.661281+00:00",
@@ -1783,6 +1790,13 @@
    "a": "B0BSXBCS3C",
    "t": "2026-11-14T09:55:29.061293+00:00",
    "title": "ASUS TUF Gaming VG27AQA1A - Monitor Gaming de 27\" WQHD (2560x1440), Overclock 170Hz (por Encima de 144Hz), Extreme Low Motion Blur, Freesync Premium, 1ms (MPRT)",
+   "via": "ean"
+  },
+  "4711081911432": {
+   "a": "B0BYW8HR69",
+   "t": "2026-12-03T17:15:59.345905+00:00",
+   "title": "ASUS ZenScreen MB249C - Monitor portátil de 23,8 FHD (1920 x 1080), sin Marco, IPS, antirreflejos, USB-C, Altavoces, peana, Abrazadera en C, Gancho para separad",
+   "v": 3,
    "via": "ean"
   },
   "4711121381409": {
@@ -5290,6 +5304,26 @@
    "pp_median": 251.95,
    "pp_price": 139.95,
    "t": "2026-12-01T14:15:39.627620+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "38142731041": {
+   "ahorro_vs_amazon": 14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 361.07,
+   "amz_title": "ASUS ZenScreen MB249C - Monitor portátil de 23,8 FHD (1920 x 1080), sin Marco, IPS, antirreflejos, USB-C, Altavoces, peana, Abrazadera en C, Gancho para separad",
+   "asin": "B0BYW8HR69",
+   "disponible": true,
+   "ean": "4711081911432",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "14 % por debajo del habitual en Amazon (361.07)",
+   "name": "ASUS ZenScreen MB249C Negro 23,8 pulgadas Full HD IPS 5ms FreeSync Monitor",
+   "pp_drop": 41,
+   "pp_median": 527.99,
+   "pp_price": 309.0,
+   "t": "2026-12-03T17:15:59.345905+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9156,6 +9190,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239683778": {
+   "ahorro_vs_amazon": -14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 994.99,
+   "amz_title": "WD 24TB My Book Duo Disco Duro RAID de Escritorio, USB-C/USB 3.2 Gen 1, Copia de seguridad y protección con contraseña, RAID 0/1, JBOD, Formateado para Windows ",
+   "asin": "B07W5V8GC9",
+   "disponible": true,
+   "ean": "0718037872131",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 994.99 frente a 1129.95",
+   "name": "WD My Book Duo WDBFBE0240JBK 24TB Negro USB-C Disco duro externo",
+   "pp_drop": 33,
+   "pp_median": 1674.95,
+   "pp_price": 1129.95,
+   "t": "2026-12-03T17:15:59.345905+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239683786": {
    "ahorro_vs_amazon": 6,
    "amz_low30": 1699.0,
@@ -12252,12 +12306,12 @@
  },
  "night_at": "2026-12-03T06:50:34.749952+00:00",
  "resumen": {
-  "amazon_mas_barato": 9,
+  "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 13,
-  "oferta_real": 14,
+  "oferta_real": 15,
   "pvpr_inflado": 4,
   "sin_precio": 4
  },
- "updated": "2026-12-03T16:45:44.412720+00:00"
+ "updated": "2026-12-03T17:15:59.345905+00:00"
 }

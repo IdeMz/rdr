@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
-  "Cámaras de seguridad": "2026-12-02T17:03:48.593873+00:00",
+  "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
   "Decoración navideña": "2026-12-02T19:31:01.499520+00:00",
   "Domótica": "2026-12-03T13:01:13.764563+00:00",
   "Droguería": "2026-12-03T16:15:40.459926+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T17:12:33.716702+00:00",
+ "next_at": "2026-12-03T17:44:34.963972+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1995,6 +1995,17 @@
    "title": "AEG Cafetera Espresso Manual, EC6-1-6ST, 15 Bares",
    "v": []
   },
+  "B0B87X42R1": {
+   "c": "Cámaras de seguridad",
+   "d": 46,
+   "e": "📹",
+   "m": 880,
+   "p": 109.93,
+   "s": "ambas",
+   "t": "2026-12-03T17:16:32.041902+00:00",
+   "title": "Vimar K40990 Kit videoportero 7in 1Fam.aliment.multiclavija",
+   "v": []
+  },
   "B0BCKHQGJN": {
    "c": "Auriculares",
    "d": 55,
@@ -2191,17 +2202,6 @@
    "s": "ambas",
    "t": "2026-11-25T13:31:23.541060+00:00",
    "title": "Bedsure manta sofa plaid cama - mantas para sofa, regalo, 150×200cm, Verde",
-   "v": []
-  },
-  "B0C6XK77HJ": {
-   "c": "Cargadores y baterías",
-   "d": 37,
-   "e": "🔌",
-   "m": 436,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-11-19T17:01:41.807787+00:00",
-   "title": "Anker Nano Power Bank 5000 mAh 22,5 W con Conector USB C Plegable",
    "v": []
   },
   "B0C78G8ZPR": {
@@ -4833,10 +4833,6 @@
    "t": "2026-12-02T17:48:10.330377+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0FDQTRVSZ": {
-   "t": "2026-12-02T17:03:48.593873+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FL811R8R": {
    "t": "2026-12-02T21:45:39.598726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4884,6 +4880,18 @@
  },
  "reserve": [
   {
+   "a": "B0CT92YS6C",
+   "c": "Cámaras de seguridad",
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/71CXmXQptlL._AC_UL320_.jpg",
+   "n": 101,
+   "op": 189.0,
+   "p": 165.0,
+   "r": 4.4,
+   "t": "2026-12-03T17:15:59.345905+00:00",
+   "title": "LEGRAND EasyKit Essential Kit Videoportero, Monitor Interior, Placa Calle B"
+  },
+  {
    "a": "B0BF8RBDFR",
    "c": "Auriculares",
    "e": "🎧",
@@ -4919,6 +4927,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 20
+  "n": 21
  }
 }
