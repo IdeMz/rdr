@@ -37,7 +37,7 @@
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-12-02T18:14:32.143617+00:00",
   "Limpieza del hogar": "2026-12-01T19:50:45.712000+00:00",
-  "Maquillaje": "2026-12-02T07:01:11.334754+00:00",
+  "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
   "Mochilas y maletas": "2026-11-30T11:30:56.189058+00:00",
   "Monitores": "2026-12-02T17:48:10.330377+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T09:29:27.390696+00:00",
+ "next_at": "2026-12-03T09:56:52.599090+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1102,17 +1102,6 @@
    "s": "ambas",
    "t": "2026-11-20T17:01:43.353538+00:00",
    "title": "VAHDAM Bloom Set Regalo De Té | 12 Mezclas En Caja De Lujo",
-   "v": []
-  },
-  "B07SD3W9SN": {
-   "c": "Zapatillas",
-   "d": 39,
-   "e": "👟",
-   "m": 420,
-   "p": 39.45,
-   "s": "ambas",
-   "t": "2026-11-19T09:06:10.116632+00:00",
-   "title": "Men's Zapatilla Strutter",
    "v": []
   },
   "B07SSSCBDM": {
@@ -2280,6 +2269,17 @@
    "s": "ambas",
    "t": "2026-11-19T17:01:41.807787+00:00",
    "title": "Anker Nano Power Bank 5000 mAh 22,5 W con Conector USB C Plegable",
+   "v": []
+  },
+  "B0C78G8ZPR": {
+   "c": "Maquillaje",
+   "d": 36,
+   "e": "💄",
+   "m": 865,
+   "p": 2.68,
+   "s": "ambas",
+   "t": "2026-12-03T09:31:29.081548+00:00",
+   "title": "essence MÁSCARA WITHOUT LIMITS EXTREME LENGTHENING & VOLUME, de larga duración, dar volumen, Ultranegro, alargar (13ml)",
    "v": []
   },
   "B0C81B434P": {
@@ -4895,6 +4895,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 5
+  "n": 6
  }
 }
