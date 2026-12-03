@@ -15,7 +15,7 @@
   "Camping y montaña": "2026-12-02T07:30:56.371409+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-03T08:30:55.448641+00:00",
-  "Climatización": "2026-11-29T20:01:01.493532+00:00",
+  "Climatización": "2026-12-03T19:15:46.065308+00:00",
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
   "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T19:13:11.087840+00:00",
+ "next_at": "2026-12-03T19:42:33.504643+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1201,17 +1201,6 @@
    "s": "ambas",
    "t": "2026-11-21T10:31:18.276940+00:00",
    "title": "Tapo C200 - Cámara de Vigilancia WiFi Interior 360º, 1080p, Detección IA",
-   "v": []
-  },
-  "B07XNM2SWL": {
-   "c": "Maquillaje",
-   "d": 40,
-   "e": "💄",
-   "m": 438,
-   "p": 10.27,
-   "s": "ofertas",
-   "t": "2026-11-19T18:48:41.716961+00:00",
-   "title": "L'Oréal Paris Accord Parfait Base de Maquillaje Acabado Natural, 3N, 30ml",
    "v": []
   },
   "B07XW759S5": {
@@ -4044,6 +4033,17 @@
    "title": "Proyector 4K【Google TV 14.0/Official Apps/Auto Focus/Keystone】 Proyector portatil Control por Voz 1080P FHD Nativo HDR10,WiFi 6 & Bluetooth 5.3 SmartProyector para Exterior/Cine en Casa/Techo/HDMI",
    "v": []
   },
+  "B0H4MBBDGC": {
+   "c": "Climatización",
+   "d": 35,
+   "e": "🌬️",
+   "m": 884,
+   "p": 38.7,
+   "s": "ofertas",
+   "t": "2026-12-03T19:17:31.985917+00:00",
+   "title": "Ateroll Calefactor Bajo Consumo 1500 W, Oscilación 75°, 3 Modos",
+   "v": []
+  },
   "B0H62NRX69": {
    "c": "Móviles",
    "d": 30,
@@ -4760,8 +4760,8 @@
    "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01LN4D17A": {
-   "t": "2026-12-02T19:04:43.981389+00:00",
+  "B01LZRFWVN": {
+   "t": "2026-12-03T19:15:46.065308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B01MQRYBHY": {
@@ -4899,6 +4899,18 @@
  },
  "reserve": [
   {
+   "a": "B0935ZLBLQ",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/61s-V8EM00L._AC_UL320_.jpg",
+   "n": 3000,
+   "op": 21.99,
+   "p": 19.79,
+   "r": 4.2,
+   "t": "2026-12-03T19:15:46.065308+00:00",
+   "title": "Taurus New Gobi Calefactor Eléctrico 2000W, 2 Potencias, Termostato"
+  },
+  {
    "a": "B0H1H9TCYJ",
    "c": "Decoración navideña",
    "e": "🎄",
@@ -4921,18 +4933,6 @@
    "r": 4.4,
    "t": "2026-12-03T17:15:59.345905+00:00",
    "title": "LEGRAND EasyKit Essential Kit Videoportero, Monitor Interior, Placa Calle B"
-  },
-  {
-   "a": "B0BF8RBDFR",
-   "c": "Auriculares",
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/71GatowlE+L._AC_UY218_.jpg",
-   "n": 7700,
-   "op": 25.99,
-   "p": 18.04,
-   "r": 4.4,
-   "t": "2026-12-03T15:46:02.165845+00:00",
-   "title": "DOQAUS auriculares inalambricos diadema Con App,Negro"
   }
  ],
  "store_skip": {
@@ -4946,6 +4946,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 24
+  "n": 25
  }
 }
