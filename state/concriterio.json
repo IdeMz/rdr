@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-01T21:20:48.448121+00:00",
   "Proyectores": "2026-12-03T12:01:12.374977+00:00",
-  "Redes y wifi": "2026-12-01T11:30:55.983637+00:00",
+  "Redes y wifi": "2026-12-03T19:45:41.137733+00:00",
   "Relojes": "2026-12-03T09:01:11.189063+00:00",
   "Robots de cocina": "2026-12-03T14:45:40.252770+00:00",
   "Salud": "2026-12-03T08:01:07.185522+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-03T19:42:33.504643+00:00",
+ "next_at": "2026-12-03T20:15:07.216307+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3174,17 +3174,6 @@
    "title": "CORSAIR RM850e (2025) Fuente de Alimentación ATX con 12V-2x6 – Blanco",
    "v": []
   },
-  "B0F3JF1YBR": {
-   "c": "Limpieza del hogar",
-   "d": 27,
-   "e": "🧽",
-   "m": 439,
-   "p": 39.99,
-   "s": "ambas",
-   "t": "2026-11-19T19:16:13.185772+00:00",
-   "title": "Vileda H2Pro Sistema de Mopa Plana, Microfibra Gris y Azul",
-   "v": []
-  },
   "B0F3P65X6Q": {
    "c": "Monitores",
    "d": 36,
@@ -3734,6 +3723,17 @@
    "s": "ambas",
    "t": "2026-11-21T15:01:54.592600+00:00",
    "title": "Gel-Nimbus 28 SneakerHombre",
+   "v": []
+  },
+  "B0G352QYZ6": {
+   "c": "Redes y wifi",
+   "d": 41,
+   "e": "📶",
+   "m": 885,
+   "p": 53.06,
+   "s": "ofertas",
+   "t": "2026-12-03T19:46:24.022612+00:00",
+   "title": "Mercusys Halo H1200G(3-Pack)-Sistema WiFi 5 Mesh, AC1200, Doble Banda,500m²",
    "v": []
   },
   "B0G4RDJ2CC": {
@@ -4946,6 +4946,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-03",
-  "n": 25
+  "n": 26
  }
 }

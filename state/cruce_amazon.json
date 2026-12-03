@@ -2291,6 +2291,13 @@
     ]
    }
   },
+  "4823114055690": {
+   "a": "B0H5SV8X4J",
+   "t": "2026-12-03T19:45:41.137733+00:00",
+   "title": "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+   "v": 3,
+   "via": "nombre"
+  },
   "4823114073267": {
    "a": "",
    "t": "2026-11-20T11:01:13.526266+00:00",
@@ -5916,24 +5923,25 @@
    "veredicto": "oferta_real"
   },
   "41955007624": {
-   "ahorro_vs_amazon": 21,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 175.55,
+   "amz_price": null,
    "amz_title": "Ecouteurs sans fil Shokz OpenFit 2 à conduction aérienne Noir",
    "asin": "B0FCD9YRC2",
    "disponible": true,
    "ean": "0810160666967",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (175.55)",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
-   "pp_drop": 37,
+   "pista": "1093192 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 40,
    "pp_median": 221.95,
-   "pp_price": 138.94,
-   "t": "2026-12-02T14:45:47.871092+00:00",
+   "pp_price": 133.95,
+   "t": "2026-12-03T19:45:41.137733+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "sin_precio"
   },
   "42063874716": {
    "ean": "6972476160066",
@@ -11341,6 +11349,26 @@
     ]
    }
   },
+  "46599142614": {
+   "ahorro_vs_amazon": 26,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 298.0,
+   "amz_title": "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+   "asin": "B0H5SV8X4J",
+   "disponible": true,
+   "ean": "4823114055690",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "26 % por debajo del habitual en Amazon (298.00)",
+   "name": "Central de Alarma Ajax Hub BP Jeweller Negro Inalámbrica",
+   "pp_drop": 36,
+   "pp_median": 345.95,
+   "pp_price": 219.95,
+   "t": "2026-12-03T19:45:41.137733+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599142618": {
    "ean": "0194644279967",
    "lista": "candidates",
@@ -12575,7 +12603,7 @@
   "no_esta": 16,
   "oferta_real": 17,
   "pvpr_inflado": 5,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-03T19:15:46.065308+00:00"
+ "updated": "2026-12-03T19:45:41.137733+00:00"
 }
