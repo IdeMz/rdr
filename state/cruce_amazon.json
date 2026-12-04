@@ -1281,6 +1281,13 @@
     ]
    }
   },
+  "19048229540": {
+   "a": "B07JPKJ39S",
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "title": "Microcadena Kenwood M-918DAB - Sistema Home Audio - Mini Equipo de musica para casa",
+   "v": 3,
+   "via": "modelo"
+  },
   "19048232373": {
    "a": "B0BNBV8HG6",
    "t": "2026-12-04T02:05:29.203063+00:00",
@@ -1834,6 +1841,13 @@
    "a": "B0FLQ1MF47",
    "t": "2026-12-02T23:20:33.263473+00:00",
    "title": "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power zoom 16-50 mm f/3.5-5.6 II (24 MP, vídeo 4K, Eye AF en tiemp",
+   "v": 3,
+   "via": "ean"
+  },
+  "4548736181434": {
+   "a": "B0HBRN7DTG",
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "title": "Sony WH-CH530 Auriculares inalambricos Bluetooth - Rosa",
    "v": 3,
    "via": "ean"
   },
@@ -4319,6 +4333,26 @@
    "title": "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 32 Horas de Tiempo de reproducción",
    "v": 3,
    "via": "nombre"
+  },
+  "7340055409384": {
+   "a": "",
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Marshall Bromley 450 Altavoz para Fiestas - Negro y latón"
+    ],
+    "modelo": [
+     "Marshall Bromley 450 Altavoz para Fiestas - Negro y latón",
+     "Marshall Acton III Altavoz Bluetooth, Negro",
+     "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes a"
+    ],
+    "nombre": [
+     "Marshall Acton IV Altavoz Bluetooth - Negro",
+     "Marshall Stanmore IV Altavoz Bluetooth - Negro",
+     "Marshall Acton III Altavoz Bluetooth, Negro"
+    ]
+   }
   },
   "7340055416900": {
    "a": "B0H5CX6JHR",
@@ -8809,6 +8843,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46186022691": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Microcadena Kenwood M-918DAB - Sistema Home Audio - Mini Equipo de musica para casa",
+   "asin": "B07JPKJ39S",
+   "disponible": true,
+   "ean": "19048229540",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
+   "pista": "1527668 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 31,
+   "pp_median": 231.94,
+   "pp_price": 158.95,
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46186022871": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -9356,6 +9411,33 @@
     ]
    }
   },
+  "46239681382": {
+   "ean": "7340055409384",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Marshall Party S.BROMLEY450 Auracast 40h IP55 luces LED Altavoz Bluetooth 5.3",
+   "pp_drop": 25,
+   "pp_median": 713.95,
+   "pp_price": 537.95,
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Marshall Bromley 450 Altavoz para Fiestas - Negro y latón"
+    ],
+    "modelo": [
+     "Marshall Bromley 450 Altavoz para Fiestas - Negro y latón",
+     "Marshall Acton III Altavoz Bluetooth, Negro",
+     "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes a"
+    ],
+    "nombre": [
+     "Marshall Acton IV Altavoz Bluetooth - Negro",
+     "Marshall Stanmore IV Altavoz Bluetooth - Negro",
+     "Marshall Acton III Altavoz Bluetooth, Negro"
+    ]
+   }
+  },
   "46239681542": {
    "ahorro_vs_amazon": -16,
    "amz_low30": null,
@@ -9814,6 +9896,26 @@
    "t": "2026-11-21T16:01:07.900587+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46239687439": {
+   "ahorro_vs_amazon": 23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 59.99,
+   "amz_title": "Sony WH-CH530 Auriculares inalambricos Bluetooth - Rosa",
+   "asin": "B0HBRN7DTG",
+   "disponible": true,
+   "ean": "4548736181434",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "23 % por debajo del habitual en Amazon (59.99)",
+   "name": "Sony WH-CH530 Rosa Diadema Bluetooth 6.0 55h Multipunto Auriculares inalámbricos",
+   "pp_drop": 41,
+   "pp_median": 77.95,
+   "pp_price": 45.96,
+   "t": "2026-12-04T02:20:35.197618+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46239687452": {
    "ahorro_vs_amazon": -3,
@@ -13188,14 +13290,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T02:05:29.203063+00:00",
+ "night_at": "2026-12-04T02:20:35.197618+00:00",
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 0,
-  "no_esta": 23,
-  "oferta_real": 29,
+  "no_esta": 24,
+  "oferta_real": 30,
   "pvpr_inflado": 6,
-  "sin_precio": 9
+  "sin_precio": 10
  },
- "updated": "2026-12-04T02:05:29.203063+00:00"
+ "updated": "2026-12-04T02:20:35.197618+00:00"
 }
