@@ -65,24 +65,9 @@
   "eReaders": "2026-12-01T17:45:42.125049+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0DWRGRBQG",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/612fSrR785L._AC_SL1500_.jpg",
-   "m": 993,
-   "n": 10,
-   "op": null,
-   "p": 57.18,
-   "q": "2026-12-04T09:28:21.901041+00:00",
-   "r": 4.3,
-   "t": "2026-12-04T09:27:41.181159+00:00",
-   "title": "bugatti 321-auc30 Botas de forro fríoHombre"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T09:26:09.570590+00:00",
+ "next_at": "2026-12-04T09:59:19.302379+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2516,17 +2501,6 @@
    "title": "Philips 2000 Airfryer - Freidora de Aire 6,2L, 13 opciones, Táctil, Negro",
    "v": []
   },
-  "B0CX8YKQ2H": {
-   "c": "eReaders",
-   "d": 40,
-   "e": "📖",
-   "m": 451,
-   "p": 199.0,
-   "s": "ambas",
-   "t": "2026-11-20T09:01:27.363368+00:00",
-   "title": "Kindle Colorsoft Signature Edition (32 GB) de Amazon (modelo de 2024) | Con pantalla a color, luz frontal autorregulable, carga inalámbrica y gran duración de la batería | 32 GB",
-   "v": []
-  },
   "B0CX9CT3ZF": {
    "c": "Monitores",
    "d": 31,
@@ -3054,6 +3028,17 @@
    "s": "ofertas",
    "t": "2026-11-26T11:31:41.314091+00:00",
    "title": "Samsung Memoria MZ- VAP1T0BW 9100 PRO SSD Interna 1TB, PCIe 5.0 x4, NVMe 2.0, Memoria Diseñada para Profesionales y Jugadores, Compatible con PC, Móvil y Consola de Juegos",
+   "v": []
+  },
+  "B0DWRGRBQG": {
+   "c": "",
+   "d": 0,
+   "e": "",
+   "m": 896,
+   "manual": true,
+   "p": 57.18,
+   "t": "2026-12-04T09:30:56.003986+00:00",
+   "title": "bugatti 321-auc30 Botas de forro fríoHombre",
    "v": []
   },
   "B0DWSLJ7HQ": {
@@ -4919,6 +4904,6 @@
  "tg_offset": 511048219,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 5
+  "n": 6
  }
 }
