@@ -49,12 +49,12 @@
   "Perfumes": "2026-12-03T12:30:58.235498+00:00",
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
-  "Portátiles": "2026-12-01T21:20:48.448121+00:00",
+  "Portátiles": "2026-12-04T13:30:57.218571+00:00",
   "Proyectores": "2026-12-03T12:01:12.374977+00:00",
   "Redes y wifi": "2026-12-03T19:45:41.137733+00:00",
   "Relojes": "2026-12-03T09:01:11.189063+00:00",
   "Robots de cocina": "2026-12-03T14:45:40.252770+00:00",
-  "Salud": "2026-12-03T08:01:07.185522+00:00",
+  "Salud": "2026-12-04T13:30:57.218571+00:00",
   "Smartwatch": "2026-12-04T08:30:56.491555+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
   "Tablets": "2026-12-03T20:45:44.281191+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T13:29:38.731817+00:00",
+ "next_at": "2026-12-04T14:00:28.959686+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -204,6 +204,17 @@
    "s": "ofertas",
    "t": "2026-12-02T09:01:50.116743+00:00",
    "title": "LE CREUSET 3-Ply Stainless Steel Sauté Pan with Lid - 24 cm, 96202124001000",
+   "v": []
+  },
+  "B0033XCC34": {
+   "c": "Salud",
+   "d": 32,
+   "e": "🩺",
+   "m": 903,
+   "p": 14.99,
+   "s": "ofertas",
+   "t": "2026-12-04T13:31:42.463551+00:00",
+   "title": "Beurer GS 14 - Báscula de baño de vidrio, vidrio de seguridad, apagado automático, puesta en marcha con sensor vibración, 150 kg / 100 gr, color transparente/ Blanco/ Plateado",
    "v": []
   },
   "B003XUCSNQ": {
@@ -3684,17 +3695,6 @@
    "title": "TempPro TP50 Termómetro Higrometro Digital para Interior",
    "v": []
   },
-  "B0G1M86BG9": {
-   "c": "Aspiradoras",
-   "d": 41,
-   "e": "🧹",
-   "m": 459,
-   "p": 123.49,
-   "s": "ambas",
-   "t": "2026-11-20T13:01:33.405371+00:00",
-   "title": "Aspiradora sin Cable 60KPA 650W 70Mins,Escoba Aspiradora sin Cable",
-   "v": []
-  },
   "B0G2MF3QYY": {
    "c": "Zapatillas",
    "d": 40,
@@ -4779,10 +4779,6 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B07YVNDT1J": {
-   "t": "2026-12-03T13:01:13.764563+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B096KP8CFF": {
    "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4797,10 +4793,6 @@
   },
   "B0B699VBF8": {
    "t": "2026-12-03T16:45:44.412720+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BKL9DMD6": {
-   "t": "2026-12-03T13:01:13.764563+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BT4VRZGV": {
@@ -4874,6 +4866,18 @@
  },
  "reserve": [
   {
+   "a": "B0DLGFT696",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/61isaFa-FXL._AC_UL320_.jpg",
+   "n": 24300,
+   "op": 25.08,
+   "p": 19.94,
+   "r": 4.5,
+   "t": "2026-12-04T13:30:57.218571+00:00",
+   "title": "Healthkeep Balance - Báscula de equilibrio con Bluetooth (alta precisión, 13 indicadores) para Andriod e iOS Max 180 kg/400 lb/28 cm, multicolor"
+  },
+  {
    "a": "B0DC74YRY7",
    "c": "Gatos",
    "e": "🐱",
@@ -4914,6 +4918,6 @@
  "tg_offset": 511048219,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 12
+  "n": 13
  }
 }
