@@ -5717,27 +5717,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "37600261042": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "ASUS TUF Gaming H1 Wireless - Auriculares Gaming inalámbricos (conexión de 2,4 GHz, Sonido 7.1, Compatible con Discord y TeamSpeak, cómodo y Ligero, Compatible ",
-   "asin": "B09HXMKKCM",
-   "disponible": true,
-   "ean": "4711081173960",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "ASUS TUF Gaming H1 Negro Diadema con micrófono Auriculares",
-   "pista": "1974039 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 21,
-   "pp_median": 77.95,
-   "pp_price": 61.95,
-   "t": "2026-11-20T06:35:32.446519+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "37690389189": {
    "ahorro_vs_amazon": 14,
    "amz_low30": null,
@@ -10774,11 +10753,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Impresora fotográfica Canon SELPHY QX20 Color WiFi Blanco",
-   "pista": "2325359 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2241836 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 323.95,
    "pp_price": 136.95,
-   "t": "2026-12-04T00:37:54.739450+00:00",
+   "t": "2026-12-04T06:50:41.694719+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13523,7 +13502,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T06:20:41.803148+00:00",
+ "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -13532,5 +13511,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 11
  },
- "updated": "2026-12-04T06:20:41.803148+00:00"
+ "updated": "2026-12-04T06:50:41.694719+00:00"
 }
