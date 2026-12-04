@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-03T07:30:54.768876+00:00",
-  "Accesorios de móvil": "2026-12-02T14:45:47.871092+00:00",
+  "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
   "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-12-03T14:15:51.445065+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T15:29:41.768414+00:00",
+ "next_at": "2026-12-04T15:56:49.125799+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3454,17 +3454,6 @@
    "title": "Lenovo L27-4e - Monitor FHD 27\" (IPS, HDMI 1.4 - VGA, 16:9, Tasa de Refresco 100 Hz, Tiempo de Respuesta 4ms, 99% sRGB, Montaje VESA 100 mm, Soporte Inclinable) Negro",
    "v": []
   },
-  "B0FKN1WNMS": {
-   "c": "Televisores",
-   "d": 45,
-   "e": "📺",
-   "m": 463,
-   "p": 643.8,
-   "s": "busqueda",
-   "t": "2026-11-20T15:02:08.922380+00:00",
-   "title": "LG 27LX6TDGA - Smart Monitor StanbyMe 2, Pantalla Táctil, QHD, 27\"",
-   "v": []
-  },
   "B0FL32LSR5": {
    "c": "Monitores",
    "d": 28,
@@ -3684,6 +3673,19 @@
    "s": "ofertas",
    "t": "2026-11-26T20:16:44.646414+00:00",
    "title": "TempPro TP50 Termómetro Higrometro Digital para Interior",
+   "v": []
+  },
+  "B0G1SYKS8K": {
+   "c": "Accesorios de móvil",
+   "d": 54,
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/71DLOBZXA6L._AC_UL320_.jpg",
+   "m": 907,
+   "op": 26.99,
+   "p": 12.45,
+   "s": "ambas",
+   "t": "2026-12-04T15:31:37.896999+00:00",
+   "title": "Glangeh Soporte Movil Coche Magnetico Totalmente Metálico Ultra Delgado",
    "v": []
   },
   "B0G2MF3QYY": {
@@ -4887,6 +4889,18 @@
  "renew_day": "2026-12-04",
  "reserve": [
   {
+   "a": "B0CMTSM9PY",
+   "c": "Accesorios de móvil",
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/811ELgDteeL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 29.99,
+   "p": 25.64,
+   "r": 4.3,
+   "t": "2026-12-04T15:30:55.566341+00:00",
+   "title": "EOIWUY 15W Cargador Inalámbrico Coche, Sujeción Automática, 360° Rotación"
+  },
+  {
    "a": "B000C21014",
    "c": "Perfumes",
    "e": "🌸",
@@ -4931,6 +4945,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 16
+  "n": 17
  }
 }

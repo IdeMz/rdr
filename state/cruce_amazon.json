@@ -3255,6 +3255,13 @@
     ]
    }
   },
+  "649528935687": {
+   "a": "B0C3KKY6TL",
+   "t": "2026-12-04T15:30:55.566341+00:00",
+   "title": "Crucial T700 SSD 4TB PCIe Gen5 NVMe M.2 SSD Interno Gaming, hasta 12.400MB/s, Microsoft DirectStorage, Compatibilidad PCIe 4.0, Disco Duro SSD - CT4000T700SSD3",
+   "v": 3,
+   "via": "ean"
+  },
   "649528946560": {
    "a": "B0FP9K9C4T",
    "t": "2026-11-18T13:01:08.331588+00:00",
@@ -4070,6 +4077,21 @@
    "t": "2026-11-17T01:20:27.817734+00:00",
    "title": "Nothing Ear (Open) Auriculares inalambricos Bluetooth con Tecnología Open Sound, Dos micrófonos + Clear Voice por IA, 30 Horas de reproducción de música y EQ av",
    "via": "ean"
+  },
+  "6974608315665": {
+   "a": "",
+   "t": "2026-12-04T15:30:55.566341+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Xiaomi Pad 7 11\" 3.2K 144Hz 8GB/256GB 8850mAh 45W Snapdragon 7+ Gen 3 Azul",
+     "XIAOMI REDMI Pad 2 8+256GB Tablet de 11\" 2.5K Gris Batería de 9000 mAh",
+     "OnePlus Pad Go 2 Wi-Fi,12,1 Pulgadas, 128 GB de Almacenamiento 8 GB de Memoria, Batería 10050 mAh, P"
+    ]
+   }
   },
   "6974958250739": {
    "a": "B0FF1X7VGL",
@@ -5904,6 +5926,28 @@
    "t": "2026-11-29T18:30:55.528961+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "38343972802": {
+   "ean": "6974608315665",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Nubia Pad 3D 8GB/128GB 12,4 pulgadas IPS 120Hz 16MP 9070mAh",
+   "pp_drop": 27,
+   "pp_median": 335.99,
+   "pp_price": 245.99,
+   "t": "2026-12-04T15:30:55.566341+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Xiaomi Pad 7 11\" 3.2K 144Hz 8GB/256GB 8850mAh 45W Snapdragon 7+ Gen 3 Azul",
+     "XIAOMI REDMI Pad 2 8+256GB Tablet de 11\" 2.5K Gris Batería de 9000 mAh",
+     "OnePlus Pad Go 2 Wi-Fi,12,1 Pulgadas, 128 GB de Almacenamiento 8 GB de Memoria, Batería 10050 mAh, P"
+    ]
+   }
   },
   "38383446133": {
    "ahorro_vs_amazon": 14,
@@ -7950,6 +7994,26 @@
    "pp_median": 262.95,
    "pp_price": 205.95,
    "t": "2026-11-22T18:01:40.272854+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "45956991416": {
+   "ahorro_vs_amazon": 12,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 848.97,
+   "amz_title": "Crucial T700 SSD 4TB PCIe Gen5 NVMe M.2 SSD Interno Gaming, hasta 12.400MB/s, Microsoft DirectStorage, Compatibilidad PCIe 4.0, Disco Duro SSD - CT4000T700SSD3",
+   "asin": "B0C3KKY6TL",
+   "disponible": true,
+   "ean": "649528935687",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "12 % por debajo del habitual en Amazon (848.97)",
+   "name": "Crucial T700 4TB NVMe M.2 PCIe 5.0 2280 12400MB/s SSD",
+   "pp_drop": 23,
+   "pp_median": 969.95,
+   "pp_price": 743.94,
+   "t": "2026-12-04T15:30:55.566341+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13508,10 +13572,10 @@
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
-  "no_esta": 20,
-  "oferta_real": 26,
+  "no_esta": 21,
+  "oferta_real": 27,
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T15:01:12.774429+00:00"
+ "updated": "2026-12-04T15:30:55.566341+00:00"
 }
