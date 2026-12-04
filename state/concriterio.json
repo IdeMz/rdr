@@ -18,7 +18,7 @@
   "Climatización": "2026-12-03T19:15:46.065308+00:00",
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
-  "Cuidado de la piel": "2026-12-01T16:45:47.324544+00:00",
+  "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
   "Decoración navideña": "2026-12-03T18:00:23.387363+00:00",
@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-03T13:15:45.398726+00:00",
   "Higiene personal": "2026-12-03T16:45:44.412720+00:00",
   "Iluminación": "2026-12-03T21:30:55.274471+00:00",
-  "Impresoras": "2026-12-02T10:31:02.910775+00:00",
+  "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
   "Juguetes": "2026-11-28T12:31:03.056564+00:00",
   "Lego": "2026-12-03T20:15:44.071276+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T08:58:45.111693+00:00",
+ "next_at": "2026-12-04T09:26:09.570590+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1258,17 +1258,6 @@
    "title": "HYCHIKA 18V Sierra Sable Inalámbrica, Sierra Alternativa de 2 Baterías 2.0Ah, 0-2800 SPM, 2 Hojas de sierra, Cargador Rápido, Luces LED, Ideal para Cortar Madera y Metal",
    "v": []
   },
-  "B08153WM1C": {
-   "c": "Decoración navideña",
-   "d": 22,
-   "e": "🎄",
-   "m": 450,
-   "p": 13.99,
-   "s": "ofertas",
-   "t": "2026-11-20T08:31:24.987247+00:00",
-   "title": "COM-FOUR® 56 piezas Juego de estrellas de paja, estrellas, campanas",
-   "v": []
-  },
   "B081CW6CVX": {
    "c": "Droguería",
    "d": 42,
@@ -2356,6 +2345,17 @@
    "s": "ofertas",
    "t": "2026-11-23T08:31:40.939523+00:00",
    "title": "Mangas de Brazo para Hombres y Mujeres Deporte Compresión Protección",
+   "v": []
+  },
+  "B0CK77HQYC": {
+   "c": "Impresoras",
+   "d": 13,
+   "e": "🖨️",
+   "m": 895,
+   "p": 174.99,
+   "s": "ambas",
+   "t": "2026-12-04T09:02:21.711242+00:00",
+   "title": "Brother DCP-L2627DWE Impresora Láser Monocromo 3en 1, Eficiente Fácil de Configurar y Conectar con Una Impresión Rápida y Sin Errores",
    "v": []
   },
   "B0CL6KNT72": {
@@ -4748,6 +4748,14 @@
    "t": "2026-12-03T18:45:39.922342+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00CD1ZEOQ": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00J8E6GH0": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B014EMPU9A": {
    "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4766,6 +4774,14 @@
   },
   "B075Y6SRMG": {
    "t": "2026-12-03T11:30:54.267322+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07HMGVSWQ": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07N74F8NP": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07TFGZ33M": {
@@ -4812,12 +4828,20 @@
    "t": "2026-12-03T11:30:54.267322+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D1GMN61F": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D94DKL8F": {
    "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DDCQ72W6": {
    "t": "2026-12-03T14:45:40.252770+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DH595MYF": {
+   "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DJFJFFKG": {
@@ -4880,6 +4904,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 4
+  "n": 5
  }
 }
