@@ -40,6 +40,7 @@ import feed
 import aliexpress
 import review
 import crossamz
+import webfeed
 import manual
 import pricehist
 import storeposts
@@ -325,6 +326,9 @@ class Channel:
     # Caducidades a recordar por privado: {"Token de GitHub (PAT)": "2027-12-04"}. Avisa a 14, 7, 3, 2 y 1 dias,
     # el dia que caduca y cada dia despues hasta que cambies la fecha.
     renewals: dict = field(default_factory=dict)
+    # Fichero para la web (state/ofertas_web.json) con las ofertas de los ultimos N dias; 0 = no se genera.
+    web_feed_days: int = 0
+    web_telegram: str = ""  # usuario publico del canal (t.me/<usuario>/<mensaje>) para enlazar cada publicacion
     # Al pulsar "Publicar" en una vista previa, la oferta entra en una cola y sale en el siguiente hueco del ritmo
     # normal (no al momento). false = se publica nada mas pulsar.
     manual_queue: bool = False
@@ -380,6 +384,8 @@ def load_channel(path: Path) -> Channel:
         raise ConfigError(f"{path.name}: 'store_max_delivery_days' debe ser al menos 1")
     if not isinstance(ch.renewals, dict) or any(not isinstance(k, str) or not k.strip() for k in ch.renewals):
         raise ConfigError(f"{path.name}: 'renewals' debe ser {{\"nombre\": \"AAAA-MM-DD\"}}")
+    if not 0 <= ch.web_feed_days <= 90:
+        raise ConfigError(f"{path.name}: 'web_feed_days' debe estar entre 0 y 90")
     for name, when in ch.renewals.items():
         try:
             date.fromisoformat(when)
@@ -1776,6 +1782,16 @@ def maybe_send_x_copy(
 # --------------------------------------------------------------------------
 
 
+def _web_extra(p: Product) -> dict:
+    """Datos que solo usa la web (precio anterior y foto): se guardan con cada publicacion."""
+    out = {}
+    if p.old_price and p.price and p.old_price > p.price:
+        out["op"] = p.old_price
+    if p.image:
+        out["img"] = p.image
+    return out
+
+
 def product_to_dict(p: Product, cat: dict | None, now: datetime) -> dict:
     return {
         "a": p.asin, "title": p.title[:200], "p": p.price, "op": p.old_price, "r": p.rating,
@@ -1953,6 +1969,7 @@ def handle_offer_action(
     state[asin] = {
         "t": now.isoformat(), "title": p.title[:200], "p": p.price, "d": p.discount,
         "c": item.get("c", ""), "e": item.get("e", ""), "m": msg_id, "v": [], "manual": True,
+        **_web_extra(p),
     }
     next_post = now + timedelta(minutes=random.uniform(ch.interval_min, ch.interval_max))
     save_state(state_path, state, next_at=next_post, rejected=load_rejected(state_path, now), cats=load_cats(state_path))
@@ -2371,7 +2388,7 @@ def _post_manual(ch: Channel, state_path: Path, state: dict, p: Product, tag: st
             return False
         msg_id = None
     state[asin] = {"t": now.isoformat(), "title": p.title[:200], "p": p.price, "d": p.discount, "c": "", "e": "",
-                   "m": msg_id, "v": [], "manual": True}
+                   "m": msg_id, "v": [], "manual": True, **_web_extra(p)}
     if p.url:
         state[asin].update(u=p.url, st=p.store)
     next_post = now + timedelta(minutes=random.uniform(ch.interval_min, ch.interval_max))
@@ -2626,7 +2643,7 @@ def _publish_store_candidate(ch: Channel, state_path: Path, state: dict, state_d
         log.warning("%s: envio sin confirmar (%s); se da por publicado para no repetirlo", ch.name, exc)
         msg_id = None
     state[p.asin] = {"t": now.isoformat(), "title": p.title[:200], "p": p.price, "d": p.discount, "c": "", "e": "",
-                     "m": msg_id, "v": [], "u": p.url, "st": label, "auto": True}
+                     "m": msg_id, "v": [], "u": p.url, "st": label, "auto": True, **_web_extra(p)}
     next_post = now + timedelta(minutes=random.uniform(ch.interval_min, ch.interval_max))
     save_state(state_path, state, next_at=next_post, rejected=load_rejected(state_path, now), cats=load_cats(state_path))
     if cand["store"] == "aliexpress" and cand.get("rid"):
@@ -3233,6 +3250,7 @@ def run_channel(
             "e": cat.get("emoji", ""),
             "m": msg_id,
             "v": [],
+            **_web_extra(p),
         }
         if p.via:
             state[p.asin]["s"] = p.via
@@ -3341,6 +3359,20 @@ def collect_aliexpress() -> None:
         log.error("aliexpress: error inesperado %s: %s", type(exc).__name__, scrub(str(exc)))
 
 
+def update_web_feed(ch: Channel, now: datetime, state_dir: Path | None = None) -> bool:
+    """Rehace state/ofertas_web.json con lo publicado. Nunca lanza errores: la web es un extra."""
+    state_dir = state_dir or ROOT / "state"
+    try:
+        posted = _read_state_file(state_dir / f"{ch.name}.json").get("posted") or {}
+        changed = webfeed.update(state_dir / webfeed.FILE, posted, now, ch.web_feed_days, ch.web_telegram)
+    except Exception as exc:
+        log.warning("%s: no se pudo actualizar el fichero de la web (%s)", ch.name, type(exc).__name__)
+        return False
+    if changed:
+        log.info("%s: fichero de la web actualizado", ch.name)
+    return changed
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     group = ap.add_mutually_exclusive_group(required=True)
@@ -3401,6 +3433,8 @@ def main(argv: list[str] | None = None) -> int:
                     )
                 except Exception:
                     pass
+        if ch is not None and ch.web_feed_days and not (args.dry_run or args.html):
+            update_web_feed(ch, datetime.now(timezone.utc))
     return 1 if failed else 0
 
 
