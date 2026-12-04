@@ -435,6 +435,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "0199642899322": {
+   "a": "B0GR5129Y7",
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "title": "Polycom HP Poly Mission 810 Auricular USB-C Mono con Cancelación Activa de Ruido (ANC), Aíslate del Ruido y Concéntrate, Micrófono con cancelación de Ruido con ",
+   "v": 3,
+   "via": "nombre"
+  },
   "0199896824279": {
    "a": "",
    "t": "2026-12-03T11:01:14.024576+00:00",
@@ -1273,6 +1280,13 @@
      "Bose QuietComfort Headphones, Auriculares inalámbricos con cancelación de ruido, Auriculares de diad"
     ]
    }
+  },
+  "19048232373": {
+   "a": "B0BNBV8HG6",
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "title": "Kenwood UBZ-LJ9SET ricetrasmittente Nero, Giallo (KENWOOD UBZ-LJ95 PMR446 RADIO TWIN PACK)",
+   "v": 3,
+   "via": "modelo"
   },
   "19048241368": {
    "a": "B0DMPCFZL1",
@@ -4920,6 +4934,13 @@
    "a": "B0B5GHCHWV",
    "t": "2026-11-27T20:45:38.822386+00:00",
    "title": "Tristar Sandwichera 3 en 1, Placas Extraíbles, 2 Porciones, 750 W",
+   "v": 3,
+   "via": "ean"
+  },
+  "8713016002945": {
+   "a": "B00ZCL48SW",
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "title": "Tristar Freidora, 1,5 L, 1000 W, Termostato Regulable hasta 190 °C",
    "v": 3,
    "via": "ean"
   },
@@ -8747,6 +8768,26 @@
      "(sin resultados)"
     ]
    }
+  },
+  "46165552203": {
+   "ahorro_vs_amazon": 42,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 112.99,
+   "amz_title": "Polycom HP Poly Mission 810 Auricular USB-C Mono con Cancelación Activa de Ruido (ANC), Aíslate del Ruido y Concéntrate, Micrófono con cancelación de Ruido con ",
+   "asin": "B0GR5129Y7",
+   "disponible": true,
+   "ean": "0199642899322",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "42 % por debajo del habitual en Amazon (112.99)",
+   "name": "HP Poly Mission 815 Mono Negro Diadema ANC con micrófono Auriculares",
+   "pp_drop": 38,
+   "pp_median": 106.99,
+   "pp_price": 65.95,
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46186022547": {
    "ahorro_vs_amazon": 1,
@@ -12792,6 +12833,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46693748041": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 57.89,
+   "amz_title": "Kenwood UBZ-LJ9SET ricetrasmittente Nero, Giallo (KENWOOD UBZ-LJ95 PMR446 RADIO TWIN PACK)",
+   "asin": "B0BNBV8HG6",
+   "disponible": true,
+   "ean": "19048232373",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 57.89 frente a 59.96",
+   "name": "Walkie Talkie Kenwood 32 Canales Pack 2 UBZ-LJ9SET",
+   "pp_drop": 39,
+   "pp_median": 99.0,
+   "pp_price": 59.96,
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46693748466": {
    "ahorro_vs_amazon": 35,
    "amz_low30": null,
@@ -12873,6 +12934,27 @@
    "t": "2026-11-20T14:30:58.924631+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46789633915": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Tristar Freidora, 1,5 L, 1000 W, Termostato Regulable hasta 190 °C",
+   "asin": "B00ZCL48SW",
+   "disponible": true,
+   "ean": "8713016002945",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "TriStar FR-6941 1000W 1,5L Freidora",
+   "pista": "2382542 bytes; 32 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 44,
+   "pp_median": 67.95,
+   "pp_price": 37.95,
+   "t": "2026-12-04T02:05:29.203063+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46853995958": {
    "ahorro_vs_amazon": 18,
@@ -13106,14 +13188,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T01:50:36.427312+00:00",
+ "night_at": "2026-12-04T02:05:29.203063+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 21,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 28,
+  "oferta_real": 29,
   "pvpr_inflado": 6,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-04T01:50:36.427312+00:00"
+ "updated": "2026-12-04T02:05:29.203063+00:00"
 }
