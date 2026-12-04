@@ -1394,6 +1394,13 @@
    "v": 3,
    "via": "ean"
   },
+  "195950470789": {
+   "a": "B0FQGVZCKB",
+   "t": "2026-12-04T16:01:10.089818+00:00",
+   "title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 42 mm y Correa Deportiva Gris Piedra-Talla S/M.Calidad del Sueño,monitores de entreno y Salud,",
+   "v": 3,
+   "via": "ean"
+  },
   "195950476798": {
    "a": "B0FQG21TCY",
    "t": "2026-11-30T11:01:12.886236+00:00",
@@ -4405,6 +4412,13 @@
    "a": "B0HC3KVK2G",
    "t": "2026-11-23T22:50:30.310943+00:00",
    "title": "HONOR Projector Air Pro N5 Proyector Portátil Blanco (White)",
+   "v": 3,
+   "via": "ean"
+  },
+  "714346345823": {
+   "a": "B0DBRDZB7J",
+   "t": "2026-12-04T16:01:10.089818+00:00",
+   "title": "Bowers & Wilkins Pi6 Auriculares inalámbricos True Wireless con Bluetooth, aptX, cancelación de Ruido Activa y micrófonos Integrados - Cloud Grey",
    "v": 3,
    "via": "ean"
   },
@@ -10613,6 +10627,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46265356492": {
+   "ahorro_vs_amazon": 11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 679.0,
+   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 42 mm y Correa Deportiva Gris Piedra-Talla S/M.Calidad del Sueño,monitores de entreno y Salud,",
+   "asin": "B0FQGVZCKB",
+   "disponible": true,
+   "ean": "195950470789",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "11 % por debajo del habitual en Amazon (679.00)",
+   "name": "Apple Watch Series 11 GPS 42mm Titanio sin Cellular NFC 38h 50m",
+   "pp_drop": 23,
+   "pp_median": 776.99,
+   "pp_price": 600.95,
+   "t": "2026-12-04T16:01:10.089818+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46265356496": {
    "ahorro_vs_amazon": 8,
    "amz_low30": null,
@@ -12942,6 +12976,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144946": {
+   "ahorro_vs_amazon": 33,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 207.38,
+   "amz_title": "Bowers & Wilkins Pi6 Auriculares inalámbricos True Wireless con Bluetooth, aptX, cancelación de Ruido Activa y micrófonos Integrados - Cloud Grey",
+   "asin": "B0DBRDZB7J",
+   "disponible": true,
+   "ean": "714346345823",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "33 % por debajo del habitual en Amazon (207.38)",
+   "name": "Auriculares Bowers & Wilkins Pi6 Cancelación de Ruido TWS Bluetooth 5.4 Gris nube",
+   "pp_drop": 30,
+   "pp_median": 199.0,
+   "pp_price": 139.95,
+   "t": "2026-12-04T16:01:10.089818+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144954": {
    "ahorro_vs_amazon": -11,
    "amz_low30": null,
@@ -13573,9 +13627,9 @@
   "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 27,
+  "oferta_real": 29,
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T15:30:55.566341+00:00"
+ "updated": "2026-12-04T16:01:10.089818+00:00"
 }
