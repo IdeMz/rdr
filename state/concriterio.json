@@ -46,7 +46,7 @@
   "Oficina": "2026-12-03T18:45:39.922342+00:00",
   "Patinetes": "2026-12-04T13:01:12.940283+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
-  "Perfumes": "2026-12-03T12:30:58.235498+00:00",
+  "Perfumes": "2026-12-04T15:01:12.774429+00:00",
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
@@ -67,13 +67,26 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T14:58:56.715179+00:00",
+ "next_at": "2026-12-04T15:29:41.768414+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
   "t": "2026-12-04T12:45:40.097137+00:00"
  },
  "posted": {
+  "9790781261": {
+   "c": "Perfumes",
+   "d": 31,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/51FVRmFx-VL._AC_UL320_.jpg",
+   "m": 906,
+   "op": 45.9,
+   "p": 31.78,
+   "s": "ofertas",
+   "t": "2026-12-04T15:02:02.772936+00:00",
+   "title": "Azzaro Chrome, Agua de Colonia en Vaporizador Spray para Hombre, Fragancia Cítrica Fresca",
+   "v": []
+  },
   "B0001IW8TW": {
    "c": "Herramientas",
    "d": 25,
@@ -710,17 +723,6 @@
    "s": "ambas",
    "t": "2026-12-03T11:01:41.838292+00:00",
    "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
-   "v": []
-  },
-  "B01N1UX8RW": {
-   "c": "Salud",
-   "d": 30,
-   "e": "🩺",
-   "m": 462,
-   "p": 20.99,
-   "s": "ambas",
-   "t": "2026-11-20T14:31:37.380530+00:00",
-   "title": "RENPHO Bascula Grasa Corporal y Muscular con App, 13 Métricas, Elis 1",
    "v": []
   },
   "B01N9XZ7Z4": {
@@ -4801,6 +4803,10 @@
    "t": "2026-12-04T07:30:55.571395+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BX1QR2PC": {
+   "t": "2026-12-04T15:01:12.774429+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CB61LTQM": {
    "t": "2026-12-04T13:01:12.940283+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4809,12 +4815,12 @@
    "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D94DKL8F": {
-   "t": "2026-12-03T16:45:44.412720+00:00",
+  "B0D4R2DVLR": {
+   "t": "2026-12-04T15:01:12.774429+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DDCQ72W6": {
-   "t": "2026-12-03T14:45:40.252770+00:00",
+  "B0D94DKL8F": {
+   "t": "2026-12-03T16:45:44.412720+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DH595MYF": {
@@ -4881,6 +4887,18 @@
  "renew_day": "2026-12-04",
  "reserve": [
   {
+   "a": "B000C21014",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/51LZc1JLNJL._AC_UL320_.jpg",
+   "n": 14400,
+   "op": 21.84,
+   "p": 19.29,
+   "r": 4.5,
+   "t": "2026-12-04T15:01:12.774429+00:00",
+   "title": "Cacharel"
+  },
+  {
    "a": "B0DLGFT696",
    "c": "Salud",
    "e": "🩺",
@@ -4909,6 +4927,6 @@
  "tg_offset": 511048219,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 15
+  "n": 16
  }
 }
