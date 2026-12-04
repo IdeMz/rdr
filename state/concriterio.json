@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
-  "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
+  "Cámaras de seguridad": "2026-12-04T21:10:41.430645+00:00",
   "Decoración navideña": "2026-12-03T18:00:23.387363+00:00",
   "Domótica": "2026-12-04T14:01:06.225121+00:00",
   "Droguería": "2026-12-03T16:15:40.459926+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T21:06:20.637135+00:00",
+ "next_at": "2026-12-04T21:37:12.100637+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2543,6 +2543,19 @@
    "title": "Philips 2000 Airfryer - Freidora de Aire 6,2L, 13 opciones, Táctil, Negro",
    "v": []
   },
+  "B0CWY22136": {
+   "c": "Cámaras de seguridad",
+   "d": 47,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/71keXNUzfXL._AC_UL320_.jpg",
+   "m": 919,
+   "op": 35.99,
+   "p": 18.99,
+   "s": "ambas",
+   "t": "2026-12-04T21:11:07.586111+00:00",
+   "title": "SYMYNELEC Cámara de Vigilancia WiFi Interior 2K 4MP, 5GHz/2,4GHz, 360°",
+   "v": []
+  },
   "B0CX9CT3ZF": {
    "c": "Monitores",
    "d": 31,
@@ -4746,19 +4759,6 @@
    "title": "Microsoft Surface Pro 11 Copilot+ PC Snapdragon X Elite 13 pulgadas 16GB/512GB Arena PixelSense Flow 120Hz",
    "u": "https://www.awin1.com/pclick.php?p=46599143208&a=3134713&m=77138",
    "v": []
-  },
-  "pp:46772243198": {
-   "auto": true,
-   "c": "",
-   "d": 18,
-   "e": "",
-   "m": 475,
-   "p": 819.0,
-   "st": "POWERPLANET",
-   "t": "2026-11-20T21:01:07.003652+00:00",
-   "title": "Monitor gaming ASUS ROG Swift OLED 31.5 pulgadas QD-OLED 240Hz 4K Negro PG32UCDMZ",
-   "u": "https://www.awin1.com/pclick.php?p=46772243198&a=3134713&m=77138",
-   "v": []
   }
  },
  "problem": {},
@@ -4967,6 +4967,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 27
+  "n": 28
  }
 }
