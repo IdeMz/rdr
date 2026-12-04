@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-04T14:01:06.225121+00:00",
   "Climatización": "2026-12-03T19:15:46.065308+00:00",
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
-  "Componentes PC": "2026-12-03T12:01:12.374977+00:00",
+  "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
   "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
@@ -41,7 +41,7 @@
   "Menaje de cocina": "2026-12-04T16:01:10.089818+00:00",
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
   "Monitores": "2026-12-04T11:01:09.352288+00:00",
-  "Móviles": "2026-12-03T08:01:07.185522+00:00",
+  "Móviles": "2026-12-04T19:10:43.178525+00:00",
   "Nutrición deportiva": "2026-12-03T13:45:43.147414+00:00",
   "Oficina": "2026-12-03T18:45:39.922342+00:00",
   "Patinetes": "2026-12-04T13:01:12.940283+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T19:05:45.286227+00:00",
+ "next_at": "2026-12-04T19:38:31.274621+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2949,6 +2949,19 @@
    "title": "Colgate Total Prevención Activa Cuidado de Encías 4x75ml",
    "v": []
   },
+  "B0DP66HG7W": {
+   "c": "Componentes PC",
+   "d": 42,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71i6bBc1H8L._AC_UL320_.jpg",
+   "m": 915,
+   "op": 142.95,
+   "p": 82.95,
+   "s": "busqueda",
+   "t": "2026-12-04T19:11:41.760763+00:00",
+   "title": "Seasonic PC-Netzteil FocuS-GX-850-V4-White / Focus GX-850 Wei?",
+   "v": []
+  },
   "B0DQ5WMN4H": {
    "c": "Videojuegos",
    "d": 52,
@@ -4678,19 +4691,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46239687762&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599140093": {
-   "auto": true,
-   "c": "",
-   "d": 41,
-   "e": "",
-   "m": 471,
-   "p": 358.99,
-   "st": "POWERPLANET",
-   "t": "2026-11-20T19:01:07.591956+00:00",
-   "title": "Monitor gaming MSI MAG 274QPFDE X30MV 27 pulgadas 300Hz WQHD Rapid VA Negro",
-   "u": "https://www.awin1.com/pclick.php?p=46599140093&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599140243": {
    "auto": true,
    "c": "",
@@ -4759,10 +4759,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00552K0GM": {
-   "t": "2026-12-03T18:45:39.922342+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00CD1ZEOQ": {
    "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4813,10 +4809,6 @@
   },
   "B096KP8CFF": {
    "t": "2026-12-04T18:32:04.549352+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BT4VRZGV": {
-   "t": "2026-12-03T18:45:39.922342+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BV6JGPTG": {
@@ -4871,8 +4863,16 @@
    "t": "2026-12-04T14:30:58.003757+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GPDRTBFQ": {
+   "t": "2026-12-04T19:10:43.178525+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GTVCKZNM": {
    "t": "2026-12-04T08:30:56.491555+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GZHSTD1S": {
+   "t": "2026-12-04T19:10:43.178525+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HJZ33LR5": {
@@ -4898,6 +4898,18 @@
  },
  "renew_day": "2026-12-04",
  "reserve": [
+  {
+   "a": "B00KDC1PK4",
+   "c": "Componentes PC",
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71dGpOLDeaL._AC_UY218_.jpg",
+   "n": 368,
+   "op": 12.09,
+   "p": 8.71,
+   "r": 4.6,
+   "t": "2026-12-04T19:10:43.178525+00:00",
+   "title": "StarTech Alargador Alimentación 1m, C14 a C13, 10A, 18AWG, Negro (PXT1001M)"
+  },
   {
    "a": "B0GLYJF28Q",
    "c": "Proyectores",
@@ -4943,6 +4955,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 23
+  "n": 24
  }
 }
