@@ -857,6 +857,13 @@
     ]
    }
   },
+  "0766907026092": {
+   "a": "B0D2ZC9KCH",
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "title": "ViewSonic LS741HD",
+   "v": 3,
+   "via": "ean"
+  },
   "0766907027891": {
    "a": "B0CMPW1698",
    "t": "2026-11-13T11:40:39.260187+00:00",
@@ -1777,6 +1784,13 @@
    "a": "B0CJ3H9XD9",
    "t": "2026-12-03T12:30:58.235498+00:00",
    "title": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
+   "v": 3,
+   "via": "ean"
+  },
+  "4548736164215": {
+   "a": "B0FDBFDWLD",
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "title": "Sony WF-C710N Auriculares Inalámbricos con Cancelación de Ruido, Blanco",
    "v": 3,
    "via": "ean"
   },
@@ -4522,6 +4536,21 @@
    "title": "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
    "v": 3,
    "via": "ean"
+  },
+  "840493613741": {
+   "a": "",
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Moto Buds 2 Violet Ice"
+    ],
+    "nombre": [
+     "Moto Buds 2 Violet Ice",
+     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
+     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist"
+    ]
+   }
   },
   "8421078040040": {
    "a": "B0FY3RB7T8",
@@ -11234,6 +11263,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599141564": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1703.9,
+   "amz_title": "ViewSonic LS741HD",
+   "asin": "B0D2ZC9KCH",
+   "disponible": true,
+   "ean": "0766907026092",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (1703.90)",
+   "name": "ViewSonic Láser Full HD 1080p 5000 lúmenes ANSI DLP LS741HD altavoz 15W 30dB Proyector",
+   "pp_drop": 23,
+   "pp_median": 1808.95,
+   "pp_price": 1400.95,
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599141672": {
    "ean": "6977390120516",
    "lista": "candidates",
@@ -12217,6 +12266,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144407": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 68.6,
+   "amz_title": "Sony WF-C710N Auriculares Inalámbricos con Cancelación de Ruido, Blanco",
+   "asin": "B0FDBFDWLD",
+   "disponible": true,
+   "ean": "4548736164215",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 68.60 frente a 71.95",
+   "name": "Sony WF-C710N Blanco TWS ANC Bluetooth 5.3 40h IPX4 Auriculares inalámbricos",
+   "pp_drop": 39,
+   "pp_median": 117.95,
+   "pp_price": 71.95,
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144431": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -12376,6 +12445,28 @@
    "t": "2026-12-03T13:01:13.764563+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599144998": {
+   "ean": "840493613741",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Motorola Moto Buds 2 Violeta TWS ANC Bluetooth 6.0 48h IP54 Auriculares inalámbricos",
+   "pp_drop": 49,
+   "pp_median": 60.95,
+   "pp_price": 30.95,
+   "t": "2026-12-04T01:00:30.170007+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Moto Buds 2 Violet Ice"
+    ],
+    "nombre": [
+     "Moto Buds 2 Violet Ice",
+     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
+     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist"
+    ]
+   }
   },
   "46599145050": {
    "ahorro_vs_amazon": -31,
@@ -12860,14 +12951,14 @@
    }
   }
  },
- "night_at": "2026-12-04T00:37:54.739450+00:00",
+ "night_at": "2026-12-04T01:00:30.170007+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 20,
-  "oferta_real": 26,
+  "no_esta": 21,
+  "oferta_real": 27,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-04T00:37:54.739450+00:00"
+ "updated": "2026-12-04T01:00:30.170007+00:00"
 }
