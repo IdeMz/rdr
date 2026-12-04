@@ -9,7 +9,7 @@
   "Auriculares": "2026-12-03T15:46:02.165845+00:00",
   "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
-  "Bricolaje": "2026-12-03T11:01:14.024576+00:00",
+  "Bricolaje": "2026-12-04T18:01:09.774593+00:00",
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
   "Café y cápsulas": "2026-12-03T18:00:23.387363+00:00",
   "Camping y montaña": "2026-12-04T10:01:10.871991+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T17:58:30.080880+00:00",
+ "next_at": "2026-12-04T18:28:29.221296+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -217,6 +217,19 @@
    "s": "ofertas",
    "t": "2026-12-02T09:01:50.116743+00:00",
    "title": "LE CREUSET 3-Ply Stainless Steel Sauté Pan with Lid - 24 cm, 96202124001000",
+   "v": []
+  },
+  "B002YXGACI": {
+   "c": "Bricolaje",
+   "d": 42,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/71Negq50i3L._AC_UL320_.jpg",
+   "m": 912,
+   "op": 22.0,
+   "p": 12.7,
+   "s": "ofertas",
+   "t": "2026-12-04T18:02:20.189491+00:00",
+   "title": "Tayg Maleta para herramienta eléctrica n. 42, Verde, Transparente, Amarillo, 385 x 330 x 130 mm",
    "v": []
   },
   "B0033XCC34": {
@@ -888,17 +901,6 @@
    "s": "ofertas",
    "t": "2026-12-01T07:01:43.755995+00:00",
    "title": "12V 30A Fuente de alimentación DC 30A 360W Adaptador Transformador Alimentación Conmutada para Impresoras 3D, CCTV, Tira LED Luces, Industrial",
-   "v": []
-  },
-  "B07CTR4CPW": {
-   "c": "Relojes",
-   "d": 40,
-   "e": "🕰️",
-   "m": 468,
-   "p": 98.96,
-   "s": "ofertas",
-   "t": "2026-11-20T17:31:29.315166+00:00",
-   "title": "Pyper Watch for Women",
    "v": []
   },
   "B07FK76SLQ": {
@@ -4769,8 +4771,16 @@
    "t": "2026-12-03T19:15:46.065308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01MQRYBHY": {
-   "t": "2026-12-03T18:00:23.387363+00:00",
+  "B01M8G4JVD": {
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B06XCBPFRN": {
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B06XCP1XFP": {
+   "t": "2026-12-04T18:01:09.774593+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B072FGV2YH": {
@@ -4801,10 +4811,6 @@
    "t": "2026-12-04T16:30:58.040793+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09FZF3TQH": {
-   "t": "2026-12-03T17:45:42.625176+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BT4VRZGV": {
    "t": "2026-12-03T18:45:39.922342+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4831,10 +4837,6 @@
   },
   "B0DH595MYF": {
    "t": "2026-12-04T09:01:08.846075+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DJFJFFKG": {
-   "t": "2026-12-03T17:45:42.625176+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DLKK4QQV": {
@@ -4933,6 +4935,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 21
+  "n": 22
  }
 }

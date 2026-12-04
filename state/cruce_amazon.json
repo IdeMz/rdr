@@ -3598,6 +3598,13 @@
    "title": "Montre connectée Huawei Watch 5 42 mm Bluetooth Beige avec bracelet en fluoroélastomère Beige",
    "via": "ean"
   },
+  "6942103169236": {
+   "a": "B0FK9KK3H4",
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "title": "Huawei Reloj Inteligente Watch Ultimate 2, GPS, Caja de Metal líquido a Base de circonio, Reloj de Buceo de 150 Metros, comunicación subacuática basada en Sonar",
+   "v": 3,
+   "via": "ean"
+  },
   "6942103178733": {
    "a": "B0G49SJTZT",
    "t": "2026-11-14T05:50:24.845085+00:00",
@@ -5318,6 +5325,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8806095465173": {
+   "a": "B0CXY22YM4",
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "title": "Samsung Altavoz HW-LS60D/ZF Bluetooth y Q-Symphony",
+   "v": 3,
+   "via": "ean"
+  },
   "8806095660981": {
    "a": "B0D4B3616C",
    "t": "2026-11-25T16:30:57.642581+00:00",
@@ -6588,6 +6602,26 @@
    "t": "2026-11-27T23:05:26.359502+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "43341545411": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 849.0,
+   "amz_title": "Huawei Reloj Inteligente Watch Ultimate 2, GPS, Caja de Metal líquido a Base de circonio, Reloj de Buceo de 150 Metros, comunicación subacuática basada en Sonar",
+   "asin": "B0FK9KK3H4",
+   "disponible": true,
+   "ean": "6942103169236",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 1000.95 en PowerPlanet, pero en Amazon suele estar a 849.00",
+   "name": "Huawei Watch Ultimate 2 Azul/Blanco 1,5 pulgadas AMOLED GPS NFC 5 días 20ATM IP69",
+   "pp_drop": 22,
+   "pp_median": 1000.95,
+   "pp_price": 778.95,
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "43856947347": {
    "ahorro_vs_amazon": 21,
@@ -9005,6 +9039,26 @@
      "(sin resultados)"
     ]
    }
+  },
+  "46165550597": {
+   "ahorro_vs_amazon": 1,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 229.0,
+   "amz_title": "Samsung Altavoz HW-LS60D/ZF Bluetooth y Q-Symphony",
+   "asin": "B0CXY22YM4",
+   "disponible": true,
+   "ean": "8806095465173",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 229.00 frente a 226.95",
+   "name": "Samsung Music Frame HW-LS60D Dolby Atmos 2.0 Negro WiFi Altavoz Bluetooth 5.2",
+   "pp_drop": 27,
+   "pp_median": 310.99,
+   "pp_price": 226.95,
+   "t": "2026-12-04T18:01:09.774593+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46165551706": {
    "ean": "3838783014481",
@@ -13611,12 +13665,12 @@
  },
  "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
-  "amazon_mas_barato": 30,
+  "amazon_mas_barato": 31,
   "dudoso": 0,
   "no_esta": 21,
   "oferta_real": 29,
-  "pvpr_inflado": 4,
+  "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-04T17:31:11.982161+00:00"
+ "updated": "2026-12-04T18:01:09.774593+00:00"
 }
