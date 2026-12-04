@@ -1,5 +1,12 @@
 {
  "ean_asin": {
+  "0017817848831": {
+   "a": "B0D1CQGFDR",
+   "t": "2026-12-04T12:01:07.597202+00:00",
+   "title": "Bose SoundLink Max, Altavoz portátil con bluetooth para exterior con graves potentes, Resistente al agua estéreo con Bluetooth y conexión USB-C, Hasta 20 h de a",
+   "v": 3,
+   "via": "ean"
+  },
   "0017817854757": {
    "a": "B0GXWFVKT5",
    "t": "2026-11-14T01:20:25.760497+00:00",
@@ -5751,6 +5758,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "38123582600": {
+   "ahorro_vs_amazon": -18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 289.9,
+   "amz_title": "Bose SoundLink Max, Altavoz portátil con bluetooth para exterior con graves potentes, Resistente al agua estéreo con Bluetooth y conexión USB-C, Hasta 20 h de a",
+   "asin": "B0D1CQGFDR",
+   "disponible": true,
+   "ean": "0017817848831",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 289.90 frente a 340.95",
+   "name": "Bose SoundLink Max Azul 20h IP67 entrada AUX Altavoz Bluetooth",
+   "pp_drop": 44,
+   "pp_median": 606.95,
+   "pp_price": 340.95,
+   "t": "2026-12-04T12:01:07.597202+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "38135637657": {
    "ahorro_vs_amazon": 36,
    "amz_low30": null,
@@ -6895,26 +6922,6 @@
    "t": "2026-11-25T23:05:27.756853+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "45243451754": {
-   "ahorro_vs_amazon": -1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 170.0,
-   "amz_title": "Epson Impresora DE Tickets S0224874 TÉRMICA TM-T20III C31CH51011 Negra - Velocidad 250MM/S - Caracteres ANK - USB - RS232 - Apertura DE C",
-   "asin": "B07Y59V9LP",
-   "disponible": true,
-   "ean": "8715946669649",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 170.00 frente a 171.78",
-   "name": "Epson TM-T20III USB+Serial Impresora térmica",
-   "pp_drop": 35,
-   "pp_median": 264.95,
-   "pp_price": 171.78,
-   "t": "2026-11-20T12:01:02.865312+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45283480475": {
    "ahorro_vs_amazon": 17,
@@ -11604,22 +11611,22 @@
    }
   },
   "46599141331": {
-   "ahorro_vs_amazon": -141,
+   "ahorro_vs_amazon": -178,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 149.99,
+   "amz_price": 129.99,
    "amz_title": "Anker eufy HomeBase 3, S380 Memoria expandibl, Para cámara de vigilancia",
    "asin": "B0BJ6PGFPM",
    "disponible": true,
    "ean": "0194644243814",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 149.99 frente a 361.99",
+   "motivo": "Amazon 129.99 frente a 361.99",
    "name": "Cámara de Vigilancia Eufy SoloCam E42 + HomeBase S380 WiFi 4K Exterior IP65 Blanco",
    "pp_drop": 42,
    "pp_median": 619.0,
    "pp_price": 361.99,
-   "t": "2026-12-02T10:31:02.910775+00:00",
+   "t": "2026-12-04T12:01:07.597202+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13512,12 +13519,12 @@
  },
  "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
-  "amazon_mas_barato": 29,
+  "amazon_mas_barato": 30,
   "dudoso": 1,
   "no_esta": 20,
   "oferta_real": 23,
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T11:30:54.591638+00:00"
+ "updated": "2026-12-04T12:01:07.597202+00:00"
 }

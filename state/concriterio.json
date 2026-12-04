@@ -34,7 +34,7 @@
   "Iluminación": "2026-12-03T21:30:55.274471+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
-  "Juguetes": "2026-11-28T12:31:03.056564+00:00",
+  "Juguetes": "2026-12-04T12:01:07.597202+00:00",
   "Lego": "2026-12-03T20:15:44.071276+00:00",
   "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
   "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T11:58:34.011896+00:00",
+ "next_at": "2026-12-04T12:30:14.695892+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -464,6 +464,17 @@
    "s": "ambas",
    "t": "2026-12-02T07:01:47.730065+00:00",
    "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
+   "v": []
+  },
+  "B00TQPVIHY": {
+   "c": "Juguetes",
+   "d": 35,
+   "e": "🧸",
+   "m": 901,
+   "p": 16.1,
+   "s": "ofertas",
+   "t": "2026-12-04T12:01:37.876155+00:00",
+   "title": "Zoch - Spinderella, Juego de Reflejos (601105077) (versión en alemán)",
    "v": []
   },
   "B00XA6O95I": {
@@ -970,17 +981,6 @@
    "s": "ambas",
    "t": "2026-11-27T12:36:08.346185+00:00",
    "title": "Philips Lumea serie 8000, dispositivo de depilación IPL, alternativa de depilación láser, tecnología SenseIQ, 4 accesorios para el cuerpo, lápiz recortador compacto satén, BRI949/00",
-   "v": []
-  },
-  "B07JHL9L89": {
-   "c": "Zapatillas",
-   "d": 40,
-   "e": "👟",
-   "m": 456,
-   "p": 48.15,
-   "s": "ambas",
-   "t": "2026-11-20T11:31:25.525079+00:00",
-   "title": "Crestwood, Zapatillas De Senderismo Y Trekking para Hombre",
    "v": []
   },
   "B07JHP1K81": {
@@ -4929,6 +4929,6 @@
  "tg_offset": 511048219,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 10
+  "n": 11
  }
 }
