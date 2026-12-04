@@ -714,6 +714,13 @@
     ]
    }
   },
+  "0714346347667": {
+   "a": "B0F459PXR8",
+   "t": "2026-12-04T03:05:26.218022+00:00",
+   "title": "Bowers & Wilkins Px7 S3 Auriculares Over-Ear Bluetooth, Cancelación de Ruido, Sonido Hi-Res, aptX Lossless, 30h Reproducción, 8 Micrófonos, Carga Rápida - Blanc",
+   "v": 3,
+   "via": "ean"
+  },
   "0714346347698": {
    "a": "B0FH5QDTBQ",
    "t": "2026-12-04T01:50:36.427312+00:00",
@@ -928,6 +935,13 @@
    "a": "B0DK622V14",
    "t": "2026-12-03T13:15:45.398726+00:00",
    "title": "Skullcandy Icon ANC Wireless On-Ear Bluetooth Headphones, Active Noise Cancelling, Up to 60 Hours Battery, Sweat Water Resistant, Foldable and Durable, Micropho",
+   "v": 3,
+   "via": "ean"
+  },
+  "0810145323786": {
+   "a": "B0DYH933QN",
+   "t": "2026-12-04T03:05:26.218022+00:00",
+   "title": "Skullcandy Push 720 Open Wireless Open Ear Bluetooth Earbuds, Headphones, Waterproof, Clip-On Lightweight Design, 30 Hours Battery, Wireless Charging Pouch, Mic",
    "v": 3,
    "via": "ean"
   },
@@ -10035,6 +10049,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239687608": {
+   "ahorro_vs_amazon": -49,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 349.0,
+   "amz_title": "Bowers & Wilkins Px7 S3 Auriculares Over-Ear Bluetooth, Cancelación de Ruido, Sonido Hi-Res, aptX Lossless, 30h Reproducción, 8 Micrófonos, Carga Rápida - Blanc",
+   "asin": "B0F459PXR8",
+   "disponible": true,
+   "ean": "0714346347667",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 349.00 frente a 519.95",
+   "name": "Bowers & Wilkins Px7 S3 Blanco Diadema ANC con micrófono Auriculares",
+   "pp_drop": 24,
+   "pp_median": 681.96,
+   "pp_price": 519.95,
+   "t": "2026-12-04T03:05:26.218022+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239687610": {
    "ahorro_vs_amazon": -38,
    "amz_low30": null,
@@ -11105,7 +11139,7 @@
    "veredicto": "oferta_real"
   },
   "46599140294": {
-   "ahorro_vs_amazon": 6,
+   "ahorro_vs_amazon": 12,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 99.99,
@@ -11115,14 +11149,14 @@
    "ean": "0766907035049",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 133.67 en PowerPlanet, pero en Amazon suele estar a 99.99",
+   "motivo": "12 % por debajo del habitual en Amazon (99.99)",
    "name": "Monitor ViewSonic 24 pulgadas Full HD IPS 100Hz 1 ms Negro VA2432-H-2",
-   "pp_drop": 30,
+   "pp_drop": 34,
    "pp_median": 133.67,
-   "pp_price": 93.94,
-   "t": "2026-12-01T19:50:45.712000+00:00",
+   "pp_price": 87.95,
+   "t": "2026-12-04T03:05:26.218022+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "46599140415": {
    "ahorro_vs_amazon": 3,
@@ -12762,6 +12796,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144920": {
+   "ahorro_vs_amazon": -19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.99,
+   "amz_title": "Skullcandy Push 720 Open Wireless Open Ear Bluetooth Earbuds, Headphones, Waterproof, Clip-On Lightweight Design, 30 Hours Battery, Wireless Charging Pouch, Mic",
+   "asin": "B0DYH933QN",
+   "disponible": true,
+   "ean": "0810145323786",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 69.99 frente a 82.95",
+   "name": "Auriculares Skullcandy Push 720 Open-Ear Bluetooth 5.3 6h + 24h estuche IP67 Negro/Plata",
+   "pp_drop": 34,
+   "pp_median": 125.95,
+   "pp_price": 82.95,
+   "t": "2026-12-04T03:05:26.218022+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144954": {
    "ahorro_vs_amazon": -11,
    "amz_low30": null,
@@ -13408,14 +13462,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T02:50:35.622339+00:00",
+ "night_at": "2026-12-04T03:05:26.218022+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 25,
-  "oferta_real": 30,
-  "pvpr_inflado": 6,
+  "oferta_real": 31,
+  "pvpr_inflado": 5,
   "sin_precio": 10
  },
- "updated": "2026-12-04T02:50:35.622339+00:00"
+ "updated": "2026-12-04T03:05:26.218022+00:00"
 }
