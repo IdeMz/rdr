@@ -19,7 +19,7 @@
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
-  "Cuidado del cabello": "2026-12-02T08:01:05.618309+00:00",
+  "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-03T17:15:59.345905+00:00",
   "Decoración navideña": "2026-12-03T18:00:23.387363+00:00",
   "Domótica": "2026-12-04T14:01:06.225121+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T19:38:31.274621+00:00",
+ "next_at": "2026-12-04T20:08:57.067366+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1112,6 +1112,19 @@
    "s": "ambas",
    "t": "2026-11-24T21:06:09.621884+00:00",
    "title": "JOTO Funda Impermeable Móvil [2 Unidades], Funda Acuática IPX8 con Cuerda Ajustable para iPhone 17/16/15/14/13/12 Air/Pro MAX, Galaxy S20+/S10e, Huawei y Otros Móviles hasta 7\" -Negro",
+   "v": []
+  },
+  "B07VGS3QVB": {
+   "c": "Cuidado del cabello",
+   "d": 30,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71pyHhtGDQL._AC_UL320_.jpg",
+   "m": 916,
+   "op": 49.99,
+   "p": 34.9,
+   "s": "busqueda",
+   "t": "2026-12-04T19:41:12.323177+00:00",
+   "title": "Philips Secador de Pelo, motor AC, cuidado iónico, boquilla 9 mm y 6 velocidades, temperatura ThermoProtect, 2200 W, BHD274/00, negro",
    "v": []
   },
   "B07VP5X239": {
@@ -3869,17 +3882,6 @@
    "title": "Epson EcoTank ET-2955 Impresora de Depósito de Tinta | para Uso Intensivo en Hogar | Wi-Fi | A4 | Imprimir, Copiar, Escanear | Pantalla LCD 3,7cm | Imprime a Doble Cara | Tinta Incluida para 3 Años",
    "v": []
   },
-  "B0GK1FMZWB": {
-   "c": "Almacenamiento",
-   "d": 15,
-   "e": "💾",
-   "m": 472,
-   "p": 108.56,
-   "s": "ambas",
-   "t": "2026-11-20T19:32:48.604934+00:00",
-   "title": "SANDISK Optimus GX 7100 SSD NVMe 500 GB, lectura hasta 6800 MB/s",
-   "v": []
-  },
   "B0GQHGGWHX": {
    "c": "Televisores",
    "d": 40,
@@ -4767,10 +4769,6 @@
    "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01LZRFWVN": {
-   "t": "2026-12-03T19:15:46.065308+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01M8G4JVD": {
    "t": "2026-12-04T18:01:09.774593+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4921,18 +4919,6 @@
    "r": 4.2,
    "t": "2026-12-04T18:35:48.386879+00:00",
    "title": "Magcubic Mini Proyector Portatil 4k Soporte -Móvil, Cine en Casa y Smart TV"
-  },
-  {
-   "a": "B0BXSQ2LZG",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/61pWsLb7sjL._AC_UY218_.jpg",
-   "n": 1400,
-   "op": 16.99,
-   "p": 15.33,
-   "r": 4.2,
-   "t": "2026-12-04T16:30:58.040793+00:00",
-   "title": "Batidora de mano, Wancle Minipimer 600W batidoras, Función Turbo, para alimentos para bebés, batidos, salsas y sopas (Black)"
   }
  ],
  "store_skip": {
@@ -4955,6 +4941,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 24
+  "n": 25
  }
 }
