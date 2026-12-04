@@ -6,7 +6,7 @@
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-12-03T14:15:51.445065+00:00",
   "Aspiradoras": "2026-12-04T07:30:55.571395+00:00",
-  "Auriculares": "2026-12-03T15:46:02.165845+00:00",
+  "Auriculares": "2026-12-04T20:40:40.052601+00:00",
   "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-04T18:01:09.774593+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T20:39:31.868204+00:00",
+ "next_at": "2026-12-04T21:06:20.637135+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -496,17 +496,6 @@
    "s": "ofertas",
    "t": "2026-11-21T15:31:47.306460+00:00",
    "title": "L'Oréal Paris Panorama Máscara de Pestañas Voluminizadora, Bleu Suede",
-   "v": []
-  },
-  "B00PBX3L7K": {
-   "c": "Cuidado de la piel",
-   "d": 51,
-   "e": "🧴",
-   "m": 474,
-   "p": 12.35,
-   "s": "busqueda",
-   "t": "2026-11-20T20:31:40.774312+00:00",
-   "title": "COSRX Snail Mucin 96% Power Face Serum 3.38 fl oz 100ml, Serum Hidratante para el Rostro, Cuidado Personal, Piel Brillante bajo el Maquillaje, Cuidado de la Piel Coreano, Belleza Coreana",
    "v": []
   },
   "B00T0C9XRK": {
@@ -1985,6 +1974,19 @@
    "s": "ofertas",
    "t": "2026-11-22T18:02:26.267506+00:00",
    "title": "Electronic Arts It Takes Two | Nintendo Switch |Videojuegos Castellano",
+   "v": []
+  },
+  "B0BF8RBDFR": {
+   "c": "Auriculares",
+   "d": 31,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/71GatowlE+L._AC_UY218_.jpg",
+   "m": 918,
+   "op": 25.99,
+   "p": 18.04,
+   "s": "ofertas",
+   "t": "2026-12-04T20:41:12.584012+00:00",
+   "title": "DOQAUS auriculares inalambricos diadema Con App,Negro",
    "v": []
   },
   "B0BG6DH4NY": {
@@ -4829,6 +4831,10 @@
    "t": "2026-12-04T13:01:12.940283+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CHLYB4Z3": {
+   "t": "2026-12-04T20:40:40.052601+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CNSB81V6": {
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4961,6 +4967,6 @@
  },
  "x_copy": {
   "day": "2026-12-04",
-  "n": 26
+  "n": 27
  }
 }
