@@ -4399,6 +4399,13 @@
    "v": 3,
    "via": "ean"
   },
+  "7340055391368": {
+   "a": "B09XXW54QG",
+   "t": "2026-12-04T14:30:58.003757+00:00",
+   "title": "Marshall Emberton II Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 30 Horas de Tiempo de reproducción ",
+   "v": 3,
+   "via": "ean"
+  },
   "7340055398251": {
    "a": "B0D1VH7WMX",
    "t": "2026-11-16T15:40:40.598894+00:00",
@@ -6903,6 +6910,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45185399949": {
+   "ahorro_vs_amazon": 14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 131.22,
+   "amz_title": "Marshall Emberton II Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 30 Horas de Tiempo de reproducción ",
+   "asin": "B09XXW54QG",
+   "disponible": true,
+   "ean": "7340055391368",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "14 % por debajo del habitual en Amazon (131.22)",
+   "name": "Marshall Emberton II Negro 20W IP67 Altavoz Bluetooth 5.1",
+   "pp_drop": 33,
+   "pp_median": 169.0,
+   "pp_price": 112.95,
+   "t": "2026-12-04T14:30:58.003757+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45227024753": {
    "ahorro_vs_amazon": 29,
    "amz_low30": 148.99,
@@ -7189,9 +7216,9 @@
    "veredicto": "amazon_mas_barato"
   },
   "45410578654": {
-   "ahorro_vs_amazon": 1,
+   "ahorro_vs_amazon": 15,
    "amz_low30": null,
-   "amz_median": 66.59,
+   "amz_median": 65.59,
    "amz_price": 59.99,
    "amz_title": "ASUS RT-AX52 Pro (AX3000) - Router Extensible WiFi 6 de Doble Banda, Instant Guard, programación de Control Parental, VPN integrada, Compatible con AiMesh",
    "asin": "B0F54HFLCR",
@@ -7199,14 +7226,14 @@
    "ean": "4711387891971",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 59.99 frente a 65.99",
+   "motivo": "15 % por debajo del habitual en Amazon (65.59)",
    "name": "ASUS RT-AX52 Pro AX3000 WiFi 6 compatible con AiMesh 4 puertos Gigabit 4 antenas Router de doble banda",
-   "pp_drop": 27,
+   "pp_drop": 38,
    "pp_median": 89.99,
-   "pp_price": 65.99,
-   "t": "2026-12-02T23:20:33.263473+00:00",
+   "pp_price": 55.99,
+   "t": "2026-12-04T14:30:58.003757+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "45410578656": {
    "ahorro_vs_amazon": 6,
@@ -13499,12 +13526,12 @@
  },
  "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
-  "amazon_mas_barato": 30,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 24,
+  "oferta_real": 26,
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T14:01:06.225121+00:00"
+ "updated": "2026-12-04T14:30:58.003757+00:00"
 }
