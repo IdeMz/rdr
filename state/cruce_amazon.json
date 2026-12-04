@@ -6224,11 +6224,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
-   "pista": "1092143 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1105758 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 40,
    "pp_median": 221.95,
    "pp_price": 133.95,
-   "t": "2026-12-04T01:50:36.427312+00:00",
+   "t": "2026-12-04T08:30:56.491555+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10151,25 +10151,24 @@
    "veredicto": "oferta_real"
   },
   "46247660852": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 5,
    "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
+   "amz_median": 169.0,
+   "amz_price": 159.0,
    "amz_title": "Honor Watch 6, hasta 35 días de autonomía, más de 120 Modos Deportivos y Elegante y dinámico Cuando Quieras",
    "asin": "B0H5Q67726",
    "disponible": true,
    "ean": "6942785105249",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 159.00 frente a 159.95",
    "name": "Honor Watch 6 46 mm Negro 1,46 pulgadas AMOLED GPS NFC Llamadas Bluetooth 35 días 5ATM IP69",
-   "pista": "2202217 bytes; 41 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 40,
    "pp_median": 265.95,
    "pp_price": 159.95,
-   "t": "2026-12-04T01:35:33.696492+00:00",
+   "t": "2026-12-04T08:30:56.491555+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "46247661145": {
    "ahorro_vs_amazon": null,
@@ -11794,27 +11793,6 @@
    "t": "2026-12-02T22:50:44.830425+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599141999": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Polti StainOver SC30, shampouineusevapeur 4 en 1 para eliminar manchas, quitamanchas con función de vapor, ideal para dueños de mascotas, incluye 9 accesorios, ",
-   "asin": "B0H3BX8YX5",
-   "disponible": true,
-   "ean": "8007411014116",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Polti StainOver SC30 2000W Aspirador de tapicería",
-   "pista": "1409686 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 20,
-   "pp_median": 251.95,
-   "pp_price": 200.94,
-   "t": "2026-11-20T08:30:53.150165+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "46599142071": {
    "ahorro_vs_amazon": null,
@@ -13504,12 +13482,12 @@
  },
  "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 25,
   "oferta_real": 31,
   "pvpr_inflado": 6,
-  "sin_precio": 11
+  "sin_precio": 10
  },
- "updated": "2026-12-04T07:30:55.571395+00:00"
+ "updated": "2026-12-04T08:30:56.491555+00:00"
 }
