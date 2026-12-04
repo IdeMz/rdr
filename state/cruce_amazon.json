@@ -7358,11 +7358,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1409995 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1322184 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-04T04:50:45.566145+00:00",
+   "t": "2026-12-04T11:30:54.591638+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10247,7 +10247,7 @@
    "veredicto": "sin_precio"
   },
   "46247661216": {
-   "ahorro_vs_amazon": -37,
+   "ahorro_vs_amazon": -21,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 79.99,
@@ -10256,13 +10256,13 @@
    "disponible": true,
    "ean": "0840006678748",
    "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 79.99 frente a 109.95",
+   "lista": "to_verify",
+   "motivo": "Amazon 79.99 frente a 96.95",
    "name": "Corsair K70 CORE TKL MLX Red RGB Negro Teclado gaming mecánico",
-   "pp_drop": 46,
+   "pp_drop": 52,
    "pp_median": 201.95,
-   "pp_price": 109.95,
-   "t": "2026-12-03T18:15:44.145116+00:00",
+   "pp_price": 96.95,
+   "t": "2026-12-04T11:30:54.591638+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12020,31 +12020,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599142750": {
-   "ean": "4823114073267",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Central de Alarma contra Incendios Ajax Systems Fire Hub EN54 Blanco WiFi 125732",
-   "pp_drop": 41,
-   "pp_median": 845.95,
-   "pp_price": 500.95,
-   "t": "2026-11-20T11:01:13.526266+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
-     "Kit de Inicio de Seguridad de alarma/blanco/20288 AJAX",
-     "CENTRAL INCENDIOS CONVENCIONAL 2 ZONAS COFEM"
-    ]
-   }
-  },
   "46599142764": {
    "ahorro_vs_amazon": 16,
    "amz_low30": 1099.0,
@@ -13544,5 +13519,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T11:01:09.352288+00:00"
+ "updated": "2026-12-04T11:30:54.591638+00:00"
 }
