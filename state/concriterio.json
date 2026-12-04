@@ -5,7 +5,7 @@
   "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
   "Altavoces": "2026-12-03T14:15:51.445065+00:00",
-  "Aspiradoras": "2026-12-02T12:30:57.263924+00:00",
+  "Aspiradoras": "2026-12-04T07:30:55.571395+00:00",
   "Auriculares": "2026-12-03T15:46:02.165845+00:00",
   "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
@@ -25,7 +25,7 @@
   "Domótica": "2026-12-03T13:01:13.764563+00:00",
   "Droguería": "2026-12-03T16:15:40.459926+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
-  "Fotografía": "2026-12-01T17:45:42.125049+00:00",
+  "Fotografía": "2026-12-04T07:30:55.571395+00:00",
   "Freidoras de aire": "2026-12-03T13:01:13.764563+00:00",
   "Gaming": "2026-12-02T12:01:08.136673+00:00",
   "Gatos": "2026-12-02T19:04:43.981389+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T07:29:37.076978+00:00",
+ "next_at": "2026-12-04T07:58:53.514871+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3272,6 +3272,17 @@
    "title": "Novilla Topper Colchón 150x190 7.5cm Viscoelástica Espuma Alta Densidad",
    "v": []
   },
+  "B0F8NY642L": {
+   "c": "Fotografía",
+   "d": 42,
+   "e": "📷",
+   "m": 892,
+   "p": 23.12,
+   "s": "ofertas",
+   "t": "2026-12-04T07:31:38.005619+00:00",
+   "title": "Gofunly Camara Fotos Infantil Instantanea con Papel de Foto & Tarjeta",
+   "v": []
+  },
   "B0F8QFTXW9": {
    "c": "Televisores",
    "d": 17,
@@ -3942,17 +3953,6 @@
    "s": "busqueda",
    "t": "2026-11-29T20:02:30.853447+00:00",
    "title": "Levoit Windi Mini Pro Ventilador de Torre, Portátil USB, 20dB, LTF-F132BL",
-   "v": []
-  },
-  "B0GXJRXBBG": {
-   "c": "Proyectores",
-   "d": 43,
-   "e": "📽️",
-   "m": 447,
-   "p": 286.68,
-   "s": "ambas",
-   "t": "2026-11-20T07:01:43.372633+00:00",
-   "title": "Proyector 4K【Alto Brillo 2000ANSI/VIDAA SO más rápido/50W Dolby Audio】Proyector Netflix Incluido TV en Directo, FHD1080P, HDR10, Auto Focus/Keystone, Control por Voz, BT5.4, para Exterior/Cine en Casa",
    "v": []
   },
   "B0GXWTLMJT": {
@@ -4766,10 +4766,6 @@
    "t": "2026-12-03T11:30:54.267322+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07RXT2JZB": {
-   "t": "2026-12-03T07:01:10.484928+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07TFGZ33M": {
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
@@ -4812,6 +4808,10 @@
   },
   "B0BT4VRZGV": {
    "t": "2026-12-03T18:45:39.922342+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0BV6JGPTG": {
+   "t": "2026-12-04T07:30:55.571395+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CN34KGYM": {
@@ -4873,46 +4873,13 @@
   "B0HNNXH8ZB": {
    "t": "2026-12-01T21:20:48.448121+00:00",
    "why": "alta hace 29 dias"
+  },
+  "B0HNZSMGSH": {
+   "t": "2026-12-04T07:30:55.571395+00:00",
+   "why": "alta hace 29 dias"
   }
  },
- "reserve": [
-  {
-   "a": "B0749V31DX",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/61OGpmmB0zL._AC_UL320_.jpg",
-   "n": 625,
-   "op": 12.17,
-   "p": 7.5,
-   "r": 4.5,
-   "t": "2026-12-03T21:30:55.274471+00:00",
-   "title": "LUCIDE G95 - Lámpara de filamento - Ø 9,5 cm - LED Regul. - E27-1x4,9W 2200K - Ámbar"
-  },
-  {
-   "a": "B0H6J3WYZF",
-   "c": "Tablets",
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/71joI5ewYHL._AC_UY218_.jpg",
-   "n": 157,
-   "op": 139.99,
-   "p": 94.23,
-   "r": 4.3,
-   "t": "2026-12-03T20:45:44.281191+00:00",
-   "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado"
-  },
-  {
-   "a": "B0935ZLBLQ",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/61s-V8EM00L._AC_UL320_.jpg",
-   "n": 3000,
-   "op": 21.99,
-   "p": 19.79,
-   "r": 4.2,
-   "t": "2026-12-03T19:15:46.065308+00:00",
-   "title": "Taurus New Gobi Calefactor Eléctrico 2000W, 2 Potencias, Termostato"
-  }
- ],
+ "reserve": [],
  "store_skip": {
   "pp:38142731041": "2026-12-03T18:03:27.389638+00:00",
   "pp:44787548785": "2026-12-03T09:01:11.189063+00:00",
@@ -4927,6 +4894,6 @@
  "tg_offset": 511048212,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 1
+  "n": 2
  }
 }
