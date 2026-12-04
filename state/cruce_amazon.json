@@ -700,6 +700,13 @@
     ]
    }
   },
+  "0714346347698": {
+   "a": "B0FH5QDTBQ",
+   "t": "2026-12-04T01:50:36.427312+00:00",
+   "title": "Bowers & Wilkins Px8 S2 Auriculares Circumaurales Inalámbricos con Cancelación de Ruido, Bluetooth, Carga Rápida - Onyx Black",
+   "v": 3,
+   "via": "ean"
+  },
   "0718037863634": {
    "a": "B07FNK6QMT",
    "t": "2026-11-16T17:40:44.874656+00:00",
@@ -3653,6 +3660,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6953175731962": {
+   "a": "B0HBVKHNQ5",
+   "t": "2026-12-04T01:50:36.427312+00:00",
+   "title": "FiiO Link TWS (UTWS17) - Adaptador Bluetooth inalámbrico para IEM, Bluetooth 6.0, Sonido Snapdragon, aptX sin pérdidas, LDAC, Dual AK4333 DAC, MMCX y 0.78 mm Co",
+   "v": 3,
+   "via": "ean"
+  },
   "6953175761143": {
    "a": "",
    "t": "2026-11-17T20:45:44.607165+00:00",
@@ -6106,11 +6120,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
-   "pista": "1093192 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1092143 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 40,
    "pp_median": 221.95,
    "pp_price": 133.95,
-   "t": "2026-12-03T19:45:41.137733+00:00",
+   "t": "2026-12-04T01:50:36.427312+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9780,6 +9794,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239687610": {
+   "ahorro_vs_amazon": -38,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 639.0,
+   "amz_title": "Bowers & Wilkins Px8 S2 Auriculares Circumaurales Inalámbricos con Cancelación de Ruido, Bluetooth, Carga Rápida - Onyx Black",
+   "asin": "B0FH5QDTBQ",
+   "disponible": true,
+   "ean": "0714346347698",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 639.00 frente a 883.95",
+   "name": "Bowers & Wilkins Px8 S2 Negro Diadema ANC Auriculares",
+   "pp_drop": 24,
+   "pp_median": 1160.95,
+   "pp_price": 883.95,
+   "t": "2026-12-04T01:50:36.427312+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239687760": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13050,16 +13084,36 @@
      "SnowSky/FiiO Echo, Mini reproductor de MP3 HiFi Bluetooth, reproducción de 15 horas, control de volu"
     ]
    }
+  },
+  "46951852165": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 197.99,
+   "amz_title": "FiiO Link TWS (UTWS17) - Adaptador Bluetooth inalámbrico para IEM, Bluetooth 6.0, Sonido Snapdragon, aptX sin pérdidas, LDAC, Dual AK4333 DAC, MMCX y 0.78 mm Co",
+   "asin": "B0HBVKHNQ5",
+   "disponible": true,
+   "ean": "6953175731962",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 197.99 frente a 208.95",
+   "name": "Adaptador Bluetooth FiiO 85mW Negro UTWS17",
+   "pp_drop": 30,
+   "pp_median": 299.0,
+   "pp_price": 208.95,
+   "t": "2026-12-04T01:50:36.427312+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T01:35:33.696492+00:00",
+ "night_at": "2026-12-04T01:50:36.427312+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 20,
   "dudoso": 0,
   "no_esta": 23,
   "oferta_real": 28,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-04T01:35:33.696492+00:00"
+ "updated": "2026-12-04T01:50:36.427312+00:00"
 }
