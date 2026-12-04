@@ -3611,6 +3611,13 @@
    "title": "HUAWEI FreeClip 2 Auriculares Bluetooth, hasta 38h Autonomía, Oro Rosa",
    "via": "nombre"
   },
+  "6942103178948": {
+   "a": "B0GL91XHNV",
+   "t": "2026-12-04T18:32:04.549352+00:00",
+   "title": "Huawei Reloj Inteligente Watch Ultimate 2, Rendimiento Profesional de Golf, Reloj de Buceo de 150 Metros, comunicación submarina basada en Sonar, tecnología X-T",
+   "v": 3,
+   "via": "ean"
+  },
   "6942103179631": {
    "a": "",
    "t": "2026-11-27T00:50:36.966847+00:00",
@@ -5571,6 +5578,13 @@
    "a": "B0FBWX8SPT",
    "t": "2026-12-03T11:30:54.267322+00:00",
    "title": "Razer Kraken Kitty V3 Pro - Auriculares inalámbricos RGB Kitty para Juegos - Orejas de Gato reactivas para Streaming - Diafragma 40mm - Hyperspeed Wireless y Bl",
+   "v": 3,
+   "via": "ean"
+  },
+  "8887910061657": {
+   "a": "B0FQCTR1BM",
+   "t": "2026-12-04T18:32:04.549352+00:00",
+   "title": "Razer BlackShark V3 Pro CS2 - Auriculares e-Sports inalámbricos con cancelación de Ruido ANC - Diafragmas 50 mm - Micrófono Desmontable - HyperSpeed 2,4 GHz & B",
    "v": 3,
    "via": "ean"
   },
@@ -8592,6 +8606,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46009647930": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 274.99,
+   "amz_title": "Razer BlackShark V3 Pro CS2 - Auriculares e-Sports inalámbricos con cancelación de Ruido ANC - Diafragmas 50 mm - Micrófono Desmontable - HyperSpeed 2,4 GHz & B",
+   "asin": "B0FQCTR1BM",
+   "disponible": true,
+   "ean": "8887910061657",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 274.99 frente a 275.95",
+   "name": "Razer BlackShark V3 Pro Counter-Strike 2 Edition ANC con micrófono Auriculares gaming",
+   "pp_drop": 26,
+   "pp_median": 370.95,
+   "pp_price": 275.95,
+   "t": "2026-12-04T18:32:04.549352+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46009647947": {
    "ean": "0840023294310",
    "lista": "candidates",
@@ -9122,6 +9156,26 @@
    "t": "2026-12-02T11:01:21.816170+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46186022569": {
+   "ahorro_vs_amazon": 15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 869.99,
+   "amz_title": "Huawei Reloj Inteligente Watch Ultimate 2, Rendimiento Profesional de Golf, Reloj de Buceo de 150 Metros, comunicación submarina basada en Sonar, tecnología X-T",
+   "asin": "B0GL91XHNV",
+   "disponible": true,
+   "ean": "6942103178948",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "15 % por debajo del habitual en Amazon (869.99)",
+   "name": "Huawei Watch Ultimate 2 LTE eSIM Verde 1,5 pulgadas AMOLED Tensión arterial 11 días 20ATM IP69",
+   "pp_drop": 22,
+   "pp_median": 946.95,
+   "pp_price": 736.95,
+   "t": "2026-12-04T18:32:04.549352+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46186022691": {
    "ahorro_vs_amazon": null,
@@ -11405,26 +11459,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140415": {
-   "ahorro_vs_amazon": 3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 109.08,
-   "amz_title": "Iiyama Prolite Xb2491hs?b1 LeD-Monitor 60,5?cm (23,8\") Full Hd ? Hdmi/dp ? Schwarz",
-   "asin": "B0GHZBXLPL",
-   "disponible": true,
-   "ean": "4948570127405",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 109.08 frente a 105.95",
-   "name": "Monitor iiyama ProLite 23,8 pulgadas Full HD IPS 120Hz Negro Mate XB2491HS-B1",
-   "pp_drop": 23,
-   "pp_median": 137.95,
-   "pp_price": 105.95,
-   "t": "2026-11-20T18:30:56.920199+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599140440": {
    "ahorro_vs_amazon": -19,
    "amz_low30": null,
@@ -13665,12 +13699,12 @@
  },
  "night_at": "2026-12-04T06:50:41.694719+00:00",
  "resumen": {
-  "amazon_mas_barato": 31,
+  "amazon_mas_barato": 32,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 29,
+  "oferta_real": 30,
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-04T18:01:09.774593+00:00"
+ "updated": "2026-12-04T18:32:04.549352+00:00"
 }
