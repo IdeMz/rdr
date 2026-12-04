@@ -40,7 +40,7 @@
   "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
   "Menaje de cocina": "2026-12-02T09:01:06.989062+00:00",
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
-  "Monitores": "2026-12-02T17:48:10.330377+00:00",
+  "Monitores": "2026-12-04T11:01:09.352288+00:00",
   "Móviles": "2026-12-03T08:01:07.185522+00:00",
   "Nutrición deportiva": "2026-12-03T13:45:43.147414+00:00",
   "Oficina": "2026-12-03T18:45:39.922342+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T10:58:51.174986+00:00",
+ "next_at": "2026-12-04T11:28:15.121845+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2689,17 +2689,6 @@
    "title": "VIM TAG 2.5K Camara Vigilancia WiFi Exterior/Interior- Camaras Vigilancia Domicilio WiFi Seguridad IP66, Visión Nocturna Color, Detección Humana, Sirena, 24/7 Grabación Continua, Compatible Alexa",
    "v": []
   },
-  "B0D8J5CVPK": {
-   "c": "Perfumes",
-   "d": 20,
-   "e": "🌸",
-   "m": 454,
-   "p": 17.62,
-   "s": "ambas",
-   "t": "2026-11-20T10:31:21.963466+00:00",
-   "title": "CALVIN KLEIN CK One Essence Parfum Intense – Perfume unisex amaderado cítrico – Con notas de bergamota, té verde y sándalo – Fragancia duradera",
-   "v": []
-  },
   "B0D8KH4LNB": {
    "c": "Cargadores y baterías",
    "d": 23,
@@ -3468,6 +3457,17 @@
    "s": "busqueda",
    "t": "2026-11-20T15:02:08.922380+00:00",
    "title": "LG 27LX6TDGA - Smart Monitor StanbyMe 2, Pantalla Táctil, QHD, 27\"",
+   "v": []
+  },
+  "B0FL32LSR5": {
+   "c": "Monitores",
+   "d": 28,
+   "e": "🖥️",
+   "m": 899,
+   "p": 79.0,
+   "s": "ambas",
+   "t": "2026-12-04T11:01:49.144141+00:00",
+   "title": "Monitor gaming LG UltraGear 24G411A-B - 24'', IPS, 144Hz, 1 ms, Morado",
    "v": []
   },
   "B0FLPVY5GZ": {
@@ -4893,6 +4893,18 @@
  },
  "reserve": [
   {
+   "a": "B0FG7QK4TP",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/717f3M0FmgL._AC_UY218_.jpg",
+   "n": 100,
+   "op": 119.99,
+   "p": 88.97,
+   "r": 4.4,
+   "t": "2026-12-04T11:01:09.352288+00:00",
+   "title": "ARZOPA [Ganador del Red Dot 2026] Monitor Portátil 16.1\" FHD 1080P IPS 100% sRGB, USB-C y Mini HDMI, Soporte Ajustable, para Portátil, PC, Mac, PS5 y Xbox - Z1C Gris"
+  },
+  {
    "a": "B09D81DGTN",
    "c": "Camping y montaña",
    "e": "🏕️",
@@ -4912,6 +4924,8 @@
   "pp:46186022871": "2026-12-04T07:01:08.641762+00:00",
   "pp:46239683080": "2026-12-04T10:30:59.523026+00:00",
   "pp:46599139249": "2026-12-03T18:15:44.145116+00:00",
+  "pp:46599140294": "2026-12-04T11:01:09.352288+00:00",
+  "pp:46599141564": "2026-12-04T11:01:09.352288+00:00",
   "pp:46599143626": "2026-12-04T10:30:59.523026+00:00",
   "pp:46599144130": "2026-12-04T07:01:08.641762+00:00"
  },
@@ -4919,6 +4933,6 @@
  "tg_offset": 511048219,
  "x_copy": {
   "day": "2026-12-04",
-  "n": 8
+  "n": 9
  }
 }
