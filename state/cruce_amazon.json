@@ -7465,11 +7465,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1285586 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1204493 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-04T17:31:11.982161+00:00",
+   "t": "2026-12-04T23:35:27.241115+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8251,26 +8251,6 @@
    "pp_median": 960.95,
    "pp_price": 818.95,
    "t": "2026-12-03T01:35:27.504367+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "45956991831": {
-   "ahorro_vs_amazon": -8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 144.95,
-   "amz_title": "G.SKILL AEGIS Series DDR4 RAM (XMP) 16GB (2x8GB) 3200MT/s CL16-18-18-38 1.35V Intel AMD Desktop Computer Memory U-DIMM (F4-3200C16D-16GIS)",
-   "asin": "B08176M1KG",
-   "disponible": true,
-   "ean": "4719692019981",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 144.95 frente a 156.95",
-   "name": "G.Skill Aegis DDR4 16GB 2x8GB 2666MHz CL19 DIMM Memoria RAM",
-   "pp_drop": 19,
-   "pp_median": 193.95,
-   "pp_price": 156.95,
-   "t": "2026-11-20T23:35:25.778791+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12740,26 +12720,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143629": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 29.95,
-   "amz_title": "Denver Radio Solar de Emergencia con Manivela, Radio Portátil Recargable",
-   "asin": "B0BZLR766G",
-   "disponible": true,
-   "ean": "5706751067112",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 38.95 en PowerPlanet, pero en Amazon suele estar a 29.95",
-   "name": "Radio de emergencia Denver Litio 2000mAh FM/AM Solar y Manivela Rojo/Negro SCR-2010",
-   "pp_drop": 28,
-   "pp_median": 38.95,
-   "pp_price": 27.95,
-   "t": "2026-11-20T23:35:25.778791+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46599143703": {
    "ean": "8434388458016",
    "lista": "candidates",
@@ -13677,7 +13637,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T23:20:38.069429+00:00",
+ "night_at": "2026-12-04T23:35:27.241115+00:00",
  "resumen": {
   "amazon_mas_barato": 32,
   "dudoso": 0,
@@ -13686,5 +13646,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-04T23:20:38.069429+00:00"
+ "updated": "2026-12-04T23:35:27.241115+00:00"
 }
