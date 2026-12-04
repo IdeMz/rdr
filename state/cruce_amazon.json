@@ -11882,10 +11882,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Freidora de aire Ninja DualZone 7,6L Doble Cesta 6 Programas Negro DZ801EU",
-   "pp_drop": 42,
-   "pp_median": 212.95,
+   "pp_drop": 35,
+   "pp_median": 190.95,
    "pp_price": 123.95,
-   "t": "2026-12-02T11:01:21.816170+00:00",
+   "t": "2026-12-04T14:01:06.225121+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13286,22 +13286,22 @@
    "veredicto": "oferta_real"
   },
   "46853995970": {
-   "ahorro_vs_amazon": -2,
+   "ahorro_vs_amazon": 2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 449.99,
+   "amz_price": 468.38,
    "amz_title": "Corsair TC500 Luxe Silla para Juegos – Tejido Transpirable Premium – Asientos Anchos – Reposabrazos Ajustables en 5 Direcciones – Soporte Lumbar Ajustable – Rec",
    "asin": "B0D47FMZH3",
    "disponible": true,
    "ean": "0840006678427",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 449.99 frente a 459.95",
+   "motivo": "Amazon 468.38 frente a 459.95",
    "name": "Silla Gaming Corsair TC500 LUXE Negro Tela Transpirable Reposabrazos 3D 120kg",
    "pp_drop": 27,
    "pp_median": 627.95,
    "pp_price": 459.95,
-   "t": "2026-12-02T12:45:50.339285+00:00",
+   "t": "2026-12-04T14:01:06.225121+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13506,5 +13506,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 8
  },
- "updated": "2026-12-04T13:30:57.218571+00:00"
+ "updated": "2026-12-04T14:01:06.225121+00:00"
 }
