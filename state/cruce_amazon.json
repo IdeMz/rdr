@@ -2785,6 +2785,21 @@
    "title": "Logitech Keys-To-Go 2, Teclado Bluetooth portátil para Tablet - Blanco",
    "via": "nombre"
   },
+  "5099206127128": {
+   "a": "",
+   "t": "2026-12-04T01:35:33.696492+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua"
+    ],
+    "nombre": [
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua",
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua",
+     "Ultimate Ears MINIROLL, Altavoz Bluetooth Resistente al Agua y ultraportátil, Graves potentes, IP67 "
+    ]
+   }
+  },
   "5099206128033": {
    "a": "B0FKGV88JX",
    "t": "2026-11-26T15:30:59.307083+00:00",
@@ -8148,24 +8163,24 @@
    }
   },
   "45992963498": {
-   "ahorro_vs_amazon": 8,
+   "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 110.0,
+   "amz_price": 107.62,
    "amz_title": "LEGO Editions Lionel Messi: Celebración 43018",
    "asin": "B0FTFTDTGR",
    "disponible": true,
    "ean": "5702018069585",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 150.95 en PowerPlanet, pero en Amazon suele estar a 110.00",
+   "motivo": "11 % por debajo del habitual en Amazon (107.62)",
    "name": "Set LEGO Editions 43018 Lionel Messi Celebración 1427 piezas 14+ años",
-   "pp_drop": 33,
+   "pp_drop": 36,
    "pp_median": 150.95,
-   "pp_price": 100.95,
-   "t": "2026-12-01T16:15:45.740644+00:00",
+   "pp_price": 95.95,
+   "t": "2026-12-04T01:35:33.696492+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "45992963538": {
    "ahorro_vs_amazon": 18,
@@ -9819,11 +9834,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Honor Watch 6 46 mm Negro 1,46 pulgadas AMOLED GPS NFC Llamadas Bluetooth 35 días 5ATM IP69",
-   "pista": "1940539 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2202217 bytes; 41 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 40,
    "pp_median": 265.95,
    "pp_price": 159.95,
-   "t": "2026-12-03T19:15:46.065308+00:00",
+   "t": "2026-12-04T01:35:33.696492+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10309,6 +10324,28 @@
      "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2, Azul",
      "Withings ScanWatch Nova, Smartwatch Híbrido, ECG, SpO2,Negro",
      "Withings ScanWatch 2, Smartwatch Híbrido, ECG, 42mm, Negro"
+    ]
+   }
+  },
+  "46599138888": {
+   "ean": "5099206127128",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Logitech UE Miniroll Negro 12h IP67 1200mAh Altavoz Bluetooth",
+   "pp_drop": 40,
+   "pp_median": 99.0,
+   "pp_price": 58.95,
+   "t": "2026-12-04T01:35:33.696492+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua"
+    ],
+    "nombre": [
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua",
+     "ULTIMATE EARS MINIROLL, altavoz Bluetooth resistente al agua",
+     "Ultimate Ears MINIROLL, Altavoz Bluetooth Resistente al Agua y ultraportátil, Graves potentes, IP67 "
     ]
    }
   },
@@ -13015,14 +13052,14 @@
    }
   }
  },
- "night_at": "2026-12-04T01:15:31.020380+00:00",
+ "night_at": "2026-12-04T01:35:33.696492+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 22,
-  "oferta_real": 27,
-  "pvpr_inflado": 7,
+  "no_esta": 23,
+  "oferta_real": 28,
+  "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-04T01:15:31.020380+00:00"
+ "updated": "2026-12-04T01:35:33.696492+00:00"
 }
