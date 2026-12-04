@@ -67,8 +67,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-04T12:40:56.477734+00:00",
- "offer": null,
+ "next_at": "2026-12-04T12:55:40.097137+00:00",
+ "offer": {
+  "a": "B0DC74YRY7",
+  "m": 1003,
+  "t": "2026-12-04T12:45:40.097137+00:00"
+ },
  "posted": {
   "B0001IW8TW": {
    "c": "Herramientas",
@@ -3856,17 +3860,6 @@
    "title": "Apple iPad Air de 11 Pulgadas (M4): Pantalla Liquid Retina, 128 GB, cámaras Frontal/Trasera de 12 Mpx, Wi‑Fi 7 con el Chip N1 de Apple, Touch ID — Gris Espacial",
    "v": []
   },
-  "B0GR1SB84G": {
-   "c": "Portátiles",
-   "d": 10,
-   "e": "💻",
-   "m": 458,
-   "p": 1279.0,
-   "s": "busqueda",
-   "t": "2026-11-20T12:31:34.693833+00:00",
-   "title": "Apple MacBook Air de 13,6 Pulgadas con Chip M5: Pantalla Liquid Retina, CPU de 10 núcleos, GPU de 8 núcleos, 16 GB de Memoria unificada, 512 GB de SSD, Wi-Fi 7,Teclado español; Medianoche",
-   "v": []
-  },
   "B0GR46LKX5": {
    "c": "Cámaras de seguridad",
    "d": 15,
@@ -4734,7 +4727,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
