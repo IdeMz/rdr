@@ -6,6 +6,13 @@
    "title": "Bose Auriculares de Diadema QuietComfort (2.ª Gen): circumaurales inalámbricos, cancelación Activa de Ruido, Mic, Audio inmersivo, USB-C, Audio sin pérdida, has",
    "via": "nombre"
   },
+  "0019048239518": {
+   "a": "B0D383DP2M",
+   "t": "2026-12-04T02:35:27.666187+00:00",
+   "title": "KENWOOD AS-P200BT altavoz de fiesta Bluetooth 50W RMS, TWS, USB, SD, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0045496513016": {
    "a": "B0FBMC37JM",
    "t": "2026-11-24T01:05:24.134016+00:00",
@@ -3736,6 +3743,21 @@
    "t": "2026-11-17T02:20:36.394189+00:00",
    "title": "FiiO RR13 Radio FM estéreo portátil Retro, Altavoz de Cinco imanes, batería de Litio 450mAh extraíble, Antena telescópica, Color Negro",
    "via": "ean"
+  },
+  "6953281010470": {
+   "a": "",
+   "t": "2026-12-04T02:35:27.666187+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "imoo Reloj inteligente Phone X10, reloj inteligente para niños con video HD",
+     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze",
+     "imoo X10 - Reloj inteligente para niños con teléfono y videollamada"
+    ]
+   }
   },
   "6959422615818": {
    "a": "",
@@ -8311,6 +8333,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46009647769": {
+   "ean": "6953281010470",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Imoo Watch Phone X10 Gris 1,6 pulgadas AMOLED GPS Llamadas Bluetooth IP68",
+   "pp_drop": 28,
+   "pp_median": 336.99,
+   "pp_price": 241.95,
+   "t": "2026-12-04T02:35:27.666187+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "imoo Reloj inteligente Phone X10, reloj inteligente para niños con video HD",
+     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze",
+     "imoo X10 - Reloj inteligente para niños con teléfono y videollamada"
+    ]
+   }
+  },
   "46009647780": {
    "ean": "6953175761143",
    "lista": "candidates",
@@ -11666,7 +11710,7 @@
    "veredicto": "sin_precio"
   },
   "46599142076": {
-   "ahorro_vs_amazon": -56,
+   "ahorro_vs_amazon": -3,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 96.99,
@@ -11676,12 +11720,12 @@
    "ean": "3045380027114",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 96.99 frente a 150.95",
+   "motivo": "Amazon 96.99 frente a 99.95",
    "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pp_drop": 33,
-   "pp_median": 225.96,
-   "pp_price": 150.95,
-   "t": "2026-11-28T17:01:04.835738+00:00",
+   "pp_drop": 34,
+   "pp_median": 150.95,
+   "pp_price": 99.95,
+   "t": "2026-12-04T02:35:27.666187+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12895,6 +12939,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46693747132": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 95.95,
+   "amz_title": "KENWOOD AS-P200BT altavoz de fiesta Bluetooth 50W RMS, TWS, USB, SD, Negro",
+   "asin": "B0D383DP2M",
+   "disponible": true,
+   "ean": "0019048239518",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 95.95 frente a 98.95",
+   "name": "Altavoz Bluetooth Kenwood 50W 10h Negro AS-P200BT",
+   "pp_drop": 34,
+   "pp_median": 149.0,
+   "pp_price": 98.95,
+   "t": "2026-12-04T02:35:27.666187+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46693747513": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -13290,14 +13354,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-04T02:20:35.197618+00:00",
+ "night_at": "2026-12-04T02:35:27.666187+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 0,
-  "no_esta": 24,
+  "no_esta": 25,
   "oferta_real": 30,
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-04T02:20:35.197618+00:00"
+ "updated": "2026-12-04T02:35:27.666187+00:00"
 }
