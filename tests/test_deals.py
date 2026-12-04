@@ -2,7 +2,7 @@ import io
 import json
 from pathlib import Path
 import logging
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import pytest
 import requests
@@ -3556,3 +3556,47 @@ def test_listening_does_not_start_without_previews_or_open_reviews(tmp_path, mon
         "src": "a", "id": "1", "st": "ok", "t": NOW_IN.isoformat(), "title": "Ya aprobado", "price": 10.0}}}))
     assert deals.listen_for_taps(ch, "tag-21", 100, clock=lambda: 0, state_dir=tmp_path) == 0
     assert tg.of("getUpdates") == []
+
+
+# ---------------------------------------------------------------- avisos de renovacion
+
+def test_renewal_lines_warn_on_the_right_days():
+    today = date(2027, 11, 20)
+    r = {"PAT": "2027-12-04"}
+    assert deals.renewal_lines(r, today) == ["⏳ PAT: caduca en 14 días (2027-12-04)."]
+    assert deals.renewal_lines(r, date(2027, 11, 21)) == []
+    assert deals.renewal_lines(r, date(2027, 12, 3)) == ["⏳ PAT: caduca en 1 día (2027-12-04)."]
+    assert "HOY" in deals.renewal_lines(r, date(2027, 12, 4))[0]
+    assert "caducó" in deals.renewal_lines(r, date(2027, 12, 10))[0]  # y cada dia despues
+
+
+def test_renewal_reminder_is_sent_once_a_day_to_the_private_chat(tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(deals, "send_alert", lambda ch, text: sent.append(text) or True)
+    ch = channel(renewals={"PAT": "2027-12-04"})
+    path = tmp_path / "t.json"
+    now = datetime(2027, 11, 27, 10, 0, tzinfo=timezone.utc)  # faltan 7 dias
+    assert deals.maybe_send_renewals(ch, path, now)
+    assert not deals.maybe_send_renewals(ch, path, now + timedelta(hours=2))  # una vez al dia
+    assert len(sent) == 1 and "7 días" in sent[0]
+    assert not deals.maybe_send_renewals(ch, path, now + timedelta(days=1))  # faltan 6: no toca
+    assert len(sent) == 1
+
+
+def test_renewal_reminder_retries_if_telegram_fails(tmp_path, monkeypatch):
+    monkeypatch.setattr(deals, "send_alert", lambda ch, text: False)
+    path = tmp_path / "t.json"
+    ch = channel(renewals={"PAT": "2027-12-04"})
+    assert not deals.maybe_send_renewals(ch, path, datetime(2027, 12, 3, 10, 0, tzinfo=timezone.utc))
+    assert "renew_day" not in (json.loads(path.read_text()) if path.exists() else {})
+
+
+def test_renewals_config_is_validated(tmp_path):
+    bad = tmp_path / "c.json"
+    base = json.loads((Path(__file__).resolve().parent.parent / "channels" / "concriterio.json").read_text())
+    for value in ({"PAT": "4/12/2027"}, ["2027-12-04"], {"": "2027-12-04"}):
+        bad.write_text(json.dumps({**base, "renewals": value}))
+        with pytest.raises(deals.ConfigError):
+            deals.load_channel(bad)
+    good = deals.load_channel(Path(__file__).resolve().parent.parent / "channels" / "concriterio.json")
+    assert all(date.fromisoformat(d) for d in good.renewals.values())

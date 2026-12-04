@@ -322,6 +322,9 @@ class Channel:
     store_start: str = ""
     store_daily: dict = field(default_factory=dict)  # {"powerplanet": 2, "aliexpress": 2}
     store_max_delivery_days: int = 5  # PowerPlanet: si la ficha promete la entrega mas tarde, no se publica
+    # Caducidades a recordar por privado: {"Token de GitHub (PAT)": "2027-12-04"}. Avisa a 14, 7, 3, 2 y 1 dias,
+    # el dia que caduca y cada dia despues hasta que cambies la fecha.
+    renewals: dict = field(default_factory=dict)
     # Al pulsar "Publicar" en una vista previa, la oferta entra en una cola y sale en el siguiente hueco del ritmo
     # normal (no al momento). false = se publica nada mas pulsar.
     manual_queue: bool = False
@@ -375,6 +378,13 @@ def load_channel(path: Path) -> Channel:
         raise ConfigError(f"{path.name}: 'manual_queue_hours' debe ser al menos 1")
     if ch.store_max_delivery_days < 1:
         raise ConfigError(f"{path.name}: 'store_max_delivery_days' debe ser al menos 1")
+    if not isinstance(ch.renewals, dict) or any(not isinstance(k, str) or not k.strip() for k in ch.renewals):
+        raise ConfigError(f"{path.name}: 'renewals' debe ser {{\"nombre\": \"AAAA-MM-DD\"}}")
+    for name, when in ch.renewals.items():
+        try:
+            date.fromisoformat(when)
+        except (TypeError, ValueError):
+            raise ConfigError(f"{path.name}: 'renewals' -> '{name}' debe ser una fecha AAAA-MM-DD") from None
     if ch.same_kind_hours < 0:
         raise ConfigError(f"{path.name}: 'same_kind_hours' no puede ser negativo")
     if not 0 <= ch.repost_drop < 100 or ch.repost_min_days < 1:
@@ -2920,6 +2930,39 @@ def listen_for_taps(ch: Channel, tag: str | None, deadline: float, clock=time.mo
     return reads
 
 
+RENEW_WARN_DAYS = (14, 7, 3, 2, 1, 0)  # dias antes de la caducidad en los que se avisa (y cada dia despues)
+
+
+def renewal_lines(renewals: dict, today: date) -> list[str]:
+    """Lineas de aviso para las caducidades que tocan hoy."""
+    out = []
+    for name, when in sorted(renewals.items(), key=lambda kv: kv[1]):
+        left = (date.fromisoformat(when) - today).days
+        if left < 0:
+            out.append(f"❗ {name}: caducó el {when}. Renuévalo y cambia la fecha en la configuración.")
+        elif left == 0:
+            out.append(f"❗ {name}: caduca HOY ({when}).")
+        elif left in RENEW_WARN_DAYS:
+            out.append(f"⏳ {name}: caduca en {left} día{'s' if left != 1 else ''} ({when}).")
+    return out
+
+
+def maybe_send_renewals(ch: Channel, state_path: Path, now: datetime) -> bool:
+    """Una vez al dia te recuerda por privado lo que esta a punto de caducar (tokens, claves...)."""
+    if not ch.renewals:
+        return False
+    today = now.astimezone(ZoneInfo(ch.timezone)).date()
+    if _read_state_file(state_path).get("renew_day") == today.isoformat():
+        return False
+    lines = renewal_lines(ch.renewals, today)
+    if lines and not send_alert(ch, "🔑 Renovaciones pendientes\n\n" + "\n".join(lines)):
+        return False  # se reintenta en el siguiente tick
+    set_state_key(state_path, "renew_day", today.isoformat())
+    if lines:
+        log.info("%s: aviso de renovacion enviado (%d)", ch.name, len(lines))
+    return bool(lines)
+
+
 def maybe_send_summary(ch: Channel, state_path: Path, state: dict, now: datetime) -> bool:
     """Una vez al dia, a partir de 'summary_time', publica en el canal la lista de ofertas del dia."""
     tz = ZoneInfo(ch.timezone)
@@ -2999,6 +3042,9 @@ def run_channel(
 
     if publishing and not force and ch.summary_time:
         maybe_send_summary(ch, state_path, state, now)
+
+    if publishing and not force and ch.renewals and in_window(now, ch):
+        maybe_send_renewals(ch, state_path, now)
 
     if publishing and not force:
         if not in_window(now, ch):

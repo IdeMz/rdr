@@ -18,7 +18,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 FILE = "revision.json"
-EXPIRE_DAYS = 2          # un candidato sin respuesta caduca (el precio ya habra cambiado)
+EXPIRE_DAYS = 4          # un candidato sin respuesta caduca (el precio ya habra cambiado); con 2 el pool se vaciaba
 KEEP_DAYS = 14           # cuanto se recuerda un producto ya resuelto (para no volver a pedirlo)
 DAILY_CAP = 8            # mensajes nuevos al dia
 TICK_CAP = 3             # mensajes nuevos por ejecucion (no inundar el chat)

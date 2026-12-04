@@ -94,7 +94,7 @@ def test_expire_old_pending_and_forget_old_resolved():
     data = review.empty()
     review.queue(data, [cand("1"), cand("2", "s2")], NOW)
     review.apply(data, "no", "a2", NOW)
-    assert review.expire(data, NOW + timedelta(days=3)) == 1
+    assert review.expire(data, NOW + timedelta(days=review.EXPIRE_DAYS + 1)) == 1
     assert data["items"]["a1"]["st"] == review.EXPIRED
     review.expire(data, NOW + timedelta(days=review.KEEP_DAYS + 1))
     assert data["items"] == {}
