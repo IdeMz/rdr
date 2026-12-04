@@ -1252,6 +1252,21 @@
     ]
    }
   },
+  "17817860444": {
+   "a": "",
+   "t": "2026-12-04T01:15:31.020380+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de Ruido Activa y",
+     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de ruido Activa y",
+     "Bose QuietComfort Headphones, Auriculares inalámbricos con cancelación de ruido, Auriculares de diad"
+    ]
+   }
+  },
   "19048241368": {
    "a": "B0DMPCFZL1",
    "t": "2026-12-03T23:50:37.865737+00:00",
@@ -4455,6 +4470,13 @@
    "a": "B0D7PXVNL9",
    "t": "2026-11-22T20:00:59.130943+00:00",
    "title": "Braun MultiFry 5 - Freidora de aire caliente para cocinar sin grasa - Preparación fácil con 8 programas de cocción - Cesta de cocción sin PFAS con capacidad de ",
+   "v": 3,
+   "via": "ean"
+  },
+  "8021735196280": {
+   "a": "B0BLHMXDPM",
+   "t": "2026-12-04T01:15:31.020380+00:00",
+   "title": "Smartwatch para Niños Celly Rosa 1,44\"",
    "v": 3,
    "via": "ean"
   },
@@ -8185,6 +8207,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46009647765": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.98,
+   "amz_title": "Smartwatch para Niños Celly Rosa 1,44\"",
+   "asin": "B0BLHMXDPM",
+   "disponible": true,
+   "ean": "8021735196280",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 50.98 frente a 51.95",
+   "name": "Celly Kidswatch Rosa 1,44 pulgadas GPS 4 días IP67 Smartwatch",
+   "pp_drop": 42,
+   "pp_median": 89.99,
+   "pp_price": 51.95,
+   "t": "2026-12-04T01:15:31.020380+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46009647780": {
    "ean": "6953175761143",
    "lista": "candidates",
@@ -10096,7 +10138,7 @@
    "veredicto": "amazon_mas_barato"
   },
   "46265356496": {
-   "ahorro_vs_amazon": 0,
+   "ahorro_vs_amazon": 8,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 599.97,
@@ -10106,14 +10148,14 @@
    "ean": "0195950471687",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 599.97 frente a 600.95",
+   "motivo": "antes 749.99 en PowerPlanet, pero en Amazon suele estar a 599.97",
    "name": "Apple Watch Series 11 GPS + Cellular 42mm Titanio Pizarra NFC",
-   "pp_drop": 20,
+   "pp_drop": 26,
    "pp_median": 749.99,
-   "pp_price": 600.95,
-   "t": "2026-12-02T22:05:37.661984+00:00",
+   "pp_price": 554.95,
+   "t": "2026-12-04T01:15:31.020380+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "46265356860": {
    "ean": "4549821073429",
@@ -12266,6 +12308,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144291": {
+   "ean": "17817860444",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Bose QuietComfort Earbuds Rosa TWS ANC Bluetooth 5.3 31h IPX4 Multipunto Auriculares inalámbricos",
+   "pp_drop": 33,
+   "pp_median": 218.99,
+   "pp_price": 145.95,
+   "t": "2026-12-04T01:15:31.020380+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de Ruido Activa y",
+     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de ruido Activa y",
+     "Bose QuietComfort Headphones, Auriculares inalámbricos con cancelación de ruido, Auriculares de diad"
+    ]
+   }
+  },
   "46599144407": {
    "ahorro_vs_amazon": -5,
    "amz_low30": null,
@@ -12951,14 +13015,14 @@
    }
   }
  },
- "night_at": "2026-12-04T01:00:30.170007+00:00",
+ "night_at": "2026-12-04T01:15:31.020380+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 21,
+  "no_esta": 22,
   "oferta_real": 27,
-  "pvpr_inflado": 6,
+  "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-04T01:00:30.170007+00:00"
+ "updated": "2026-12-04T01:15:31.020380+00:00"
 }
