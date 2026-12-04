@@ -365,6 +365,13 @@
     ]
    }
   },
+  "0198122306930": {
+   "a": "B0DQQT2ZS3",
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "title": "HyperX Cloud III, Auriculares Gaming con Cable, Para PC, PS5, Xbox",
+   "v": 3,
+   "via": "ean"
+  },
   "0198122955305": {
    "a": "B0C89KZ874",
    "t": "2026-11-13T16:01:12.341933+00:00",
@@ -2257,6 +2264,13 @@
    "title": "Asus Rog Strix X870E-H Gaming Wifi7 - Hatsune Miku Edition - Motherboard - Atx - Socket Am5 - Amd X870e Chipsatz - Usb4, UsB-C 3.2 Gen 2x2, UsB-C 3.2",
    "via": "ean"
   },
+  "4711658150707": {
+   "a": "B0C74C5Y9H",
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "title": "Adata Ssd Legend 900 Pro 2tb M.2 Pcie Gen.4x4 R/w 7400/6000 (sleG-900P-2tcs)",
+   "v": 3,
+   "via": "ean"
+  },
   "4711721026571": {
    "a": "B0H2NC3X1X",
    "t": "2026-11-22T14:01:03.209389+00:00",
@@ -2558,6 +2572,13 @@
    "title": "Kenwood - Accesorio Picadora de Carne para Robots de Cocina Chef Plateado",
    "v": 3,
    "via": "ean"
+  },
+  "5025155098943": {
+   "a": "B0CJF5TYRL",
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "title": "Dyson Airwrap Multi Styler Complete Long HS05 (Blue Blush) - Hair Styler - Special Edition",
+   "v": 3,
+   "via": "nombre"
   },
   "5025155118078": {
    "a": "B0F7LW48NQ",
@@ -6129,26 +6150,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "42828137776": {
-   "ahorro_vs_amazon": 53,
-   "amz_low30": 69.99,
-   "amz_median": null,
-   "amz_price": 27.19,
-   "amz_title": "Amazon Fire TV Stick 4K Select: comienza a reproducir contenido 4K en streaming, ve cientos de miles de películas y episodios de series, encuentra series más rá",
-   "asin": "B0CN41GMDK",
-   "disponible": true,
-   "ean": "0840268951313",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 27.19 frente a 32.95",
-   "name": "Amazon Fire TV Stick 4K Select WiFi Bluetooth",
-   "pp_drop": 25,
-   "pp_median": 43.95,
-   "pp_price": 32.95,
-   "t": "2026-11-20T00:20:29.083235+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "42910824055": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -9335,6 +9336,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46239683080": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 346.27,
+   "amz_title": "Adata Ssd Legend 900 Pro 2tb M.2 Pcie Gen.4x4 R/w 7400/6000 (sleG-900P-2tcs)",
+   "asin": "B0C74C5Y9H",
+   "disponible": true,
+   "ean": "4711658150707",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (346.27)",
+   "name": "Adata Legend 900 Pro 2TB con disipador NVMe M.2 PCIe 4.0 Negro 7400MB/s SSD",
+   "pp_drop": 30,
+   "pp_median": 395.95,
+   "pp_price": 277.95,
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239683772": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -9816,6 +9837,26 @@
    "t": "2026-12-03T20:45:44.281191+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46247662350": {
+   "ahorro_vs_amazon": -42,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 98.95,
+   "amz_title": "HyperX Cloud III, Auriculares Gaming con Cable, Para PC, PS5, Xbox",
+   "asin": "B0DQQT2ZS3",
+   "disponible": true,
+   "ean": "0198122306930",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 98.95 frente a 140.95",
+   "name": "HyperX Cloud III Diadema con micrófono Boom extraíble Auriculares gaming",
+   "pp_drop": 34,
+   "pp_median": 212.95,
+   "pp_price": 140.95,
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46247662358": {
    "ahorro_vs_amazon": 56,
@@ -11602,6 +11643,26 @@
     ]
    }
   },
+  "46599142904": {
+   "ahorro_vs_amazon": 25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 679.0,
+   "amz_title": "Dyson Airwrap Multi Styler Complete Long HS05 (Blue Blush) - Hair Styler - Special Edition",
+   "asin": "B0CJF5TYRL",
+   "disponible": true,
+   "ean": "5025155098943",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "25 % por debajo del habitual en Amazon (679.00)",
+   "name": "Dyson Airwrap Negro/Azul/Verde/Naranja Multi-styler",
+   "pp_drop": 27,
+   "pp_median": 700.95,
+   "pp_price": 509.95,
+   "t": "2026-12-04T00:20:34.127957+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143027": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12798,14 +12859,14 @@
    }
   }
  },
- "night_at": "2026-12-04T00:05:28.344401+00:00",
+ "night_at": "2026-12-04T00:20:34.127957+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 24,
+  "oferta_real": 26,
   "pvpr_inflado": 7,
   "sin_precio": 7
  },
- "updated": "2026-12-04T00:05:28.344401+00:00"
+ "updated": "2026-12-04T00:20:34.127957+00:00"
 }
