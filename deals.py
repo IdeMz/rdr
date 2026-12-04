@@ -3370,7 +3370,25 @@ def update_web_feed(ch: Channel, now: datetime, state_dir: Path | None = None) -
         return False
     if changed:
         log.info("%s: fichero de la web actualizado", ch.name)
+    if ch.web_telegram:
+        _backfill_web_photos(ch, state_dir)
     return changed
+
+
+def _backfill_web_photos(ch: Channel, state_dir: Path) -> None:
+    """Una sola vez: fotos de las ofertas antiguas sacadas de la vista publica del canal (3 intentos como mucho)."""
+    state_path = state_dir / f"{ch.name}.json"
+    mark = _read_state_file(state_path).get("web_fotos_tg") or {}
+    if not isinstance(mark, dict) or mark.get("hecho") or int(mark.get("intentos", 0)) >= 3:
+        return
+    try:
+        filled = webfeed.backfill_from_telegram(state_dir / webfeed.FILE, ch.web_telegram)
+    except Exception as exc:
+        log.warning("%s: no se pudieron recuperar las fotos de Telegram (%s)", ch.name, type(exc).__name__)
+        set_state_key(state_path, "web_fotos_tg", {"intentos": int(mark.get("intentos", 0)) + 1})
+        return
+    log.info("%s: fotos recuperadas de Telegram para la web: %d", ch.name, filled)
+    set_state_key(state_path, "web_fotos_tg", {"hecho": True, "fotos": filled})
 
 
 def main(argv: list[str] | None = None) -> int:
