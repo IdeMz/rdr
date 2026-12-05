@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-04T21:10:41.430645+00:00",
-  "Decoración navideña": "2026-12-03T18:00:23.387363+00:00",
+  "Decoración navideña": "2026-12-05T08:01:07.572183+00:00",
   "Domótica": "2026-12-04T14:01:06.225121+00:00",
   "Droguería": "2026-12-03T16:15:40.459926+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T07:59:23.149882+00:00",
+ "next_at": "2026-12-05T08:27:00.237910+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2648,18 +2648,6 @@
    "title": "Beats Solo Buds Auriculares inalámbricos - Gris tormenta",
    "v": []
   },
-  "B0D3X3YKVF": {
-   "c": "Altavoces",
-   "d": 44,
-   "e": "🔊",
-   "m": 480,
-   "p": 58.55,
-   "pa": 69.99,
-   "s": "ambas",
-   "t": "2026-11-21T07:31:34.676546+00:00",
-   "title": "Ultimate Ears WONDERBOOM 4, altavoz Bluetooth portátil resistente al agua",
-   "v": []
-  },
   "B0D4XDRRCQ": {
    "c": "Altavoces",
    "d": 44,
@@ -4011,6 +3999,19 @@
    "title": "iRobot Roomba Plus 575 Combo + Base AutoWash multifunción, 25KPa, Mopas DualClean PerfectEdge, Lava y Seca con Calor, IA Precision Vision, SmartClean, Clearview Pro LiDAR, 90 Días Autonomía, Blanco",
    "v": []
   },
+  "B0GY95ZB54": {
+   "c": "Decoración navideña",
+   "d": 28,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/91qwzS9mW9L._AC_UL320_.jpg",
+   "m": 925,
+   "op": 39.99,
+   "p": 28.99,
+   "s": "busqueda",
+   "t": "2026-12-05T08:01:29.597606+00:00",
+   "title": "Get Trend Harry Potter Calendario de Adviento 2026 para Adulto, Adolescente",
+   "v": []
+  },
   "B0H1CWKZ8J": {
    "c": "Afeitado y depilación",
    "d": 43,
@@ -4842,10 +4843,6 @@
    "t": "2026-12-04T20:10:41.073228+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BV6JGPTG": {
-   "t": "2026-12-04T07:30:55.571395+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BX1QR2PC": {
    "t": "2026-12-04T15:01:12.774429+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4966,6 +4963,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 2
+  "n": 3
  }
 }
