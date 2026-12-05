@@ -53,7 +53,7 @@
   "Proyectores": "2026-12-04T18:35:48.386879+00:00",
   "Redes y wifi": "2026-12-05T15:30:48.979441+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
-  "Robots de cocina": "2026-12-04T16:30:58.040793+00:00",
+  "Robots de cocina": "2026-12-05T16:30:52.001461+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
   "Smartwatch": "2026-12-04T08:30:56.491555+00:00",
   "Suplementos": "2026-11-30T08:01:06.391632+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T16:30:23.469155+00:00",
+ "next_at": "2026-12-05T16:58:46.247248+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2748,6 +2748,19 @@
    "title": "CUKTECH CP25 Power Bank 20.000mAh, Batería Portátil con Cable USB-C Integrado, PD 45W powerbank con 1 x USB-A, Batería Externa Carga Rápida Compatible iPhone 17 Pro MAX, Galaxy, Xiaomi, MacBook",
    "v": []
   },
+  "B0D8QQ2LY5": {
+   "c": "Robots de cocina",
+   "d": 35,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/71SpHctDs7L._AC_UL320_.jpg",
+   "m": 942,
+   "op": 279.99,
+   "p": 183.2,
+   "s": "busqueda",
+   "t": "2026-12-05T16:31:26.764495+00:00",
+   "title": "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro",
+   "v": []
+  },
   "B0D92CZC7Z": {
    "c": "Cafeteras",
    "d": 43,
@@ -3148,17 +3161,6 @@
    "s": "ofertas",
    "t": "2026-12-03T13:46:18.706676+00:00",
    "title": "Warrior Creatina + Electrolitos Polvo 360 g – Sin Sabor (Neutro)",
-   "v": []
-  },
-  "B0DY1JKTRD": {
-   "c": "Smartwatch",
-   "d": 47,
-   "e": "⌚",
-   "m": 497,
-   "p": 26.0,
-   "s": "busqueda",
-   "t": "2026-11-21T16:01:48.852892+00:00",
-   "title": "HUAWEI Band 10 Smartwatch, Monitorización de Actividad Física con IA, Negro",
    "v": []
   },
   "B0F1N2K3QW": {
@@ -4833,10 +4835,6 @@
    "t": "2026-12-04T18:01:09.774593+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B072FGV2YH": {
-   "t": "2026-12-04T16:01:10.089818+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07BDYT58L": {
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4957,6 +4955,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B09LD46DWY",
+   "c": "Robots de cocina",
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/61A4C7B00WL._AC_UL320_.jpg",
+   "n": 345,
+   "op": 64.99,
+   "p": 41.66,
+   "r": 4.3,
+   "t": "2026-12-05T16:30:52.001461+00:00",
+   "title": "Taurus - Batidora de Vaso 1500W, 1,5L, Pica Hielo, 4 Cuchillas Inox"
+  },
+  {
    "a": "B084FRR8BC",
    "c": "Redes y wifi",
    "e": "📶",
@@ -4967,18 +4977,6 @@
    "r": 4.2,
    "t": "2026-12-05T15:30:48.979441+00:00",
    "title": "Cudy Maravillas del Wi-Fi 5: adaptador USB de alta ganancia AC1300, WU1400"
-  },
-  {
-   "a": "B0FRN6T4GH",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81p99LJoz9L._AC_UL320_.jpg",
-   "n": 363,
-   "op": 29.99,
-   "p": 17.14,
-   "r": 4.2,
-   "t": "2026-12-05T13:30:50.835497+00:00",
-   "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
   }
  ],
  "store_skip": {
@@ -5000,6 +4998,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 19
+  "n": 20
  }
 }

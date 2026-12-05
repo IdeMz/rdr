@@ -9697,7 +9697,7 @@
    "pp_drop": 40,
    "pp_median": 955.95,
    "pp_price": 569.95,
-   "t": "2026-12-03T16:15:40.459926+00:00",
+   "t": "2026-12-05T16:30:52.001461+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10176,26 +10176,6 @@
      "STRONG LEAP-S4-X 4K Streaming TV Box con 64GB Memoria, AI-SR2, Android 14"
     ]
    }
-  },
-  "46239687260": {
-   "ahorro_vs_amazon": -6,
-   "amz_low30": 69.99,
-   "amz_median": null,
-   "amz_price": 49.0,
-   "amz_title": "Beats Solo Buds Auriculares inalámbricos - Rojo Transparente",
-   "asin": "B0D3JHKYNG",
-   "disponible": true,
-   "ean": "0195949116759",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 49.00 frente a 73.96",
-   "name": "Apple Beats Solo Buds MUW03ZM/A TWS ANC Auriculares inalámbricos",
-   "pp_drop": 35,
-   "pp_median": 112.99,
-   "pp_price": 73.96,
-   "t": "2026-11-21T16:01:07.900587+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46239687439": {
    "ahorro_vs_amazon": 23,
@@ -10863,24 +10843,25 @@
    }
   },
   "46599138920": {
-   "ahorro_vs_amazon": -1,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 198.0,
+   "amz_price": null,
    "amz_title": "JBL 306P MKII Studio reference monitor",
    "asin": "B07MLRD8GG",
    "disponible": true,
    "ean": "691991035722",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 198.00 frente a 200.94",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
+   "pista": "1711183 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-03T16:15:40.459926+00:00",
+   "t": "2026-12-05T16:30:52.001461+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "sin_precio"
   },
   "46599139067": {
    "ahorro_vs_amazon": 59,
@@ -13601,12 +13582,12 @@
  },
  "night_at": "2026-12-05T05:35:27.322350+00:00",
  "resumen": {
-  "amazon_mas_barato": 31,
+  "amazon_mas_barato": 30,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 27,
   "pvpr_inflado": 5,
-  "sin_precio": 7
+  "sin_precio": 8
  },
- "updated": "2026-12-05T16:01:01.183537+00:00"
+ "updated": "2026-12-05T16:30:52.001461+00:00"
 }
