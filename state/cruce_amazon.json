@@ -10218,24 +10218,24 @@
    "veredicto": "oferta_real"
   },
   "46239687452": {
-   "ahorro_vs_amazon": -3,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 94.99,
+   "amz_price": 109.0,
    "amz_title": "HyperX Cloud III S, Auriculares Gaming inalámbricos, Para PC, PS5, Xbox",
    "asin": "B0F6NYQTJP",
    "disponible": true,
    "ean": "0198415435569",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "Amazon 94.99 frente a 97.95",
+   "motivo": "10 % por debajo del habitual en Amazon (109.00)",
    "name": "HyperX Cloud III S Negro/Rojo Diadema Bluetooth 5.3 Auriculares gaming inalámbricos",
    "pp_drop": 70,
    "pp_median": 327.95,
    "pp_price": 97.95,
-   "t": "2026-12-03T11:30:54.267322+00:00",
+   "t": "2026-12-05T11:30:58.889192+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46239687608": {
    "ahorro_vs_amazon": -49,
@@ -11648,7 +11648,7 @@
    "pp_drop": 55,
    "pp_median": 1324.95,
    "pp_price": 591.94,
-   "t": "2026-12-03T11:01:14.024576+00:00",
+   "t": "2026-12-05T11:30:58.889192+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13623,12 +13623,12 @@
  },
  "night_at": "2026-12-05T05:35:27.322350+00:00",
  "resumen": {
-  "amazon_mas_barato": 32,
+  "amazon_mas_barato": 31,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 4,
   "sin_precio": 7
  },
- "updated": "2026-12-05T11:01:07.434830+00:00"
+ "updated": "2026-12-05T11:30:58.889192+00:00"
 }
