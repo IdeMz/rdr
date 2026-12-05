@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
   "Proyectores": "2026-12-04T18:35:48.386879+00:00",
-  "Redes y wifi": "2026-12-03T19:45:41.137733+00:00",
+  "Redes y wifi": "2026-12-05T15:30:48.979441+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-04T16:30:58.040793+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T15:28:40.400528+00:00",
+ "next_at": "2026-12-05T15:56:56.231037+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1017,6 +1017,19 @@
    "s": "ambas",
    "t": "2026-11-22T21:31:32.297176+00:00",
    "title": "RCB Hoverboard 6.5\" Overboard Hover Borad con LED Luces/Bluetooth Regalo para Adultos y Niños Monopatín Hoverboards, Regalo para niños",
+   "v": []
+  },
+  "B07M69276N": {
+   "c": "Redes y wifi",
+   "d": 54,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/71kCLhfhsML._AC_UL320_.jpg",
+   "m": 940,
+   "op": 29.9,
+   "p": 13.9,
+   "s": "busqueda",
+   "t": "2026-12-05T15:32:33.402707+00:00",
+   "title": "TP-Link Archer T3U - Adaptador WiFi USB, AC1300, 867 Mbps, USB 3.0, para PC",
    "v": []
   },
   "B07ND8MYKY": {
@@ -3725,17 +3738,6 @@
    "title": "Glangeh Soporte Movil Coche Magnetico Totalmente Metálico Ultra Delgado",
    "v": []
   },
-  "B0G2MF3QYY": {
-   "c": "Zapatillas",
-   "d": 40,
-   "e": "👟",
-   "m": 495,
-   "p": 119.95,
-   "s": "ambas",
-   "t": "2026-11-21T15:01:54.592600+00:00",
-   "title": "Gel-Nimbus 28 SneakerHombre",
-   "v": []
-  },
   "B0G352QYZ6": {
    "c": "Redes y wifi",
    "d": 41,
@@ -4953,6 +4955,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B084FRR8BC",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/51d4LVvqdPL._AC_UL320_.jpg",
+   "n": 947,
+   "op": 19.9,
+   "p": 11.53,
+   "r": 4.2,
+   "t": "2026-12-05T15:30:48.979441+00:00",
+   "title": "Cudy Maravillas del Wi-Fi 5: adaptador USB de alta ganancia AC1300, WU1400"
+  },
+  {
    "a": "B0FRN6T4GH",
    "c": "Lego",
    "e": "🧱",
@@ -4975,18 +4989,6 @@
    "r": 4.5,
    "t": "2026-12-05T12:31:03.053410+00:00",
    "title": "BOLDO infusion 25bolsitas"
-  },
-  {
-   "a": "B07BXD7DN5",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61rmKwFolbL._AC_UL320_.jpg",
-   "n": 5500,
-   "op": 53.88,
-   "p": 39.92,
-   "r": 4.7,
-   "t": "2026-12-05T11:30:58.889192+00:00",
-   "title": "Reloj Casio Unisex"
   }
  ],
  "store_skip": {
@@ -5008,6 +5010,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 17
+  "n": 18
  }
 }
