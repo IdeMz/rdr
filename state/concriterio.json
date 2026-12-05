@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
   "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
   "Almacenamiento": "2026-12-01T20:50:38.497965+00:00",
-  "Altavoces": "2026-12-03T14:15:51.445065+00:00",
+  "Altavoces": "2026-12-05T09:30:52.635547+00:00",
   "Aspiradoras": "2026-12-04T07:30:55.571395+00:00",
   "Auriculares": "2026-12-04T20:40:40.052601+00:00",
   "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T09:28:11.936436+00:00",
+ "next_at": "2026-12-05T09:56:05.763009+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3193,17 +3193,6 @@
    "title": "HUAWEI WATCH FIT 4 Smartwatch, Brillo Máximo 2,000 nits, Barómetro, Gris",
    "v": []
   },
-  "B0F3DSJWBG": {
-   "c": "Componentes PC",
-   "d": 43,
-   "e": "🧩",
-   "m": 483,
-   "p": 84.95,
-   "s": "ambas",
-   "t": "2026-11-21T09:01:28.870669+00:00",
-   "title": "CORSAIR RM850e (2025) Fuente de Alimentación ATX con 12V-2x6 – Blanco",
-   "v": []
-  },
   "B0F3P65X6Q": {
    "c": "Monitores",
    "d": 36,
@@ -4249,6 +4238,19 @@
    "title": "Turtle Beach PlayTrek Estuche de viaje rígido para Nintendo Switch 2",
    "v": []
   },
+  "B0HJZD66VX": {
+   "c": "Altavoces",
+   "d": 27,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/81eqmUGt4kL._AC_UY218_.jpg",
+   "m": 928,
+   "op": 129.99,
+   "p": 94.99,
+   "s": "ofertas",
+   "t": "2026-12-05T09:31:25.723433+00:00",
+   "title": "Altavoz Bluetooth Potente Portátil Mejores(200W pico),BASS BOOST",
+   "v": []
+  },
   "B0HM7QFR5L": {
    "c": "Tablets",
    "d": 33,
@@ -4783,14 +4785,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00CD1ZEOQ": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B00J8E6GH0": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00XA4DDKW": {
    "t": "2026-12-05T09:01:02.006461+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4817,14 +4811,6 @@
   },
   "B07CPXXK91": {
    "t": "2026-12-05T09:01:02.006461+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07HMGVSWQ": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07N74F8NP": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07TFGZ33M": {
@@ -4855,6 +4841,10 @@
    "t": "2026-12-04T20:10:41.073228+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0B1QPMNYR": {
+   "t": "2026-12-05T09:30:52.635547+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BX1QR2PC": {
    "t": "2026-12-04T15:01:12.774429+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4875,20 +4865,12 @@
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D1GMN61F": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D4R2DVLR": {
    "t": "2026-12-04T15:01:12.774429+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DFD3S5LM": {
    "t": "2026-12-04T21:40:45.788378+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DH595MYF": {
-   "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DLKK4QQV": {
@@ -5000,6 +4982,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 5
+  "n": 6
  }
 }
