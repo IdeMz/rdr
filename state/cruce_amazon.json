@@ -133,10 +133,24 @@
     ]
    }
   },
+  "0194644297510": {
+   "a": "B0DB185PTZ",
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini, 20H(Azul)",
+   "v": 3,
+   "via": "nombre"
+  },
   "0195892018278": {
    "a": "B09S2B2QX2",
    "t": "2026-11-22T19:30:51.638631+00:00",
    "title": "Lenovo 510",
+   "v": 3,
+   "via": "ean"
+  },
+  "0195892103608": {
+   "a": "B0F5HPXN4T",
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "title": "Lenovo 4XC1Q25246 webcam 8 MP 1920 x 1080 Pixel USB-C Nero",
    "v": 3,
    "via": "ean"
   },
@@ -3378,6 +3392,13 @@
    "title": "Vexilar V10Pro Aspiradora sin Cable 45KPa Potente,Aspiradora Fácil Limpieza,Autonomía 45 Min,Batería Extraíble,Accesorios Multiusos,Aspirador Escoba Ligero para",
    "v": 3,
    "via": "nombre"
+  },
+  "6925281977480": {
+   "a": "B08FB4RSDJ",
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "title": "JBL Xtreme 3 Altavoz Bluetooth portátil resistente al agua IP67 y al polvo con PartyBoost y 15h de reproducción continua, negro",
+   "v": 3,
+   "via": "ean"
   },
   "6925281982088": {
    "a": "B08VD857CR",
@@ -10872,6 +10893,26 @@
     ]
    }
   },
+  "46599138866": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 238.99,
+   "amz_title": "JBL Xtreme 3 Altavoz Bluetooth portátil resistente al agua IP67 y al polvo con PartyBoost y 15h de reproducción continua, negro",
+   "asin": "B08FB4RSDJ",
+   "disponible": true,
+   "ean": "6925281977480",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (238.99)",
+   "name": "JBL Xtreme 3 100W 15h IP67 5000mAh Altavoz Bluetooth 5.1",
+   "pp_drop": 27,
+   "pp_median": 293.99,
+   "pp_price": 214.94,
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599138888": {
    "ean": "5099206127128",
    "lista": "candidates",
@@ -10893,6 +10934,26 @@
      "Ultimate Ears MINIROLL, Altavoz Bluetooth Resistente al Agua y ultraportátil, Graves potentes, IP67 "
     ]
    }
+  },
+  "46599138912": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 25.99,
+   "amz_title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini, 20H(Azul)",
+   "asin": "B0DB185PTZ",
+   "disponible": true,
+   "ean": "0194644297510",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 25.99 frente a 26.95",
+   "name": "Soundcore Select 4 Go Púrpura 5W 20h IP67 Altavoz Bluetooth 5.4",
+   "pp_drop": 44,
+   "pp_median": 47.99,
+   "pp_price": 26.95,
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599138920": {
    "ahorro_vs_amazon": null,
@@ -11064,6 +11125,26 @@
    "t": "2026-12-02T21:45:39.598726+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46599139460": {
+   "ahorro_vs_amazon": 21,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 104.94,
+   "amz_title": "Lenovo 4XC1Q25246 webcam 8 MP 1920 x 1080 Pixel USB-C Nero",
+   "asin": "B0F5HPXN4T",
+   "disponible": true,
+   "ean": "0195892103608",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "21 % por debajo del habitual en Amazon (104.94)",
+   "name": "Webcam Lenovo 4K con Micrófono Negro Pro 4XC1Q25246",
+   "pp_drop": 33,
+   "pp_median": 123.95,
+   "pp_price": 82.95,
+   "t": "2026-12-05T22:50:32.124210+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599139486": {
    "ahorro_vs_amazon": -74,
@@ -13612,14 +13693,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T22:35:30.222186+00:00",
+ "night_at": "2026-12-05T22:50:32.124210+00:00",
  "resumen": {
-  "amazon_mas_barato": 29,
+  "amazon_mas_barato": 30,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 29,
+  "oferta_real": 31,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T22:35:30.222186+00:00"
+ "updated": "2026-12-05T22:50:32.124210+00:00"
 }
