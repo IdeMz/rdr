@@ -14,7 +14,7 @@
   "Café y cápsulas": "2026-12-05T12:31:03.053410+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
-  "Ciclismo": "2026-12-04T14:01:06.225121+00:00",
+  "Ciclismo": "2026-12-05T18:35:35.565136+00:00",
   "Climatización": "2026-12-03T19:15:46.065308+00:00",
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T18:33:52.931410+00:00",
+ "next_at": "2026-12-05T19:02:28.371701+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -322,17 +322,6 @@
    "s": "busqueda",
    "t": "2026-11-22T11:01:34.302306+00:00",
    "title": "Logitech K120 Teclado con Cable Business para Windows",
-   "v": []
-  },
-  "B005BFCNYU": {
-   "c": "Auriculares",
-   "d": 53,
-   "e": "🎧",
-   "m": 502,
-   "p": 18.93,
-   "s": "busqueda",
-   "t": "2026-11-21T18:31:24.496868+00:00",
-   "title": "Logitech H390 Auriculares con Cable, USB-A, Color Negro",
    "v": []
   },
   "B005I5M2F8": {
@@ -3490,6 +3479,19 @@
    "title": "Lenovo L27-4e - Monitor FHD 27\" (IPS, HDMI 1.4 - VGA, 16:9, Tasa de Refresco 100 Hz, Tiempo de Respuesta 4ms, 99% sRGB, Montaje VESA 100 mm, Soporte Inclinable) Negro",
    "v": []
   },
+  "B0FKMWNS4J": {
+   "c": "Ciclismo",
+   "d": 10,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/618AzPPibBL._AC_UL320_.jpg",
+   "m": 947,
+   "op": 79.99,
+   "p": 71.99,
+   "s": "ofertas",
+   "t": "2026-12-05T18:36:49.162834+00:00",
+   "title": "T'nB Vizion - Casco de bicicleta y patinete eléctrico para hombre y mujer, LED conectados, detección de frenado automático, intermitentes remotos, visera antirrayos UV, batería recargable",
+   "v": []
+  },
   "B0FL32LSR5": {
    "c": "Monitores",
    "d": 28,
@@ -4859,12 +4861,12 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08HK3STN4": {
-   "t": "2026-12-04T21:40:45.788378+00:00",
+  "B083JJWKDC": {
+   "t": "2026-12-05T18:35:35.565136+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B096KP8CFF": {
-   "t": "2026-12-04T18:32:04.549352+00:00",
+  "B08HK3STN4": {
+   "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B097F8H1MC": {
@@ -4905,14 +4907,6 @@
   },
   "B0F1DBDTK5": {
    "t": "2026-12-05T09:01:02.006461+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F1XF99XX": {
-   "t": "2026-12-04T18:32:04.549352+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F2FF1JLW": {
-   "t": "2026-12-04T18:32:04.549352+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FHHYKPGX": {
@@ -4985,22 +4979,12 @@
    "r": 4.3,
    "t": "2026-12-05T16:30:52.001461+00:00",
    "title": "Taurus - Batidora de Vaso 1500W, 1,5L, Pica Hielo, 4 Cuchillas Inox"
-  },
-  {
-   "a": "B084FRR8BC",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/51d4LVvqdPL._AC_UL320_.jpg",
-   "n": 947,
-   "op": 19.9,
-   "p": 11.53,
-   "r": 4.2,
-   "t": "2026-12-05T15:30:48.979441+00:00",
-   "title": "Cudy Maravillas del Wi-Fi 5: adaptador USB de alta ganancia AC1300, WU1400"
   }
  ],
  "store_skip": {
   "pp:45185399949": "2026-12-04T21:40:45.788378+00:00",
+  "pp:45410578654": "2026-12-05T18:35:35.565136+00:00",
+  "pp:45956991416": "2026-12-05T18:35:35.565136+00:00",
   "pp:45992962773": "2026-12-04T21:40:45.788378+00:00",
   "pp:46009647929": "2026-12-05T07:01:09.840488+00:00",
   "pp:46186022871": "2026-12-05T07:01:09.840488+00:00",
@@ -5008,7 +4992,8 @@
   "pp:46599139249": "2026-12-04T21:40:45.788378+00:00",
   "pp:46599139704": "2026-12-05T14:01:04.526897+00:00",
   "pp:46599143626": "2026-12-05T14:01:04.526897+00:00",
-  "pp:46599144130": "2026-12-05T07:01:09.840488+00:00"
+  "pp:46599144130": "2026-12-05T07:01:09.840488+00:00",
+  "pp:46599144946": "2026-12-05T18:35:35.565136+00:00"
  },
  "summary_day": "2026-12-04",
  "tg_offset": 511048227,
@@ -5018,6 +5003,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 23
+  "n": 24
  }
 }
