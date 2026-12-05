@@ -22,7 +22,7 @@
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-04T21:10:41.430645+00:00",
   "Decoración navideña": "2026-12-05T08:01:07.572183+00:00",
-  "Domótica": "2026-12-04T14:01:06.225121+00:00",
+  "Domótica": "2026-12-05T19:05:32.339956+00:00",
   "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
   "Fotografía": "2026-12-05T10:01:06.946595+00:00",
@@ -62,12 +62,12 @@
   "Textil hogar": "2026-12-04T17:31:11.982161+00:00",
   "Videojuegos": "2026-12-04T21:40:45.788378+00:00",
   "Zapatillas": "2026-12-04T18:32:04.549352+00:00",
-  "eReaders": "2026-12-01T17:45:42.125049+00:00"
+  "eReaders": "2026-12-05T19:05:32.339956+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T19:02:28.371701+00:00",
+ "next_at": "2026-12-05T19:32:37.378139+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1190,6 +1190,19 @@
    "p": 18.69,
    "t": "2026-12-02T15:57:18.580246+00:00",
    "title": "Delta Cafés Lote Superior - Café en Grano Natural - 1 Kg",
+   "v": []
+  },
+  "B07Z5JD3T4": {
+   "c": "Domótica",
+   "d": 47,
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/71aEoXvgIwL._AC_UL320_.jpg",
+   "m": 948,
+   "op": 14.99,
+   "p": 7.99,
+   "s": "ambas",
+   "t": "2026-12-05T19:06:16.659458+00:00",
+   "title": "Tapo P100 - Enchufe Inteligente WiFi, Programa Horarios, Control App/Voz",
    "v": []
   },
   "B07ZHNJN7Z": {
@@ -3235,17 +3248,6 @@
    "title": "TCL Q65H Barra de Sonido 5.1ch con Subwoofer Inalámbrico, Dolby Atmos",
    "v": []
   },
-  "B0F71BG423": {
-   "c": "Accesorios de móvil",
-   "d": 37,
-   "e": "🤳",
-   "m": 503,
-   "p": 7.55,
-   "s": "ofertas",
-   "t": "2026-11-21T19:02:52.780335+00:00",
-   "title": "NEW'C Protector Pantalla para iPhone 17, 17 Pro/16 Pro",
-   "v": []
-  },
   "B0F7ZGDDCX": {
    "c": "Smartwatch",
    "d": 33,
@@ -4889,10 +4891,6 @@
    "t": "2026-12-04T20:40:40.052601+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CNSB81V6": {
-   "t": "2026-12-04T18:35:48.386879+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DFD3S5LM": {
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4957,6 +4955,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0G52MX15Q",
+   "c": "Domótica",
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/61m6fNXXEfL._AC_UL320_.jpg",
+   "n": 77500,
+   "op": 29.98,
+   "p": 15.98,
+   "r": 4.6,
+   "t": "2026-12-05T19:05:32.339956+00:00",
+   "title": "TP-Link TAPO P100 - Wi-Fi Mini Smart Plug, ideal para agendar ligar/desligar y economizar energía, compatible con Alexa y Google Home, cor branca (Paquete de 2)"
+  },
+  {
    "a": "B0B6NXHQT8",
    "c": "Iluminación",
    "e": "🪔",
@@ -5003,6 +5013,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 24
+  "n": 25
  }
 }
