@@ -30,7 +30,7 @@
   "Gaming": "2026-12-04T20:10:41.073228+00:00",
   "Gatos": "2026-12-04T11:30:54.591638+00:00",
   "Herramientas": "2026-12-04T17:01:11.952172+00:00",
-  "Higiene personal": "2026-12-03T16:45:44.412720+00:00",
+  "Higiene personal": "2026-12-05T16:01:01.183537+00:00",
   "Iluminación": "2026-12-03T21:30:55.274471+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T15:56:56.231037+00:00",
+ "next_at": "2026-12-05T16:30:23.469155+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -487,17 +487,6 @@
    "s": "busqueda",
    "t": "2026-11-23T09:02:01.306798+00:00",
    "title": "Rexona Desodorante Stick Antitranspirante para hombre Cobalt Dry 50ml - Pack de 6",
-   "v": []
-  },
-  "B00MYL9CUW": {
-   "c": "Maquillaje",
-   "d": 39,
-   "e": "💄",
-   "m": 496,
-   "p": 10.2,
-   "s": "ofertas",
-   "t": "2026-11-21T15:31:47.306460+00:00",
-   "title": "L'Oréal Paris Panorama Máscara de Pestañas Voluminizadora, Bleu Suede",
    "v": []
   },
   "B00T0C9XRK": {
@@ -4034,6 +4023,19 @@
    "title": "Ariel PODS Todo En 1, Detergente Líquido En Cápsulas 35 Lavados, Brisa Limpia (Paquete de 4)",
    "v": []
   },
+  "B0H28J8BYM": {
+   "c": "Higiene personal",
+   "d": 50,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71QDdOE7GVL._AC_UL320_.jpg",
+   "m": 941,
+   "op": 39.99,
+   "p": 19.89,
+   "s": "ofertas",
+   "t": "2026-12-05T16:01:47.192418+00:00",
+   "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
+   "v": []
+  },
   "B0H2CYWPTN": {
    "c": "Barras de sonido",
    "d": 13,
@@ -4977,18 +4979,6 @@
    "r": 4.2,
    "t": "2026-12-05T13:30:50.835497+00:00",
    "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
-  },
-  {
-   "a": "B0813YTG5Z",
-   "c": "Café y cápsulas",
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/61E-i6+mtgL._AC_UL320_.jpg",
-   "n": 882,
-   "op": 2.59,
-   "p": 2.0,
-   "r": 4.5,
-   "t": "2026-12-05T12:31:03.053410+00:00",
-   "title": "BOLDO infusion 25bolsitas"
   }
  ],
  "store_skip": {
@@ -5010,6 +5000,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 18
+  "n": 19
  }
 }
