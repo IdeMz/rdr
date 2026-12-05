@@ -7593,24 +7593,24 @@
    "veredicto": "oferta_real"
   },
   "45948306649": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 49.79,
+   "amz_price": 49.34,
    "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
    "asin": "B0CNY34TS1",
    "disponible": true,
    "ean": "840006681410",
    "encontrado_por": "nombre",
    "lista": "to_verify",
-   "motivo": "10 % por debajo del habitual en Amazon (49.79)",
+   "motivo": "antes 100.95 en PowerPlanet, pero en Amazon suele estar a 49.34",
    "name": "Corsair K55 Core RGB 10 zonas Portugués Teclado gaming",
    "pp_drop": 55,
    "pp_median": 100.95,
    "pp_price": 44.95,
-   "t": "2026-12-03T14:15:51.445065+00:00",
+   "t": "2026-12-05T14:30:52.628416+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "45948306656": {
    "ahorro_vs_amazon": null,
@@ -10707,28 +10707,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46265356860": {
-   "ean": "4549821073429",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "HPE 872479-B21 1,2TB SFF Negro 2,5 pulgadas 10000rpm Disco duro",
-   "pp_drop": 31,
-   "pp_median": 500.95,
-   "pp_price": 343.95,
-   "t": "2026-11-21T13:30:55.681011+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "HPE 1.2TB SAS 10K SFF SC DS-Stock INT"
-    ],
-    "nombre": [
-     "HP 1.2TB 6G SAS 10K RPM SFF - Disco Duro (Serial Attached SCSI (SAS), 1200 GB, 6,35 cm (2.5\"), 17,78",
-     "HP 781518-B21 Enterprise – Disco Duro – 1,2 TB – Intercambio en Caliente – 2,5 Pulgadas SFF – SAS 12",
-     "HP 1.2TB 12G SAS 10K 2.5 pulgadas SC ENT HDD 781518-B21 (renovado)"
-    ]
-   }
-  },
   "46265356958": {
    "ean": "4210201449485",
    "lista": "candidates",
@@ -12951,7 +12929,7 @@
    "pp_drop": 64,
    "pp_median": 98.95,
    "pp_price": 35.95,
-   "t": "2026-12-03T13:15:45.398726+00:00",
+   "t": "2026-12-05T14:30:52.628416+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13626,9 +13604,9 @@
   "amazon_mas_barato": 31,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 28,
-  "pvpr_inflado": 4,
+  "oferta_real": 27,
+  "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-05T13:30:50.835497+00:00"
+ "updated": "2026-12-05T14:30:52.628416+00:00"
 }

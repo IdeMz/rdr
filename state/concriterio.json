@@ -10,7 +10,7 @@
   "Barras de sonido": "2026-12-05T12:01:06.720831+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-04T18:01:09.774593+00:00",
-  "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
+  "Cafeteras": "2026-12-05T14:30:52.628416+00:00",
   "Café y cápsulas": "2026-12-05T12:31:03.053410+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T14:28:22.821042+00:00",
+ "next_at": "2026-12-05T14:59:24.095424+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3302,6 +3302,19 @@
    "title": "Novilla Topper Colchón 150x190 7.5cm Viscoelástica Espuma Alta Densidad",
    "v": []
   },
+  "B0F8HPL2L3": {
+   "c": "Cafeteras",
+   "d": 10,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/71-iWjM1XvL._AC_UL320_.jpg",
+   "m": 938,
+   "op": 99.9,
+   "p": 89.9,
+   "s": "ambas",
+   "t": "2026-12-05T14:31:27.143640+00:00",
+   "title": "Cecotec Cafetera Express para Espresso y Cappuccino y Café Frío Cafelizzia ColdBrew Essential. 20 Bares, Sistema ColdBrew, Pantalla Táctil, Vaporizador, Calientatazas, Depósito Agua 1,5L Extraible",
+   "v": []
+  },
   "B0F8NY642L": {
    "c": "Fotografía",
    "d": 42,
@@ -4028,17 +4041,6 @@
    "s": "ofertas",
    "t": "2026-12-05T09:01:50.621842+00:00",
    "title": "Ariel PODS Todo En 1, Detergente Líquido En Cápsulas 35 Lavados, Brisa Limpia (Paquete de 4)",
-   "v": []
-  },
-  "B0H29D4R26": {
-   "c": "Barras de sonido",
-   "d": 44,
-   "e": "🎶",
-   "m": 493,
-   "p": 179.18,
-   "s": "busqueda",
-   "t": "2026-11-21T14:01:36.812373+00:00",
-   "title": "Proyector 4K【Google TV 14.0/Official Apps/Auto Focus/Keystone】 Proyector portatil Control por Voz 1080P FHD Nativo HDR10,WiFi 6 & Bluetooth 5.3 SmartProyector para Exterior/Cine en Casa/Techo/HDMI",
    "v": []
   },
   "B0H2CYWPTN": {
@@ -4899,10 +4901,6 @@
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DLKK4QQV": {
-   "t": "2026-12-04T14:01:06.225121+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DQTW5SSK": {
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4917,14 +4915,6 @@
   },
   "B0F2FF1JLW": {
    "t": "2026-12-04T18:32:04.549352+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F9F9T5ZV": {
-   "t": "2026-12-04T14:01:06.225121+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FGPW1G48": {
-   "t": "2026-12-04T14:01:06.225121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FHHYKPGX": {
@@ -5026,6 +5016,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 15
+  "n": 16
  }
 }
