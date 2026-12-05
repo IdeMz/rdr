@@ -37,7 +37,7 @@
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-05T13:30:50.835497+00:00",
   "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
-  "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
+  "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
   "Menaje de cocina": "2026-12-04T16:01:10.089818+00:00",
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
   "Monitores": "2026-12-04T11:01:09.352288+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T21:34:07.324224+00:00",
+ "next_at": "2026-12-05T22:05:32.555596+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2582,6 +2582,19 @@
    "title": "SHAN ZU Cuchillo Multiusos Japonés 15cm de Cocina Hoja Forjada 7 Capas",
    "v": []
   },
+  "B0CZ13LN2G": {
+   "c": "Maquillaje",
+   "d": 15,
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/6129d9F49rL._AC_UL320_.jpg",
+   "m": 953,
+   "op": 13.99,
+   "p": 11.9,
+   "s": "busqueda",
+   "t": "2026-12-05T21:36:26.602151+00:00",
+   "title": "KIKO Milano Jelly Stylo - Tono 508 Rosy Mauve",
+   "v": []
+  },
   "B0CZ5VPJ81": {
    "c": "Maquillaje",
    "d": 40,
@@ -2602,17 +2615,6 @@
    "s": "busqueda",
    "t": "2026-11-29T07:01:43.904223+00:00",
    "title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 GB | Resistente al Agua | Blanco",
-   "v": []
-  },
-  "B0CZY23DYB": {
-   "c": "Freidoras de aire",
-   "d": 37,
-   "e": "🍟",
-   "m": 508,
-   "p": 169.99,
-   "s": "ambas",
-   "t": "2026-11-21T21:31:23.092342+00:00",
-   "title": "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
    "v": []
   },
   "B0D35X3H8C": {
@@ -4835,6 +4837,10 @@
  },
  "problem": {},
  "rejected": {
+  "B000H3I43K": {
+   "t": "2026-12-05T21:35:37.725591+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B002ZCZ0F6": {
    "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4847,8 +4853,16 @@
    "t": "2026-12-05T09:01:02.006461+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01A3IJCV6": {
+   "t": "2026-12-05T21:35:37.725591+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01M0DB0Z3": {
    "t": "2026-12-05T12:31:03.053410+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B073H9NVTH": {
+   "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07BDYT58L": {
@@ -4881,6 +4895,10 @@
   },
   "B0B1QPMNYR": {
    "t": "2026-12-05T09:30:52.635547+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0B4KNH6ZD": {
+   "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BPZVSRDK": {
@@ -4997,6 +5015,7 @@
   "pp:46239683080": "2026-12-05T14:01:04.526897+00:00",
   "pp:46599139249": "2026-12-04T21:40:45.788378+00:00",
   "pp:46599139704": "2026-12-05T14:01:04.526897+00:00",
+  "pp:46599141564": "2026-12-05T21:35:37.725591+00:00",
   "pp:46599143626": "2026-12-05T14:01:04.526897+00:00",
   "pp:46599144130": "2026-12-05T07:01:09.840488+00:00",
   "pp:46599144946": "2026-12-05T18:35:35.565136+00:00"
@@ -5009,6 +5028,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 29
+  "n": 30
  }
 }

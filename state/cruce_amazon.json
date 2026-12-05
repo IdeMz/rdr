@@ -11654,26 +11654,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599141089": {
-   "ahorro_vs_amazon": -17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 979.0,
-   "amz_title": "LG gram 16UD55U-G.AX85BN - Ordenador Portátil, 32 GB RAM, 512 GB SSD, 16\"",
-   "asin": "B0H2F8LR5G",
-   "disponible": true,
-   "ean": "8806096826331",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 979.00 frente a 1148.96",
-   "name": "Portátil LG Gram 32GB/512GB 16 pulgadas IPS WUXGA AMD Ryzen AI 7 445 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX85BN",
-   "pp_drop": 17,
-   "pp_median": 1377.95,
-   "pp_price": 1148.96,
-   "t": "2026-11-21T21:30:54.860893+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599141134": {
    "ean": "6939236145275",
    "lista": "candidates",
@@ -12741,22 +12721,22 @@
    }
   },
   "46599144130": {
-   "ahorro_vs_amazon": 43,
+   "ahorro_vs_amazon": 40,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.67,
+   "amz_price": 94.56,
    "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
    "asin": "B09ZWBT355",
    "disponible": true,
    "ean": "0850014119737",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "43 % por debajo del habitual en Amazon (99.67)",
+   "motivo": "40 % por debajo del habitual en Amazon (94.56)",
    "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
    "pp_drop": 47,
    "pp_median": 107.94,
    "pp_price": 56.95,
-   "t": "2026-12-03T21:30:55.274471+00:00",
+   "t": "2026-12-05T21:35:37.725591+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13553,7 +13533,7 @@
    "pp_drop": 45,
    "pp_median": 119.0,
    "pp_price": 64.95,
-   "t": "2026-12-03T21:30:55.274471+00:00",
+   "t": "2026-12-05T21:35:37.725591+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13597,5 +13577,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T21:05:35.737147+00:00"
+ "updated": "2026-12-05T21:35:37.725591+00:00"
 }
