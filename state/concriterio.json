@@ -7,7 +7,7 @@
   "Altavoces": "2026-12-05T09:30:52.635547+00:00",
   "Aspiradoras": "2026-12-04T07:30:55.571395+00:00",
   "Auriculares": "2026-12-04T20:40:40.052601+00:00",
-  "Barras de sonido": "2026-12-03T18:15:44.145116+00:00",
+  "Barras de sonido": "2026-12-05T12:01:06.720831+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-04T18:01:09.774593+00:00",
   "Cafeteras": "2026-12-03T10:30:53.117910+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T11:59:03.524790+00:00",
+ "next_at": "2026-12-05T12:27:23.361478+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3243,17 +3243,6 @@
    "title": "Handy Bag Bolsas de Basura 30L Resistentes Triple Capa, Antigoteo, Autocierre, 100% Plástico Reciclado, 20 Unidades",
    "v": []
   },
-  "B0F5FDF1D8": {
-   "c": "Tablets",
-   "d": 40,
-   "e": "📲",
-   "m": 488,
-   "p": 229.0,
-   "s": "ofertas",
-   "t": "2026-11-21T11:31:28.041599+00:00",
-   "title": "Nueva Amazon Alexa Tablet 11, 8 GB de RAM, 128 GB, espectacular pantalla 2.5K de 11″, batería para todo el día, con Google Play, diseñada para Alexa+, Grafito",
-   "v": []
-  },
   "B0F6CBYQD8": {
    "c": "Barras de sonido",
    "d": 49,
@@ -4055,6 +4044,19 @@
    "s": "busqueda",
    "t": "2026-11-21T14:01:36.812373+00:00",
    "title": "Proyector 4K【Google TV 14.0/Official Apps/Auto Focus/Keystone】 Proyector portatil Control por Voz 1080P FHD Nativo HDR10,WiFi 6 & Bluetooth 5.3 SmartProyector para Exterior/Cine en Casa/Techo/HDMI",
+   "v": []
+  },
+  "B0H2CYWPTN": {
+   "c": "Barras de sonido",
+   "d": 13,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/61yVdUxl4OL._AC_UY218_.jpg",
+   "m": 933,
+   "op": 49.99,
+   "p": 43.69,
+   "s": "ofertas",
+   "t": "2026-12-05T12:02:10.684299+00:00",
+   "title": "Saiyin Barra de Sonido para TV, Diseño Ultracompacto",
    "v": []
   },
   "B0H4MBBDGC": {
@@ -4969,18 +4971,6 @@
    "r": 4.2,
    "t": "2026-12-05T10:01:06.946595+00:00",
    "title": "hohem Estabilizador de Movil iSteady X3 SE Plus, 3-Axis Gimbal con Mando a Distancia Desmontable, Varilla Extensible, batería de 11 Horas, portátil Plegable Estabilizador para la grabación de vídeo"
-  },
-  {
-   "a": "B01BMCT1ZY",
-   "c": "Droguería",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61RBBUNyY9L._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 38.77,
-   "p": 33.92,
-   "r": 4.4,
-   "t": "2026-12-05T09:01:02.006461+00:00",
-   "title": "Colon - Detergente para lavadora profesional, adecuado para ropa blanca y de color, formato gel - 9 kg, 134 Dosis"
   }
  ],
  "store_skip": {
@@ -5004,6 +4994,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 10
+  "n": 11
  }
 }
