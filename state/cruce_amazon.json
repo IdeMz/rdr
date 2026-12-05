@@ -6873,22 +6873,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "44863297596": {
-   "ahorro_vs_amazon": -273,
+   "ahorro_vs_amazon": -274,
    "amz_low30": null,
-   "amz_median": 65.88,
-   "amz_price": 310.12,
+   "amz_median": 65.81,
+   "amz_price": 300.53,
    "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
    "asin": "B0FJFW5WZV",
    "disponible": true,
    "ean": "0840353933828",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.88",
+   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.81",
    "name": "Google Pixel Watch 4 45 mm Piedra Lunar AMOLED GPS NFC 5ATM",
    "pp_drop": 35,
    "pp_median": 378.98,
    "pp_price": 245.94,
-   "t": "2026-12-03T20:15:44.071276+00:00",
+   "t": "2026-12-05T20:35:34.029449+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -11864,22 +11864,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599141564": {
-   "ahorro_vs_amazon": 18,
+   "ahorro_vs_amazon": 20,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1703.9,
+   "amz_price": 1673.3,
    "amz_title": "ViewSonic LS741HD",
    "asin": "B0D2ZC9KCH",
    "disponible": true,
    "ean": "0766907026092",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (1703.90)",
+   "motivo": "20 % por debajo del habitual en Amazon (1673.30)",
    "name": "ViewSonic Láser Full HD 1080p 5000 lúmenes ANSI DLP LS741HD altavoz 15W 30dB Proyector",
-   "pp_drop": 23,
+   "pp_drop": 26,
    "pp_median": 1808.95,
-   "pp_price": 1400.95,
-   "t": "2026-12-04T01:00:30.170007+00:00",
+   "pp_price": 1330.95,
+   "t": "2026-12-05T20:35:34.029449+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13617,5 +13617,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T20:05:30.644889+00:00"
+ "updated": "2026-12-05T20:35:34.029449+00:00"
 }

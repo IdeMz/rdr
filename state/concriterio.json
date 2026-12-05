@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-03T07:30:54.768876+00:00",
   "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
-  "Afeitado y depilación": "2026-12-02T21:15:40.179233+00:00",
+  "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
   "Almacenamiento": "2026-12-05T13:01:05.502475+00:00",
   "Altavoces": "2026-12-05T09:30:52.635547+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
@@ -33,7 +33,7 @@
   "Higiene personal": "2026-12-05T16:01:01.183537+00:00",
   "Iluminación": "2026-12-05T17:01:07.533666+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
-  "Jardín": "2026-12-03T10:01:08.011850+00:00",
+  "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-05T13:30:50.835497+00:00",
   "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T20:33:09.771239+00:00",
+ "next_at": "2026-12-05T21:03:26.128850+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3461,17 +3461,6 @@
    "title": "CIRYCASE Luz Bicicleta Potente LED, 3+6 Modos & USB Recargable",
    "v": []
   },
-  "B0FJG53ZS4": {
-   "c": "Televisores",
-   "d": 26,
-   "e": "📺",
-   "m": 506,
-   "p": 176.83,
-   "s": "busqueda",
-   "t": "2026-11-21T20:31:17.587285+00:00",
-   "title": "SHARP TV 40 pulgadas LED Full HD – 40HA1305E",
-   "v": []
-  },
   "B0FK56N7Q6": {
    "c": "Monitores",
    "d": 40,
@@ -4280,6 +4269,19 @@
    "title": "Altavoz Bluetooth Potente Portátil Mejores(200W pico),BASS BOOST",
    "v": []
   },
+  "B0HKND4PZG": {
+   "c": "Jardín",
+   "d": 29,
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/71sWRaGXHvL._AC_UY218_.jpg",
+   "m": 951,
+   "op": 69.99,
+   "p": 49.99,
+   "s": "ofertas",
+   "t": "2026-12-05T20:37:34.163410+00:00",
+   "title": "ThermoMaven P1 Termómetro para Carne Inalámbrico con Base y Pantalla Gris",
+   "v": []
+  },
   "B0HM7QFR5L": {
    "c": "Tablets",
    "d": 33,
@@ -4859,10 +4861,6 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B07W5JKP66": {
-   "t": "2026-12-04T20:10:41.073228+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0813YSMGN": {
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4875,8 +4873,8 @@
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B097F8H1MC": {
-   "t": "2026-12-04T20:10:41.073228+00:00",
+  "B08RB6C5GP": {
+   "t": "2026-12-05T20:35:34.029449+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B1QPMNYR": {
@@ -5009,6 +5007,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 27
+  "n": 28
  }
 }
