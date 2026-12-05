@@ -8702,11 +8702,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Plata NFC 38h Aluminio 5ATM",
-   "pista": "1381441 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1470261 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 524.95,
    "pp_price": 395.95,
-   "t": "2026-12-04T22:50:34.472817+00:00",
+   "t": "2026-12-05T05:09:29.743088+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9170,11 +9170,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1395255 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1530872 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-04T22:50:34.472817+00:00",
+   "t": "2026-12-05T05:09:29.743088+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13637,7 +13637,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T03:20:32.671607+00:00",
+ "night_at": "2026-12-05T05:09:29.743088+00:00",
  "resumen": {
   "amazon_mas_barato": 32,
   "dudoso": 0,
@@ -13646,5 +13646,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-05T03:20:32.671607+00:00"
+ "updated": "2026-12-05T05:09:29.743088+00:00"
 }
