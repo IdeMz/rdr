@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-04T21:10:41.430645+00:00",
   "Decoración navideña": "2026-12-05T08:01:07.572183+00:00",
   "Domótica": "2026-12-04T14:01:06.225121+00:00",
-  "Droguería": "2026-12-03T16:15:40.459926+00:00",
+  "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
   "Fotografía": "2026-12-04T07:30:55.571395+00:00",
   "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T08:59:12.716259+00:00",
+ "next_at": "2026-12-05T09:28:11.936436+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3193,17 +3193,6 @@
    "title": "HUAWEI WATCH FIT 4 Smartwatch, Brillo Máximo 2,000 nits, Barómetro, Gris",
    "v": []
   },
-  "B0F2SYP93M": {
-   "c": "Jardín",
-   "d": 33,
-   "e": "🌱",
-   "m": 482,
-   "p": 53.75,
-   "s": "ofertas",
-   "t": "2026-11-21T08:31:39.329014+00:00",
-   "title": "Meross Programador Riego WiFi MST100, Riego Automatico - APP",
-   "v": []
-  },
   "B0F3DSJWBG": {
    "c": "Componentes PC",
    "d": 43,
@@ -4036,6 +4025,19 @@
    "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W",
    "v": []
   },
+  "B0H1QGSTRV": {
+   "c": "Droguería",
+   "d": 45,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/81x2j7ayi8L._AC_UL320_.jpg",
+   "m": 927,
+   "op": 59.72,
+   "p": 32.99,
+   "s": "ofertas",
+   "t": "2026-12-05T09:01:50.621842+00:00",
+   "title": "Ariel PODS Todo En 1, Detergente Líquido En Cápsulas 35 Lavados, Brisa Limpia (Paquete de 4)",
+   "v": []
+  },
   "B0H29D4R26": {
    "c": "Barras de sonido",
    "d": 44,
@@ -4789,6 +4791,10 @@
    "t": "2026-12-04T09:01:08.846075+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00XA4DDKW": {
+   "t": "2026-12-05T09:01:02.006461+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01M8G4JVD": {
    "t": "2026-12-04T18:01:09.774593+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4807,6 +4813,10 @@
   },
   "B07BDYT58L": {
    "t": "2026-12-04T21:40:45.788378+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07CPXXK91": {
+   "t": "2026-12-05T09:01:02.006461+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07HMGVSWQ": {
@@ -4885,6 +4895,10 @@
    "t": "2026-12-04T14:01:06.225121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F1DBDTK5": {
+   "t": "2026-12-05T09:01:02.006461+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F1XF99XX": {
    "t": "2026-12-04T18:32:04.549352+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4911,10 +4925,6 @@
   },
   "B0GPDRTBFQ": {
    "t": "2026-12-04T19:10:43.178525+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GTVCKZNM": {
-   "t": "2026-12-04T08:30:56.491555+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GZHSTD1S": {
@@ -4944,6 +4954,18 @@
  },
  "renew_day": "2026-12-05",
  "reserve": [
+  {
+   "a": "B01BMCT1ZY",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61RBBUNyY9L._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 38.77,
+   "p": 33.92,
+   "r": 4.4,
+   "t": "2026-12-05T09:01:02.006461+00:00",
+   "title": "Colon - Detergente para lavadora profesional, adecuado para ropa blanca y de color, formato gel - 9 kg, 134 Dosis"
+  },
   {
    "a": "B0CTQYHMXX",
    "c": "Nutrición deportiva",
@@ -4978,6 +5000,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 4
+  "n": 5
  }
 }
