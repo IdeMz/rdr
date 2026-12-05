@@ -10373,7 +10373,7 @@
    "veredicto": "sin_precio"
   },
   "46247661216": {
-   "ahorro_vs_amazon": -21,
+   "ahorro_vs_amazon": -15,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 79.99,
@@ -10383,12 +10383,12 @@
    "ean": "0840006678748",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "Amazon 79.99 frente a 96.95",
+   "motivo": "Amazon 79.99 frente a 91.95",
    "name": "Corsair K70 CORE TKL MLX Red RGB Negro Teclado gaming mecánico",
-   "pp_drop": 52,
+   "pp_drop": 54,
    "pp_median": 201.95,
-   "pp_price": 96.95,
-   "t": "2026-12-04T11:30:54.591638+00:00",
+   "pp_price": 91.95,
+   "t": "2026-12-05T10:30:54.630053+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10575,25 +10575,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46256205890": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 72.53,
    "amz_title": "Ariete Air Fryer XXL 4618, Freidora de aire 7 Litros, Temporizador de 60 minutos, LCD, Temperatura Máx 200° C, 1800W, negro",
    "asin": "B085WMRLJJ",
    "disponible": true,
    "ean": "8003705118416",
    "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "lista": "to_verify",
+   "motivo": "27 % por debajo del habitual en Amazon (72.53)",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
-   "pista": "2349569 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 48,
+   "pp_drop": 52,
    "pp_median": 109.95,
-   "pp_price": 56.95,
-   "t": "2026-12-02T09:01:06.989062+00:00",
+   "pp_price": 52.95,
+   "t": "2026-12-05T10:30:54.630053+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "oferta_real"
   },
   "46256205894": {
    "ahorro_vs_amazon": null,
@@ -13599,10 +13598,10 @@
  "resumen": {
   "amazon_mas_barato": 32,
   "dudoso": 0,
-  "no_esta": 21,
-  "oferta_real": 30,
-  "pvpr_inflado": 5,
-  "sin_precio": 8
+  "no_esta": 20,
+  "oferta_real": 26,
+  "pvpr_inflado": 4,
+  "sin_precio": 7
  },
- "updated": "2026-12-05T10:01:06.946595+00:00"
+ "updated": "2026-12-05T10:30:54.630053+00:00"
 }

@@ -45,7 +45,7 @@
   "Nutrición deportiva": "2026-12-05T08:30:50.791749+00:00",
   "Oficina": "2026-12-03T18:45:39.922342+00:00",
   "Patinetes": "2026-12-04T13:01:12.940283+00:00",
-  "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
+  "Pequeño electrodoméstico": "2026-12-05T10:30:54.630053+00:00",
   "Perfumes": "2026-12-04T15:01:12.774429+00:00",
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T10:26:22.229884+00:00",
+ "next_at": "2026-12-05T10:58:06.759062+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -562,17 +562,6 @@
    "s": "busqueda",
    "t": "2026-11-25T09:31:21.193785+00:00",
    "title": "Camiseta Deportiva Manga Corta Hombre , 6XS - 3XL - Transpirable y Secado Rápido, Ideal para Running y Gym - Combi",
-   "v": []
-  },
-  "B01GKL1Y7A": {
-   "c": "Gatos",
-   "d": 43,
-   "e": "🐱",
-   "m": 485,
-   "p": 49.29,
-   "s": "ofertas",
-   "t": "2026-11-21T10:01:24.262895+00:00",
-   "title": "JOSERA NatureCat (1 x 10 kg) | Adultos | Pienso seco de Primera Calidad para Gatos Adultos | Salmón y Aves | Hierbas selectas y Frutas saludables | Sin Cereales | Comida para Gatos | Pack 1",
    "v": []
   },
   "B01H5VO9QM": {
@@ -1070,6 +1059,19 @@
    "s": "busqueda",
    "t": "2026-11-22T20:01:33.981143+00:00",
    "title": "Pure Encapsulations Magnesio Bisglicinato | Energía | 90 cápsulas",
+   "v": []
+  },
+  "B07PGKT35J": {
+   "c": "Pequeño electrodoméstico",
+   "d": 21,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/81vBxeZek+L._AC_UL320_.jpg",
+   "m": 930,
+   "op": 69.45,
+   "p": 54.87,
+   "s": "busqueda",
+   "t": "2026-12-05T10:31:28.563679+00:00",
+   "title": "Severin Hervidor de Cristal, 1,0 L/0,75 L, Filtro Antical, 2.200 W",
    "v": []
   },
   "B07SSSCBDM": {
@@ -4899,6 +4901,10 @@
    "t": "2026-12-04T14:01:06.225121+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FHHYKPGX": {
+   "t": "2026-12-05T10:30:54.630053+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FKT76TYY": {
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4996,6 +5002,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 7
+  "n": 8
  }
 }
