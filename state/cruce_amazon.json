@@ -181,6 +181,21 @@
    "v": 3,
    "via": "ean"
   },
+  "0195950470963": {
+   "a": "",
+   "t": "2026-12-05T22:35:30.222186+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 42 mm y Correa Deportiva Gris Pied"
+    ],
+    "nombre": [
+     "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Negro Azabache de 42 mm y Correa Deportiv",
+     "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva",
+     "Apple Watch Series 11 [GPS + Cellular, 46mm] Caja de Aluminio Negro Azabache con Correa Deportiva Ne"
+    ]
+   }
+  },
   "0195950471687": {
    "a": "B0FQFJJ5PB",
    "t": "2026-12-02T22:05:37.661984+00:00",
@@ -441,6 +456,13 @@
      "HP Pro Mini 400 G9 Intel? Core? i7-13700T (A1JT7ES#ABD)"
     ]
    }
+  },
+  "0199271993255": {
+   "a": "B0H1K1PXQ8",
+   "t": "2026-12-05T22:35:30.222186+00:00",
+   "title": "Lenovo v15 i7-13620h 16gb 512gb w11pro 15.6\" fhd",
+   "v": 3,
+   "via": "ean"
   },
   "0199276824110": {
    "a": "B0F9J5FXCQ",
@@ -9130,6 +9152,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46186022549": {
+   "ean": "0195950470963",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Apple Watch Series 11 GPS + Cellular 42mm 64GB Titanio ECG NFC Pagos 38h 50m",
+   "pp_drop": 23,
+   "pp_median": 846.0,
+   "pp_price": 649.95,
+   "t": "2026-12-05T22:35:30.222186+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 42 mm y Correa Deportiva Gris Pied"
+    ],
+    "nombre": [
+     "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Negro Azabache de 42 mm y Correa Deportiv",
+     "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva",
+     "Apple Watch Series 11 [GPS + Cellular, 46mm] Caja de Aluminio Negro Azabache con Correa Deportiva Ne"
+    ]
+   }
+  },
   "46186022569": {
    "ahorro_vs_amazon": 15,
    "amz_low30": null,
@@ -9208,6 +9252,26 @@
    "pp_median": 83.95,
    "pp_price": 58.95,
    "t": "2026-12-01T00:50:39.361931+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46186023354": {
+   "ahorro_vs_amazon": 23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1128.68,
+   "amz_title": "Lenovo v15 i7-13620h 16gb 512gb w11pro 15.6\" fhd",
+   "asin": "B0H1K1PXQ8",
+   "disponible": true,
+   "ean": "0199271993255",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "23 % por debajo del habitual en Amazon (1128.68)",
+   "name": "Lenovo V15 G5 IRL 16GB/512GB 15,6 pulgadas FHD Intel Core i7-13620H SSD NVMe PCIe 4.0 Windows 11 Pro Negro Portátil",
+   "pp_drop": 23,
+   "pp_median": 1122.95,
+   "pp_price": 867.95,
+   "t": "2026-12-05T22:35:30.222186+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10843,11 +10907,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1711183 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1650518 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-05T16:30:52.001461+00:00",
+   "t": "2026-12-05T22:35:30.222186+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13548,14 +13612,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T22:20:41.744221+00:00",
+ "night_at": "2026-12-05T22:35:30.222186+00:00",
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
-  "no_esta": 20,
-  "oferta_real": 28,
+  "no_esta": 21,
+  "oferta_real": 29,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T22:20:41.744221+00:00"
+ "updated": "2026-12-05T22:35:30.222186+00:00"
 }
