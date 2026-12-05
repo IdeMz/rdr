@@ -31,7 +31,7 @@
   "Gatos": "2026-12-04T11:30:54.591638+00:00",
   "Herramientas": "2026-12-04T17:01:11.952172+00:00",
   "Higiene personal": "2026-12-05T16:01:01.183537+00:00",
-  "Iluminación": "2026-12-03T21:30:55.274471+00:00",
+  "Iluminación": "2026-12-05T17:01:07.533666+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
   "Juguetes": "2026-12-04T12:01:07.597202+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T16:58:46.247248+00:00",
+ "next_at": "2026-12-05T17:28:53.570677+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1423,17 +1423,6 @@
    "title": "Bosch taladro/atornillador a batería EasyDrill 1200 (batería de 2,0 Ah, sistema de 12 V, juego de brocas y puntas de atornillar, en funda blanda) - Amazon Edición",
    "v": []
   },
-  "B08DJ18C85": {
-   "c": "Cuidado del cabello",
-   "d": 40,
-   "e": "💇",
-   "m": 498,
-   "p": 17.99,
-   "s": "ambas",
-   "t": "2026-11-21T16:31:30.752056+00:00",
-   "title": "Remington Secador de Pelo Ionic Dry 2200, Iónico, Cabello Sin Encrespamiento, 2200 W, Concentrador y Difusor, 3 Temperaturas, 2 Velocidades, Rejilla Trasera Desmontable, Gancho Para Colgar, D3198",
-   "v": []
-  },
   "B08FHXNT8X": {
    "c": "Videojuegos",
    "d": 46,
@@ -1999,6 +1988,19 @@
    "s": "ofertas",
    "t": "2026-12-01T10:31:42.347845+00:00",
    "title": "Reloj Neutra para Hombre, Movimiento cronógrafo de Cuarzo con Correa de Piel",
+   "v": []
+  },
+  "B0BGM5PV28": {
+   "c": "Iluminación",
+   "d": 24,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71NpzxNhyOL._AC_UL320_.jpg",
+   "m": 943,
+   "op": 14.99,
+   "p": 11.37,
+   "s": "ofertas",
+   "t": "2026-12-05T17:01:40.249569+00:00",
+   "title": "B.K.Licht - Tira LED USB de 3 m con mando a distancia, multicolor RGB, regulable, tirar, listón, decoración de habitaciones, videojuegos, cinta de luz, 300 x 0,2 x 1 cm, color blanco, interior",
    "v": []
   },
   "B0BKQQDQZH": {
@@ -4859,10 +4861,6 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08FXVYQKR": {
-   "t": "2026-12-04T16:30:58.040793+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08HK3STN4": {
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4955,6 +4953,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0B6NXHQT8",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71+Lkq7hxPL._AC_UL320_.jpg",
+   "n": 53,
+   "op": 13.32,
+   "p": 11.3,
+   "r": 4.2,
+   "t": "2026-12-05T17:01:07.533666+00:00",
+   "title": "Paulmann 78861 SimpLED Strip LED Full-Line COB juego completo 1,5m 7W 750lm 384LED/m 3000K 12VA blanco, metal"
+  },
+  {
    "a": "B09LD46DWY",
    "c": "Robots de cocina",
    "e": "🥣",
@@ -4998,6 +5008,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 20
+  "n": 21
  }
 }
