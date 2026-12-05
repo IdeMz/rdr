@@ -34,7 +34,7 @@
   "Iluminación": "2026-12-05T17:01:07.533666+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
-  "Juguetes": "2026-12-04T12:01:07.597202+00:00",
+  "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-05T13:30:50.835497+00:00",
   "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
   "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T17:28:53.570677+00:00",
+ "next_at": "2026-12-05T18:00:07.774754+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1421,6 +1421,19 @@
    "s": "ambas",
    "t": "2026-11-24T10:01:31.508826+00:00",
    "title": "Bosch taladro/atornillador a batería EasyDrill 1200 (batería de 2,0 Ah, sistema de 12 V, juego de brocas y puntas de atornillar, en funda blanda) - Amazon Edición",
+   "v": []
+  },
+  "B08FDH8JDB": {
+   "c": "Juguetes",
+   "d": 36,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71MAh5RQd6L._AC_UL320_.jpg",
+   "m": 944,
+   "op": 26.99,
+   "p": 17.14,
+   "s": "ofertas",
+   "t": "2026-12-05T17:32:02.599652+00:00",
+   "title": "m zimoon Aviones de Juguete Transporte con 4 Coches y 1 Helicóptero",
    "v": []
   },
   "B08FHXNT8X": {
@@ -3062,17 +3075,6 @@
    "s": "ambas",
    "t": "2026-11-24T16:31:39.384935+00:00",
    "title": "Dreamzie - Edredón Ligero 150g/m² - 220x240 cm - para Cama 135/150",
-   "v": []
-  },
-  "B0DSZKKJTK": {
-   "c": "Cargadores y baterías",
-   "d": 38,
-   "e": "🔌",
-   "m": 499,
-   "p": 28.49,
-   "s": "ambas",
-   "t": "2026-11-21T17:01:46.160881+00:00",
-   "title": "Anker Zolo Power Bank con Cable USB C Integrado (45W, 20000mAh, 2 cables)",
    "v": []
   },
   "B0DT413MQ3": {
@@ -4817,6 +4819,14 @@
  },
  "problem": {},
  "rejected": {
+  "B002ZCZ0F6": {
+   "t": "2026-12-05T17:30:52.828931+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00IJBM79O": {
+   "t": "2026-12-05T17:30:52.828931+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00XA4DDKW": {
    "t": "2026-12-05T09:01:02.006461+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4895,6 +4905,10 @@
   },
   "B0DFD3S5LM": {
    "t": "2026-12-04T21:40:45.788378+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DQLCDVVD": {
+   "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DQTW5SSK": {
@@ -5008,6 +5022,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 21
+  "n": 22
  }
 }
