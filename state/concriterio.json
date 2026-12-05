@@ -42,7 +42,7 @@
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
   "Monitores": "2026-12-04T11:01:09.352288+00:00",
   "Móviles": "2026-12-04T19:10:43.178525+00:00",
-  "Nutrición deportiva": "2026-12-03T13:45:43.147414+00:00",
+  "Nutrición deportiva": "2026-12-05T08:30:50.791749+00:00",
   "Oficina": "2026-12-03T18:45:39.922342+00:00",
   "Patinetes": "2026-12-04T13:01:12.940283+00:00",
   "Pequeño electrodoméstico": "2026-11-30T17:30:59.997456+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T08:27:00.237910+00:00",
+ "next_at": "2026-12-05T08:59:12.716259+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -518,17 +518,6 @@
    "s": "ofertas",
    "t": "2026-12-04T12:01:37.876155+00:00",
    "title": "Zoch - Spinderella, Juego de Reflejos (601105077) (versión en alemán)",
-   "v": []
-  },
-  "B00XYTTEAQ": {
-   "c": "Periféricos",
-   "d": 46,
-   "e": "⌨️",
-   "m": 481,
-   "p": 24.24,
-   "s": "ambas",
-   "t": "2026-11-21T08:01:47.942937+00:00",
-   "title": "Logitech K400 Teclado Táctil Inalámbrico Plus para TV",
    "v": []
   },
   "B015FYOD8K": {
@@ -1756,6 +1745,19 @@
    "s": "busqueda",
    "t": "2026-11-30T07:01:34.133899+00:00",
    "title": "Manfrotto PIXI Minitrípode, para Cámaras CSC,DSLR de Nivel de Entrada, Material Adapto, Negro, MTPIXIMII-B",
+   "v": []
+  },
+  "B09N3KK8KH": {
+   "c": "Nutrición deportiva",
+   "d": 22,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61g-MCJNZLL._AC_UL320_.jpg",
+   "m": 926,
+   "op": 76.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-05T08:31:24.216753+00:00",
+   "title": "Dymatize ISO 100 Hydrolyzed Gourmet Vanilla 932g - Hidrolizado de Proteína de Suero Whey + Aislado en Polvo",
    "v": []
   },
   "B09RZQN4QQ": {
@@ -4941,7 +4943,20 @@
   }
  },
  "renew_day": "2026-12-05",
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0CTQYHMXX",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/51XCPgXiiYL._AC_UL320_.jpg",
+   "n": 267,
+   "op": 29.99,
+   "p": 21.79,
+   "r": 4.5,
+   "t": "2026-12-05T08:30:50.791749+00:00",
+   "title": "Powerbar Amino Mega Liquid Ampoules (20x25ml) Sin sabor"
+  }
+ ],
  "store_skip": {
   "pp:45185399949": "2026-12-04T21:40:45.788378+00:00",
   "pp:45956990878": "2026-12-04T10:30:59.523026+00:00",
@@ -4963,6 +4978,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 3
+  "n": 4
  }
 }
