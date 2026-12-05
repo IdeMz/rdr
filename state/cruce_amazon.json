@@ -2466,6 +2466,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4719331355678": {
+   "a": "B0DTGNZGNC",
+   "t": "2026-12-05T11:01:07.434830+00:00",
+   "title": "GIGABYTE AORUS GeForce RTX 5070 Ti Master 16G Tarjeta Gráfica - 16GB GDDR7, 256 bits, PCI-E 5.0, 2670 MHz Core Clock, 3 x DP 2.1a, 1 x HDMI 2.1b, NVIDIA DLSS 4,",
+   "v": 3,
+   "via": "ean"
+  },
   "4719331357559": {
    "a": "B0DTGP2WMT",
    "t": "2026-11-15T12:50:40.627443+00:00",
@@ -6899,7 +6906,7 @@
    "veredicto": "oferta_real"
   },
   "44885204989": {
-   "ahorro_vs_amazon": -40,
+   "ahorro_vs_amazon": -11,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 81.4,
@@ -6909,12 +6916,12 @@
    "ean": "1200130004599",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 81.40 frente a 113.95",
+   "motivo": "Amazon 81.40 frente a 89.99",
    "name": "JBL Live 770NC Blanco Diadema ANC Bluetooth 5.3 65h Multipunto Auriculares inalámbricos",
-   "pp_drop": 31,
+   "pp_drop": 46,
    "pp_median": 165.95,
-   "pp_price": 113.95,
-   "t": "2026-12-02T19:04:43.981389+00:00",
+   "pp_price": 89.99,
+   "t": "2026-12-05T11:01:07.434830+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11109,6 +11116,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599139704": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2146.62,
+   "amz_title": "GIGABYTE AORUS GeForce RTX 5070 Ti Master 16G Tarjeta Gráfica - 16GB GDDR7, 256 bits, PCI-E 5.0, 2670 MHz Core Clock, 3 x DP 2.1a, 1 x HDMI 2.1b, NVIDIA DLSS 4,",
+   "asin": "B0DTGNZGNC",
+   "disponible": true,
+   "ean": "4719331355678",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (2146.62)",
+   "name": "Gigabyte Aorus GeForce RTX 5070 Ti Master 16GB GDDR7 3 ventiladores HDMI 2.1 Tarjeta gráfica",
+   "pp_drop": 29,
+   "pp_median": 2378.94,
+   "pp_price": 1677.96,
+   "t": "2026-12-05T11:01:07.434830+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599139781": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13599,9 +13626,9 @@
   "amazon_mas_barato": 32,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 26,
+  "oferta_real": 27,
   "pvpr_inflado": 4,
   "sin_precio": 7
  },
- "updated": "2026-12-05T10:30:54.630053+00:00"
+ "updated": "2026-12-05T11:01:07.434830+00:00"
 }
