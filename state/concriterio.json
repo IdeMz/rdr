@@ -1,12 +1,12 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-03T07:30:54.768876+00:00",
+  "Accesorios de coche": "2026-12-05T21:05:35.737147+00:00",
   "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
   "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
   "Almacenamiento": "2026-12-05T13:01:05.502475+00:00",
   "Altavoces": "2026-12-05T09:30:52.635547+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
-  "Auriculares": "2026-12-04T20:40:40.052601+00:00",
+  "Auriculares": "2026-12-05T21:05:35.737147+00:00",
   "Barras de sonido": "2026-12-05T12:01:06.720831+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-04T18:01:09.774593+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T21:03:26.128850+00:00",
+ "next_at": "2026-12-05T21:34:07.324224+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -731,17 +731,6 @@
    "s": "ambas",
    "t": "2026-11-24T08:01:41.703557+00:00",
    "title": "KitchenAid Mini Procesador de Alimentos 830ML, Picadora Eléctrica Compacta 2 Velocidades y Pulso, Ligera y Fácil de Limpiar, Onyx Black",
-   "v": []
-  },
-  "B072FFV1MS": {
-   "c": "Textil hogar",
-   "d": 28,
-   "e": "🧺",
-   "m": 507,
-   "p": 13.25,
-   "s": "ambas",
-   "t": "2026-11-21T21:01:36.145875+00:00",
-   "title": "PONY DANCE Cortina Gris Opaca y Termica Aislante Puerta, 140x240cm(AnxAl)",
    "v": []
   },
   "B073Y72LJ8": {
@@ -4144,6 +4133,19 @@
    "title": "SCOVEE Aspiradora de Mano,Aspiradora de Teclado,26000Pa Fuerza de succión Fuerte con Motor sin Cepillo,4 en 1 portátil sin Cable,2 etapas Mini Aspirateur Fácil Llevar módem (Negro)",
    "v": []
   },
+  "B0H9LDHYBT": {
+   "c": "Accesorios de coche",
+   "d": 28,
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/71awP+x2SRL._AC_UL320_.jpg",
+   "m": 952,
+   "op": 99.99,
+   "p": 72.19,
+   "s": "ambas",
+   "t": "2026-12-05T21:06:10.579364+00:00",
+   "title": "Arrancador de Baterías de Coche 9000A con Compresor de Aire, 160 PSI Inflador Ruedas Coche,12V Jump Starter Portátil (Todo Gasolina o 12L Diésel), Ricarica rapida da 65W, LED 1000LM,Pantalla LCD",
+   "v": []
+  },
   "B0H9YW4LLT": {
    "c": "Aspiradoras",
    "d": 41,
@@ -4889,12 +4891,12 @@
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CHLYB4Z3": {
-   "t": "2026-12-04T20:40:40.052601+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DFD3S5LM": {
    "t": "2026-12-04T21:40:45.788378+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DK3W2XK3": {
+   "t": "2026-12-05T21:05:35.737147+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DQLCDVVD": {
@@ -5007,6 +5009,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 28
+  "n": 29
  }
 }
