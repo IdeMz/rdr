@@ -25,7 +25,7 @@
   "Domótica": "2026-12-04T14:01:06.225121+00:00",
   "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-02T16:31:06.764722+00:00",
-  "Fotografía": "2026-12-04T07:30:55.571395+00:00",
+  "Fotografía": "2026-12-05T10:01:06.946595+00:00",
   "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
   "Gaming": "2026-12-04T20:10:41.073228+00:00",
   "Gatos": "2026-12-04T11:30:54.591638+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T09:56:05.763009+00:00",
+ "next_at": "2026-12-05T10:26:22.229884+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -331,17 +331,6 @@
    "s": "busqueda",
    "t": "2026-11-22T16:01:38.751852+00:00",
    "title": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
-   "v": []
-  },
-  "B005U94N9A": {
-   "c": "Limpieza del hogar",
-   "d": 30,
-   "e": "🧽",
-   "m": 484,
-   "p": 29.0,
-   "s": "busqueda",
-   "t": "2026-11-21T09:31:22.587466+00:00",
-   "title": "Vileda Ultramax, mopa con Cubo Escurridor",
    "v": []
   },
   "B006A2Q81M": {
@@ -3968,6 +3957,19 @@
    "title": "Levoit Windi Mini Pro Ventilador de Torre, Portátil USB, 20dB, LTF-F132BL",
    "v": []
   },
+  "B0GX1G31S7": {
+   "c": "Fotografía",
+   "d": 47,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61t+SAfKbgL._AC_UL320_.jpg",
+   "m": 929,
+   "op": 36.99,
+   "p": 19.71,
+   "s": "ambas",
+   "t": "2026-12-05T10:01:38.799677+00:00",
+   "title": "ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable",
+   "v": []
+  },
   "B0GXWTLMJT": {
    "c": "Aspiradoras",
    "d": 46,
@@ -4937,6 +4939,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0DSL85JYB",
+   "c": "Fotografía",
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/71zF1xJMM3L._AC_UL320_.jpg",
+   "n": 747,
+   "op": 99.0,
+   "p": 75.99,
+   "r": 4.2,
+   "t": "2026-12-05T10:01:06.946595+00:00",
+   "title": "hohem Estabilizador de Movil iSteady X3 SE Plus, 3-Axis Gimbal con Mando a Distancia Desmontable, Varilla Extensible, batería de 11 Horas, portátil Plegable Estabilizador para la grabación de vídeo"
+  },
+  {
    "a": "B01BMCT1ZY",
    "c": "Droguería",
    "e": "🧴",
@@ -4982,6 +4996,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 6
+  "n": 7
  }
 }
