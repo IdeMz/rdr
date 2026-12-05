@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-03T10:01:08.011850+00:00",
   "Juguetes": "2026-12-04T12:01:07.597202+00:00",
-  "Lego": "2026-12-03T20:15:44.071276+00:00",
+  "Lego": "2026-12-05T13:30:50.835497+00:00",
   "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
   "Maquillaje": "2026-12-03T09:31:01.145347+00:00",
   "Menaje de cocina": "2026-12-04T16:01:10.089818+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T13:28:47.072565+00:00",
+ "next_at": "2026-12-05T13:56:44.180138+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -850,17 +850,6 @@
    "s": "ofertas",
    "t": "2026-11-25T18:31:37.487120+00:00",
    "title": "Nature's Variety No Grain Pienso para Perros Adultos con Pollo - 12kg",
-   "v": []
-  },
-  "B07BCNS9YB": {
-   "c": "Robots de cocina",
-   "d": 42,
-   "e": "🥣",
-   "m": 491,
-   "p": 34.99,
-   "s": "busqueda",
-   "t": "2026-11-21T13:01:40.444581+00:00",
-   "title": "Moulinex Blend & Go, Batidora de vaso 300 W, Jarra de 1,3 L",
    "v": []
   },
   "B07BLR16PB": {
@@ -3113,6 +3102,19 @@
    "title": "Gillette Fusion5 Cuchillas de Afeitar Hombre, Pack de 12",
    "v": []
   },
+  "B0DWDWK591": {
+   "c": "Lego",
+   "d": 38,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81R5l3NU06L._AC_UL320_.jpg",
+   "m": 936,
+   "op": 39.99,
+   "p": 24.99,
+   "s": "ambas",
+   "t": "2026-12-05T13:31:23.912035+00:00",
+   "title": "LEGO Star Wars Pack de Combate: Soldados Clon del 327 Cuerpo Estelar 75431",
+   "v": []
+  },
   "B0DWFMD52T": {
    "c": "Almacenamiento",
    "d": 28,
@@ -4877,10 +4879,6 @@
    "t": "2026-12-04T21:40:45.788378+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CB61LTQM": {
-   "t": "2026-12-04T13:01:12.940283+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CHLYB4Z3": {
    "t": "2026-12-04T20:40:40.052601+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4969,6 +4967,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0FRN6T4GH",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81p99LJoz9L._AC_UL320_.jpg",
+   "n": 363,
+   "op": 29.99,
+   "p": 17.14,
+   "r": 4.2,
+   "t": "2026-12-05T13:30:50.835497+00:00",
+   "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años"
+  },
+  {
    "a": "B0813YTG5Z",
    "c": "Café y cápsulas",
    "e": "🫘",
@@ -4991,18 +5001,6 @@
    "r": 4.7,
    "t": "2026-12-05T11:30:58.889192+00:00",
    "title": "Reloj Casio Unisex"
-  },
-  {
-   "a": "B0DSL85JYB",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/71zF1xJMM3L._AC_UL320_.jpg",
-   "n": 747,
-   "op": 99.0,
-   "p": 75.99,
-   "r": 4.2,
-   "t": "2026-12-05T10:01:06.946595+00:00",
-   "title": "hohem Estabilizador de Movil iSteady X3 SE Plus, 3-Axis Gimbal con Mando a Distancia Desmontable, Varilla Extensible, batería de 11 Horas, portátil Plegable Estabilizador para la grabación de vídeo"
   }
  ],
  "store_skip": {
@@ -5026,6 +5024,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 13
+  "n": 14
  }
 }
