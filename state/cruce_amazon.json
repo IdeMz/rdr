@@ -3269,6 +3269,13 @@
     ]
    }
   },
+  "649528822475": {
+   "a": "B0GTLKT4PV",
+   "t": "2026-12-05T20:05:30.644889+00:00",
+   "title": "Lexar RAM DDR4 32GB (1x32GB) SODIMM 3200MHz CL22 Para Trabajo Y Estudio",
+   "v": 3,
+   "via": "modelo"
+  },
   "649528935687": {
    "a": "B0C3KKY6TL",
    "t": "2026-12-04T15:30:55.566341+00:00",
@@ -8240,6 +8247,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956991964": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 254.99,
+   "amz_title": "Lexar RAM DDR4 32GB (1x32GB) SODIMM 3200MHz CL22 Para Trabajo Y Estudio",
+   "asin": "B0GTLKT4PV",
+   "disponible": true,
+   "ean": "649528822475",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (254.99)",
+   "name": "Crucial CT32G4DFD832A DDR4 32GB 1x32GB 3200MHz DIMM Memoria RAM",
+   "pp_drop": 35,
+   "pp_median": 341.95,
+   "pp_price": 221.95,
+   "t": "2026-12-05T20:05:30.644889+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956992173": {
    "ahorro_vs_amazon": 32,
    "amz_low30": null,
@@ -12031,22 +12058,22 @@
    }
   },
   "46599142614": {
-   "ahorro_vs_amazon": 26,
+   "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 298.0,
+   "amz_price": 246.9,
    "amz_title": "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
    "asin": "B0H5SV8X4J",
    "disponible": true,
    "ean": "4823114055690",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "26 % por debajo del habitual en Amazon (298.00)",
+   "motivo": "11 % por debajo del habitual en Amazon (246.90)",
    "name": "Central de Alarma Ajax Hub BP Jeweller Negro Inalámbrica",
    "pp_drop": 36,
    "pp_median": 345.95,
    "pp_price": 219.95,
-   "t": "2026-12-03T19:45:41.137733+00:00",
+   "t": "2026-12-05T20:05:30.644889+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13586,9 +13613,9 @@
   "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T19:35:31.439743+00:00"
+ "updated": "2026-12-05T20:05:30.644889+00:00"
 }

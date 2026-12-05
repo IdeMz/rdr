@@ -50,7 +50,7 @@
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
-  "Proyectores": "2026-12-04T18:35:48.386879+00:00",
+  "Proyectores": "2026-12-05T20:05:30.644889+00:00",
   "Redes y wifi": "2026-12-05T15:30:48.979441+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-05T16:30:52.001461+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T20:04:06.196406+00:00",
+ "next_at": "2026-12-05T20:33:09.771239+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -443,17 +443,6 @@
    "s": "ambas",
    "t": "2026-11-27T14:07:04.814229+00:00",
    "title": "Logitech MK270 Combo Teclado y Ratón Inalámbrico para Windows",
-   "v": []
-  },
-  "B00CHO4PZI": {
-   "c": "Nutrición deportiva",
-   "d": 26,
-   "e": "💪",
-   "m": 505,
-   "p": 40.0,
-   "s": "busqueda",
-   "t": "2026-11-21T20:01:36.338861+00:00",
-   "title": "AMIX - Creatina Monohidratada - 500 Gramos + 250 Gramos Gratis - Complemento Alimenticio - Mejora el Rendimiento Físico - Ideal para Deportistas - 100% Micronizada - Proteína Masa Muscular",
    "v": []
   },
   "B00EBIGSBW": {
@@ -3991,6 +3980,19 @@
    "title": "ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable",
    "v": []
   },
+  "B0GXDF9V5V": {
+   "c": "Proyectores",
+   "d": 40,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/61h32A6O7qL._AC_UY218_.jpg",
+   "m": 950,
+   "op": 89.99,
+   "p": 54.14,
+   "s": "ofertas",
+   "t": "2026-12-05T20:08:25.856347+00:00",
+   "title": "Proyector Portátil 4K, Mini Proyector HD 1080p Exterior Cine Jardin",
+   "v": []
+  },
   "B0GXWTLMJT": {
    "c": "Aspiradoras",
    "d": 46,
@@ -4949,6 +4951,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0GV3QMJRP",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/81+E3VQ2h4L._AC_UY218_.jpg",
+   "n": 240,
+   "op": 89.99,
+   "p": 66.49,
+   "r": 4.4,
+   "t": "2026-12-05T20:05:30.644889+00:00",
+   "title": "HAPPRUN Proyector 1080p Nativo Bluetooth 5.1 y Estéreo Hi‑Fi"
+  },
+  {
    "a": "B0H4LDLWL5",
    "c": "Oficina",
    "e": "🖊️",
@@ -4971,18 +4985,6 @@
    "r": 4.6,
    "t": "2026-12-05T19:05:32.339956+00:00",
    "title": "TP-Link TAPO P100 - Wi-Fi Mini Smart Plug, ideal para agendar ligar/desligar y economizar energía, compatible con Alexa y Google Home, cor branca (Paquete de 2)"
-  },
-  {
-   "a": "B0B6NXHQT8",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71+Lkq7hxPL._AC_UL320_.jpg",
-   "n": 53,
-   "op": 13.32,
-   "p": 11.3,
-   "r": 4.2,
-   "t": "2026-12-05T17:01:07.533666+00:00",
-   "title": "Paulmann 78861 SimpLED Strip LED Full-Line COB juego completo 1,5m 7W 750lm 384LED/m 3000K 12VA blanco, metal"
   }
  ],
  "store_skip": {
@@ -5007,6 +5009,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 26
+  "n": 27
  }
 }
