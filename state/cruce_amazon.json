@@ -7121,26 +7121,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45368123613": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": 48.36,
-   "amz_median": 47.45,
-   "amz_price": 45.08,
-   "amz_title": "SEVERIN Freidora de aire FryLight Single, cocinado versátil, pantalla táctil, 8 programas automáticos, función de conservación del calor, 4L, revestimiento anti",
-   "asin": "B0F9TRBWPD",
-   "disponible": true,
-   "ean": "4008146046551",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 45.08 frente a 47.40",
-   "name": "Severin FR 2461 4L 1300W 8 Programas pantalla táctil Freidora de aire",
-   "pp_drop": 29,
-   "pp_median": 66.95,
-   "pp_price": 47.4,
-   "t": "2026-11-21T22:50:34.667735+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45368123747": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -9240,7 +9220,7 @@
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
    "amz_median": 160.99,
-   "amz_price": 133.78,
+   "amz_price": 131.66,
    "amz_title": "Razer Kiyo V2 - cámara Web 4K 30fps Encuadre automático basado en IA, 1080p 60fps, Cubierta integrada, HDR Lente Ultra Gran Angular, Compatible MS Teams, Zoom y",
    "asin": "B0FK4WK9WF",
    "disponible": true,
@@ -9252,7 +9232,7 @@
    "pp_drop": 39,
    "pp_median": 182.95,
    "pp_price": 111.95,
-   "t": "2026-12-03T22:50:33.062400+00:00",
+   "t": "2026-12-05T23:05:35.903329+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9312,7 +9292,7 @@
    "pp_drop": 23,
    "pp_median": 3973.95,
    "pp_price": 3077.95,
-   "t": "2026-12-03T22:50:33.062400+00:00",
+   "t": "2026-12-05T23:05:35.903329+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11516,26 +11496,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140440": {
-   "ahorro_vs_amazon": -19,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 378.34,
-   "amz_title": "Iiyama Prographic Hb2701uhsnP-B1 Monitor 68,5cm (27\") (hb2701uhsnP-B1)",
-   "asin": "B0FS1SPNPQ",
-   "disponible": true,
-   "ean": "4948570125401",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 378.34 frente a 449.95",
-   "name": "Monitor iiyama PROGRAPHIC 27 pulgadas 4K IPS 60Hz 4 ms Negro HB2701UHSNP-B1",
-   "pp_drop": 18,
-   "pp_median": 546.94,
-   "pp_price": 449.95,
-   "t": "2026-11-21T23:05:27.481303+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599140473": {
    "ahorro_vs_amazon": 28,
    "amz_low30": null,
@@ -13150,22 +13110,22 @@
    }
   },
   "46599145050": {
-   "ahorro_vs_amazon": -31,
+   "ahorro_vs_amazon": -41,
    "amz_low30": null,
-   "amz_median": 265.0,
-   "amz_price": 253.37,
+   "amz_median": null,
+   "amz_price": 246.0,
    "amz_title": "Jabra Evolve 75 SE Auriculares Inalámbricos Estéreo Bluetooth - Micrófono con Supresor de Ruido y Cancelación Activa de Ruidos (ANC) - Certificado para MS Teams",
    "asin": "B09Z2Q8Q43",
    "disponible": true,
    "ean": "5706991026481",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 253.37 frente a 345.95",
+   "motivo": "Amazon 246.00 frente a 345.95",
    "name": "Auriculares Jabra Evolve 75 SE Stereo Diadema Bluetooth 18h Negro",
    "pp_drop": 31,
    "pp_median": 499.98,
    "pp_price": 345.95,
-   "t": "2026-12-03T23:05:31.935509+00:00",
+   "t": "2026-12-05T23:05:35.903329+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13693,7 +13653,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T22:50:32.124210+00:00",
+ "night_at": "2026-12-05T23:05:35.903329+00:00",
  "resumen": {
   "amazon_mas_barato": 30,
   "dudoso": 0,
@@ -13702,5 +13662,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T22:50:32.124210+00:00"
+ "updated": "2026-12-05T23:05:35.903329+00:00"
 }
