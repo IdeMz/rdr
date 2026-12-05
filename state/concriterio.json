@@ -43,7 +43,7 @@
   "Monitores": "2026-12-04T11:01:09.352288+00:00",
   "Móviles": "2026-12-04T19:10:43.178525+00:00",
   "Nutrición deportiva": "2026-12-05T08:30:50.791749+00:00",
-  "Oficina": "2026-12-03T18:45:39.922342+00:00",
+  "Oficina": "2026-12-05T19:35:31.439743+00:00",
   "Patinetes": "2026-12-04T13:01:12.940283+00:00",
   "Pequeño electrodoméstico": "2026-12-05T10:30:54.630053+00:00",
   "Perfumes": "2026-12-04T15:01:12.774429+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-05T19:32:37.378139+00:00",
+ "next_at": "2026-12-05T20:04:06.196406+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2332,6 +2332,19 @@
    "title": "Disney Dreamlight Valley: Cozy Edition (Código de descarga del juego en la caja) - Switch",
    "v": []
   },
+  "B0CGZ3DY44": {
+   "c": "Oficina",
+   "d": 34,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61HkzCXiQ9L._AC_UL320_.jpg",
+   "m": 949,
+   "op": 99.99,
+   "p": 66.49,
+   "s": "ofertas",
+   "t": "2026-12-05T19:36:11.116898+00:00",
+   "title": "Silla de Oficina Ergonómica con Soporte Lumbar Ajustable, Reposabrazos y 125° Respaldo Inclinable, Silla Giratoria de Malla Respirable con Ruedas Omnidireccionales Silenciosas, Oficina y Hogar, Negro",
+   "v": []
+  },
   "B0CHYK6KT7": {
    "c": "Maquillaje",
    "d": 37,
@@ -3514,17 +3527,6 @@
    "s": "ofertas",
    "t": "2026-12-01T19:21:28.525064+00:00",
    "title": "Calendario Adviento 2026 Mujer, Chakra Velas Aromáticas Con Minerales, Calendario Adviento Piedras Naturales para Yoga Meditacion Reiki, Navidad Regalos para Friends Mujeres Novias Mamás",
-   "v": []
-  },
-  "B0FLQDCR7X": {
-   "c": "Ciclismo",
-   "d": 27,
-   "e": "🚴",
-   "m": 504,
-   "p": 399.99,
-   "s": "ofertas",
-   "t": "2026-11-21T19:31:54.294143+00:00",
-   "title": "Wahoo Fitness KICKR Core 2 ZWIFT Cog and Click - Orange Cog 3ª generación",
    "v": []
   },
   "B0FN7STVNH": {
@@ -4919,14 +4921,6 @@
    "t": "2026-12-05T18:02:50.364702+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GPDRTBFQ": {
-   "t": "2026-12-04T19:10:43.178525+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GZHSTD1S": {
-   "t": "2026-12-04T19:10:43.178525+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -4955,6 +4949,18 @@
  "renew_day": "2026-12-05",
  "reserve": [
   {
+   "a": "B0H4LDLWL5",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/81ngeKbUk0L._AC_UL320_.jpg",
+   "n": 478,
+   "op": 139.99,
+   "p": 123.45,
+   "r": 4.4,
+   "t": "2026-12-05T19:35:31.439743+00:00",
+   "title": "rattantree Sillón Ejecutivo piel auténtica con reposapiés alto Gris"
+  },
+  {
    "a": "B0G52MX15Q",
    "c": "Domótica",
    "e": "💡",
@@ -4977,18 +4983,6 @@
    "r": 4.2,
    "t": "2026-12-05T17:01:07.533666+00:00",
    "title": "Paulmann 78861 SimpLED Strip LED Full-Line COB juego completo 1,5m 7W 750lm 384LED/m 3000K 12VA blanco, metal"
-  },
-  {
-   "a": "B09LD46DWY",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/61A4C7B00WL._AC_UL320_.jpg",
-   "n": 345,
-   "op": 64.99,
-   "p": 41.66,
-   "r": 4.3,
-   "t": "2026-12-05T16:30:52.001461+00:00",
-   "title": "Taurus - Batidora de Vaso 1500W, 1,5L, Pica Hielo, 4 Cuchillas Inox"
   }
  ],
  "store_skip": {
@@ -5013,6 +5007,6 @@
  },
  "x_copy": {
   "day": "2026-12-05",
-  "n": 25
+  "n": 26
  }
 }

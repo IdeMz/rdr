@@ -8553,22 +8553,22 @@
    }
   },
   "46009647929": {
-   "ahorro_vs_amazon": 23,
+   "ahorro_vs_amazon": 15,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 107.99,
+   "amz_price": 97.99,
    "amz_title": "Razer Kraken Kitty V2 BT - Auriculares inalámbricos Bluetooth RGB con Orejas de Gatito para Juegos y Streaming (325g, Triforce de 40mm, Bluetooth 5.2, micrófono",
    "asin": "B0DVLWCNJL",
    "disponible": true,
    "ean": "8887910060995",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (107.99)",
+   "motivo": "15 % por debajo del habitual en Amazon (97.99)",
    "name": "Razer Kraken Kitty V2 BT Chroma Bluetooth 5.2 40h Auriculares gaming inalámbricos",
    "pp_drop": 45,
    "pp_median": 149.96,
    "pp_price": 82.95,
-   "t": "2026-12-03T19:15:46.065308+00:00",
+   "t": "2026-12-05T19:35:31.439743+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12831,7 +12831,7 @@
    "pp_drop": 36,
    "pp_median": 507.99,
    "pp_price": 322.95,
-   "t": "2026-12-03T18:45:39.922342+00:00",
+   "t": "2026-12-05T19:35:31.439743+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13590,5 +13590,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T19:05:32.339956+00:00"
+ "updated": "2026-12-05T19:35:31.439743+00:00"
 }
