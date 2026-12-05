@@ -10367,7 +10367,7 @@
    "pp_drop": 45,
    "pp_median": 99.95,
    "pp_price": 54.95,
-   "t": "2026-12-03T23:20:33.874507+00:00",
+   "t": "2026-12-05T23:20:40.895132+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11047,7 +11047,7 @@
    "pp_drop": 35,
    "pp_median": 273.94,
    "pp_price": 176.95,
-   "t": "2026-12-03T23:20:33.874507+00:00",
+   "t": "2026-12-05T23:20:40.895132+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13522,24 +13522,24 @@
    "veredicto": "pvpr_inflado"
   },
   "46897584770": {
-   "ahorro_vs_amazon": -100,
+   "ahorro_vs_amazon": 20,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 97.97,
+   "amz_price": 246.28,
    "amz_title": "HUAWEI WATCH GT 4 46mm Smartwatch, hasta 2 semanas de batería, iOS & Android, gestión de calorías, seguimiento profesional de la salud, SpO2, GPS, versión españ",
    "asin": "B0CG9N58HW",
    "disponible": true,
    "ean": "6942103185588",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 97.97 frente a 195.95",
+   "motivo": "20 % por debajo del habitual en Amazon (246.28)",
    "name": "Huawei Watch GT Runner 2 GPS Pulsómetro y SpO2 Titanio",
    "pp_drop": 34,
    "pp_median": 299.0,
    "pp_price": 195.95,
-   "t": "2026-12-03T23:20:33.874507+00:00",
+   "t": "2026-12-05T23:20:40.895132+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46897587661": {
    "ean": "5905156103511",
@@ -13653,14 +13653,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T23:05:35.903329+00:00",
+ "night_at": "2026-12-05T23:20:40.895132+00:00",
  "resumen": {
-  "amazon_mas_barato": 30,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 31,
+  "oferta_real": 32,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-05T23:05:35.903329+00:00"
+ "updated": "2026-12-05T23:20:40.895132+00:00"
 }
