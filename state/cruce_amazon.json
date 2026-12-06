@@ -1614,6 +1614,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "3391892032086": {
+   "a": "B0D7PKJPK3",
+   "t": "2026-12-06T10:30:57.236297+00:00",
+   "title": "PS5 Elden Ring: Shadow of the Erdtree Edition (R2)",
+   "v": 3,
+   "via": "ean"
+  },
   "3660619040247": {
    "a": "B08ZJG6TVT",
    "t": "2026-11-16T10:45:46.172773+00:00",
@@ -1867,6 +1874,13 @@
    "a": "B0DG612SH5",
    "t": "2026-11-22T17:30:50.627813+00:00",
    "title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
+   "v": 3,
+   "via": "ean"
+  },
+  "4251538816922": {
+   "a": "B0CS9P4QQK",
+   "t": "2026-12-06T10:30:57.236297+00:00",
+   "title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
    "v": 3,
    "via": "ean"
   },
@@ -9243,6 +9257,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46186023027": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 251.42,
+   "amz_title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
+   "asin": "B0CS9P4QQK",
+   "disponible": true,
+   "ean": "4251538816922",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (251.42)",
+   "name": "Intel Core i5-14600T Tray 14 Núcleos LGA1700 20 hilos 5,1GHz Procesador",
+   "pp_drop": 30,
+   "pp_median": 300.95,
+   "pp_price": 211.96,
+   "t": "2026-12-06T10:30:57.236297+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46186023051": {
    "ahorro_vs_amazon": 54,
    "amz_low30": null,
@@ -10438,26 +10472,6 @@
    "t": "2026-12-05T10:30:54.630053+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46247661684": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 94.9,
-   "amz_title": "Cecotec Freidora de Aire 10L Cecofry DuoLevel 10000 DuoSize Window 2500W",
-   "asin": "B0FKSY8RC2",
-   "disponible": true,
-   "ean": "8447420002740",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "22 % por debajo del habitual en Amazon (94.90)",
-   "name": "Cecotec Cecofry DuoLevel 10000 DuoSize Window 10L Doble cesta 2000W Negro 10 programas pantalla táctil Freidora de aire",
-   "pp_drop": 55,
-   "pp_median": 162.95,
-   "pp_price": 73.93,
-   "t": "2026-11-22T10:30:56.212290+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46247662349": {
    "ahorro_vs_amazon": null,
@@ -12045,6 +12059,27 @@
     ]
    }
   },
+  "46599142379": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "PS5 Elden Ring: Shadow of the Erdtree Edition (R2)",
+   "asin": "B0D7PKJPK3",
+   "disponible": true,
+   "ean": "3391892032086",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Elden Ring Shadow of the Erdtree Edition PS5",
+   "pista": "751097 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 57,
+   "pp_median": 103.95,
+   "pp_price": 44.95,
+   "t": "2026-12-06T10:30:57.236297+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599142511": {
    "ean": "4711148598682",
    "lista": "candidates",
@@ -13603,9 +13638,9 @@
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 32,
+  "oferta_real": 33,
   "pvpr_inflado": 7,
-  "sin_precio": 10
+  "sin_precio": 8
  },
- "updated": "2026-12-06T10:01:04.805506+00:00"
+ "updated": "2026-12-06T10:30:57.236297+00:00"
 }

@@ -44,7 +44,7 @@
   "Móviles": "2026-12-04T19:10:43.178525+00:00",
   "Nutrición deportiva": "2026-12-05T08:30:50.791749+00:00",
   "Oficina": "2026-12-05T19:35:31.439743+00:00",
-  "Patinetes": "2026-12-04T13:01:12.940283+00:00",
+  "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-05T10:30:54.630053+00:00",
   "Perfumes": "2026-12-04T15:01:12.774429+00:00",
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T10:27:13.790403+00:00",
+ "next_at": "2026-12-06T11:00:30.818824+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3062,6 +3062,19 @@
    "title": "Garmin HRM-200, Monitor de frecuencia Cardiaca, Resistente al Agua, Correa Lavable a máquina, Correa Ajustable para garantizar un Ajuste Ideal, hasta 1 año de batería, Talla M-XL",
    "v": []
   },
+  "B0DQLD6NT4": {
+   "c": "Patinetes",
+   "d": 10,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/61Eha2THKJL._AC_UL320_.jpg",
+   "m": 963,
+   "op": 49.0,
+   "p": 44.0,
+   "s": "ambas",
+   "t": "2026-12-06T10:31:33.785529+00:00",
+   "title": "Kinderkraft Patinete Solis a Partir de 5 años, Patinete para niños de hasta 100 kg, Patinete, Freno de Acero",
+   "v": []
+  },
   "B0DQR94DFG": {
    "c": "Perfumes",
    "d": 38,
@@ -3416,17 +3429,6 @@
    "s": "ofertas",
    "t": "2026-11-29T19:03:48.946181+00:00",
    "title": "Lenor Frescor Flores Silvestres 8x700 ml.",
-   "v": []
-  },
-  "B0FDQT2KFR": {
-   "c": "Droguería",
-   "d": 49,
-   "e": "🧴",
-   "m": 517,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-11-22T10:01:35.051429+00:00",
-   "title": "Lenor Aire Fresco Suavizante Ropa Brisa Limpia, Pack 8x50 Lavados (400)",
    "v": []
   },
   "B0FFNDHNHB": {
@@ -4918,6 +4920,10 @@
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CB61LTQM": {
+   "t": "2026-12-06T10:30:57.236297+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DK3W2XK3": {
    "t": "2026-12-05T21:05:35.737147+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4936,10 +4942,6 @@
   },
   "B0FBWBVF71": {
    "t": "2026-12-06T10:01:04.805506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FHHYKPGX": {
-   "t": "2026-12-05T10:30:54.630053+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GCDSDMN8": {
@@ -5004,18 +5006,6 @@
    "r": 4.2,
    "t": "2026-12-06T08:30:53.368799+00:00",
    "title": "Vileda Flex & Catch Kit para el Polvo, Mango Corto y 15 Recambios"
-  },
-  {
-   "a": "B0H4QPXJDW",
-   "c": "Smartwatch",
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/710t3H3GrIL._AC_UY218_.jpg",
-   "n": 248,
-   "op": 69.99,
-   "p": 42.86,
-   "r": 4.2,
-   "t": "2026-12-06T07:01:11.059745+00:00",
-   "title": "Reloj Inteligente Salud Hombre con ECG/HRV/IMC, 1.96\" AMOLED Pantalla Negro"
   }
  ],
  "store_skip": {
@@ -5038,6 +5028,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 7
+  "n": 8
  }
 }
