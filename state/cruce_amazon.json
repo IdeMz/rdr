@@ -6135,11 +6135,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Huawei Watch GT5 41 mm Correa Fluoroelastómero Azul 1,32 pulgadas AMOLED GPS 7 días +100 deportes 5ATM IP69K",
-   "pista": "1421605 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1595254 bytes; 39 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 496.95,
    "pp_price": 206.95,
-   "t": "2026-12-05T18:06:33.526662+00:00",
+   "t": "2026-12-06T00:20:33.390130+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -7489,11 +7489,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1210799 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1231180 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-05T18:06:33.526662+00:00",
+   "t": "2026-12-06T00:20:33.390130+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13157,26 +13157,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599145141": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 599.89,
-   "amz_title": "Thrustmaster T-GT II Pack - Base Motor y Aro de Volante para PS5 / PS4 /PC - Licencia Oficial PlayStation 5 y Gran Turismo",
-   "asin": "B09834HL7F",
-   "disponible": true,
-   "ean": "3362934112295",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 7 % por debajo del habitual en Amazon (599.89)",
-   "name": "Thrustmaster T-GT II Force Feedback PS5 PS4 PC Servo Base + Volante",
-   "pp_drop": 16,
-   "pp_median": 668.95,
-   "pp_price": 558.95,
-   "t": "2026-11-22T00:05:27.168899+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "46599145177": {
    "ean": "3362934004620",
    "lista": "candidates",
@@ -13634,7 +13614,7 @@
    "pp_drop": 38,
    "pp_median": 149.99,
    "pp_price": 92.95,
-   "t": "2026-12-04T00:05:28.344401+00:00",
+   "t": "2026-12-06T00:20:33.390130+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13681,7 +13661,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-06T00:05:24.842888+00:00",
+ "night_at": "2026-12-06T00:20:33.390130+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13690,5 +13670,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-06T00:05:24.842888+00:00"
+ "updated": "2026-12-06T00:20:33.390130+00:00"
 }
