@@ -8,13 +8,13 @@
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-05T21:05:35.737147+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
-  "Bebé": "2026-12-01T18:46:08.919617+00:00",
+  "Bebé": "2026-12-06T19:15:39.814892+00:00",
   "Bricolaje": "2026-12-06T07:31:00.859310+00:00",
   "Cafeteras": "2026-12-06T18:30:51.861165+00:00",
   "Café y cápsulas": "2026-12-05T12:31:03.053410+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
-  "Ciclismo": "2026-12-05T18:35:35.565136+00:00",
+  "Ciclismo": "2026-12-06T19:15:39.814892+00:00",
   "Climatización": "2026-12-06T09:01:06.924646+00:00",
   "Colchones y almohadas": "2026-12-06T11:01:04.114038+00:00",
   "Componentes PC": "2026-12-06T12:01:04.525490+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T19:12:54.083965+00:00",
+ "next_at": "2026-12-06T19:43:18.244369+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1933,6 +1933,19 @@
    "title": "B.K.Licht - Tira LED USB de 3 m con mando a distancia, multicolor RGB, regulable, tirar, listón, decoración de habitaciones, videojuegos, cinta de luz, 300 x 0,2 x 1 cm, color blanco, interior",
    "v": []
   },
+  "B0BKLCKT91": {
+   "c": "Ciclismo",
+   "d": 42,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/816ByF-WczL._AC_UL320_.jpg",
+   "m": 980,
+   "op": 32.95,
+   "p": 18.95,
+   "s": "ofertas",
+   "t": "2026-12-06T19:17:51.601245+00:00",
+   "title": "Calcetines Ciclismo Lana Merino, Transpirables y Térmicos, 2 Pack, Negro",
+   "v": []
+  },
   "B0BKQQDQZH": {
    "c": "Robots de cocina",
    "d": 52,
@@ -2734,17 +2747,6 @@
    "s": "busqueda",
    "t": "2026-11-28T10:31:34.855879+00:00",
    "title": "KRUPS Authentic, Cafetera Espresso Manual, Depósito de 2L, Inox",
-   "v": []
-  },
-  "B0D9B67WJS": {
-   "c": "Menaje de cocina",
-   "d": 42,
-   "e": "🍳",
-   "m": 536,
-   "p": 9.79,
-   "s": "ofertas",
-   "t": "2026-11-22T19:01:48.008993+00:00",
-   "title": "TATAY Porta Embutidos Fresh 17x3,2x25,2 cm Set de 4 Estándar Apilable",
    "v": []
   },
   "B0D9KGVQCG": {
@@ -4874,6 +4876,10 @@
    "t": "2026-12-06T17:05:39.185861+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B016APOAYK": {
+   "t": "2026-12-06T19:15:39.814892+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01A3IJCV6": {
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4894,12 +4900,20 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
+  "B07TS41QTC": {
+   "t": "2026-12-06T19:15:39.814892+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B08RB6C5GP": {
    "t": "2026-12-05T20:35:34.029449+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B094MXSRKX": {
    "t": "2026-12-06T07:01:11.059745+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09V5M8N52": {
+   "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B1QPMNYR": {
@@ -4924,6 +4938,10 @@
   },
   "B0CB61LTQM": {
    "t": "2026-12-06T10:30:57.236297+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DBZD9NFD": {
+   "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DK3W2XK3": {
@@ -4986,16 +5004,16 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
-   "a": "B001ATI12Y",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/51+XxBURZyL._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 27.59,
-   "p": 23.5,
-   "r": 4.6,
-   "t": "2026-12-06T16:06:39.780779+00:00",
-   "title": "Solgar Fórmula VM-75 | Multivitamínico con Vitaminas B | 60 Cápsulas"
+   "a": "B0F298KXZC",
+   "c": "Ciclismo",
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/71tiVLboOBL._AC_UL320_.jpg",
+   "n": 53,
+   "op": 29.99,
+   "p": 16.24,
+   "r": 4.5,
+   "t": "2026-12-06T19:15:39.814892+00:00",
+   "title": "INOXTO Mochila Hidratacion,con Una Bolsa De Agua De 1,5 litros, La Mochila De La Bolsa De Agua Es Adecuada para Trotar, Andar En Bicicleta,MontañIsmo Hombres Y Mujeres De"
   }
  ],
  "store_skip": {
@@ -5025,6 +5043,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 23
+  "n": 24
  }
 }

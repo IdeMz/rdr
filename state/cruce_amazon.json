@@ -7502,11 +7502,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1505386 bytes; 38 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1205125 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-06T12:30:55.782494+00:00",
+   "t": "2026-12-06T19:15:39.814892+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9030,26 +9030,6 @@
    "t": "2026-11-23T23:05:26.944392+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46146892377": {
-   "ean": "6971636400691",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Creality Rotary Kit Pro Negro 193x155mm",
-   "pp_drop": 24,
-   "pp_median": 169.99,
-   "pp_price": 129.0,
-   "t": "2026-11-22T18:30:51.920701+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Creatorally Archivo de Corte por Láser, Cortes de Grabado de Archivos Digitales(Alcancía de Engranaj"
-    ]
-   }
   },
   "46146892838": {
    "ean": "8435484092746",
@@ -11738,11 +11718,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cámara de Vigilancia Eufy SoloCam E42 + HomeBase S380 WiFi 4K Exterior IP65 Blanco",
-   "pista": "2359761 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2413249 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 42,
    "pp_median": 619.0,
    "pp_price": 361.99,
-   "t": "2026-12-06T13:01:04.458601+00:00",
+   "t": "2026-12-06T19:15:39.814892+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13650,5 +13630,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-06T18:30:51.861165+00:00"
+ "updated": "2026-12-06T19:15:39.814892+00:00"
 }
