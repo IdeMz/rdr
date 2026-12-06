@@ -39,7 +39,7 @@
   "Limpieza del hogar": "2026-12-06T08:30:53.368799+00:00",
   "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
   "Menaje de cocina": "2026-12-06T09:30:53.461931+00:00",
-  "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
+  "Mochilas y maletas": "2026-12-06T15:30:52.373484+00:00",
   "Monitores": "2026-12-06T13:01:04.458601+00:00",
   "Móviles": "2026-12-06T12:30:55.782494+00:00",
   "Nutrición deportiva": "2026-12-06T12:30:55.782494+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T15:25:42.875066+00:00",
+ "next_at": "2026-12-06T16:00:08.523864+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -796,6 +796,19 @@
    "s": "ambas",
    "t": "2026-11-29T07:31:30.523326+00:00",
    "title": "UGREEN Soporte Móvil Coche por Gravedad",
+   "v": []
+  },
+  "B075Y6SRMG": {
+   "c": "Mochilas y maletas",
+   "d": 34,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71uMciapNnL._AC_UL320_.jpg",
+   "m": 972,
+   "op": 19.99,
+   "p": 13.18,
+   "s": "busqueda",
+   "t": "2026-12-06T15:31:27.388135+00:00",
+   "title": "Mochila Lenovo casual para equipos portátiles de 39,6 cm (15,6\") B210 (Color Gris)",
    "v": []
   },
   "B076CZ6DHR": {
@@ -4852,10 +4865,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000H3I43K": {
    "t": "2026-12-05T21:35:37.725591+00:00",
@@ -4985,6 +4995,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0CZLMYN8M",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/91Rrw78bSOL._AC_UL320_.jpg",
+   "n": 2300,
+   "op": 25.0,
+   "p": 14.99,
+   "r": 4.6,
+   "t": "2026-12-06T15:30:52.373484+00:00",
+   "title": "Unisex Mochila Classic 3 Bar Logo"
+  },
+  {
    "a": "B0080FWYCE",
    "c": "Perfumes",
    "e": "🌸",
@@ -5007,18 +5029,6 @@
    "r": 4.2,
    "t": "2026-12-06T12:30:55.782494+00:00",
    "title": "Protein Works | Total Mass Matrix 360 - Gold, Chocolate Suave, 1.32 kg"
-  },
-  {
-   "a": "B015RJXRM6",
-   "c": "Componentes PC",
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71zsMtyoxZL._AC_UL320_.jpg",
-   "n": 3300,
-   "op": 96.52,
-   "p": 86.82,
-   "r": 4.3,
-   "t": "2026-12-06T12:01:04.525490+00:00",
-   "title": "Bosch MCM3201B MultiTalent3, Procesador de Alimentos, 800 W, Color Negro"
   }
  ],
  "store_skip": {
@@ -5041,6 +5051,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 16
+  "n": 17
  }
 }
