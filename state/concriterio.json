@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
   "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
   "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
-  "Altavoces": "2026-12-05T09:30:52.635547+00:00",
+  "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-05T21:05:35.737147+00:00",
   "Barras de sonido": "2026-12-05T12:01:06.720831+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T16:32:17.352608+00:00",
+ "next_at": "2026-12-06T17:03:01.682366+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -3558,17 +3558,6 @@
    "title": "EasySMX X05 Pro Mando Inalámbrico para PC – Botones Silenciosos Mejorados, Gatillos de 2 Etapas, Joysticks Hall, Sondeo 1000Hz, Batería 1000mAh, 2.4G, Multiplataforma PC/Switch/Android/iOS, Blanco",
    "v": []
   },
-  "B0FRMC8FLH": {
-   "c": "Tablets",
-   "d": 39,
-   "e": "📲",
-   "m": 530,
-   "p": 99.99,
-   "s": "busqueda",
-   "t": "2026-11-22T16:31:26.231614+00:00",
-   "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
-   "v": []
-  },
   "B0FS5JHH27": {
    "c": "Freidoras de aire",
    "d": 27,
@@ -4292,6 +4281,19 @@
    "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
    "v": []
   },
+  "B0HJ4RNMMV": {
+   "c": "Altavoces",
+   "d": 24,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/811H4-CdXEL._AC_UL320_.jpg",
+   "m": 975,
+   "op": 24.99,
+   "p": 18.99,
+   "s": "ambas",
+   "t": "2026-12-06T16:36:06.353391+00:00",
+   "title": "Altavoz Bluetooth Ducha con 7 Luces RGB, Sonido Estéreo, Impermeable IP7",
+   "v": []
+  },
   "B0HJYKJYLS": {
    "c": "Videojuegos",
    "d": 28,
@@ -4917,6 +4919,10 @@
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0B1QPMNYR": {
+   "t": "2026-12-06T16:35:33.499424+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0B4KNH6ZD": {
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5062,6 +5068,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 18
+  "n": 19
  }
 }
