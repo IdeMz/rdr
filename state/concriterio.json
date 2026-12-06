@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T14:26:41.173243+00:00",
+ "next_at": "2026-12-06T14:40:54.809393+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1031,17 +1031,6 @@
    "s": "busqueda",
    "t": "2026-12-05T15:32:33.402707+00:00",
    "title": "TP-Link Archer T3U - Adaptador WiFi USB, AC1300, 867 Mbps, USB 3.0, para PC",
-   "v": []
-  },
-  "B07ND8MYKY": {
-   "c": "Pequeño electrodoméstico",
-   "d": 49,
-   "e": "🍞",
-   "m": 525,
-   "p": 23.88,
-   "s": "ofertas",
-   "t": "2026-11-22T14:01:37.740011+00:00",
-   "title": "Russell Hobbs Hervidor Eléctrico Colours Plus+ Rojo, 1L, 2400W, 24992-70",
    "v": []
   },
   "B07NQ8DBF3": {
@@ -4872,7 +4861,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000H3I43K": {
    "t": "2026-12-05T21:35:37.725591+00:00",
