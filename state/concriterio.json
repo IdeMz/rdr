@@ -15,7 +15,7 @@
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-05T18:35:35.565136+00:00",
-  "Climatización": "2026-12-03T19:15:46.065308+00:00",
+  "Climatización": "2026-12-06T09:01:06.924646+00:00",
   "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
   "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T08:56:38.810764+00:00",
+ "next_at": "2026-12-06T09:30:49.838733+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -4053,6 +4053,19 @@
    "title": "Saiyin Barra de Sonido para TV, Diseño Ultracompacto",
    "v": []
   },
+  "B0H4M418ZS": {
+   "c": "Climatización",
+   "d": 25,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/51yU5e1WXnL._AC_UY218_.jpg",
+   "m": 960,
+   "op": 189.98,
+   "p": 142.49,
+   "s": "ofertas",
+   "t": "2026-12-06T09:01:48.039579+00:00",
+   "title": "Ateroll Deshumidificador 25L/día, 3 Modos, Depósito 5L, Secado de Ropa",
+   "v": []
+  },
   "B0H4MBBDGC": {
    "c": "Climatización",
    "d": 35,
@@ -4857,10 +4870,6 @@
    "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00XA4DDKW": {
-   "t": "2026-12-05T09:01:02.006461+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01A3IJCV6": {
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4871,10 +4880,6 @@
   },
   "B073H9NVTH": {
    "t": "2026-12-05T21:35:37.725591+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07CPXXK91": {
-   "t": "2026-12-05T09:01:02.006461+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07TFGZ33M": {
@@ -4929,10 +4934,6 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F1DBDTK5": {
-   "t": "2026-12-05T09:01:02.006461+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FHHYKPGX": {
    "t": "2026-12-05T10:30:54.630053+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4953,6 +4954,10 @@
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "alta hace 29 dias"
   },
+  "B0HLKYWJ4X": {
+   "t": "2026-12-06T09:01:06.924646+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HNMZHTV4": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -4972,6 +4977,18 @@
  },
  "renew_day": "2026-12-06",
  "reserve": [
+  {
+   "a": "B0HC6X21GC",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/710CgA1vVxL._AC_UY218_.jpg",
+   "n": 76,
+   "op": 79.99,
+   "p": 56.85,
+   "r": 4.6,
+   "t": "2026-12-06T09:01:06.924646+00:00",
+   "title": "Deshumidificador eléctrico con temporizador (2-12 h) y luz de 7 colores"
+  },
   {
    "a": "B0GHSLSLHX",
    "c": "Limpieza del hogar",
@@ -5017,6 +5034,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 4
+  "n": 5
  }
 }

@@ -10394,7 +10394,7 @@
    "pp_drop": 40,
    "pp_median": 265.95,
    "pp_price": 159.95,
-   "t": "2026-12-04T08:30:56.491555+00:00",
+   "t": "2026-12-06T09:01:06.924646+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10539,27 +10539,6 @@
    "t": "2026-11-23T21:15:38.951661+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46256205685": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "SteelSeries Apex 3 - Teclado RGB para gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTY Ingles",
-   "asin": "B0831T7JNK",
-   "disponible": true,
-   "ean": "5707119038980",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "SteelSeries Apex 3 RGB Portugués 100% Negro Teclado gaming",
-   "pista": "2051667 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 45,
-   "pp_median": 100.95,
-   "pp_price": 55.95,
-   "t": "2026-11-22T09:01:04.030897+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "46256205688": {
    "ahorro_vs_amazon": 25,
@@ -13628,5 +13607,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-06T08:30:53.368799+00:00"
+ "updated": "2026-12-06T09:01:06.924646+00:00"
 }
