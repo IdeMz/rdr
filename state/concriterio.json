@@ -41,8 +41,8 @@
   "Menaje de cocina": "2026-12-06T09:30:53.461931+00:00",
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
   "Monitores": "2026-12-04T11:01:09.352288+00:00",
-  "Móviles": "2026-12-04T19:10:43.178525+00:00",
-  "Nutrición deportiva": "2026-12-05T08:30:50.791749+00:00",
+  "Móviles": "2026-12-06T12:30:55.782494+00:00",
+  "Nutrición deportiva": "2026-12-06T12:30:55.782494+00:00",
   "Oficina": "2026-12-05T19:35:31.439743+00:00",
   "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T12:29:25.363360+00:00",
+ "next_at": "2026-12-06T12:57:10.457755+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1154,17 +1154,6 @@
    "s": "ofertas",
    "t": "2026-11-22T17:31:34.514288+00:00",
    "title": "LEGO DUPLO Classic Caja de Ladrillos Deluxe 10914",
-   "v": []
-  },
-  "B07WW1RJ9R": {
-   "c": "Almacenamiento",
-   "d": 27,
-   "e": "💾",
-   "m": 521,
-   "p": 205.19,
-   "s": "ofertas",
-   "t": "2026-11-22T12:01:40.665557+00:00",
-   "title": "LaCie 5TB Rugged Mini Disco Duro Portátil | USB 3.0 (STJJ5000400)",
    "v": []
   },
   "B07X5DGGMQ": {
@@ -3638,6 +3627,19 @@
    "title": "MSI PRO MP273WA E14A Monitor profesional de 27\" FHD",
    "v": []
   },
+  "B0FWK64DB8": {
+   "c": "Nutrición deportiva",
+   "d": 20,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/717f4IMSmRL._AC_UL320_.jpg",
+   "m": 967,
+   "op": 18.99,
+   "p": 15.19,
+   "s": "ambas",
+   "t": "2026-12-06T12:31:47.700702+00:00",
+   "title": "Gominolas de Creatina Monohidratada 4500 mg – Con Taurina, Magnesio y Vitamina C – Sin Azúcar y Veganas – Mejora la Fuerza, Energía, Recuperación y Rendimiento Muscular - 90 Gummies",
+   "v": []
+  },
   "B0FWKDS8S4": {
    "c": "Proyectores",
    "d": 43,
@@ -4890,6 +4892,10 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B072C4VWZ2": {
+   "t": "2026-12-06T12:30:55.782494+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B073H9NVTH": {
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4970,6 +4976,10 @@
    "t": "2026-12-05T18:02:50.364702+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GPR8XF79": {
+   "t": "2026-12-06T12:30:55.782494+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -5002,6 +5012,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B00P16P6GG",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71RYogDi52L._AC_UL320_.jpg",
+   "n": 163,
+   "op": 24.29,
+   "p": 21.01,
+   "r": 4.2,
+   "t": "2026-12-06T12:30:55.782494+00:00",
+   "title": "Protein Works | Total Mass Matrix 360 - Gold, Chocolate Suave, 1.32 kg"
+  },
+  {
    "a": "B015RJXRM6",
    "c": "Componentes PC",
    "e": "🧩",
@@ -5024,18 +5046,6 @@
    "r": 4.4,
    "t": "2026-12-06T11:01:04.114038+00:00",
    "title": "Colchón Plegable, Colchón de Suelo para Invitados, 120 x 190 x 10 cm"
-  },
-  {
-   "a": "B0HC6X21GC",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/710CgA1vVxL._AC_UY218_.jpg",
-   "n": 76,
-   "op": 79.99,
-   "p": 56.85,
-   "r": 4.6,
-   "t": "2026-12-06T09:01:06.924646+00:00",
-   "title": "Deshumidificador eléctrico con temporizador (2-12 h) y luz de 7 colores"
   }
  ],
  "store_skip": {
@@ -5058,6 +5068,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 11
+  "n": 12
  }
 }
