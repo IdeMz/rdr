@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T15:12:05.714419+00:00",
+ "next_at": "2026-12-06T15:25:42.875066+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -153,17 +153,6 @@
    "s": "ofertas",
    "t": "2026-11-30T20:01:57.684986+00:00",
    "title": "Cerruti 1881 Femme EDT",
-   "v": []
-  },
-  "B000LAKYW8": {
-   "c": "Relojes",
-   "d": 22,
-   "e": "🕰️",
-   "m": 527,
-   "p": 30.49,
-   "s": "busqueda",
-   "t": "2026-11-22T15:01:47.283230+00:00",
-   "title": "Colección Reloj Unisex Adultos A168WA",
    "v": []
   },
   "B000MQ7E38": {
@@ -4863,7 +4852,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000H3I43K": {
    "t": "2026-12-05T21:35:37.725591+00:00",
