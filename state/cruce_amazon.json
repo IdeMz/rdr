@@ -8574,7 +8574,7 @@
    "pp_drop": 28,
    "pp_median": 336.99,
    "pp_price": 241.95,
-   "t": "2026-12-04T02:35:27.666187+00:00",
+   "t": "2026-12-06T02:50:29.862429+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12077,7 +12077,7 @@
    "pp_drop": 34,
    "pp_median": 150.95,
    "pp_price": 99.95,
-   "t": "2026-12-04T02:35:27.666187+00:00",
+   "t": "2026-12-06T02:50:29.862429+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13267,9 +13267,9 @@
    "veredicto": "amazon_mas_barato"
   },
   "46693747132": {
-   "ahorro_vs_amazon": -3,
+   "ahorro_vs_amazon": 3,
    "amz_low30": null,
-   "amz_median": null,
+   "amz_median": 102.19,
    "amz_price": 95.95,
    "amz_title": "KENWOOD AS-P200BT altavoz de fiesta Bluetooth 50W RMS, TWS, USB, SD, Negro",
    "asin": "B0D383DP2M",
@@ -13282,7 +13282,7 @@
    "pp_drop": 34,
    "pp_median": 149.0,
    "pp_price": 98.95,
-   "t": "2026-12-04T02:35:27.666187+00:00",
+   "t": "2026-12-06T02:50:29.862429+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13661,7 +13661,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-06T02:35:23.113852+00:00",
+ "night_at": "2026-12-06T02:50:29.862429+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -13670,5 +13670,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-06T02:35:23.113852+00:00"
+ "updated": "2026-12-06T02:50:29.862429+00:00"
 }
