@@ -25,7 +25,7 @@
   "Domótica": "2026-12-05T19:05:32.339956+00:00",
   "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
-  "Fotografía": "2026-12-05T10:01:06.946595+00:00",
+  "Fotografía": "2026-12-06T19:45:40.098862+00:00",
   "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
   "Gaming": "2026-12-04T20:10:41.073228+00:00",
   "Gatos": "2026-12-05T18:06:33.526662+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T19:43:18.244369+00:00",
+ "next_at": "2026-12-06T20:11:38.275478+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1591,17 +1591,6 @@
    "s": "ambas",
    "t": "2026-11-30T13:31:25.164718+00:00",
    "title": "Govee Tira LED 5M, Luces LED RGBIC con Control por Segmentos,Sync de Música",
-   "v": []
-  },
-  "B09CTVQWK8": {
-   "c": "Fitness en casa",
-   "d": 49,
-   "e": "🏋️",
-   "m": 537,
-   "p": 6.64,
-   "s": "ambas",
-   "t": "2026-11-22T19:32:10.742964+00:00",
-   "title": "Fokky Gomas Elasticas Musculacion [Set de 5], Látex Natural",
    "v": []
   },
   "B09DG1HKJT": {
@@ -3379,6 +3368,19 @@
    "title": "Lenor Frescor Flores Silvestres 8x700 ml.",
    "v": []
   },
+  "B0FFMYSWGN": {
+   "c": "Fotografía",
+   "d": 32,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/716O+X4kgjL._AC_UY218_.jpg",
+   "m": 981,
+   "op": 49.99,
+   "p": 34.19,
+   "s": "ofertas",
+   "t": "2026-12-06T19:46:22.037168+00:00",
+   "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
+   "v": []
+  },
   "B0FFNDHNHB": {
    "c": "Monitores",
    "d": 28,
@@ -4928,6 +4930,10 @@
    "t": "2026-12-06T11:30:56.508824+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BV6JGPTG": {
+   "t": "2026-12-06T19:45:40.098862+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0C6G4Z1PY": {
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4958,6 +4964,10 @@
   },
   "B0FBWBVF71": {
    "t": "2026-12-06T10:01:04.805506+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0G5NZV7SV": {
+   "t": "2026-12-06T19:45:40.098862+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0G8JMLXNQ": {
@@ -5043,6 +5053,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 24
+  "n": 25
  }
 }
