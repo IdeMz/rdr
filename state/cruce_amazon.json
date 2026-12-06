@@ -10299,22 +10299,22 @@
    "veredicto": "oferta_real"
   },
   "46239687608": {
-   "ahorro_vs_amazon": -49,
+   "ahorro_vs_amazon": -58,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 349.0,
+   "amz_price": 329.0,
    "amz_title": "Bowers & Wilkins Px7 S3 Auriculares Over-Ear Bluetooth, Cancelación de Ruido, Sonido Hi-Res, aptX Lossless, 30h Reproducción, 8 Micrófonos, Carga Rápida - Blanc",
    "asin": "B0F459PXR8",
    "disponible": true,
    "ean": "0714346347667",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 349.00 frente a 519.95",
+   "motivo": "Amazon 329.00 frente a 519.95",
    "name": "Bowers & Wilkins Px7 S3 Blanco Diadema ANC con micrófono Auriculares",
    "pp_drop": 24,
    "pp_median": 681.96,
    "pp_price": 519.95,
-   "t": "2026-12-04T03:05:26.218022+00:00",
+   "t": "2026-12-06T03:35:26.236063+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10334,7 +10334,7 @@
    "pp_drop": 24,
    "pp_median": 668.95,
    "pp_price": 507.95,
-   "t": "2026-12-04T03:20:34.912391+00:00",
+   "t": "2026-12-06T03:35:26.236063+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11413,7 +11413,7 @@
    "pp_drop": 33,
    "pp_median": 138.94,
    "pp_price": 92.9,
-   "t": "2026-12-04T03:20:34.912391+00:00",
+   "t": "2026-12-06T03:35:26.236063+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13661,7 +13661,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-06T03:20:34.308796+00:00",
+ "night_at": "2026-12-06T03:35:26.236063+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -13670,5 +13670,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-06T03:20:34.308796+00:00"
+ "updated": "2026-12-06T03:35:26.236063+00:00"
 }
