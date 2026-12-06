@@ -36,7 +36,7 @@
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-05T13:30:50.835497+00:00",
-  "Limpieza del hogar": "2026-12-03T15:15:44.086356+00:00",
+  "Limpieza del hogar": "2026-12-06T08:30:53.368799+00:00",
   "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
   "Menaje de cocina": "2026-12-04T16:01:10.089818+00:00",
   "Mochilas y maletas": "2026-12-03T11:30:54.267322+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T08:28:37.284727+00:00",
+ "next_at": "2026-12-06T08:56:38.810764+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -346,6 +346,19 @@
    "s": "busqueda",
    "t": "2026-11-22T16:01:38.751852+00:00",
    "title": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
+   "v": []
+  },
+  "B005U94N9A": {
+   "c": "Limpieza del hogar",
+   "d": 30,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/61LYFJPYZ3L._AC_UL320_.jpg",
+   "m": 959,
+   "op": 41.34,
+   "p": 29.0,
+   "s": "busqueda",
+   "t": "2026-12-06T08:31:29.787368+00:00",
+   "title": "Vileda Ultramax, mopa con Cubo Escurridor",
    "v": []
   },
   "B006A2Q81M": {
@@ -3368,17 +3381,6 @@
    "title": "Lenor Perlas De Perfume para la Ropa, 89 Lavados (4 x 270g), Brisa Marina Y Jazmín, Edición Limitada Costa Mediterránea, Frescor Ininterrumpido Hasta 12 Semanas",
    "v": []
   },
-  "B0FCFRKLLM": {
-   "c": "Redes y wifi",
-   "d": 43,
-   "e": "📶",
-   "m": 513,
-   "p": 20.34,
-   "s": "ambas",
-   "t": "2026-11-22T08:01:25.737459+00:00",
-   "title": "Tenda A18 AC1200 Repetidor WiFi, Extensor Amplificador Doble Banda 2.4/5 GHz, Cobertura hasta 150 m², Puerto Ethernet, Modo Ap, Indicador LED, WPS, WPA2",
-   "v": []
-  },
   "B0FCYL9TPT": {
    "c": "Smartwatch",
    "d": 33,
@@ -4801,19 +4803,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46239687762&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599140243": {
-   "auto": true,
-   "c": "",
-   "d": 40,
-   "e": "",
-   "m": 514,
-   "p": 205.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-22T08:30:52.384309+00:00",
-   "title": "Monitor Lenovo Legion 31.5 pulgadas 180Hz Curvo QHD VA Negro Azabache R32qc-30",
-   "u": "https://www.awin1.com/pclick.php?p=46599140243&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599140629": {
    "auto": true,
    "c": "",
@@ -4984,6 +4973,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0GHSLSLHX",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/81XZPt+nlML._AC_UL320_.jpg",
+   "n": 62,
+   "op": 19.99,
+   "p": 13.99,
+   "r": 4.2,
+   "t": "2026-12-06T08:30:53.368799+00:00",
+   "title": "Vileda Flex & Catch Kit para el Polvo, Mango Corto y 15 Recambios"
+  },
+  {
    "a": "B0H4QPXJDW",
    "c": "Smartwatch",
    "e": "⌚",
@@ -5016,6 +5017,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 3
+  "n": 4
  }
 }
