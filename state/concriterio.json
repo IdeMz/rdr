@@ -7,7 +7,7 @@
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-05T21:05:35.737147+00:00",
-  "Barras de sonido": "2026-12-05T12:01:06.720831+00:00",
+  "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-06T07:31:00.859310+00:00",
   "Cafeteras": "2026-12-05T14:30:52.628416+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T17:03:01.682366+00:00",
+ "next_at": "2026-12-06T17:35:11.195931+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1318,17 +1318,6 @@
    "s": "ofertas",
    "t": "2026-12-03T08:31:52.812069+00:00",
    "title": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
-   "v": []
-  },
-  "B086RF6YJQ": {
-   "c": "Cafeteras",
-   "d": 34,
-   "e": "☕",
-   "m": 531,
-   "p": 83.99,
-   "s": "ambas",
-   "t": "2026-11-22T17:01:36.412246+00:00",
-   "title": "De'Longhi Stilosa - Cafetera Espresso Manual con Espumador Manual Negro",
    "v": []
   },
   "B086WHSX7J": {
@@ -4182,6 +4171,19 @@
    "title": "Arrancador de Baterías de Coche 9000A con Compresor de Aire, 160 PSI Inflador Ruedas Coche,12V Jump Starter Portátil (Todo Gasolina o 12L Diésel), Ricarica rapida da 65W, LED 1000LM,Pantalla LCD",
    "v": []
   },
+  "B0H9MRMDY8": {
+   "c": "Barras de sonido",
+   "d": 33,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/81uKgBJvMyL._AC_UY218_.jpg",
+   "m": 976,
+   "op": 29.99,
+   "p": 19.99,
+   "s": "ofertas",
+   "t": "2026-12-06T17:06:20.095597+00:00",
+   "title": "GXTrust Ezaro Altavoces PC 2.0 con Iluminación RGB y Mando con Cable",
+   "v": []
+  },
   "B0H9YW4LLT": {
    "c": "Aspiradoras",
    "d": 41,
@@ -4883,6 +4885,10 @@
    "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B003LNXT7Y": {
+   "t": "2026-12-06T17:05:39.185861+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00IJBM79O": {
    "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5011,6 +5017,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0D7ZVFSPW",
+   "c": "Barras de sonido",
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/51GqPT3r35L._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 109.0,
+   "p": 84.0,
+   "r": 4.2,
+   "t": "2026-12-06T17:05:39.185861+00:00",
+   "title": "Hisense HS2000 - Barra de Sonido 2.1, 240W, Dolby Digital Plus, EZ Play"
+  },
+  {
    "a": "B001ATI12Y",
    "c": "Suplementos",
    "e": "💊",
@@ -5033,18 +5051,6 @@
    "r": 4.6,
    "t": "2026-12-06T15:30:52.373484+00:00",
    "title": "Unisex Mochila Classic 3 Bar Logo"
-  },
-  {
-   "a": "B0080FWYCE",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/61syW28YffL._AC_UL320_.jpg",
-   "n": 8700,
-   "op": 33.4,
-   "p": 26.8,
-   "r": 4.5,
-   "t": "2026-12-06T14:01:10.862780+00:00",
-   "title": "CALVIN KLEIN Eternity Eau de Toilette para hombres | Fragancia masculina con notas de mandarina, lavanda y madera de cedro | Fragancia duradera"
   }
  ],
  "store_skip": {
@@ -5068,6 +5074,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 19
+  "n": 20
  }
 }
