@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-05T18:35:35.565136+00:00",
   "Climatización": "2026-12-06T09:01:06.924646+00:00",
-  "Colchones y almohadas": "2026-12-03T18:15:44.145116+00:00",
+  "Colchones y almohadas": "2026-12-06T11:01:04.114038+00:00",
   "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T11:00:30.818824+00:00",
+ "next_at": "2026-12-06T11:28:55.095453+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -221,17 +221,6 @@
    "s": "busqueda",
    "t": "2026-12-01T07:31:47.951726+00:00",
    "title": "Vichy Homme, Desodorante Roll-On Anti-Transpirante 72 H, 50 ml (Paquete de 4)",
-   "v": []
-  },
-  "B002EX2Y6E": {
-   "c": "Herramientas",
-   "d": 41,
-   "e": "🔧",
-   "m": 518,
-   "p": 78.99,
-   "s": "ambas",
-   "t": "2026-11-22T10:31:36.430177+00:00",
-   "title": "Bosch Sierra circular PKS 55 A (Disco de sierra, tope paralelo, caja de cartón, 1200 vatios)",
    "v": []
   },
   "B002VXY9VA": {
@@ -537,6 +526,19 @@
    "s": "busqueda",
    "t": "2026-12-02T14:46:43.913019+00:00",
    "title": "Granos de Café Enteros Kimbo Espresso Napoletano, Bolsa 1kg",
+   "v": []
+  },
+  "B016AFQPYI": {
+   "c": "Colchones y almohadas",
+   "d": 35,
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/81GZn2zO75L._AC_UL320_.jpg",
+   "m": 964,
+   "op": 110.99,
+   "p": 71.99,
+   "s": "ofertas",
+   "t": "2026-12-06T11:01:43.762880+00:00",
+   "title": "Dormio Ortopédico – Colchón Firme 90x190 cm, Altura 20 cm, Núcleo Eliocel Alta Densidad, Capa Viscoelástica, Sin Muelles, Transpirable, Antiácaros, Fabricado en España",
    "v": []
   },
   "B019JNA68O": {
@@ -4984,6 +4986,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0GLYM4ZQL",
+   "c": "Colchones y almohadas",
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/81Zw4BqisZL._AC_UL320_.jpg",
+   "n": 90,
+   "op": 129.99,
+   "p": 105.44,
+   "r": 4.4,
+   "t": "2026-12-06T11:01:04.114038+00:00",
+   "title": "Colchón Plegable, Colchón de Suelo para Invitados, 120 x 190 x 10 cm"
+  },
+  {
    "a": "B0HC6X21GC",
    "c": "Climatización",
    "e": "🌬️",
@@ -5028,6 +5042,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 8
+  "n": 9
  }
 }
