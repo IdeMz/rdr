@@ -22,7 +22,7 @@
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-06T11:30:56.508824+00:00",
   "Decoración navideña": "2026-12-06T10:01:04.805506+00:00",
-  "Domótica": "2026-12-05T19:05:32.339956+00:00",
+  "Domótica": "2026-12-06T20:15:44.313880+00:00",
   "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
@@ -60,14 +60,14 @@
   "Tablets": "2026-12-06T07:31:00.859310+00:00",
   "Televisores": "2026-12-05T18:02:50.364702+00:00",
   "Textil hogar": "2026-12-06T07:01:11.059745+00:00",
-  "Videojuegos": "2026-12-04T21:40:45.788378+00:00",
+  "Videojuegos": "2026-12-06T20:15:44.313880+00:00",
   "Zapatillas": "2026-12-04T18:32:04.549352+00:00",
   "eReaders": "2026-12-05T19:05:32.339956+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T20:11:38.275478+00:00",
+ "next_at": "2026-12-06T20:45:35.265175+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1042,17 +1042,6 @@
    "s": "ambas",
    "t": "2026-11-25T08:01:26.419143+00:00",
    "title": "Caffè Borbone Mezcla de Café Roja - 90 Cápsulas - Compatibles con Máquinas de Café Nescafè®* Dolce Gusto®*",
-   "v": []
-  },
-  "B07P5K7DQP": {
-   "c": "Suplementos",
-   "d": 42,
-   "e": "💊",
-   "m": 538,
-   "p": 17.96,
-   "s": "busqueda",
-   "t": "2026-11-22T20:01:33.981143+00:00",
-   "title": "Pure Encapsulations Magnesio Bisglicinato | Energía | 90 cápsulas",
    "v": []
   },
   "B07PGKT35J": {
@@ -2600,6 +2589,19 @@
    "s": "busqueda",
    "t": "2026-12-03T15:46:34.150098+00:00",
    "title": "Beats Solo Buds Auriculares inalámbricos - Gris tormenta",
+   "v": []
+  },
+  "B0D412FWZH": {
+   "c": "Videojuegos",
+   "d": 16,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/61DJU+529XL._AC_UL320_.jpg",
+   "m": 982,
+   "op": 29.72,
+   "p": 24.99,
+   "s": "ofertas",
+   "t": "2026-12-06T20:16:25.086451+00:00",
+   "title": "Turtle Beach Recon 70 Wired Mando multiplataforma para PC, PS5, XBOX",
    "v": []
   },
   "B0D4XDRRCQ": {
@@ -4950,6 +4952,10 @@
    "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DK3F4N2G": {
+   "t": "2026-12-06T20:15:44.313880+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DK3W2XK3": {
    "t": "2026-12-05T21:05:35.737147+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5014,6 +5020,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0DT1B921M",
+   "c": "Videojuegos",
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71yjJ+ddiBL._AC_UL320_.jpg",
+   "n": 171,
+   "op": 19.99,
+   "p": 14.99,
+   "r": 4.7,
+   "t": "2026-12-06T20:15:44.313880+00:00",
+   "title": "GXTrust Soporte PS5 Vertical para PlayStation 5 / PS5 Pro / Slim, Blanco"
+  },
+  {
    "a": "B0F298KXZC",
    "c": "Ciclismo",
    "e": "🚴",
@@ -5053,6 +5071,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 25
+  "n": 26
  }
 }

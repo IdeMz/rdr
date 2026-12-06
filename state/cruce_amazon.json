@@ -8419,7 +8419,7 @@
   "45992962778": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
-   "amz_median": null,
+   "amz_median": 374.49,
    "amz_price": null,
    "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Panta",
    "asin": "B0FQFLQJB1",
@@ -8429,11 +8429,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Gris Espacial NFC 38h Llamadas Bluetooth",
-   "pista": "2209279 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2174619 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 24,
    "pp_median": 524.95,
    "pp_price": 396.95,
-   "t": "2026-12-06T13:01:04.458601+00:00",
+   "t": "2026-12-06T20:15:44.313880+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13134,31 +13134,6 @@
     ]
    }
   },
-  "46680832678": {
-   "ean": "4711121381409",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Acer Predator GD712 LED RGB 4K UHD 1600 lúmenes ANSI DLP HDR10 corrección trapezoidal automática altavoz 10W Proyector",
-   "pp_drop": 14,
-   "pp_median": 1065.95,
-   "pp_price": 921.95,
-   "t": "2026-11-22T20:00:59.130943+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Acer X119H"
-    ],
-    "nombre": [
-     "Acer Predator XB323QKV4 Gaming Monitor 80 cm (31,5\") - 4K UHD, Panel IPS de Splendor ágil, HDMI, Dis",
-     "Acer Monitor Curvo Predator Gaming 1800R | 34 Pulgadas QHD 3440 x 1440 OLED | AMD FreeSync Premium |",
-     "Acer Predator Helios Neo 18 AI Gaming Laptop 18 pulgadas WQXGA IPS 240Hz Intel 24-core Ultra 9 275HX"
-    ]
-   }
-  },
   "46680832680": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -13630,5 +13605,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-06T19:45:40.098862+00:00"
+ "updated": "2026-12-06T20:15:44.313880+00:00"
 }
