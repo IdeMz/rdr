@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-04T17:01:11.952172+00:00",
   "Higiene personal": "2026-12-06T13:30:59.015202+00:00",
   "Iluminación": "2026-12-05T17:01:07.533666+00:00",
-  "Impresoras": "2026-12-04T09:01:08.846075+00:00",
+  "Impresoras": "2026-12-06T16:06:39.780779+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-05T13:30:50.835497+00:00",
@@ -56,7 +56,7 @@
   "Robots de cocina": "2026-12-05T16:30:52.001461+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
   "Smartwatch": "2026-12-06T07:01:11.059745+00:00",
-  "Suplementos": "2026-11-30T08:01:06.391632+00:00",
+  "Suplementos": "2026-12-06T16:06:39.780779+00:00",
   "Tablets": "2026-12-06T07:31:00.859310+00:00",
   "Televisores": "2026-12-05T18:02:50.364702+00:00",
   "Textil hogar": "2026-12-06T07:01:11.059745+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T16:28:41.559595+00:00",
+ "next_at": "2026-12-06T16:32:17.352608+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -436,6 +436,19 @@
    "s": "busqueda",
    "t": "2026-11-23T09:02:01.306798+00:00",
    "title": "Rexona Desodorante Stick Antitranspirante para hombre Cobalt Dry 50ml - Pack de 6",
+   "v": []
+  },
+  "B00GY2JCXE": {
+   "c": "Suplementos",
+   "d": 38,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71KvJlcKM0L._AC_UL320_.jpg",
+   "m": 974,
+   "op": 13.98,
+   "p": 8.69,
+   "s": "busqueda",
+   "t": "2026-12-06T16:07:32.274616+00:00",
+   "title": "Multicentrum Mujer Multivitamínico Complemento Alimenticio, 30 Comprimidos",
    "v": []
   },
   "B00IOEEOCE": {
@@ -4876,6 +4889,10 @@
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01MZF61A2": {
+   "t": "2026-12-06T16:06:39.780779+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B072C4VWZ2": {
    "t": "2026-12-06T12:30:55.782494+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4988,6 +5005,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B001ATI12Y",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/51+XxBURZyL._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 27.59,
+   "p": 23.5,
+   "r": 4.6,
+   "t": "2026-12-06T16:06:39.780779+00:00",
+   "title": "Solgar Fórmula VM-75 | Multivitamínico con Vitaminas B | 60 Cápsulas"
+  },
+  {
    "a": "B0CZLMYN8M",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5010,18 +5039,6 @@
    "r": 4.5,
    "t": "2026-12-06T14:01:10.862780+00:00",
    "title": "CALVIN KLEIN Eternity Eau de Toilette para hombres | Fragancia masculina con notas de mandarina, lavanda y madera de cedro | Fragancia duradera"
-  },
-  {
-   "a": "B00P16P6GG",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/71RYogDi52L._AC_UL320_.jpg",
-   "n": 163,
-   "op": 24.29,
-   "p": 21.01,
-   "r": 4.2,
-   "t": "2026-12-06T12:30:55.782494+00:00",
-   "title": "Protein Works | Total Mass Matrix 360 - Gold, Chocolate Suave, 1.32 kg"
   }
  ],
  "store_skip": {
