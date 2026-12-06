@@ -9955,7 +9955,7 @@
    "pp_drop": 30,
    "pp_median": 395.95,
    "pp_price": 277.95,
-   "t": "2026-12-04T00:20:34.127957+00:00",
+   "t": "2026-12-06T00:35:25.426428+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10505,19 +10505,19 @@
    "ahorro_vs_amazon": -42,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 98.95,
+   "amz_price": 98.93,
    "amz_title": "HyperX Cloud III, Auriculares Gaming con Cable, Para PC, PS5, Xbox",
    "asin": "B0DQQT2ZS3",
    "disponible": true,
    "ean": "0198122306930",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 98.95 frente a 140.95",
+   "motivo": "Amazon 98.93 frente a 140.95",
    "name": "HyperX Cloud III Diadema con micrófono Boom extraíble Auriculares gaming",
    "pp_drop": 34,
    "pp_median": 212.95,
    "pp_price": 140.95,
-   "t": "2026-12-04T00:20:34.127957+00:00",
+   "t": "2026-12-06T00:35:25.426428+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10818,7 +10818,7 @@
    "pp_drop": 50,
    "pp_median": 59.99,
    "pp_price": 29.95,
-   "t": "2026-12-04T00:05:28.344401+00:00",
+   "t": "2026-12-06T00:35:25.426428+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13661,7 +13661,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-06T00:20:33.390130+00:00",
+ "night_at": "2026-12-06T00:35:25.426428+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13670,5 +13670,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-06T00:20:33.390130+00:00"
+ "updated": "2026-12-06T00:35:25.426428+00:00"
 }
