@@ -53,7 +53,7 @@
   "Proyectores": "2026-12-05T20:05:30.644889+00:00",
   "Redes y wifi": "2026-12-05T15:30:48.979441+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
-  "Robots de cocina": "2026-12-05T16:30:52.001461+00:00",
+  "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
   "Smartwatch": "2026-12-06T07:01:11.059745+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T20:45:35.265175+00:00",
+ "next_at": "2026-12-06T21:14:03.289993+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1516,6 +1516,19 @@
    "title": "OSRAM DULUX D/E 13 Lámpara LED para casquillo G24Q-2, 6 vatios, 660 lúmenes, blanco frío (4000K), giratoria, sustituye a la lámpara Dulux convencional de 13W",
    "v": []
   },
+  "B098TJ8YCW": {
+   "c": "Robots de cocina",
+   "d": 15,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/81riFz1WIlL._AC_UL320_.jpg",
+   "m": 983,
+   "op": 43.09,
+   "p": 36.5,
+   "s": "busqueda",
+   "t": "2026-12-06T20:46:06.938769+00:00",
+   "title": "Kenwood Easy Chop, Picadora con Recipiente de 0,5L, 2 Velocidades, Cuatro Cuchillas, Anillo Antideslizante para Mayor Estabilidad, 500W, Apta para Lavavajillas, Blanca CHP61.100WH",
+   "v": []
+  },
   "B09B13XFGY": {
    "c": "Barras de sonido",
    "d": 31,
@@ -2350,17 +2363,6 @@
    "s": "ambas",
    "t": "2026-11-25T10:01:51.711881+00:00",
    "title": "Govee TV Backlight 3 Lite, 3,6m para TVs 55-65 pulgadas",
-   "v": []
-  },
-  "B0CLY983L7": {
-   "c": "Robots de cocina",
-   "d": 33,
-   "e": "🥣",
-   "m": 539,
-   "p": 39.99,
-   "s": "ambas",
-   "t": "2026-11-22T20:31:28.441913+00:00",
-   "title": "Ninja Blast Batidora Portátil, Minibatidora sin Cable, Recargable",
    "v": []
   },
   "B0CNS4SHT7": {
@@ -4908,10 +4910,6 @@
    "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08RB6C5GP": {
-   "t": "2026-12-05T20:35:34.029449+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B094MXSRKX": {
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4946,6 +4944,10 @@
   },
   "B0CB61LTQM": {
    "t": "2026-12-06T10:30:57.236297+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CR6DNXTF": {
+   "t": "2026-12-06T20:45:37.602878+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DBZD9NFD": {
@@ -5071,6 +5073,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 26
+  "n": 27
  }
 }
