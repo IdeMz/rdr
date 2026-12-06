@@ -30,7 +30,7 @@
   "Gaming": "2026-12-04T20:10:41.073228+00:00",
   "Gatos": "2026-12-05T18:06:33.526662+00:00",
   "Herramientas": "2026-12-04T17:01:11.952172+00:00",
-  "Higiene personal": "2026-12-05T16:01:01.183537+00:00",
+  "Higiene personal": "2026-12-06T13:30:59.015202+00:00",
   "Iluminación": "2026-12-05T17:01:07.533666+00:00",
   "Impresoras": "2026-12-04T09:01:08.846075+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T13:28:39.235366+00:00",
+ "next_at": "2026-12-06T14:00:18.930981+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -893,17 +893,6 @@
    "s": "ofertas",
    "t": "2026-12-01T18:16:27.424649+00:00",
    "title": "Gepäckträgerkorb School, Fahrradkorb, engmaschig, diebstahlsicher, für E-Bikes geeignet, Tragkraft 25 kg, Negro",
-   "v": []
-  },
-  "B07GPYLNKN": {
-   "c": "Perros",
-   "d": 33,
-   "e": "🐶",
-   "m": 523,
-   "p": 13.39,
-   "s": "ofertas",
-   "t": "2026-11-22T13:01:47.311314+00:00",
-   "title": "MjAMjAM - comida húmeda premium para perros - Mixpaket II - con pollo y pato, ternera, pavo, ternera, pavo, cordero, pack de 6 (6 x 400 g), natural con extra de carne",
    "v": []
   },
   "B07GS6ZB7T": {
@@ -3686,6 +3675,19 @@
    "title": "Nutribullet Pro 900 - Batidora Personal Multifunción, Blender Frutas y Verduras, Diseño Compacto, Fácil de Usar y Limpieza Rápida, Extracción de Nutrientes, 900W, Mineral Gris Paloma (NB904MASN)",
    "v": []
   },
+  "B0FXM8PW9Y": {
+   "c": "Higiene personal",
+   "d": 27,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71BeSOUeKnL._AC_UL320_.jpg",
+   "m": 969,
+   "op": 27.99,
+   "p": 20.57,
+   "s": "ofertas",
+   "t": "2026-12-06T13:31:33.486699+00:00",
+   "title": "Mornwell Irrigador Dental Inalámbrico, 3 Modos 6 Boquillas IPX7 300ml Verde",
+   "v": []
+  },
   "B0FZT1XB5L": {
    "c": "Altavoces",
    "d": 32,
@@ -4646,19 +4648,6 @@
    "u": "https://www.awin1.com/pclick.php?p=39633852791&a=3134713&m=77138",
    "v": []
   },
-  "pp:39633853398": {
-   "auto": true,
-   "c": "",
-   "d": 81,
-   "e": "",
-   "m": 524,
-   "p": 30.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-22T13:30:52.673280+00:00",
-   "title": "JVC HA-NP35T Blanco TWS Bluetooth 5.1 17h IPX4 Auriculares inalámbricos",
-   "u": "https://www.awin1.com/pclick.php?p=39633853398&a=3134713&m=77138",
-   "v": []
-  },
   "pp:41887696311": {
    "auto": true,
    "c": "",
@@ -4924,6 +4913,10 @@
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C6MBLKZZ": {
+   "t": "2026-12-06T13:30:59.015202+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CB61LTQM": {
    "t": "2026-12-06T10:30:57.236297+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5052,6 +5045,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 13
+  "n": 14
  }
 }
