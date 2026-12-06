@@ -8547,22 +8547,22 @@
    "veredicto": "oferta_real"
   },
   "46009647765": {
-   "ahorro_vs_amazon": -2,
+   "ahorro_vs_amazon": -116,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 50.98,
+   "amz_price": 24.0,
    "amz_title": "Smartwatch para Niños Celly Rosa 1,44\"",
    "asin": "B0BLHMXDPM",
    "disponible": true,
    "ean": "8021735196280",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 50.98 frente a 51.95",
+   "motivo": "Amazon 24.00 frente a 51.95",
    "name": "Celly Kidswatch Rosa 1,44 pulgadas GPS 4 días IP67 Smartwatch",
    "pp_drop": 42,
    "pp_median": 89.99,
    "pp_price": 51.95,
-   "t": "2026-12-04T01:15:31.020380+00:00",
+   "t": "2026-12-06T01:20:38.493351+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12881,7 +12881,7 @@
    "pp_drop": 33,
    "pp_median": 218.99,
    "pp_price": 145.95,
-   "t": "2026-12-04T01:15:31.020380+00:00",
+   "t": "2026-12-06T01:20:38.493351+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13661,7 +13661,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-06T01:05:36.683748+00:00",
+ "night_at": "2026-12-06T01:20:38.493351+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13670,5 +13670,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-06T01:05:36.683748+00:00"
+ "updated": "2026-12-06T01:20:38.493351+00:00"
 }
