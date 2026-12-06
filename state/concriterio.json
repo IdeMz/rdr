@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-06T11:30:56.508824+00:00",
   "Decoración navideña": "2026-12-06T10:01:04.805506+00:00",
   "Domótica": "2026-12-06T20:15:44.313880+00:00",
-  "Droguería": "2026-12-05T09:01:02.006461+00:00",
+  "Droguería": "2026-12-06T21:15:38.879432+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
   "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T21:14:03.289993+00:00",
+ "next_at": "2026-12-06T21:43:29.748178+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1674,17 +1674,6 @@
    "title": "PONY DANCE Cortinas Dormitorio Cortas Blancas, 140x160cm(AnxAl)",
    "v": []
   },
-  "B09TZZXSK2": {
-   "c": "Iluminación",
-   "d": 40,
-   "e": "🪔",
-   "m": 540,
-   "p": 53.99,
-   "s": "ambas",
-   "t": "2026-11-22T21:01:42.512289+00:00",
-   "title": "Govee Lámpara de Pie LED, RGBIC Lámpara Regulable 2700-6500K, Color Negro",
-   "v": []
-  },
   "B09X7CXWQQ": {
    "c": "Almacenamiento",
    "d": 19,
@@ -3045,6 +3034,19 @@
    "s": "ofertas",
    "t": "2026-12-02T12:02:59.306138+00:00",
    "title": "EPOMAKER P65 Teclado Gaming Inalámbrico de Aluminio QMK/VIA, Blanco Retro",
+   "v": []
+  },
+  "B0DT4KC68Y": {
+   "c": "Droguería",
+   "d": 28,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71TvhMofLQL._AC_UL320_.jpg",
+   "m": 984,
+   "op": 24.99,
+   "p": 17.99,
+   "s": "ofertas",
+   "t": "2026-12-06T21:16:14.380574+00:00",
+   "title": "Lenor Perlas de Perfume para la Ropa, Unstoppables Fresh 735g",
    "v": []
   },
   "B0DTK2CLTX": {
@@ -4958,10 +4960,6 @@
    "t": "2026-12-06T20:15:44.313880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DK3W2XK3": {
-   "t": "2026-12-05T21:05:35.737147+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DMWM1XKF": {
    "t": "2026-12-06T07:01:11.059745+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5022,6 +5020,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B07PTTKJLK",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71sWBAlKHML._AC_UL320_.jpg",
+   "n": 960,
+   "op": 2.35,
+   "p": 1.75,
+   "r": 4.5,
+   "t": "2026-12-06T21:15:38.879432+00:00",
+   "title": "Asevi Suavizante Concentrado para Lavadora Puro Frescor 60 Lavados"
+  },
+  {
    "a": "B0DT1B921M",
    "c": "Videojuegos",
    "e": "🎮",
@@ -5073,6 +5083,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 27
+  "n": 28
  }
 }
