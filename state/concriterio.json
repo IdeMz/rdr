@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-05T21:05:35.737147+00:00",
   "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
   "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
-  "Almacenamiento": "2026-12-05T13:01:05.502475+00:00",
+  "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
   "Altavoces": "2026-12-05T09:30:52.635547+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-05T21:05:35.737147+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T14:40:54.809393+00:00",
+ "next_at": "2026-12-06T15:12:05.714419+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2561,6 +2561,19 @@
    "title": "SYMYNELEC Cámara de Vigilancia WiFi Interior 2K 4MP, 5GHz/2,4GHz, 360°",
    "v": []
   },
+  "B0CX91BJWG": {
+   "c": "Almacenamiento",
+   "d": 10,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/61gpTOVH-QL._AC_UY218_.jpg",
+   "m": 971,
+   "op": 71.99,
+   "p": 64.97,
+   "s": "ofertas",
+   "t": "2026-12-06T14:46:35.355196+00:00",
+   "title": "Fikwot FX815 SSD Interno 512GB Serie 2.5 SATA III, 6GB/s, hasta 560MB/s",
+   "v": []
+  },
   "B0CX9CT3ZF": {
    "c": "Monitores",
    "d": 31,
@@ -2706,17 +2719,6 @@
    "s": "ofertas",
    "t": "2026-11-26T15:01:42.954413+00:00",
    "title": "OSRAM LEDsBIKE Race",
-   "v": []
-  },
-  "B0D6W8GSL3": {
-   "c": "Altavoces",
-   "d": 44,
-   "e": "🔊",
-   "m": 526,
-   "p": 99.95,
-   "s": "ofertas",
-   "t": "2026-11-22T14:31:24.628144+00:00",
-   "title": "Bose SoundLink Flex (2.ª Gen.), Altavoz portátil inalámbrico con Bluetooth pequeño y Potente para Fiestas al Aire Libre, hasta 12 h de autonomía, Resistente al Agua IP67 y al Polvo, Arenisca",
    "v": []
   },
   "B0D72LSDMD": {
@@ -4861,10 +4863,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000H3I43K": {
    "t": "2026-12-05T21:35:37.725591+00:00",
@@ -5050,6 +5049,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 15
+  "n": 16
  }
 }
