@@ -9561,24 +9561,24 @@
    }
   },
   "46186036016": {
-   "ahorro_vs_amazon": 18,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 84.99,
+   "amz_price": 76.54,
    "amz_title": "Kenwood CR-M33DAB-B - Radio portátil Dab+ con Bluetooth, batería de Iones de Litio integrada y Pantalla a Color de 6,1 cm, Puerto de Carga USB-C, Salida de Auri",
    "asin": "B0DMPCFZL1",
    "disponible": true,
    "ean": "19048241368",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (84.99)",
+   "motivo": "antes 119.00 en PowerPlanet, pero en Amazon suele estar a 76.54",
    "name": "Kenwood Batería recargable DAB+, FM Bluetooth Blanco CR-M33DAB 6h 2000mAh Radio portátil",
    "pp_drop": 41,
    "pp_median": 119.0,
    "pp_price": 69.95,
-   "t": "2026-12-03T23:50:37.865737+00:00",
+   "t": "2026-12-06T00:05:24.842888+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "46186036317": {
    "ahorro_vs_amazon": -12,
@@ -13681,14 +13681,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-05T23:50:31.085398+00:00",
+ "night_at": "2026-12-06T00:05:24.842888+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 21,
-  "oferta_real": 33,
-  "pvpr_inflado": 5,
+  "oferta_real": 32,
+  "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-05T23:50:31.085398+00:00"
+ "updated": "2026-12-06T00:05:24.842888+00:00"
 }
