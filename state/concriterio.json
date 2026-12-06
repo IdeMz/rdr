@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T17:35:11.195931+00:00",
+ "next_at": "2026-12-06T17:45:37.319520+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1127,17 +1127,6 @@
    "s": "ofertas",
    "t": "2026-11-28T17:01:59.271399+00:00",
    "title": "D.RECT Bandejas Oficina A4 de Metal, 3 Niveles, Plateado",
-   "v": []
-  },
-  "B07WLMV14S": {
-   "c": "Lego",
-   "d": 30,
-   "e": "🧱",
-   "m": 532,
-   "p": 34.99,
-   "s": "ofertas",
-   "t": "2026-11-22T17:31:34.514288+00:00",
-   "title": "LEGO DUPLO Classic Caja de Ladrillos Deluxe 10914",
    "v": []
   },
   "B07X5DGGMQ": {
@@ -4875,22 +4864,17 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000H3I43K": {
    "t": "2026-12-05T21:35:37.725591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B002ZCZ0F6": {
-   "t": "2026-12-05T17:30:52.828931+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B003LNXT7Y": {
    "t": "2026-12-06T17:05:39.185861+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B00IJBM79O": {
-   "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B01A3IJCV6": {
@@ -4955,10 +4939,6 @@
   },
   "B0DMWM1XKF": {
    "t": "2026-12-06T07:01:11.059745+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DQLCDVVD": {
-   "t": "2026-12-05T17:30:52.828931+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DXFYWWVN": {
@@ -5057,8 +5037,11 @@
   "ae:1005013577544170": "2026-12-06T16:02:55.780739+00:00",
   "pp:45410578654": "2026-12-05T18:35:35.565136+00:00",
   "pp:45956991416": "2026-12-05T18:35:35.565136+00:00",
+  "pp:45992962773": "2026-12-06T17:35:37.319520+00:00",
   "pp:46009647929": "2026-12-06T08:01:12.424909+00:00",
   "pp:46186022871": "2026-12-06T16:02:55.780739+00:00",
+  "pp:46186023027": "2026-12-06T17:35:37.319520+00:00",
+  "pp:46239683080": "2026-12-06T17:35:37.319520+00:00",
   "pp:46599139249": "2026-12-06T08:01:12.424909+00:00",
   "pp:46599139704": "2026-12-06T16:02:55.780739+00:00",
   "pp:46599141564": "2026-12-05T21:35:37.725591+00:00",
