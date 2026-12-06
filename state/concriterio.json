@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-04T21:10:41.430645+00:00",
-  "Decoración navideña": "2026-12-05T08:01:07.572183+00:00",
+  "Decoración navideña": "2026-12-06T10:01:04.805506+00:00",
   "Domótica": "2026-12-05T19:05:32.339956+00:00",
   "Droguería": "2026-12-05T09:01:02.006461+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T10:00:07.619297+00:00",
+ "next_at": "2026-12-06T10:27:13.790403+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -1932,6 +1932,19 @@
    "s": "ambas",
    "t": "2026-12-03T17:16:32.041902+00:00",
    "title": "Vimar K40990 Kit videoportero 7in 1Fam.aliment.multiclavija",
+   "v": []
+  },
+  "B0BBR56P9D": {
+   "c": "Decoración navideña",
+   "d": 44,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71qYB2K7pDL._AC_UL320_.jpg",
+   "m": 962,
+   "op": 35.99,
+   "p": 19.99,
+   "s": "ambas",
+   "t": "2026-12-06T10:01:34.501893+00:00",
+   "title": "Guirnaldas Luces Exterior 50M, 500 LED Cadena de Luces, Luces Exterior con 8 Modos, Impermeables Luces LED Exterior, Decoración para Navidad, Fiesta, Boda, Patio, Jardín, Festival, etc",
    "v": []
   },
   "B0BCKHQGJN": {
@@ -4079,17 +4092,6 @@
    "title": "Ateroll Calefactor Bajo Consumo 1500 W, Oscilación 75°, 3 Modos",
    "v": []
   },
-  "B0H62NRX69": {
-   "c": "Móviles",
-   "d": 30,
-   "e": "📱",
-   "m": 516,
-   "p": 698.35,
-   "s": "ofertas",
-   "t": "2026-11-22T09:31:38.156744+00:00",
-   "title": "Google Pixel 11 - Smartphone Android libre - Pistacho, 256GB",
-   "v": []
-  },
   "B0H6XR2DZN": {
    "c": "Móviles",
    "d": 33,
@@ -4932,6 +4934,10 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FBWBVF71": {
+   "t": "2026-12-06T10:01:04.805506+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FHHYKPGX": {
    "t": "2026-12-05T10:30:54.630053+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5032,6 +5038,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 6
+  "n": 7
  }
 }
