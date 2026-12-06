@@ -10,7 +10,7 @@
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-01T18:46:08.919617+00:00",
   "Bricolaje": "2026-12-06T07:31:00.859310+00:00",
-  "Cafeteras": "2026-12-05T14:30:52.628416+00:00",
+  "Cafeteras": "2026-12-06T18:30:51.861165+00:00",
   "Café y cápsulas": "2026-12-05T12:31:03.053410+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T18:26:26.846220+00:00",
+ "next_at": "2026-12-06T18:58:32.538049+00:00",
  "offer": {
   "a": "B0D7ZVFSPW",
   "m": 1107,
@@ -1911,17 +1911,6 @@
    "title": "ProCase Protector de Pantalla 2 Piezas iPad A16 11ª/10ª Gen 2025/2022",
    "v": []
   },
-  "B0BF54SNKB": {
-   "c": "Videojuegos",
-   "d": 44,
-   "e": "🎮",
-   "m": 534,
-   "p": 22.23,
-   "s": "ofertas",
-   "t": "2026-11-22T18:02:26.267506+00:00",
-   "title": "Electronic Arts It Takes Two | Nintendo Switch |Videojuegos Castellano",
-   "v": []
-  },
   "B0BF8RBDFR": {
    "c": "Auriculares",
    "d": 31,
@@ -3142,6 +3131,19 @@
    "s": "ofertas",
    "t": "2026-12-03T13:46:18.706676+00:00",
    "title": "Warrior Creatina + Electrolitos Polvo 360 g – Sin Sabor (Neutro)",
+   "v": []
+  },
+  "B0DZ6XM6LW": {
+   "c": "Cafeteras",
+   "d": 10,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/61fOaquuNWL._AC_UL320_.jpg",
+   "m": 978,
+   "op": 129.99,
+   "p": 117.32,
+   "s": "ofertas",
+   "t": "2026-12-06T18:32:51.029998+00:00",
+   "title": "4 en 1 Máquina de Café en Cápsulas 19BAR para Lavazza MIO/Nespresso Original/Dolce Gusto cápsulas y Café Molido, Máquinas Automáticas de Café Espresso en Cápsulas Pequeñas, 1L, 1450 W (BLACK-ES)",
    "v": []
   },
   "B0F1N2K3QW": {
@@ -4954,10 +4956,6 @@
    "t": "2026-12-06T07:31:00.859310+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GJFF3XT7": {
-   "t": "2026-12-05T18:02:50.364702+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GPR8XF79": {
    "t": "2026-12-06T12:30:55.782494+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5057,6 +5055,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 21
+  "n": 22
  }
 }
