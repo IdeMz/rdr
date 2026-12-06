@@ -67,12 +67,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T18:58:32.538049+00:00",
- "offer": {
-  "a": "B0D7ZVFSPW",
-  "m": 1107,
-  "t": "2026-12-06T17:45:41.472646+00:00"
- },
+ "next_at": "2026-12-06T19:12:54.083965+00:00",
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -1173,17 +1169,6 @@
    "s": "ambas",
    "t": "2026-12-05T19:06:16.659458+00:00",
    "title": "Tapo P100 - Enchufe Inteligente WiFi, Programa Horarios, Control App/Voz",
-   "v": []
-  },
-  "B07ZHNJN7Z": {
-   "c": "Cuidado del cabello",
-   "d": 45,
-   "e": "💇",
-   "m": 535,
-   "p": 27.5,
-   "s": "ambas",
-   "t": "2026-11-22T18:31:18.729470+00:00",
-   "title": "Secador de Pelo BaByliss Retráctil – Secador potente de 2000 W, Cable retráctil para mayor comodidad, Tecnología iónica antiencrespamiento, 3 ajustes de temperatura y 2 velocidades, Negro, D373E",
    "v": []
   },
   "B07ZTCDY6R": {
@@ -2701,6 +2686,19 @@
    "s": "busqueda",
    "t": "2026-11-24T15:01:33.690481+00:00",
    "title": "VIM TAG 2.5K Camara Vigilancia WiFi Exterior/Interior- Camaras Vigilancia Domicilio WiFi Seguridad IP66, Visión Nocturna Color, Detección Humana, Sirena, 24/7 Grabación Continua, Compatible Alexa",
+   "v": []
+  },
+  "B0D7ZVFSPW": {
+   "c": "Barras de sonido",
+   "d": 23,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/51GqPT3r35L._AC_UL320_.jpg",
+   "m": 979,
+   "manual": true,
+   "op": 109.0,
+   "p": 84.0,
+   "t": "2026-12-06T18:46:01.061576+00:00",
+   "title": "Hisense HS2000 - Barra de Sonido 2.1, 240W, Dolby Digital Plus, EZ Play",
    "v": []
   },
   "B0D8KH4LNB": {
@@ -4896,10 +4894,6 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B083JJWKDC": {
-   "t": "2026-12-05T18:35:35.565136+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08RB6C5GP": {
    "t": "2026-12-05T20:35:34.029449+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4992,18 +4986,6 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
-   "a": "B0D7ZVFSPW",
-   "c": "Barras de sonido",
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/51GqPT3r35L._AC_UL320_.jpg",
-   "n": 1400,
-   "op": 109.0,
-   "p": 84.0,
-   "r": 4.2,
-   "t": "2026-12-06T17:05:39.185861+00:00",
-   "title": "Hisense HS2000 - Barra de Sonido 2.1, 240W, Dolby Digital Plus, EZ Play"
-  },
-  {
    "a": "B001ATI12Y",
    "c": "Suplementos",
    "e": "💊",
@@ -5014,18 +4996,6 @@
    "r": 4.6,
    "t": "2026-12-06T16:06:39.780779+00:00",
    "title": "Solgar Fórmula VM-75 | Multivitamínico con Vitaminas B | 60 Cápsulas"
-  },
-  {
-   "a": "B0CZLMYN8M",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/91Rrw78bSOL._AC_UL320_.jpg",
-   "n": 2300,
-   "op": 25.0,
-   "p": 14.99,
-   "r": 4.6,
-   "t": "2026-12-06T15:30:52.373484+00:00",
-   "title": "Unisex Mochila Classic 3 Bar Logo"
   }
  ],
  "store_skip": {
@@ -5048,13 +5018,13 @@
   "pp:46599144946": "2026-12-05T18:35:35.565136+00:00"
  },
  "summary_day": "2026-12-05",
- "tg_offset": 511048235,
+ "tg_offset": 511048236,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 22
+  "n": 23
  }
 }
