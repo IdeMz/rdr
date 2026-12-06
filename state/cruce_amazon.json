@@ -4514,6 +4514,26 @@
    "v": 3,
    "via": "ean"
   },
+  "6978794731919": {
+   "a": "",
+   "t": "2026-12-06T12:01:04.525490+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOVA M10 Aspirapolvere Lavapavimenti",
+     "MOVA S10 Limpiador a vapor multisuperficie con 9 accesorios,16000 Pa vapor sobrecalentado, ≤5% de hu",
+     "MOVA S2 Aspiradora sin cable, Powered by dreame"
+    ],
+    "nombre": [
+     "Cecotec Batidora de Vaso Power Black Titanium 2500MAX Pro. 1800W, 22000 RPM, 6 Cuchillas Titanio, Ja",
+     "Ninja, Batidora de Vaso 2 en 1, Jarra de 2,1L, 1200W, Negro",
+     "Cecotec Batidora de Vaso Power Black Titanium 2000MAX PerfectMix. 2000W Máxima Potencia, Cuchilla co"
+    ]
+   }
+  },
   "714346345823": {
    "a": "B0DBRDZB7J",
    "t": "2026-12-04T16:01:10.089818+00:00",
@@ -9229,11 +9249,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1563954 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1407054 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-06T04:35:23.475784+00:00",
+   "t": "2026-12-06T12:01:04.525490+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13501,6 +13521,33 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46853996026": {
+   "ean": "6978794731919",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Batidora de vaso MOVA BL10 1,8L 1200W Gris",
+   "pp_drop": 36,
+   "pp_median": 88.95,
+   "pp_price": 56.95,
+   "t": "2026-12-06T12:01:04.525490+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOVA M10 Aspirapolvere Lavapavimenti",
+     "MOVA S10 Limpiador a vapor multisuperficie con 9 accesorios,16000 Pa vapor sobrecalentado, ≤5% de hu",
+     "MOVA S2 Aspiradora sin cable, Powered by dreame"
+    ],
+    "nombre": [
+     "Cecotec Batidora de Vaso Power Black Titanium 2500MAX Pro. 1800W, 22000 RPM, 6 Cuchillas Titanio, Ja",
+     "Ninja, Batidora de Vaso 2 en 1, Jarra de 2,1L, 1200W, Negro",
+     "Cecotec Batidora de Vaso Power Black Titanium 2000MAX PerfectMix. 2000W Máxima Potencia, Cuchilla co"
+    ]
+   }
+  },
   "46897584770": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -13637,10 +13684,10 @@
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
-  "no_esta": 21,
+  "no_esta": 22,
   "oferta_real": 33,
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-06T11:30:56.508824+00:00"
+ "updated": "2026-12-06T12:01:04.525490+00:00"
 }

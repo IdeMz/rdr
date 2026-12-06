@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-05T18:35:35.565136+00:00",
   "Climatización": "2026-12-06T09:01:06.924646+00:00",
   "Colchones y almohadas": "2026-12-06T11:01:04.114038+00:00",
-  "Componentes PC": "2026-12-04T19:10:43.178525+00:00",
+  "Componentes PC": "2026-12-06T12:01:04.525490+00:00",
   "Cuidado de la piel": "2026-12-04T09:01:08.846075+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-06T11:30:56.508824+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T11:59:22.762864+00:00",
+ "next_at": "2026-12-06T12:29:25.363360+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -2210,6 +2210,19 @@
    "title": "ViATOM Oxímetro de Pulso, Pulsioxímetro de Dedo Profesional, Monitor de saturación de oxígeno en sangre(SpO2/PR/PR) con pantalla OLED, Baterías y cordón incluidos",
    "v": []
   },
+  "B0C9873PMZ": {
+   "c": "Componentes PC",
+   "d": 14,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71YOsVp0DhL._AC_UY218_.jpg",
+   "m": 966,
+   "op": 23.99,
+   "p": 20.57,
+   "s": "ofertas",
+   "t": "2026-12-06T12:01:47.301163+00:00",
+   "title": "Wancle Picadora Eléctrica 350W, Picadora de Carne Multifuncional 600ML, Fácil de Limpiar, Silenciosa, Ideal para Cocinar en Casa (Negro)",
+   "v": []
+  },
   "B0C9HJGCDG": {
    "c": "Patinetes",
    "d": 10,
@@ -2296,17 +2309,6 @@
    "s": "ambas",
    "t": "2026-11-23T08:02:11.562591+00:00",
    "title": "Anker Cargador iPhone Carga Rapida USB C 20W con 2 Puertos",
-   "v": []
-  },
-  "B0CFPR32B1": {
-   "c": "eReaders",
-   "d": 31,
-   "e": "📖",
-   "m": 520,
-   "p": 144.0,
-   "s": "ambas",
-   "t": "2026-11-22T11:31:16.387187+00:00",
-   "title": "Kindle Paperwhite (16 GB) de Amazon (modelo de 2024): pantalla de 7\" sin reflejos y semanas de autonomía | Con publicidad | Frambuesa",
    "v": []
   },
   "B0CG6NBJ61": {
@@ -4948,8 +4950,16 @@
    "t": "2026-12-05T12:31:03.053410+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DXFYWWVN": {
+   "t": "2026-12-06T12:01:04.525490+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FBWBVF71": {
    "t": "2026-12-06T10:01:04.805506+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0G8JMLXNQ": {
+   "t": "2026-12-06T12:01:04.525490+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GCDSDMN8": {
@@ -4991,6 +5001,18 @@
  },
  "renew_day": "2026-12-06",
  "reserve": [
+  {
+   "a": "B015RJXRM6",
+   "c": "Componentes PC",
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71zsMtyoxZL._AC_UL320_.jpg",
+   "n": 3300,
+   "op": 96.52,
+   "p": 86.82,
+   "r": 4.3,
+   "t": "2026-12-06T12:01:04.525490+00:00",
+   "title": "Bosch MCM3201B MultiTalent3, Procesador de Alimentos, 800 W, Color Negro"
+  },
   {
    "a": "B0GLYM4ZQL",
    "c": "Colchones y almohadas",
@@ -5036,6 +5058,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 10
+  "n": 11
  }
 }
