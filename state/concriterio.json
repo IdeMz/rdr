@@ -46,7 +46,7 @@
   "Oficina": "2026-12-05T19:35:31.439743+00:00",
   "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
-  "Perfumes": "2026-12-04T15:01:12.774429+00:00",
+  "Perfumes": "2026-12-06T14:01:10.862780+00:00",
   "Periféricos": "2026-12-03T18:45:39.922342+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T14:00:18.930981+00:00",
+ "next_at": "2026-12-06T14:26:41.173243+00:00",
  "offer": {
   "a": "B0DC74YRY7",
   "m": 1003,
@@ -469,6 +469,19 @@
    "s": "busqueda",
    "t": "2026-11-23T09:02:01.306798+00:00",
    "title": "Rexona Desodorante Stick Antitranspirante para hombre Cobalt Dry 50ml - Pack de 6",
+   "v": []
+  },
+  "B00IOEEOCE": {
+   "c": "Perfumes",
+   "d": 19,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/51HKQRi7E8L._AC_UL320_.jpg",
+   "m": 970,
+   "op": 27.65,
+   "p": 22.52,
+   "s": "ofertas",
+   "t": "2026-12-06T14:01:42.286206+00:00",
+   "title": "Diesel Only The Brave Eau De Toilette de hombre en Vaporizador",
    "v": []
   },
   "B00NFDPXRO": {
@@ -4989,6 +5002,18 @@
  "renew_day": "2026-12-06",
  "reserve": [
   {
+   "a": "B0080FWYCE",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/61syW28YffL._AC_UL320_.jpg",
+   "n": 8700,
+   "op": 33.4,
+   "p": 26.8,
+   "r": 4.5,
+   "t": "2026-12-06T14:01:10.862780+00:00",
+   "title": "CALVIN KLEIN Eternity Eau de Toilette para hombres | Fragancia masculina con notas de mandarina, lavanda y madera de cedro | Fragancia duradera"
+  },
+  {
    "a": "B00P16P6GG",
    "c": "Nutrición deportiva",
    "e": "💪",
@@ -5011,18 +5036,6 @@
    "r": 4.3,
    "t": "2026-12-06T12:01:04.525490+00:00",
    "title": "Bosch MCM3201B MultiTalent3, Procesador de Alimentos, 800 W, Color Negro"
-  },
-  {
-   "a": "B0GLYM4ZQL",
-   "c": "Colchones y almohadas",
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/81Zw4BqisZL._AC_UL320_.jpg",
-   "n": 90,
-   "op": 129.99,
-   "p": 105.44,
-   "r": 4.4,
-   "t": "2026-12-06T11:01:04.114038+00:00",
-   "title": "Colchón Plegable, Colchón de Suelo para Invitados, 120 x 190 x 10 cm"
   }
  ],
  "store_skip": {
@@ -5045,6 +5058,6 @@
  },
  "x_copy": {
   "day": "2026-12-06",
-  "n": 14
+  "n": 15
  }
 }
