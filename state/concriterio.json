@@ -6,7 +6,7 @@
   "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
-  "Auriculares": "2026-12-05T21:05:35.737147+00:00",
+  "Auriculares": "2026-12-07T09:30:59.168791+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-06T19:15:39.814892+00:00",
   "Bricolaje": "2026-12-06T07:31:00.859310+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T09:27:59.858205+00:00",
+ "next_at": "2026-12-07T09:57:10.787795+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -421,17 +421,6 @@
    "s": "ofertas",
    "t": "2026-12-03T20:16:35.767666+00:00",
    "title": "LEGO City Hormigonera 60478",
-   "v": []
-  },
-  "B00FONFFQ2": {
-   "c": "Higiene personal",
-   "d": 47,
-   "e": "🪥",
-   "m": 548,
-   "p": 10.49,
-   "s": "busqueda",
-   "t": "2026-11-23T09:02:01.306798+00:00",
-   "title": "Rexona Desodorante Stick Antitranspirante para hombre Cobalt Dry 50ml - Pack de 6",
    "v": []
   },
   "B00GY2JCXE": {
@@ -4226,6 +4215,19 @@
    "title": "Externer Akku, 22,5 W, 20.000 mAh, Schnellladung, tragbarer Akku, USB C Eingang & Ausgang PD3.0 QC4.0 Power Bank, kompatibel mit iPhone 17 16 15 14 13 Pro MAX Mini Plus Smartphones",
    "v": []
   },
+  "B0HBRFPTFB": {
+   "c": "Auriculares",
+   "d": 41,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/61Tma4MAJ5L._AC_UL320_.jpg",
+   "m": 993,
+   "op": 149.99,
+   "p": 89.0,
+   "s": "ambas",
+   "t": "2026-12-07T09:31:38.599244+00:00",
+   "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
+   "v": []
+  },
   "B0HBW5SM2M": {
    "c": "",
    "d": 63,
@@ -4907,6 +4909,10 @@
    "t": "2026-12-06T17:05:39.185861+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00NBR70DO": {
+   "t": "2026-12-07T09:30:59.168791+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B016APOAYK": {
    "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4957,6 +4963,10 @@
   },
   "B0CR6DNXTF": {
    "t": "2026-12-06T20:45:37.602878+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CZPMXGSH": {
+   "t": "2026-12-07T09:30:59.168791+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DBZD9NFD": {
@@ -5083,6 +5093,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 5
+  "n": 6
  }
 }
