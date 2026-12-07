@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-05T21:05:35.737147+00:00",
-  "Accesorios de móvil": "2026-12-04T15:30:55.566341+00:00",
+  "Accesorios de móvil": "2026-12-07T11:30:55.997153+00:00",
   "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
   "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T11:27:31.174413+00:00",
+ "next_at": "2026-12-07T12:00:49.789377+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -901,17 +901,6 @@
    "s": "ambas",
    "t": "2026-11-24T12:01:52.825316+00:00",
    "title": "Energizer - Recargables, Pack de 4 pilas AAA 500 mAh, precargada, para dispositivos uso frecuente y cientos de recargas, sin sulfatación",
-   "v": []
-  },
-  "B07FMM2W12": {
-   "c": "Bebé",
-   "d": 40,
-   "e": "🍼",
-   "m": 552,
-   "p": 44.99,
-   "s": "ambas",
-   "t": "2026-11-23T11:06:00.675244+00:00",
-   "title": "Philips Avent, vigilabebés con Audio DECT, Audio bidireccional, sin interferencias, Rango de 330 m, 24 Horas de duración de la batería, Modo ecológico Inteligente, luz Nocturna, SCD503/26",
    "v": []
   },
   "B07GN2YXXP": {
@@ -4398,6 +4387,19 @@
    "title": "Taladro Atornillador 21V, Taladro Inalámbrico con 2 Batería 2,0Ah",
    "v": []
   },
+  "B0HMZNWPWW": {
+   "c": "Accesorios de móvil",
+   "d": 37,
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/71tLZ-8I-+L._AC_UL320_.jpg",
+   "m": 997,
+   "op": 19.99,
+   "p": 12.63,
+   "s": "ofertas",
+   "t": "2026-12-07T11:31:23.581127+00:00",
+   "title": "MoKo 3 Piezas Protector Pantalla para 7\" Kindle Paperwhite & Colorsoft 2026",
+   "v": []
+  },
   "ae:1005007476806400": {
    "auto": true,
    "c": "",
@@ -5051,18 +5053,6 @@
    "r": 4.5,
    "t": "2026-12-07T09:01:16.944915+00:00",
    "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh"
-  },
-  {
-   "a": "B0F29C8N84",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61AqUZjxcbL._AC_UL320_.jpg",
-   "n": 33000,
-   "op": 18.9,
-   "p": 13.4,
-   "r": 4.6,
-   "t": "2026-12-07T08:30:51.611548+00:00",
-   "title": "medicube Capsule Cream with TXA + Niacinamide"
   }
  ],
  "store_skip": {
@@ -5093,6 +5083,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 9
+  "n": 10
  }
 }
