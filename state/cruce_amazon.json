@@ -8871,26 +8871,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46146892179": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": null,
-   "amz_median": 184.06,
-   "amz_price": 177.49,
-   "amz_title": "Salicru SPS 1250 Soho+ – Sistema de Alimentación Ininterrumpida (SAI/UPS) de 1250 VA Line-Interactive y con Doble Cargador USB",
-   "asin": "B0FQHVCTXL",
-   "disponible": true,
-   "ean": "8436584875727",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (184.06)",
-   "name": "Salicru SPS 1250 SOHO+ Línea Interactiva 1250VA 720W Schuko Negro 4 tomas SAI",
-   "pp_drop": 22,
-   "pp_median": 192.95,
-   "pp_price": 150.95,
-   "t": "2026-11-23T23:05:26.944392+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46146892838": {
    "ean": "8435484092746",
    "lista": "candidates",
@@ -10677,19 +10657,19 @@
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 238.99,
+   "amz_price": 238.97,
    "amz_title": "JBL Xtreme 3 Altavoz Bluetooth portátil resistente al agua IP67 y al polvo con PartyBoost y 15h de reproducción continua, negro",
    "asin": "B08FB4RSDJ",
    "disponible": true,
    "ean": "6925281977480",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (238.99)",
+   "motivo": "10 % por debajo del habitual en Amazon (238.97)",
    "name": "JBL Xtreme 3 100W 15h IP67 5000mAh Altavoz Bluetooth 5.1",
    "pp_drop": 27,
    "pp_median": 293.99,
    "pp_price": 214.94,
-   "t": "2026-12-05T22:50:32.124210+00:00",
+   "t": "2026-12-07T23:05:34.209399+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10716,22 +10696,22 @@
    }
   },
   "46599138912": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
+   "ahorro_vs_amazon": -35,
+   "amz_low30": 19.99,
    "amz_median": null,
-   "amz_price": 25.99,
+   "amz_price": 19.99,
    "amz_title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini, 20H(Azul)",
    "asin": "B0DB185PTZ",
    "disponible": true,
    "ean": "0194644297510",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 25.99 frente a 26.95",
+   "motivo": "Amazon 19.99 frente a 26.95",
    "name": "Soundcore Select 4 Go Púrpura 5W 20h IP67 Altavoz Bluetooth 5.4",
    "pp_drop": 44,
    "pp_median": 47.99,
    "pp_price": 26.95,
-   "t": "2026-12-05T22:50:32.124210+00:00",
+   "t": "2026-12-07T23:05:34.209399+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13390,7 +13370,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-07T22:50:38.171513+00:00",
+ "night_at": "2026-12-07T23:05:34.209399+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13399,5 +13379,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T22:50:38.171513+00:00"
+ "updated": "2026-12-07T23:05:34.209399+00:00"
 }
