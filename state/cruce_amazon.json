@@ -8539,7 +8539,7 @@
    "pp_drop": 45,
    "pp_median": 149.96,
    "pp_price": 82.95,
-   "t": "2026-12-05T19:35:31.439743+00:00",
+   "t": "2026-12-07T20:20:44.903099+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12703,24 +12703,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599144431": {
-   "ahorro_vs_amazon": 0,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 322.0,
+   "amz_price": 354.99,
    "amz_title": "Sennheiser Momentum 5 Auriculares Inalámbricos con cancelación de Ruido",
    "asin": "B0H1YDZJQP",
    "disponible": true,
    "ean": "4260752333993",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 322.00 frente a 322.95",
+   "motivo": "antes 507.99 en PowerPlanet, pero en Amazon suele estar a 354.99",
    "name": "Auriculares de diadema Sennheiser Momentum 5 Wireless Cancelación de Ruido Negro",
    "pp_drop": 36,
    "pp_median": 507.99,
    "pp_price": 322.95,
-   "t": "2026-12-05T19:35:31.439743+00:00",
+   "t": "2026-12-07T20:20:44.903099+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "46599144450": {
    "ahorro_vs_amazon": -19,
@@ -13452,12 +13452,12 @@
  },
  "night_at": "2026-12-07T06:35:28.459381+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 23,
   "oferta_real": 32,
-  "pvpr_inflado": 7,
+  "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T19:50:45.901137+00:00"
+ "updated": "2026-12-07T20:20:44.903099+00:00"
 }

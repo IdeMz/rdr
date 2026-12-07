@@ -30,7 +30,7 @@
   "Gaming": "2026-12-07T17:05:41.273068+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-06T18:00:59.519486+00:00",
-  "Higiene personal": "2026-12-06T13:30:59.015202+00:00",
+  "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
   "Iluminación": "2026-12-07T10:01:05.169163+00:00",
   "Impresoras": "2026-12-06T16:06:39.780779+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T20:16:03.155675+00:00",
+ "next_at": "2026-12-07T20:49:57.652038+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1426,6 +1426,19 @@
    "title": "Bosch taladro/atornillador a batería EasyDrill 1200 (batería de 2,0 Ah, sistema de 12 V, juego de brocas y puntas de atornillar, en funda blanda) - Amazon Edición",
    "v": []
   },
+  "B08F7QSVMK": {
+   "c": "Higiene personal",
+   "d": 28,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/718hJTZeLzL._AC_UL320_.jpg",
+   "m": 1015,
+   "op": 12.55,
+   "p": 8.99,
+   "s": "ofertas",
+   "t": "2026-12-07T20:21:27.257727+00:00",
+   "title": "Old Spice Tomorrowland Gel de Ducha y Champú 3 en 1 para Hombre, 4x400ml",
+   "v": []
+  },
   "B08FDH8JDB": {
    "c": "Juguetes",
    "d": 36,
@@ -2066,17 +2079,6 @@
    "s": "ambas",
    "t": "2026-12-01T18:46:42.385075+00:00",
    "title": "Philips Avent Biberón Natural Response: 2 biberones de 125 ml con sistema AirFree, sin BPA, para recién nacidos a partir de 0 meses (modelo SCY670/02)",
-   "v": []
-  },
-  "B0BWHFS3PK": {
-   "c": "Gatos",
-   "d": 41,
-   "e": "🐱",
-   "m": 570,
-   "p": 47.19,
-   "s": "busqueda",
-   "t": "2026-11-23T20:16:21.086085+00:00",
-   "title": "FEELNEEDY Fuente para Gatos Acero Inoxidable con Sensor de Movimiento-4L",
    "v": []
   },
   "B0BX49FQF8": {
@@ -4960,6 +4962,10 @@
    "t": "2026-12-07T10:30:56.682436+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01HZN1O2M": {
+   "t": "2026-12-07T20:20:44.903099+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07HMGVSWQ": {
    "t": "2026-12-07T08:30:51.611548+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4967,6 +4973,10 @@
   "B07TFGZ33M": {
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
+  },
+  "B0BN8FKY44": {
+   "t": "2026-12-07T20:20:44.903099+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BVBPSBYM": {
    "t": "2026-12-07T12:31:07.227800+00:00",
@@ -4986,10 +4996,6 @@
   },
   "B0CZPMXGSH": {
    "t": "2026-12-07T09:30:59.168791+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DK3F4N2G": {
-   "t": "2026-12-06T20:15:44.313880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F2G9XTPL": {
@@ -5111,6 +5117,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 26
+  "n": 27
  }
 }
