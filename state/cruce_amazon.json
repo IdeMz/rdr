@@ -4064,6 +4064,21 @@
     ]
    }
   },
+  "6972436988266": {
+   "a": "",
+   "t": "2026-12-07T16:35:33.175111+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "OhO sunshine Bluetooth Audio Sunglasses, Lightweight Open Ear Sport Glasses, 10H Playtime, UV400 ANS",
+     "NK Gafas de Sol Inteligentes con Audio Bluetooth (UV400)",
+     "FOSMET Gafas Inteligentes IA con Cámara, 165 Traducción"
+    ]
+   }
+  },
   "6972467710218": {
    "a": "",
    "t": "2026-11-27T00:50:36.966847+00:00",
@@ -7252,6 +7267,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45403202130": {
+   "ean": "6972436988266",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "COLMI V03 Square Sunglasses Full HD audio abierto Bluetooth Gafas inteligentes",
+   "pp_drop": 36,
+   "pp_median": 83.95,
+   "pp_price": 53.95,
+   "t": "2026-12-07T16:35:33.175111+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "OhO sunshine Bluetooth Audio Sunglasses, Lightweight Open Ear Sport Glasses, 10H Playtime, UV400 ANS",
+     "NK Gafas de Sol Inteligentes con Audio Bluetooth (UV400)",
+     "FOSMET Gafas Inteligentes IA con Cámara, 165 Traducción"
+    ]
+   }
+  },
   "45403204187": {
    "ahorro_vs_amazon": 48,
    "amz_low30": null,
@@ -9635,7 +9672,7 @@
    "pp_drop": 40,
    "pp_median": 955.95,
    "pp_price": 569.95,
-   "t": "2026-12-05T16:30:52.001461+00:00",
+   "t": "2026-12-07T16:35:33.175111+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13459,10 +13496,10 @@
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
-  "no_esta": 22,
+  "no_esta": 23,
   "oferta_real": 32,
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T16:05:41.046933+00:00"
+ "updated": "2026-12-07T16:35:33.175111+00:00"
 }

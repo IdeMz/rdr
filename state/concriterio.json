@@ -43,7 +43,7 @@
   "Monitores": "2026-12-06T13:01:04.458601+00:00",
   "Móviles": "2026-12-06T12:30:55.782494+00:00",
   "Nutrición deportiva": "2026-12-06T12:30:55.782494+00:00",
-  "Oficina": "2026-12-05T19:35:31.439743+00:00",
+  "Oficina": "2026-12-07T16:35:33.175111+00:00",
   "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
   "Perfumes": "2026-12-06T14:01:10.862780+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T16:33:02.914880+00:00",
+ "next_at": "2026-12-07T17:02:49.149066+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -103,6 +103,19 @@
    "s": "ambas",
    "t": "2026-11-28T15:31:21.893735+00:00",
    "title": "WMF - Olla Alta para Sopa de Verduras de Inducción de 28 cm, Tapa de Metal con Apertura de Vapor, Cacerola Grande de 14 l, Acero Inoxidable Cromargan Mate, Sin Recubrimiento, Apta para Hornos",
+   "v": []
+  },
+  "B0009FHQO4": {
+   "c": "Oficina",
+   "d": 42,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/617AJ1n+wtL._AC_UY218_.jpg",
+   "m": 1007,
+   "op": 30.56,
+   "p": 17.86,
+   "s": "ofertas",
+   "t": "2026-12-07T16:36:05.053358+00:00",
+   "title": "REXEL IB410086 - Calculadora de sobremesa IBICO 212 X color blanco/azul",
    "v": []
   },
   "B000C21BK4": {
@@ -2425,17 +2438,6 @@
    "s": "ofertas",
    "t": "2026-11-27T21:46:11.495667+00:00",
    "title": "Ravensburger - Puzzle 3D BB-8 Star Wars 99 Piezas, +8 años",
-   "v": []
-  },
-  "B0CTCQKJ1B": {
-   "c": "Cafeteras",
-   "d": 28,
-   "e": "☕",
-   "m": 563,
-   "p": 516.6,
-   "s": "ambas",
-   "t": "2026-11-23T16:31:48.697770+00:00",
-   "title": "Philips 5500 Cafetera Superautomática LatteGo, 20 bebidas, Gris",
    "v": []
   },
   "B0CVGZBYBQ": {
@@ -4945,10 +4947,6 @@
    "t": "2026-12-07T10:30:56.682436+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01MZF61A2": {
-   "t": "2026-12-06T16:06:39.780779+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07HMGVSWQ": {
    "t": "2026-12-07T08:30:51.611548+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5061,6 +5059,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B00IKHYFJC",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61U7w1XcNEL._AC_UY218_.jpg",
+   "n": 2300,
+   "op": 9.99,
+   "p": 7.4,
+   "r": 4.5,
+   "t": "2026-12-07T16:35:33.175111+00:00",
+   "title": "Genie 840 B - Calculadora de con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado y azul"
+  },
+  {
    "a": "B07TXJHYKB",
    "c": "Maquillaje",
    "e": "💄",
@@ -5083,18 +5093,6 @@
    "r": 4.2,
    "t": "2026-12-07T15:05:35.436485+00:00",
    "title": "LEDUNI ® Ventilador techo con luz 66W Ventilador Invisible Silencioso"
-  },
-  {
-   "a": "B0DB5DMDW3",
-   "c": "Periféricos",
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/51ncb3XF4ML._AC_UY218_.jpg",
-   "n": 1900,
-   "op": 49.99,
-   "p": 32.99,
-   "r": 4.5,
-   "t": "2026-12-07T13:30:57.335909+00:00",
-   "title": "Logitech Ergo M575S Souris trackball Sans Fil"
   }
  ],
  "store_skip": {
@@ -5125,6 +5123,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 19
+  "n": 20
  }
 }
