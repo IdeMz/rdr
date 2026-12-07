@@ -7590,24 +7590,24 @@
    "veredicto": "oferta_real"
   },
   "45948306649": {
-   "ahorro_vs_amazon": 9,
+   "ahorro_vs_amazon": 21,
    "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.34,
+   "amz_median": 57.24,
+   "amz_price": 49.39,
    "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
    "asin": "B0CNY34TS1",
    "disponible": true,
    "ean": "840006681410",
    "encontrado_por": "nombre",
    "lista": "to_verify",
-   "motivo": "antes 100.95 en PowerPlanet, pero en Amazon suele estar a 49.34",
+   "motivo": "21 % por debajo del habitual en Amazon (57.24)",
    "name": "Corsair K55 Core RGB 10 zonas Portugués Teclado gaming",
    "pp_drop": 55,
    "pp_median": 100.95,
    "pp_price": 44.95,
-   "t": "2026-12-05T14:30:52.628416+00:00",
+   "t": "2026-12-07T14:33:03.588888+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "45948306656": {
    "ahorro_vs_amazon": null,
@@ -12848,7 +12848,7 @@
    "pp_drop": 64,
    "pp_median": 98.95,
    "pp_price": 35.95,
-   "t": "2026-12-05T14:30:52.628416+00:00",
+   "t": "2026-12-07T14:33:03.588888+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13505,9 +13505,9 @@
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 22,
-  "oferta_real": 31,
-  "pvpr_inflado": 8,
+  "oferta_real": 32,
+  "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T14:29:18.687357+00:00"
+ "updated": "2026-12-07T14:33:03.588888+00:00"
 }
