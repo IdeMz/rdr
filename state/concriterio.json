@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-06T16:06:39.780779+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
-  "Lego": "2026-12-05T13:30:50.835497+00:00",
+  "Lego": "2026-12-07T07:01:09.078200+00:00",
   "Limpieza del hogar": "2026-12-06T08:30:53.368799+00:00",
   "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
   "Menaje de cocina": "2026-12-06T09:30:53.461931+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-06T22:13:18.805962+00:00",
+ "next_at": "2026-12-07T07:26:47.449432+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2709,6 +2709,19 @@
    "title": "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro",
    "v": []
   },
+  "B0D8TYZS8W": {
+   "c": "Lego",
+   "d": 35,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71JGL+d0lnL._AC_UL320_.jpg",
+   "m": 988,
+   "op": 39.99,
+   "p": 25.89,
+   "s": "ofertas",
+   "t": "2026-12-07T07:01:46.953231+00:00",
+   "title": "Asmodee Monkey Palace: Un Juego de Mesa de Lego, Juego Divertido",
+   "v": []
+  },
   "B0D92CZC7Z": {
    "c": "Cafeteras",
    "d": 43,
@@ -4958,6 +4971,10 @@
    "t": "2026-12-06T10:01:04.805506+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FPXJ7MGT": {
+   "t": "2026-12-07T07:01:09.078200+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0G5NZV7SV": {
    "t": "2026-12-06T19:45:40.098862+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5003,43 +5020,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-06",
+ "renew_day": "2026-12-07",
  "reserve": [
   {
-   "a": "B07PTTKJLK",
-   "c": "Droguería",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/71sWBAlKHML._AC_UL320_.jpg",
-   "n": 960,
-   "op": 2.35,
-   "p": 1.75,
-   "r": 4.5,
-   "t": "2026-12-06T21:15:38.879432+00:00",
-   "title": "Asevi Suavizante Concentrado para Lavadora Puro Frescor 60 Lavados"
-  },
-  {
-   "a": "B0DT1B921M",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/71yjJ+ddiBL._AC_UL320_.jpg",
-   "n": 171,
+   "a": "B0DHSFHMJH",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81BoyLqmQbL._AC_UL320_.jpg",
+   "n": 11300,
    "op": 19.99,
-   "p": 14.99,
-   "r": 4.7,
-   "t": "2026-12-06T20:15:44.313880+00:00",
-   "title": "GXTrust Soporte PS5 Vertical para PlayStation 5 / PS5 Pro / Slim, Blanco"
-  },
-  {
-   "a": "B0F298KXZC",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/71tiVLboOBL._AC_UL320_.jpg",
-   "n": 53,
-   "op": 29.99,
-   "p": 16.24,
-   "r": 4.5,
-   "t": "2026-12-06T19:15:39.814892+00:00",
-   "title": "INOXTO Mochila Hidratacion,con Una Bolsa De Agua De 1,5 litros, La Mochila De La Bolsa De Agua Es Adecuada para Trotar, Andar En Bicicleta,MontañIsmo Hombres Y Mujeres De"
+   "p": 15.99,
+   "r": 4.8,
+   "t": "2026-12-07T07:01:09.078200+00:00",
+   "title": "LEGO City Ambulancia de Emergencias 60451"
   }
  ],
  "store_skip": {
@@ -5067,7 +5060,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-06",
-  "n": 29
+  "day": "2026-12-07",
+  "n": 1
  }
 }
