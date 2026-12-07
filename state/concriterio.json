@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-05T21:05:35.737147+00:00",
   "Accesorios de móvil": "2026-12-07T11:30:55.997153+00:00",
-  "Afeitado y depilación": "2026-12-05T20:35:34.029449+00:00",
+  "Afeitado y depilación": "2026-12-07T14:01:11.369430+00:00",
   "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T13:58:32.374762+00:00",
+ "next_at": "2026-12-07T14:28:37.122594+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2445,6 +2445,19 @@
    "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED",
    "v": []
   },
+  "B0CSJMF6F6": {
+   "c": "Afeitado y depilación",
+   "d": 34,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81V6LTzkw3L._AC_UL320_.jpg",
+   "m": 1002,
+   "op": 19.99,
+   "p": 13.13,
+   "s": "ofertas",
+   "t": "2026-12-07T14:01:39.651248+00:00",
+   "title": "VG VOGCREST Recortador facial de cejas: 2 en 1, recargable, depilación facial y afeitadora de cejas, afeitadora facial sin dolor para cara, labios y cuerpo, con luz LED integrada (Rosa)",
+   "v": []
+  },
   "B0CSZ5R9DB": {
    "c": "Lego",
    "d": 46,
@@ -2572,17 +2585,6 @@
    "s": "busqueda",
    "t": "2026-11-29T07:01:43.904223+00:00",
    "title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 GB | Resistente al Agua | Blanco",
-   "v": []
-  },
-  "B0D35X3H8C": {
-   "c": "Maquillaje",
-   "d": 38,
-   "e": "💄",
-   "m": 557,
-   "p": 9.22,
-   "s": "ofertas",
-   "t": "2026-11-23T13:36:08.315796+00:00",
-   "title": "KIKO Milano Unlimited Double Touch - Tono 103 Natural Rose",
    "v": []
   },
   "B0D3JFVGFV": {
@@ -4965,10 +4967,6 @@
    "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0C6MBLKZZ": {
-   "t": "2026-12-06T13:30:59.015202+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CQ88HHN4": {
    "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5093,6 +5091,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 14
+  "n": 15
  }
 }
