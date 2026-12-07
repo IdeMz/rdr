@@ -8356,11 +8356,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Gris Espacial NFC 38h Llamadas Bluetooth",
-   "pista": "2206128 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2231911 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 24,
    "pp_median": 524.95,
    "pp_price": 396.95,
-   "t": "2026-12-07T08:30:51.611548+00:00",
+   "t": "2026-12-07T16:05:41.046933+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10704,7 +10704,7 @@
    "pp_drop": 48,
    "pp_median": 955.98,
    "pp_price": 492.95,
-   "t": "2026-12-05T16:01:01.183537+00:00",
+   "t": "2026-12-07T16:05:41.046933+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12581,31 +12581,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143703": {
-   "ean": "8434388458016",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Cargador Portátil Coche Eléctrico SJL 7.0kW Tipo 2 Cable 5m DL-EU002-2",
-   "pp_drop": 35,
-   "pp_median": 199.0,
-   "pp_price": 129.0,
-   "t": "2026-11-23T16:01:16.579464+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "dé Cargador Coche Electrico 7,4 kW APP [6m, Monofásico, 6A-32A] Tipo 2 CEE",
-     "dé Cargador Coche Electrico Schuko 3,7kW 7m con App, 6-16A Ajustable",
-     "Cargador Coche Electrico Wallbox 3,7kW - 7M/6-16A Monofasico Cable carga coche electrico, Cargador T"
-    ]
-   }
-  },
   "46599143712": {
    "ean": "4711377421379",
    "lista": "candidates",
@@ -13489,5 +13464,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T15:35:39.183510+00:00"
+ "updated": "2026-12-07T16:05:41.046933+00:00"
 }
