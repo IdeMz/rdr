@@ -34,7 +34,7 @@
   "Iluminación": "2026-12-07T10:01:05.169163+00:00",
   "Impresoras": "2026-12-06T16:06:39.780779+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
-  "Juguetes": "2026-12-05T17:30:52.828931+00:00",
+  "Juguetes": "2026-12-07T12:31:07.227800+00:00",
   "Lego": "2026-12-07T07:01:09.078200+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T12:28:12.270732+00:00",
+ "next_at": "2026-12-07T13:00:31.383652+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1601,6 +1601,19 @@
    "s": "ambas",
    "t": "2026-11-30T13:31:25.164718+00:00",
    "title": "Govee Tira LED 5M, Luces LED RGBIC con Control por Segmentos,Sync de Música",
+   "v": []
+  },
+  "B09CDH3WKQ": {
+   "c": "Juguetes",
+   "d": 24,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71xpXnK4GML._AC_UL320_.jpg",
+   "m": 999,
+   "op": 49.95,
+   "p": 37.86,
+   "s": "ofertas",
+   "t": "2026-12-07T12:31:54.542326+00:00",
+   "title": "ROKR Puzzle 3D Madera Maquetas de Madera para Construir,Luminous Globe",
    "v": []
   },
   "B09DG1HKJT": {
@@ -4622,19 +4635,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3IH2xYV",
    "v": []
   },
-  "ae:1005013072345390": {
-   "c": "",
-   "d": 50,
-   "e": "",
-   "m": 554,
-   "manual": true,
-   "p": 12.79,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-23T12:05:40.865184+00:00",
-   "title": "Cable adaptador convertidor de USB a SATA, USB 3.2 y 3.0 a SATA, para discos duros SSD y HDD de 2,5 pulgadas, adaptador externo y accesorios.",
-   "u": "https://s.click.aliexpress.com/e/_c4PuCWk5",
-   "v": []
-  },
   "ae:1005013118388153": {
    "auto": true,
    "c": "",
@@ -4933,10 +4933,6 @@
    "t": "2026-12-06T16:06:39.780779+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B072C4VWZ2": {
-   "t": "2026-12-06T12:30:55.782494+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07HMGVSWQ": {
    "t": "2026-12-07T08:30:51.611548+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4961,8 +4957,16 @@
    "t": "2026-12-06T19:45:40.098862+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BVBPSBYM": {
+   "t": "2026-12-07T12:31:07.227800+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0C6MBLKZZ": {
    "t": "2026-12-06T13:30:59.015202+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CQ88HHN4": {
+   "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CR6DNXTF": {
@@ -4985,12 +4989,12 @@
    "t": "2026-12-07T07:01:09.078200+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0G5NZV7SV": {
-   "t": "2026-12-06T19:45:40.098862+00:00",
+  "B0FVYD6M3H": {
+   "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GPR8XF79": {
-   "t": "2026-12-06T12:30:55.782494+00:00",
+  "B0G5NZV7SV": {
+   "t": "2026-12-06T19:45:40.098862+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HJZ33LR5": {
@@ -5021,6 +5025,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B0CDPW5YV8",
+   "c": "Juguetes",
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71ntuQUSYBL._AC_UL320_.jpg",
+   "n": 123,
+   "op": 9.41,
+   "p": 7.53,
+   "r": 4.8,
+   "t": "2026-12-07T12:31:07.227800+00:00",
+   "title": "APLI Kids 19439 - Puzle My First Puppies, 4 Puzles Progresivos, 12 Piezas"
+  },
+  {
    "a": "B0FFLP5QRJ",
    "c": "Decoración navideña",
    "e": "🎄",
@@ -5043,18 +5059,6 @@
    "r": 4.5,
    "t": "2026-12-07T10:30:56.682436+00:00",
    "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad"
-  },
-  {
-   "a": "B09PRG6MJX",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/71F6FaKpBpL._AC_UL320_.jpg",
-   "n": 6000,
-   "op": 79.99,
-   "p": 59.99,
-   "r": 4.5,
-   "t": "2026-12-07T09:01:16.944915+00:00",
-   "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh"
   }
  ],
  "store_skip": {
@@ -5085,6 +5089,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 11
+  "n": 12
  }
 }
