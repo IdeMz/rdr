@@ -8045,26 +8045,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45956991449": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 135.99,
-   "amz_title": "HONOR Projector Air Pro N5 Proyector Portátil Blanco (White)",
-   "asin": "B0HC3KVK2G",
-   "disponible": true,
-   "ean": "6978526550016",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (135.99)",
-   "name": "HONOR Choice Projector Air Pro N5 1080p Full HD 292 lúmenes ANSI LCD WiFi 6 Bluetooth 5.0 Proyector",
-   "pp_drop": 22,
-   "pp_median": 151.95,
-   "pp_price": 118.14,
-   "t": "2026-11-23T22:50:30.310943+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45956991469": {
    "ean": "0766907020021",
    "lista": "candidates",
@@ -9022,7 +9002,7 @@
    "pp_drop": 23,
    "pp_median": 846.0,
    "pp_price": 649.95,
-   "t": "2026-12-05T22:35:30.222186+00:00",
+   "t": "2026-12-07T22:50:38.171513+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9153,7 +9133,7 @@
    "pp_drop": 23,
    "pp_median": 1122.95,
    "pp_price": 867.95,
-   "t": "2026-12-05T22:35:30.222186+00:00",
+   "t": "2026-12-07T22:50:38.171513+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10930,19 +10910,19 @@
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 104.94,
+   "amz_price": 105.1,
    "amz_title": "Lenovo 4XC1Q25246 webcam 8 MP 1920 x 1080 Pixel USB-C Nero",
    "asin": "B0F5HPXN4T",
    "disponible": true,
    "ean": "0195892103608",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (104.94)",
+   "motivo": "21 % por debajo del habitual en Amazon (105.10)",
    "name": "Webcam Lenovo 4K con Micrófono Negro Pro 4XC1Q25246",
    "pp_drop": 33,
    "pp_median": 123.95,
    "pp_price": 82.95,
-   "t": "2026-12-05T22:50:32.124210+00:00",
+   "t": "2026-12-07T22:50:38.171513+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13410,7 +13390,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-07T22:35:23.034655+00:00",
+ "night_at": "2026-12-07T22:50:38.171513+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13419,5 +13399,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T22:35:23.034655+00:00"
+ "updated": "2026-12-07T22:50:38.171513+00:00"
 }
