@@ -42,7 +42,7 @@
   "Mochilas y maletas": "2026-12-06T15:30:52.373484+00:00",
   "Monitores": "2026-12-06T13:01:04.458601+00:00",
   "Móviles": "2026-12-06T12:30:55.782494+00:00",
-  "Nutrición deportiva": "2026-12-06T12:30:55.782494+00:00",
+  "Nutrición deportiva": "2026-12-07T18:35:33.447228+00:00",
   "Oficina": "2026-12-07T16:35:33.175111+00:00",
   "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T18:32:12.733387+00:00",
+ "next_at": "2026-12-07T19:03:54.438916+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1297,6 +1297,19 @@
    "s": "ofertas",
    "t": "2026-11-28T11:01:40.204308+00:00",
    "title": "Keter Iowa Conjunto de jardín, terraza o balcón Exterior 2 plazas con Cojines incluidos y Mesa de almacenaje Auxiliar, Resina con Acabado ratán Plano, Color Capuchino",
+   "v": []
+  },
+  "B082XFTS6H": {
+   "c": "Nutrición deportiva",
+   "d": 30,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61FC-dQHTyL._AC_UL320_.jpg",
+   "m": 1011,
+   "op": 27.9,
+   "p": 19.49,
+   "s": "ofertas",
+   "t": "2026-12-07T18:36:04.470655+00:00",
+   "title": "EAA Aminoácidos Esenciales Vegavero | BCCAS Aminoacids | 300 Comprimidos | 9 Aminoácidos Esenaciales | Vegano | Aminos Ramificados",
    "v": []
   },
   "B084QXY478": {
@@ -4774,19 +4787,6 @@
    "u": "https://www.awin1.com/pclick.php?p=43126889727&a=3134713&m=77138",
    "v": []
   },
-  "pp:43856947347": {
-   "auto": true,
-   "c": "",
-   "d": 48,
-   "e": "",
-   "m": 567,
-   "p": 419.0,
-   "st": "POWERPLANET",
-   "t": "2026-11-23T18:30:55.183010+00:00",
-   "title": "Garmin Venu X1 Caja de titanio Dorado Correa Nailon Gris 2 pulgadas AMOLED 8 días 5ATM Smartwatch",
-   "u": "https://www.awin1.com/pclick.php?p=43856947347&a=3134713&m=77138",
-   "v": []
-  },
   "pp:43985378931": {
    "auto": true,
    "c": "",
@@ -5055,6 +5055,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B06X3X8M8L",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71igdDNpthL._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 32.99,
+   "p": 24.4,
+   "r": 4.5,
+   "t": "2026-12-07T18:35:33.447228+00:00",
+   "title": "Optimum Nutrition Gold Standard BCAA en Polvo, Sabor Melocotón y Maracuyá, 266g, 28 Servicios"
+  },
+  {
    "a": "B0CWJJ2WBC",
    "c": "Colchones y almohadas",
    "e": "🛏️",
@@ -5077,18 +5089,6 @@
    "r": 4.3,
    "t": "2026-12-07T16:05:41.046933+00:00",
    "title": "essence Lash PRINCESS false lash effect mascara waterproof, 12 ml"
-  },
-  {
-   "a": "B0CWS8ZJDC",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/61GradJ44uL._AC_UL320_.jpg",
-   "n": 3800,
-   "op": 69.0,
-   "p": 45.0,
-   "r": 4.2,
-   "t": "2026-12-07T15:05:35.436485+00:00",
-   "title": "LEDUNI ® Ventilador techo con luz 66W Ventilador Invisible Silencioso"
   }
  ],
  "store_skip": {
@@ -5118,6 +5118,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 23
+  "n": 24
  }
 }
