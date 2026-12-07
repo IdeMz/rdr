@@ -318,6 +318,9 @@ class Channel:
     x_strike_mark: str = X_STRIKE_MARK  # signo que tacha el PVPR en el texto para X (se puede cambiar sin tocar codigo)
     x_strike: bool = True  # false = el PVPR sale sin tachar (solo con el ❌ delante)
     x_euro_space: bool = False  # true = "12,50 €" en vez de "12,50€" (en X para ordenador el trazo se escapa al €)
+    # Resumen del dia para WhatsApp: tras publicar el resumen en el canal, te manda por privado la misma lista en
+    # formato de WhatsApp (*negrita*, enlaces a la vista) dentro de un bloque con boton de copiar.
+    whatsapp_summary: bool = False
     # Ofertas de PowerPlanet y AliExpress entre las de Amazon: a partir de `store_start` (AAAA-MM-DD; vacio = apagado)
     # salen `store_daily` al dia de cada tienda, sin horas fijas, con #publicidad y el enlace de afiliado intacto.
     store_start: str = ""
@@ -2912,6 +2915,67 @@ def summary_messages(entries: list[tuple[str, dict]], day: date, tag: str | None
     return out
 
 
+WA_CHUNK = 3500  # caracteres por bloque (ya escapados); Telegram admite 4096 por mensaje
+
+
+def whatsapp_summary_texts(entries: list[tuple[str, dict]], day: date, tag: str | None, footer: str = "") -> list[str]:
+    """Resumen del dia en texto plano con el formato de WhatsApp: cabecera en *negrita* y, por oferta, una linea con
+    titulo, precio y descuento y debajo el enlace (WhatsApp solo hace clicables las URL escritas). Si no cabe en un
+    mensaje de Telegram se parte en varios, cada uno con su (n/N)."""
+    n = len(entries)
+    head = f"📋 *Resumen del día · {WEEKDAYS_ES[day.weekday()]} {day.day} {MONTHS_ES[day.month - 1]}*"
+    sub = f"{n} oferta{'s' if n != 1 else ''} publicada{'s' if n != 1 else ''}"
+    items = []
+    for i, (asin, e) in enumerate(entries, 1):
+        title = (e.get("title", "") or asin).replace("*", "").replace("_", " ").replace("~", "")
+        title = title if len(title) <= 70 else title[:67].rstrip() + "…"
+        emoji = f"{e['e']} " if e.get("e") else ""
+        price = f" · *{fmt_eur(e['p'])}*" if e.get("p") else ""
+        disc = f" (−{e['d']} %)" if e.get("d") else ""
+        items.append(f"{i}. {emoji}{title}{price}{disc}\n{e.get('u') or affiliate_url(asin, tag)}")
+    tail = f"_{footer}_" if footer else ""
+    chunks: list[list[str]] = [[]]
+    size = len(escape(head + sub)) + 20
+    for item in items:
+        cost = len(escape(item)) + 2
+        if chunks[-1] and size + cost > WA_CHUNK:
+            chunks.append([])
+            size = len(escape(head)) + 20
+        chunks[-1].append(item)
+        size += cost
+    total = len(chunks)
+    out = []
+    for k, chunk in enumerate(chunks, 1):
+        top = head + (f" ({k}/{total})" if total > 1 else "")
+        body = top + ("\n" + sub if k == 1 else "") + "\n\n" + "\n\n".join(chunk)
+        if tail and k == total:
+            body += "\n\n" + tail
+        out.append(body)
+    return out
+
+
+def send_whatsapp_summary(ch: Channel, entries: list[tuple[str, dict]], day: date, tag: str | None) -> bool:
+    """Manda a tu chat privado el resumen listo para pegar en WhatsApp. Nunca lanza errores: si falla, el resumen
+    del canal ya esta publicado y no se repite."""
+    if not ch.whatsapp_summary or not entries:
+        return False
+    token, chat = get_secret(ch.token_env), get_secret(ch.alert_chat_env)
+    if not token or not chat:
+        log.info("%s: sin %s definido; no se manda el resumen para WhatsApp", ch.name, ch.alert_chat_env)
+        return False
+    try:
+        for text in whatsapp_summary_texts(entries, day, tag, ch.footer):
+            tg_call("sendMessage", token, {
+                "chat_id": chat, "text": f"<pre>{escape(text)}</pre>", "parse_mode": "HTML",
+                "disable_web_page_preview": "true",
+            })
+            sleep(1)
+    except TelegramError as exc:
+        log.warning("%s: no se pudo enviar el resumen para WhatsApp (%s)", ch.name, exc)
+        return False
+    return True
+
+
 LISTEN_SECONDS = 210   # como mucho esto escuchando toques tras un tick (el siguiente tick llega a los 5 min)
 LISTEN_POLL = 10       # cada llamada a Telegram espera hasta estos segundos a que llegue algo
 
@@ -3008,6 +3072,7 @@ def maybe_send_summary(ch: Channel, state_path: Path, state: dict, now: datetime
             log.warning("%s: no se pudo enviar el resumen del dia (%s)", ch.name, exc)
             return False
         log.info("%s: resumen del dia enviado (%d ofertas)", ch.name, len(entries))
+        send_whatsapp_summary(ch, entries, day, get_secret("AMAZON_TAG"))
         note(f"{ch.name}: resumen del dia ({len(entries)} ofertas)")
     set_state_key(state_path, "summary_day", day.isoformat())
     return bool(entries)

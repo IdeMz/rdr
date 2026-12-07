@@ -3600,3 +3600,67 @@ def test_renewals_config_is_validated(tmp_path):
             deals.load_channel(bad)
     good = deals.load_channel(Path(__file__).resolve().parent.parent / "channels" / "concriterio.json")
     assert all(date.fromisoformat(d) for d in good.renewals.values())
+
+
+# ---------------------------------------------------------------- resumen para WhatsApp
+
+def test_whatsapp_summary_sent_privately_after_channel_summary(tmp_path, monkeypatch):
+    entries = [posted("B000000001", 8, "Lego *Ciudad*"),
+               posted("B000000002", 11, "Auriculares & más", 23.99, 52, "Auriculares", "🎧")]
+    ch = channel(summary_time="22:50", whatsapp_summary=True, footer="Enlaces de afiliado")
+    ch, path, sent = summary_setup(monkeypatch, tmp_path, entries, ch)
+    monkeypatch.setenv(ch.alert_chat_env, "123")
+    state = deals.load_state(path, 14, utc(2026, 11, 3, 21, 50))
+    assert deals.maybe_send_summary(ch, path, state, utc(2026, 11, 3, 21, 50)) is True
+    assert [d["chat_id"] for _, d in sent] == ["@canal", "123"]
+    wa = sent[1][1]["text"]
+    assert wa.startswith("<pre>") and wa.endswith("</pre>")
+    assert "📋 *Resumen del día · martes 3 nov*" in wa and "2 ofertas publicadas" in wa
+    assert "1. 🧱 Lego Ciudad" in wa  # sin asteriscos sueltos que rompan la negrita de WhatsApp
+    assert "2. 🎧 Auriculares &amp; más · *23,99€* (−52 %)\nhttps://www.amazon.es/dp/B000000002?tag=tag-21" in wa
+    assert wa.endswith("_Enlaces de afiliado_</pre>")
+
+
+def test_whatsapp_summary_off_or_without_private_chat(tmp_path, monkeypatch):
+    entries = [posted("B000000001", 9, "Lego")]
+    ch, path, sent = summary_setup(monkeypatch, tmp_path, entries)  # whatsapp_summary apagado
+    monkeypatch.setenv(ch.alert_chat_env, "123")
+    deals.maybe_send_summary(ch, path, deals.load_state(path, 14, utc(2026, 11, 3, 22, 0)), utc(2026, 11, 3, 22, 0))
+    assert len(sent) == 1
+    ch2 = channel(summary_time="22:50", whatsapp_summary=True)
+    monkeypatch.delenv(ch2.alert_chat_env)
+    (tmp_path / "b").mkdir()
+    ch2, path2, sent2 = summary_setup(monkeypatch, tmp_path / "b", entries, ch2)
+    assert deals.maybe_send_summary(ch2, path2, deals.load_state(path2, 14, utc(2026, 11, 3, 22, 0)),
+                                    utc(2026, 11, 3, 22, 0)) is True
+    assert len(sent2) == 1  # solo el canal
+
+
+def test_whatsapp_summary_failure_does_not_repeat_channel_summary(tmp_path, monkeypatch):
+    entries = [posted("B000000001", 9, "Lego")]
+    ch = channel(summary_time="22:50", whatsapp_summary=True)
+    ch, path, sent = summary_setup(monkeypatch, tmp_path, entries, ch)
+    monkeypatch.setenv(ch.alert_chat_env, "123")
+
+    def call(method, token, data, **kw):
+        if data["chat_id"] == "123":
+            raise deals.TelegramError("sendMessage: HTTP 400")
+        sent.append(data)
+
+    monkeypatch.setattr(deals, "tg_call", call)
+    state = deals.load_state(path, 14, utc(2026, 11, 3, 22, 0))
+    assert deals.maybe_send_summary(ch, path, state, utc(2026, 11, 3, 22, 0)) is True
+    assert json.loads(path.read_text())["summary_day"] == "2026-11-03" and len(sent) == 1
+
+
+def test_whatsapp_summary_splits_and_links_store_offers():
+    entries = [posted(f"B{i:09d}", 8 + i % 14, "Producto con un titulo bastante largo para ocupar sitio " * 2, 19.99, 30)
+               for i in range(60)]
+    entries[0][1]["u"] = "https://s.click.aliexpress.com/e/_abc"
+    texts = deals.whatsapp_summary_texts(entries, datetime(2026, 11, 3).date(), "t-21", "Pie")
+    assert len(texts) > 1 and all(len(deals.escape(t)) + 11 <= 4096 for t in texts)
+    assert "(1/" in texts[0] and f"({len(texts)}/{len(texts)})" in texts[-1]
+    assert "60 ofertas publicadas" in texts[0] and "publicadas" not in texts[1]
+    assert "\nhttps://s.click.aliexpress.com/e/_abc" in texts[0]
+    assert texts[-1].endswith("_Pie_") and "_Pie_" not in texts[0]
+    assert sum(t.count("\nhttps://") for t in texts) == 60
