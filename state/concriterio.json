@@ -38,7 +38,7 @@
   "Lego": "2026-12-07T07:01:09.078200+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
-  "Menaje de cocina": "2026-12-06T09:30:53.461931+00:00",
+  "Menaje de cocina": "2026-12-07T19:05:38.520894+00:00",
   "Mochilas y maletas": "2026-12-06T15:30:52.373484+00:00",
   "Monitores": "2026-12-06T13:01:04.458601+00:00",
   "Móviles": "2026-12-06T12:30:55.782494+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T19:03:54.438916+00:00",
+ "next_at": "2026-12-07T19:32:59.326611+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -795,6 +795,19 @@
    "title": "KitchenAid Mini Procesador de Alimentos 830ML, Picadora Eléctrica Compacta 2 Velocidades y Pulso, Ligera y Fácil de Limpiar, Onyx Black",
    "v": []
   },
+  "B072FGV2YH": {
+   "c": "Menaje de cocina",
+   "d": 44,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/71WV4AsK1pL._AC_UL320_.jpg",
+   "m": 1012,
+   "op": 19.54,
+   "p": 10.85,
+   "s": "ofertas",
+   "t": "2026-12-07T19:08:44.604067+00:00",
+   "title": "Arcos Juego de 6 Cuchillos Mondadores Acero Inoxidable 100 mm",
+   "v": []
+  },
   "B0757SCGR9": {
    "c": "Perros",
    "d": 47,
@@ -1479,17 +1492,6 @@
    "s": "busqueda",
    "t": "2026-11-27T09:06:06.180007+00:00",
    "title": "Bosch taladro/atornillador a batería UniversalDrill 18V (2 baterías, sistema de 18 V, en maletín)",
-   "v": []
-  },
-  "B08TN1P3L2": {
-   "c": "Zapatillas",
-   "d": 40,
-   "e": "👟",
-   "m": 568,
-   "p": 56.95,
-   "s": "ambas",
-   "t": "2026-11-23T19:04:17.162187+00:00",
-   "title": "Mujer D'Lites 4.0 Fresh Diva Trainers",
    "v": []
   },
   "B08VJ2VH2J": {
@@ -5118,6 +5120,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 24
+  "n": 25
  }
 }
