@@ -8351,11 +8351,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Gris Espacial NFC 38h Llamadas Bluetooth",
-   "pista": "2231911 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2126483 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 24,
    "pp_median": 524.95,
    "pp_price": 396.95,
-   "t": "2026-12-07T16:05:41.046933+00:00",
+   "t": "2026-12-07T22:35:23.034655+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9069,11 +9069,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1379741 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1382683 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-07T15:05:35.436485+00:00",
+   "t": "2026-12-07T22:35:23.034655+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13143,11 +13143,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "TriStar FR-6941 1000W 1,5L Freidora",
-   "pista": "2990296 bytes; 42 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2255947 bytes; 45 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 44,
    "pp_median": 67.95,
    "pp_price": 37.95,
-   "t": "2026-12-07T14:29:18.687357+00:00",
+   "t": "2026-12-07T22:35:23.034655+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13410,7 +13410,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-07T22:20:38.038830+00:00",
+ "night_at": "2026-12-07T22:35:23.034655+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13419,5 +13419,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T22:20:38.038830+00:00"
+ "updated": "2026-12-07T22:35:23.034655+00:00"
 }
