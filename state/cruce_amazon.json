@@ -6999,28 +6999,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45075379265": {
-   "ean": "4894461950730",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "TCL K70 Power 4G 8GB/256GB Azul Nebulosa 6,8 pulgadas 120Hz 50MP 6500mAh 33W NFC",
-   "pp_drop": 27,
-   "pp_median": 189.99,
-   "pp_price": 138.99,
-   "t": "2026-11-23T19:31:10.357756+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Smartphone Tcl T522E 2BLCA112 K70 POWER Nebula blue"
-    ],
-    "nombre": [
-     "Smartphone Tcl T522E 2ALCA112 K70 POWER Space gray",
-     "TCL K70 4G(Midnight Black)",
-     "TCL NXTPAPER 70 Pro Móvil 5G 8GB+256GB, Pantalla 6,9\" 120Hz, Dorado | Smartphone NXTPAPER 4.0, CPL A"
-    ]
-   }
-  },
   "45082936495": {
    "ean": "0840023294266",
    "lista": "candidates",
@@ -10089,7 +10067,7 @@
    "pp_drop": 43,
    "pp_median": 324.95,
    "pp_price": 184.95,
-   "t": "2026-12-05T19:05:32.339956+00:00",
+   "t": "2026-12-07T19:47:01.626585+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10902,22 +10880,22 @@
    "veredicto": "sin_precio"
   },
   "46599139249": {
-   "ahorro_vs_amazon": 30,
+   "ahorro_vs_amazon": 26,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 353.22,
+   "amz_price": 331.37,
    "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Salud y el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Corr",
    "asin": "B0FJFS8KTY",
    "disponible": true,
    "ean": "840353931473",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "30 % por debajo del habitual en Amazon (353.22)",
+   "motivo": "26 % por debajo del habitual en Amazon (331.37)",
    "name": "Google Pixel Watch 4 45 mm Negro Correa Obsidiana AMOLED 5ATM",
    "pp_drop": 41,
    "pp_median": 416.95,
    "pp_price": 245.94,
-   "t": "2026-12-05T19:05:32.339956+00:00",
+   "t": "2026-12-07T19:47:01.626585+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13481,5 +13459,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T19:05:38.520894+00:00"
+ "updated": "2026-12-07T19:47:01.626585+00:00"
 }
