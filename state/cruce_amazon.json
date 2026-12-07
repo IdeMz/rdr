@@ -6919,22 +6919,22 @@
    "veredicto": "oferta_real"
   },
   "44863297596": {
-   "ahorro_vs_amazon": -274,
+   "ahorro_vs_amazon": -277,
    "amz_low30": null,
-   "amz_median": 65.81,
-   "amz_price": 300.53,
+   "amz_median": 65.26,
+   "amz_price": 295.68,
    "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
    "asin": "B0FJFW5WZV",
    "disponible": true,
    "ean": "0840353933828",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.81",
+   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.26",
    "name": "Google Pixel Watch 4 45 mm Piedra Lunar AMOLED GPS NFC 5ATM",
    "pp_drop": 35,
    "pp_median": 378.98,
    "pp_price": 245.94,
-   "t": "2026-12-05T20:35:34.029449+00:00",
+   "t": "2026-12-07T20:50:41.282426+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -7286,26 +7286,6 @@
    "t": "2026-11-24T00:50:33.890785+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "45403212401": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": 99.9,
-   "amz_median": null,
-   "amz_price": 92.95,
-   "amz_title": "Logitech G Astro A20 X LIGHTSPEED auriculares inalámbricos gaming - Negro",
-   "asin": "B0FJ25ZDNQ",
-   "disponible": true,
-   "ean": "5099206133334",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 92.95 frente a 92.95",
-   "name": "Logitech G Astro A20 X Diadema Bluetooth 5.3 90h Auriculares gaming inalámbricos",
-   "pp_drop": 28,
-   "pp_median": 129.95,
-   "pp_price": 92.95,
-   "t": "2026-11-23T20:45:37.029920+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45410578654": {
    "ahorro_vs_amazon": 15,
@@ -11978,7 +11958,7 @@
    "pp_drop": 36,
    "pp_median": 345.95,
    "pp_price": 219.95,
-   "t": "2026-12-05T20:05:30.644889+00:00",
+   "t": "2026-12-07T20:50:41.282426+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13459,5 +13439,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T20:20:44.903099+00:00"
+ "updated": "2026-12-07T20:50:41.282426+00:00"
 }
