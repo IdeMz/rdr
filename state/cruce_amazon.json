@@ -11954,11 +11954,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "747282 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "753331 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 57,
    "pp_median": 103.95,
    "pp_price": 44.95,
-   "t": "2026-12-07T11:01:14.956352+00:00",
+   "t": "2026-12-07T17:05:41.273068+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12805,22 +12805,22 @@
    "veredicto": "oferta_real"
   },
   "46599144863": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 185.25,
+   "amz_price": 185.95,
    "amz_title": "Sennheiser EPOS Impact SC 660 - Auriculares Profesionales de Doble Cara, Optimizados para Teléfonos de Escritorio y Certificados para Microsoft Teams",
    "asin": "B00FXWK2HQ",
    "disponible": true,
    "ean": "4044155083446",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (185.25)",
+   "motivo": "11 % por debajo del habitual en Amazon (185.95)",
    "name": "Auriculares EPOS IMPACT SC 660 Diadema Cable USB Negro",
    "pp_drop": 49,
    "pp_median": 325.99,
    "pp_price": 165.95,
-   "t": "2026-12-05T17:01:07.533666+00:00",
+   "t": "2026-12-07T17:05:41.273068+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13501,5 +13501,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T16:35:33.175111+00:00"
+ "updated": "2026-12-07T17:05:41.273068+00:00"
 }
