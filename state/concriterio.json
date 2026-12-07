@@ -31,7 +31,7 @@
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-06T18:00:59.519486+00:00",
   "Higiene personal": "2026-12-06T13:30:59.015202+00:00",
-  "Iluminación": "2026-12-05T17:01:07.533666+00:00",
+  "Iluminación": "2026-12-07T10:01:05.169163+00:00",
   "Impresoras": "2026-12-06T16:06:39.780779+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T09:57:10.787795+00:00",
+ "next_at": "2026-12-07T10:27:31.457407+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -605,6 +605,19 @@
    "s": "ambas",
    "t": "2026-11-28T08:01:40.165088+00:00",
    "title": "Russell Hobbs Tostadora Retro Roja, 2 Ranuras Anchas, 1100W, 21680-56",
+   "v": []
+  },
+  "B01KHILJ5O": {
+   "c": "Iluminación",
+   "d": 52,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71hRy8K+LgL._AC_UL320_.jpg",
+   "m": 994,
+   "op": 21.99,
+   "p": 10.59,
+   "s": "ambas",
+   "t": "2026-12-07T10:01:32.773795+00:00",
+   "title": "Philips Classic Foco LED PAR16 GU10 2700K 355lm 4.6W/50W Blanco, Pack de 6",
    "v": []
   },
   "B01L9A7188": {
@@ -4381,19 +4394,6 @@
    "title": "Taladro Atornillador 21V, Taladro Inalámbrico con 2 Batería 2,0Ah",
    "v": []
   },
-  "ae:1005005915367379": {
-   "auto": true,
-   "c": "",
-   "d": 10,
-   "e": "",
-   "m": 549,
-   "p": 26.82,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-23T09:31:06.199793+00:00",
-   "title": "Manos libres inalámbrico portátil Caixa De Som Altavoz Bluetooth caja De sonido De música Bluetooth para manos libres Bluetooth manos libres Mini Audio",
-   "u": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4taegk3pPozXNe8Syy3l2ScSdtIBEwD5x4bqupygE2qGhPpOoDFRO5mVjhX7D6mifF5v3XRBKZwd49n452L4UebLA8BpPBtlcmOrCJIpR9bAicacRkEJYlQ5htnXbYWvrTIzMSoOrv4cOsQtaGhzP8dv5XutKPe3S9vF912k31QtpyS57JJLf7T9VhjOPfADUCMSQDQuRznF1KsLzXacqmwfRkqjFznUnNsqejgYVnpYnczGzMOvAuksgwLQW4MzMQ8AyXmrSEAzDNgtnbBtB7kGLmztxwqA7tIU8Flm0oPszaBcbwf8VmwXBpzaux1T1Oh6vJyhkhfzWEK9K4z8FDvDjycFb5S6HifzAR9mHriWdYMmtw9wHiXcXh3faktr3N1UlWO0XUdrckIr4gdA5p3KCCTror8YzDJld5yQ7n26YDzS2eaii44FEdS4S5XYyG77hcdpqNab8ol9tGnowLiiTNFKDVl8DRlXG82lOrVBuJeeY5NTWq08bdngoUSqAP9omTdX9etLz7HrAGgSbUIKofKanIxFDEseFGd1hWzQRj7tgPCtoifX8UjtwXJvCdLxzTDt52qwrU8vR8jGQ5h95dUPtD8lQUx846j0AlkwoKwGXsN0HCB5JM2TUp8EN6lYw5isDUdevuMrn2gtJ3J5yjLH93ShuBWZ1BHjONRjCgxw0ufevQoeAXUvuVQdjuDPCCwzF4t30",
-   "v": []
-  },
   "ae:1005007476806400": {
    "auto": true,
    "c": "",
@@ -4981,10 +4981,6 @@
    "t": "2026-12-06T12:01:04.525490+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0FBWBVF71": {
-   "t": "2026-12-06T10:01:04.805506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FPXJ7MGT": {
    "t": "2026-12-07T07:01:09.078200+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5093,6 +5089,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 6
+  "n": 7
  }
 }
