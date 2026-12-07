@@ -10387,7 +10387,7 @@
    "pp_drop": 54,
    "pp_median": 201.95,
    "pp_price": 91.95,
-   "t": "2026-12-05T10:30:54.630053+00:00",
+   "t": "2026-12-07T10:30:56.682436+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10533,22 +10533,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46256205890": {
-   "ahorro_vs_amazon": 27,
+   "ahorro_vs_amazon": 30,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 72.53,
+   "amz_price": 76.13,
    "amz_title": "Ariete Air Fryer XXL 4618, Freidora de aire 7 Litros, Temporizador de 60 minutos, LCD, Temperatura Máx 200° C, 1800W, negro",
    "asin": "B085WMRLJJ",
    "disponible": true,
    "ean": "8003705118416",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "27 % por debajo del habitual en Amazon (72.53)",
+   "motivo": "30 % por debajo del habitual en Amazon (76.13)",
    "name": "Ariete Airy Fryer XXL 5,5L 1800W Con Programas Negro pantalla táctil Freidora de aire",
    "pp_drop": 52,
    "pp_median": 109.95,
    "pp_price": 52.95,
-   "t": "2026-12-05T10:30:54.630053+00:00",
+   "t": "2026-12-07T10:30:56.682436+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13535,12 +13535,12 @@
  },
  "night_at": "2026-12-07T06:35:28.459381+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 22,
-  "oferta_real": 32,
+  "oferta_real": 31,
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T10:01:05.169163+00:00"
+ "updated": "2026-12-07T10:30:56.682436+00:00"
 }

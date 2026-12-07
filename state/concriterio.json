@@ -36,7 +36,7 @@
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-05T17:30:52.828931+00:00",
   "Lego": "2026-12-07T07:01:09.078200+00:00",
-  "Limpieza del hogar": "2026-12-06T08:30:53.368799+00:00",
+  "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-05T21:35:37.725591+00:00",
   "Menaje de cocina": "2026-12-06T09:30:53.461931+00:00",
   "Mochilas y maletas": "2026-12-06T15:30:52.373484+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T10:27:31.457407+00:00",
+ "next_at": "2026-12-07T10:56:28.011080+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -482,6 +482,19 @@
    "s": "ofertas",
    "t": "2026-12-04T12:01:37.876155+00:00",
    "title": "Zoch - Spinderella, Juego de Reflejos (601105077) (versión en alemán)",
+   "v": []
+  },
+  "B00U2QZVSI": {
+   "c": "Limpieza del hogar",
+   "d": 29,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71jdo5o4ElL._AC_UL320_.jpg",
+   "m": 995,
+   "op": 2.7,
+   "p": 1.92,
+   "s": "busqueda",
+   "t": "2026-12-07T10:31:41.796322+00:00",
+   "title": "Luminia - Producto de Limpia Cristales - 750 ml",
    "v": []
   },
   "B015FYOD8K": {
@@ -3955,17 +3968,6 @@
    "title": "TCL 55C8L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
    "v": []
   },
-  "B0GWDF2BT4": {
-   "c": "Colchones y almohadas",
-   "d": 24,
-   "e": "🛏️",
-   "m": 550,
-   "p": 103.35,
-   "s": "busqueda",
-   "t": "2026-11-23T10:01:45.680122+00:00",
-   "title": "VASAGLE Estructura Cama, Cabecero Ajustable, 160 x 200 cm",
-   "v": []
-  },
   "B0GWQXHHQY": {
    "c": "Climatización",
    "d": 15,
@@ -4917,6 +4919,10 @@
    "t": "2026-12-06T19:15:39.814892+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01DUWQRA6": {
+   "t": "2026-12-07T10:30:56.682436+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01MZF61A2": {
    "t": "2026-12-06T16:06:39.780779+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5025,6 +5031,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B01N4RN5YZ",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71UXXAOkk2L._AC_UL320_.jpg",
+   "n": 1600,
+   "op": 1.33,
+   "p": 1.0,
+   "r": 4.5,
+   "t": "2026-12-07T10:30:56.682436+00:00",
+   "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad"
+  },
+  {
    "a": "B09PRG6MJX",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5047,18 +5065,6 @@
    "r": 4.6,
    "t": "2026-12-07T08:30:51.611548+00:00",
    "title": "medicube Capsule Cream with TXA + Niacinamide"
-  },
-  {
-   "a": "B0DHSFHMJH",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81BoyLqmQbL._AC_UL320_.jpg",
-   "n": 11300,
-   "op": 19.99,
-   "p": 15.99,
-   "r": 4.8,
-   "t": "2026-12-07T07:01:09.078200+00:00",
-   "title": "LEGO City Ambulancia de Emergencias 60451"
   }
  ],
  "store_skip": {
@@ -5089,6 +5095,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 7
+  "n": 8
  }
 }
