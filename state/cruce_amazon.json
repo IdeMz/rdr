@@ -12617,7 +12617,7 @@
    "pp_drop": 57,
    "pp_median": 148.99,
    "pp_price": 63.95,
-   "t": "2026-12-05T13:01:05.502475+00:00",
+   "t": "2026-12-07T13:01:10.349997+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13199,24 +13199,24 @@
    "veredicto": "oferta_real"
   },
   "46693748466": {
-   "ahorro_vs_amazon": 35,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 138.62,
+   "amz_price": 99.0,
    "amz_title": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
    "asin": "B0CJ3H9XD9",
    "disponible": true,
    "ean": "4548736155671",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "35 % por debajo del habitual en Amazon (138.62)",
+   "motivo": "antes 199.00 en PowerPlanet, pero en Amazon suele estar a 99.00",
    "name": "Auriculares Gaming Sony INZONE H5 Inalámbrico con Micrófono Negro",
    "pp_drop": 55,
    "pp_median": 199.0,
    "pp_price": 89.95,
-   "t": "2026-12-05T13:01:05.502475+00:00",
+   "t": "2026-12-07T13:01:10.349997+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "46725327773": {
    "ean": "6975165000599",
@@ -13545,9 +13545,9 @@
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 22,
-  "oferta_real": 32,
-  "pvpr_inflado": 7,
+  "oferta_real": 31,
+  "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T12:31:07.227800+00:00"
+ "updated": "2026-12-07T13:01:10.349997+00:00"
 }
