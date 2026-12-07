@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-07T08:30:51.611548+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
   "Cámaras de seguridad": "2026-12-06T11:30:56.508824+00:00",
-  "Decoración navideña": "2026-12-06T10:01:04.805506+00:00",
+  "Decoración navideña": "2026-12-07T12:01:08.022446+00:00",
   "Domótica": "2026-12-06T20:15:44.313880+00:00",
   "Droguería": "2026-12-06T21:15:38.879432+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T12:00:49.789377+00:00",
+ "next_at": "2026-12-07T12:28:12.270732+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -778,17 +778,6 @@
    "s": "ambas",
    "t": "2026-11-24T08:01:41.703557+00:00",
    "title": "KitchenAid Mini Procesador de Alimentos 830ML, Picadora Eléctrica Compacta 2 Velocidades y Pulso, Ligera y Fácil de Limpiar, Onyx Black",
-   "v": []
-  },
-  "B073Y72LJ8": {
-   "c": "Cuidado de la piel",
-   "d": 49,
-   "e": "🧴",
-   "m": 553,
-   "p": 15.25,
-   "s": "ambas",
-   "t": "2026-11-23T11:36:13.096349+00:00",
-   "title": "Olay Eyes Ultimate Contorno de Ojos Antiarrugas para Ojeras y Bolsas, 15ml",
    "v": []
   },
   "B0757SCGR9": {
@@ -3331,6 +3320,19 @@
    "title": "Lámpara Escritorio,Flexo Led Escritorio,5 Modos,10 Niveles de Brillo",
    "v": []
   },
+  "B0FBWBVF71": {
+   "c": "Decoración navideña",
+   "d": 47,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/81LD53u6MoL._AC_UL320_.jpg",
+   "m": 998,
+   "op": 169.99,
+   "p": 89.99,
+   "s": "busqueda",
+   "t": "2026-12-07T12:01:46.632135+00:00",
+   "title": "Govee Christmas Sparkle String Lights 30M, Control por Aplicación con Alexa",
+   "v": []
+  },
   "B0FC1K5QZ9": {
    "c": "eReaders",
    "d": 31,
@@ -4955,10 +4957,6 @@
    "t": "2026-12-06T16:35:33.499424+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BQ13YSVT": {
-   "t": "2026-12-06T11:30:56.508824+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BV6JGPTG": {
    "t": "2026-12-06T19:45:40.098862+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -4983,20 +4981,12 @@
    "t": "2026-12-06T20:15:44.313880+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DXFYWWVN": {
-   "t": "2026-12-06T12:01:04.525490+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FPXJ7MGT": {
    "t": "2026-12-07T07:01:09.078200+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0G5NZV7SV": {
    "t": "2026-12-06T19:45:40.098862+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0G8JMLXNQ": {
-   "t": "2026-12-06T12:01:04.525490+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GPR8XF79": {
@@ -5031,6 +5021,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B0FFLP5QRJ",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/813pJe7KkPL._AC_UL320_.jpg",
+   "n": 156,
+   "op": 25.99,
+   "p": 15.19,
+   "r": 4.6,
+   "t": "2026-12-07T12:01:08.022446+00:00",
+   "title": "Cortina de Luces Navidad Exterior，10m 400 LED Cascada Luces de IP44 Impermeable con 8 Modos,Cortina Led Función de Memoria, Temporizador, Decoración para Navidad, Fiesta, Boda"
+  },
+  {
    "a": "B01N4RN5YZ",
    "c": "Limpieza del hogar",
    "e": "🧽",
@@ -5060,19 +5062,19 @@
   "pp:45185399949": "2026-12-06T17:45:41.472646+00:00",
   "pp:45956991416": "2026-12-06T21:45:45.118769+00:00",
   "pp:45992962773": "2026-12-06T17:35:37.319520+00:00",
-  "pp:46009647929": "2026-12-06T08:01:12.424909+00:00",
   "pp:46186022871": "2026-12-06T16:02:55.780739+00:00",
   "pp:46186023027": "2026-12-06T17:35:37.319520+00:00",
   "pp:46186023354": "2026-12-06T17:45:41.472646+00:00",
   "pp:46239683080": "2026-12-06T17:35:37.319520+00:00",
   "pp:46599138866": "2026-12-07T07:30:52.809298+00:00",
-  "pp:46599139249": "2026-12-06T08:01:12.424909+00:00",
+  "pp:46599139249": "2026-12-07T12:01:08.022446+00:00",
   "pp:46599139460": "2026-12-06T17:45:41.472646+00:00",
   "pp:46599139704": "2026-12-06T16:02:55.780739+00:00",
   "pp:46599139841": "2026-12-07T07:30:52.809298+00:00",
+  "pp:46599141130": "2026-12-07T12:01:08.022446+00:00",
   "pp:46599141564": "2026-12-06T21:45:45.118769+00:00",
   "pp:46599143626": "2026-12-06T16:02:55.780739+00:00",
-  "pp:46599144130": "2026-12-06T08:01:12.424909+00:00",
+  "pp:46599144130": "2026-12-07T12:01:08.022446+00:00",
   "pp:46599144946": "2026-12-06T21:45:45.118769+00:00"
  },
  "summary_day": "2026-12-06",
@@ -5083,6 +5085,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 10
+  "n": 11
  }
 }
