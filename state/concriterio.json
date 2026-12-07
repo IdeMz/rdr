@@ -47,7 +47,7 @@
   "Patinetes": "2026-12-06T10:30:57.236297+00:00",
   "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
   "Perfumes": "2026-12-06T14:01:10.862780+00:00",
-  "Periféricos": "2026-12-03T18:45:39.922342+00:00",
+  "Periféricos": "2026-12-07T13:30:57.335909+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
   "Proyectores": "2026-12-05T20:05:30.644889+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T13:27:35.631193+00:00",
+ "next_at": "2026-12-07T13:58:32.374762+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -879,6 +879,19 @@
    "s": "ofertas",
    "t": "2026-12-01T07:01:43.755995+00:00",
    "title": "12V 30A Fuente de alimentación DC 30A 360W Adaptador Transformador Alimentación Conmutada para Impresoras 3D, CCTV, Tira LED Luces, Industrial",
+   "v": []
+  },
+  "B07CGPZ3ZQ": {
+   "c": "Periféricos",
+   "d": 48,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/51s9vHQv7eL._AC_UL320_.jpg",
+   "m": 1001,
+   "op": 59.99,
+   "p": 30.99,
+   "s": "ambas",
+   "t": "2026-12-07T13:31:37.748491+00:00",
+   "title": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K, Negro",
    "v": []
   },
   "B07FK76SLQ": {
@@ -3359,17 +3372,6 @@
    "title": "Govee Christmas Sparkle String Lights 30M, Control por Aplicación con Alexa",
    "v": []
   },
-  "B0FC1K5QZ9": {
-   "c": "eReaders",
-   "d": 31,
-   "e": "📖",
-   "m": 556,
-   "p": 486.0,
-   "s": "ofertas",
-   "t": "2026-11-23T13:06:10.560430+00:00",
-   "title": "Amazon Kindle Scribe Colorsoft (última gen.): fino, ligero y rápido, con pantalla a color de 11\" similar al papel y luz frontal; escribe en cuadernos integrados, documentos y libros (64 GB, grafito)",
-   "v": []
-  },
   "B0FC2FML2L": {
    "c": "Droguería",
    "d": 39,
@@ -5027,6 +5029,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B0DB5DMDW3",
+   "c": "Periféricos",
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/51ncb3XF4ML._AC_UY218_.jpg",
+   "n": 1900,
+   "op": 49.99,
+   "p": 32.99,
+   "r": 4.5,
+   "t": "2026-12-07T13:30:57.335909+00:00",
+   "title": "Logitech Ergo M575S Souris trackball Sans Fil"
+  },
+  {
    "a": "B0CDPW5YV8",
    "c": "Juguetes",
    "e": "🧸",
@@ -5049,18 +5063,6 @@
    "r": 4.6,
    "t": "2026-12-07T12:01:08.022446+00:00",
    "title": "Cortina de Luces Navidad Exterior，10m 400 LED Cascada Luces de IP44 Impermeable con 8 Modos,Cortina Led Función de Memoria, Temporizador, Decoración para Navidad, Fiesta, Boda"
-  },
-  {
-   "a": "B01N4RN5YZ",
-   "c": "Limpieza del hogar",
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71UXXAOkk2L._AC_UL320_.jpg",
-   "n": 1600,
-   "op": 1.33,
-   "p": 1.0,
-   "r": 4.5,
-   "t": "2026-12-07T10:30:56.682436+00:00",
-   "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad"
   }
  ],
  "store_skip": {
@@ -5091,6 +5093,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 13
+  "n": 14
  }
 }
