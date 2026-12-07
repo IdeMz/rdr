@@ -9039,23 +9039,23 @@
   },
   "46186022871": {
    "ahorro_vs_amazon": 30,
-   "amz_low30": null,
+   "amz_low30": 111.95,
    "amz_median": 160.99,
-   "amz_price": 131.66,
+   "amz_price": 111.95,
    "amz_title": "Razer Kiyo V2 - cámara Web 4K 30fps Encuadre automático basado en IA, 1080p 60fps, Cubierta integrada, HDR Lente Ultra Gran Angular, Compatible MS Teams, Zoom y",
    "asin": "B0FK4WK9WF",
    "disponible": true,
    "ean": "8887910000526",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "30 % por debajo del habitual en Amazon (160.99)",
+   "motivo": "Amazon 111.95 frente a 111.95",
    "name": "Razer Kiyo V2 4K Micrófono 60fps USB-C Negro autoenfoque Webcam",
    "pp_drop": 39,
    "pp_median": 182.95,
    "pp_price": 111.95,
-   "t": "2026-12-05T23:05:35.903329+00:00",
+   "t": "2026-12-07T23:20:35.714391+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46186023027": {
    "ahorro_vs_amazon": 16,
@@ -9133,7 +9133,7 @@
    "pp_drop": 23,
    "pp_median": 3973.95,
    "pp_price": 3077.95,
-   "t": "2026-12-05T23:05:35.903329+00:00",
+   "t": "2026-12-07T23:20:35.714391+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11852,11 +11852,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "753331 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "751783 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 57,
    "pp_median": 103.95,
    "pp_price": 44.95,
-   "t": "2026-12-07T17:05:41.273068+00:00",
+   "t": "2026-12-07T23:20:35.714391+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13370,14 +13370,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-07T23:05:34.209399+00:00",
+ "night_at": "2026-12-07T23:20:35.714391+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
+  "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 32,
+  "oferta_real": 31,
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T23:05:34.209399+00:00"
+ "updated": "2026-12-07T23:20:35.714391+00:00"
 }
