@@ -55,7 +55,7 @@
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
-  "Smartwatch": "2026-12-06T07:01:11.059745+00:00",
+  "Smartwatch": "2026-12-07T14:29:18.687357+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
   "Tablets": "2026-12-06T07:31:00.859310+00:00",
   "Televisores": "2026-12-05T18:02:50.364702+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T14:28:37.122594+00:00",
+ "next_at": "2026-12-07T14:54:50.743583+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1995,17 +1995,6 @@
    "s": "ofertas",
    "t": "2026-12-04T10:01:49.726953+00:00",
    "title": "DARKBEAM Linterna Frontal LED Recargable, Brillante Linterna, paquete de 2",
-   "v": []
-  },
-  "B0BQRJ6Y5P": {
-   "c": "Accesorios de móvil",
-   "d": 36,
-   "e": "🤳",
-   "m": 558,
-   "p": 12.85,
-   "s": "ofertas",
-   "t": "2026-11-23T14:06:04.645383+00:00",
-   "title": "Lamicall Soporte Móvil Coche para MagSafe - [20X N52 Imanes] 360° Rotación",
    "v": []
   },
   "B0BT4VRZGV": {
@@ -4115,6 +4104,19 @@
    "title": "Ateroll Calefactor Bajo Consumo 1500 W, Oscilación 75°, 3 Modos",
    "v": []
   },
+  "B0H6MCJG9F": {
+   "c": "Smartwatch",
+   "d": 28,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/81FNoVvYpsL._AC_UY218_.jpg",
+   "m": null,
+   "op": 58.2,
+   "p": 41.75,
+   "s": "ofertas",
+   "t": "2026-12-07T14:29:45.198439+00:00",
+   "title": "FOSMET Nuevo Reloj Inteligente Hombre con ECG/HRV/BMI, Android iOS Negro",
+   "v": []
+  },
   "B0H6XR2DZN": {
    "c": "Móviles",
    "d": 33,
@@ -5091,6 +5093,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 15
+  "n": 16
  }
 }
