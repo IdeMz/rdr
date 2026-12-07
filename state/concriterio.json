@@ -57,17 +57,17 @@
   "Salud": "2026-12-05T13:01:05.502475+00:00",
   "Smartwatch": "2026-12-07T14:29:18.687357+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
-  "Tablets": "2026-12-06T07:31:00.859310+00:00",
+  "Tablets": "2026-12-07T17:35:32.830699+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
   "Videojuegos": "2026-12-06T20:15:44.313880+00:00",
   "Zapatillas": "2026-12-07T16:05:41.046933+00:00",
-  "eReaders": "2026-12-05T19:05:32.339956+00:00"
+  "eReaders": "2026-12-07T17:35:32.830699+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T17:34:42.293508+00:00",
+ "next_at": "2026-12-07T18:01:55.842992+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3522,6 +3522,19 @@
    "title": "WOLFANG Camara Vigilancia WiFi Interior 1080P, Lente Fijo,2.4G WiFi",
    "v": []
   },
+  "B0FMSHV4RD": {
+   "c": "Tablets",
+   "d": 32,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/61DwsUBrRcL._AC_UL320_.jpg",
+   "m": 1009,
+   "op": 559.99,
+   "p": 379.99,
+   "s": "ofertas",
+   "t": "2026-12-07T17:36:06.703698+00:00",
+   "title": "Nueva Amazon Alexa Tablet 12 Pro, 8 GB de RAM, 128 GB, pantalla Nanomatte 2.8K de 12″, batería para todo el día, con Google Play, diseñada para Alexa+, Grafito",
+   "v": []
+  },
   "B0FN7STVNH": {
    "c": "Cafeteras",
    "d": 38,
@@ -3578,17 +3591,6 @@
    "s": "ambas",
    "t": "2026-11-28T17:31:35.329887+00:00",
    "title": "Apexcam M90 Cámara Deportiva 4K64MP con 64GB Tarjeta y Pantalla Táctil EIS",
-   "v": []
-  },
-  "B0FRFRMDRP": {
-   "c": "Gaming",
-   "d": 34,
-   "e": "🕹️",
-   "m": 565,
-   "p": 23.93,
-   "s": "ambas",
-   "t": "2026-11-23T17:31:27.457227+00:00",
-   "title": "EasySMX X05 Pro Mando Inalámbrico para PC – Botones Silenciosos Mejorados, Gatillos de 2 Etapas, Joysticks Hall, Sondeo 1000Hz, Batería 1000mAh, 2.4G, Multiplataforma PC/Switch/Android/iOS, Blanco",
    "v": []
   },
   "B0FS5JHH27": {
@@ -5051,18 +5053,6 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
-   "a": "B00IKHYFJC",
-   "c": "Oficina",
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/61U7w1XcNEL._AC_UY218_.jpg",
-   "n": 2300,
-   "op": 9.99,
-   "p": 7.4,
-   "r": 4.5,
-   "t": "2026-12-07T16:35:33.175111+00:00",
-   "title": "Genie 840 B - Calculadora de con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado y azul"
-  },
-  {
    "a": "B07TXJHYKB",
    "c": "Maquillaje",
    "e": "💄",
@@ -5114,6 +5104,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 21
+  "n": 22
  }
 }
