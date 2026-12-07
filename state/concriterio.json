@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-06T19:15:39.814892+00:00",
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
-  "Colchones y almohadas": "2026-12-06T11:01:04.114038+00:00",
+  "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
   "Componentes PC": "2026-12-06T12:01:04.525490+00:00",
   "Cuidado de la piel": "2026-12-07T08:30:51.611548+00:00",
   "Cuidado del cabello": "2026-12-04T19:40:38.961140+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T18:01:55.842992+00:00",
+ "next_at": "2026-12-07T18:32:12.733387+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1030,6 +1030,19 @@
    "s": "busqueda",
    "t": "2026-12-04T11:31:26.549317+00:00",
    "title": "Advance Cat Adult Sensitive, Pienso para Gatos Adultos con Sensibilidades Digestivas con Salmón, 10kg",
+   "v": []
+  },
+  "B07L8VZ9S8": {
+   "c": "Colchones y almohadas",
+   "d": 30,
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/71YQVdAHTxL._AC_UL320_.jpg",
+   "m": 1010,
+   "op": 59.93,
+   "p": 41.95,
+   "s": "ofertas",
+   "t": "2026-12-07T18:06:13.262305+00:00",
+   "title": "Amazon Basics Colchón de Espuma viscoelástica Topper con memoria con Funda removible y lavable, 80 x 190 cm, 4 cm, Blanco",
    "v": []
   },
   "B07M69276N": {
@@ -2462,17 +2475,6 @@
    "s": "ofertas",
    "t": "2026-12-02T20:31:43.886110+00:00",
    "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris",
-   "v": []
-  },
-  "B0CWP7M17B": {
-   "c": "Freidoras de aire",
-   "d": 43,
-   "e": "🍟",
-   "m": 566,
-   "p": 65.99,
-   "s": "ambas",
-   "t": "2026-11-23T18:02:00.528582+00:00",
-   "title": "Philips 2000 Airfryer - Freidora de Aire 6,2L, 13 opciones, Táctil, Negro",
    "v": []
   },
   "B0CWY22136": {
@@ -5053,6 +5055,18 @@
  "renew_day": "2026-12-07",
  "reserve": [
   {
+   "a": "B0CWJJ2WBC",
+   "c": "Colchones y almohadas",
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/71IG2OJV1KL._AC_UL320_.jpg",
+   "n": 736,
+   "op": 119.99,
+   "p": 79.99,
+   "r": 4.6,
+   "t": "2026-12-07T18:05:33.129247+00:00",
+   "title": "Topper Viscoelástico 150x190, 8 cm, ViscoGel y Grafeno, 2 Firmezas"
+  },
+  {
    "a": "B07TXJHYKB",
    "c": "Maquillaje",
    "e": "💄",
@@ -5104,6 +5118,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 22
+  "n": 23
  }
 }

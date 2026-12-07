@@ -6632,7 +6632,7 @@
    "pp_drop": 50,
    "pp_median": 169.0,
    "pp_price": 83.95,
-   "t": "2026-12-05T17:30:52.828931+00:00",
+   "t": "2026-12-07T18:05:33.129247+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12360,26 +12360,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143210": {
-   "ahorro_vs_amazon": -20,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1424.05,
-   "amz_title": "Microsoft Surface Pro 13\" (12. Edition) Touch Platin Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65068 (EP2-65068)",
-   "asin": "B0GWFBB2QM",
-   "disponible": true,
-   "ean": "0196388769568",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 1424.05 frente a 1704.95",
-   "name": "Microsoft Surface Pro 13 12ª Edición Copilot+ 16GB/1TB 13 pulgadas Platino OLED 120Hz Snapdragon X2 Elite",
-   "pp_drop": 20,
-   "pp_median": 2142.95,
-   "pp_price": 1704.95,
-   "t": "2026-11-23T18:01:07.710591+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143212": {
    "ean": "0196388824151",
    "lista": "candidates",
@@ -12885,22 +12865,22 @@
    "veredicto": "oferta_real"
   },
   "46599144954": {
-   "ahorro_vs_amazon": -12,
+   "ahorro_vs_amazon": -8,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 169.0,
+   "amz_price": 176.42,
    "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
    "asin": "B07MB83BZ2",
    "disponible": true,
    "ean": "4711387348154",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 169.00 frente a 189.95",
+   "motivo": "Amazon 176.42 frente a 189.95",
    "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
    "pp_drop": 46,
    "pp_median": 349.94,
    "pp_price": 189.95,
-   "t": "2026-12-05T17:01:07.533666+00:00",
+   "t": "2026-12-07T18:05:33.129247+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13501,5 +13481,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T17:35:32.830699+00:00"
+ "updated": "2026-12-07T18:05:33.129247+00:00"
 }
