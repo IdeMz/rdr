@@ -5486,6 +5486,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8806096826386": {
+   "a": "B0H2FFW3CZ",
+   "t": "2026-12-07T11:01:14.956352+00:00",
+   "title": "LG gram 16UD55U-G.AX55BN - Ordenador Portátil, 16 GB RAM, 512 GB SSD, 16\"",
+   "v": 3,
+   "via": "ean"
+  },
   "8806096933725": {
    "a": "B0HF4MYTD2",
    "t": "2026-11-24T22:20:35.735761+00:00",
@@ -11616,6 +11623,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599141130": {
+   "ahorro_vs_amazon": 41,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 978.37,
+   "amz_title": "LG gram 16UD55U-G.AX55BN - Ordenador Portátil, 16 GB RAM, 512 GB SSD, 16\"",
+   "asin": "B0H2FFW3CZ",
+   "disponible": true,
+   "ean": "8806096826386",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "41 % por debajo del habitual en Amazon (978.37)",
+   "name": "Portátil LG Gram 16GB/512GB 16 pulgadas AMD Ryzen AI 5 430 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX55BN",
+   "pp_drop": 40,
+   "pp_median": 967.95,
+   "pp_price": 581.95,
+   "t": "2026-12-07T11:01:14.956352+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599141134": {
    "ean": "6939236145275",
    "lista": "candidates",
@@ -11970,11 +11997,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "749851 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "747282 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 57,
    "pp_median": 103.95,
    "pp_price": 44.95,
-   "t": "2026-12-07T04:50:34.554306+00:00",
+   "t": "2026-12-07T11:01:14.956352+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13538,9 +13565,9 @@
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 22,
-  "oferta_real": 31,
+  "oferta_real": 32,
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-07T10:30:56.682436+00:00"
+ "updated": "2026-12-07T11:01:14.956352+00:00"
 }

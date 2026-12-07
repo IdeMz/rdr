@@ -59,7 +59,7 @@
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
   "Tablets": "2026-12-06T07:31:00.859310+00:00",
   "Televisores": "2026-12-05T18:02:50.364702+00:00",
-  "Textil hogar": "2026-12-06T07:01:11.059745+00:00",
+  "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
   "Videojuegos": "2026-12-06T20:15:44.313880+00:00",
   "Zapatillas": "2026-12-04T18:32:04.549352+00:00",
   "eReaders": "2026-12-05T19:05:32.339956+00:00"
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T10:56:28.011080+00:00",
+ "next_at": "2026-12-07T11:27:31.174413+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -552,6 +552,19 @@
    "s": "ofertas",
    "t": "2026-11-26T19:46:09.351236+00:00",
    "title": "Bosch - Robot de cocina, Serie 4, MUM 5, 1000 W, Rojo, MUM58720",
+   "v": []
+  },
+  "B01E6XAT4S": {
+   "c": "Textil hogar",
+   "d": 30,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/71bD3rPwGtL._AC_UL320_.jpg",
+   "m": 996,
+   "op": 12.41,
+   "p": 8.69,
+   "s": "ofertas",
+   "t": "2026-12-07T11:01:44.106777+00:00",
+   "title": "Amazon Basics Sabana Bajera Ajustable, 180 x 200 x 30 cm, de Poliéster Microfibra, Blanco",
    "v": []
   },
   "B01ERZ900O": {
@@ -1711,17 +1724,6 @@
    "s": "ambas",
    "t": "2026-11-23T16:01:40.782128+00:00",
    "title": "SANDISK Extreme PRO Tarjeta microSD 128 GB, lectura hasta 200 MB/s",
-   "v": []
-  },
-  "B09YRMZFSM": {
-   "c": "Textil hogar",
-   "d": 27,
-   "e": "🧺",
-   "m": 551,
-   "p": 29.32,
-   "s": "ambas",
-   "t": "2026-11-23T10:36:05.634426+00:00",
-   "title": "Bedsure Edredon Cama 135/150 Nordico - Relleno Nordico 220x240, Gris Claro",
    "v": []
   },
   "B09YYJWG4J": {
@@ -4963,10 +4965,6 @@
    "t": "2026-12-06T13:30:59.015202+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CB61LTQM": {
-   "t": "2026-12-06T10:30:57.236297+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CR6DNXTF": {
    "t": "2026-12-06T20:45:37.602878+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5095,6 +5093,6 @@
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 8
+  "n": 9
  }
 }
