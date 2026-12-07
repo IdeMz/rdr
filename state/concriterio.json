@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-04T13:30:57.218571+00:00",
   "Proyectores": "2026-12-05T20:05:30.644889+00:00",
-  "Redes y wifi": "2026-12-05T15:30:48.979441+00:00",
+  "Redes y wifi": "2026-12-07T09:01:16.944915+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-05T13:01:05.502475+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-07T09:00:49.464803+00:00",
+ "next_at": "2026-12-07T09:27:59.858205+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1439,6 +1439,19 @@
    "title": "Imou Cámara IP WiFi Interior 2K/3MP Cámara de Vigilancia WiFi Interior 360°",
    "v": []
   },
+  "B08ZK3SLN8": {
+   "c": "Redes y wifi",
+   "d": 45,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/31DJulWWMbL._AC_UY218_.jpg",
+   "m": 992,
+   "op": 329.99,
+   "p": 179.99,
+   "s": "ofertas",
+   "t": "2026-12-07T09:01:51.620300+00:00",
+   "title": "Router wifi de malla eero 6+ de Amazon | Con Ethernet de 1 Gb/s, 420 m2 de cobertura y capacidad para conectar más de 75 dispositivos | pack de 3, modelo de 2022",
+   "v": []
+  },
   "B093BVQYYM": {
    "c": "Almacenamiento",
    "d": 29,
@@ -2284,17 +2297,6 @@
    "s": "ofertas",
    "t": "2026-12-03T16:47:15.740153+00:00",
    "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
-   "v": []
-  },
-  "B0CJZF9VBD": {
-   "c": "Ciclismo",
-   "d": 36,
-   "e": "🚴",
-   "m": 547,
-   "p": 7.68,
-   "s": "ofertas",
-   "t": "2026-11-23T08:31:40.939523+00:00",
-   "title": "Mangas de Brazo para Hombres y Mujeres Deporte Compresión Protección",
    "v": []
   },
   "B0CK77HQYC": {
@@ -4997,10 +4999,6 @@
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "alta hace 29 dias"
   },
-  "B0HLKYWJ4X": {
-   "t": "2026-12-06T09:01:06.924646+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HNMZHTV4": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -5020,6 +5018,18 @@
  },
  "renew_day": "2026-12-07",
  "reserve": [
+  {
+   "a": "B09PRG6MJX",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/71F6FaKpBpL._AC_UL320_.jpg",
+   "n": 6000,
+   "op": 79.99,
+   "p": 59.99,
+   "r": 4.5,
+   "t": "2026-12-07T09:01:16.944915+00:00",
+   "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh"
+  },
   {
    "a": "B0F29C8N84",
    "c": "Cuidado de la piel",
@@ -5066,13 +5076,13 @@
   "pp:46599144946": "2026-12-06T21:45:45.118769+00:00"
  },
  "summary_day": "2026-12-06",
- "tg_offset": 511048236,
+ "tg_offset": 511048246,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-07",
-  "n": 4
+  "n": 5
  }
 }
