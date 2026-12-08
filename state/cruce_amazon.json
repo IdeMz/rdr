@@ -5795,28 +5795,6 @@
   }
  },
  "items": {
-  "37600252522": {
-   "ean": "8434388284110",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Lemfo LEMZ Negro Correa Silicona 1,34 pulgadas AMOLED 5 días IP68 Smartwatch",
-   "pp_drop": 24,
-   "pp_median": 117.95,
-   "pp_price": 89.95,
-   "t": "2026-11-24T21:35:33.439110+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Yisica Correa para 22mm 20mm Reloj Inteligente Hombre Mujer, Liberación Rápida de Silicona Suave Pul",
-     "Yisica 3 Piezas Correa para 22mm Reloj Inteligente Hombre Mujer, Liberación Rápida de Silicona Suave",
-     "Oumida 4 Piezas Correa para 22mm Reloj Inteligente Hombre Mujer, Pulseras de Repuesto de Liberación "
-    ]
-   }
-  },
   "37600252530": {
    "ean": "6972596104797",
    "lista": "candidates",
@@ -8032,11 +8010,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1634901 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1615438 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-08T15:40:44.915913+00:00",
+   "t": "2026-12-08T22:05:29.348340+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11691,11 +11669,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pista": "1343214 bytes; 4 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1343929 bytes; 4 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 150.95,
    "pp_price": 99.95,
-   "t": "2026-12-08T15:40:44.915913+00:00",
+   "t": "2026-12-08T22:05:29.348340+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13218,7 +13196,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-08T05:50:34.689015+00:00",
+ "night_at": "2026-12-08T22:05:29.348340+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13227,5 +13205,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 10
  },
- "updated": "2026-12-08T21:30:56.331674+00:00"
+ "updated": "2026-12-08T22:05:29.348340+00:00"
 }
