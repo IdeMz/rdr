@@ -9,7 +9,7 @@
   "Auriculares": "2026-12-07T09:30:59.168791+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
-  "Bricolaje": "2026-12-07T13:01:10.349997+00:00",
+  "Bricolaje": "2026-12-08T21:01:08.588039+00:00",
   "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
   "Café y cápsulas": "2026-12-08T07:30:57.454100+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T20:58:32.686251+00:00",
+ "next_at": "2026-12-08T21:26:25.452099+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -720,6 +720,19 @@
    "s": "ambas",
    "t": "2026-11-30T07:31:50.261898+00:00",
    "title": "Pro Diver - Reloj automático para Hombre con Correa de Acero Inoxidable, Color Negro, 19 (Modelo: 23678)",
+   "v": []
+  },
+  "B06XCBPFRN": {
+   "c": "Bricolaje",
+   "d": 25,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/61JV15ghF5L._AC_UL320_.jpg",
+   "m": 1048,
+   "op": 45.95,
+   "p": 34.59,
+   "s": "busqueda",
+   "t": "2026-12-08T21:01:41.005871+00:00",
+   "title": "STANLEY Caja herramientas rodante Essential, pestillos metal, STST1-80151",
    "v": []
   },
   "B06XK8H7DM": {
@@ -2035,17 +2048,6 @@
    "s": "busqueda",
    "t": "2026-12-04T20:13:01.112414+00:00",
    "title": "Razer Basilisk V3 X HyperSpeed - Mouse da gioco Wireless personalizzabile (Forma ergonomica con 9 controlli personalizzabili, HyperSpeed Wireless, Bluetooth, Sensore Ottico avanzato 5G 18K) Nero",
-   "v": []
-  },
-  "B0BVDTBVBL": {
-   "c": "Droguería",
-   "d": 40,
-   "e": "🧴",
-   "m": 603,
-   "p": 10.19,
-   "s": "ambas",
-   "t": "2026-11-24T20:36:01.223947+00:00",
-   "title": "SONGMICS Bolsas de Basura con Cordón, 15-20 L, 2 Rollos, 80 Unidades",
    "v": []
   },
   "B0BVW1CTZJ": {
@@ -5126,11 +5128,10 @@
  "store_skip": {
   "pp:38559662465": "2026-12-08T13:15:41.443793+00:00",
   "pp:45956991416": "2026-12-08T07:01:09.099417+00:00",
-  "pp:45992962773": "2026-12-07T20:50:41.282426+00:00",
+  "pp:45992962773": "2026-12-08T21:01:08.588039+00:00",
   "pp:46009647929": "2026-12-07T21:50:57.103261+00:00",
-  "pp:46186023027": "2026-12-07T20:50:41.282426+00:00",
   "pp:46186023354": "2026-12-07T21:50:57.103261+00:00",
-  "pp:46239683080": "2026-12-07T20:50:41.282426+00:00",
+  "pp:46239683080": "2026-12-08T21:01:08.588039+00:00",
   "pp:46239687438": "2026-12-08T17:10:43.674070+00:00",
   "pp:46265356492": "2026-12-08T19:30:58.510257+00:00",
   "pp:46599138866": "2026-12-08T19:30:58.510257+00:00",
@@ -5150,6 +5151,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 27
+  "n": 28
  }
 }
