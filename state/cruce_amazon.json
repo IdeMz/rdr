@@ -10047,7 +10047,7 @@
    "pp_drop": 24,
    "pp_median": 681.96,
    "pp_price": 519.95,
-   "t": "2026-12-06T03:35:26.236063+00:00",
+   "t": "2026-12-08T03:43:41.728707+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10067,7 +10067,7 @@
    "pp_drop": 24,
    "pp_median": 668.95,
    "pp_price": 507.95,
-   "t": "2026-12-06T03:35:26.236063+00:00",
+   "t": "2026-12-08T03:43:41.728707+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11012,19 +11012,19 @@
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.68,
+   "amz_price": 99.99,
    "amz_title": "ASUS VA259HGA Monitor Gaming Eye Care de 25 Pulgadas, IPS, Full HD, sin Marco, 120 Hz, Adaptive-Sync, MPRT de 1 ms, HDMI, VGA, luz Azul Baja, antiparpadeo, Mont",
    "asin": "B0DSW1V861",
    "disponible": true,
    "ean": "4711387740170",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 138.94 en PowerPlanet, pero en Amazon suele estar a 99.68",
+   "motivo": "antes 138.94 en PowerPlanet, pero en Amazon suele estar a 99.99",
    "name": "Monitor gaming ASUS 24,5 pulgadas FHD IPS 120Hz Negro VA259HGA",
    "pp_drop": 33,
    "pp_median": 138.94,
    "pp_price": 92.9,
-   "t": "2026-12-06T03:35:26.236063+00:00",
+   "t": "2026-12-08T03:43:41.728707+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13252,7 +13252,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-08T03:20:36.507785+00:00",
+ "night_at": "2026-12-08T03:43:41.728707+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13261,5 +13261,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-08T03:20:36.507785+00:00"
+ "updated": "2026-12-08T03:43:41.728707+00:00"
 }
