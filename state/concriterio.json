@@ -40,7 +40,7 @@
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
   "Menaje de cocina": "2026-12-07T19:05:38.520894+00:00",
   "Mochilas y maletas": "2026-12-07T19:50:45.901137+00:00",
-  "Monitores": "2026-12-06T13:01:04.458601+00:00",
+  "Monitores": "2026-12-08T15:40:44.915913+00:00",
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
   "Nutrición deportiva": "2026-12-07T18:35:33.447228+00:00",
   "Oficina": "2026-12-07T16:35:33.175111+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T15:36:34.885621+00:00",
+ "next_at": "2026-12-08T16:10:06.366896+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2890,6 +2890,19 @@
    "title": "hohem Estabilizador de Movil iSteady X3 SE, Estabilizador de cardán 3 Ejes, diseño Ligero y Plegable con Control Remoto Desmontable, Batería de 11 Horas, Gimbal para Vlogs, Selfies y Viajes",
    "v": []
   },
+  "B0DF84JPCW": {
+   "c": "Monitores",
+   "d": 24,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/715vvskPjGL._AC_UL320_.jpg",
+   "m": 1038,
+   "op": 199.99,
+   "p": 152.1,
+   "s": "ambas",
+   "t": "2026-12-08T15:41:20.343037+00:00",
+   "title": "Lenovo L27h-4A - Monitor QHD 27\" (IPS, 4 Lados Ultrafinos, HDMI - DP - USB-C, 16:9, Tasa de Refresco 100 Hz, Tiempo Respuesta 1ms, Montaje VESA 100 mm, Ajuste Inclinación/Altura/Pivote/Giro) - Gris",
+   "v": []
+  },
   "B0DFQ4H1BD": {
    "c": "Accesorios de móvil",
    "d": 37,
@@ -2956,17 +2969,6 @@
    "s": "ofertas",
    "t": "2026-11-25T11:01:51.929400+00:00",
    "title": "LEGO Speed Champions Coche de Carreras Williams Racing FW46 F1 77249",
-   "v": []
-  },
-  "B0DMWL2XDY": {
-   "c": "Decoración navideña",
-   "d": 44,
-   "e": "🎄",
-   "m": 593,
-   "p": 13.99,
-   "s": "ambas",
-   "t": "2026-11-24T15:31:18.863907+00:00",
-   "title": "Furby Minis, Calendario de Adviento",
    "v": []
   },
   "B0DMZZ9ZLZ": {
@@ -5089,6 +5091,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0GGRHTZQ5",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/81+yHR4quiL._AC_UL320_.jpg",
+   "n": 186,
+   "op": 135.0,
+   "p": 101.25,
+   "r": 4.5,
+   "t": "2026-12-08T15:40:44.915913+00:00",
+   "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS"
+  },
+  {
    "a": "B0DLWFPPRP",
    "c": "Herramientas",
    "e": "🔧",
@@ -5138,6 +5152,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 17
+  "n": 18
  }
 }
