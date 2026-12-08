@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-06T19:15:39.814892+00:00",
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
-  "Componentes PC": "2026-12-06T12:01:04.525490+00:00",
+  "Componentes PC": "2026-12-08T11:01:08.381470+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
   "Cámaras de seguridad": "2026-12-07T15:35:39.183510+00:00",
@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-08T09:01:06.155826+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-07T12:31:07.227800+00:00",
-  "Lego": "2026-12-07T07:01:09.078200+00:00",
+  "Lego": "2026-12-08T11:01:08.381470+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
   "Menaje de cocina": "2026-12-07T19:05:38.520894+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T10:58:01.598177+00:00",
+ "next_at": "2026-12-08T11:27:59.925183+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2289,6 +2289,19 @@
    "title": "Nenuco Agua de Colonia, Fragancia Original, con Menos Alcohol, Formato Ahorro 1100 ml",
    "v": []
   },
+  "B0CFW274ZS": {
+   "c": "Lego",
+   "d": 37,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81GjUvIYkYL._AC_UL320_.jpg",
+   "m": 1029,
+   "op": 79.99,
+   "p": 50.2,
+   "s": "ofertas",
+   "t": "2026-12-08T11:01:47.762532+00:00",
+   "title": "LEGO Icons McLaren MP4/4 y Ayrton Senna 10330",
+   "v": []
+  },
   "B0CG6NBJ61": {
    "c": "Smartwatch",
    "d": 31,
@@ -2968,17 +2981,6 @@
    "s": "busqueda",
    "t": "2026-11-28T16:01:35.427705+00:00",
    "title": "Proyector Portátil 2026 Upgraded 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4",
-   "v": []
-  },
-  "B0DHSBBV6R": {
-   "c": "Lego",
-   "d": 37,
-   "e": "🧱",
-   "m": 583,
-   "p": 16.99,
-   "s": "busqueda",
-   "t": "2026-11-24T10:31:36.561054+00:00",
-   "title": "LEGO Speed Champions Coche de Carreras Ferrari SF-24 F1 77242",
    "v": []
   },
   "B0DHSD9VPK": {
@@ -4992,10 +4994,6 @@
    "t": "2026-12-08T07:30:57.454100+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01DUWQRA6": {
-   "t": "2026-12-07T10:30:56.682436+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01HZN1O2M": {
    "t": "2026-12-07T20:20:44.903099+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5096,6 +5094,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0CWH3TBGB",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71fhZL4WlIL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 449.99,
+   "p": 329.0,
+   "r": 4.8,
+   "t": "2026-12-08T11:01:08.381470+00:00",
+   "title": "LEGO Technic McLaren P1 42172"
+  },
+  {
    "a": "B0DFYMC4F2",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5106,30 +5116,6 @@
    "r": 4.2,
    "t": "2026-12-08T08:30:59.972018+00:00",
    "title": "TYMO STYLUX Cepillo Térmico, Cepillo Redondo Caliente Cerámica de 43 mm para Crear Rizos Naturales, Cepillo Rizador de un Solo Paso para Cabello Suelto y Voluminoso, Thermal Brush para dar Volumen"
-  },
-  {
-   "a": "B07R59FHVG",
-   "c": "Almacenamiento",
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_UY218_.jpg",
-   "n": 2300,
-   "op": 9.29,
-   "p": 5.99,
-   "r": 4.4,
-   "t": "2026-12-08T08:01:06.723131+00:00",
-   "title": "PNY Performance Plus microSDHC Card 32GB Class 10"
-  },
-  {
-   "a": "B0CL77T86L",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/71FyMBhjXNL._AC_UL320_.jpg",
-   "n": 554,
-   "op": 113.99,
-   "p": 74.0,
-   "r": 4.4,
-   "t": "2026-12-08T07:30:57.454100+00:00",
-   "title": "De'Longhi Dolce Gusto Genio S EDG226.A, Máquina de Café en Cápsulas, Incluye 3 Paquetes de Cápsulas, Diseño Compacto, Tamaño de Bebida Ajustable, Depósito de Agua Extraíble de 0,8L, 1600 W, Gris"
   }
  ],
  "store_skip": {
@@ -5159,6 +5145,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 8
+  "n": 9
  }
 }
