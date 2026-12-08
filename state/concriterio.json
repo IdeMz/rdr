@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-05T21:05:35.737147+00:00",
   "Accesorios de móvil": "2026-12-07T11:30:55.997153+00:00",
   "Afeitado y depilación": "2026-12-07T14:01:11.369430+00:00",
-  "Almacenamiento": "2026-12-06T14:45:38.141847+00:00",
+  "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-07T09:30:59.168791+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T07:57:18.017235+00:00",
+ "next_at": "2026-12-08T08:27:56.707411+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1106,6 +1106,19 @@
    "title": "Severin Hervidor de Cristal, 1,0 L/0,75 L, Filtro Antical, 2.200 W",
    "v": []
   },
+  "B07R7C3PW5": {
+   "c": "Almacenamiento",
+   "d": 40,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51s5MP0RbAL._AC_UY218_.jpg",
+   "m": 1023,
+   "op": 16.57,
+   "p": 9.99,
+   "s": "ofertas",
+   "t": "2026-12-08T08:01:44.769309+00:00",
+   "title": "PNY 64GB Pro Elite U3 V30 A1 microSDXC Tarjeta de Memoria Flash",
+   "v": []
+  },
   "B07SSSCBDM": {
    "c": "Accesorios de coche",
    "d": 33,
@@ -2024,17 +2037,6 @@
    "s": "busqueda",
    "t": "2026-12-04T16:31:52.832205+00:00",
    "title": "JATA JEBT1500 - Batidora de vaso de 1,5 litros. 2 velocidades + turbo. Cuerpo de acero inoxidable. Cuchilla dentada de acero inoxidable. Apta para picar hielo. Pies antideslizantes. 1500 W",
-   "v": []
-  },
-  "B0BNZ8CH3W": {
-   "c": "Limpieza del hogar",
-   "d": 30,
-   "e": "🧽",
-   "m": 577,
-   "p": 16.05,
-   "s": "ofertas",
-   "t": "2026-11-24T07:31:40.664671+00:00",
-   "title": "Qaestfy Limpia Zócalos con Mango Largo Mopa para Limpiar Azulejos y Paredes Piso Limpiacristales mopa Extensible con articulación de 360° 4 Almohadillas Reutilizables",
    "v": []
   },
   "B0BPSSH4DZ": {
@@ -5075,6 +5077,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B07R59FHVG",
+   "c": "Almacenamiento",
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_UY218_.jpg",
+   "n": 2300,
+   "op": 9.29,
+   "p": 5.99,
+   "r": 4.4,
+   "t": "2026-12-08T08:01:06.723131+00:00",
+   "title": "PNY Performance Plus microSDHC Card 32GB Class 10"
+  },
+  {
    "a": "B0CL77T86L",
    "c": "Cafeteras",
    "e": "☕",
@@ -5114,6 +5128,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 2
+  "n": 3
  }
 }
