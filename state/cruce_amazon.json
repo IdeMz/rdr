@@ -1331,6 +1331,13 @@
    "title": "AKG N5 Hybrid TWS Auriculares – Sonido nítido inalámbrico, Cancelación de Ruido Adaptativa, Calidad de Llamadas certificada por Zoom, 40h de reproducción, Prote",
    "via": "ean"
   },
+  "1200130035692": {
+   "a": "B0GSC35Q21",
+   "t": "2026-12-08T11:30:52.648697+00:00",
+   "title": "JBL Live Beam 4, Auriculares True Wireless con Cancelación de Ruido, Azul",
+   "v": 3,
+   "via": "ean"
+  },
   "1230000160872": {
    "a": "",
    "t": "2026-11-18T02:05:20.803491+00:00",
@@ -2367,6 +2374,13 @@
      "Proyector Acer MR.JSA11.001 SVGA 4000 LM 800 x 600 px 4000LM"
     ]
    }
+  },
+  "4711474136749": {
+   "a": "B0BF9BJR5M",
+   "t": "2026-12-08T11:30:52.648697+00:00",
+   "title": "Acer Predator X27UF3bmiipruzx 27' OLED-Gaming-Monitor mit 480Hz Bildwiederholfrequenz",
+   "v": 3,
+   "via": "ean"
   },
   "4711474183941": {
    "a": "B0BD8B6MGH",
@@ -9970,6 +9984,26 @@
     ]
    }
   },
+  "46239687438": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 149.99,
+   "amz_title": "JBL Live Beam 4, Auriculares True Wireless con Cancelación de Ruido, Azul",
+   "asin": "B0GSC35Q21",
+   "disponible": true,
+   "ean": "1200130035692",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (149.99)",
+   "name": "JBL Live Beam 4 Azul TWS ANC IP55 Auriculares inalámbricos",
+   "pp_drop": 40,
+   "pp_median": 201.95,
+   "pp_price": 120.99,
+   "t": "2026-12-08T11:30:52.648697+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239687439": {
    "ahorro_vs_amazon": -18,
    "amz_low30": 39.0,
@@ -13187,16 +13221,36 @@
    "t": "2026-12-08T08:30:59.972018+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "47007155079": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 549.79,
+   "amz_title": "Acer Predator X27UF3bmiipruzx 27' OLED-Gaming-Monitor mit 480Hz Bildwiederholfrequenz",
+   "asin": "B0BF9BJR5M",
+   "disponible": true,
+   "ean": "4711474136749",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 549.79 frente a 608.94",
+   "name": "Monitor gaming Acer 27 pulgadas OLED WQHD 0,03 ms Negro UM.GXXEE.303",
+   "pp_drop": 39,
+   "pp_median": 999.94,
+   "pp_price": 608.94,
+   "t": "2026-12-08T11:30:52.648697+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   }
  },
  "night_at": "2026-12-08T05:50:34.689015+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 29,
+  "oferta_real": 30,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-08T11:01:08.381470+00:00"
+ "updated": "2026-12-08T11:30:52.648697+00:00"
 }

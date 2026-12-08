@@ -60,14 +60,14 @@
   "Tablets": "2026-12-07T17:35:32.830699+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
-  "Videojuegos": "2026-12-06T20:15:44.313880+00:00",
+  "Videojuegos": "2026-12-08T11:30:52.648697+00:00",
   "Zapatillas": "2026-12-07T16:05:41.046933+00:00",
   "eReaders": "2026-12-07T17:35:32.830699+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T11:27:59.925183+00:00",
+ "next_at": "2026-12-08T11:59:23.895402+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2473,6 +2473,19 @@
    "title": "Millet Hanang 40",
    "v": []
   },
+  "B0CR3PXT7T": {
+   "c": "Videojuegos",
+   "d": 29,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71WbNZOsIIL._AC_UL320_.jpg",
+   "m": 1030,
+   "op": 39.99,
+   "p": 28.41,
+   "s": "ofertas",
+   "t": "2026-12-08T11:31:27.809382+00:00",
+   "title": "VASAGLE Mesa de Consola con 2 Estantes, 80 x 20 x 81 cm",
+   "v": []
+  },
   "B0CRTM6B55": {
    "c": "Auriculares",
    "d": 50,
@@ -3419,17 +3432,6 @@
    "s": "ofertas",
    "t": "2026-12-01T08:01:49.240054+00:00",
    "title": "Lenor Perlas De Perfume para la Ropa, 89 Lavados (4 x 270g), Brisa Marina Y Jazmín, Edición Limitada Costa Mediterránea, Frescor Ininterrumpido Hasta 12 Semanas",
-   "v": []
-  },
-  "B0FCYL9TPT": {
-   "c": "Smartwatch",
-   "d": 33,
-   "e": "⌚",
-   "m": 584,
-   "p": 469.0,
-   "s": "ambas",
-   "t": "2026-11-24T11:02:04.569758+00:00",
-   "title": "Garmin Venu X1, Smartwatch con GPS, Negro",
    "v": []
   },
   "B0FDQT1FVK": {
@@ -5094,6 +5096,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0DN6G6FJP",
+   "c": "Videojuegos",
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71R010yUWaL._AC_UL320_.jpg",
+   "n": 601,
+   "op": 39.99,
+   "p": 28.27,
+   "r": 4.8,
+   "t": "2026-12-08T11:30:52.648697+00:00",
+   "title": "POPPY PLAYTIME TRIPLE PACK - NINTENDO SWITCH"
+  },
+  {
    "a": "B0CWH3TBGB",
    "c": "Lego",
    "e": "🧱",
@@ -5145,6 +5159,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 9
+  "n": 10
  }
 }
