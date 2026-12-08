@@ -5,7 +5,7 @@
   "Afeitado y depilación": "2026-12-07T14:01:11.369430+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
-  "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
+  "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
   "Auriculares": "2026-12-07T09:30:59.168791+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T17:38:07.081021+00:00",
+ "next_at": "2026-12-08T18:05:46.367696+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -357,17 +357,6 @@
    "s": "ambas",
    "t": "2026-12-01T09:31:40.546822+00:00",
    "title": "Vitakraft Magic Clean Classic, arena gatos, no aglomerante (1x 8,4l)",
-   "v": []
-  },
-  "B009SIVCNE": {
-   "c": "Mochilas y maletas",
-   "d": 50,
-   "e": "🎒",
-   "m": 597,
-   "p": 110.39,
-   "s": "ambas",
-   "t": "2026-11-24T17:31:24.919603+00:00",
-   "title": "S'Cure Maleta Trolley de Cabina, 55 cm",
    "v": []
   },
   "B00B80JEGC": {
@@ -3868,6 +3857,19 @@
    "title": "Posture Báscula de Baño Inteligente de Impedancia 8 Electrodos, Pantalla a Color, 28 Parámetros de Composición Corporal con Masa Muscular y Grasa Corporal, Plataforma Amplia, App Bluetooth, 180 kg",
    "v": []
   },
+  "B0GF2B1GYG": {
+   "c": "Aspiradoras",
+   "d": 50,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/61LI13PugvL._AC_UY218_.jpg",
+   "m": 1042,
+   "op": 199.99,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-08T17:41:46.680081+00:00",
+   "title": "Lefant M210 Pro Robot Aspirador, Succión de 2200 Pa,120 Min Autonomía",
+   "v": []
+  },
   "B0GGLXL1TC": {
    "c": "Ciclismo",
    "d": 23,
@@ -5122,6 +5124,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 21
+  "n": 22
  }
 }
