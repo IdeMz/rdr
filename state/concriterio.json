@@ -65,24 +65,9 @@
   "eReaders": "2026-12-07T17:35:32.830699+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0G1MFSYJ1",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/515erOgjRZL._AC_SL1500_.jpg",
-   "m": 1188,
-   "n": 1,
-   "op": null,
-   "p": 15.83,
-   "q": "2026-12-08T10:15:41.888291+00:00",
-   "r": 4.0,
-   "t": "2026-12-08T10:13:54.791974+00:00",
-   "title": "MantoLite LED 60,5 cm Lámpara de baño de pared IP44 360° Lámpara de pared moderna para interiores 12W 3CCT Negro mate"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T10:30:28.528560+00:00",
+ "next_at": "2026-12-08T10:58:01.598177+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1443,17 +1428,6 @@
    "s": "ofertas",
    "t": "2026-11-27T13:36:11.105336+00:00",
    "title": "Warrior EAA Aminoácidos Polvo 360 g, Esenciales – Ponche de Frutas",
-   "v": []
-  },
-  "B08CVT3QKL": {
-   "c": "Herramientas",
-   "d": 35,
-   "e": "🔧",
-   "m": 582,
-   "p": 61.99,
-   "s": "ambas",
-   "t": "2026-11-24T10:01:31.508826+00:00",
-   "title": "Bosch taladro/atornillador a batería EasyDrill 1200 (batería de 2,0 Ah, sistema de 12 V, juego de brocas y puntas de atornillar, en funda blanda) - Amazon Edición",
    "v": []
   },
   "B08F7QSVMK": {
@@ -3814,6 +3788,18 @@
    "title": "TempPro TP50 Termómetro Higrometro Digital para Interior",
    "v": []
   },
+  "B0G1MFSYJ1": {
+   "c": "",
+   "d": 0,
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/515erOgjRZL._AC_SL1500_.jpg",
+   "m": 1028,
+   "manual": true,
+   "p": 15.83,
+   "t": "2026-12-08T10:30:53.113782+00:00",
+   "title": "MantoLite LED 60,5 cm Lámpara de baño de pared IP44 360° Lámpara de pared moderna para interiores 12W 3CCT Negro mate",
+   "v": []
+  },
   "B0G1SYKS8K": {
    "c": "Accesorios de móvil",
    "d": 54,
@@ -5173,6 +5159,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 7
+  "n": 8
  }
 }
