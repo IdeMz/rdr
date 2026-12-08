@@ -10,8 +10,8 @@
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-06T19:15:39.814892+00:00",
   "Bricolaje": "2026-12-07T13:01:10.349997+00:00",
-  "Cafeteras": "2026-12-06T18:30:51.861165+00:00",
-  "Café y cápsulas": "2026-12-05T12:31:03.053410+00:00",
+  "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
+  "Café y cápsulas": "2026-12-08T07:30:57.454100+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-06T19:15:39.814892+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T07:30:48.957479+00:00",
+ "next_at": "2026-12-08T07:57:18.017235+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1402,6 +1402,19 @@
    "s": "ofertas",
    "t": "2026-11-29T12:03:38.182118+00:00",
    "title": "SALCAR 1,5 m 200 LEDs Luces para Árbol de Navidad con Anillo, Multicolor",
+   "v": []
+  },
+  "B08CBJ8W9W": {
+   "c": "Cafeteras",
+   "d": 37,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/61651R8ucjL._AC_UL320_.jpg",
+   "m": 1022,
+   "op": 669.99,
+   "p": 419.0,
+   "s": "ofertas",
+   "t": "2026-12-08T07:31:42.100384+00:00",
+   "title": "Philips Serie 5400 Cafetera Superautomática - Sistema de Leche LatteGo, 12 Variedades de Café, Pantalla Intuitiva, 4 Perfiles de Usuario, Cromado (EP5447/90)",
    "v": []
   },
   "B08CLC8JGJ": {
@@ -3789,17 +3802,6 @@
    "title": "Mercusys Halo H1200G(3-Pack)-Sistema WiFi 5 Mesh, AC1200, Doble Banda,500m²",
    "v": []
   },
-  "B0G4RDJ2CC": {
-   "c": "Camping y montaña",
-   "d": 39,
-   "e": "🏕️",
-   "m": 576,
-   "p": 16.99,
-   "s": "ambas",
-   "t": "2026-11-24T07:01:48.585870+00:00",
-   "title": "Saco de Dormir Adulto 900g Ultraligero Compacto",
-   "v": []
-  },
   "B0G4SHPH5K": {
    "c": "eReaders",
    "d": 20,
@@ -4977,6 +4979,10 @@
  },
  "problem": {},
  "rejected": {
+  "B00709HL8S": {
+   "t": "2026-12-08T07:30:57.454100+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00NBR70DO": {
    "t": "2026-12-07T09:30:59.168791+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5069,16 +5075,16 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
-   "a": "B0CZ9FVK84",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/516NUzBzh7L._AC_UL320_.jpg",
-   "n": 342,
-   "op": 75.0,
-   "p": 45.81,
-   "r": 4.6,
-   "t": "2026-12-07T19:50:45.901137+00:00",
-   "title": "Maleta Infantil Rígida Cierre de combinación Lateral 4 Ruedas Equipaje de Mano está Fabricada en ABS, un Material rígido y Ligero."
+   "a": "B0CL77T86L",
+   "c": "Cafeteras",
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/71FyMBhjXNL._AC_UL320_.jpg",
+   "n": 554,
+   "op": 113.99,
+   "p": 74.0,
+   "r": 4.4,
+   "t": "2026-12-08T07:30:57.454100+00:00",
+   "title": "De'Longhi Dolce Gusto Genio S EDG226.A, Máquina de Café en Cápsulas, Incluye 3 Paquetes de Cápsulas, Diseño Compacto, Tamaño de Bebida Ajustable, Depósito de Agua Extraíble de 0,8L, 1600 W, Gris"
   }
  ],
  "store_skip": {
@@ -5108,6 +5114,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 1
+  "n": 2
  }
 }

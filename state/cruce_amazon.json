@@ -6737,27 +6737,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "44246461455": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Garmin Forerunner 265S Reloj Inteligente para Correr, Unisex, tamaño de 42 mm, Piedra Blanca/Neo Tropic",
-   "asin": "B0C2QH47D7",
-   "disponible": true,
-   "ean": "0753759313753",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Garmin Forerunner 265S 42 mm Blanco/Verde 1,1 pulgadas AMOLED GPS NFC 15 días 5ATM Smartwatch",
-   "pista": "1909907 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 18,
-   "pp_median": 329.95,
-   "pp_price": 269.9,
-   "t": "2026-11-24T06:50:35.886268+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "44246461457": {
    "ahorro_vs_amazon": 13,
    "amz_low30": 299.0,
@@ -13240,5 +13219,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-08T05:50:34.689015+00:00"
+ "updated": "2026-12-08T07:30:57.454100+00:00"
 }
