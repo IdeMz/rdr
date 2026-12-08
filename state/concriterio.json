@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-06T18:00:59.519486+00:00",
   "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
   "Iluminación": "2026-12-07T10:01:05.169163+00:00",
-  "Impresoras": "2026-12-06T16:06:39.780779+00:00",
+  "Impresoras": "2026-12-08T09:01:06.155826+00:00",
   "Jardín": "2026-12-05T20:35:34.029449+00:00",
   "Juguetes": "2026-12-07T12:31:07.227800+00:00",
   "Lego": "2026-12-07T07:01:09.078200+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T09:00:37.949470+00:00",
+ "next_at": "2026-12-08T09:27:13.077724+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2458,17 +2458,6 @@
    "title": "Millet Hanang 40",
    "v": []
   },
-  "B0CQY78HV6": {
-   "c": "Salud",
-   "d": 36,
-   "e": "🩺",
-   "m": 579,
-   "p": 24.29,
-   "s": "ambas",
-   "t": "2026-11-24T08:31:21.493152+00:00",
-   "title": "Báscula de Café Mini Recargable con Temporizador, Maestri House, Precisión 0.1g/2kg, para Espresso y Café de Filtro, Báscula Digital Portátil con Cronometraje Automático-Negro y Plata",
-   "v": []
-  },
   "B0CRTM6B55": {
    "c": "Auriculares",
    "d": 50,
@@ -3010,6 +2999,19 @@
    "s": "ambas",
    "t": "2026-11-24T15:31:18.863907+00:00",
    "title": "Furby Minis, Calendario de Adviento",
+   "v": []
+  },
+  "B0DMZZ9ZLZ": {
+   "c": "Impresoras",
+   "d": 10,
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/715vcPM2PaL._AC_UY218_.jpg",
+   "m": 1025,
+   "op": 16.99,
+   "p": 15.33,
+   "s": "ofertas",
+   "t": "2026-12-08T09:01:40.347567+00:00",
+   "title": "Compatibles con Tinta Epson 603XL Cartuchos de Tinta para XP-2100",
    "v": []
   },
   "B0DN6B2BWP": {
@@ -5003,6 +5005,10 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
+  "B08K81325J": {
+   "t": "2026-12-08T09:01:06.155826+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BN8FKY44": {
    "t": "2026-12-07T20:20:44.903099+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5142,6 +5148,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 4
+  "n": 5
  }
 }
