@@ -14,7 +14,7 @@
   "Café y cápsulas": "2026-12-08T07:30:57.454100+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
-  "Ciclismo": "2026-12-06T19:15:39.814892+00:00",
+  "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
   "Componentes PC": "2026-12-08T11:01:08.381470+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T18:59:57.617687+00:00",
+ "next_at": "2026-12-08T19:30:20.619394+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -891,17 +891,6 @@
    "s": "ambas",
    "t": "2026-12-03T12:32:57.061541+00:00",
    "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist",
-   "v": []
-  },
-  "B07HGFBXT8": {
-   "c": "Climatización",
-   "d": 36,
-   "e": "🌬️",
-   "m": 599,
-   "p": 264.9,
-   "s": "busqueda",
-   "t": "2026-11-24T18:36:11.567069+00:00",
-   "title": "De'Longhi Tasciugo AriaDry Light - Deshumidificador 7,5L/Día 16m²",
    "v": []
   },
   "B07HX2KMXK": {
@@ -2044,6 +2033,19 @@
    "s": "ambas",
    "t": "2026-11-24T20:36:01.223947+00:00",
    "title": "SONGMICS Bolsas de Basura con Cordón, 15-20 L, 2 Rollos, 80 Unidades",
+   "v": []
+  },
+  "B0BVW1CTZJ": {
+   "c": "Ciclismo",
+   "d": 34,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/61JiuL8xrJL._AC_UL320_.jpg",
+   "m": 1044,
+   "op": 69.99,
+   "p": 46.07,
+   "s": "ofertas",
+   "t": "2026-12-08T19:03:13.439999+00:00",
+   "title": "Mini Bomba eléctrica Bici AS2, Carcasa Aluminio, 87g",
    "v": []
   },
   "B0BWFM6PBN": {
@@ -5019,6 +5021,10 @@
    "t": "2026-12-07T20:20:44.903099+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07KQR9VXG": {
+   "t": "2026-12-08T19:01:10.924568+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07TFGZ33M": {
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
@@ -5079,6 +5085,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0BKVDBGVH",
+   "c": "Ciclismo",
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/81klkFlCH0L._AC_UL320_.jpg",
+   "n": 6000,
+   "op": 18.99,
+   "p": 13.83,
+   "r": 4.5,
+   "t": "2026-12-08T19:01:10.924568+00:00",
+   "title": "Calcetines Hombre Running, Deporte Algodon Con Acolchado 6 Pares"
+  },
+  {
    "a": "B0H7K2NZJ5",
    "c": "Freidoras de aire",
    "e": "🍟",
@@ -5089,18 +5107,6 @@
    "r": 4.7,
    "t": "2026-12-08T18:30:56.081460+00:00",
    "title": "Bosch, Air Fryer Serie 4 Doble Cesta 10l, negro, MAFD490B0"
-  },
-  {
-   "a": "B0GGRHTZQ5",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/81+yHR4quiL._AC_UL320_.jpg",
-   "n": 186,
-   "op": 135.0,
-   "p": 101.25,
-   "r": 4.5,
-   "t": "2026-12-08T15:40:44.915913+00:00",
-   "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS"
   }
  ],
  "store_skip": {
@@ -5128,6 +5134,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 23
+  "n": 24
  }
 }
