@@ -11464,27 +11464,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599141521": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Samsung 980 500 GB PCIe 3.0 (up to 3500mbs) NVMe M.2 Internal Solid State Drive (SSD) (MZ-V8V500BW)",
-   "asin": "B08THW4S3T",
-   "disponible": true,
-   "ean": "8806090572227",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Samsung 980 500GB NVMe M.2 PCIe 3.0 3500MB/s SSD",
-   "pista": "2218331 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 24,
-   "pp_median": 264.95,
-   "pp_price": 200.94,
-   "t": "2026-11-24T10:01:04.425858+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599141528": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -13219,5 +13198,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-08T09:31:01.889506+00:00"
+ "updated": "2026-12-08T10:01:07.049709+00:00"
 }
