@@ -8,7 +8,7 @@
   "Aspiradoras": "2026-12-05T18:06:33.526662+00:00",
   "Auriculares": "2026-12-07T09:30:59.168791+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
-  "Bebé": "2026-12-06T19:15:39.814892+00:00",
+  "Bebé": "2026-12-08T12:30:56.104480+00:00",
   "Bricolaje": "2026-12-07T13:01:10.349997+00:00",
   "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
   "Café y cápsulas": "2026-12-08T07:30:57.454100+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T12:27:44.226464+00:00",
+ "next_at": "2026-12-08T12:58:56.765475+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -909,17 +909,6 @@
    "s": "ambas",
    "t": "2026-12-07T13:31:37.748491+00:00",
    "title": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K, Negro",
-   "v": []
-  },
-  "B07FK76SLQ": {
-   "c": "Cargadores y baterías",
-   "d": 54,
-   "e": "🔌",
-   "m": 586,
-   "p": 5.06,
-   "s": "ambas",
-   "t": "2026-11-24T12:01:52.825316+00:00",
-   "title": "Energizer - Recargables, Pack de 4 pilas AAA 500 mAh, precargada, para dispositivos uso frecuente y cientos de recargas, sin sulfatación",
    "v": []
   },
   "B07GN2YXXP": {
@@ -1954,6 +1943,19 @@
    "s": "ambas",
    "t": "2026-12-03T17:16:32.041902+00:00",
    "title": "Vimar K40990 Kit videoportero 7in 1Fam.aliment.multiclavija",
+   "v": []
+  },
+  "B0B8JF4WFB": {
+   "c": "Bebé",
+   "d": 30,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/61nUb0txhdL._AC_UY218_.jpg",
+   "m": 1032,
+   "op": 142.99,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-08T12:33:31.552564+00:00",
+   "title": "Babysense - Monitor para bebés",
    "v": []
   },
   "B0BBR56P9D": {
@@ -5161,6 +5163,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 11
+  "n": 12
  }
 }
