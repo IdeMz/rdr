@@ -10443,7 +10443,7 @@
    "pp_drop": 48,
    "pp_median": 75.0,
    "pp_price": 38.95,
-   "t": "2026-12-05T23:50:31.085398+00:00",
+   "t": "2026-12-08T00:05:29.793213+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12457,24 +12457,24 @@
    "veredicto": "pvpr_inflado"
   },
   "46599143626": {
-   "ahorro_vs_amazon": 28,
+   "ahorro_vs_amazon": -5,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 58.47,
+   "amz_price": 39.95,
    "amz_title": "MEDION S66822 Mini Radio Dab+ portátil con Bluetooth (batería Recargable, Pantalla a Color Regulable, Antena telescópica, Temporizador de Apagado, Despertador, ",
    "asin": "B0DNQM68M5",
    "disponible": true,
    "ean": "4061275233445",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (58.47)",
+   "motivo": "Amazon 39.95 frente a 41.95",
    "name": "Radio MEDION LIFE DAB+, FM Bluetooth 5.3 TFT 1.47 pulgadas Gris S66822",
    "pp_drop": 48,
    "pp_median": 79.99,
    "pp_price": 41.95,
-   "t": "2026-12-05T23:35:28.586427+00:00",
+   "t": "2026-12-08T00:05:29.793213+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46599143712": {
    "ean": "4711377421379",
@@ -12556,7 +12556,7 @@
    "pp_drop": 39,
    "pp_median": 160.95,
    "pp_price": 98.95,
-   "t": "2026-12-05T23:35:28.586427+00:00",
+   "t": "2026-12-08T00:05:29.793213+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13350,14 +13350,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-07T23:50:34.988318+00:00",
+ "night_at": "2026-12-08T00:05:29.793213+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 31,
+  "oferta_real": 30,
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-07T23:50:34.988318+00:00"
+ "updated": "2026-12-08T00:05:29.793213+00:00"
 }
