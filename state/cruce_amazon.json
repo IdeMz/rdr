@@ -9532,7 +9532,7 @@
    "pp_drop": 25,
    "pp_median": 713.95,
    "pp_price": 537.95,
-   "t": "2026-12-06T02:35:23.113852+00:00",
+   "t": "2026-12-08T02:35:26.363458+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9992,24 +9992,24 @@
    }
   },
   "46239687439": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
+   "ahorro_vs_amazon": -18,
+   "amz_low30": 39.0,
    "amz_median": null,
-   "amz_price": 50.0,
+   "amz_price": 38.9,
    "amz_title": "Sony WH-CH530 Auriculares inalambricos Bluetooth - Rosa",
    "asin": "B0HBRN7DTG",
    "disponible": true,
    "ean": "4548736181434",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 77.95 en PowerPlanet, pero en Amazon suele estar a 50.00",
+   "motivo": "Amazon 38.90 frente a 45.96",
    "name": "Sony WH-CH530 Rosa Diadema Bluetooth 6.0 55h Multipunto Auriculares inalámbricos",
    "pp_drop": 41,
    "pp_median": 77.95,
    "pp_price": 45.96,
-   "t": "2026-12-06T02:35:23.113852+00:00",
+   "t": "2026-12-08T02:35:26.363458+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "amazon_mas_barato"
   },
   "46239687452": {
    "ahorro_vs_amazon": 10,
@@ -13251,14 +13251,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-08T02:20:46.497884+00:00",
+ "night_at": "2026-12-08T02:35:26.363458+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 23,
   "oferta_real": 29,
-  "pvpr_inflado": 8,
+  "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-08T02:20:46.497884+00:00"
+ "updated": "2026-12-08T02:35:26.363458+00:00"
 }
