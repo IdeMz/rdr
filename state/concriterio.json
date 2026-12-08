@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-08T17:10:43.674070+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
-  "Droguería": "2026-12-06T21:15:38.879432+00:00",
+  "Droguería": "2026-12-08T20:31:07.830209+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
   "Freidoras de aire": "2026-12-08T18:30:56.081460+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T20:27:30.450991+00:00",
+ "next_at": "2026-12-08T20:58:32.686251+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3987,17 +3987,6 @@
    "title": "Anker eufy C37 cámara vigilancia WiFi Exterior Solar 2K, Cobertura de 360°",
    "v": []
   },
-  "B0GQHGGWHX": {
-   "c": "Televisores",
-   "d": 40,
-   "e": "📺",
-   "m": 602,
-   "p": 299.0,
-   "s": "busqueda",
-   "t": "2026-11-24T20:06:03.698879+00:00",
-   "title": "TCL 55V6D Televisor 55 Pulgadas 4K UHD Smart TV, Fire TV, Alexa Integrado, Dolby Vision & Atmos, Game Master, HDR10+, Control por Voz",
-   "v": []
-  },
   "B0GQL9JZS7": {
    "c": "Smartwatch",
    "d": 27,
@@ -4116,6 +4105,19 @@
    "s": "ofertas",
    "t": "2026-12-05T09:01:50.621842+00:00",
    "title": "Ariel PODS Todo En 1, Detergente Líquido En Cápsulas 35 Lavados, Brisa Limpia (Paquete de 4)",
+   "v": []
+  },
+  "B0H1WHXF4K": {
+   "c": "Droguería",
+   "d": 31,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/81c0cC+IpRL._AC_UL320_.jpg",
+   "m": 1047,
+   "op": 15.98,
+   "p": 10.99,
+   "s": "ofertas",
+   "t": "2026-12-08T20:31:42.766106+00:00",
+   "title": "Ariel Pods PODEROSO Detergente lavadora capsulas, Frescor Alpino, Pack 2x14",
    "v": []
   },
   "B0H28J8BYM": {
@@ -5021,8 +5023,8 @@
    "t": "2026-12-08T07:30:57.454100+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01HZN1O2M": {
-   "t": "2026-12-07T20:20:44.903099+00:00",
+  "B00XA4DDKW": {
+   "t": "2026-12-08T20:31:07.830209+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07KQR9VXG": {
@@ -5043,10 +5045,6 @@
   },
   "B0B5PJ41ZT": {
    "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BN8FKY44": {
-   "t": "2026-12-07T20:20:44.903099+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BPZT9BLL": {
@@ -5088,6 +5086,18 @@
  },
  "renew_day": "2026-12-08",
  "reserve": [
+  {
+   "a": "B0F1DBDTK5",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71wjF+ViC1L._AC_UL320_.jpg",
+   "n": 146,
+   "op": 38.99,
+   "p": 28.99,
+   "r": 4.4,
+   "t": "2026-12-08T20:31:07.830209+00:00",
+   "title": "Ariel Liquido Sensaciones 4x(23+7)"
+  },
   {
    "a": "B0BKVDBGVH",
    "c": "Ciclismo",
@@ -5140,6 +5150,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 26
+  "n": 27
  }
 }
