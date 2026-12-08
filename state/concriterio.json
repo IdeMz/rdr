@@ -64,8 +64,9 @@
   "Zapatillas": "2026-12-07T16:05:41.046933+00:00",
   "eReaders": "2026-12-07T17:35:32.830699+00:00"
  },
- "manual": {
-  "B0G1MFSYJ1": {
+ "manual": {},
+ "manual_queue": [
+  {
    "a": "B0G1MFSYJ1",
    "c": "",
    "e": "",
@@ -74,12 +75,12 @@
    "n": 1,
    "op": null,
    "p": 15.83,
+   "q": "2026-12-08T10:15:41.888291+00:00",
    "r": 4.0,
    "t": "2026-12-08T10:13:54.791974+00:00",
    "title": "MantoLite LED 60,5 cm Lámpara de baño de pared IP44 360° Lámpara de pared moderna para interiores 12W 3CCT Negro mate"
   }
- },
- "manual_queue": [],
+ ],
  "manual_todo": [],
  "next_at": "2026-12-08T10:30:28.528560+00:00",
  "offer": null,
@@ -5165,7 +5166,7 @@
   "pp:46599144946": "2026-12-08T07:01:09.099417+00:00"
  },
  "summary_day": "2026-12-07",
- "tg_offset": 511048256,
+ "tg_offset": 511048258,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
