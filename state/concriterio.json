@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-08T11:01:08.381470+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
-  "Cámaras de seguridad": "2026-12-07T15:35:39.183510+00:00",
+  "Cámaras de seguridad": "2026-12-08T17:10:43.674070+00:00",
   "Decoración navideña": "2026-12-07T12:01:08.022446+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-06T21:15:38.879432+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T17:06:21.118593+00:00",
+ "next_at": "2026-12-08T17:38:07.081021+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -379,17 +379,6 @@
    "s": "ambas",
    "t": "2026-12-03T08:02:03.720898+00:00",
    "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
-   "v": []
-  },
-  "B00BD1DKIE": {
-   "c": "Menaje de cocina",
-   "d": 55,
-   "e": "🍳",
-   "m": 596,
-   "p": 15.79,
-   "s": "busqueda",
-   "t": "2026-11-24T17:01:37.525601+00:00",
-   "title": "WMF Touch - Juego de 2 Cuchillos con Fundas Protectoras, Hojas de Acero Especial con Antiadherente de 13 cm y 9 cm, Color Negro",
    "v": []
   },
   "B00CHHDY66": {
@@ -3960,6 +3949,19 @@
    "title": "Hisense 55U7SE - MiniLED 55 Pulgadas Smart TV 4K, Quantum Dot Color, 144 Hz",
    "v": []
   },
+  "B0GN8XSD2D": {
+   "c": "Cámaras de seguridad",
+   "d": 39,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/71Z04wsEm4L._AC_UL320_.jpg",
+   "m": 1041,
+   "op": 99.0,
+   "p": 59.99,
+   "s": "ambas",
+   "t": "2026-12-08T17:11:13.560088+00:00",
+   "title": "Anker eufy C37 cámara vigilancia WiFi Exterior Solar 2K, Cobertura de 360°",
+   "v": []
+  },
   "B0GQHGGWHX": {
    "c": "Televisores",
    "d": 40,
@@ -5093,18 +5095,6 @@
    "r": 4.4,
    "t": "2026-12-08T14:40:42.481857+00:00",
    "title": "DCA 20V Sierra Circular Mini Inalámbrica Sin Escobillas"
-  },
-  {
-   "a": "B078XY9BB4",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61A5JZluKsL._AC_UL320_.jpg",
-   "n": 16700,
-   "op": 43.99,
-   "p": 31.99,
-   "r": 4.2,
-   "t": "2026-12-08T14:10:41.714249+00:00",
-   "title": "Russell Hobbs Sandwicheras [3 en 1: gofrera, tostadora, grill] Fiesta (750 W, placas antiadherente aptas para lavavajillas, accesorios disponibles (no incluidos): cake pop, donut, churros) 24540-56"
   }
  ],
  "store_skip": {
@@ -5112,16 +5102,16 @@
   "pp:45956991416": "2026-12-08T07:01:09.099417+00:00",
   "pp:45992962773": "2026-12-07T20:50:41.282426+00:00",
   "pp:46009647929": "2026-12-07T21:50:57.103261+00:00",
-  "pp:46186022871": "2026-12-07T17:05:41.273068+00:00",
   "pp:46186023027": "2026-12-07T20:50:41.282426+00:00",
   "pp:46186023354": "2026-12-07T21:50:57.103261+00:00",
   "pp:46239683080": "2026-12-07T20:50:41.282426+00:00",
+  "pp:46239687438": "2026-12-08T17:10:43.674070+00:00",
   "pp:46599139249": "2026-12-08T13:15:41.443793+00:00",
   "pp:46599139460": "2026-12-08T07:01:09.099417+00:00",
-  "pp:46599139704": "2026-12-07T17:05:41.273068+00:00",
+  "pp:46599139704": "2026-12-08T17:10:43.674070+00:00",
   "pp:46599141130": "2026-12-08T13:15:41.443793+00:00",
   "pp:46599141564": "2026-12-07T21:50:57.103261+00:00",
-  "pp:46599143626": "2026-12-07T17:05:41.273068+00:00",
+  "pp:46599144130": "2026-12-08T17:10:43.674070+00:00",
   "pp:46599144946": "2026-12-08T07:01:09.099417+00:00"
  },
  "summary_day": "2026-12-07",
@@ -5132,6 +5122,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 20
+  "n": 21
  }
 }
