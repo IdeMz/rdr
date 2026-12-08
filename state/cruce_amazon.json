@@ -6016,26 +6016,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "38277783220": {
-   "ahorro_vs_amazon": 73,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 289.37,
-   "amz_title": "Jabra Evolve2 65 Auriculares Inalámbricos Monoaurales PC con Cancelación de Ruido - Certificados para Microsoft Teams - Batería de Larga Duración - Adaptador Bl",
-   "asin": "B086LLZZ16",
-   "disponible": true,
-   "ean": "5706991023008",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "73 % por debajo del habitual en Amazon (289.37)",
-   "name": "Jabra Evolve2 65 MS Mono Negro Diadema Bluetooth 5.0 Auriculares inalámbricos",
-   "pp_drop": 24,
-   "pp_median": 102.95,
-   "pp_price": 77.95,
-   "t": "2026-11-24T00:20:32.325848+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "38299124911": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -7161,26 +7141,6 @@
    "t": "2026-11-25T22:50:31.304790+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "45403198935": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 61.01,
-   "amz_title": "Logitech G G213 Prodigy Teclado Gaming",
-   "asin": "B07W6GVS5C",
-   "disponible": true,
-   "ean": "5099206087316",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (61.01)",
-   "name": "Logitech G213 Prodigy RGB LIGHTSYNC QWERTY de membrana Teclado gaming",
-   "pp_drop": 26,
-   "pp_median": 68.95,
-   "pp_price": 50.95,
-   "t": "2026-11-24T00:35:26.329902+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "45403202059": {
    "ean": "0740617349504",
@@ -9768,7 +9728,7 @@
    "pp_drop": 30,
    "pp_median": 395.95,
    "pp_price": 277.95,
-   "t": "2026-12-06T00:35:25.426428+00:00",
+   "t": "2026-12-08T00:35:26.682196+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10570,7 +10530,7 @@
    "pp_drop": 50,
    "pp_median": 59.99,
    "pp_price": 29.95,
-   "t": "2026-12-06T00:35:25.426428+00:00",
+   "t": "2026-12-08T00:35:26.682196+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12908,26 +12868,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46680832971": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": 149.99,
-   "amz_median": null,
-   "amz_price": 126.0,
-   "amz_title": "XIAOMI Clip, auriculares abiertos con clip, 38 h de reproducción, Dorado",
-   "asin": "B0HJYW2GT4",
-   "disponible": true,
-   "ean": "6939093047620",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 126.00 frente a 125.95",
-   "name": "Auriculares Xiaomi Clip Dorado Bluetooth LHDC 5.0 Hi-Res Gold",
-   "pp_drop": 21,
-   "pp_median": 159.0,
-   "pp_price": 125.95,
-   "t": "2026-11-24T00:35:26.329902+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46693747132": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -13303,7 +13243,7 @@
    "pp_drop": 38,
    "pp_median": 149.99,
    "pp_price": 92.95,
-   "t": "2026-12-06T00:20:33.390130+00:00",
+   "t": "2026-12-08T00:35:26.682196+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13350,7 +13290,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-08T00:20:32.311078+00:00",
+ "night_at": "2026-12-08T00:35:26.682196+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13359,5 +13299,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-08T00:20:32.311078+00:00"
+ "updated": "2026-12-08T00:35:26.682196+00:00"
 }
