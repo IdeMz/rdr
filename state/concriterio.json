@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
   "Cámaras de seguridad": "2026-12-08T17:10:43.674070+00:00",
-  "Decoración navideña": "2026-12-07T12:01:08.022446+00:00",
+  "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-06T21:15:38.879432+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T19:30:20.619394+00:00",
+ "next_at": "2026-12-08T19:59:37.651846+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3425,6 +3425,19 @@
    "title": "Lenor Frescor Flores Silvestres 8x700 ml.",
    "v": []
   },
+  "B0FFLP5QRJ": {
+   "c": "Decoración navideña",
+   "d": 42,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/813pJe7KkPL._AC_UL320_.jpg",
+   "m": 1045,
+   "op": 25.99,
+   "p": 15.19,
+   "s": "ofertas",
+   "t": "2026-12-08T19:31:45.828154+00:00",
+   "title": "Cortina de Luces Navidad Exterior，10m 400 LED Cascada Luces de IP44 Impermeable con 8 Modos,Cortina Led Función de Memoria, Temporizador, Decoración para Navidad, Fiesta, Boda",
+   "v": []
+  },
   "B0FFMYSWGN": {
    "c": "Fotografía",
    "d": 32,
@@ -3632,17 +3645,6 @@
    "s": "busqueda",
    "t": "2026-12-01T15:16:29.609108+00:00",
    "title": "EUKANUBA Alimento Seco para Perros de Razas Grandes sin Cereales, 12kg",
-   "v": []
-  },
-  "B0FTTG6JNC": {
-   "c": "Higiene personal",
-   "d": 55,
-   "e": "🪥",
-   "m": 600,
-   "p": 6.75,
-   "s": "ambas",
-   "t": "2026-11-24T19:06:17.190914+00:00",
-   "title": "Oral-B Pro 3D White Clinical Dentífrico Blanqueante, 3x75ml",
    "v": []
   },
   "B0FWCJYML5": {
@@ -5118,6 +5120,8 @@
   "pp:46186023354": "2026-12-07T21:50:57.103261+00:00",
   "pp:46239683080": "2026-12-07T20:50:41.282426+00:00",
   "pp:46239687438": "2026-12-08T17:10:43.674070+00:00",
+  "pp:46265356492": "2026-12-08T19:30:58.510257+00:00",
+  "pp:46599138866": "2026-12-08T19:30:58.510257+00:00",
   "pp:46599139249": "2026-12-08T13:15:41.443793+00:00",
   "pp:46599139460": "2026-12-08T07:01:09.099417+00:00",
   "pp:46599139704": "2026-12-08T17:10:43.674070+00:00",
@@ -5134,6 +5138,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 24
+  "n": 25
  }
 }
