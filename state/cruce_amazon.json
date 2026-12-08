@@ -8855,22 +8855,22 @@
    }
   },
   "46165552203": {
-   "ahorro_vs_amazon": 42,
+   "ahorro_vs_amazon": 34,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 112.99,
+   "amz_price": 99.99,
    "amz_title": "Polycom HP Poly Mission 810 Auricular USB-C Mono con Cancelación Activa de Ruido (ANC), Aíslate del Ruido y Concéntrate, Micrófono con cancelación de Ruido con ",
    "asin": "B0GR5129Y7",
    "disponible": true,
    "ean": "0199642899322",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "42 % por debajo del habitual en Amazon (112.99)",
+   "motivo": "34 % por debajo del habitual en Amazon (99.99)",
    "name": "HP Poly Mission 815 Mono Negro Diadema ANC con micrófono Auriculares",
    "pp_drop": 38,
    "pp_median": 106.99,
    "pp_price": 65.95,
-   "t": "2026-12-06T02:20:32.563284+00:00",
+   "t": "2026-12-08T02:20:46.497884+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12889,24 +12889,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46693748041": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 3,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 66.75,
+   "amz_price": 61.75,
    "amz_title": "Kenwood UBZ-LJ9SET ricetrasmittente Nero, Giallo (KENWOOD UBZ-LJ95 PMR446 RADIO TWIN PACK)",
    "asin": "B0BNBV8HG6",
    "disponible": true,
    "ean": "19048232373",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (66.75)",
+   "motivo": "Amazon 61.75 frente a 59.96",
    "name": "Walkie Talkie Kenwood 32 Canales Pack 2 UBZ-LJ9SET",
    "pp_drop": 39,
    "pp_median": 99.0,
    "pp_price": 59.96,
-   "t": "2026-12-06T02:20:32.563284+00:00",
+   "t": "2026-12-08T02:20:46.497884+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46693748466": {
    "ahorro_vs_amazon": 9,
@@ -13251,14 +13251,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-08T02:05:29.661807+00:00",
+ "night_at": "2026-12-08T02:20:46.497884+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 30,
+  "oferta_real": 29,
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-08T02:05:29.661807+00:00"
+ "updated": "2026-12-08T02:20:46.497884+00:00"
 }
