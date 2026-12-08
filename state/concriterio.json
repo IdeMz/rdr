@@ -67,8 +67,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T18:20:41.078717+00:00",
- "offer": null,
+ "next_at": "2026-12-08T18:30:47.573439+00:00",
+ "offer": {
+  "a": "B0GGRHTZQ5",
+  "m": 1206,
+  "t": "2026-12-08T18:20:47.573439+00:00"
+ },
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -4993,7 +4997,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
