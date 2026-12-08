@@ -4741,6 +4741,13 @@
    "title": "Ariete 00c462800ar0 Hei?luftfritteuse 7 L Antihaftbeschichtung, BpA-Frei, Digitaler Timer, F?r Lebensmittel, Hei?lufT-Funktion, LcD-Display, UmlufT-F",
    "via": "ean"
   },
+  "8003705122697": {
+   "a": "B0CP3SCVL9",
+   "t": "2026-12-08T14:10:41.714249+00:00",
+   "title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
+   "v": 3,
+   "via": "ean"
+  },
   "8004399021167": {
    "a": "",
    "t": "2026-11-14T12:50:38.841046+00:00",
@@ -8206,7 +8213,7 @@
    "pp_drop": 26,
    "pp_median": 897.95,
    "pp_price": 662.95,
-   "t": "2026-12-06T13:30:59.015202+00:00",
+   "t": "2026-12-08T14:10:41.714249+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9829,6 +9836,26 @@
    "t": "2026-11-24T22:50:37.490222+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46239685093": {
+   "ahorro_vs_amazon": 43,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 88.19,
+   "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
+   "asin": "B0CP3SCVL9",
+   "disponible": true,
+   "ean": "8003705122697",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "43 % por debajo del habitual en Amazon (88.19)",
+   "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
+   "pp_drop": 42,
+   "pp_median": 85.95,
+   "pp_price": 49.95,
+   "t": "2026-12-08T14:10:41.714249+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46239685110": {
    "ahorro_vs_amazon": 18,
@@ -12221,26 +12248,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143225": {
-   "ahorro_vs_amazon": 37,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 2991.0,
-   "amz_title": "Microsoft Surface Pro Copilot+ PC for Business - 11th Edition - Tablet - Intel Core Ultra 7 266V / 2.2 GHz - Win 11 Pro - Intel Arc Graphics 140V - 16 GB RAM - ",
-   "asin": "B0F9SQVPDS",
-   "disponible": true,
-   "ean": "0196388446032",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "37 % por debajo del habitual en Amazon (2991.00)",
-   "name": "Tablet Microsoft Surface Pro 11 Intel Core Ultra 7 266V 16GB/512GB 13 pulgadas 120Hz Táctil",
-   "pp_drop": 21,
-   "pp_median": 2393.95,
-   "pp_price": 1886.95,
-   "t": "2026-11-24T14:01:02.613248+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599143226": {
    "ahorro_vs_amazon": 9,
    "amz_low30": 1449.0,
@@ -13248,9 +13255,9 @@
   "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 30,
+  "oferta_real": 31,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-08T13:40:45.617820+00:00"
+ "updated": "2026-12-08T14:10:41.714249+00:00"
 }

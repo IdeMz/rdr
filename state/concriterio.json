@@ -45,7 +45,7 @@
   "Nutrición deportiva": "2026-12-07T18:35:33.447228+00:00",
   "Oficina": "2026-12-07T16:35:33.175111+00:00",
   "Patinetes": "2026-12-07T20:50:41.282426+00:00",
-  "Pequeño electrodoméstico": "2026-12-06T11:30:56.508824+00:00",
+  "Pequeño electrodoméstico": "2026-12-08T14:10:41.714249+00:00",
   "Perfumes": "2026-12-07T19:47:01.626585+00:00",
   "Periféricos": "2026-12-07T13:30:57.335909+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T14:05:52.899560+00:00",
+ "next_at": "2026-12-08T14:39:24.910145+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -591,17 +591,6 @@
    "s": "busqueda",
    "t": "2026-12-01T16:47:11.788706+00:00",
    "title": "L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro Retinol, 30ml",
-   "v": []
-  },
-  "B01HP3C2T6": {
-   "c": "Relojes",
-   "d": 30,
-   "e": "🕰️",
-   "m": 590,
-   "p": 104.3,
-   "s": "ambas",
-   "t": "2026-11-24T14:01:37.836618+00:00",
-   "title": "D-Bear SQ - Reloj de Pulsera de Acero",
    "v": []
   },
   "B01IUP0Y8E": {
@@ -1511,6 +1500,19 @@
    "s": "ofertas",
    "t": "2026-12-07T09:01:51.620300+00:00",
    "title": "Router wifi de malla eero 6+ de Amazon | Con Ethernet de 1 Gb/s, 420 m2 de cobertura y capacidad para conectar más de 75 dispositivos | pack de 3, modelo de 2022",
+   "v": []
+  },
+  "B08ZXNWRVJ": {
+   "c": "Pequeño electrodoméstico",
+   "d": 43,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/71EespxBoZL._AC_UL320_.jpg",
+   "m": 1035,
+   "op": 69.99,
+   "p": 39.99,
+   "s": "ambas",
+   "t": "2026-12-08T14:11:20.793428+00:00",
+   "title": "Mellerware Hotty Parrilla Eléctrica Sandwichera Grill 2200W, Apertura 180º",
    "v": []
   },
   "B093BVQYYM": {
@@ -5083,6 +5085,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B078XY9BB4",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61A5JZluKsL._AC_UL320_.jpg",
+   "n": 16700,
+   "op": 43.99,
+   "p": 31.99,
+   "r": 4.2,
+   "t": "2026-12-08T14:10:41.714249+00:00",
+   "title": "Russell Hobbs Sandwicheras [3 en 1: gofrera, tostadora, grill] Fiesta (750 W, placas antiadherente aptas para lavavajillas, accesorios disponibles (no incluidos): cake pop, donut, churros) 24540-56"
+  },
+  {
    "a": "B095SVKHDX",
    "c": "Salud",
    "e": "🩺",
@@ -5105,18 +5119,6 @@
    "r": 4.8,
    "t": "2026-12-08T11:30:52.648697+00:00",
    "title": "POPPY PLAYTIME TRIPLE PACK - NINTENDO SWITCH"
-  },
-  {
-   "a": "B0CWH3TBGB",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71fhZL4WlIL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 449.99,
-   "p": 329.0,
-   "r": 4.8,
-   "t": "2026-12-08T11:01:08.381470+00:00",
-   "title": "LEGO Technic McLaren P1 42172"
   }
  ],
  "store_skip": {
@@ -5144,6 +5146,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 14
+  "n": 15
  }
 }
