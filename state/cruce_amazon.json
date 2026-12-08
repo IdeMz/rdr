@@ -7227,26 +7227,6 @@
     ]
    }
   },
-  "45403204187": {
-   "ahorro_vs_amazon": 48,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 261.02,
-   "amz_title": "Rokid Station 2 - Dispositivo de computación espacial portátil para gafas Rokid AR Max 2, 8 GB de RAM, 128 GB de almacenamiento, batería de 5000 mAh, Wi-Fi 6, B",
-   "asin": "B0H2DMTC5Z",
-   "disponible": true,
-   "ean": "6976057790239",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "48 % por debajo del habitual en Amazon (261.02)",
-   "name": "Rokid Station 2 8GB/128GB Controlador AR 128GB Snapdragon AR 5h",
-   "pp_drop": 20,
-   "pp_median": 168.95,
-   "pp_price": 135.96,
-   "t": "2026-11-24T00:50:33.890785+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45410578654": {
    "ahorro_vs_amazon": 15,
    "amz_low30": null,
@@ -10255,22 +10235,22 @@
    "veredicto": "sin_precio"
   },
   "46247662350": {
-   "ahorro_vs_amazon": -42,
+   "ahorro_vs_amazon": -76,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 98.93,
+   "amz_price": 79.99,
    "amz_title": "HyperX Cloud III, Auriculares Gaming con Cable, Para PC, PS5, Xbox",
    "asin": "B0DQQT2ZS3",
    "disponible": true,
    "ean": "0198122306930",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 98.93 frente a 140.95",
+   "motivo": "Amazon 79.99 frente a 140.95",
    "name": "HyperX Cloud III Diadema con micrófono Boom extraíble Auriculares gaming",
    "pp_drop": 34,
    "pp_median": 212.95,
    "pp_price": 140.95,
-   "t": "2026-12-06T00:35:25.426428+00:00",
+   "t": "2026-12-08T00:50:33.921851+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13290,7 +13270,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-08T00:35:26.682196+00:00",
+ "night_at": "2026-12-08T00:50:33.921851+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13299,5 +13279,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-08T00:35:26.682196+00:00"
+ "updated": "2026-12-08T00:50:33.921851+00:00"
 }
