@@ -6737,26 +6737,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "44113598070": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": 379.86,
-   "amz_price": 356.97,
-   "amz_title": "ASUS ROG Strix GS-BE18000 - Router WiFi 7 tribanda",
-   "asin": "B0FBWRZMQ6",
-   "disponible": true,
-   "ean": "4711387880555",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (379.86)",
-   "name": "ASUS ROG Strix GS-BE18000 WiFi 7 18000 Mbps Router de Triple Banda Gaming",
-   "pp_drop": 17,
-   "pp_median": 378.98,
-   "pp_price": 315.99,
-   "t": "2026-11-24T01:05:24.134016+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "44246461455": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12538,7 +12518,7 @@
    "pp_drop": 39,
    "pp_median": 117.95,
    "pp_price": 71.95,
-   "t": "2026-12-06T01:05:36.683748+00:00",
+   "t": "2026-12-08T01:20:32.009854+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12750,7 +12730,7 @@
    "pp_drop": 49,
    "pp_median": 60.95,
    "pp_price": 30.95,
-   "t": "2026-12-06T01:05:36.683748+00:00",
+   "t": "2026-12-08T01:20:32.009854+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13270,7 +13250,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-08T00:50:33.921851+00:00",
+ "night_at": "2026-12-08T01:20:32.009854+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13279,5 +13259,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 8
  },
- "updated": "2026-12-08T00:50:33.921851+00:00"
+ "updated": "2026-12-08T01:20:32.009854+00:00"
 }
