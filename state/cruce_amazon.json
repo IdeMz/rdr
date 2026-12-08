@@ -10206,11 +10206,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
-   "pista": "2252148 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2336704 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 82.95,
    "pp_price": 34.94,
-   "t": "2026-12-07T23:35:35.506884+00:00",
+   "t": "2026-12-08T05:50:34.689015+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10648,11 +10648,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1733849 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1709054 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-07T23:35:35.506884+00:00",
+   "t": "2026-12-08T05:50:34.689015+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11444,27 +11444,6 @@
    "t": "2026-12-07T01:20:33.780083+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599141412": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Silicon Power 4TB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5\" 7mm (0.28\") Internal Solid State Drive",
-   "asin": "B0BVLRFFWQ",
-   "disponible": true,
-   "ean": "4713436150800",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "SSD Silicon Power Ace A55 4TB 2.5 pulgadas SATA III Negro",
-   "pista": "1930816 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 25,
-   "pp_median": 553.95,
-   "pp_price": 416.95,
-   "t": "2026-11-24T05:50:32.257961+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "46599141430": {
    "ahorro_vs_amazon": 21,
@@ -13252,7 +13231,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-08T05:20:38.169499+00:00",
+ "night_at": "2026-12-08T05:50:34.689015+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13261,5 +13240,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-08T05:20:38.169499+00:00"
+ "updated": "2026-12-08T05:50:34.689015+00:00"
 }
