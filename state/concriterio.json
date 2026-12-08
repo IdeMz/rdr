@@ -24,7 +24,7 @@
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-08T20:31:07.830209+00:00",
-  "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
+  "Fitness en casa": "2026-12-08T21:30:56.331674+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
   "Freidoras de aire": "2026-12-08T18:30:56.081460+00:00",
   "Gaming": "2026-12-07T17:05:41.273068+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T21:26:25.452099+00:00",
+ "next_at": "2026-12-08T21:59:24.629940+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1057,17 +1057,6 @@
    "s": "busqueda",
    "t": "2026-11-27T07:31:29.004730+00:00",
    "title": "Cecotec Aspirador de Mano Conga Immortal ExtremeSuction 22,2 V Animal Hand. 22,2 V. Potente. para sólidos y líquidos. Accesorio para Mascotas, casa y Coche. Tecnología ciclónica. Autonomía 25 min.",
-   "v": []
-  },
-  "B07V8HGM7T": {
-   "c": "Accesorios de móvil",
-   "d": 41,
-   "e": "🤳",
-   "m": 604,
-   "p": 7.66,
-   "s": "ambas",
-   "t": "2026-11-24T21:06:09.621884+00:00",
-   "title": "JOTO Funda Impermeable Móvil [2 Unidades], Funda Acuática IPX8 con Cuerda Ajustable para iPhone 17/16/15/14/13/12 Air/Pro MAX, Galaxy S20+/S10e, Huawei y Otros Móviles hasta 7\" -Negro",
    "v": []
   },
   "B07VGS3QVB": {
@@ -3107,6 +3096,19 @@
    "title": "Lenor Perlas de Perfume para la Ropa, Unstoppables Fresh 735g",
    "v": []
   },
+  "B0DTK1P8MF": {
+   "c": "Fitness en casa",
+   "d": 36,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/71BLPa4LFrL._AC_UL320_.jpg",
+   "m": 1049,
+   "op": 39.0,
+   "p": 25.02,
+   "s": "ofertas",
+   "t": "2026-12-08T21:31:32.885854+00:00",
+   "title": "PROIRON Esterilla Yoga,Grosor 10/15mm,Ideal para Ejercicio,183x66/61cm",
+   "v": []
+  },
   "B0DTQF1MQT": {
    "c": "Domótica",
    "d": 50,
@@ -5073,10 +5075,6 @@
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
   },
-  "B0HNNXH8ZB": {
-   "t": "2026-12-01T21:20:48.448121+00:00",
-   "why": "alta hace 29 dias"
-  },
   "B0HNZSMGSH": {
    "t": "2026-12-04T07:30:55.571395+00:00",
    "why": "alta hace 29 dias"
@@ -5088,6 +5086,18 @@
  },
  "renew_day": "2026-12-08",
  "reserve": [
+  {
+   "a": "B0DM6JN33F",
+   "c": "Fitness en casa",
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/71EhT3gPpNL._AC_UL320_.jpg",
+   "n": 1100,
+   "op": 21.99,
+   "p": 16.49,
+   "r": 4.6,
+   "t": "2026-12-08T21:30:56.331674+00:00",
+   "title": "Amazon Basics 1/4 Inch Thick TPE Exercise Yoga Mat with Carrying Strap"
+  },
   {
    "a": "B0F1DBDTK5",
    "c": "Droguería",
@@ -5111,18 +5121,6 @@
    "r": 4.5,
    "t": "2026-12-08T19:01:10.924568+00:00",
    "title": "Calcetines Hombre Running, Deporte Algodon Con Acolchado 6 Pares"
-  },
-  {
-   "a": "B0H7K2NZJ5",
-   "c": "Freidoras de aire",
-   "e": "🍟",
-   "img": "https://m.media-amazon.com/images/I/71uU67Gt4yL._AC_UY218_.jpg",
-   "n": 176,
-   "op": 189.99,
-   "p": 149.99,
-   "r": 4.7,
-   "t": "2026-12-08T18:30:56.081460+00:00",
-   "title": "Bosch, Air Fryer Serie 4 Doble Cesta 10l, negro, MAFD490B0"
   }
  ],
  "store_skip": {
@@ -5151,6 +5149,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 28
+  "n": 29
  }
 }
