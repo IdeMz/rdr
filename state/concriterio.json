@@ -54,7 +54,7 @@
   "Redes y wifi": "2026-12-07T09:01:16.944915+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
-  "Salud": "2026-12-05T13:01:05.502475+00:00",
+  "Salud": "2026-12-08T12:01:08.708361+00:00",
   "Smartwatch": "2026-12-07T14:29:18.687357+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
   "Tablets": "2026-12-07T17:35:32.830699+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T11:59:23.895402+00:00",
+ "next_at": "2026-12-08T12:27:44.226464+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2569,17 +2569,6 @@
    "title": "Fikwot FX815 SSD Interno 512GB Serie 2.5 SATA III, 6GB/s, hasta 560MB/s",
    "v": []
   },
-  "B0CX9CT3ZF": {
-   "c": "Monitores",
-   "d": 31,
-   "e": "🖥️",
-   "m": 585,
-   "p": 68.51,
-   "s": "busqueda",
-   "t": "2026-11-24T11:31:45.312179+00:00",
-   "title": "PHILIPS 24E1N1100A Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, Altavoces, (1920x1080 HDMI 1x 1.4) Negro",
-   "v": []
-  },
   "B0CXJ6R5RP": {
    "c": "Menaje de cocina",
    "d": 46,
@@ -3252,6 +3241,19 @@
    "s": "ofertas",
    "t": "2026-12-01T19:51:27.968212+00:00",
    "title": "HUTT S7 Robot Limpiacristales 6500Pa Pulverización Automática",
+   "v": []
+  },
+  "B0F1ZXKZ17": {
+   "c": "Salud",
+   "d": 14,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/71Aq1TTs86L._AC_UL320_.jpg",
+   "m": 1031,
+   "op": 15.99,
+   "p": 13.71,
+   "s": "ofertas",
+   "t": "2026-12-08T12:02:17.054819+00:00",
+   "title": "Healthtree JKS50B Pulsioxímetro de Dedo, Oximetro dedo con PI",
    "v": []
   },
   "B0F2B1M9TB": {
@@ -5096,6 +5098,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B095SVKHDX",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/615pB8g0CdL._AC_UL320_.jpg",
+   "n": 2400,
+   "op": 29.99,
+   "p": 24.99,
+   "r": 4.2,
+   "t": "2026-12-08T12:01:08.708361+00:00",
+   "title": "Pulsioxímetro de Dedo FARMAQO con App Bluetooth iOS Android – Medidor de Oxígeno en Sangre SpO2 y Pulso, Índice de Perfusión, Pantalla OLED, Oxímetro Profesional Certificado CE con Alarma y Funda"
+  },
+  {
    "a": "B0DN6G6FJP",
    "c": "Videojuegos",
    "e": "🎮",
@@ -5118,18 +5132,6 @@
    "r": 4.8,
    "t": "2026-12-08T11:01:08.381470+00:00",
    "title": "LEGO Technic McLaren P1 42172"
-  },
-  {
-   "a": "B0DFYMC4F2",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/619tLvvVbbL._AC_UL320_.jpg",
-   "n": 2600,
-   "op": 59.99,
-   "p": 49.99,
-   "r": 4.2,
-   "t": "2026-12-08T08:30:59.972018+00:00",
-   "title": "TYMO STYLUX Cepillo Térmico, Cepillo Redondo Caliente Cerámica de 43 mm para Crear Rizos Naturales, Cepillo Rizador de un Solo Paso para Cabello Suelto y Voluminoso, Thermal Brush para dar Volumen"
   }
  ],
  "store_skip": {
@@ -5159,6 +5161,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 10
+  "n": 11
  }
 }
