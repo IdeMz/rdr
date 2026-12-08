@@ -7009,22 +7009,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45185399949": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 14,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 134.5,
+   "amz_price": 131.93,
    "amz_title": "Marshall Emberton II Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 30 Horas de Tiempo de reproducción ",
    "asin": "B09XXW54QG",
    "disponible": true,
    "ean": "7340055391368",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (134.50)",
+   "motivo": "14 % por debajo del habitual en Amazon (131.93)",
    "name": "Marshall Emberton II Negro 20W IP67 Altavoz Bluetooth 5.1",
    "pp_drop": 33,
    "pp_median": 169.0,
    "pp_price": 112.95,
-   "t": "2026-12-06T14:45:38.141847+00:00",
+   "t": "2026-12-08T16:10:44.558001+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -7215,22 +7215,22 @@
    }
   },
   "45410578654": {
-   "ahorro_vs_amazon": 15,
+   "ahorro_vs_amazon": 7,
    "amz_low30": null,
-   "amz_median": 65.59,
-   "amz_price": 55.99,
+   "amz_median": 59.99,
+   "amz_price": 55.0,
    "amz_title": "ASUS RT-AX52 Pro (AX3000) - Router Extensible WiFi 6 de Doble Banda, Instant Guard, programación de Control Parental, VPN integrada, Compatible con AiMesh",
    "asin": "B0F54HFLCR",
    "disponible": true,
    "ean": "4711387891971",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 55.99 frente a 55.99",
+   "motivo": "Amazon 55.00 frente a 55.99",
    "name": "ASUS RT-AX52 Pro AX3000 WiFi 6 compatible con AiMesh 4 puertos Gigabit 4 antenas Router de doble banda",
    "pp_drop": 38,
    "pp_median": 89.99,
    "pp_price": 55.99,
-   "t": "2026-12-06T14:45:38.141847+00:00",
+   "t": "2026-12-08T16:10:44.558001+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11076,26 +11076,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46599139975": {
-   "ahorro_vs_amazon": -5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 647.72,
-   "amz_title": "BenQ Monitor PD3205UA 32\" IPS HDR10 LCD Flicker Free 60 Hz",
-   "asin": "B0BS43H3HX",
-   "disponible": true,
-   "ean": "4718755090394",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 647.72 frente a 681.96",
-   "name": "BenQ PD3205UA Negro 31,5 pulgadas 4K IPS 5ms FreeSync Monitor",
-   "pp_drop": 23,
-   "pp_median": 883.95,
-   "pp_price": 681.96,
-   "t": "2026-11-24T16:01:07.815808+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599140093": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -11849,26 +11829,6 @@
    "t": "2026-11-26T05:09:49.693601+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599142703": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": 186.3,
-   "amz_median": 195.0,
-   "amz_price": 175.0,
-   "amz_title": "TCL A65K Barra de Sonido 3.1.2ch con Subwoofer Inalámbrico, Dolby Atmos",
-   "asin": "B0H32W1VGZ",
-   "disponible": true,
-   "ean": "5901292531508",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 175.00 frente a 195.00",
-   "name": "Barra de Sonido TCL A65K Dolby Atmos DTS:X 3.1.2 Subwoofer Inalámbrico Titanio",
-   "pp_drop": 28,
-   "pp_median": 269.0,
-   "pp_price": 195.0,
-   "t": "2026-11-24T16:01:07.815808+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599142764": {
    "ahorro_vs_amazon": 16,
@@ -13267,5 +13227,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-08T15:40:44.915913+00:00"
+ "updated": "2026-12-08T16:10:44.558001+00:00"
 }
