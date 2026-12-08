@@ -26,7 +26,7 @@
   "Droguería": "2026-12-06T21:15:38.879432+00:00",
   "Fitness en casa": "2026-12-05T12:31:03.053410+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
-  "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
+  "Freidoras de aire": "2026-12-08T18:30:56.081460+00:00",
   "Gaming": "2026-12-07T17:05:41.273068+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T18:30:47.573439+00:00",
+ "next_at": "2026-12-08T18:59:57.617687+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2587,6 +2587,19 @@
    "title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 GB | Resistente al Agua | Blanco",
    "v": []
   },
+  "B0CZY23DYB": {
+   "c": "Freidoras de aire",
+   "d": 37,
+   "e": "🍟",
+   "img": "https://m.media-amazon.com/images/I/71qc7hj-ZIL._AC_UY218_.jpg",
+   "m": 1043,
+   "op": 269.99,
+   "p": 169.99,
+   "s": "ofertas",
+   "t": "2026-12-08T18:34:08.949535+00:00",
+   "title": "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
+   "v": []
+  },
   "B0D3JFVGFV": {
    "c": "Auriculares",
    "d": 46,
@@ -4996,10 +5009,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00709HL8S": {
    "t": "2026-12-08T07:30:57.454100+00:00",
@@ -5069,6 +5079,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0H7K2NZJ5",
+   "c": "Freidoras de aire",
+   "e": "🍟",
+   "img": "https://m.media-amazon.com/images/I/71uU67Gt4yL._AC_UY218_.jpg",
+   "n": 176,
+   "op": 189.99,
+   "p": 149.99,
+   "r": 4.7,
+   "t": "2026-12-08T18:30:56.081460+00:00",
+   "title": "Bosch, Air Fryer Serie 4 Doble Cesta 10l, negro, MAFD490B0"
+  },
+  {
    "a": "B0GGRHTZQ5",
    "c": "Monitores",
    "e": "🖥️",
@@ -5079,18 +5101,6 @@
    "r": 4.5,
    "t": "2026-12-08T15:40:44.915913+00:00",
    "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS"
-  },
-  {
-   "a": "B0DLWFPPRP",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/71StqFXbd6L._AC_UL320_.jpg",
-   "n": 308,
-   "op": 99.99,
-   "p": 72.19,
-   "r": 4.4,
-   "t": "2026-12-08T14:40:42.481857+00:00",
-   "title": "DCA 20V Sierra Circular Mini Inalámbrica Sin Escobillas"
   }
  ],
  "store_skip": {
@@ -5118,6 +5128,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 22
+  "n": 23
  }
 }
