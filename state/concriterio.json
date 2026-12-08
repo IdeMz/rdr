@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-08T15:10:44.489569+00:00",
   "Proyectores": "2026-12-08T13:40:45.617820+00:00",
-  "Redes y wifi": "2026-12-07T09:01:16.944915+00:00",
+  "Redes y wifi": "2026-12-08T20:01:05.150010+00:00",
   "Relojes": "2026-12-05T11:30:58.889192+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-08T12:01:08.708361+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T19:59:37.651846+00:00",
+ "next_at": "2026-12-08T20:27:30.450991+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1775,6 +1775,19 @@
    "s": "ambas",
    "t": "2026-11-26T14:31:27.848764+00:00",
    "title": "PONY DANCE Cortinas Dormitorio Cortas Blancas, 140x160cm(AnxAl)",
+   "v": []
+  },
+  "B09X3FTL7F": {
+   "c": "Redes y wifi",
+   "d": 47,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/71DyyPvz9wL._AC_UY218_.jpg",
+   "m": 1046,
+   "op": 39.9,
+   "p": 21.11,
+   "s": "ofertas",
+   "t": "2026-12-08T20:01:50.333000+00:00",
+   "title": "TP-Link Archer TX20U Plus - Adaptador WiFi 6 USB, AX1800 Doble Banda",
    "v": []
   },
   "B09X7CXWQQ": {
@@ -3567,17 +3580,6 @@
    "title": "Nueva Amazon Alexa Tablet 12 Pro, 8 GB de RAM, 128 GB, pantalla Nanomatte 2.8K de 12″, batería para todo el día, con Google Play, diseñada para Alexa+, Grafito",
    "v": []
   },
-  "B0FN7STVNH": {
-   "c": "Cafeteras",
-   "d": 38,
-   "e": "☕",
-   "m": 601,
-   "p": 449.0,
-   "s": "ambas",
-   "t": "2026-11-24T19:36:14.765301+00:00",
-   "title": "Sage Barista Express, Cafetera con Molinillo, Acero Inoxidable Cepillado",
-   "v": []
-  },
   "B0FNMRXRNF": {
    "c": "Gatos",
    "d": 19,
@@ -5138,6 +5140,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 25
+  "n": 26
  }
 }
