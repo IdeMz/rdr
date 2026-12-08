@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T18:05:46.367696+00:00",
+ "next_at": "2026-12-08T18:20:41.078717+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -4740,19 +4740,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3IH2xYV",
    "v": []
   },
-  "ae:1005013118388153": {
-   "auto": true,
-   "c": "",
-   "d": 12,
-   "e": "",
-   "m": 598,
-   "p": 18.17,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-24T18:01:08.415530+00:00",
-   "title": "Bloques de Construcción de Mini Auto de Carreras Fantasma, 562 Piezas, MOC RetroAmbulancia, Ladrillos para Armar, Juguete DIY para Adultos, Regalo de Halloween,",
-   "u": "https://s.click.aliexpress.com/e/_c3WdVZFT",
-   "v": []
-  },
   "ae:1005013483757892": {
    "auto": true,
    "c": "",
@@ -5005,7 +4992,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00709HL8S": {
    "t": "2026-12-08T07:30:57.454100+00:00",
