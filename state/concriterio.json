@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T12:58:56.765475+00:00",
+ "next_at": "2026-12-08T13:11:13.135326+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1877,17 +1877,6 @@
    "s": "ambas",
    "t": "2026-11-26T09:31:31.735706+00:00",
    "title": "Anker 511 Nano 3 Cargador USB-C GaN 30W Carga Rapida",
-   "v": []
-  },
-  "B0B3RZDXLT": {
-   "c": "Patinetes",
-   "d": 32,
-   "e": "🛴",
-   "m": 587,
-   "p": 189.0,
-   "s": "ambas",
-   "t": "2026-11-24T12:35:57.131346+00:00",
-   "title": "Segway-Ninebot C2 Pro E, Patinete Eléctrico para niños y Adolescentes, máximo 16 km/h, 17 km de autonomía, 3 Modos de conducción",
    "v": []
   },
   "B0B4KCSZ2M": {
@@ -4994,7 +4983,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00709HL8S": {
    "t": "2026-12-08T07:30:57.454100+00:00",
@@ -5028,16 +5020,8 @@
    "t": "2026-12-08T08:30:59.972018+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BVBPSBYM": {
-   "t": "2026-12-07T12:31:07.227800+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CN3V1LSZ": {
    "t": "2026-12-07T16:05:41.046933+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CQ88HHN4": {
-   "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F2G9XTPL": {
@@ -5054,10 +5038,6 @@
   },
   "B0F38DVHZZ": {
    "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FVYD6M3H": {
-   "t": "2026-12-07T12:31:07.227800+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0G1NHVHPF": {
