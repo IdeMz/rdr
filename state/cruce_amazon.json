@@ -8978,24 +8978,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46186023027": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 0,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 251.42,
+   "amz_price": 212.38,
    "amz_title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
    "asin": "B0CS9P4QQK",
    "disponible": true,
    "ean": "4251538816922",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (251.42)",
+   "motivo": "Amazon 212.38 frente a 211.96",
    "name": "Intel Core i5-14600T Tray 14 Núcleos LGA1700 20 hilos 5,1GHz Procesador",
    "pp_drop": 30,
    "pp_median": 300.95,
    "pp_price": 211.96,
-   "t": "2026-12-06T10:30:57.236297+00:00",
+   "t": "2026-12-08T14:40:42.481857+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46186023051": {
    "ahorro_vs_amazon": 54,
@@ -13221,11 +13221,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Adaptador Bluetooth FiiO 85mW Negro UTWS17",
-   "pista": "1545761 bytes; 7 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "1533992 bytes; 7 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 299.0,
    "pp_price": 208.95,
-   "t": "2026-12-08T08:30:59.972018+00:00",
+   "t": "2026-12-08T14:40:42.481857+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13252,12 +13252,12 @@
  },
  "night_at": "2026-12-08T05:50:34.689015+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 31,
+  "oferta_real": 30,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-08T14:10:41.714249+00:00"
+ "updated": "2026-12-08T14:40:42.481857+00:00"
 }

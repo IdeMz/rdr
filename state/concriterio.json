@@ -29,7 +29,7 @@
   "Freidoras de aire": "2026-12-04T18:35:48.386879+00:00",
   "Gaming": "2026-12-07T17:05:41.273068+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
-  "Herramientas": "2026-12-06T18:00:59.519486+00:00",
+  "Herramientas": "2026-12-08T14:40:42.481857+00:00",
   "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
   "Iluminación": "2026-12-07T10:01:05.169163+00:00",
   "Impresoras": "2026-12-08T09:01:06.155826+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-08T14:39:24.910145+00:00",
+ "next_at": "2026-12-08T15:07:10.497442+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -808,17 +808,6 @@
    "s": "busqueda",
    "t": "2026-12-06T15:31:27.388135+00:00",
    "title": "Mochila Lenovo casual para equipos portátiles de 39,6 cm (15,6\") B210 (Color Gris)",
-   "v": []
-  },
-  "B076CZ6DHR": {
-   "c": "Jardín",
-   "d": 25,
-   "e": "🌱",
-   "m": 591,
-   "p": 60.03,
-   "s": "ambas",
-   "t": "2026-11-24T14:31:28.782985+00:00",
-   "title": "Netro Sprite 6 Zone Programador Riego WiFi Para Césped Con App, Con 24 CA",
    "v": []
   },
   "B0771ND3VV": {
@@ -1754,6 +1743,19 @@
    "s": "busqueda",
    "t": "2026-11-30T07:01:34.133899+00:00",
    "title": "Manfrotto PIXI Minitrípode, para Cámaras CSC,DSLR de Nivel de Entrada, Material Adapto, Negro, MTPIXIMII-B",
+   "v": []
+  },
+  "B09K7NSGKX": {
+   "c": "Herramientas",
+   "d": 25,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/71Uw2kuNZRL._AC_UL320_.jpg",
+   "m": 1036,
+   "op": 79.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-08T14:41:17.121596+00:00",
+   "title": "CEEPUY 2x4000mAh Mini Motosierra Batería, 6 Pulgadas, sierra electrica podar arboles 880W Eléctrica, Minimotosierras de Batería, Sierra de Mano Pequeña para Podar Árboles y Jardín",
    "v": []
   },
   "B09N3KK8KH": {
@@ -5085,6 +5087,18 @@
  "renew_day": "2026-12-08",
  "reserve": [
   {
+   "a": "B0DLWFPPRP",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/71StqFXbd6L._AC_UL320_.jpg",
+   "n": 308,
+   "op": 99.99,
+   "p": 72.19,
+   "r": 4.4,
+   "t": "2026-12-08T14:40:42.481857+00:00",
+   "title": "DCA 20V Sierra Circular Mini Inalámbrica Sin Escobillas"
+  },
+  {
    "a": "B078XY9BB4",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5107,18 +5121,6 @@
    "r": 4.2,
    "t": "2026-12-08T12:01:08.708361+00:00",
    "title": "Pulsioxímetro de Dedo FARMAQO con App Bluetooth iOS Android – Medidor de Oxígeno en Sangre SpO2 y Pulso, Índice de Perfusión, Pantalla OLED, Oxímetro Profesional Certificado CE con Alarma y Funda"
-  },
-  {
-   "a": "B0DN6G6FJP",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/71R010yUWaL._AC_UL320_.jpg",
-   "n": 601,
-   "op": 39.99,
-   "p": 28.27,
-   "r": 4.8,
-   "t": "2026-12-08T11:30:52.648697+00:00",
-   "title": "POPPY PLAYTIME TRIPLE PACK - NINTENDO SWITCH"
   }
  ],
  "store_skip": {
@@ -5146,6 +5148,6 @@
  },
  "x_copy": {
   "day": "2026-12-08",
-  "n": 15
+  "n": 16
  }
 }
