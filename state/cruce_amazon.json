@@ -948,6 +948,13 @@
    "title": "ViewSonic VX2758A-2K-PRO QHD - Monitor de Juego (IPS, Plano, 27\", sin Marco, 1 ms, MPRT 170 Hz, 2 HDMI, DisplayPort, HDR10)",
    "via": "nombre"
   },
+  "0766907028775": {
+   "a": "B0D459PVH5",
+   "t": "2026-12-09T11:30:54.730349+00:00",
+   "title": "ViewSonic VG2409U-2 Monitor IPS sin marco FHD de 24 pulgadas con 2 HDMI, entrada DisplayPort, salida DisplayPort, USB tipo C, RJ45 Ethernet, USB, cadena de marg",
+   "v": 3,
+   "via": "ean"
+  },
   "0766907033052": {
    "a": "B0F8MHRHLP",
    "t": "2026-11-14T11:40:39.802795+00:00",
@@ -11024,6 +11031,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140266": {
+   "ahorro_vs_amazon": 37,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 213.89,
+   "amz_title": "ViewSonic VG2409U-2 Monitor IPS sin marco FHD de 24 pulgadas con 2 HDMI, entrada DisplayPort, salida DisplayPort, USB tipo C, RJ45 Ethernet, USB, cadena de marg",
+   "asin": "B0D459PVH5",
+   "disponible": true,
+   "ean": "0766907028775",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "37 % por debajo del habitual en Amazon (213.89)",
+   "name": "Monitor ViewSonic 23,8 pulgadas Full HD IPS 100Hz 4 ms Negro VG2409-MHDU-2",
+   "pp_drop": 39,
+   "pp_median": 220.62,
+   "pp_price": 134.95,
+   "t": "2026-12-09T11:30:54.730349+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599140294": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -11263,7 +11290,7 @@
    "pp_drop": 40,
    "pp_median": 967.95,
    "pp_price": 581.95,
-   "t": "2026-12-07T11:01:14.956352+00:00",
+   "t": "2026-12-09T11:30:54.730349+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13023,9 +13050,9 @@
   "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 31,
+  "oferta_real": 32,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T11:01:14.488074+00:00"
+ "updated": "2026-12-09T11:30:54.730349+00:00"
 }

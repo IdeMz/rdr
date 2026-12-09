@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-08T10:01:07.049709+00:00",
   "Accesorios de móvil": "2026-12-08T16:10:44.558001+00:00",
-  "Afeitado y depilación": "2026-12-07T14:01:11.369430+00:00",
+  "Afeitado y depilación": "2026-12-09T11:30:54.730349+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T11:29:03.123017+00:00",
+ "next_at": "2026-12-09T11:58:27.806664+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2962,17 +2962,6 @@
    "title": "Proyector Portátil 2026 Upgraded 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4",
    "v": []
   },
-  "B0DHSD9VPK": {
-   "c": "Lego",
-   "d": 30,
-   "e": "🧱",
-   "m": 616,
-   "p": 18.85,
-   "s": "ofertas",
-   "t": "2026-11-25T11:01:51.929400+00:00",
-   "title": "LEGO Speed Champions Coche de Carreras Williams Racing FW46 F1 77249",
-   "v": []
-  },
   "B0DMZZ9ZLZ": {
    "c": "Impresoras",
    "d": 10,
@@ -3384,6 +3373,19 @@
    "s": "busqueda",
    "t": "2026-12-02T10:31:43.989165+00:00",
    "title": "TCL 43T69C 43 Pulgadas QLED 4K HDR10+ Smart TV, Google TV, Dolby Atmos",
+   "v": []
+  },
+  "B0F9X5JCM2": {
+   "c": "Afeitado y depilación",
+   "d": 53,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81ElqWkHxZL._AC_UL320_.jpg",
+   "m": 1061,
+   "op": 149.99,
+   "p": 69.99,
+   "s": "ambas",
+   "t": "2026-12-09T11:31:28.324427+00:00",
+   "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-N1650SI, Negro",
    "v": []
   },
   "B0FB9NLXXZ": {
@@ -5079,6 +5081,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B0DQWQJ1MY",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81hwEmN3e7L._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 79.99,
+   "p": 39.99,
+   "r": 4.4,
+   "t": "2026-12-09T11:30:54.730349+00:00",
+   "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro"
+  },
+  {
    "a": "B0DNFVCY1K",
    "c": "Nutrición deportiva",
    "e": "💪",
@@ -5116,6 +5130,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 9
+  "n": 10
  }
 }
