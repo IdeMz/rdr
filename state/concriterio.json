@@ -55,19 +55,19 @@
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-08T12:01:08.708361+00:00",
-  "Smartwatch": "2026-12-07T14:29:18.687357+00:00",
+  "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
   "Tablets": "2026-12-09T09:01:10.781468+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
   "Videojuegos": "2026-12-08T11:30:52.648697+00:00",
-  "Zapatillas": "2026-12-07T16:05:41.046933+00:00",
+  "Zapatillas": "2026-12-09T12:01:07.310851+00:00",
   "eReaders": "2026-12-09T08:01:06.468362+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T11:58:27.806664+00:00",
+ "next_at": "2026-12-09T12:28:39.783082+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -308,17 +308,6 @@
    "s": "ambas",
    "t": "2026-11-26T16:01:30.722327+00:00",
    "title": "HUDORA BigWheel Scooter 205 I Scooter Robusto de Aluminio I Scooter Urbano Regulable en Altura y Plegable I Scooter para niños y Adultos de hasta 100 kg I Scooter a Pedales con Pata de Cabra",
-   "v": []
-  },
-  "B00531AOZM": {
-   "c": "Herramientas",
-   "d": 42,
-   "e": "🔧",
-   "m": 617,
-   "p": 165.79,
-   "s": "busqueda",
-   "t": "2026-11-25T11:31:33.850805+00:00",
-   "title": "Bosch PRO Sierra sable GSA 1300 PCE",
    "v": []
   },
   "B005U94N9A": {
@@ -4218,6 +4207,19 @@
    "title": "Ateroll Calefactor Bajo Consumo 1500 W, Oscilación 75°, 3 Modos",
    "v": []
   },
+  "B0H5KDLK7M": {
+   "c": "Smartwatch",
+   "d": 19,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/61jx59P9t4L._AC_UL320_.jpg",
+   "m": 1062,
+   "op": 69.99,
+   "p": 56.9,
+   "s": "ambas",
+   "t": "2026-12-09T12:02:17.583836+00:00",
+   "title": "Xiaomi Redmi Watch 6 Lite, hasta 18 días de autonomía, Negro",
+   "v": []
+  },
   "B0H6MCJG9F": {
    "c": "Smartwatch",
    "d": 28,
@@ -5049,6 +5051,14 @@
    "t": "2026-12-08T20:31:07.830209+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01N4560BF": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07C81QGZN": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07KQR9VXG": {
    "t": "2026-12-08T19:01:10.924568+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5056,6 +5066,22 @@
   "B07TFGZ33M": {
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
+  },
+  "B0BLCMXJMH": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0BYBFCJTC": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CKRZNZBW": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DHVW7ZFP": {
+   "t": "2026-12-09T12:01:07.310851+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
@@ -5130,6 +5156,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 10
+  "n": 11
  }
 }
