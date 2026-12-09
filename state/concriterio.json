@@ -7,7 +7,7 @@
   "Altavoces": "2026-12-09T20:15:54.290194+00:00",
   "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
   "Auriculares": "2026-12-09T08:01:06.468362+00:00",
-  "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
+  "Barras de sonido": "2026-12-09T21:30:59.619355+00:00",
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
   "Bricolaje": "2026-12-08T21:01:08.588039+00:00",
   "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T21:25:46.152490+00:00",
+ "next_at": "2026-12-09T21:59:25.222647+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2286,12 +2286,15 @@
   },
   "B0CCRDYSNS": {
    "c": "Barras de sonido",
-   "d": 36,
+   "d": 44,
    "e": "🎶",
-   "m": 682,
-   "p": 95.98,
+   "img": "https://m.media-amazon.com/images/I/61ViYKzNDIL._AC_UL320_.jpg",
+   "m": 1081,
+   "op": 149.0,
+   "p": 84.15,
+   "pa": 95.98,
    "s": "busqueda",
-   "t": "2026-11-27T12:06:09.607193+00:00",
+   "t": "2026-12-09T21:31:26.631294+00:00",
    "title": "Hisense HS2100 - Barra de Sonido 2.1, 240W, Dolby Audio, DTS Virtual X, Bluetooth 5.3, HDMI ARC/Optical/AUX/USB, 6 Modos de Sonido, Modo TV, EzPlay",
    "v": []
   },
@@ -4059,17 +4062,6 @@
    "title": "WAYPLUS Patinete urbano para niños, jóvenes y adultos a partir de 6 años",
    "v": []
   },
-  "B0GTZS35X6": {
-   "c": "Televisores",
-   "d": 38,
-   "e": "📺",
-   "m": 636,
-   "p": 799.0,
-   "s": "busqueda",
-   "t": "2026-11-25T21:16:12.122548+00:00",
-   "title": "TCL 55C8L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
-   "v": []
-  },
   "B0GWQXHHQY": {
    "c": "Climatización",
    "d": 15,
@@ -5081,10 +5073,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B01N4560BF": {
    "t": "2026-12-09T12:01:07.310851+00:00",
@@ -5198,6 +5187,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 28
+  "n": 29
  }
 }

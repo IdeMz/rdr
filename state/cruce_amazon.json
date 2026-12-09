@@ -7281,11 +7281,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Roborock Qrevo Edge 2 Pro 25000Pa LiDAR friegasuelos 190 min 5200mAh Robot aspirador",
-   "pista": "1527121 bytes; 45 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1196824 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 1190.99,
    "pp_price": 699.0,
-   "t": "2026-12-09T15:30:53.664565+00:00",
+   "t": "2026-12-09T21:30:59.619355+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8134,28 +8134,6 @@
    "t": "2026-12-03T01:20:34.107419+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45992962816": {
-   "ean": "6973014172275",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Kumi KU7 Negro 1,96 pulgadas AMOLED 5 días +100 deportes IP68 Smartwatch",
-   "pp_drop": 36,
-   "pp_median": 54.99,
-   "pp_price": 34.94,
-   "t": "2026-11-25T21:15:41.908814+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días",
-     "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth",
-     "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth"
-    ]
-   }
   },
   "45992963498": {
    "ahorro_vs_amazon": 11,
@@ -10421,11 +10399,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1652337 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1631271 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-09T15:30:53.664565+00:00",
+   "t": "2026-12-09T21:30:59.619355+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12782,5 +12760,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T20:45:44.258074+00:00"
+ "updated": "2026-12-09T21:30:59.619355+00:00"
 }
