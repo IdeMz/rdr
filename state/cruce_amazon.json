@@ -6703,26 +6703,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "43856947347": {
-   "ahorro_vs_amazon": 21,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 546.08,
-   "amz_title": "Garmin Venu X1, Smartwatch Premium con GPS, Pantalla AMOLED de 2'', Funciones de Salud y Bienestar 24/7, Altavoz y Micrófono Integrados, Mapas, Linterna LED, ha",
-   "asin": "B0GF2FKLHT",
-   "disponible": true,
-   "ean": "0753759368777",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (546.08)",
-   "name": "Garmin Venu X1 Caja de titanio Dorado Correa Nailon Gris 2 pulgadas AMOLED 8 días 5ATM Smartwatch",
-   "pp_drop": 16,
-   "pp_median": 509.0,
-   "pp_price": 429.9,
-   "t": "2026-11-24T23:50:40.387410+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "43985378931": {
    "ahorro_vs_amazon": 33,
    "amz_low30": null,
@@ -6943,28 +6923,6 @@
    "t": "2026-11-30T04:05:40.711513+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "45082936495": {
-   "ean": "0840023294266",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Motorola Moto Buds Loop Verde Conducción ósea Bluetooth 5.4 8h IP54 Multipunto Auriculares inalámbricos",
-   "pp_drop": 23,
-   "pp_median": 99.95,
-   "pp_price": 76.96,
-   "t": "2026-11-24T23:20:37.626233+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Moto Buds Loop - Verde"
-    ],
-    "nombre": [
-     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
-     "Auriculares Moto Buds Loop Color Pantone Trekking Green, Diseño Open-Ear, Integración con Smartphone",
-     "Moto Buds Loop - Verde"
-    ]
-   }
   },
   "45172493559": {
    "ahorro_vs_amazon": 2,
@@ -10192,11 +10150,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
-   "pista": "2222356 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2427920 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 82.95,
    "pp_price": 34.94,
-   "t": "2026-12-08T18:30:56.081460+00:00",
+   "t": "2026-12-09T00:35:30.518111+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10634,11 +10592,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1678722 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1649722 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-08T18:30:56.081460+00:00",
+   "t": "2026-12-09T00:35:30.518111+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12773,26 +12731,6 @@
     ]
    }
   },
-  "46725328510": {
-   "ahorro_vs_amazon": 23,
-   "amz_low30": null,
-   "amz_median": 349.0,
-   "amz_price": 395.0,
-   "amz_title": "Creality Ender 3 V3 Plus Impresora 3D CoreXZ 600mm/s Alta Velocidad 300x300x330mm Nivelación Automática Extrusora de Accionamiento Directo Boquilla Trimetálica ",
-   "asin": "B0D2KQ2TGP",
-   "disponible": true,
-   "ean": "6977726815802",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (349.00)",
-   "name": "Impresora 3D Creality Ender-3 V3 Neo Negro FDM 120mm/s",
-   "pp_drop": 18,
-   "pp_median": 329.0,
-   "pp_price": 269.0,
-   "t": "2026-11-24T23:20:37.626233+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46789633915": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13094,7 +13032,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-08T23:20:34.950550+00:00",
+ "night_at": "2026-12-09T00:35:30.518111+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13103,5 +13041,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 10
  },
- "updated": "2026-12-08T23:20:34.950550+00:00"
+ "updated": "2026-12-09T00:35:30.518111+00:00"
 }
