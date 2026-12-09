@@ -6893,7 +6893,7 @@
    "pp_drop": 46,
    "pp_median": 165.95,
    "pp_price": 89.99,
-   "t": "2026-12-07T14:01:11.369430+00:00",
+   "t": "2026-12-09T18:01:04.772052+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10662,22 +10662,22 @@
    "veredicto": "sin_precio"
   },
   "46599139704": {
-   "ahorro_vs_amazon": 22,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2146.62,
+   "amz_price": 2297.57,
    "amz_title": "GIGABYTE AORUS GeForce RTX 5070 Ti Master 16G Tarjeta Gráfica - 16GB GDDR7, 256 bits, PCI-E 5.0, 2670 MHz Core Clock, 3 x DP 2.1a, 1 x HDMI 2.1b, NVIDIA DLSS 4,",
    "asin": "B0DTGNZGNC",
    "disponible": true,
    "ean": "4719331355678",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (2146.62)",
+   "motivo": "27 % por debajo del habitual en Amazon (2297.57)",
    "name": "Gigabyte Aorus GeForce RTX 5070 Ti Master 16GB GDDR7 3 ventiladores HDMI 2.1 Tarjeta gráfica",
    "pp_drop": 29,
    "pp_median": 2378.94,
    "pp_price": 1677.96,
-   "t": "2026-12-07T14:01:11.369430+00:00",
+   "t": "2026-12-09T18:01:04.772052+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12864,5 +12864,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T17:30:59.417127+00:00"
+ "updated": "2026-12-09T18:01:04.772052+00:00"
 }

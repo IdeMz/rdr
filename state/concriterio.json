@@ -40,7 +40,7 @@
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
   "Mochilas y maletas": "2026-12-09T15:30:53.664565+00:00",
-  "Monitores": "2026-12-08T15:40:44.915913+00:00",
+  "Monitores": "2026-12-09T18:01:04.772052+00:00",
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
   "Nutrición deportiva": "2026-12-09T11:01:14.488074+00:00",
   "Oficina": "2026-12-09T17:01:12.179899+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T17:56:30.273282+00:00",
+ "next_at": "2026-12-09T18:28:05.103125+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1480,17 +1480,6 @@
    "s": "ofertas",
    "t": "2026-11-28T15:01:41.924532+00:00",
    "title": "INIU Cargador Coche 60W, Carga RÁPIDA Cargador de Automóviles, Accesorios",
-   "v": []
-  },
-  "B08X6DCJT2": {
-   "c": "Cámaras de seguridad",
-   "d": 28,
-   "e": "📹",
-   "m": 629,
-   "p": 19.84,
-   "s": "ambas",
-   "t": "2026-11-25T17:31:27.908814+00:00",
-   "title": "Imou Cámara IP WiFi Interior 2K/3MP Cámara de Vigilancia WiFi Interior 360°",
    "v": []
   },
   "B08ZK3SLN8": {
@@ -3942,6 +3931,19 @@
    "title": "2026 New 1200LM Luz Bicicleta de Gran Angular, 3+5 Modos & Impermeable IP65",
    "v": []
   },
+  "B0GGRHTZQ5": {
+   "c": "Monitores",
+   "d": 25,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/81+yHR4quiL._AC_UL320_.jpg",
+   "m": 1075,
+   "op": 135.0,
+   "p": 101.25,
+   "s": "ambas",
+   "t": "2026-12-09T18:01:59.529686+00:00",
+   "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
+   "v": []
+  },
   "B0GHFR8LH5": {
    "c": "Jardín",
    "d": 43,
@@ -5202,6 +5204,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 22
+  "n": 23
  }
 }
