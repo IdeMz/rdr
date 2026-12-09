@@ -45,7 +45,7 @@
   "Nutrición deportiva": "2026-12-09T11:01:14.488074+00:00",
   "Oficina": "2026-12-07T16:35:33.175111+00:00",
   "Patinetes": "2026-12-09T10:31:03.305493+00:00",
-  "Pequeño electrodoméstico": "2026-12-08T14:10:41.714249+00:00",
+  "Pequeño electrodoméstico": "2026-12-09T14:30:54.259833+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T14:30:14.349079+00:00",
+ "next_at": "2026-12-09T14:58:55.769028+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -498,6 +498,19 @@
    "s": "busqueda",
    "t": "2026-12-07T16:07:00.213389+00:00",
    "title": "Maybelline New York Lash Sensational Máscara de Pestañas Volumen, Negro",
+   "v": []
+  },
+  "B00XVN7T70": {
+   "c": "Pequeño electrodoméstico",
+   "d": 42,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/71dG04HyxRL._AC_UL320_.jpg",
+   "m": 1068,
+   "op": 21.99,
+   "p": 12.68,
+   "s": "ambas",
+   "t": "2026-12-09T14:33:57.063198+00:00",
+   "title": "Tristar Tostadora, 2 Rebanadas, Soporte para Panecillos, 800 W",
    "v": []
   },
   "B015FYOD8K": {
@@ -4702,19 +4715,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4WuAAmv",
    "v": []
   },
-  "ae:1005011981583025": {
-   "auto": true,
-   "c": "",
-   "d": 17,
-   "e": "",
-   "m": 622,
-   "p": 116.69,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-25T14:01:08.223491+00:00",
-   "title": "Cámara para Auto 70mai A810lite 4K HDR con Visión Nocturna, Supercondensador, Control por Voz, 4G LTE, GPS Integrado, Wi-Fi 6, DVR para Auto con Monitoreo de Es",
-   "u": "https://s.click.aliexpress.com/e/_c2u5lKuD",
-   "v": []
-  },
   "ae:1005012105662413": {
    "auto": true,
    "c": "",
@@ -5132,6 +5132,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B01J5FFW9Y",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61LnPHVPHvL._AC_UL320_.jpg",
+   "n": 7300,
+   "op": 39.99,
+   "p": 26.99,
+   "r": 4.5,
+   "t": "2026-12-09T14:30:54.259833+00:00",
+   "title": "Philips Tostadora de pan 2 Ranuras Extraanchas, 7 Intensidades, Gris"
+  },
+  {
    "a": "B01MYEY0LH",
    "c": "Suplementos",
    "e": "💊",
@@ -5154,18 +5166,6 @@
    "r": 4.4,
    "t": "2026-12-09T11:30:54.730349+00:00",
    "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro"
-  },
-  {
-   "a": "B0DNFVCY1K",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/91ohEt1UKIL._AC_UL320_.jpg",
-   "n": 204,
-   "op": 25.99,
-   "p": 20.79,
-   "r": 4.2,
-   "t": "2026-12-09T11:01:14.488074+00:00",
-   "title": "CiboCrudo Proteína de Arroz en Polvo Ecológica 1 kg"
   }
  ],
  "store_skip": {
@@ -5194,6 +5194,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 15
+  "n": 16
  }
 }

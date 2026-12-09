@@ -10062,11 +10062,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
-   "pista": "2668173 bytes; 45 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2375269 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 82.95,
    "pp_price": 34.94,
-   "t": "2026-12-09T06:50:31.992937+00:00",
+   "t": "2026-12-09T14:30:54.259833+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10904,33 +10904,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140109": {
-   "ean": "4711377212793",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Monitor gaming MSI MAG 275CQPFDE 27 pulgadas 180Hz Curvo QHD Rapid VA Negro",
-   "pp_drop": 40,
-   "pp_median": 299.9,
-   "pp_price": 179.0,
-   "t": "2026-11-25T14:30:53.699678+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Tapiz colgante de macramé pequeño tapiz artístico tejido estilo decoración de la habitación del dorm"
-    ],
-    "modelo": [
-     "MSI mag 27C6F Monitor Curvo Gaming FHD de 27\", 1500R 1920 x 1080 Panel VA rápido, 180 Hz / 0,5 ms (G",
-     "MSI mag 275CF X24 de 27\" Monitor Gaming FHD 1500R, 1920 x 1080 Rapid VA, 240 Hz, 0,5 ms, Compatible ",
-     "Ecran PC - MSI - MAG 27CQ6F - 2560 x 1440 - 0.5ms - VA"
-    ],
-    "nombre": [
-     "MSI MAG 276CFA E20 Monitor gaming de 27\" FHD 1500R, 1920 x 1080",
-     "MSI mag 274QF X24, Monitor Gaming 27 Pulgadas WQHD, IPS rápida de 2560 x 1440, 240 Hz, 0,5 ms, Prepa",
-     "msi mag 275QFA E20 27\" Gaming Monitor, 2560x1440 WQHD Rapid IPS, 200 Hz, 0,5 ms, HDR Ready, AMD Free"
-    ]
-   }
-  },
   "46599140243": {
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
@@ -11527,11 +11500,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "780520 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "774692 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-09T06:05:24.987800+00:00",
+   "t": "2026-12-09T14:30:54.259833+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12974,5 +12947,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T14:01:05.978654+00:00"
+ "updated": "2026-12-09T14:30:54.259833+00:00"
 }
