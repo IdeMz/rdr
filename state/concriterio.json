@@ -65,7 +65,22 @@
   "eReaders": "2026-12-09T08:01:06.468362+00:00"
  },
  "manual": {},
- "manual_queue": [],
+ "manual_queue": [
+  {
+   "a": "B0H2TT3QZR",
+   "c": "",
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/71fc+N9aAeL._AC_SL1500_.jpg",
+   "m": 1240,
+   "n": 959,
+   "op": 49.99,
+   "p": 19.99,
+   "q": "2026-12-09T09:17:47.049617+00:00",
+   "r": 4.4,
+   "t": "2026-12-09T09:17:17.622685+00:00",
+   "title": "Fitpolo Reloj Inteligente Hombre con Llamadas, Whatsapp Notificaciones, 1.85\" Smartwatch Hombre 110 Modos Deportes 3 ATM SpO2/Pulsómetro/Monitor de Sueño Pulsera para iPhone Android"
+  }
+ ],
  "manual_todo": [],
  "next_at": "2026-12-09T09:30:03.560542+00:00",
  "offer": {
@@ -5141,7 +5156,7 @@
   "pp:46599144130": "2026-12-08T17:10:43.674070+00:00"
  },
  "summary_day": "2026-12-08",
- "tg_offset": 511048269,
+ "tg_offset": 511048271,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
