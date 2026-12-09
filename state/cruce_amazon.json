@@ -9570,26 +9570,6 @@
     ]
    }
   },
-  "46239685059": {
-   "ahorro_vs_amazon": -32,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 179.8,
-   "amz_title": "Ninja SLUSHi, Máquina de Bebidas Heladas sin Hielo, 1,9L, Azul/Gris",
-   "asin": "B0DKXY7JT2",
-   "disponible": true,
-   "ean": "0622356294072",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 179.80 frente a 237.95",
-   "name": "Heladora Ninja Slushi 1,892L 200W Azul Negro FS301EU",
-   "pp_drop": 26,
-   "pp_median": 322.95,
-   "pp_price": 237.95,
-   "t": "2026-11-25T19:15:38.789832+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239685093": {
    "ahorro_vs_amazon": 43,
    "amz_low30": null,
@@ -11259,7 +11239,7 @@
    "pp_drop": 49,
    "pp_median": 198.98,
    "pp_price": 100.95,
-   "t": "2026-12-07T19:05:38.520894+00:00",
+   "t": "2026-12-09T19:45:49.252025+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11281,7 +11261,7 @@
    "pp_drop": 49,
    "pp_median": 198.98,
    "pp_price": 100.95,
-   "t": "2026-12-07T19:05:38.520894+00:00",
+   "t": "2026-12-09T19:45:49.252025+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12844,5 +12824,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T18:30:54.507073+00:00"
+ "updated": "2026-12-09T19:45:49.252025+00:00"
 }

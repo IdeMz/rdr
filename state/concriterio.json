@@ -54,7 +54,7 @@
   "Redes y wifi": "2026-12-08T20:01:05.150010+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
-  "Salud": "2026-12-08T12:01:08.708361+00:00",
+  "Salud": "2026-12-09T19:45:49.252025+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
   "Tablets": "2026-12-09T09:01:10.781468+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T19:41:01.140077+00:00",
+ "next_at": "2026-12-09T20:13:01.926642+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1447,6 +1447,19 @@
    "s": "ofertas",
    "t": "2026-11-28T15:01:41.924532+00:00",
    "title": "INIU Cargador Coche 60W, Carga RÁPIDA Cargador de Automóviles, Accesorios",
+   "v": []
+  },
+  "B08WPRCV9Z": {
+   "c": "Salud",
+   "d": 23,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/516s4LmphFL._AC_UL320_.jpg",
+   "m": 1078,
+   "op": 29.99,
+   "p": 22.99,
+   "s": "busqueda",
+   "t": "2026-12-09T19:48:29.598472+00:00",
+   "title": "Braun YK-81CEU - Pulsioxímetro Braun 1 (Saturación de Oxígeno, Niveles de Oxígeno en Sangre, Dispositivo Médico Certificado Clínicamente Preciso) Yk-81Ceu",
    "v": []
   },
   "B08ZK3SLN8": {
@@ -5050,19 +5063,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46599141130&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599141816": {
-   "auto": true,
-   "c": "",
-   "d": 31,
-   "e": "",
-   "m": 633,
-   "p": 54.9,
-   "st": "POWERPLANET",
-   "t": "2026-11-25T19:45:38.936384+00:00",
-   "title": "Panasonic ER-GC71 seco y mojado Plata inalámbrico 40 min Cortapelos",
-   "u": "https://www.awin1.com/pclick.php?p=46599141816&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599143208": {
    "auto": true,
    "c": "",
@@ -5077,10 +5077,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00XA4DDKW": {
    "t": "2026-12-08T20:31:07.830209+00:00",
@@ -5138,6 +5135,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B086QRL7TH",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
+   "n": 118,
+   "op": 53.95,
+   "p": 45.95,
+   "r": 4.4,
+   "t": "2026-12-09T19:45:49.252025+00:00",
+   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
+  },
+  {
    "a": "B07Y54R36Z",
    "c": "Textil hogar",
    "e": "🧺",
@@ -5148,18 +5157,6 @@
    "r": 4.4,
    "t": "2026-12-09T17:30:59.417127+00:00",
    "title": "COTTON ARTean Juego sábanas cama 150 Saten 300 Hilos LEUNA Blanco"
-  },
-  {
-   "a": "B00VVL9RF6",
-   "c": "Accesorios de coche",
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/81dU7FbcOYL._AC_UL320_.jpg",
-   "n": 8000,
-   "op": 9.69,
-   "p": 6.99,
-   "r": 4.6,
-   "t": "2026-12-09T16:30:54.025713+00:00",
-   "title": "Rain-X Limpiaparabrisas Coche Antilluvia 5L -Protección hasta -5ºC"
   }
  ],
  "store_skip": {
@@ -5186,6 +5183,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 25
+  "n": 26
  }
 }
