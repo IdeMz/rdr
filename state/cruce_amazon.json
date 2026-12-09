@@ -9680,7 +9680,7 @@
    "pp_drop": 43,
    "pp_median": 324.95,
    "pp_price": 184.95,
-   "t": "2026-12-07T19:50:45.901137+00:00",
+   "t": "2026-12-09T20:15:54.290194+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10493,22 +10493,22 @@
    "veredicto": "sin_precio"
   },
   "46599139249": {
-   "ahorro_vs_amazon": 26,
+   "ahorro_vs_amazon": 29,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 331.37,
+   "amz_price": 344.24,
    "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Salud y el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Corr",
    "asin": "B0FJFS8KTY",
    "disponible": true,
    "ean": "840353931473",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "26 % por debajo del habitual en Amazon (331.37)",
+   "motivo": "29 % por debajo del habitual en Amazon (344.24)",
    "name": "Google Pixel Watch 4 45 mm Negro Correa Obsidiana AMOLED 5ATM",
    "pp_drop": 41,
    "pp_median": 416.95,
    "pp_price": 245.94,
-   "t": "2026-12-07T19:50:45.901137+00:00",
+   "t": "2026-12-09T20:15:54.290194+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12329,28 +12329,6 @@
     ]
    }
   },
-  "46599145192": {
-   "ean": "6948052904256",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Pedalera PXN Vector X PD-LP PC Célula de Carga",
-   "pp_drop": 24,
-   "pp_median": 440.95,
-   "pp_price": 332.96,
-   "t": "2026-11-25T20:15:53.484095+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini",
-     "Thrustmaster TFRP T.Flight Rudder Pedals - PS5, XBOX y PC",
-     "Joystick PXN-2113 Pro Flight Control"
-    ]
-   }
-  },
   "46680832680": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -12824,5 +12802,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T19:45:49.252025+00:00"
+ "updated": "2026-12-09T20:15:54.290194+00:00"
 }
