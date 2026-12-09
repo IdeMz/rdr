@@ -5635,6 +5635,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8886419354253": {
+   "a": "B09DD5LMVD",
+   "t": "2026-12-09T11:01:14.488074+00:00",
+   "title": "Razer Enki - Silla para Juegos Premium con Soporte Lumbar Integrado (Cuero sintético Multicapa, Acolchado de Espuma, Almohadilla para la Cabeza, Altura Ajustabl",
+   "v": 3,
+   "via": "ean"
+  },
   "8886419354512": {
    "a": "B0CL9T5BSH",
    "t": "2026-11-28T10:31:04.381463+00:00",
@@ -7512,22 +7519,22 @@
    }
   },
   "45948306736": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 44,
    "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 59.53,
+   "amz_median": 89.45,
+   "amz_price": 86.55,
    "amz_title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
    "asin": "B0DG5XM5JQ",
    "disponible": true,
    "ean": "4251442511289",
    "encontrado_por": "modelo",
    "lista": "to_verify",
-   "motivo": "16 % por debajo del habitual en Amazon (59.53)",
+   "motivo": "44 % por debajo del habitual en Amazon (89.45)",
    "name": "Endgame Gear XM2w Dark Frost 4K Wireless 2,4 GHz 26000 DPI 7 botones 63 g Ratón gaming inalámbrico",
    "pp_drop": 54,
    "pp_median": 108.95,
    "pp_price": 49.95,
-   "t": "2026-12-03T13:45:43.147414+00:00",
+   "t": "2026-12-09T11:01:14.488074+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11623,26 +11630,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599142618": {
-   "ean": "0194644279967",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Estación base Eufy HomeBase Professional S1 32GB WiFi Blanco",
-   "pp_drop": 29,
-   "pp_median": 729.0,
-   "pp_price": 516.99,
-   "t": "2026-11-25T11:01:10.670462+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "46599142622": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12770,6 +12757,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46853995971": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Razer Enki - Silla para Juegos Premium con Soporte Lumbar Integrado (Cuero sintético Multicapa, Acolchado de Espuma, Almohadilla para la Cabeza, Altura Ajustabl",
+   "asin": "B09DD5LMVD",
+   "disponible": true,
+   "ean": "8886419354253",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
+   "pista": "2043818 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 48,
+   "pp_median": 721.95,
+   "pp_price": 374.95,
+   "t": "2026-12-09T11:01:14.488074+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46853995973": {
    "ahorro_vs_amazon": -17,
    "amz_low30": null,
@@ -13012,12 +13020,12 @@
  },
  "night_at": "2026-12-09T06:50:31.992937+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 31,
-  "pvpr_inflado": 8,
+  "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T10:31:03.305493+00:00"
+ "updated": "2026-12-09T11:01:14.488074+00:00"
 }
