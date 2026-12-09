@@ -38,7 +38,7 @@
   "Lego": "2026-12-09T13:02:59.833146+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
-  "Menaje de cocina": "2026-12-07T19:05:38.520894+00:00",
+  "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
   "Mochilas y maletas": "2026-12-07T19:50:45.901137+00:00",
   "Monitores": "2026-12-08T15:40:44.915913+00:00",
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T13:28:01.759900+00:00",
+ "next_at": "2026-12-09T13:57:25.112466+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -750,6 +750,19 @@
    "s": "ambas",
    "t": "2026-11-27T08:05:21.339524+00:00",
    "title": "Bosch limpiadora de alta presión UniversalAquatak 135 (1900 W, presión: 135 bar, caudal máx.: 410 l/h, en caja)",
+   "v": []
+  },
+  "B071JV1GDP": {
+   "c": "Menaje de cocina",
+   "d": 40,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/811Sw6bCNxL._AC_UL320_.jpg",
+   "m": 1066,
+   "op": 94.43,
+   "p": 56.97,
+   "s": "ofertas",
+   "t": "2026-12-09T13:32:31.574505+00:00",
+   "title": "SHAN ZU Cuchillo de Cocina Damasco, 20cm Cuchillo Chef Japones",
    "v": []
   },
   "B072FGV2YH": {
@@ -5179,6 +5192,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 13
+  "n": 14
  }
 }
