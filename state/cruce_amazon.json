@@ -6798,9 +6798,9 @@
    "veredicto": "oferta_real"
   },
   "44863297596": {
-   "ahorro_vs_amazon": -277,
+   "ahorro_vs_amazon": 17,
    "amz_low30": null,
-   "amz_median": 65.26,
+   "amz_median": null,
    "amz_price": 295.68,
    "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
    "asin": "B0FJFW5WZV",
@@ -6808,14 +6808,14 @@
    "ean": "0840353933828",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 378.98 en PowerPlanet, pero en Amazon suele estar a 65.26",
+   "motivo": "17 % por debajo del habitual en Amazon (295.68)",
    "name": "Google Pixel Watch 4 45 mm Piedra Lunar AMOLED GPS NFC 5ATM",
    "pp_drop": 35,
    "pp_median": 378.98,
    "pp_price": 245.94,
-   "t": "2026-12-07T20:50:41.282426+00:00",
+   "t": "2026-12-09T23:05:28.584793+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "44873504573": {
    "ahorro_vs_amazon": 19,
@@ -6915,26 +6915,6 @@
    "pp_median": 169.0,
    "pp_price": 112.95,
    "t": "2026-12-08T16:10:44.558001+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "45227024753": {
-   "ahorro_vs_amazon": 29,
-   "amz_low30": 148.99,
-   "amz_median": null,
-   "amz_price": 119.2,
-   "amz_title": "Edifier M60 Altavoces Multimedia Bluetooth con 66W RMS & Audio Hi-Res，Negro",
-   "asin": "B0D95QG8W4",
-   "disponible": true,
-   "ean": "6923520216291",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "29 % por debajo del habitual en Amazon (148.99)",
-   "name": "Edifier M60 Negro 66W entrada AUX Altavoz Bluetooth",
-   "pp_drop": 24,
-   "pp_median": 138.94,
-   "pp_price": 105.95,
-   "t": "2026-11-25T23:05:27.756853+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10996,24 +10976,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599141564": {
-   "ahorro_vs_amazon": 20,
+   "ahorro_vs_amazon": 0,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1663.22,
+   "amz_price": 1331.72,
    "amz_title": "ViewSonic LS741HD",
    "asin": "B0D2ZC9KCH",
    "disponible": true,
    "ean": "0766907026092",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (1663.22)",
+   "motivo": "Amazon 1331.72 frente a 1330.95",
    "name": "ViewSonic Láser Full HD 1080p 5000 lúmenes ANSI DLP LS741HD altavoz 15W 30dB Proyector",
    "pp_drop": 26,
    "pp_median": 1808.95,
    "pp_price": 1330.95,
-   "t": "2026-12-07T22:05:31.039726+00:00",
+   "t": "2026-12-09T23:05:28.584793+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46599141672": {
    "ean": "6977390120516",
@@ -11768,22 +11748,22 @@
    }
   },
   "46599144130": {
-   "ahorro_vs_amazon": 21,
+   "ahorro_vs_amazon": 36,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 72.14,
+   "amz_price": 88.61,
    "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
    "asin": "B09ZWBT355",
    "disponible": true,
    "ean": "0850014119737",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (72.14)",
+   "motivo": "36 % por debajo del habitual en Amazon (88.61)",
    "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
    "pp_drop": 47,
    "pp_median": 107.94,
    "pp_price": 56.95,
-   "t": "2026-12-07T21:50:57.103261+00:00",
+   "t": "2026-12-09T23:05:28.584793+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12577,14 +12557,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-09T22:50:35.453058+00:00",
+ "night_at": "2026-12-09T23:05:28.584793+00:00",
  "resumen": {
-  "amazon_mas_barato": 29,
+  "amazon_mas_barato": 30,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 33,
-  "pvpr_inflado": 6,
+  "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-09T22:50:35.453058+00:00"
+ "updated": "2026-12-09T23:05:28.584793+00:00"
 }
