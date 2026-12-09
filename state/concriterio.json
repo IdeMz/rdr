@@ -1,6 +1,6 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-08T10:01:07.049709+00:00",
+  "Accesorios de coche": "2026-12-09T16:30:54.025713+00:00",
   "Accesorios de móvil": "2026-12-08T16:10:44.558001+00:00",
   "Afeitado y depilación": "2026-12-09T11:30:54.730349+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T16:29:50.015784+00:00",
+ "next_at": "2026-12-09T16:59:49.257141+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -863,17 +863,6 @@
    "title": "TRANVERZ M Maleta, 67 x 35.5 x 30 cm, 78 L",
    "v": []
   },
-  "B0775PGLD7": {
-   "c": "Fitness en casa",
-   "d": 50,
-   "e": "🏋️",
-   "m": 626,
-   "p": 24.2,
-   "s": "ambas",
-   "t": "2026-11-25T16:02:03.380327+00:00",
-   "title": "SONGMICS 2 mancuernas hexagonales con revestimiento de neopreno para entrenamiento de fuerza, fitness y hogar",
-   "v": []
-  },
   "B078WTSHCF": {
    "c": "Droguería",
    "d": 50,
@@ -1513,6 +1502,19 @@
    "s": "ambas",
    "t": "2026-11-28T20:01:36.134161+00:00",
    "title": "Seagate Expansion Desktop 6TB, Unidad De Disco Duro Externa HDD, 3.5 Pulgadas, USB 3.0, PC & Notebook, Rescue Services (STKP6000400)",
+   "v": []
+  },
+  "B093H8RJVY": {
+   "c": "Accesorios de coche",
+   "d": 31,
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/81J4xdm5vzL._AC_UL320_.jpg",
+   "m": 1072,
+   "op": 20.95,
+   "p": 14.5,
+   "s": "ofertas",
+   "t": "2026-12-09T16:31:27.931529+00:00",
+   "title": "Upgrade4cars Funda Volante Coche Rojo Negro Universal Poli-Piel 37-38 cm",
    "v": []
   },
   "B094DHCY2G": {
@@ -5136,6 +5138,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B00VVL9RF6",
+   "c": "Accesorios de coche",
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/81dU7FbcOYL._AC_UL320_.jpg",
+   "n": 8000,
+   "op": 9.69,
+   "p": 6.99,
+   "r": 4.6,
+   "t": "2026-12-09T16:30:54.025713+00:00",
+   "title": "Rain-X Limpiaparabrisas Coche Antilluvia 5L -Protección hasta -5ºC"
+  },
+  {
    "a": "B07MNX1PQ3",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5184,6 +5198,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 19
+  "n": 20
  }
 }
