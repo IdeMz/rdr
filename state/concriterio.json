@@ -39,7 +39,7 @@
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
-  "Mochilas y maletas": "2026-12-07T19:50:45.901137+00:00",
+  "Mochilas y maletas": "2026-12-09T15:30:53.664565+00:00",
   "Monitores": "2026-12-08T15:40:44.915913+00:00",
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
   "Nutrición deportiva": "2026-12-09T11:01:14.488074+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T15:27:01.725372+00:00",
+ "next_at": "2026-12-09T15:57:51.226044+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -763,6 +763,19 @@
    "s": "ambas",
    "t": "2026-11-27T08:05:21.339524+00:00",
    "title": "Bosch limpiadora de alta presión UniversalAquatak 135 (1900 W, presión: 135 bar, caudal máx.: 410 l/h, en caja)",
+   "v": []
+  },
+  "B071CK7FKF": {
+   "c": "Mochilas y maletas",
+   "d": 44,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71dnP+ERclL._AC_UL320_.jpg",
+   "m": 1070,
+   "op": 165.0,
+   "p": 92.99,
+   "s": "ofertas",
+   "t": "2026-12-09T15:32:44.525728+00:00",
+   "title": "Soundbox Maleta Trolley de Cabina, 55 cm",
    "v": []
   },
   "B071JV1GDP": {
@@ -2703,17 +2716,6 @@
    "s": "ambas",
    "t": "2026-11-27T07:01:37.340097+00:00",
    "title": "MAXDONE Pistola Silicona Caliente 60W - Pistola de Silicona Caliente 60W con 50 Barras 7mm de Pegamento, Para Bricolaje Artesanía, Reparaciones Industriales y Decoración Festiva, Oficina y Escuela",
-   "v": []
-  },
-  "B0D6QNPBSC": {
-   "c": "Cuidado de la piel",
-   "d": 43,
-   "e": "🧴",
-   "m": 624,
-   "p": 9.4,
-   "s": "ofertas",
-   "t": "2026-11-25T15:02:11.672463+00:00",
-   "title": "[MIZON] INOUT Soothing Sunscreen SPF50+PA++++ (50ml) Crema Solar y Skincare Coreano, Protección 24H, Antienrojecimiento, Ácido Hialurónico y Centella Asiática, 100% Vegano y Seguro para los Arrecifes",
    "v": []
   },
   "B0D6QT83K3": {
@@ -5134,6 +5136,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B07MNX1PQ3",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/51XOrrkW1vL._AC_UL320_.jpg",
+   "n": 3100,
+   "op": 37.99,
+   "p": 25.72,
+   "r": 4.5,
+   "t": "2026-12-09T15:30:53.664565+00:00",
+   "title": "Maleta de Cabina rígida Ligera de ABS con Ruedas Dobles 360°, Tirador telescópico y Asas reforzadas | Equipaje de Mano Compacto y Resistente con Interior Forrado y Compartimentos organizadores"
+  },
+  {
    "a": "B01J5FFW9Y",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5144,18 +5158,6 @@
    "r": 4.5,
    "t": "2026-12-09T14:30:54.259833+00:00",
    "title": "Philips Tostadora de pan 2 Ranuras Extraanchas, 7 Intensidades, Gris"
-  },
-  {
-   "a": "B01MYEY0LH",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61YYeb+aAxL._AC_UL320_.jpg",
-   "n": 6100,
-   "op": 19.9,
-   "p": 13.93,
-   "r": 4.6,
-   "t": "2026-12-09T12:30:52.587406+00:00",
-   "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades"
   }
  ],
  "store_skip": {
@@ -5184,6 +5186,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 17
+  "n": 18
  }
 }
