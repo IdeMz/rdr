@@ -44,7 +44,7 @@
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
   "Nutrición deportiva": "2026-12-07T18:35:33.447228+00:00",
   "Oficina": "2026-12-07T16:35:33.175111+00:00",
-  "Patinetes": "2026-12-07T20:50:41.282426+00:00",
+  "Patinetes": "2026-12-09T10:31:03.305493+00:00",
   "Pequeño electrodoméstico": "2026-12-08T14:10:41.714249+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-07T13:30:57.335909+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T10:28:07.106458+00:00",
+ "next_at": "2026-12-09T10:56:21.384865+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2389,17 +2389,6 @@
    "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
    "v": []
   },
-  "B0CL6KNT72": {
-   "c": "Iluminación",
-   "d": 40,
-   "e": "🪔",
-   "m": 614,
-   "p": 53.99,
-   "s": "ambas",
-   "t": "2026-11-25T10:01:51.711881+00:00",
-   "title": "Govee TV Backlight 3 Lite, 3,6m para TVs 55-65 pulgadas",
-   "v": []
-  },
   "B0CNS4SHT7": {
    "c": "Cuidado del cabello",
    "d": 47,
@@ -2993,6 +2982,19 @@
    "s": "ofertas",
    "t": "2026-12-08T09:01:40.347567+00:00",
    "title": "Compatibles con Tinta Epson 603XL Cartuchos de Tinta para XP-2100",
+   "v": []
+  },
+  "B0DP37GC6V": {
+   "c": "Patinetes",
+   "d": 22,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/51VjttwfnSL._AC_UL320_.jpg",
+   "m": 1059,
+   "op": 50.99,
+   "p": 39.9,
+   "s": "busqueda",
+   "t": "2026-12-09T10:31:29.775828+00:00",
+   "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
    "v": []
   },
   "B0DP3C6613": {
@@ -5085,18 +5087,6 @@
    "r": 4.6,
    "t": "2026-12-09T08:01:06.468362+00:00",
    "title": "Soundcore C50i de Anker, Auriculares Abiertos con Clip, diseño FlexiClip"
-  },
-  {
-   "a": "B0080FWYCE",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/61syW28YffL._AC_UL320_.jpg",
-   "n": 8700,
-   "op": 33.4,
-   "p": 25.5,
-   "r": 4.5,
-   "t": "2026-12-09T07:30:55.792700+00:00",
-   "title": "CALVIN KLEIN Eternity Eau de Toilette para hombres | Fragancia masculina con notas de mandarina, lavanda y madera de cedro | Fragancia duradera"
   }
  ],
  "store_skip": {
@@ -5124,6 +5114,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 7
+  "n": 8
  }
 }
