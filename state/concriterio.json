@@ -47,7 +47,7 @@
   "Patinetes": "2026-12-09T10:31:03.305493+00:00",
   "Pequeño electrodoméstico": "2026-12-08T14:10:41.714249+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
-  "Periféricos": "2026-12-07T13:30:57.335909+00:00",
+  "Periféricos": "2026-12-09T14:01:05.978654+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-08T15:10:44.489569+00:00",
   "Proyectores": "2026-12-08T13:40:45.617820+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T13:57:25.112466+00:00",
+ "next_at": "2026-12-09T14:30:14.349079+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2154,17 +2154,6 @@
    "title": "Soundcore Q20i de Anker Cascos Bluetooth con ANC Híbrida, Hi-Res, 40H",
    "v": []
   },
-  "B0C4L6ZGLD": {
-   "c": "Textil hogar",
-   "d": 34,
-   "e": "🧺",
-   "m": 621,
-   "p": 17.23,
-   "s": "ambas",
-   "t": "2026-11-25T13:31:23.541060+00:00",
-   "title": "Bedsure manta sofa plaid cama - mantas para sofa, regalo, 150×200cm, Verde",
-   "v": []
-  },
   "B0C78G8ZPR": {
    "c": "Maquillaje",
    "d": 36,
@@ -4237,6 +4226,19 @@
    "title": "Xiaomi Redmi Watch 6 Lite, hasta 18 días de autonomía, Negro",
    "v": []
   },
+  "B0H637BSQR": {
+   "c": "Periféricos",
+   "d": 40,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/71EdnrSo6nL._AC_UL320_.jpg",
+   "m": 1067,
+   "op": 9.99,
+   "p": 5.99,
+   "s": "ambas",
+   "t": "2026-12-09T14:01:33.756031+00:00",
+   "title": "Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas, Negro",
+   "v": []
+  },
   "B0H6MCJG9F": {
    "c": "Smartwatch",
    "d": 28,
@@ -5192,6 +5194,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 14
+  "n": 15
  }
 }
