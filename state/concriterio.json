@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-09T12:30:52.587406+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
-  "Cámaras de seguridad": "2026-12-08T17:10:43.674070+00:00",
+  "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-08T20:31:07.830209+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T18:28:05.103125+00:00",
+ "next_at": "2026-12-09T18:59:53.490818+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -216,17 +216,6 @@
    "s": "busqueda",
    "t": "2026-12-03T18:46:34.728167+00:00",
    "title": "Double A 3613630000042 - Pack de 500 hojas papel folio, 80 gr",
-   "v": []
-  },
-  "B000YBXU6G": {
-   "c": "Bricolaje",
-   "d": 42,
-   "e": "🪛",
-   "m": 630,
-   "p": 23.19,
-   "s": "ambas",
-   "t": "2026-11-25T18:02:12.913835+00:00",
-   "title": "Brennenstuhl Super-Solid, Regleta de 8 Tomas con protección contra sobretensión (Regleta de enchufes múltiples con Cable de 2,5m e Interruptor - de policarbonato inastillable) Plata",
    "v": []
   },
   "B001HK04BW": {
@@ -2276,6 +2265,19 @@
    "s": "busqueda",
    "t": "2026-11-29T09:31:25.564183+00:00",
    "title": "HelloBaby Cámara Vigilancia Bebé sin WiFi, Pantalla 3.2\" IPS, Cámara PTZ",
+   "v": []
+  },
+  "B0CBMVQQSK": {
+   "c": "Cámaras de seguridad",
+   "d": 17,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/61ag1lGRrDL._AC_UL320_.jpg",
+   "m": 1076,
+   "op": 45.99,
+   "p": 37.99,
+   "s": "ambas",
+   "t": "2026-12-09T18:31:45.297873+00:00",
+   "title": "EZVIZ Kit de 2 Cámaras Vigilancia WiFi Interior 360º, C6N Camara Vigilancia Bebe 1080P, Visión Nocturna, Audio Bidireccional, Detección de Movimiento, Control Remoto, Blanco",
    "v": []
   },
   "B0CBPL4RKH": {
@@ -5166,18 +5168,6 @@
    "r": 4.6,
    "t": "2026-12-09T16:30:54.025713+00:00",
    "title": "Rain-X Limpiaparabrisas Coche Antilluvia 5L -Protección hasta -5ºC"
-  },
-  {
-   "a": "B07MNX1PQ3",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/51XOrrkW1vL._AC_UL320_.jpg",
-   "n": 3100,
-   "op": 37.99,
-   "p": 25.72,
-   "r": 4.5,
-   "t": "2026-12-09T15:30:53.664565+00:00",
-   "title": "Maleta de Cabina rígida Ligera de ABS con Ruedas Dobles 360°, Tirador telescópico y Asas reforzadas | Equipaje de Mano Compacto y Resistente con Interior Forrado y Compartimentos organizadores"
   }
  ],
  "store_skip": {
@@ -5204,6 +5194,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 23
+  "n": 24
  }
 }

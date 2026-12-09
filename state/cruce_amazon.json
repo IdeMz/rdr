@@ -6612,7 +6612,7 @@
    "pp_drop": 50,
    "pp_median": 169.0,
    "pp_price": 83.95,
-   "t": "2026-12-07T18:05:33.129247+00:00",
+   "t": "2026-12-09T18:30:54.507073+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11874,26 +11874,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143226": {
-   "ahorro_vs_amazon": 9,
-   "amz_low30": 1449.0,
-   "amz_median": null,
-   "amz_price": 1199.0,
-   "amz_title": "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 256GB SSD",
-   "asin": "B0H45KXKC9",
-   "disponible": true,
-   "ean": "0196388781843",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 1199.00 frente a 1320.94",
-   "name": "Tablet 2 en 1 Microsoft Surface Pro 13 Snapdragon X Plus 16GB/256GB 13 pulgadas SSD Windows 11 Home Platino",
-   "pp_drop": 20,
-   "pp_median": 1648.95,
-   "pp_price": 1320.94,
-   "t": "2026-11-25T18:01:11.294449+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143237": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12261,7 +12241,7 @@
    "pp_drop": 46,
    "pp_median": 349.94,
    "pp_price": 189.95,
-   "t": "2026-12-07T18:05:33.129247+00:00",
+   "t": "2026-12-09T18:30:54.507073+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12864,5 +12844,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T18:01:04.772052+00:00"
+ "updated": "2026-12-09T18:30:54.507073+00:00"
 }
