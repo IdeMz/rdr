@@ -6,7 +6,7 @@
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-06T16:35:33.499424+00:00",
   "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
-  "Auriculares": "2026-12-07T09:30:59.168791+00:00",
+  "Auriculares": "2026-12-09T08:01:06.468362+00:00",
   "Barras de sonido": "2026-12-06T17:05:39.185861+00:00",
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
   "Bricolaje": "2026-12-08T21:01:08.588039+00:00",
@@ -62,12 +62,12 @@
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
   "Videojuegos": "2026-12-08T11:30:52.648697+00:00",
   "Zapatillas": "2026-12-07T16:05:41.046933+00:00",
-  "eReaders": "2026-12-07T17:35:32.830699+00:00"
+  "eReaders": "2026-12-09T08:01:06.468362+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T07:56:34.174951+00:00",
+ "next_at": "2026-12-09T08:29:23.341733+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -354,17 +354,6 @@
    "s": "busqueda",
    "t": "2026-12-02T15:47:31.942703+00:00",
    "title": "Advance Mini Senior, Pienso para Perros Senior de Razas Pequeñas con Pollo, 3kg",
-   "v": []
-  },
-  "B008FN6YOU": {
-   "c": "Suplementos",
-   "d": 46,
-   "e": "💊",
-   "m": 609,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-11-25T07:31:38.299632+00:00",
-   "title": "Optimum Nutrition Opti-Men, Multivitamínico de Alta Potencia para Hombres",
    "v": []
   },
   "B008KMZ8FC": {
@@ -2326,6 +2315,19 @@
    "s": "ofertas",
    "t": "2026-12-05T19:36:11.116898+00:00",
    "title": "Silla de Oficina Ergonómica con Soporte Lumbar Ajustable, Reposabrazos y 125° Respaldo Inclinable, Silla Giratoria de Malla Respirable con Ruedas Omnidireccionales Silenciosas, Oficina y Hogar, Negro",
+   "v": []
+  },
+  "B0CHLYB4Z3": {
+   "c": "Auriculares",
+   "d": 49,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/71nEAXE7ygL._AC_UL320_.jpg",
+   "m": 1054,
+   "op": 29.99,
+   "p": 15.43,
+   "s": "busqueda",
+   "t": "2026-12-09T08:01:46.678898+00:00",
+   "title": "Auriculares Bluetooth Inalambricos Cascos Inalambricos Bluetooth  5.3",
    "v": []
   },
   "B0CHYK6KT7": {
@@ -5027,10 +5029,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00709HL8S": {
-   "t": "2026-12-08T07:30:57.454100+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00XA4DDKW": {
    "t": "2026-12-08T20:31:07.830209+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5091,6 +5089,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B0FKSV2GW2",
+   "c": "Auriculares",
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/51oANfCPfVL._AC_UL320_.jpg",
+   "n": 4000,
+   "op": 69.99,
+   "p": 37.99,
+   "r": 4.6,
+   "t": "2026-12-09T08:01:06.468362+00:00",
+   "title": "Soundcore C50i de Anker, Auriculares Abiertos con Clip, diseño FlexiClip"
+  },
+  {
    "a": "B0080FWYCE",
    "c": "Perfumes",
    "e": "🌸",
@@ -5141,6 +5151,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 2
+  "n": 3
  }
 }
