@@ -57,7 +57,7 @@
   "Salud": "2026-12-08T12:01:08.708361+00:00",
   "Smartwatch": "2026-12-07T14:29:18.687357+00:00",
   "Suplementos": "2026-12-06T16:06:39.780779+00:00",
-  "Tablets": "2026-12-07T17:35:32.830699+00:00",
+  "Tablets": "2026-12-09T09:01:10.781468+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
   "Videojuegos": "2026-12-08T11:30:52.648697+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T08:57:30.790309+00:00",
+ "next_at": "2026-12-09T09:30:03.560542+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3637,6 +3637,19 @@
    "title": "Apexcam M90 Cámara Deportiva 4K64MP con 64GB Tarjeta y Pantalla Táctil EIS",
    "v": []
   },
+  "B0FRMC8FLH": {
+   "c": "Tablets",
+   "d": 39,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71YXzdQcf7L._AC_UL320_.jpg",
+   "m": 1056,
+   "op": 164.99,
+   "p": 99.99,
+   "s": "busqueda",
+   "t": "2026-12-09T09:01:41.177247+00:00",
+   "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
+   "v": []
+  },
   "B0FS5JHH27": {
    "c": "Freidoras de aire",
    "d": 27,
@@ -3762,17 +3775,6 @@
    "s": "ofertas",
    "t": "2026-11-29T16:31:34.551546+00:00",
    "title": "Cinta de Correr Plegable, 6 en 1 Cinta de Correr con Inclinación 3 Niveles, Motor 3.0 HP, Velocidad 1-12 km/h, Manillar Extensible 15 cm, Cinta de Andar con Cinta RGB, App, Carga 150 kg",
-   "v": []
-  },
-  "B0G14W2ZWW": {
-   "c": "Tablets",
-   "d": 30,
-   "e": "📲",
-   "m": 611,
-   "p": 229.0,
-   "s": "ambas",
-   "t": "2026-11-25T08:31:35.635010+00:00",
-   "title": "Samsung Galaxy Tab A11+ 128GB, Tableta con IA, Pantalla de 11\" con 90 Hz, 6GB de Memoria, Altavoces Cuádruples Dolby, Garantía del Fabricante 3 Años + 1 Año Extra, Gris (Versión Española)",
    "v": []
   },
   "B0G1M6TKD4": {
@@ -5045,20 +5047,12 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B08K81325J": {
-   "t": "2026-12-08T09:01:06.155826+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09SLBYHVF": {
    "t": "2026-12-08T09:31:01.889506+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B5PJ41ZT": {
    "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BPZT9BLL": {
-   "t": "2026-12-08T08:30:59.972018+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F38DVHZZ": {
@@ -5154,6 +5148,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 4
+  "n": 5
  }
 }
