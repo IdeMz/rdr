@@ -65,24 +65,9 @@
   "eReaders": "2026-12-09T08:01:06.468362+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0H2TT3QZR",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71fc+N9aAeL._AC_SL1500_.jpg",
-   "m": 1240,
-   "n": 959,
-   "op": 49.99,
-   "p": 19.99,
-   "q": "2026-12-09T09:17:47.049617+00:00",
-   "r": 4.4,
-   "t": "2026-12-09T09:17:17.622685+00:00",
-   "title": "Fitpolo Reloj Inteligente Hombre con Llamadas, Whatsapp Notificaciones, 1.85\" Smartwatch Hombre 110 Modos Deportes 3 ATM SpO2/Pulsómetro/Monitor de Sueño Pulsera para iPhone Android"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T09:30:03.560542+00:00",
+ "next_at": "2026-12-09T09:56:43.773990+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3349,17 +3334,6 @@
    "title": "Cecotec Plancha de Pelo con Aire AirLisse 2in1 ForceDry Champagne",
    "v": []
   },
-  "B0F84KSKLY": {
-   "c": "Zapatillas",
-   "d": 37,
-   "e": "👟",
-   "m": 612,
-   "p": 19.92,
-   "s": "busqueda",
-   "t": "2026-11-25T09:01:43.617527+00:00",
-   "title": "Kingpin - Clásico Skate Legendario, Cupsole Reforzada, sensación Acolchada, Zapatillas diarias",
-   "v": []
-  },
   "B0F8BH1V7R": {
    "c": "Colchones y almohadas",
    "d": 33,
@@ -4171,6 +4145,19 @@
    "s": "ofertas",
    "t": "2026-12-05T12:02:10.684299+00:00",
    "title": "Saiyin Barra de Sonido para TV, Diseño Ultracompacto",
+   "v": []
+  },
+  "B0H2TT3QZR": {
+   "c": "",
+   "d": 60,
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/71fc+N9aAeL._AC_SL1500_.jpg",
+   "m": 1057,
+   "manual": true,
+   "op": 49.99,
+   "p": 19.99,
+   "t": "2026-12-09T09:31:00.000955+00:00",
+   "title": "Fitpolo Reloj Inteligente Hombre con Llamadas, Whatsapp Notificaciones, 1.85\" Smartwatch Hombre 110 Modos Deportes 3 ATM SpO2/Pulsómetro/Monitor de Sueño Pulsera para iPhone Android",
    "v": []
   },
   "B0H448LDSH": {
@@ -5163,6 +5150,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 5
+  "n": 6
  }
 }
