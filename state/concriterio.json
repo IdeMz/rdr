@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
   "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
   "Iluminación": "2026-12-07T10:01:05.169163+00:00",
-  "Impresoras": "2026-12-08T09:01:06.155826+00:00",
+  "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
   "Juguetes": "2026-12-07T12:31:07.227800+00:00",
   "Lego": "2026-12-09T13:02:59.833146+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T14:58:55.769028+00:00",
+ "next_at": "2026-12-09T15:27:01.725372+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1953,6 +1953,19 @@
    "s": "ofertas",
    "t": "2026-12-08T12:33:31.552564+00:00",
    "title": "Babysense - Monitor para bebés",
+   "v": []
+  },
+  "B0B8X5H53X": {
+   "c": "Impresoras",
+   "d": 26,
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/71JK-ShcdDL._AC_UL320_.jpg",
+   "m": 1069,
+   "op": 109.99,
+   "p": 81.0,
+   "s": "busqueda",
+   "t": "2026-12-09T15:04:23.762492+00:00",
+   "title": "Epson Impresora de inyección de Tinta multifunción Workforce WF-2930DWF A4 con conectividad inalámbrica y 3 Meses Gratis de suscripción de Tinta ReadyPrint*",
    "v": []
   },
   "B0BBR56P9D": {
@@ -4004,17 +4017,6 @@
    "title": "Anker eufy C37 cámara vigilancia WiFi Exterior Solar 2K, Cobertura de 360°",
    "v": []
   },
-  "B0GQL9JZS7": {
-   "c": "Smartwatch",
-   "d": 27,
-   "e": "⌚",
-   "m": 623,
-   "p": 79.99,
-   "s": "busqueda",
-   "t": "2026-11-25T14:31:33.002496+00:00",
-   "title": "Xiaomi Redmi Watch 6, smartwatch hombre y mujer, 24 días, negro",
-   "v": []
-  },
   "B0GQVLW917": {
    "c": "Tablets",
    "d": 11,
@@ -5154,18 +5156,6 @@
    "r": 4.6,
    "t": "2026-12-09T12:30:52.587406+00:00",
    "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades"
-  },
-  {
-   "a": "B0DQWQJ1MY",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81hwEmN3e7L._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 79.99,
-   "p": 39.99,
-   "r": 4.4,
-   "t": "2026-12-09T11:30:54.730349+00:00",
-   "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro"
   }
  ],
  "store_skip": {
@@ -5194,6 +5184,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 16
+  "n": 17
  }
 }

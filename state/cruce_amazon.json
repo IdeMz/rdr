@@ -7405,7 +7405,7 @@
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": 57.24,
-   "amz_price": 49.39,
+   "amz_price": 49.03,
    "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
    "asin": "B0CNY34TS1",
    "disponible": true,
@@ -7417,7 +7417,7 @@
    "pp_drop": 55,
    "pp_median": 100.95,
    "pp_price": 44.95,
-   "t": "2026-12-07T14:33:03.588888+00:00",
+   "t": "2026-12-09T15:01:11.049517+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9189,26 +9189,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186036324": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 52.99,
-   "amz_title": "Princess Plancha de Asar, 46 x 26 cm, 2500 W, para 4 a 6 Personas",
-   "asin": "B07BLB78RP",
-   "disponible": true,
-   "ean": "8713016057600",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 52.99 frente a 51.95",
-   "name": "Princess Table Chef Premium XL 2500W 460x260mm Negro Plancha de asar",
-   "pp_drop": 45,
-   "pp_median": 94.95,
-   "pp_price": 51.95,
-   "t": "2026-11-25T15:01:06.717368+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186036344": {
    "ahorro_vs_amazon": 33,
    "amz_low30": 199.99,
@@ -9406,26 +9386,6 @@
      "Marshall Acton III Altavoz Bluetooth, Negro"
     ]
    }
-  },
-  "46239681542": {
-   "ahorro_vs_amazon": -16,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.5,
-   "amz_title": "Carte Mère ASRock H610M-HDV/M.2+ DDR5 (Intel LGA 1700) Micro ATX",
-   "asin": "B0CGQ4HRSM",
-   "disponible": true,
-   "ean": "4710483936661",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 49.50 frente a 57.21",
-   "name": "ASRock H610M-HDV Intel H610 LGA 1700 DDR4 Micro-ATX Negro Placa base",
-   "pp_drop": 43,
-   "pp_median": 99.95,
-   "pp_price": 57.21,
-   "t": "2026-11-25T15:01:06.717368+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46239682013": {
    "ahorro_vs_amazon": -3,
@@ -12284,7 +12244,7 @@
    "pp_drop": 64,
    "pp_median": 98.95,
    "pp_price": 35.95,
-   "t": "2026-12-07T14:33:03.588888+00:00",
+   "t": "2026-12-09T15:01:11.049517+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12947,5 +12907,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T14:30:54.259833+00:00"
+ "updated": "2026-12-09T15:01:11.049517+00:00"
 }
