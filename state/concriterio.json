@@ -59,7 +59,7 @@
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
   "Tablets": "2026-12-09T09:01:10.781468+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
-  "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
+  "Textil hogar": "2026-12-09T17:30:59.417127+00:00",
   "Videojuegos": "2026-12-08T11:30:52.648697+00:00",
   "Zapatillas": "2026-12-09T12:01:07.310851+00:00",
   "eReaders": "2026-12-09T08:01:06.468362+00:00"
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T17:29:11.922348+00:00",
+ "next_at": "2026-12-09T17:56:30.273282+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -826,6 +826,19 @@
    "s": "ofertas",
    "t": "2026-11-29T17:31:38.274234+00:00",
    "title": "Lily's Kitchen Completo Pienso seco para perros adultos, con pato, salmón y ciervo, 12 kg",
+   "v": []
+  },
+  "B075JHQX38": {
+   "c": "Textil hogar",
+   "d": 39,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/71ToFJ-9jAL._AC_UL320_.jpg",
+   "m": 1074,
+   "op": 23.99,
+   "p": 14.59,
+   "s": "ambas",
+   "t": "2026-12-09T17:33:46.227124+00:00",
+   "title": "Utopia Bedding Juego de Sabanas 4 Piezas, 150x200cm, Blanco",
    "v": []
   },
   "B075R5VG93": {
@@ -4345,17 +4358,6 @@
    "title": "GXTrust Ezaro Altavoces PC 2.0 con Iluminación RGB y Mando con Cable",
    "v": []
   },
-  "B0H9YW4LLT": {
-   "c": "Aspiradoras",
-   "d": 41,
-   "e": "🧹",
-   "m": 628,
-   "p": 499.0,
-   "s": "busqueda",
-   "t": "2026-11-25T17:01:38.008030+00:00",
-   "title": "Roomba Plus 676 Robot Aspirador 2 en 1 + Base AutoWash, Fregado Caliente",
-   "v": []
-  },
   "B0HB43Y11Z": {
    "c": "Domótica",
    "d": 38,
@@ -5140,6 +5142,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B07Y54R36Z",
+   "c": "Textil hogar",
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/51KV4wWFm0L._AC_UL320_.jpg",
+   "n": 630,
+   "op": 69.9,
+   "p": 52.9,
+   "r": 4.4,
+   "t": "2026-12-09T17:30:59.417127+00:00",
+   "title": "COTTON ARTean Juego sábanas cama 150 Saten 300 Hilos LEUNA Blanco"
+  },
+  {
    "a": "B00VVL9RF6",
    "c": "Accesorios de coche",
    "e": "🚗",
@@ -5162,18 +5176,6 @@
    "r": 4.5,
    "t": "2026-12-09T15:30:53.664565+00:00",
    "title": "Maleta de Cabina rígida Ligera de ABS con Ruedas Dobles 360°, Tirador telescópico y Asas reforzadas | Equipaje de Mano Compacto y Resistente con Interior Forrado y Compartimentos organizadores"
-  },
-  {
-   "a": "B01J5FFW9Y",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61LnPHVPHvL._AC_UL320_.jpg",
-   "n": 7300,
-   "op": 39.99,
-   "p": 26.99,
-   "r": 4.5,
-   "t": "2026-12-09T14:30:54.259833+00:00",
-   "title": "Philips Tostadora de pan 2 Ranuras Extraanchas, 7 Intensidades, Gris"
   }
  ],
  "store_skip": {
@@ -5200,6 +5202,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 21
+  "n": 22
  }
 }
