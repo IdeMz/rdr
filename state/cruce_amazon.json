@@ -7936,25 +7936,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "45956991620": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 19,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 106.9,
    "amz_title": "Braun TwinCook 3 - Freidora de Aire 2 Cestas 8L, 8 Programas",
    "asin": "B0F2VVZYT6",
    "disponible": true,
    "ean": "8021098005601",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "19 % por debajo del habitual en Amazon (106.90)",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1615438 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-08T22:05:29.348340+00:00",
+   "t": "2026-12-09T04:05:36.557967+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "oferta_real"
   },
   "45956991626": {
    "ahorro_vs_amazon": 30,
@@ -11547,11 +11546,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pista": "1343929 bytes; 4 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1476719 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 150.95,
    "pp_price": 99.95,
-   "t": "2026-12-08T22:05:29.348340+00:00",
+   "t": "2026-12-09T04:05:36.557967+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13032,14 +13031,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-09T03:35:29.382490+00:00",
+ "night_at": "2026-12-09T04:05:36.557967+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 30,
+  "oferta_real": 31,
   "pvpr_inflado": 8,
-  "sin_precio": 10
+  "sin_precio": 9
  },
- "updated": "2026-12-09T03:35:29.382490+00:00"
+ "updated": "2026-12-09T04:05:36.557967+00:00"
 }
