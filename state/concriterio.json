@@ -31,7 +31,7 @@
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
   "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
-  "Iluminación": "2026-12-07T10:01:05.169163+00:00",
+  "Iluminación": "2026-12-09T20:45:44.258074+00:00",
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
   "Juguetes": "2026-12-07T12:31:07.227800+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T20:43:21.229193+00:00",
+ "next_at": "2026-12-09T21:12:01.349269+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -765,6 +765,19 @@
    "s": "ambas",
    "t": "2026-11-27T08:05:21.339524+00:00",
    "title": "Bosch limpiadora de alta presión UniversalAquatak 135 (1900 W, presión: 135 bar, caudal máx.: 410 l/h, en caja)",
+   "v": []
+  },
+  "B06Y3HWBVS": {
+   "c": "Iluminación",
+   "d": 34,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/81lndAxLW5L._AC_UL320_.jpg",
+   "m": 1080,
+   "op": 18.04,
+   "p": 11.94,
+   "s": "ambas",
+   "t": "2026-12-09T20:46:20.547165+00:00",
+   "title": "Amazon Basics Bombilla LED E27 Edison, de 7 W (equivalente a 60 W), filamento transparente, no regulable, paquete de 6, CRI80",
    "v": []
   },
   "B071CK7FKF": {
@@ -3506,17 +3519,6 @@
    "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
    "v": []
   },
-  "B0FFNDHNHB": {
-   "c": "Monitores",
-   "d": 28,
-   "e": "🖥️",
-   "m": 634,
-   "p": 684.42,
-   "s": "ofertas",
-   "t": "2026-11-25T20:16:28.125498+00:00",
-   "title": "ASUS ROG Strix XG32UCWG - Monitor OLED Gaming 4K 165Hz de 32\"",
-   "v": []
-  },
   "B0FGQDP7BV": {
    "c": "Aspiradoras",
    "d": 37,
@@ -5092,10 +5094,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00XA4DDKW": {
-   "t": "2026-12-08T20:31:07.830209+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B01N4560BF": {
    "t": "2026-12-09T12:01:07.310851+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5148,6 +5146,18 @@
  "renew_day": "2026-12-09",
  "reserve": [
   {
+   "a": "B0FJ8X8D1R",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71+XPG3-L5L._AC_UL320_.jpg",
+   "n": 933,
+   "op": 69.99,
+   "p": 44.99,
+   "r": 4.7,
+   "t": "2026-12-09T20:45:44.258074+00:00",
+   "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4"
+  },
+  {
    "a": "B0GFYDJ6R7",
    "c": "Altavoces",
    "e": "🔊",
@@ -5170,18 +5180,6 @@
    "r": 4.4,
    "t": "2026-12-09T19:45:49.252025+00:00",
    "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
-  },
-  {
-   "a": "B07Y54R36Z",
-   "c": "Textil hogar",
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/51KV4wWFm0L._AC_UL320_.jpg",
-   "n": 630,
-   "op": 69.9,
-   "p": 52.9,
-   "r": 4.4,
-   "t": "2026-12-09T17:30:59.417127+00:00",
-   "title": "COTTON ARTean Juego sábanas cama 150 Saten 300 Hilos LEUNA Blanco"
   }
  ],
  "store_skip": {
@@ -5208,6 +5206,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 27
+  "n": 28
  }
 }
