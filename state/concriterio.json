@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
-  "Componentes PC": "2026-12-08T11:01:08.381470+00:00",
+  "Componentes PC": "2026-12-09T12:30:52.587406+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
   "Cámaras de seguridad": "2026-12-08T17:10:43.674070+00:00",
@@ -56,7 +56,7 @@
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-08T12:01:08.708361+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
-  "Suplementos": "2026-12-06T16:06:39.780779+00:00",
+  "Suplementos": "2026-12-09T12:30:52.587406+00:00",
   "Tablets": "2026-12-09T09:01:10.781468+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-07T11:01:14.956352+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T12:28:39.783082+00:00",
+ "next_at": "2026-12-09T12:58:18.939529+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -785,6 +785,19 @@
    "s": "ambas",
    "t": "2026-11-29T07:31:30.523326+00:00",
    "title": "UGREEN Soporte Móvil Coche por Gravedad",
+   "v": []
+  },
+  "B075RCPZ3P": {
+   "c": "Suplementos",
+   "d": 40,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61wnl9PAmqL._AC_UL320_.jpg",
+   "m": 1063,
+   "op": 19.99,
+   "p": 11.99,
+   "s": "ambas",
+   "t": "2026-12-09T12:31:38.318960+00:00",
+   "title": "Multivitaminas y Minerales - 450 Comprimidos (Paquete XL) - Todas las Vitaminas A,B,C,D3,E, Calcio, Zinc, Selenio – Multivitaminico Activo Completo para Hombre y Mujer, Perfecto para compartir",
    "v": []
   },
   "B075Y6SRMG": {
@@ -4964,19 +4977,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45992962771&a=3134713&m=77138",
    "v": []
   },
-  "pp:46071185385": {
-   "auto": true,
-   "c": "",
-   "d": 42,
-   "e": "",
-   "m": 618,
-   "p": 447.82,
-   "st": "POWERPLANET",
-   "t": "2026-11-25T12:01:07.384741+00:00",
-   "title": "BenQ Mobiuz EX3210U 32 pulgadas 4K IPS 144Hz 1ms Monitor",
-   "u": "https://www.awin1.com/pclick.php?p=46071185385&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46239687439": {
    "auto": true,
    "c": "",
@@ -5071,6 +5071,10 @@
    "t": "2026-12-09T12:01:07.310851+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BXH2DLZ6": {
+   "t": "2026-12-09T12:30:52.587406+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BYBFCJTC": {
    "t": "2026-12-09T12:01:07.310851+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5106,6 +5110,18 @@
  },
  "renew_day": "2026-12-09",
  "reserve": [
+  {
+   "a": "B01MYEY0LH",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61YYeb+aAxL._AC_UL320_.jpg",
+   "n": 6100,
+   "op": 19.9,
+   "p": 13.93,
+   "r": 4.6,
+   "t": "2026-12-09T12:30:52.587406+00:00",
+   "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades"
+  },
   {
    "a": "B0DQWQJ1MY",
    "c": "Afeitado y depilación",
@@ -5156,6 +5172,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 11
+  "n": 12
  }
 }
