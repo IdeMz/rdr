@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T21:12:01.349269+00:00",
+ "next_at": "2026-12-09T21:25:46.152490+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1639,17 +1639,6 @@
    "s": "ambas",
    "t": "2026-11-26T16:31:31.474106+00:00",
    "title": "Echo Show 5 (Última generación) | Pantalla táctil inteligente diseñada para controlar tus dispositivos de Hogar digital y más | Antracita, con Acceso Anticipado a Alexa+",
-   "v": []
-  },
-  "B09B82GM22": {
-   "c": "Oficina",
-   "d": 49,
-   "e": "🖊️",
-   "m": 635,
-   "p": 55.85,
-   "s": "busqueda",
-   "t": "2026-11-25T20:46:08.846516+00:00",
-   "title": "Amazon Basics Silla de oficina ergonómica, silla de escritorio, reposabrazos ajustables, soporte lumbar, agradable en la espalda, silla ejecutiva de malla, fácil montaje, 63,5 x 58,4 x 91,4 cm, Negro",
    "v": []
   },
   "B09BD7L35V": {
@@ -5092,7 +5081,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B01N4560BF": {
    "t": "2026-12-09T12:01:07.310851+00:00",
