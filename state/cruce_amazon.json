@@ -9323,7 +9323,7 @@
    "pp_drop": 40,
    "pp_median": 955.95,
    "pp_price": 569.95,
-   "t": "2026-12-07T16:35:33.175111+00:00",
+   "t": "2026-12-09T17:01:12.179899+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10352,7 +10352,7 @@
    "pp_drop": 48,
    "pp_median": 955.98,
    "pp_price": 492.95,
-   "t": "2026-12-07T16:05:41.046933+00:00",
+   "t": "2026-12-09T17:01:12.179899+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10820,26 +10820,6 @@
    "t": "2026-12-08T03:43:41.728707+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46599140093": {
-   "ahorro_vs_amazon": 12,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 407.99,
-   "amz_title": "MSI mag 274QPFDE X30MV Gaming Monitor 27\"",
-   "asin": "B0BSLK2LF8",
-   "disponible": true,
-   "ean": "4711377298933",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "12 % por debajo del habitual en Amazon (407.99)",
-   "name": "Monitor gaming MSI MAG 274QPFDE X30MV 27 pulgadas 300Hz WQHD Rapid VA Negro",
-   "pp_drop": 27,
-   "pp_median": 489.0,
-   "pp_price": 358.99,
-   "t": "2026-11-25T17:01:09.744818+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46599140243": {
    "ahorro_vs_amazon": 11,
@@ -12884,5 +12864,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-09T16:30:54.025713+00:00"
+ "updated": "2026-12-09T17:01:12.179899+00:00"
 }

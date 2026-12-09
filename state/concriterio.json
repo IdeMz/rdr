@@ -43,7 +43,7 @@
   "Monitores": "2026-12-08T15:40:44.915913+00:00",
   "Móviles": "2026-12-07T21:50:57.103261+00:00",
   "Nutrición deportiva": "2026-12-09T11:01:14.488074+00:00",
-  "Oficina": "2026-12-07T16:35:33.175111+00:00",
+  "Oficina": "2026-12-09T17:01:12.179899+00:00",
   "Patinetes": "2026-12-09T10:31:03.305493+00:00",
   "Pequeño electrodoméstico": "2026-12-09T14:30:54.259833+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T16:59:49.257141+00:00",
+ "next_at": "2026-12-09T17:29:11.922348+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -411,6 +411,19 @@
    "s": "busqueda",
    "t": "2026-12-06T16:07:32.274616+00:00",
    "title": "Multicentrum Mujer Multivitamínico Complemento Alimenticio, 30 Comprimidos",
+   "v": []
+  },
+  "B00IKHYFJC": {
+   "c": "Oficina",
+   "d": 26,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61U7w1XcNEL._AC_UY218_.jpg",
+   "m": 1073,
+   "op": 9.99,
+   "p": 7.4,
+   "s": "ofertas",
+   "t": "2026-12-09T17:02:15.464062+00:00",
+   "title": "Genie 840 B - Calculadora de con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado y azul",
    "v": []
   },
   "B00IOEEOCE": {
@@ -2829,17 +2842,6 @@
    "title": "Tapo C200C - Cámara de Vigilancia WiFi Interior 360º, 1080p, Detección IA",
    "v": []
   },
-  "B0DB1753RZ": {
-   "c": "Altavoces",
-   "d": 37,
-   "e": "🔊",
-   "m": 627,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-11-25T16:31:29.564608+00:00",
-   "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
-   "v": []
-  },
   "B0DB26KDSF": {
    "c": "Cargadores y baterías",
    "d": 52,
@@ -5198,6 +5200,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 20
+  "n": 21
  }
 }
