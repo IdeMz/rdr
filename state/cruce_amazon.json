@@ -7720,27 +7720,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45956991055": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Endgame Gear OP1w 4k Wireless Gaming Maus, kabellos - White Frost",
-   "asin": "B0DG5XQTS7",
-   "disponible": true,
-   "ean": "4251442509385",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Endgame Gear OP1w 4K Wireless 2,4 GHz 26000 DPI 7 botones 60 g Ratón gaming inalámbrico",
-   "pista": "2751394 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 56,
-   "pp_median": 99.95,
-   "pp_price": 43.95,
-   "t": "2026-11-25T05:50:33.045463+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45956991203": {
    "ean": "5397184967478",
    "lista": "candidates",
@@ -13031,7 +13010,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-09T05:35:28.354190+00:00",
+ "night_at": "2026-12-09T05:50:35.530390+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -13040,5 +13019,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-09T05:35:28.354190+00:00"
+ "updated": "2026-12-09T05:50:35.530390+00:00"
 }
