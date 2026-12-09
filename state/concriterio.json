@@ -11,7 +11,7 @@
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
   "Bricolaje": "2026-12-08T21:01:08.588039+00:00",
   "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
-  "Café y cápsulas": "2026-12-08T07:30:57.454100+00:00",
+  "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T09:56:43.773990+00:00",
+ "next_at": "2026-12-09T10:28:07.106458+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -566,17 +566,6 @@
    "s": "ofertas",
    "t": "2026-12-07T11:01:44.106777+00:00",
    "title": "Amazon Basics Sabana Bajera Ajustable, 180 x 200 x 30 cm, de Poliéster Microfibra, Blanco",
-   "v": []
-  },
-  "B01ERZ900O": {
-   "c": "Ciclismo",
-   "d": 38,
-   "e": "🚴",
-   "m": 613,
-   "p": 7.49,
-   "s": "busqueda",
-   "t": "2026-11-25T09:31:21.193785+00:00",
-   "title": "Camiseta Deportiva Manga Corta Hombre , 6XS - 3XL - Transpirable y Secado Rápido, Ideal para Running y Gym - Combi",
    "v": []
   },
   "B01H5VO9QM": {
@@ -1639,6 +1628,19 @@
    "s": "ambas",
    "t": "2026-11-30T13:31:25.164718+00:00",
    "title": "Govee Tira LED 5M, Luces LED RGBIC con Control por Segmentos,Sync de Música",
+   "v": []
+  },
+  "B09C1ZY9RB": {
+   "c": "Café y cápsulas",
+   "d": 23,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71ZJteBz+3L._AC_UL320_.jpg",
+   "m": 1058,
+   "op": 27.95,
+   "p": 21.45,
+   "s": "ambas",
+   "t": "2026-12-09T10:01:48.469512+00:00",
+   "title": "Segafredo Zanetti 100 Cápsulas de Aluminio Compatibles con Nespresso Café Intenso Sabor Completo y Persistente (10 Cajas de 10 Cápsulas) - Adecuadas para Máquinas Nespresso Original",
    "v": []
   },
   "B09CDH3WKQ": {
@@ -5049,22 +5051,6 @@
    "t": "2026-12-02T15:57:18.580246+00:00",
    "why": "descartada a mano"
   },
-  "B09SLBYHVF": {
-   "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0B5PJ41ZT": {
-   "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F38DVHZZ": {
-   "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0G1NHVHPF": {
-   "t": "2026-12-08T09:31:01.889506+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -5111,18 +5097,6 @@
    "r": 4.5,
    "t": "2026-12-09T07:30:55.792700+00:00",
    "title": "CALVIN KLEIN Eternity Eau de Toilette para hombres | Fragancia masculina con notas de mandarina, lavanda y madera de cedro | Fragancia duradera"
-  },
-  {
-   "a": "B07BXD7DN5",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61rmKwFolbL._AC_UL320_.jpg",
-   "n": 5500,
-   "op": 53.88,
-   "p": 34.92,
-   "r": 4.7,
-   "t": "2026-12-09T07:01:20.020038+00:00",
-   "title": "Reloj Casio Unisex"
   }
  ],
  "store_skip": {
@@ -5150,6 +5124,6 @@
  },
  "x_copy": {
   "day": "2026-12-09",
-  "n": 6
+  "n": 7
  }
 }
