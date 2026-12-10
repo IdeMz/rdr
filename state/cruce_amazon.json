@@ -2772,6 +2772,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4977766753319": {
+   "a": "B01C96CJV0",
+   "t": "2026-12-10T10:30:54.616452+00:00",
+   "title": "Brother - Impresora láser Profesional Monocromo (Bandeja 250 Hojas, 40 ppm, USB 2.0, Memoria de 256 MB, Doble Cara automática, Ethernet) Color Gris carbón (HLL5",
+   "v": 3,
+   "via": "ean"
+  },
   "4977766798518": {
    "a": "B07SQGX8JZ",
    "t": "2026-11-14T03:50:27.795156+00:00",
@@ -3249,6 +3256,19 @@
      "Garrett - ACE 300i Detector de metales",
      "Garette 1140900 - Detector de metales",
      "Garrett Vortex VX9 - Detector de metales profesional - Tecnología MD-MF, resistente al agua hasta 16"
+    ]
+   }
+  },
+  "5904238486689": {
+   "a": "",
+   "t": "2026-12-10T10:30:54.616452+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "garett Smartwatch Niños Niñas Niños - 1.83″ - Face Unlock - GPS GEO Valla Video Llamada - Essa 4G Az"
+    ],
+    "nombre": [
+     "Garrett - ACE 300i Detector de metales"
     ]
    }
   },
@@ -9949,6 +9969,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599138700": {
+   "ean": "5904238486689",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Garett Kids Essa 48,8 mm 4G Blanco 1,83 pulgadas IPS Llamadas 5 días IP67 Smartwatch",
+   "pp_drop": 62,
+   "pp_median": 265.99,
+   "pp_price": 99.95,
+   "t": "2026-12-10T10:30:54.616452+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "garett Smartwatch Niños Niñas Niños - 1.83″ - Face Unlock - GPS GEO Valla Video Llamada - Essa 4G Az"
+    ],
+    "nombre": [
+     "Garrett - ACE 300i Detector de metales"
+    ]
+   }
+  },
   "46599138750": {
    "ean": "5904238486054",
    "lista": "to_verify",
@@ -11479,6 +11519,26 @@
     ]
    }
   },
+  "46599143952": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 524.27,
+   "amz_title": "Brother - Impresora láser Profesional Monocromo (Bandeja 250 Hojas, 40 ppm, USB 2.0, Memoria de 256 MB, Doble Cara automática, Ethernet) Color Gris carbón (HLL5",
+   "asin": "B01C96CJV0",
+   "disponible": true,
+   "ean": "4977766753319",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "20 % por debajo del habitual en Amazon (524.27)",
+   "name": "Impresora Brother HL-L5100DN Láser Monocromo Dúplex Negro",
+   "pp_drop": 58,
+   "pp_median": 999.94,
+   "pp_price": 416.95,
+   "t": "2026-12-10T10:30:54.616452+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144130": {
    "ahorro_vs_amazon": 36,
    "amz_low30": null,
@@ -12290,12 +12350,12 @@
  },
  "night_at": "2026-12-10T06:20:36.738638+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 24,
   "dudoso": 0,
-  "no_esta": 20,
-  "oferta_real": 35,
-  "pvpr_inflado": 6,
-  "sin_precio": 8
+  "no_esta": 17,
+  "oferta_real": 33,
+  "pvpr_inflado": 5,
+  "sin_precio": 7
  },
- "updated": "2026-12-10T10:01:22.316963+00:00"
+ "updated": "2026-12-10T10:30:54.616452+00:00"
 }
