@@ -8448,28 +8448,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46146890207": {
-   "ean": "6934911797435",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Tribit Stormbox Blast 2 Negro 200W 30h IP67 luces LED entrada AUX Altavoz Bluetooth 5.4",
-   "pp_drop": 27,
-   "pp_median": 229.0,
-   "pp_price": 166.96,
-   "t": "2026-11-26T20:15:39.035535+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Tribit StormBox Blast 2 Altavoz Bluetooth Potente, 200 W, subwoofer",
-     "Tribit StormBox Blast Altavoz Bluetooth Potente, 90 W, 30 Horas",
-     "Tribit StormBox Micro 2 Altavoz Bluetooth Portátil, 10 W, IP67 Impermeable"
-    ]
-   }
-  },
   "46146890961": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -8586,7 +8564,7 @@
    "pp_drop": 27,
    "pp_median": 310.99,
    "pp_price": 226.95,
-   "t": "2026-12-08T20:01:05.150010+00:00",
+   "t": "2026-12-10T20:35:34.657198+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -8685,11 +8663,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1381321 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1349944 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-10T14:31:01.810651+00:00",
+   "t": "2026-12-10T20:35:34.657198+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9475,26 +9453,6 @@
    "t": "2026-11-27T00:05:32.488695+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46239686184": {
-   "ean": "0630130439571",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Bublue Bubot 800P Bluesonic Path IA 150W Ilimitada (cable) Robot limpiapiscinas",
-   "pp_drop": 23,
-   "pp_median": 499.95,
-   "pp_price": 382.95,
-   "t": "2026-11-26T20:15:39.035535+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
   },
   "46239686416": {
    "ean": "6975377554965",
@@ -12499,5 +12457,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-10T19:34:23.311836+00:00"
+ "updated": "2026-12-10T20:35:34.657198+00:00"
 }

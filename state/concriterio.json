@@ -18,7 +18,7 @@
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
   "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
-  "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
+  "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
   "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
   "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T20:33:07.786024+00:00",
+ "next_at": "2026-12-10T21:01:21.215692+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3786,17 +3786,6 @@
    "title": "Cinta de Correr Plegable, 6 en 1 Cinta de Correr con Inclinación 3 Niveles, Motor 3.0 HP, Velocidad 1-12 km/h, Manillar Extensible 15 cm, Cinta de Andar con Cinta RGB, App, Carga 150 kg",
    "v": []
   },
-  "B0G1M6TKD4": {
-   "c": "Salud",
-   "d": 23,
-   "e": "🩺",
-   "m": 666,
-   "p": 9.26,
-   "s": "ofertas",
-   "t": "2026-11-26T20:16:44.646414+00:00",
-   "title": "TempPro TP50 Termómetro Higrometro Digital para Interior",
-   "v": []
-  },
   "B0G1MFSYJ1": {
    "c": "",
    "d": 0,
@@ -3807,6 +3796,19 @@
    "p": 15.83,
    "t": "2026-12-08T10:30:53.113782+00:00",
    "title": "MantoLite LED 60,5 cm Lámpara de baño de pared IP44 360° Lámpara de pared moderna para interiores 12W 3CCT Negro mate",
+   "v": []
+  },
+  "B0G1NHVHPF": {
+   "c": "Cuidado de la piel",
+   "d": 53,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61JasKYpYJL._AC_UL320_.jpg",
+   "m": 1111,
+   "op": 22.5,
+   "p": 10.49,
+   "s": "busqueda",
+   "t": "2026-12-10T20:36:06.829091+00:00",
+   "title": "CeraVe, Fluido Protector Invisible Hidratante SPF50, UVB + UVA, 50 ml",
    "v": []
   },
   "B0G1SYKS8K": {
@@ -5166,6 +5168,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0GWYHTR7R",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61ElqXval0L._AC_UL320_.jpg",
+   "n": 1100,
+   "op": 24.65,
+   "p": 13.78,
+   "r": 4.4,
+   "t": "2026-12-10T20:35:34.657198+00:00",
+   "title": "Abib Airy Sunstick Smoothing Bar Amplio Espectro SPF50+ 23 g (Acabado semi-mate) | Barra de protector solar coreano, crema solar, sin efecto blanco, resistente al agua"
+  },
+  {
    "a": "B0GZHSTD1S",
    "c": "Móviles",
    "e": "📱",
@@ -5188,18 +5202,6 @@
    "r": 4.6,
    "t": "2026-12-10T18:01:14.851400+00:00",
    "title": "NICKS Protein wafer Chocolate | 25% Proteína | 198 calorías | Barritas Proteicas Oblea Sin Azúcar Añadido Low Carb Snack Bar Sin Gluten (9x40g)"
-  },
-  {
-   "a": "B0H1M9GBWB",
-   "c": "Proyectores",
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
-   "n": 326,
-   "op": 339.99,
-   "p": 176.69,
-   "r": 4.6,
-   "t": "2026-12-10T17:01:15.930208+00:00",
-   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W"
   }
  ],
  "store_skip": {
@@ -5224,6 +5226,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 26
+  "n": 27
  }
 }
