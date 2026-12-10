@@ -25,7 +25,7 @@
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-08T20:31:07.830209+00:00",
   "Fitness en casa": "2026-12-08T21:30:56.331674+00:00",
-  "Fotografía": "2026-12-06T19:45:40.098862+00:00",
+  "Fotografía": "2026-12-10T19:01:18.970917+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-10T07:30:59.592789+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T18:56:00.759831+00:00",
+ "next_at": "2026-12-10T19:29:36.839444+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1563,17 +1563,6 @@
    "s": "ofertas",
    "t": "2026-12-07T19:48:00.308186+00:00",
    "title": "SPORTMAN - Go For It 250 ml, Colonia Hombre, Perfume Formato Spray, Eau de Toilette Natural y Masculina, Aroma Cítrico, Fragancia Fresca, Deportiva y de Larga Duración",
-   "v": []
-  },
-  "B094WRT8PD": {
-   "c": "Videojuegos",
-   "d": 27,
-   "e": "🎮",
-   "m": 663,
-   "p": 54.99,
-   "s": "ofertas",
-   "t": "2026-11-26T18:48:03.257674+00:00",
-   "title": "PlayStation 5 - Mando Inalámbrico DualSense Cosmic Red | Mando Original para PS5 con Retroalimentación Háptica y gatillos Adaptativos - Color Rojo",
    "v": []
   },
   "B095BRHR7X": {
@@ -3084,6 +3073,19 @@
    "s": "busqueda",
    "t": "2026-11-29T09:01:39.833592+00:00",
    "title": "GUESS SEDUCTIVE DREAM WOMEN",
+   "v": []
+  },
+  "B0DS2B3P2B": {
+   "c": "Fotografía",
+   "d": 22,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61OsUXKhWZL._AC_UL320_.jpg",
+   "m": 1107,
+   "op": 229.0,
+   "p": 179.0,
+   "s": "ofertas",
+   "t": "2026-12-10T19:02:11.037049+00:00",
+   "title": "Pack Essential dji Osmo Action 4, cámara de acción 4K/120 fps",
    "v": []
   },
   "B0DSZRL2W9": {
@@ -5204,6 +5206,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 23
+  "n": 24
  }
 }

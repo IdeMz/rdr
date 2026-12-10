@@ -1386,6 +1386,13 @@
     ]
    }
   },
+  "17817856560": {
+   "a": "B0FJY8R169",
+   "t": "2026-12-10T19:01:18.970917+00:00",
+   "title": "Bose SoundLink Home Altavoz, Altavoz Bluetooth de Estantería Portátil e Inalámbrico, hasta 9 Horas de Batería, Madera cálida",
+   "v": 3,
+   "via": "nombre"
+  },
   "17817860444": {
    "a": "",
    "t": "2026-12-04T01:15:31.020380+00:00",
@@ -9490,22 +9497,22 @@
    }
   },
   "46239686444": {
-   "ahorro_vs_amazon": -72,
+   "ahorro_vs_amazon": -76,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 205.59,
+   "amz_price": 200.86,
    "amz_title": "Oura Ring Gen3 Heritage - Talla 9, Black | Anillo Que monitoriza el sueño, la FC y el estrés - hasta 7 días de autonomía - Compatible con iOS y Android - Averig",
    "asin": "B0CSRMX74G",
    "disponible": true,
    "ean": "6975377556303",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 205.59 frente a 352.94",
+   "motivo": "Amazon 200.86 frente a 352.94",
    "name": "Ringconn Gen3 Cepillado Talla 13 Oro Rosa Bluetooth Anillo inteligente",
    "pp_drop": 25,
    "pp_median": 472.95,
    "pp_price": 352.94,
-   "t": "2026-12-08T19:01:10.924568+00:00",
+   "t": "2026-12-10T19:01:18.970917+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11436,33 +11443,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143214": {
-   "ean": "0196388769667",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Microsoft Surface Pro 13 12ª Edición Snapdragon X2 Elite 16GB/1TB Dorado 13 pulgadas OLED 120Hz 53Wh 15,5h",
-   "pp_drop": 20,
-   "pp_median": 2142.95,
-   "pp_price": 1704.95,
-   "t": "2026-11-26T18:45:39.384119+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Microsoft Surface Pro 13\" (12. Edition) Touch Dune Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65078 "
-    ],
-    "modelo": [
-     "G3HTA038H Laptop Batería Compatible with Microsoft Surface Pro 5 1796 Book Series Tablet DYNM02 2(1I",
-     "BLESYS Batería G3HTA038H DYNM02 para Microsoft Surface Pro 5 5th Generation 1796 2017 Edition/Pro 6 ",
-     "Cargador 65W 15V 4A Adaptador de Corriente para Microsoft Surface Pro 11/10/9/8/Pro 7/7+/6/5/ 4/3/X,"
-    ],
-    "nombre": [
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 256GB SSD",
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 512GB SSD",
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 256GB SSD"
-    ]
-   }
-  },
   "46599143217": {
    "ean": "0196388824182",
    "lista": "candidates",
@@ -12040,6 +12020,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46693747133": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 199.0,
+   "amz_title": "Bose SoundLink Home Altavoz, Altavoz Bluetooth de Estantería Portátil e Inalámbrico, hasta 9 Horas de Batería, Madera cálida",
+   "asin": "B0FJY8R169",
+   "disponible": true,
+   "ean": "17817856560",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "antes 249.00 en PowerPlanet, pero en Amazon suele estar a 199.00",
+   "name": "Altavoz portátil Bose SoundLink Home 9h Bluetooth 5.3 Plata",
+   "pp_drop": 27,
+   "pp_median": 249.0,
+   "pp_price": 182.95,
+   "t": "2026-12-10T19:01:18.970917+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46693747513": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -12469,8 +12469,8 @@
   "dudoso": 0,
   "no_esta": 19,
   "oferta_real": 36,
-  "pvpr_inflado": 7,
+  "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-10T18:30:59.670437+00:00"
+ "updated": "2026-12-10T19:01:18.970917+00:00"
 }
