@@ -10,7 +10,7 @@
   "Barras de sonido": "2026-12-09T21:30:59.619355+00:00",
   "Bebé": "2026-12-08T12:30:56.104480+00:00",
   "Bricolaje": "2026-12-08T21:01:08.588039+00:00",
-  "Cafeteras": "2026-12-08T07:30:57.454100+00:00",
+  "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
   "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T07:56:12.062720+00:00",
+ "next_at": "2026-12-10T08:28:05.212090+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -891,17 +891,6 @@
    "title": "TRANVERZ M Maleta, 67 x 35.5 x 30 cm, 78 L",
    "v": []
   },
-  "B078WTSHCF": {
-   "c": "Droguería",
-   "d": 50,
-   "e": "🧴",
-   "m": 641,
-   "p": 12.49,
-   "s": "ambas",
-   "t": "2026-11-26T07:31:27.377630+00:00",
-   "title": "Finish Power All in One, Pastillas para el lavavajillas todo en uno - 104",
-   "v": []
-  },
   "B07BLR16PB": {
    "c": "Componentes PC",
    "d": 30,
@@ -1355,6 +1344,19 @@
    "s": "ofertas",
    "t": "2026-12-08T07:31:42.100384+00:00",
    "title": "Philips Serie 5400 Cafetera Superautomática - Sistema de Leche LatteGo, 12 Variedades de Café, Pantalla Intuitiva, 4 Perfiles de Usuario, Cromado (EP5447/90)",
+   "v": []
+  },
+  "B08CBJCQ39": {
+   "c": "Cafeteras",
+   "d": 38,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/61bIqkKjShL._AC_UL320_.jpg",
+   "m": 1086,
+   "op": 669.99,
+   "p": 415.06,
+   "s": "ofertas",
+   "t": "2026-12-10T08:01:55.065333+00:00",
+   "title": "Philips 5400 Cafetera Superautomática LatteGo, 12 bebidas, Negro",
    "v": []
   },
   "B08CLC8JGJ": {
@@ -5091,6 +5093,10 @@
    "t": "2026-12-09T12:01:07.310851+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BNJN4W2G": {
+   "t": "2026-12-10T08:01:13.882157+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BXH2DLZ6": {
    "t": "2026-12-09T12:30:52.587406+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5130,6 +5136,18 @@
  },
  "renew_day": "2026-12-10",
  "reserve": [
+  {
+   "a": "B0CL77T86L",
+   "c": "Cafeteras",
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/71FyMBhjXNL._AC_UL320_.jpg",
+   "n": 556,
+   "op": 113.99,
+   "p": 74.0,
+   "r": 4.4,
+   "t": "2026-12-10T08:01:13.882157+00:00",
+   "title": "De'Longhi Dolce Gusto Genio S EDG226.A, Máquina de Café en Cápsulas, Incluye 3 Paquetes de Cápsulas, Diseño Compacto, Tamaño de Bebida Ajustable, Depósito de Agua Extraíble de 0,8L, 1600 W, Gris"
+  },
   {
    "a": "B0DVLSD4Z7",
    "c": "Gaming",
@@ -5179,6 +5197,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 2
+  "n": 3
  }
 }
