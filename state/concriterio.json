@@ -30,7 +30,7 @@
   "Gaming": "2026-12-10T07:30:59.592789+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
-  "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
+  "Higiene personal": "2026-12-10T09:30:59.227560+00:00",
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T09:29:48.979960+00:00",
+ "next_at": "2026-12-10T09:56:42.306584+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1715,17 +1715,6 @@
    "title": "Batidora Amasadora 8.5L 2000W Facelle Amasadora de Pan Para Repostería",
    "v": []
   },
-  "B09FL1YCW6": {
-   "c": "Tablets",
-   "d": 21,
-   "e": "📲",
-   "m": 644,
-   "p": 109.99,
-   "s": "ofertas",
-   "t": "2026-11-26T09:01:45.430560+00:00",
-   "title": "TECLAST P50T Tablet 11\" 90Hz Android 16, 128GB+5TB 8000mAh BT 5.2 WiFi 6",
-   "v": []
-  },
   "B09GKLCP95": {
    "c": "Fotografía",
    "d": 43,
@@ -2045,6 +2034,19 @@
    "s": "busqueda",
    "t": "2026-12-04T16:31:52.832205+00:00",
    "title": "JATA JEBT1500 - Batidora de vaso de 1,5 litros. 2 velocidades + turbo. Cuerpo de acero inoxidable. Cuchilla dentada de acero inoxidable. Apta para picar hielo. Pies antideslizantes. 1500 W",
+   "v": []
+  },
+  "B0BN8FKY44": {
+   "c": "Higiene personal",
+   "d": 39,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/7123esU6OdL._AC_UL320_.jpg",
+   "m": 1089,
+   "op": 3.05,
+   "p": 1.85,
+   "s": "ambas",
+   "t": "2026-12-10T09:31:29.705150+00:00",
+   "title": "ADIDAS | BodyCare Relaunch Active Start | Gel de ducha | 400 ML",
    "v": []
   },
   "B0BPSSH4DZ": {
@@ -5194,6 +5196,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 5
+  "n": 6
  }
 }
