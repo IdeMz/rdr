@@ -6246,26 +6246,6 @@
     ]
    }
   },
-  "39603326576": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": 1060.0,
-   "amz_price": 899.0,
-   "amz_title": "LG 39GS95QE-B - Monitor Gaming Ultragear, Panel OLED, WQHD, 240 Hz, 39\"",
-   "asin": "B0CX24PHPY",
-   "disponible": true,
-   "ean": "8806084809438",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 899.00 frente a 919.00",
-   "name": "LG 39GS95QE-B.AEU Negro 39 pulgadas 2K OLED 240Hz 3ms G-Sync curvo UltraWide Monitor",
-   "pp_drop": 15,
-   "pp_median": 1075.94,
-   "pp_price": 919.0,
-   "t": "2026-11-26T00:20:36.495830+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "39633852791": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -8699,26 +8679,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186024138": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 2799.0,
-   "amz_title": "Epson EB-L690u (epson EB-L690u - 3lcd Projector - 6500 Lumens - Wuxga [1920 X 1200] - 16:10 - 802.11a/b/g/n/ac Wireless / Lan/ Miracast - White)",
-   "asin": "B0FTFNWR45",
-   "disponible": true,
-   "ean": "8715946737980",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 2799.00 frente a 2747.95",
-   "name": "Epson Láser WUXGA 1920x1200 6500 lúmenes ANSI 3LCD Blanco EB-L690U altavoz 10W 32dB Proyector",
-   "pp_drop": 13,
-   "pp_median": 3156.95,
-   "pp_price": 2747.95,
-   "t": "2026-11-26T00:20:36.495830+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186024598": {
    "ean": "5905156109643",
    "lista": "candidates",
@@ -8916,24 +8876,24 @@
    }
   },
   "46186036016": {
-   "ahorro_vs_amazon": 9,
+   "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 76.54,
+   "amz_price": 84.99,
    "amz_title": "Kenwood CR-M33DAB-B - Radio portátil Dab+ con Bluetooth, batería de Iones de Litio integrada y Pantalla a Color de 6,1 cm, Puerto de Carga USB-C, Salida de Auri",
    "asin": "B0DMPCFZL1",
    "disponible": true,
    "ean": "19048241368",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "antes 119.00 en PowerPlanet, pero en Amazon suele estar a 76.54",
+   "motivo": "18 % por debajo del habitual en Amazon (84.99)",
    "name": "Kenwood Batería recargable DAB+, FM Bluetooth Blanco CR-M33DAB 6h 2000mAh Radio portátil",
    "pp_drop": 41,
    "pp_median": 119.0,
    "pp_price": 69.95,
-   "t": "2026-12-08T00:20:32.311078+00:00",
+   "t": "2026-12-10T00:35:25.263388+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "46186036317": {
    "ahorro_vs_amazon": -12,
@@ -10096,24 +10056,24 @@
    }
   },
   "46599138866": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 238.97,
+   "amz_price": 237.0,
    "amz_title": "JBL Xtreme 3 Altavoz Bluetooth portátil resistente al agua IP67 y al polvo con PartyBoost y 15h de reproducción continua, negro",
    "asin": "B08FB4RSDJ",
    "disponible": true,
    "ean": "6925281977480",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (238.97)",
+   "motivo": "antes 293.99 en PowerPlanet, pero en Amazon suele estar a 237.00",
    "name": "JBL Xtreme 3 100W 15h IP67 5000mAh Altavoz Bluetooth 5.1",
    "pp_drop": 27,
    "pp_median": 293.99,
    "pp_price": 214.94,
-   "t": "2026-12-07T23:05:34.209399+00:00",
+   "t": "2026-12-10T00:35:25.263388+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "46599138888": {
    "ean": "5099206127128",
@@ -10153,7 +10113,7 @@
    "pp_drop": 44,
    "pp_median": 47.99,
    "pp_price": 26.95,
-   "t": "2026-12-07T23:05:34.209399+00:00",
+   "t": "2026-12-10T00:35:25.263388+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12432,7 +12392,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T00:20:32.141647+00:00",
+ "night_at": "2026-12-10T00:35:25.263388+00:00",
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
@@ -12441,5 +12401,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-10T00:20:32.141647+00:00"
+ "updated": "2026-12-10T00:35:25.263388+00:00"
 }
