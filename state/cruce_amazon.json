@@ -7799,27 +7799,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956992521": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Logitech G G923 - LenkraD-, PedalE- Und Schaltkn?ppeL-Set",
-   "asin": "B0H291TKJ5",
-   "disponible": true,
-   "ean": "5099206124745",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Logitech G923 SE TrueForce Doble Motor PC/PS5/PS4 Force Feedback 2,3Nm Volante",
-   "pista": "890414 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 19,
-   "pp_median": 284.96,
-   "pp_price": 231.94,
-   "t": "2026-11-26T06:05:40.930850+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45966405179": {
    "ean": "840353956629",
    "lista": "candidates",
@@ -8551,11 +8530,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1532707 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1530619 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-10T00:05:28.192547+00:00",
+   "t": "2026-12-10T06:20:36.738638+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10930,11 +10909,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pista": "1564149 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1566951 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 150.95,
    "pp_price": 99.95,
-   "t": "2026-12-10T00:05:28.192547+00:00",
+   "t": "2026-12-10T06:20:36.738638+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12330,7 +12309,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T05:50:41.890023+00:00",
+ "night_at": "2026-12-10T06:20:36.738638+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -12339,5 +12318,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-10T05:50:41.890023+00:00"
+ "updated": "2026-12-10T06:20:36.738638+00:00"
 }
