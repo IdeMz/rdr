@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T10:57:13.455088+00:00",
+ "next_at": "2026-12-10T11:26:50.568258+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2380,17 +2380,6 @@
    "s": "busqueda",
    "t": "2026-12-09T08:01:46.678898+00:00",
    "title": "Auriculares Bluetooth Inalambricos Cascos Inalambricos Bluetooth  5.3",
-   "v": []
-  },
-  "B0CHYK6KT7": {
-   "c": "Maquillaje",
-   "d": 37,
-   "e": "💄",
-   "m": 647,
-   "p": 9.43,
-   "s": "ambas",
-   "t": "2026-11-26T10:31:37.127058+00:00",
-   "title": "KIKO Milano Maxi Mod Mascara",
    "v": []
   },
   "B0CJ8Y2XX5": {
@@ -4736,6 +4725,21 @@
    "u": "https://s.click.aliexpress.com/e/_c3Riec3n",
    "v": []
   },
+  "ae:1005012438588627": {
+   "auto": true,
+   "c": "",
+   "d": 14,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se5135e162e2e4c41a0d3890a9a69e01c9.jpg",
+   "m": 1091,
+   "op": 33.14,
+   "p": 28.47,
+   "st": "ALIEXPRESS",
+   "t": "2026-12-10T11:01:14.832504+00:00",
+   "title": "Dispensador automático de jabón inductivo, dispensador de jabón inteligente para lavado de manos con espuma, dispensador de alcohol en aerosol",
+   "u": "https://s.click.aliexpress.com/e/_c3E1Ggjn",
+   "v": []
+  },
   "ae:1005012594332389": {
    "auto": true,
    "c": "",
@@ -5186,10 +5190,14 @@
   }
  ],
  "store_skip": {
+  "ae:1005007010271748": "2026-12-10T11:01:14.832504+00:00",
   "pp:38559662465": "2026-12-09T16:01:11.916709+00:00",
+  "pp:46009647929": "2026-12-10T11:01:14.832504+00:00",
+  "pp:46239687438": "2026-12-10T11:01:14.832504+00:00",
   "pp:46599139249": "2026-12-10T08:31:12.123037+00:00",
   "pp:46599139704": "2026-12-10T08:31:12.123037+00:00",
   "pp:46599140266": "2026-12-09T12:59:17.788795+00:00",
+  "pp:46599144130": "2026-12-10T11:01:14.832504+00:00",
   "pp:46599144431": "2026-12-10T08:31:12.123037+00:00"
  },
  "summary_day": "2026-12-09",
@@ -5200,6 +5208,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 8
+  "n": 9
  }
 }
