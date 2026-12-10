@@ -5,7 +5,7 @@
   "Afeitado y depilación": "2026-12-09T11:30:54.730349+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-09T20:15:54.290194+00:00",
-  "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
+  "Aspiradoras": "2026-12-10T14:31:01.810651+00:00",
   "Auriculares": "2026-12-10T10:30:54.616452+00:00",
   "Barras de sonido": "2026-12-09T21:30:59.619355+00:00",
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T14:30:09.937955+00:00",
+ "next_at": "2026-12-10T14:58:34.149721+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4454,6 +4454,19 @@
    "title": "Blackview Reloj Inteligente Hombre con Linterna LED, Llamadas Bluetooth",
    "v": []
   },
+  "B0HHF4Y6GQ": {
+   "c": "Aspiradoras",
+   "d": 50,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/71L6BsEYLEL._AC_UY218_.jpg",
+   "m": 1098,
+   "op": 199.99,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-10T14:33:01.141940+00:00",
+   "title": "FAMIVAC FV3 Aspiradora Sin Cable, Plegable Anti-Enredo, Escoba Aspiradora",
+   "v": []
+  },
   "B0HJ4RNMMV": {
    "c": "Altavoces",
    "d": 24,
@@ -5128,6 +5141,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0HHK57B38",
+   "c": "Aspiradoras",
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/71L4JIjgiJL._AC_UY218_.jpg",
+   "n": 259,
+   "op": 119.99,
+   "p": 89.99,
+   "r": 4.9,
+   "t": "2026-12-10T14:31:01.810651+00:00",
+   "title": "Aspiradora sin Cable 50 Min/500W/50 KPa, Cuerpo Ligero 1,48 kg"
+  },
+  {
    "a": "B08N2GLBR5",
    "c": "Maquillaje",
    "e": "💄",
@@ -5150,18 +5175,6 @@
    "r": 4.8,
    "t": "2026-12-10T12:01:19.367156+00:00",
    "title": "Pañales Bambo Nature talla 4 – 7 a 14kg (Pack 6 × 24 Un)"
-  },
-  {
-   "a": "B0BDTMC9N5",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71a3DDcgN0L._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 27.7,
-   "p": 20.99,
-   "r": 4.5,
-   "t": "2026-12-10T11:30:56.038988+00:00",
-   "title": "Revlon SmoothStay plancha Alisadora de 25 mm - RVST2211P"
   }
  ],
  "store_skip": {
@@ -5185,6 +5198,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 15
+  "n": 16
  }
 }
