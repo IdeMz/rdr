@@ -36,7 +36,7 @@
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
   "Lego": "2026-12-09T13:02:59.833146+00:00",
-  "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
+  "Limpieza del hogar": "2026-12-10T16:30:54.831585+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
   "Mochilas y maletas": "2026-12-09T15:30:53.664565+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T16:27:15.965061+00:00",
+ "next_at": "2026-12-10T17:00:45.327535+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -275,17 +275,6 @@
    "s": "busqueda",
    "t": "2026-12-05T11:32:44.951026+00:00",
    "title": "Reloj Casio para Hombre",
-   "v": []
-  },
-  "B00465S2PU": {
-   "c": "Patinetes",
-   "d": 18,
-   "e": "🛴",
-   "m": 658,
-   "p": 64.99,
-   "s": "ambas",
-   "t": "2026-11-26T16:01:30.722327+00:00",
-   "title": "HUDORA BigWheel Scooter 205 I Scooter Robusto de Aluminio I Scooter Urbano Regulable en Altura y Plegable I Scooter para niños y Adultos de hasta 100 kg I Scooter a Pedales con Pata de Cabra",
    "v": []
   },
   "B005I5M2F8": {
@@ -710,6 +699,19 @@
    "s": "ambas",
    "t": "2026-12-03T11:01:41.838292+00:00",
    "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
+   "v": []
+  },
+  "B01N4RN5YZ": {
+   "c": "Limpieza del hogar",
+   "d": 25,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71UXXAOkk2L._AC_UL320_.jpg",
+   "m": 1102,
+   "op": 1.33,
+   "p": 1.0,
+   "s": "busqueda",
+   "t": "2026-12-10T16:31:22.956552+00:00",
+   "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad",
    "v": []
   },
   "B06XBX156R": {
@@ -5196,6 +5198,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 19
+  "n": 20
  }
 }

@@ -6929,22 +6929,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45185399949": {
-   "ahorro_vs_amazon": 14,
+   "ahorro_vs_amazon": 16,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 131.93,
+   "amz_price": 134.97,
    "amz_title": "Marshall Emberton II Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 30 Horas de Tiempo de reproducción ",
    "asin": "B09XXW54QG",
    "disponible": true,
    "ean": "7340055391368",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (131.93)",
+   "motivo": "16 % por debajo del habitual en Amazon (134.97)",
    "name": "Marshall Emberton II Negro 20W IP67 Altavoz Bluetooth 5.1",
    "pp_drop": 33,
    "pp_median": 169.0,
    "pp_price": 112.95,
-   "t": "2026-12-08T16:10:44.558001+00:00",
+   "t": "2026-12-10T16:30:54.831585+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10181,11 +10181,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1650710 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1719155 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 399.0,
    "pp_price": 200.94,
-   "t": "2026-12-10T10:01:22.316963+00:00",
+   "t": "2026-12-10T16:30:54.831585+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12400,5 +12400,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-10T16:01:11.948999+00:00"
+ "updated": "2026-12-10T16:30:54.831585+00:00"
 }
