@@ -37,7 +37,7 @@
   "Juguetes": "2026-12-07T12:31:07.227800+00:00",
   "Lego": "2026-12-09T13:02:59.833146+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
-  "Maquillaje": "2026-12-07T16:05:41.046933+00:00",
+  "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
   "Mochilas y maletas": "2026-12-09T15:30:53.664565+00:00",
   "Monitores": "2026-12-09T18:01:04.772052+00:00",
@@ -49,7 +49,7 @@
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
-  "Portátiles": "2026-12-08T15:10:44.489569+00:00",
+  "Portátiles": "2026-12-10T13:31:01.749321+00:00",
   "Proyectores": "2026-12-08T13:40:45.617820+00:00",
   "Redes y wifi": "2026-12-10T07:01:10.787377+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T13:26:21.489055+00:00",
+ "next_at": "2026-12-10T13:57:29.412557+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1415,6 +1415,19 @@
    "title": "Catit Go Natural! Arena Guisantes, Aroma Vainilla 5.6 kg",
    "v": []
   },
+  "B08H2G67JK": {
+   "c": "Maquillaje",
+   "d": 36,
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/714EVS7nzXL._AC_UL320_.jpg",
+   "m": 1096,
+   "op": 7.99,
+   "p": 5.14,
+   "s": "ambas",
+   "t": "2026-12-10T13:31:46.262103+00:00",
+   "title": "OULAC Pintalabios Oro Desnudo Brillo Metálico, Brillo 3D de Larga Duración, Barras de Labios de Alta Pigmentación y Cobertura Total, Fórmula Cremosa e Hidratante, Vegan, 4.3 g, (10) Sahara Gold",
+   "v": []
+  },
   "B08JZ6MPF3": {
    "c": "Suplementos",
    "d": 37,
@@ -2373,17 +2386,6 @@
    "s": "busqueda",
    "t": "2026-12-09T08:01:46.678898+00:00",
    "title": "Auriculares Bluetooth Inalambricos Cascos Inalambricos Bluetooth  5.3",
-   "v": []
-  },
-  "B0CJ8Y2XX5": {
-   "c": "Camping y montaña",
-   "d": 37,
-   "e": "🏕️",
-   "m": 652,
-   "p": 139.66,
-   "s": "busqueda",
-   "t": "2026-11-26T13:01:49.751689+00:00",
-   "title": "UNP Tienda de campaña SUV para 6 Personas, fácil instalación (300 x 270 x 200 cm)",
    "v": []
   },
   "B0CJ9SX156": {
@@ -5137,6 +5139,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B08N2GLBR5",
+   "c": "Maquillaje",
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/51hHmHLDBoL._AC_UL320_.jpg",
+   "n": 12200,
+   "op": 10.95,
+   "p": 7.44,
+   "r": 4.4,
+   "t": "2026-12-10T13:31:01.749321+00:00",
+   "title": "Revlon ColorStay Satin Ink Pintalabios líquido satinado,"
+  },
+  {
    "a": "B07Y4MJFWC",
    "c": "Bebé",
    "e": "🍼",
@@ -5159,28 +5173,18 @@
    "r": 4.5,
    "t": "2026-12-10T11:30:56.038988+00:00",
    "title": "Revlon SmoothStay plancha Alisadora de 25 mm - RVST2211P"
-  },
-  {
-   "a": "B0DMZWD4JP",
-   "c": "Auriculares",
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/61mLAGzBnXL._AC_UL320_.jpg",
-   "n": 6100,
-   "op": 24.99,
-   "p": 15.46,
-   "r": 4.2,
-   "t": "2026-12-10T10:30:54.616452+00:00",
-   "title": "UGREEN HiTune S3 Auriculares Inalámbricos Audifonos Deportivos Clip ENC 30H"
   }
  ],
  "store_skip": {
   "ae:1005007010271748": "2026-12-10T11:01:14.832504+00:00",
   "pp:38559662465": "2026-12-09T16:01:11.916709+00:00",
+  "pp:45956991476": "2026-12-10T13:31:01.749321+00:00",
   "pp:46009647929": "2026-12-10T11:01:14.832504+00:00",
   "pp:46239687438": "2026-12-10T11:01:14.832504+00:00",
   "pp:46599139249": "2026-12-10T08:31:12.123037+00:00",
   "pp:46599139704": "2026-12-10T08:31:12.123037+00:00",
-  "pp:46599140266": "2026-12-09T12:59:17.788795+00:00",
+  "pp:46599140266": "2026-12-10T13:31:01.749321+00:00",
+  "pp:46599140269": "2026-12-10T13:31:01.749321+00:00",
   "pp:46599144130": "2026-12-10T11:01:14.832504+00:00",
   "pp:46599144431": "2026-12-10T08:31:12.123037+00:00"
  },
@@ -5192,6 +5196,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 13
+  "n": 14
  }
 }

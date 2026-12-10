@@ -3395,6 +3395,13 @@
    "v": 3,
    "via": "ean"
   },
+  "649528939234": {
+   "a": "B0CK2TC9XQ",
+   "t": "2026-12-10T13:31:01.749321+00:00",
+   "title": "Crucial T500 SSD 2TB PCIe Gen4 NVMe M.2, hasta 7400 MB/s, TLC NAND, Compatible con Ordenador Portátil y de Sobremesa, Disco Duro Interno, Microsoft DirectStorag",
+   "v": 3,
+   "via": "ean"
+  },
   "649528946560": {
    "a": "B0FP9K9C4T",
    "t": "2026-11-18T13:01:08.331588+00:00",
@@ -7646,6 +7653,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956991412": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 519.95,
+   "amz_title": "Crucial T500 SSD 2TB PCIe Gen4 NVMe M.2, hasta 7400 MB/s, TLC NAND, Compatible con Ordenador Portátil y de Sobremesa, Disco Duro Interno, Microsoft DirectStorag",
+   "asin": "B0CK2TC9XQ",
+   "disponible": true,
+   "ean": "649528939234",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (519.95)",
+   "name": "Crucial T500 2TB NVMe M.2 PCIe 4.0 2280 7400MB/s SSD",
+   "pp_drop": 29,
+   "pp_median": 620.95,
+   "pp_price": 438.95,
+   "t": "2026-12-10T13:31:01.749321+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956991416": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -9578,11 +9605,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Jabra Biz 1500 Duo USB Reducción de ruido Diadema con micrófono Auriculares",
-   "pista": "2291326 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2283311 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 47,
    "pp_median": 91.98,
    "pp_price": 48.94,
-   "t": "2026-12-10T05:20:39.354073+00:00",
+   "t": "2026-12-10T13:31:01.749321+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11225,26 +11252,6 @@
     ]
    }
   },
-  "46599143189": {
-   "ahorro_vs_amazon": -2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1449.9,
-   "amz_title": "Microsoft Surface Pro For Business - 12-Inch - Tablet - Snapdragon X Plus X1P-42-100 / 3.2 Ghz - Win 11 Pro - Qualcomm Adreno - 24 Gb Ram - 1 Tb Ssd",
-   "asin": "B0FR2NBQWD",
-   "disponible": true,
-   "ean": "0196388499953",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 1449.90 frente a 1483.94",
-   "name": "Microsoft Surface Pro 12 pulgadas Snapdragon X Plus 24GB/1TB LCD PixelSense 90Hz Táctil 38,8Wh 16h WiFi 7 Platino",
-   "pp_drop": 27,
-   "pp_median": 2034.01,
-   "pp_price": 1483.94,
-   "t": "2026-11-26T13:30:53.798593+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143195": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -12317,9 +12324,9 @@
   "amazon_mas_barato": 23,
   "dudoso": 0,
   "no_esta": 17,
-  "oferta_real": 35,
+  "oferta_real": 36,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T13:01:15.155475+00:00"
+ "updated": "2026-12-10T13:31:01.749321+00:00"
 }
