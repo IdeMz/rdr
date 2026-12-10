@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-07T15:05:35.436485+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
-  "Componentes PC": "2026-12-09T12:30:52.587406+00:00",
+  "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
   "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
   "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T14:58:34.149721+00:00",
+ "next_at": "2026-12-10T15:28:11.077283+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1808,17 +1808,6 @@
    "title": "Lavazza, Crema e Gusto Classico, 30 Cápsulas de Café Compatibles con Máquinas Nespresso Original, con Notas de Chocolate, Madera y Especias, Arábica y Robusta, Intensidad 12/13, Tueste Medio",
    "v": []
   },
-  "B09TZFKDV6": {
-   "c": "Textil hogar",
-   "d": 35,
-   "e": "🧺",
-   "m": 655,
-   "p": 12.88,
-   "s": "ambas",
-   "t": "2026-11-26T14:31:27.848764+00:00",
-   "title": "PONY DANCE Cortinas Dormitorio Cortas Blancas, 140x160cm(AnxAl)",
-   "v": []
-  },
   "B09X3FTL7F": {
    "c": "Redes y wifi",
    "d": 47,
@@ -2825,6 +2814,19 @@
    "s": "busqueda",
    "t": "2026-11-28T10:31:34.855879+00:00",
    "title": "KRUPS Authentic, Cafetera Espresso Manual, Depósito de 2L, Inox",
+   "v": []
+  },
+  "B0D9C3P46P": {
+   "c": "Componentes PC",
+   "d": 45,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71K5YbKrcYL._AC_UL320_.jpg",
+   "m": 1099,
+   "op": 209.9,
+   "p": 115.91,
+   "s": "busqueda",
+   "t": "2026-12-10T15:01:54.460884+00:00",
+   "title": "CORSAIR RM1000x Fuente de Alimentación ATX – Negro",
    "v": []
   },
   "B0D9KGVQCG": {
@@ -5141,6 +5143,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0B38W37WL",
+   "c": "Componentes PC",
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/81fdZVdQJaL._AC_UL320_.jpg",
+   "n": 984,
+   "op": 49.9,
+   "p": 40.95,
+   "r": 4.6,
+   "t": "2026-12-10T15:01:24.192749+00:00",
+   "title": "Mars Gaming MPIII750 Fuente ATX 750W 80 Plus Bronze 5 Años Garantía Negro"
+  },
+  {
    "a": "B0HHK57B38",
    "c": "Aspiradoras",
    "e": "🧹",
@@ -5163,18 +5177,6 @@
    "r": 4.4,
    "t": "2026-12-10T13:31:01.749321+00:00",
    "title": "Revlon ColorStay Satin Ink Pintalabios líquido satinado,"
-  },
-  {
-   "a": "B07Y4MJFWC",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/71Bva5ICNsL._AC_UL320_.jpg",
-   "n": 83,
-   "op": 50.9,
-   "p": 35.93,
-   "r": 4.8,
-   "t": "2026-12-10T12:01:19.367156+00:00",
-   "title": "Pañales Bambo Nature talla 4 – 7 a 14kg (Pack 6 × 24 Un)"
   }
  ],
  "store_skip": {
@@ -5198,6 +5200,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 16
+  "n": 17
  }
 }
