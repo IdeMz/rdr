@@ -24,7 +24,7 @@
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-08T20:31:07.830209+00:00",
-  "Fitness en casa": "2026-12-08T21:30:56.331674+00:00",
+  "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
   "Fotografía": "2026-12-10T19:01:18.970917+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-10T07:30:59.592789+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T19:29:36.839444+00:00",
+ "next_at": "2026-12-10T19:58:33.131671+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4343,6 +4343,19 @@
    "title": "ALLDOCUBE Tablet 8.4 Pulgadas,Android 16,SIM 4G LTE,16GB+128GB,UNISOC T7300",
    "v": []
   },
+  "B0H87PQQ73": {
+   "c": "Fitness en casa",
+   "d": 44,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/81z6xNdlFfL._AC_UL320_.jpg",
+   "m": 1108,
+   "op": 339.99,
+   "p": 188.99,
+   "s": "ambas",
+   "t": "2026-12-10T19:31:18.516097+00:00",
+   "title": "2026 Mejorar Burever Bicicleta Estática con Pantalla LCD Táctil, Objetivos Personalizables, Bici Estática con Soporte para Mancuernas y Portavasos, Volante 15 KG, MAX 170KG",
+   "v": []
+  },
   "B0H87W5VX2": {
    "c": "Herramientas",
    "d": 40,
@@ -4932,19 +4945,6 @@
    "u": "https://www.awin1.com/pclick.php?p=39633852791&a=3134713&m=77138",
    "v": []
   },
-  "pp:41887696311": {
-   "auto": true,
-   "c": "",
-   "d": 61,
-   "e": "",
-   "m": 664,
-   "p": 272.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-26T19:15:44.271556+00:00",
-   "title": "Samsung Galaxy Watch8 Classic L505 46 mm LTE Negro 1,34 pulgadas AMOLED GPS 5ATM",
-   "u": "https://www.awin1.com/pclick.php?p=41887696311&a=3134713&m=77138",
-   "v": []
-  },
   "pp:43126889727": {
    "auto": true,
    "c": "",
@@ -5206,6 +5206,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 24
+  "n": 25
  }
 }

@@ -1670,6 +1670,13 @@
    "v": 3,
    "via": "ean"
   },
+  "3417765316272": {
+   "a": "B0CWVN23SP",
+   "t": "2026-12-10T19:30:30.271880+00:00",
+   "title": "VTech - Kidizoom Smartwatch MAX Rojo, Reloj Inteligente para niños, Doble cámara de Fotos, vídeos, Juegos, Pantalla táctil Horizontal, Versión ESP",
+   "v": 3,
+   "via": "ean"
+  },
   "3660619040247": {
    "a": "B08ZJG6TVT",
    "t": "2026-11-16T10:45:46.172773+00:00",
@@ -6305,6 +6312,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "39140584518": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": null,
+   "amz_median": 46.06,
+   "amz_price": 43.98,
+   "amz_title": "VTech - Kidizoom Smartwatch MAX Rojo, Reloj Inteligente para niños, Doble cámara de Fotos, vídeos, Juegos, Pantalla táctil Horizontal, Versión ESP",
+   "asin": "B0CWVN23SP",
+   "disponible": true,
+   "ean": "3417765316272",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 43.98 frente a 48.94",
+   "name": "Vtech KidiZoom MAX Rojo 1,69 pulgadas Smartwatch",
+   "pp_drop": 36,
+   "pp_median": 76.96,
+   "pp_price": 48.94,
+   "t": "2026-12-10T19:30:30.271880+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "39319703647": {
    "ahorro_vs_amazon": -38,
    "amz_low30": null,
@@ -8707,22 +8734,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46186023051": {
-   "ahorro_vs_amazon": 54,
+   "ahorro_vs_amazon": 58,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 128.94,
+   "amz_price": 130.4,
    "amz_title": "darkFlash DH360D V1.2 - Enfriador líquido todo en uno para CPU con pantalla, monitoreo de CPU, sincronización ARGB, ventiladores PWM de 360 mm AIO, radiador de ",
    "asin": "B0DRRVYJBT",
    "disponible": true,
    "ean": "4711527002151",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "54 % por debajo del habitual en Amazon (128.94)",
+   "motivo": "58 % por debajo del habitual en Amazon (130.40)",
    "name": "Darkflash 3x120mm 360mm Blanco DH360D Refrigeración líquida",
-   "pp_drop": 30,
+   "pp_drop": 35,
    "pp_median": 83.95,
-   "pp_price": 58.95,
-   "t": "2026-12-01T00:50:39.361931+00:00",
+   "pp_price": 54.95,
+   "t": "2026-12-10T19:30:30.271880+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12465,12 +12492,12 @@
  },
  "night_at": "2026-12-10T06:20:36.738638+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 25,
   "dudoso": 0,
   "no_esta": 19,
   "oferta_real": 36,
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-10T19:01:18.970917+00:00"
+ "updated": "2026-12-10T19:30:30.271880+00:00"
 }
