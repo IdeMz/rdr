@@ -50,7 +50,7 @@
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-10T13:31:01.749321+00:00",
-  "Proyectores": "2026-12-08T13:40:45.617820+00:00",
+  "Proyectores": "2026-12-10T17:01:15.930208+00:00",
   "Redes y wifi": "2026-12-10T07:01:10.787377+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T17:00:45.327535+00:00",
+ "next_at": "2026-12-10T17:29:40.097972+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1644,17 +1644,6 @@
    "s": "busqueda",
    "t": "2026-12-01T10:01:55.001132+00:00",
    "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro",
-   "v": []
-  },
-  "B09B2S8WKD": {
-   "c": "Domótica",
-   "d": 46,
-   "e": "💡",
-   "m": 659,
-   "p": 64.99,
-   "s": "ambas",
-   "t": "2026-11-26T16:31:31.474106+00:00",
-   "title": "Echo Show 5 (Última generación) | Pantalla táctil inteligente diseñada para controlar tus dispositivos de Hogar digital y más | Antracita, con Acceso Anticipado a Alexa+",
    "v": []
   },
   "B09BD7L35V": {
@@ -4263,6 +4252,19 @@
    "title": "Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas, Negro",
    "v": []
   },
+  "B0H6HBDP94": {
+   "c": "Proyectores",
+   "d": 53,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/81pJ2uVXmoL._AC_UL320_.jpg",
+   "m": 1103,
+   "op": 359.99,
+   "p": 170.99,
+   "s": "ambas",
+   "t": "2026-12-10T17:01:56.410088+00:00",
+   "title": "Proyector 4K【Netflix Ready/App Integrada】1100ANSI HDR10 20W Dolby Speaker",
+   "v": []
+  },
   "B0H6J3WYZF": {
    "c": "Tablets",
    "d": 33,
@@ -4831,19 +4833,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3ishsiz",
    "v": []
   },
-  "ae:1005012807963036": {
-   "auto": true,
-   "c": "",
-   "d": 10,
-   "e": "",
-   "m": 660,
-   "p": 350.79,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-26T17:01:07.425795+00:00",
-   "title": "Versión Global Xiaomi Redmi Note 15 Pro Plus 5G NFC Teléfono Celular Redmi Note 15 Pro+ Pantalla AMOLED de 6.83'' Snapdragon 7S Gen 4 Cámara de 200MP Smartphone",
-   "u": "https://s.click.aliexpress.com/e/_c33fMi8Z",
-   "v": []
-  },
   "ae:1005012918190908": {
    "auto": true,
    "c": "",
@@ -5141,6 +5130,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0H1M9GBWB",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
+   "n": 326,
+   "op": 339.99,
+   "p": 176.69,
+   "r": 4.6,
+   "t": "2026-12-10T17:01:15.930208+00:00",
+   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W"
+  },
+  {
    "a": "B0B38W37WL",
    "c": "Componentes PC",
    "e": "🧩",
@@ -5163,18 +5164,6 @@
    "r": 4.9,
    "t": "2026-12-10T14:31:01.810651+00:00",
    "title": "Aspiradora sin Cable 50 Min/500W/50 KPa, Cuerpo Ligero 1,48 kg"
-  },
-  {
-   "a": "B08N2GLBR5",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/51hHmHLDBoL._AC_UL320_.jpg",
-   "n": 12200,
-   "op": 10.95,
-   "p": 7.44,
-   "r": 4.4,
-   "t": "2026-12-10T13:31:01.749321+00:00",
-   "title": "Revlon ColorStay Satin Ink Pintalabios líquido satinado,"
   }
  ],
  "store_skip": {
@@ -5198,6 +5187,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 20
+  "n": 21
  }
 }
