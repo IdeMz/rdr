@@ -9885,7 +9885,7 @@
    "pp_drop": 48,
    "pp_median": 75.0,
    "pp_price": 38.95,
-   "t": "2026-12-08T00:05:29.793213+00:00",
+   "t": "2026-12-10T00:20:32.141647+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11582,24 +11582,24 @@
    "veredicto": "pvpr_inflado"
   },
   "46599143626": {
-   "ahorro_vs_amazon": -5,
+   "ahorro_vs_amazon": 28,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 39.95,
+   "amz_price": 58.47,
    "amz_title": "MEDION S66822 Mini Radio Dab+ portátil con Bluetooth (batería Recargable, Pantalla a Color Regulable, Antena telescópica, Temporizador de Apagado, Despertador, ",
    "asin": "B0DNQM68M5",
    "disponible": true,
    "ean": "4061275233445",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 39.95 frente a 41.95",
+   "motivo": "28 % por debajo del habitual en Amazon (58.47)",
    "name": "Radio MEDION LIFE DAB+, FM Bluetooth 5.3 TFT 1.47 pulgadas Gris S66822",
    "pp_drop": 48,
    "pp_median": 79.99,
    "pp_price": 41.95,
-   "t": "2026-12-08T00:05:29.793213+00:00",
+   "t": "2026-12-10T00:20:32.141647+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46599143762": {
    "ean": "6932704934135",
@@ -11644,24 +11644,24 @@
    "veredicto": "oferta_real"
   },
   "46599144258": {
-   "ahorro_vs_amazon": 2,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 101.21,
+   "amz_price": 136.0,
    "amz_title": "Logitech Zone Wired 2: Auriculares con Cancelación de Ruido, Rosa",
    "asin": "B0FV36G69P",
    "disponible": true,
    "ean": "5099206133433",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 101.21 frente a 98.95",
+   "motivo": "27 % por debajo del habitual en Amazon (136.00)",
    "name": "Auriculares Logitech Zone Wired 2 Diadema USB-C / USB-A Rosa",
    "pp_drop": 39,
    "pp_median": 160.95,
    "pp_price": 98.95,
-   "t": "2026-12-08T00:05:29.793213+00:00",
+   "t": "2026-12-10T00:20:32.141647+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46599144291": {
    "ean": "17817860444",
@@ -12432,14 +12432,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T00:05:28.192547+00:00",
+ "night_at": "2026-12-10T00:20:32.141647+00:00",
  "resumen": {
-  "amazon_mas_barato": 31,
+  "amazon_mas_barato": 29,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 33,
+  "oferta_real": 35,
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-10T00:05:28.192547+00:00"
+ "updated": "2026-12-10T00:20:32.141647+00:00"
 }
