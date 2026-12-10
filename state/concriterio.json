@@ -27,7 +27,7 @@
   "Fitness en casa": "2026-12-08T21:30:56.331674+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
   "Freidoras de aire": "2026-12-08T18:30:56.081460+00:00",
-  "Gaming": "2026-12-07T17:05:41.273068+00:00",
+  "Gaming": "2026-12-10T07:30:59.592789+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
   "Higiene personal": "2026-12-07T20:20:44.903099+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T07:26:22.012548+00:00",
+ "next_at": "2026-12-10T07:56:12.062720+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4016,6 +4016,19 @@
    "title": "Hisense 55U7SE - MiniLED 55 Pulgadas Smart TV 4K, Quantum Dot Color, 144 Hz",
    "v": []
   },
+  "B0GMS2G4GQ": {
+   "c": "Gaming",
+   "d": 38,
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/61sP0xyyhKL._AC_UL320_.jpg",
+   "m": 1085,
+   "op": 64.99,
+   "p": 39.99,
+   "s": "ofertas",
+   "t": "2026-12-10T07:31:31.568770+00:00",
+   "title": "Turtle Beach Rematch Mando inalámbrico: Mario & Luigi, Nintendo Switch 2",
+   "v": []
+  },
   "B0GN8XSD2D": {
    "c": "Cámaras de seguridad",
    "d": 39,
@@ -4439,17 +4452,6 @@
    "s": "ambas",
    "t": "2026-12-04T08:31:39.935683+00:00",
    "title": "Blackview Reloj Inteligente Hombre con Linterna LED, Llamadas Bluetooth",
-   "v": []
-  },
-  "B0HJ1V5P7Z": {
-   "c": "Móviles",
-   "d": 35,
-   "e": "📱",
-   "m": 640,
-   "p": 169.99,
-   "s": "ofertas",
-   "t": "2026-11-26T07:01:42.097491+00:00",
-   "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
    "v": []
   },
   "B0HJ4RNMMV": {
@@ -5129,6 +5131,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0DVLSD4Z7",
+   "c": "Gaming",
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/71vGee1U0AL._AC_UL320_.jpg",
+   "n": 400,
+   "op": 49.99,
+   "p": 36.89,
+   "r": 4.2,
+   "t": "2026-12-10T07:30:59.592789+00:00",
+   "title": "GXTrust Mylox Mando para Móvil Bluetooth Gamepad Inalambrico, Negro"
+  },
+  {
    "a": "B0FX9C5QVJ",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5165,6 +5179,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 1
+  "n": 2
  }
 }
