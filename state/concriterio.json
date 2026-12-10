@@ -57,7 +57,7 @@
   "Salud": "2026-12-09T19:45:49.252025+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
-  "Tablets": "2026-12-09T09:01:10.781468+00:00",
+  "Tablets": "2026-12-10T13:01:15.155475+00:00",
   "Televisores": "2026-12-07T14:33:03.588888+00:00",
   "Textil hogar": "2026-12-09T17:30:59.417127+00:00",
   "Videojuegos": "2026-12-10T10:01:22.316963+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T12:59:30.317569+00:00",
+ "next_at": "2026-12-10T13:26:21.489055+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -275,17 +275,6 @@
    "s": "busqueda",
    "t": "2026-12-05T11:32:44.951026+00:00",
    "title": "Reloj Casio para Hombre",
-   "v": []
-  },
-  "B003XUCSNQ": {
-   "c": "Café y cápsulas",
-   "d": 32,
-   "e": "🫘",
-   "m": 651,
-   "p": 13.89,
-   "s": "ambas",
-   "t": "2026-11-26T12:31:27.901133+00:00",
-   "title": "Marcilla Gran Aroma Café en Grano Mezcla | 1000g",
    "v": []
   },
   "B00465S2PU": {
@@ -4262,6 +4251,19 @@
    "title": "Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas, Negro",
    "v": []
   },
+  "B0H6J3WYZF": {
+   "c": "Tablets",
+   "d": 33,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71joI5ewYHL._AC_UL320_.jpg",
+   "m": 1095,
+   "op": 139.99,
+   "p": 94.23,
+   "s": "busqueda",
+   "t": "2026-12-10T13:01:50.771648+00:00",
+   "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado",
+   "v": []
+  },
   "B0H6MCJG9F": {
    "c": "Smartwatch",
    "d": 28,
@@ -5107,6 +5109,10 @@
    "t": "2026-12-10T08:01:13.882157+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GCDSDMN8": {
+   "t": "2026-12-10T13:01:15.155475+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -5186,6 +5192,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 12
+  "n": 13
  }
 }
