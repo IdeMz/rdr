@@ -34,7 +34,7 @@
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
-  "Juguetes": "2026-12-07T12:31:07.227800+00:00",
+  "Juguetes": "2026-12-10T14:01:12.355161+00:00",
   "Lego": "2026-12-09T13:02:59.833146+00:00",
   "Limpieza del hogar": "2026-12-07T10:30:56.682436+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T13:57:29.412557+00:00",
+ "next_at": "2026-12-10T14:30:09.937955+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -286,6 +286,19 @@
    "s": "ambas",
    "t": "2026-11-26T16:01:30.722327+00:00",
    "title": "HUDORA BigWheel Scooter 205 I Scooter Robusto de Aluminio I Scooter Urbano Regulable en Altura y Plegable I Scooter para niños y Adultos de hasta 100 kg I Scooter a Pedales con Pata de Cabra",
+   "v": []
+  },
+  "B005I5M2F8": {
+   "c": "Juguetes",
+   "d": 41,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71IC1KLr+uL._AC_UL320_.jpg",
+   "m": 1097,
+   "op": 11.99,
+   "p": 7.09,
+   "s": "ambas",
+   "t": "2026-12-10T14:01:39.716540+00:00",
+   "title": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
    "v": []
   },
   "B005U94N9A": {
@@ -2443,17 +2456,6 @@
    "s": "ambas",
    "t": "2026-11-27T15:07:32.573277+00:00",
    "title": "Remington Secador de Pelo Professional ONE, sensor Thermacare para proteger cabello, iónico, 8 ajustes, 4 accesorios, reductor encrespamiento, neceser para guardar, D6078",
-   "v": []
-  },
-  "B0CP481DTZ": {
-   "c": "Juguetes",
-   "d": 55,
-   "e": "🧸",
-   "m": 653,
-   "p": 13.49,
-   "s": "ofertas",
-   "t": "2026-11-26T13:31:19.641049+00:00",
-   "title": "Hasbro Spidey and His Amazing Friends Pack de Amigos y Enemigos de Spidey, 5 Figuras de Acción de Superhéroes y Villanos de 10 cm, Juguete de Superhéroes, Niños y Niñas de 3 Años o Más",
    "v": []
   },
   "B0CPPLD6B2": {
@@ -4914,19 +4916,6 @@
    "u": "https://www.awin1.com/pclick.php?p=41887696311&a=3134713&m=77138",
    "v": []
   },
-  "pp:41955007624": {
-   "auto": true,
-   "c": "",
-   "d": 52,
-   "e": "",
-   "m": 654,
-   "p": 143.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-26T14:01:04.437909+00:00",
-   "title": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
-   "u": "https://www.awin1.com/pclick.php?p=41955007624&a=3134713&m=77138",
-   "v": []
-  },
   "pp:43126889727": {
    "auto": true,
    "c": "",
@@ -5196,6 +5185,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 14
+  "n": 15
  }
 }

@@ -4936,6 +4936,13 @@
    "v": 3,
    "via": "ean"
   },
+  "840353933781": {
+   "a": "B0FJFSY7L6",
+   "t": "2026-12-10T14:01:12.355161+00:00",
+   "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
+   "v": 3,
+   "via": "ean"
+  },
   "840353956629": {
    "a": "",
    "t": "2026-11-21T21:30:54.860893+00:00",
@@ -7569,7 +7576,7 @@
    "pp_drop": 40,
    "pp_median": 298.95,
    "pp_price": 177.95,
-   "t": "2026-12-08T13:40:45.617820+00:00",
+   "t": "2026-12-10T14:01:12.355161+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10220,6 +10227,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599139251": {
+   "ahorro_vs_amazon": -9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 326.99,
+   "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de el Estado físico y Ayuda de Gemini - Caja de Aluminio en Color Piedra Lunar Satinada - Corr",
+   "asin": "B0FJFSY7L6",
+   "disponible": true,
+   "ean": "840353933781",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 326.99 frente a 356.95",
+   "name": "Google Pixel Watch 4 45 mm LTE Piedra Lunar AMOLED 5ATM",
+   "pp_drop": 28,
+   "pp_median": 492.95,
+   "pp_price": 356.95,
+   "t": "2026-12-10T14:01:12.355161+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599139253": {
    "ean": "0840353900349",
    "lista": "candidates",
@@ -12321,12 +12348,12 @@
  },
  "night_at": "2026-12-10T06:20:36.738638+00:00",
  "resumen": {
-  "amazon_mas_barato": 23,
+  "amazon_mas_barato": 24,
   "dudoso": 0,
   "no_esta": 17,
   "oferta_real": 36,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T13:31:01.749321+00:00"
+ "updated": "2026-12-10T14:01:12.355161+00:00"
 }
