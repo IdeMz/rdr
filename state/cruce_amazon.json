@@ -663,21 +663,21 @@
   },
   "0622356353182": {
    "a": "",
-   "t": "2026-12-01T16:45:47.324544+00:00",
+   "t": "2026-12-10T00:50:33.856486+00:00",
    "v": 3,
    "vistos": {
     "ean": [
      "(sin resultados)"
     ],
     "modelo": [
-     "Ninja MAX, Freidora de Aire con 2 Cajones Independientes, 6 Funciones, 9,5L",
      "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja Freidora de aire caliente MAX Dual Zone, 2 cajones, 9,5 L, 6 en 1, cocina sin aceite, Air Fry,"
+     "Ninja Foodi MAX, Freidora de Aire 6 en 1 con Compartimento Doble, 9,6L",
+     "Ninja MAX, Freidora de Aire con 2 Cajones Independientes, 6 Funciones, 9,5L"
     ],
     "nombre": [
      "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja CRISPi DualZone Freidora de aire de cristal de doble cajón, 8 funciones de cocción, dos alimen",
-     "Ninja FlexDrawer, Freidora de Aire 6L, Compartimento Doble, Negra"
+     "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
+     "Ninja CRISPi DualZone Freidora de aire de cristal de doble cajón, 8 funciones de cocción, dos alimen"
     ]
    }
   },
@@ -7986,26 +7986,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45992963538": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 490.15,
-   "amz_title": "Xiaomi Router BE19000 Pro EU",
-   "asin": "B0HN2ZFG5K",
-   "disponible": true,
-   "ean": "6941948709614",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (490.15)",
-   "name": "Xiaomi BE19000 Pro WiFi 7 Triple Banda USB 3.0 Router",
-   "pp_drop": 17,
-   "pp_median": 479.0,
-   "pp_price": 399.95,
-   "t": "2026-11-26T00:35:29.231157+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46009647765": {
    "ahorro_vs_amazon": -116,
    "amz_low30": null,
@@ -9195,22 +9175,22 @@
    "veredicto": "sin_precio"
   },
   "46239683080": {
-   "ahorro_vs_amazon": 20,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 346.27,
+   "amz_price": 380.31,
    "amz_title": "Adata Ssd Legend 900 Pro 2tb M.2 Pcie Gen.4x4 R/w 7400/6000 (sleG-900P-2tcs)",
    "asin": "B0C74C5Y9H",
    "disponible": true,
    "ean": "4711658150707",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (346.27)",
+   "motivo": "27 % por debajo del habitual en Amazon (380.31)",
    "name": "Adata Legend 900 Pro 2TB con disipador NVMe M.2 PCIe 4.0 Negro 7400MB/s SSD",
    "pp_drop": 30,
    "pp_median": 395.95,
    "pp_price": 277.95,
-   "t": "2026-12-08T00:35:26.682196+00:00",
+   "t": "2026-12-10T00:50:33.856486+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10406,7 +10386,7 @@
    "pp_drop": 43,
    "pp_median": 50.95,
    "pp_price": 28.96,
-   "t": "2026-12-08T00:20:32.311078+00:00",
+   "t": "2026-12-10T00:50:33.856486+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10987,7 +10967,7 @@
    "pp_drop": 30,
    "pp_median": 177.95,
    "pp_price": 123.95,
-   "t": "2026-12-06T14:01:10.862780+00:00",
+   "t": "2026-12-10T00:50:33.856486+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10995,14 +10975,14 @@
      "(sin resultados)"
     ],
     "modelo": [
-     "Ninja MAX, Freidora de Aire con 2 Cajones Independientes, 6 Funciones, 9,5L",
      "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja Freidora de aire caliente MAX Dual Zone, 2 cajones, 9,5 L, 6 en 1, cocina sin aceite, Air Fry,"
+     "Ninja Foodi MAX, Freidora de Aire 6 en 1 con Compartimento Doble, 9,6L",
+     "Ninja MAX, Freidora de Aire con 2 Cajones Independientes, 6 Funciones, 9,5L"
     ],
     "nombre": [
      "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja CRISPi DualZone Freidora de aire de cristal de doble cajón, 8 funciones de cocción, dos alimen",
-     "Ninja FlexDrawer, Freidora de Aire 6L, Compartimento Doble, Negra"
+     "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
+     "Ninja CRISPi DualZone Freidora de aire de cristal de doble cajón, 8 funciones de cocción, dos alimen"
     ]
    }
   },
@@ -12392,7 +12372,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T00:35:25.263388+00:00",
+ "night_at": "2026-12-10T00:50:33.856486+00:00",
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
@@ -12401,5 +12381,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 8
  },
- "updated": "2026-12-10T00:35:25.263388+00:00"
+ "updated": "2026-12-10T00:50:33.856486+00:00"
 }
