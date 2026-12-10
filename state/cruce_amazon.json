@@ -9474,8 +9474,8 @@
    "veredicto": "oferta_real"
   },
   "46239687439": {
-   "ahorro_vs_amazon": -18,
-   "amz_low30": 39.0,
+   "ahorro_vs_amazon": -8,
+   "amz_low30": 42.5,
    "amz_median": null,
    "amz_price": 38.9,
    "amz_title": "Sony WH-CH530 Auriculares inalambricos Bluetooth - Rosa",
@@ -9489,7 +9489,7 @@
    "pp_drop": 41,
    "pp_median": 77.95,
    "pp_price": 45.96,
-   "t": "2026-12-08T02:35:26.363458+00:00",
+   "t": "2026-12-10T02:50:30.550649+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9688,11 +9688,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "HyperX Cloud Jet Azul Diadema con micrófono Bluetooth 5.3 20h Auriculares gaming inalámbricos",
-   "pista": "2220568 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2384286 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 58,
    "pp_median": 82.95,
    "pp_price": 34.94,
-   "t": "2026-12-09T20:45:44.258074+00:00",
+   "t": "2026-12-10T02:50:30.550649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10999,11 +10999,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "787055 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "985502 bytes; 23 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-09T20:45:44.258074+00:00",
+   "t": "2026-12-10T02:50:30.550649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12372,7 +12372,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T02:35:42.240772+00:00",
+ "night_at": "2026-12-10T02:50:30.550649+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -12381,5 +12381,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-10T02:35:42.240772+00:00"
+ "updated": "2026-12-10T02:50:30.550649+00:00"
 }
