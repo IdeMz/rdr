@@ -5374,6 +5374,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8713016083074": {
+   "a": "B07QFW3X1L",
+   "t": "2026-12-10T18:30:59.670437+00:00",
+   "title": "Princess Exprimidor de Cítricos, Brazo de Palanca, 160 W, Cono Universal",
+   "v": 3,
+   "via": "ean"
+  },
   "8713016091475": {
    "a": "B07XL25Q5L",
    "t": "2026-11-29T11:31:02.302718+00:00",
@@ -11094,6 +11101,26 @@
     ]
    }
   },
+  "46599142128": {
+   "ahorro_vs_amazon": 6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 59.37,
+   "amz_title": "Princess Exprimidor de Cítricos, Brazo de Palanca, 160 W, Cono Universal",
+   "asin": "B07QFW3X1L",
+   "disponible": true,
+   "ean": "8713016083074",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 85.95 en PowerPlanet, pero en Amazon suele estar a 59.37",
+   "name": "Princess 160W Cono doble rotación Negro Acero Inoxidable 201853 Exprimidor",
+   "pp_drop": 35,
+   "pp_median": 85.95,
+   "pp_price": 55.95,
+   "t": "2026-12-10T18:30:59.670437+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599142379": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12188,11 +12215,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2046063 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1971138 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-10T12:01:19.367156+00:00",
+   "t": "2026-12-10T18:30:59.670437+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12442,8 +12469,8 @@
   "dudoso": 0,
   "no_esta": 19,
   "oferta_real": 36,
-  "pvpr_inflado": 6,
+  "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-10T18:01:14.851400+00:00"
+ "updated": "2026-12-10T18:30:59.670437+00:00"
 }
