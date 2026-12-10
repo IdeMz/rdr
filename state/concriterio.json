@@ -15,7 +15,7 @@
   "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
-  "Climatización": "2026-12-07T15:05:35.436485+00:00",
+  "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
   "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T21:42:58.985308+00:00",
+ "next_at": "2026-12-10T22:14:15.700098+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1958,17 +1958,6 @@
    "title": "Guirnaldas Luces Exterior 50M, 500 LED Cadena de Luces, Luces Exterior con 8 Modos, Impermeables Luces LED Exterior, Decoración para Navidad, Fiesta, Boda, Patio, Jardín, Festival, etc",
    "v": []
   },
-  "B0BDKJFRX4": {
-   "c": "Accesorios de móvil",
-   "d": 27,
-   "e": "🤳",
-   "m": 668,
-   "p": 7.29,
-   "s": "busqueda",
-   "t": "2026-11-26T21:18:38.260506+00:00",
-   "title": "ProCase Protector de Pantalla 2 Piezas iPad A16 11ª/10ª Gen 2025/2022",
-   "v": []
-  },
   "B0BF8RBDFR": {
    "c": "Auriculares",
    "d": 31,
@@ -3538,6 +3527,19 @@
    "s": "ofertas",
    "t": "2026-11-28T13:01:40.561061+00:00",
    "title": "CIRYCASE Luz Bicicleta Potente LED, 3+6 Modos & USB Recargable",
+   "v": []
+  },
+  "B0FJ8JD13T": {
+   "c": "Climatización",
+   "d": 38,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/71ezAdCTKBL._AC_UY218_.jpg",
+   "m": 1113,
+   "op": 89.99,
+   "p": 55.72,
+   "s": "ofertas",
+   "t": "2026-12-10T21:47:24.622567+00:00",
+   "title": "Fitabok Calefactor Cerámico PTC 2000W",
    "v": []
   },
   "B0FK56N7Q6": {
@@ -5146,6 +5148,10 @@
  },
  "problem": {},
  "rejected": {
+  "B01LZRFWVN": {
+   "t": "2026-12-10T21:45:44.250365+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BNJN4W2G": {
    "t": "2026-12-10T08:01:13.882157+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5170,6 +5176,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0CDQJVJ8Q",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/71llQ5ksq7L._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 99.99,
+   "p": 69.99,
+   "r": 4.5,
+   "t": "2026-12-10T21:45:44.250365+00:00",
+   "title": "Calefactor de torre Philips serie 5000, 2000 W, oscilación de 60°, negro"
+  },
+  {
    "a": "B0FPXBMY57",
    "c": "Lego",
    "e": "🧱",
@@ -5192,25 +5210,16 @@
    "r": 4.4,
    "t": "2026-12-10T20:35:34.657198+00:00",
    "title": "Abib Airy Sunstick Smoothing Bar Amplio Espectro SPF50+ 23 g (Acabado semi-mate) | Barra de protector solar coreano, crema solar, sin efecto blanco, resistente al agua"
-  },
-  {
-   "a": "B0GZHSTD1S",
-   "c": "Móviles",
-   "e": "📱",
-   "img": "https://m.media-amazon.com/images/I/61HGYoYovfL._AC_UL320_.jpg",
-   "n": 177,
-   "op": 379.0,
-   "p": 289.0,
-   "r": 4.4,
-   "t": "2026-12-10T18:30:59.670437+00:00",
-   "title": "Samsung Galaxy A27 5G 128GB Teléfono Móvil con IA, Rosa, Garantía 3+1 Años"
   }
  ],
  "store_skip": {
   "ae:1005007010271748": "2026-12-10T11:01:14.832504+00:00",
   "pp:38559662465": "2026-12-10T20:05:34.698411+00:00",
+  "pp:45956991412": "2026-12-10T21:45:44.250365+00:00",
   "pp:45956991476": "2026-12-10T13:31:01.749321+00:00",
+  "pp:45992962773": "2026-12-10T21:45:44.250365+00:00",
   "pp:46009647929": "2026-12-10T11:01:14.832504+00:00",
+  "pp:46186023354": "2026-12-10T21:45:44.250365+00:00",
   "pp:46239687438": "2026-12-10T11:01:14.832504+00:00",
   "pp:46599139249": "2026-12-10T08:31:12.123037+00:00",
   "pp:46599139704": "2026-12-10T08:31:12.123037+00:00",
@@ -5228,6 +5237,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 28
+  "n": 29
  }
 }
