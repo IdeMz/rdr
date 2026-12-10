@@ -58,7 +58,7 @@
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
   "Tablets": "2026-12-10T13:01:15.155475+00:00",
-  "Televisores": "2026-12-07T14:33:03.588888+00:00",
+  "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-09T17:30:59.417127+00:00",
   "Videojuegos": "2026-12-10T10:01:22.316963+00:00",
   "Zapatillas": "2026-12-10T15:31:02.334108+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T17:29:40.097972+00:00",
+ "next_at": "2026-12-10T17:58:41.668052+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3193,6 +3193,19 @@
    "title": "Russell Hobbs Freidora de Aire Satisfry, 8,3L XXL, Compacta, 27632-56",
    "v": []
   },
+  "B0DXQ27X44": {
+   "c": "Televisores",
+   "d": 29,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71zI94qN0eL._AC_UL320_.jpg",
+   "m": 1104,
+   "op": 849.0,
+   "p": 599.0,
+   "s": "ambas",
+   "t": "2026-12-10T17:31:29.784502+00:00",
+   "title": "TCL 65Q6C 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV, Google TV",
+   "v": []
+  },
   "B0DXQ8CLBT": {
    "c": "Nutrición deportiva",
    "d": 32,
@@ -5187,6 +5200,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 21
+  "n": 22
  }
 }
