@@ -1281,6 +1281,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "0850039905391": {
+   "a": "B0DHZ9XRRZ",
+   "t": "2026-12-10T12:01:19.367156+00:00",
+   "title": "HP CC360 (CC360)",
+   "v": 3,
+   "via": "ean"
+  },
   "0850039905544": {
    "a": "B0GGGZYZ8M",
    "t": "2026-11-14T23:50:25.477607+00:00",
@@ -7706,6 +7713,26 @@
     ]
    }
   },
+  "45956991476": {
+   "ahorro_vs_amazon": 29,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 199.18,
+   "amz_title": "HP CC360 (CC360)",
+   "asin": "B0DHZ9XRRZ",
+   "disponible": true,
+   "ean": "0850039905391",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "29 % por debajo del habitual en Amazon (199.18)",
+   "name": "HP CC360 1080p Full HD 200lúmenes ANSI LCD LED Autoenfoque Android TV WiFi Bluetooth 5.0 altavoz 3W Proyector",
+   "pp_drop": 39,
+   "pp_median": 231.94,
+   "pp_price": 141.95,
+   "t": "2026-12-10T12:01:19.367156+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956991506": {
    "ahorro_vs_amazon": 16,
    "amz_low30": null,
@@ -12107,11 +12134,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2048453 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2046063 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-10T05:50:41.890023+00:00",
+   "t": "2026-12-10T12:01:19.367156+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12360,9 +12387,9 @@
   "amazon_mas_barato": 23,
   "dudoso": 0,
   "no_esta": 17,
-  "oferta_real": 34,
+  "oferta_real": 35,
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T11:30:56.038988+00:00"
+ "updated": "2026-12-10T12:01:19.367156+00:00"
 }

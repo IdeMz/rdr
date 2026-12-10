@@ -8,7 +8,7 @@
   "Aspiradoras": "2026-12-08T17:40:41.830254+00:00",
   "Auriculares": "2026-12-10T10:30:54.616452+00:00",
   "Barras de sonido": "2026-12-09T21:30:59.619355+00:00",
-  "Bebé": "2026-12-08T12:30:56.104480+00:00",
+  "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bricolaje": "2026-12-10T09:01:09.395373+00:00",
   "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
   "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T11:56:58.483490+00:00",
+ "next_at": "2026-12-10T12:29:45.278141+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1348,6 +1348,19 @@
    "s": "ofertas",
    "t": "2026-11-27T13:36:11.105336+00:00",
    "title": "Warrior EAA Aminoácidos Polvo 360 g, Esenciales – Ponche de Frutas",
+   "v": []
+  },
+  "B08CYCWD7R": {
+   "c": "Bebé",
+   "d": 40,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/81MtWMOetXL._AC_UL320_.jpg",
+   "m": 1093,
+   "op": 47.99,
+   "p": 28.87,
+   "s": "ofertas",
+   "t": "2026-12-10T12:01:52.985567+00:00",
+   "title": "Huggies Extra Care Pañales para Recién Nacido con diseños Disney Talla 2 (3-6 kg) 160 pañales, con almohadillas suaves y 2 zonas absorbentes",
    "v": []
   },
   "B08D3JMYF2": {
@@ -3177,17 +3190,6 @@
    "s": "ambas",
    "t": "2026-12-05T13:31:23.912035+00:00",
    "title": "LEGO Star Wars Pack de Combate: Soldados Clon del 327 Cuerpo Estelar 75431",
-   "v": []
-  },
-  "B0DWFMD52T": {
-   "c": "Almacenamiento",
-   "d": 28,
-   "e": "💾",
-   "m": 649,
-   "p": 218.95,
-   "s": "ofertas",
-   "t": "2026-11-26T11:31:41.314091+00:00",
-   "title": "Samsung Memoria MZ- VAP1T0BW 9100 PRO SSD Interna 1TB, PCIe 5.0 x4, NVMe 2.0, Memoria Diseñada para Profesionales y Jugadores, Compatible con PC, Móvil y Consola de Juegos",
    "v": []
   },
   "B0DWRGRBQG": {
@@ -5099,36 +5101,12 @@
  },
  "problem": {},
  "rejected": {
-  "B01N4560BF": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07C81QGZN": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BLCMXJMH": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BNJN4W2G": {
    "t": "2026-12-10T08:01:13.882157+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BXH2DLZ6": {
    "t": "2026-12-09T12:30:52.587406+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BYBFCJTC": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CKRZNZBW": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DHVW7ZFP": {
-   "t": "2026-12-09T12:01:07.310851+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HJZ33LR5": {
@@ -5154,6 +5132,18 @@
  },
  "renew_day": "2026-12-10",
  "reserve": [
+  {
+   "a": "B07Y4MJFWC",
+   "c": "Bebé",
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/71Bva5ICNsL._AC_UL320_.jpg",
+   "n": 83,
+   "op": 50.9,
+   "p": 35.93,
+   "r": 4.8,
+   "t": "2026-12-10T12:01:19.367156+00:00",
+   "title": "Pañales Bambo Nature talla 4 – 7 a 14kg (Pack 6 × 24 Un)"
+  },
   {
    "a": "B0BDTMC9N5",
    "c": "Cuidado del cabello",
@@ -5198,6 +5188,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 10
+  "n": 11
  }
 }
