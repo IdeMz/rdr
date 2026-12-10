@@ -9586,11 +9586,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Jabra Biz 1500 Duo USB Reducción de ruido Diadema con micrófono Auriculares",
-   "pista": "2446698 bytes; 34 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2291326 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 47,
    "pp_median": 91.98,
    "pp_price": 48.94,
-   "t": "2026-12-09T23:20:36.585719+00:00",
+   "t": "2026-12-10T05:20:39.354073+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11049,27 +11049,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599142622": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Salicru - SAI Interactivo Salicru 662AF000005 900W Rojo",
-   "asin": "B08GZR5T44",
-   "disponible": true,
-   "ean": "8436584870210",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Salicru SPS 1500 ONE 900W 4 tomas SAI",
-   "pista": "1339939 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 23,
-   "pp_median": 159.95,
-   "pp_price": 122.95,
-   "t": "2026-11-26T05:09:49.693601+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599142764": {
    "ahorro_vs_amazon": 16,
    "amz_low30": 1099.0,
@@ -12372,7 +12351,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T03:50:31.451705+00:00",
+ "night_at": "2026-12-10T05:20:39.354073+00:00",
  "resumen": {
   "amazon_mas_barato": 28,
   "dudoso": 0,
@@ -12381,5 +12360,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-10T03:50:31.451705+00:00"
+ "updated": "2026-12-10T05:20:39.354073+00:00"
 }
