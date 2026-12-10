@@ -915,6 +915,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0766907018592": {
+   "a": "B0CP4NSN83",
+   "t": "2026-12-10T11:30:56.038988+00:00",
+   "title": "ViewSonic Monitor VG3456C 34\" UltraWide Quad HD",
+   "v": 3,
+   "via": "ean"
+  },
   "0766907020021": {
    "a": "",
    "t": "2026-11-27T01:35:24.238434+00:00",
@@ -9595,22 +9602,22 @@
   "46247660852": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
-   "amz_median": 169.0,
-   "amz_price": 159.0,
+   "amz_median": null,
+   "amz_price": 169.0,
    "amz_title": "Honor Watch 6, hasta 35 días de autonomía, más de 120 Modos Deportivos y Elegante y dinámico Cuando Quieras",
    "asin": "B0H5Q67726",
    "disponible": true,
    "ean": "6942785105249",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 159.00 frente a 159.95",
+   "motivo": "antes 265.95 en PowerPlanet, pero en Amazon suele estar a 169.00",
    "name": "Honor Watch 6 46 mm Negro 1,46 pulgadas AMOLED GPS NFC Llamadas Bluetooth 35 días 5ATM IP69",
    "pp_drop": 40,
    "pp_median": 265.95,
    "pp_price": 159.95,
-   "t": "2026-12-08T09:31:01.889506+00:00",
+   "t": "2026-12-10T11:30:56.038988+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "46247661145": {
    "ahorro_vs_amazon": null,
@@ -9819,26 +9826,6 @@
      "CARGADOR ESP Cargador Corriente 9V Compatible con reemplazo para Altavoz Philips Fidelio DS3020/12 D"
     ]
    }
-  },
-  "46265356484": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": 89.99,
-   "amz_median": 95.0,
-   "amz_price": 79.99,
-   "amz_title": "AGFAPHOTO Realishot WP8000 Bleu - Appareil Photo Numérique Étanche",
-   "asin": "B08D6QYBN3",
-   "disponible": true,
-   "ean": "3760265541812",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 79.99 frente a 84.95",
-   "name": "AgfaPhoto Realishot Azul CMOS 1/3 pulgadas Full HD 1080p 24MP WP8000 Cámara digital",
-   "pp_drop": 54,
-   "pp_median": 183.94,
-   "pp_price": 84.95,
-   "t": "2026-11-26T11:01:09.682153+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46265356492": {
    "ahorro_vs_amazon": 11,
@@ -10485,6 +10472,26 @@
    "pp_median": 220.62,
    "pp_price": 134.95,
    "t": "2026-12-09T11:30:54.730349+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140269": {
+   "ahorro_vs_amazon": 39,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 494.64,
+   "amz_title": "ViewSonic Monitor VG3456C 34\" UltraWide Quad HD",
+   "asin": "B0CP4NSN83",
+   "disponible": true,
+   "ean": "0766907018592",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "39 % por debajo del habitual en Amazon (494.64)",
+   "name": "Monitor ViewSonic 34 pulgadas Curvo UltraWide QHD VA 100Hz Negro VG3456C",
+   "pp_drop": 41,
+   "pp_median": 513.95,
+   "pp_price": 301.96,
+   "t": "2026-12-10T11:30:56.038988+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12350,12 +12357,12 @@
  },
  "night_at": "2026-12-10T06:20:36.738638+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 23,
   "dudoso": 0,
   "no_esta": 17,
-  "oferta_real": 33,
-  "pvpr_inflado": 5,
+  "oferta_real": 34,
+  "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T10:30:54.616452+00:00"
+ "updated": "2026-12-10T11:30:56.038988+00:00"
 }

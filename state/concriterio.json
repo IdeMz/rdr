@@ -19,7 +19,7 @@
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
   "Componentes PC": "2026-12-09T12:30:52.587406+00:00",
   "Cuidado de la piel": "2026-12-08T09:31:01.889506+00:00",
-  "Cuidado del cabello": "2026-12-08T08:30:59.972018+00:00",
+  "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
   "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T11:26:50.568258+00:00",
+ "next_at": "2026-12-10T11:56:58.483490+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -710,17 +710,6 @@
    "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
    "v": []
   },
-  "B01N9XZ7Z4": {
-   "c": "Higiene personal",
-   "d": 52,
-   "e": "🪥",
-   "m": 648,
-   "p": 9.87,
-   "s": "ofertas",
-   "t": "2026-11-26T11:01:42.391194+00:00",
-   "title": "Elizabeth Arden White Tea Gel de Baño y Ducha Mujer 390 ml",
-   "v": []
-  },
   "B06XBX156R": {
    "c": "Relojes",
    "d": 36,
@@ -1125,6 +1114,19 @@
    "s": "ofertas",
    "t": "2026-12-07T17:06:45.122596+00:00",
    "title": "Logitech G G413 TKL SE Teclado Mecánico Gaming",
+   "v": []
+  },
+  "B07W864798": {
+   "c": "Cuidado del cabello",
+   "d": 52,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71+r4Vsq8SL._AC_UL320_.jpg",
+   "m": 1092,
+   "op": 69.9,
+   "p": 33.9,
+   "s": "ambas",
+   "t": "2026-12-10T11:31:30.756940+00:00",
+   "title": "BaByliss Plancha de Pelo Super Smooth - Tecnología iónica anti frizz, Alfombrilla térmica, Placas de cerámica para peinados ultrasuaves, Calentamiento rápido, 6 ajustes de 140°C a 235°C, ST393E",
    "v": []
   },
   "B07WC1846W": {
@@ -5153,6 +5155,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0BDTMC9N5",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71a3DDcgN0L._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 27.7,
+   "p": 20.99,
+   "r": 4.5,
+   "t": "2026-12-10T11:30:56.038988+00:00",
+   "title": "Revlon SmoothStay plancha Alisadora de 25 mm - RVST2211P"
+  },
+  {
    "a": "B0DMZWD4JP",
    "c": "Auriculares",
    "e": "🎧",
@@ -5163,30 +5177,6 @@
    "r": 4.2,
    "t": "2026-12-10T10:30:54.616452+00:00",
    "title": "UGREEN HiTune S3 Auriculares Inalámbricos Audifonos Deportivos Clip ENC 30H"
-  },
-  {
-   "a": "B0CL77T86L",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/71FyMBhjXNL._AC_UL320_.jpg",
-   "n": 556,
-   "op": 113.99,
-   "p": 74.0,
-   "r": 4.4,
-   "t": "2026-12-10T08:01:13.882157+00:00",
-   "title": "De'Longhi Dolce Gusto Genio S EDG226.A, Máquina de Café en Cápsulas, Incluye 3 Paquetes de Cápsulas, Diseño Compacto, Tamaño de Bebida Ajustable, Depósito de Agua Extraíble de 0,8L, 1600 W, Gris"
-  },
-  {
-   "a": "B0DVLSD4Z7",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/71vGee1U0AL._AC_UL320_.jpg",
-   "n": 400,
-   "op": 49.99,
-   "p": 36.89,
-   "r": 4.2,
-   "t": "2026-12-10T07:30:59.592789+00:00",
-   "title": "GXTrust Mylox Mando para Móvil Bluetooth Gamepad Inalambrico, Negro"
   }
  ],
  "store_skip": {
@@ -5208,6 +5198,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 9
+  "n": 10
  }
 }
