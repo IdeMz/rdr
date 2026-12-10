@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-08T15:10:44.489569+00:00",
   "Proyectores": "2026-12-08T13:40:45.617820+00:00",
-  "Redes y wifi": "2026-12-08T20:01:05.150010+00:00",
+  "Redes y wifi": "2026-12-10T07:01:10.787377+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-09T19:45:49.252025+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-09T21:59:25.222647+00:00",
+ "next_at": "2026-12-10T07:26:22.012548+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1571,17 +1571,6 @@
    "title": "NOKLEAD Higrómetro Termómetro Digital Interior con Temperatura Humedad",
    "v": []
   },
-  "B097F5QSTB": {
-   "c": "Periféricos",
-   "d": 45,
-   "e": "⌨️",
-   "m": 637,
-   "p": 66.1,
-   "s": "ambas",
-   "t": "2026-11-25T21:46:03.639567+00:00",
-   "title": "Razer BlackWidow V3 Tenkeyless (Yellow Switch) - Teclado Compacto para Juegos con interruptores mecánicos (Teclas ABS, iluminación RGB Chroma) QWERTY Teclado ES | Negro",
-   "v": []
-  },
   "B097NFHRPN": {
    "c": "Iluminación",
    "d": 55,
@@ -2320,6 +2309,19 @@
    "s": "ofertas",
    "t": "2026-12-08T11:01:47.762532+00:00",
    "title": "LEGO Icons McLaren MP4/4 y Ayrton Senna 10330",
+   "v": []
+  },
+  "B0CFYJSQ62": {
+   "c": "Redes y wifi",
+   "d": 47,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61wT37HqoeL._AC_UL320_.jpg",
+   "m": 1084,
+   "op": 69.9,
+   "p": 36.99,
+   "s": "ambas",
+   "t": "2026-12-10T07:01:42.170971+00:00",
+   "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE",
    "v": []
   },
   "B0CG6NBJ61": {
@@ -5124,43 +5126,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-09",
+ "renew_day": "2026-12-10",
  "reserve": [
   {
-   "a": "B0FJ8X8D1R",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71+XPG3-L5L._AC_UL320_.jpg",
-   "n": 933,
-   "op": 69.99,
-   "p": 44.99,
-   "r": 4.7,
-   "t": "2026-12-09T20:45:44.258074+00:00",
-   "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4"
-  },
-  {
-   "a": "B0GFYDJ6R7",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/61UmBEIw7bL._AC_UL320_.jpg",
-   "n": 271,
-   "op": 214.99,
-   "p": 104.99,
-   "r": 4.3,
-   "t": "2026-12-09T20:15:54.290194+00:00",
-   "title": "Nuevo Amazon Echo Time: despertador inteligente personalizable, alarmas inteligentes, sonidos ambientales y controlador de Hogar digital, para dormitorio, con Acceso Anticipado a Alexa+ (blanco)"
-  },
-  {
-   "a": "B086QRL7TH",
-   "c": "Salud",
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
-   "n": 118,
-   "op": 53.95,
-   "p": 45.95,
+   "a": "B0FX9C5QVJ",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/51ucjLxeUfL._AC_UY218_.jpg",
+   "n": 552,
+   "op": 184.99,
+   "p": 120.24,
    "r": 4.4,
-   "t": "2026-12-09T19:45:49.252025+00:00",
-   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
+   "t": "2026-12-10T07:01:10.787377+00:00",
+   "title": "GL.iNet GL-BE6500 Flint 3e Router Wi-Fi 7 con VPN para Hogar y Gaming"
   }
  ],
  "store_skip": {
@@ -5186,7 +5164,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-09",
-  "n": 29
+  "day": "2026-12-10",
+  "n": 1
  }
 }
