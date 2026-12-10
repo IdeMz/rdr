@@ -53,6 +53,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "0194644040017": {
+   "a": "B0DV57BKKS",
+   "t": "2026-12-10T16:01:11.948999+00:00",
+   "title": "soundcore Boom 2 SE - Altavoz Bluetooth",
+   "v": 3,
+   "via": "ean"
+  },
   "0194644126124": {
    "a": "B0BZV4QFP8",
    "t": "2026-11-18T00:35:21.102583+00:00",
@@ -3860,6 +3867,21 @@
     "nombre": [
      "Plyisty Caja De Botones CB1 Racing, Control De Conducción Simulada Con 19 Botones, 30 Opciones Progr",
      "Halearo RGB Racing Control Box Simulator con Teclas Programables para PC"
+    ]
+   }
+  },
+  "6948052903631": {
+   "a": "",
+   "t": "2026-12-10T16:01:11.948999+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Mars Gaming MWH-RSX, Volante SimRacing con Force Feedback y Motor Dual, Set 3 Pedales con Resistenci",
+     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini",
+     "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro"
     ]
    }
   },
@@ -8962,6 +8984,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46186037867": {
+   "ean": "6948052903631",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "PXN WCS R2 PC Negro Volante gaming",
+   "pp_drop": 30,
+   "pp_median": 165.95,
+   "pp_price": 116.95,
+   "t": "2026-12-10T16:01:11.948999+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Mars Gaming MWH-RSX, Volante SimRacing con Force Feedback y Motor Dual, Set 3 Pedales con Resistenci",
+     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini",
+     "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro"
+    ]
+   }
+  },
   "46217685484": {
    "ahorro_vs_amazon": -9,
    "amz_low30": null,
@@ -9639,6 +9683,27 @@
    "t": "2026-12-10T11:30:56.038988+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46247660943": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "soundcore Boom 2 SE - Altavoz Bluetooth",
+   "asin": "B0DV57BKKS",
+   "disponible": true,
+   "ean": "0194644040017",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Anker Soundcore Boom 2 SE Negro 30W 18h IPX7 entrada AUX Altavoz Bluetooth",
+   "pista": "1270381 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 31,
+   "pp_median": 144.99,
+   "pp_price": 99.95,
+   "t": "2026-12-10T16:01:11.948999+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46247661145": {
    "ahorro_vs_amazon": null,
@@ -12330,10 +12395,10 @@
  "resumen": {
   "amazon_mas_barato": 24,
   "dudoso": 0,
-  "no_esta": 17,
+  "no_esta": 18,
   "oferta_real": 36,
   "pvpr_inflado": 6,
-  "sin_precio": 7
+  "sin_precio": 8
  },
- "updated": "2026-12-10T15:31:02.334108+00:00"
+ "updated": "2026-12-10T16:01:11.948999+00:00"
 }

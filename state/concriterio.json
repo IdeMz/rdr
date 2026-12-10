@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-09T16:30:54.025713+00:00",
-  "Accesorios de móvil": "2026-12-08T16:10:44.558001+00:00",
+  "Accesorios de móvil": "2026-12-10T16:01:11.948999+00:00",
   "Afeitado y depilación": "2026-12-09T11:30:54.730349+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
   "Altavoces": "2026-12-09T20:15:54.290194+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T15:57:01.914852+00:00",
+ "next_at": "2026-12-10T16:27:15.965061+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1225,17 +1225,6 @@
    "title": "Botanical Origins Suavizante para Ropa Ecológico Apto para Pieles Sensibles, Fragancia Jazmín Fresco y Lavanda Silvestre 6x900ml - 270 lavados",
    "v": []
   },
-  "B0822N3B24": {
-   "c": "Pequeño electrodoméstico",
-   "d": 37,
-   "e": "🍞",
-   "m": 657,
-   "p": 29.9,
-   "s": "ambas",
-   "t": "2026-11-26T15:31:29.977755+00:00",
-   "title": "Cecotec Parrilla Eléctrica Rock'nGrill 1500 Rapid. 1500 W, Revestimiento de Piedra RockStone, Placa Superior Flotante Ajustable en Altura, Bandeja Recogegrasas, Grill Contacto, 12,4 x 30,8 x 33,2 cm",
-   "v": []
-  },
   "B082DP67BT": {
    "c": "Cafeteras",
    "d": 20,
@@ -1782,6 +1771,19 @@
    "s": "busqueda",
    "t": "2026-12-08T14:41:17.121596+00:00",
    "title": "CEEPUY 2x4000mAh Mini Motosierra Batería, 6 Pulgadas, sierra electrica podar arboles 880W Eléctrica, Minimotosierras de Batería, Sierra de Mano Pequeña para Podar Árboles y Jardín",
+   "v": []
+  },
+  "B09MQ4KZ27": {
+   "c": "Accesorios de móvil",
+   "d": 40,
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/71aKKR1W7EL._AC_UL320_.jpg",
+   "m": 1101,
+   "op": 11.99,
+   "p": 7.21,
+   "s": "ambas",
+   "t": "2026-12-10T16:01:37.797620+00:00",
+   "title": "INIU Cable USB C a USB C 100W, 2m Cable USB C PD QC Carga Rapida Cargador",
    "v": []
   },
   "B09N3KK8KH": {
@@ -5194,6 +5196,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 18
+  "n": 19
  }
 }
