@@ -26,7 +26,7 @@
   "Droguería": "2026-12-08T20:31:07.830209+00:00",
   "Fitness en casa": "2026-12-08T21:30:56.331674+00:00",
   "Fotografía": "2026-12-06T19:45:40.098862+00:00",
-  "Freidoras de aire": "2026-12-08T18:30:56.081460+00:00",
+  "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-10T07:30:59.592789+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-08T14:40:42.481857+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T12:29:45.278141+00:00",
+ "next_at": "2026-12-10T12:59:30.317569+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2274,17 +2274,6 @@
    "title": "EZVIZ Kit de 2 Cámaras Vigilancia WiFi Interior 360º, C6N Camara Vigilancia Bebe 1080P, Visión Nocturna, Audio Bidireccional, Detección de Movimiento, Control Remoto, Blanco",
    "v": []
   },
-  "B0CBPL4RKH": {
-   "c": "Iluminación",
-   "d": 42,
-   "e": "🪔",
-   "m": 650,
-   "p": 10.29,
-   "s": "ambas",
-   "t": "2026-11-26T12:01:45.344822+00:00",
-   "title": "Gritin 19 LED Luz de Lectura, 360° Flexible Ajustable Lámpara de Lectura",
-   "v": []
-  },
   "B0CCRDYSNS": {
    "c": "Barras de sonido",
    "d": 44,
@@ -3339,6 +3328,19 @@
    "s": "ofertas",
    "t": "2026-12-08T16:41:10.347381+00:00",
    "title": "tectake® Silla de Jardín Elegante de Madera Acacia, Respaldo de Cuerda, Sillas Jardin Exterior, Cojines Desmontables, Muebles Terraza Exterior, Silla con Reposabrazos Cómoda - Set de 6 Arena",
+   "v": []
+  },
+  "B0F6VQBY29": {
+   "c": "Freidoras de aire",
+   "d": 37,
+   "e": "🍟",
+   "img": "https://m.media-amazon.com/images/I/71xAfzsJ5sL._AC_UL320_.jpg",
+   "m": 1094,
+   "op": 94.99,
+   "p": 59.99,
+   "s": "ambas",
+   "t": "2026-12-10T12:31:40.897097+00:00",
+   "title": "Princess Freidora de Aire Slim, 8 L, 2000 W, Ventana de Visualización",
    "v": []
   },
   "B0F7ZGDDCX": {
@@ -5105,10 +5107,6 @@
    "t": "2026-12-10T08:01:13.882157+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BXH2DLZ6": {
-   "t": "2026-12-09T12:30:52.587406+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HJZ33LR5": {
    "t": "2026-12-03T15:15:44.086356+00:00",
    "why": "alta hace 29 dias"
@@ -5188,6 +5186,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 11
+  "n": 12
  }
 }

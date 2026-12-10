@@ -6004,9 +6004,9 @@
    "motivo": "Amazon 279.95 frente a 340.95",
    "name": "Bose SoundLink Max Azul 20h IP67 entrada AUX Altavoz Bluetooth",
    "pp_drop": 40,
-   "pp_median": 570.95,
+   "pp_median": 565.95,
    "pp_price": 340.95,
-   "t": "2026-12-08T12:30:56.104480+00:00",
+   "t": "2026-12-10T12:31:12.432252+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -6168,7 +6168,7 @@
    "pp_drop": 49,
    "pp_median": 368.95,
    "pp_price": 189.9,
-   "t": "2026-12-08T12:30:56.104480+00:00",
+   "t": "2026-12-10T12:31:12.432252+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9085,26 +9085,6 @@
     ]
    }
   },
-  "46239682013": {
-   "ahorro_vs_amazon": -3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 149.99,
-   "amz_title": "Razer Huntsman V3 HE Magnetic Tenkeyless 8 kHz - Teclado magnético para Gaming y e-Sports con Efecto Hall - Snap Tap - HyperPolling a 8000 Hz - Prioridad de Dob",
-   "asin": "B0GX2219JY",
-   "disponible": true,
-   "ean": "8887910075500",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 149.99 frente a 153.95",
-   "name": "Razer Huntsman V3 HE Magnetic TKL 8KHz Hall Effect RGB Layout US Negro Teclado gaming",
-   "pp_drop": 47,
-   "pp_median": 292.98,
-   "pp_price": 153.95,
-   "t": "2026-11-26T12:30:59.615384+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239682305": {
    "ahorro_vs_amazon": 1,
    "amz_low30": null,
@@ -11102,29 +11082,6 @@
     ]
    }
   },
-  "46599142776": {
-   "ean": "0194644293307",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Grabador de vídeo NVR Eufy S4 2TB 4K Negro/Gris",
-   "pp_drop": 37,
-   "pp_median": 749.0,
-   "pp_price": 471.99,
-   "t": "2026-11-26T12:30:59.615384+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "eufy by Anker SoloCam S4 NVR PoE: 8 Canales (ampliables a 16), IA Local",
-     "eufy Security NVR PoE S4 + CAM E40 + CAM E41 (Lote)"
-    ],
-    "nombre": [
-     "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410",
-     "ZOSI 4K 8MP Video Grabador NVR de Seguridad con 2TB Disco Duro para Grabación 24/7, Funciona con ZOS",
-     "Grabador N118W NVR 18 canales Wi-Fi 6. HDD hasta 16Tb. 4K - 90Mbps - Salida de vídeo HDMI y VGA. H.2"
-    ]
-   }
-  },
   "46599142779": {
    "ean": "0194644293208",
    "lista": "candidates",
@@ -12391,5 +12348,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T12:01:19.367156+00:00"
+ "updated": "2026-12-10T12:31:12.432252+00:00"
 }
