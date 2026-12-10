@@ -8157,26 +8157,6 @@
     ]
    }
   },
-  "46009647959": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": 492.49,
-   "amz_median": 499.99,
-   "amz_price": 449.0,
-   "amz_title": "Logitech G RS50 System, Volante simulador de conducción Sim Racing PS/PC",
-   "asin": "B0FKGV88JX",
-   "disponible": true,
-   "ean": "5099206128033",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 449.00 frente a 500.95",
-   "name": "Logitech G RS50 System Force Feedback PS4/PS5/PC 13 botones Volante de simulación",
-   "pp_drop": 29,
-   "pp_median": 700.95,
-   "pp_price": 500.95,
-   "t": "2026-11-26T15:30:59.307083+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46034945786": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8662,7 +8642,7 @@
    "pp_drop": 30,
    "pp_median": 300.95,
    "pp_price": 211.96,
-   "t": "2026-12-08T14:40:42.481857+00:00",
+   "t": "2026-12-10T15:31:02.334108+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10969,11 +10949,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pista": "1566951 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1455067 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 150.95,
    "pp_price": 99.95,
-   "t": "2026-12-10T06:20:36.738638+00:00",
+   "t": "2026-12-10T15:31:02.334108+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12355,5 +12335,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 7
  },
- "updated": "2026-12-10T15:01:24.192749+00:00"
+ "updated": "2026-12-10T15:31:02.334108+00:00"
 }
