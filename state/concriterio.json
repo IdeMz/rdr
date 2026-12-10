@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-08T16:40:45.064782+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
-  "Lego": "2026-12-09T13:02:59.833146+00:00",
+  "Lego": "2026-12-10T21:15:53.277637+00:00",
   "Limpieza del hogar": "2026-12-10T16:30:54.831585+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T21:15:35.180769+00:00",
+ "next_at": "2026-12-10T21:42:58.985308+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2990,6 +2990,19 @@
    "title": "Proyector Portátil 2026 Upgraded 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4",
    "v": []
   },
+  "B0DHSFHMJH": {
+   "c": "Lego",
+   "d": 20,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81BoyLqmQbL._AC_UL320_.jpg",
+   "m": 1112,
+   "op": 19.99,
+   "p": 15.99,
+   "s": "busqueda",
+   "t": "2026-12-10T21:16:25.591488+00:00",
+   "title": "LEGO City Ambulancia de Emergencias 60451",
+   "v": []
+  },
   "B0DMZZ9ZLZ": {
    "c": "Impresoras",
    "d": 10,
@@ -5131,10 +5144,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B0BNJN4W2G": {
    "t": "2026-12-10T08:01:13.882157+00:00",
@@ -5160,6 +5170,18 @@
  "renew_day": "2026-12-10",
  "reserve": [
   {
+   "a": "B0FPXBMY57",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71CokrdOVSL._AC_UL320_.jpg",
+   "n": 11400,
+   "op": 14.99,
+   "p": 11.99,
+   "r": 4.8,
+   "t": "2026-12-10T21:15:53.277637+00:00",
+   "title": "LEGO City Taxi Amarillo 60487"
+  },
+  {
    "a": "B0GWYHTR7R",
    "c": "Cuidado de la piel",
    "e": "🧴",
@@ -5182,18 +5204,6 @@
    "r": 4.4,
    "t": "2026-12-10T18:30:59.670437+00:00",
    "title": "Samsung Galaxy A27 5G 128GB Teléfono Móvil con IA, Rosa, Garantía 3+1 Años"
-  },
-  {
-   "a": "B0BQJTC83V",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/81dt+IN7ZtL._AC_UL320_.jpg",
-   "n": 988,
-   "op": 17.9,
-   "p": 15.21,
-   "r": 4.6,
-   "t": "2026-12-10T18:01:14.851400+00:00",
-   "title": "NICKS Protein wafer Chocolate | 25% Proteína | 198 calorías | Barritas Proteicas Oblea Sin Azúcar Añadido Low Carb Snack Bar Sin Gluten (9x40g)"
   }
  ],
  "store_skip": {
@@ -5218,6 +5228,6 @@
  },
  "x_copy": {
   "day": "2026-12-10",
-  "n": 27
+  "n": 28
  }
 }
