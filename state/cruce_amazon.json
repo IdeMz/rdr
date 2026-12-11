@@ -4656,6 +4656,24 @@
    "v": 3,
    "via": "ean"
   },
+  "6978794731513": {
+   "a": "",
+   "t": "2026-12-11T11:30:56.284622+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Philips 600 Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Levoit Core 300S Purificador de Aire con Filtro Hepa, Modo Inteligente"
+    ]
+   }
+  },
   "6978794731919": {
    "a": "",
    "t": "2026-12-06T12:01:04.525490+00:00",
@@ -11861,6 +11879,31 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46853995714": {
+   "ean": "6978794731513",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Purificador de aire MOVA Stellar X10 HEPA App CADR 120m³/h",
+   "pp_drop": 58,
+   "pp_median": 152.94,
+   "pp_price": 64.95,
+   "t": "2026-12-11T11:30:56.284622+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Philips 600 Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Levoit Core 300S Purificador de Aire con Filtro Hepa, Modo Inteligente"
+    ]
+   }
+  },
   "46853995958": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -12166,10 +12209,10 @@
  "resumen": {
   "amazon_mas_barato": 6,
   "dudoso": 0,
-  "no_esta": 4,
+  "no_esta": 5,
   "oferta_real": 16,
   "pvpr_inflado": 1,
   "sin_precio": 3
  },
- "updated": "2026-12-11T11:01:17.021776+00:00"
+ "updated": "2026-12-11T11:30:56.284622+00:00"
 }

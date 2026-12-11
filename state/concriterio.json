@@ -51,7 +51,7 @@
   "Perros": "2026-12-02T15:45:41.056628+00:00",
   "Portátiles": "2026-12-10T13:31:01.749321+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
-  "Redes y wifi": "2026-12-10T07:01:10.787377+00:00",
+  "Redes y wifi": "2026-12-11T11:30:56.284622+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-09T19:45:49.252025+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T11:26:53.485286+00:00",
+ "next_at": "2026-12-11T11:57:53.315775+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3043,6 +3043,19 @@
    "title": "LEGO City Ambulancia de Emergencias 60451",
    "v": []
   },
+  "B0DK14GTR2": {
+   "c": "Redes y wifi",
+   "d": 36,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61-nLoRf00L._AC_UL320_.jpg",
+   "m": 1125,
+   "op": 13.99,
+   "p": 8.99,
+   "s": "ambas",
+   "t": "2026-12-11T11:31:32.444157+00:00",
+   "title": "UGREEN USB WiFi 6 AX900 Adaptador WiFi USB para PC Doble Banda 5GHz 2.4GHz",
+   "v": []
+  },
   "B0DMZZ9ZLZ": {
    "c": "Impresoras",
    "d": 10,
@@ -3545,17 +3558,6 @@
    "s": "ofertas",
    "t": "2026-12-06T19:46:22.037168+00:00",
    "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
-   "v": []
-  },
-  "B0FGQDP7BV": {
-   "c": "Aspiradoras",
-   "d": 37,
-   "e": "🧹",
-   "m": 680,
-   "p": 28.99,
-   "s": "ambas",
-   "t": "2026-11-27T11:06:07.503540+00:00",
-   "title": "Topipop Aspiradora de Man Sin Cable Potente",
    "v": []
   },
   "B0FH26VC52": {
@@ -5199,6 +5201,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B07RP84WVP",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61vGb8aizlL._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 7.9,
+   "p": 6.76,
+   "r": 4.3,
+   "t": "2026-12-11T11:30:56.284622+00:00",
+   "title": "Cudy AC650 Dual-Band Nano Adaptador de Red USB para PC, 2,4/5 GHz, WU650"
+  },
+  {
    "a": "B00XA4DDKW",
    "c": "Droguería",
    "e": "🧴",
@@ -5236,6 +5250,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 9
+  "n": 10
  }
 }
