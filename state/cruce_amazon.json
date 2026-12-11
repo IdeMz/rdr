@@ -9434,26 +9434,6 @@
     ]
    }
   },
-  "46239685512": {
-   "ahorro_vs_amazon": 1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 55.29,
-   "amz_title": "LEGO Friends Casa Familiar de Liann 42687",
-   "asin": "B0FPXDT6R3",
-   "disponible": true,
-   "ean": "5702018060407",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 55.29 frente a 54.95",
-   "name": "Set de construcción LEGO Friends 42687 Casa Familiar de Liann 946 piezas 7+",
-   "pp_drop": 31,
-   "pp_median": 79.94,
-   "pp_price": 54.95,
-   "t": "2026-11-27T00:05:32.488695+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239686416": {
    "ean": "6975377554965",
    "lista": "candidates",
@@ -10402,26 +10382,6 @@
    "t": "2026-12-10T23:35:28.783157+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599139486": {
-   "ahorro_vs_amazon": -74,
-   "amz_low30": 209.0,
-   "amz_median": 209.0,
-   "amz_price": 159.0,
-   "amz_title": "OBSBOT Tiny 3 Lite AI-Powered Spatial Audio 4K Webcam, AI Tracking PTZ",
-   "asin": "B0G63LXK6R",
-   "disponible": true,
-   "ean": "6971889231141",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 159.00 frente a 362.95",
-   "name": "Webcam OBSBOT Tiny 3 4K con Micrófono Negro",
-   "pp_drop": 21,
-   "pp_median": 456.94,
-   "pp_price": 362.95,
-   "t": "2026-11-27T00:20:32.263469+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599139604": {
    "ahorro_vs_amazon": null,
@@ -11491,26 +11451,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599143241": {
-   "ahorro_vs_amazon": -1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1464.84,
-   "amz_title": "Microsoft Surface Pro For Business - 12-Inch - Tablet - Snapdragon X Plus X1P-42-100 / 3.2 Ghz - Win 11 Pro - Qualcomm Adreno - 16 Gb Ram - 512 Gb ss",
-   "asin": "B0FR2JHW42",
-   "disponible": true,
-   "ean": "0196388499632",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 1464.84 frente a 1479.95",
-   "name": "Microsoft Surface Pro 12 16GB/512GB 12 pulgadas PixelSense Táctil Snapdragon X Plus X1P-42-100 UFS Platino",
-   "pp_drop": 17,
-   "pp_median": 1784.96,
-   "pp_price": 1479.95,
-   "t": "2026-11-27T00:20:32.263469+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143448": {
    "ean": "7630997900071",
    "lista": "candidates",
@@ -12200,11 +12140,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "1971138 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2033002 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-10T18:30:59.670437+00:00",
+   "t": "2026-12-11T00:35:27.798060+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12448,7 +12388,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-10T23:35:28.783157+00:00",
+ "night_at": "2026-12-11T00:35:27.798060+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 0,
@@ -12457,5 +12397,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-10T23:35:28.783157+00:00"
+ "updated": "2026-12-11T00:35:27.798060+00:00"
 }
