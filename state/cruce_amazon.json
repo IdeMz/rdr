@@ -2002,6 +2002,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4260752334013": {
+   "a": "B0H2MWG3GS",
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "title": "Sennheiser Momentum 5 Auriculares Inalámbricos con cancelación de Ruido",
+   "v": 3,
+   "via": "ean"
+  },
   "4262533460331": {
    "a": "B0DCGF1RBF",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -2887,6 +2894,13 @@
    "a": "B0BXMN8VN8",
    "t": "2026-11-14T04:50:24.590570+00:00",
    "title": "Proyector Panasonic PT-LMZ420 4200 LM",
+   "via": "ean"
+  },
+  "5025232962808": {
+   "a": "B0DDY3VPPT",
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "title": "Panasonic EW-DJ66-W303 Munddusche Wei? (EW-DJ66-W303)",
+   "v": 3,
    "via": "ean"
   },
   "5026555439312": {
@@ -8618,6 +8632,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46146892376": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Panasonic EW-DJ66-W303 Munddusche Wei? (EW-DJ66-W303)",
+   "asin": "B0DDY3VPPT",
+   "disponible": true,
+   "ean": "5025232962808",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
+   "pista": "1014241 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 42,
+   "pp_median": 124.94,
+   "pp_price": 71.95,
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46146892838": {
    "ean": "8435484092746",
    "lista": "candidates",
@@ -11673,6 +11708,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144432": {
+   "ahorro_vs_amazon": 7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 383.0,
+   "amz_title": "Sennheiser Momentum 5 Auriculares Inalámbricos con cancelación de Ruido",
+   "asin": "B0H2MWG3GS",
+   "disponible": true,
+   "ean": "4260752334013",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 509.99 en PowerPlanet, pero en Amazon suele estar a 383.00",
+   "name": "Auriculares de diadema Sennheiser Momentum 5 Wireless Azul",
+   "pp_drop": 30,
+   "pp_median": 509.99,
+   "pp_price": 357.95,
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599144448": {
    "ahorro_vs_amazon": -4,
    "amz_low30": null,
@@ -12481,8 +12536,8 @@
   "dudoso": 0,
   "no_esta": 8,
   "oferta_real": 18,
-  "pvpr_inflado": 2,
-  "sin_precio": 4
+  "pvpr_inflado": 3,
+  "sin_precio": 5
  },
- "updated": "2026-12-11T17:01:09.310813+00:00"
+ "updated": "2026-12-11T17:31:02.574003+00:00"
 }

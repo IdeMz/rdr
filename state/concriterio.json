@@ -19,7 +19,7 @@
   "Colchones y almohadas": "2026-12-11T11:01:17.021776+00:00",
   "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
-  "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
+  "Cuidado del cabello": "2026-12-11T17:31:02.574003+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-11T13:01:09.440832+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T17:29:30.797098+00:00",
+ "next_at": "2026-12-11T17:59:01.464372+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -781,6 +781,19 @@
    "s": "ofertas",
    "t": "2026-12-09T13:32:31.574505+00:00",
    "title": "SHAN ZU Cuchillo de Cocina Damasco, 20cm Cuchillo Chef Japones",
+   "v": []
+  },
+  "B071NFGZH4": {
+   "c": "Cuidado del cabello",
+   "d": 47,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/61naa1bHqtL._AC_UL320_.jpg",
+   "m": 1137,
+   "op": 9.9,
+   "p": 5.23,
+   "s": "ofertas",
+   "t": "2026-12-11T17:31:56.064543+00:00",
+   "title": "Nuggela & Sulé Champú Nº1 Fuerza & Volumen. Extracto de Cebolla Roja",
    "v": []
   },
   "B072FGV2YH": {
@@ -1829,17 +1842,6 @@
    "s": "ambas",
    "t": "2026-12-08T16:11:10.576053+00:00",
    "title": "UGREEN Soporte Móvil Coche Magsafe Suporte Telemovel Carro Magnético",
-   "v": []
-  },
-  "B09RZQN4QQ": {
-   "c": "Café y cápsulas",
-   "d": 48,
-   "e": "🫘",
-   "m": 692,
-   "p": 6.79,
-   "s": "ambas",
-   "t": "2026-11-27T17:06:04.074480+00:00",
-   "title": "Lavazza, Crema e Gusto Classico, 30 Cápsulas de Café Compatibles con Máquinas Nespresso Original, con Notas de Chocolate, Madera y Especias, Arábica y Robusta, Intensidad 12/13, Tueste Medio",
    "v": []
   },
   "B09X3FTL7F": {
@@ -5214,8 +5216,20 @@
  },
  "problem": {},
  "rejected": {
+  "B004ISW5YY": {
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00WN2BY7G": {
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01LZRFWVN": {
    "t": "2026-12-10T21:45:44.250365+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07D37PQGL": {
+   "t": "2026-12-11T17:31:02.574003+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DF7K6VDM": {
@@ -5238,6 +5252,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B0DGGB6NY1",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71bhEtMaiUL._AC_UL320_.jpg",
+   "n": 2000,
+   "op": 23.99,
+   "p": 14.92,
+   "r": 4.8,
+   "t": "2026-12-11T17:31:02.574003+00:00",
+   "title": "Pantene Pro-V Repara y Protege Champú para Pelo Seco y Dañado, 2x1L"
+  },
+  {
    "a": "B0F1YS1QFS",
    "c": "Gaming",
    "e": "🕹️",
@@ -5248,18 +5274,6 @@
    "r": 4.5,
    "t": "2026-12-11T17:01:09.310813+00:00",
    "title": "Logitech G Pro X Superlight 2 SE Ratón Inalámbrico, Blanco"
-  },
-  {
-   "a": "B0BKT9Y94V",
-   "c": "Café y cápsulas",
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71oK9ALUIcL._AC_UL320_.jpg",
-   "n": 5300,
-   "op": 13.99,
-   "p": 9.99,
-   "r": 4.7,
-   "t": "2026-12-11T14:30:57.749244+00:00",
-   "title": "Creano® „Organic Herbal Tea“ – Caja Bio con 27 Bolsitas en 9 Variedades*"
   }
  ],
  "store_skip": {
@@ -5283,6 +5297,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 21
+  "n": 22
  }
 }
