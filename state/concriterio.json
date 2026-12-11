@@ -16,7 +16,7 @@
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
-  "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
+  "Colchones y almohadas": "2026-12-11T11:01:17.021776+00:00",
   "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
   "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T10:56:09.510578+00:00",
+ "next_at": "2026-12-11T11:26:53.485286+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2759,6 +2759,19 @@
    "title": "tectake® Conjunto Muebles Jardín Exterior de Mesa de Bistró y 2 Sillas, Plegables, Tapas Antideslizantes, Mesa y Sillas Terraza Estilo Retro con Estructura de Acero, Ideal Balcones Pequeños - Crema",
    "v": []
   },
+  "B0D7MMF6HW": {
+   "c": "Colchones y almohadas",
+   "d": 32,
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/713bp7c0PVL._AC_UL320_.jpg",
+   "m": 1124,
+   "op": 62.99,
+   "p": 42.99,
+   "s": "ambas",
+   "t": "2026-12-11T11:01:45.439859+00:00",
+   "title": "Dreamzie - Edredón Cama 150 y 135 - Relleno Nórdico 4 Estaciones 220x240cm",
+   "v": []
+  },
   "B0D7ZVFSPW": {
    "c": "Barras de sonido",
    "d": 23,
@@ -3875,17 +3888,6 @@
    "s": "ofertas",
    "t": "2026-12-03T19:46:24.022612+00:00",
    "title": "Mercusys Halo H1200G(3-Pack)-Sistema WiFi 5 Mesh, AC1200, Doble Banda,500m²",
-   "v": []
-  },
-  "B0G4SHPH5K": {
-   "c": "eReaders",
-   "d": 20,
-   "e": "📖",
-   "m": 679,
-   "p": 139.99,
-   "s": "ambas",
-   "t": "2026-11-27T10:36:05.234632+00:00",
-   "title": "Amazon Kindle (última generación): ahora más fino, ligero y rápido, con pantalla de 6\" | 16 GB | Sin publicidad | Morado Ube",
    "v": []
   },
   "B0G4W7Q1F3": {
@@ -5207,30 +5209,6 @@
    "r": 4.2,
    "t": "2026-12-11T08:30:59.073178+00:00",
    "title": "Marca Blanca - Mical Lejía con Detergente, 2L"
-  },
-  {
-   "a": "B0HF3W42ZY",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/71QgAJSKFBL._AC_UL320_.jpg",
-   "n": 231,
-   "op": 53.19,
-   "p": 29.99,
-   "r": 4.4,
-   "t": "2026-12-11T08:01:08.962014+00:00",
-   "title": "LEEIKOO Atornillador Electrico 21V, 42N.m con Baterías 2.0Ah"
-  },
-  {
-   "a": "B0D5R765TM",
-   "c": "Camping y montaña",
-   "e": "🏕️",
-   "img": "https://m.media-amazon.com/images/I/51Z+E-Me-1L._AC_UL320_.jpg",
-   "n": 177,
-   "op": 100.0,
-   "p": 54.99,
-   "r": 4.5,
-   "t": "2026-12-11T07:30:59.355081+00:00",
-   "title": "MILLET Prolighter 22 Mochila Alpinismo 22 Litros Ligera Resistente"
   }
  ],
  "store_skip": {
@@ -5258,6 +5236,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 8
+  "n": 9
  }
 }
