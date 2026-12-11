@@ -1030,6 +1030,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0810145320952": {
+   "a": "B0FJ3VXF3Q",
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "title": "Skullcandy Hesh 360 Cascos Inalámbricos Bluetooth Circumaurales, hasta 100 Horas de Autonomía, Ajuste Aislante del Ruido, Diseño Plegable Plano, Micrófono, para",
+   "v": 3,
+   "via": "ean"
+  },
   "0810145323137": {
    "a": "B0DWCLTRVM",
    "t": "2026-12-11T22:50:54.418982+00:00",
@@ -2098,6 +2105,13 @@
     ]
    }
   },
+  "4560119536112": {
+   "a": "B000KVWBKQ",
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "title": "Denon DP-300F - Giradiscos automático, Plata",
+   "v": 3,
+   "via": "modelo"
+  },
   "4710483936661": {
    "a": "B0CGQ4HRSM",
    "t": "2026-11-19T12:05:32.674217+00:00",
@@ -2134,6 +2148,13 @@
    "a": "B09HXMKKCM",
    "t": "2026-11-20T00:20:29.083235+00:00",
    "title": "ASUS TUF Gaming H1 Wireless - Auriculares Gaming inalámbricos (conexión de 2,4 GHz, Sonido 7.1, Compatible con Discord y TeamSpeak, cómodo y Ligero, Compatible ",
+   "v": 3,
+   "via": "ean"
+  },
+  "4711081250098": {
+   "a": "B0979QCJXK",
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "title": "ASUS Pro A520M-C II/CSM AMD A520 Emplacement AM4 Micro ATX",
    "v": 3,
    "via": "ean"
   },
@@ -7640,6 +7661,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45948306627": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 76.73,
+   "amz_title": "ASUS Pro A520M-C II/CSM AMD A520 Emplacement AM4 Micro ATX",
+   "asin": "B0979QCJXK",
+   "disponible": true,
+   "ean": "4711081250098",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (76.73)",
+   "name": "ASUS Pro A520M-C II/CSM A520 AM4 DDR4 mATX Placa base",
+   "pp_drop": 32,
+   "pp_median": 100.95,
+   "pp_price": 68.95,
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45948306649": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -9386,6 +9427,26 @@
      "Marshall Acton III Altavoz Bluetooth, Negro"
     ]
    }
+  },
+  "46239681410": {
+   "ahorro_vs_amazon": 5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 301.05,
+   "amz_title": "Denon DP-300F - Giradiscos automático, Plata",
+   "asin": "B000KVWBKQ",
+   "disponible": true,
+   "ean": "4560119536112",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "antes 372.95 en PowerPlanet, pero en Amazon suele estar a 301.05",
+   "name": "Denon Belt Drive, Cartucho MM Negro DP-300F 33/45 rpm Giradiscos",
+   "pp_drop": 24,
+   "pp_median": 372.95,
+   "pp_price": 284.96,
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "46239682305": {
    "ahorro_vs_amazon": 1,
@@ -12136,6 +12197,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144926": {
+   "ahorro_vs_amazon": 12,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.47,
+   "amz_title": "Skullcandy Hesh 360 Cascos Inalámbricos Bluetooth Circumaurales, hasta 100 Horas de Autonomía, Ajuste Aislante del Ruido, Diseño Plegable Plano, Micrófono, para",
+   "asin": "B0FJ3VXF3Q",
+   "disponible": true,
+   "ean": "0810145320952",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "12 % por debajo del habitual en Amazon (69.47)",
+   "name": "Auriculares Skullcandy Hesh 360 Wireless Diadema Bluetooth 5.3 100h Negro",
+   "pp_drop": 33,
+   "pp_median": 90.96,
+   "pp_price": 60.95,
+   "t": "2026-12-11T23:50:33.964706+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144946": {
    "ahorro_vs_amazon": 31,
    "amz_low30": null,
@@ -12845,14 +12926,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T23:35:36.471710+00:00",
+ "night_at": "2026-12-11T23:50:33.964706+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 15,
-  "oferta_real": 24,
-  "pvpr_inflado": 4,
+  "oferta_real": 26,
+  "pvpr_inflado": 5,
   "sin_precio": 6
  },
- "updated": "2026-12-11T23:35:36.471710+00:00"
+ "updated": "2026-12-11T23:50:33.964706+00:00"
 }
