@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T20:56:27.310721+00:00",
+ "next_at": "2026-12-11T21:27:57.691021+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2818,17 +2818,6 @@
    "title": "Hisense HS2000 - Barra de Sonido 2.1, 240W, Dolby Digital Plus, EZ Play",
    "v": []
   },
-  "B0D8KH4LNB": {
-   "c": "Cargadores y baterías",
-   "d": 23,
-   "e": "🔌",
-   "m": 699,
-   "p": 21.66,
-   "s": "ofertas",
-   "t": "2026-11-27T20:46:24.216793+00:00",
-   "title": "CUKTECH CP25 Power Bank 20.000mAh, Batería Portátil con Cable USB-C Integrado, PD 45W powerbank con 1 x USB-A, Batería Externa Carga Rápida Compatible iPhone 17 Pro MAX, Galaxy, Xiaomi, MacBook",
-   "v": []
-  },
   "B0D8QQ2LY5": {
    "c": "Robots de cocina",
    "d": 35,
@@ -5154,6 +5143,21 @@
    "u": "https://www.awin1.com/pclick.php?p=45992962771&a=3134713&m=77138",
    "v": []
   },
+  "pp:46093615960": {
+   "auto": true,
+   "c": "",
+   "d": 64,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/nintendo_kirbys_return_to_dream_land_deluxe_nintendo_switch_01_l_sf.webp",
+   "m": 1144,
+   "op": 111.61,
+   "p": 39.95,
+   "st": "POWERPLANET",
+   "t": "2026-12-11T21:01:13.244407+00:00",
+   "title": "Kirby's Return to Dream Land Deluxe Nintendo Switch",
+   "u": "https://www.awin1.com/pclick.php?p=46093615960&a=3134713&m=77138",
+   "v": []
+  },
   "pp:46239687439": {
    "auto": true,
    "c": "",
@@ -5286,16 +5290,16 @@
  ],
  "store_skip": {
   "ae:1005012793691380": "2026-12-11T12:01:10.310930+00:00",
-  "pp:38559662465": "2026-12-10T20:05:34.698411+00:00",
+  "pp:38559662465": "2026-12-11T21:01:13.244407+00:00",
   "pp:45956991412": "2026-12-10T21:45:44.250365+00:00",
   "pp:45956991416": "2026-12-11T12:01:10.310930+00:00",
   "pp:45992962773": "2026-12-10T21:45:44.250365+00:00",
   "pp:46186023354": "2026-12-10T21:45:44.250365+00:00",
   "pp:46239687438": "2026-12-11T12:01:10.310930+00:00",
+  "pp:46599139250": "2026-12-11T21:01:13.244407+00:00",
   "pp:46599139704": "2026-12-11T12:01:10.310930+00:00",
   "pp:46599140266": "2026-12-11T14:01:10.344065+00:00",
-  "pp:46599140269": "2026-12-11T14:01:10.344065+00:00",
-  "pp:46599143626": "2026-12-10T20:05:34.698411+00:00"
+  "pp:46599140269": "2026-12-11T14:01:10.344065+00:00"
  },
  "summary_day": "2026-12-10",
  "tg_offset": 511048278,
@@ -5305,6 +5309,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 28
+  "n": 29
  }
 }
