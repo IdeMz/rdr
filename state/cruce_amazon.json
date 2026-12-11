@@ -4464,6 +4464,19 @@
     ]
    }
   },
+  "6975377556242": {
+   "a": "",
+   "t": "2026-12-11T20:30:59.216524+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Funda de silicona para RingConn Gen 3 Smart Ring, resistente a los arañazos, antigolpes, suave, apta"
+    ]
+   }
+  },
   "6975377556303": {
    "a": "B0CSRMX74G",
    "t": "2026-12-04T17:01:11.952172+00:00",
@@ -7931,26 +7944,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956991434": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 547.0,
-   "amz_title": "W400LVe",
-   "asin": "B08VH8NG6W",
-   "disponible": true,
-   "ean": "5055387664791",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 634.95 en PowerPlanet, pero en Amazon suele estar a 547.00",
-   "name": "Optoma W400LVe 4000 Lúmenes WXGA HDMI-VGA Negro altavoz 10W 27dB Proyector",
-   "pp_drop": 20,
-   "pp_median": 634.95,
-   "pp_price": 505.95,
-   "t": "2026-11-27T20:15:42.816939+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "45956991476": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -9599,6 +9592,26 @@
      "RingConn Gen 2 Air Anillo Inteligente - Plata Galaxia - Talla 14",
      "RingConn Gen 3, Primer Anillo Inteligente del Mundo con Tendencias Vasculares, Sin Suscripción, Aler",
      "RingConn Gen 2 Anillo Inteligente - Plateado - Talla 9"
+    ]
+   }
+  },
+  "46239686422": {
+   "ean": "6975377556242",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ringconn Gen 3 Cepillada Talla 12 Plata Bluetooth Anillo inteligente",
+   "pp_drop": 26,
+   "pp_median": 472.95,
+   "pp_price": 351.95,
+   "t": "2026-12-11T20:30:59.216524+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Funda de silicona para RingConn Gen 3 Smart Ring, resistente a los arañazos, antigolpes, suave, apta"
     ]
    }
   },
@@ -12360,11 +12373,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2055630 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2023819 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-11T14:30:57.749244+00:00",
+   "t": "2026-12-11T20:30:59.216524+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12612,10 +12625,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
-  "no_esta": 9,
+  "no_esta": 10,
   "oferta_real": 21,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T20:01:09.064699+00:00"
+ "updated": "2026-12-11T20:30:59.216524+00:00"
 }

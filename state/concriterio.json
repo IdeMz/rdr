@@ -48,7 +48,7 @@
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
-  "Perros": "2026-12-02T15:45:41.056628+00:00",
+  "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
   "Redes y wifi": "2026-12-11T11:30:56.284622+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T20:28:51.705773+00:00",
+ "next_at": "2026-12-11T20:56:27.310721+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2084,6 +2084,19 @@
    "title": "B.K.Licht - Tira LED USB de 3 m con mando a distancia, multicolor RGB, regulable, tirar, listón, decoración de habitaciones, videojuegos, cinta de luz, 300 x 0,2 x 1 cm, color blanco, interior",
    "v": []
   },
+  "B0BHJ2ZMV7": {
+   "c": "Perros",
+   "d": 33,
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/61I1qa09lPL._AC_UL320_.jpg",
+   "m": 1143,
+   "op": 19.91,
+   "p": 13.29,
+   "s": "ofertas",
+   "t": "2026-12-11T20:31:32.376304+00:00",
+   "title": "Arnés Táctico para Perros Medianos y Grandes, Antitirones, Reflectante, Uso Profesional, M, Negro",
+   "v": []
+  },
   "B0BKLCKT91": {
    "c": "Ciclismo",
    "d": 42,
@@ -2195,17 +2208,6 @@
    "s": "ambas",
    "t": "2026-12-01T18:46:42.385075+00:00",
    "title": "Philips Avent Biberón Natural Response: 2 biberones de 125 ml con sistema AirFree, sin BPA, para recién nacidos a partir de 0 meses (modelo SCY670/02)",
-   "v": []
-  },
-  "B0BX49FQF8": {
-   "c": "Climatización",
-   "d": 47,
-   "e": "🌬️",
-   "m": 698,
-   "p": 52.99,
-   "s": "ambas",
-   "t": "2026-11-27T20:16:19.297459+00:00",
-   "title": "Philips Purificador de Aire Serie 600 Ultrasilencioso y de bajo consumo, para alérgicos, el filtro HEPA elimina el 99,97% de los contaminantes, cubre hasta 44m2, controlado por app, blanco (AC0650/10)",
    "v": []
   },
   "B0BXNCRVRC": {
@@ -5258,6 +5260,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B0FHGYVPS8",
+   "c": "Perros",
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/81XHm44pMJL._AC_UL320_.jpg",
+   "n": 7100,
+   "op": 12.99,
+   "p": 10.49,
+   "r": 4.5,
+   "t": "2026-12-11T20:30:59.216524+00:00",
+   "title": "HEELE Arnés para Perro, Transpirable Chaleco Perro, Flores Nanranja, XS"
+  },
+  {
    "a": "B0DGGB6NY1",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5268,18 +5282,6 @@
    "r": 4.8,
    "t": "2026-12-11T17:31:02.574003+00:00",
    "title": "Pantene Pro-V Repara y Protege Champú para Pelo Seco y Dañado, 2x1L"
-  },
-  {
-   "a": "B0F1YS1QFS",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_UY218_.jpg",
-   "n": 774,
-   "op": 129.99,
-   "p": 79.99,
-   "r": 4.5,
-   "t": "2026-12-11T17:01:09.310813+00:00",
-   "title": "Logitech G Pro X Superlight 2 SE Ratón Inalámbrico, Blanco"
   }
  ],
  "store_skip": {
@@ -5303,6 +5305,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 27
+  "n": 28
  }
 }
