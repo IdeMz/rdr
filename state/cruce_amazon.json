@@ -1443,6 +1443,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "194644178093": {
+   "a": "B0CPDZ3HD9",
+   "t": "2026-12-11T15:01:14.233673+00:00",
+   "title": "eufy by Anker X10 Pro Omni Robot Aspirador con Base Autovaciado",
+   "v": 3,
+   "via": "ean"
+  },
   "194644270452": {
    "a": "",
    "t": "2026-12-03T15:46:02.165845+00:00",
@@ -4706,6 +4713,24 @@
     ]
    }
   },
+  "6978794731575": {
+   "a": "",
+   "t": "2026-12-11T15:01:14.233673+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AROEVE Purificador de Aire con Filtro HEPA H13 de 3 Etapas, con un Consumo de Energía de tan solo 5W",
+     "Levoit Purificador de Aire con Filtro HEPA, Portátil, Core Mini Blanco",
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco"
+    ]
+   }
+  },
   "6978794731919": {
    "a": "",
    "t": "2026-12-06T12:01:04.525490+00:00",
@@ -7231,6 +7256,27 @@
    "t": "2026-11-27T19:05:34.051750+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45626822241": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "eufy by Anker X10 Pro Omni Robot Aspirador con Base Autovaciado",
+   "asin": "B0CPDZ3HD9",
+   "disponible": true,
+   "ean": "194644178093",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
+   "pista": "1600383 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 39,
+   "pp_median": 699.95,
+   "pp_price": 425.94,
+   "t": "2026-12-11T15:01:14.233673+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "45626822243": {
    "ean": "194644270452",
@@ -10580,26 +10626,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140629": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 538.0,
-   "amz_title": "Acer Business B8 B278Kbemiqprcuzx - UM.HB8EE.010",
-   "asin": "B0CWQ6494G",
-   "disponible": true,
-   "ean": "4711121619854",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (538.00)",
-   "name": "Monitor Acer 27 pulgadas 4K IPS 60Hz 4 ms Negro B278Kbemiqprcuzx",
-   "pp_drop": 27,
-   "pp_median": 630.95,
-   "pp_price": 461.95,
-   "t": "2026-11-27T14:35:44.289056+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140756": {
    "ahorro_vs_amazon": 14,
    "amz_low30": null,
@@ -11951,6 +11977,31 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46853995712": {
+   "ean": "6978794731575",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Purificador de aire MOVA Puris P10 Gris HEPA H13 App CADR 380m³/h",
+   "pp_drop": 46,
+   "pp_median": 290.94,
+   "pp_price": 155.94,
+   "t": "2026-12-11T15:01:14.233673+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AROEVE Purificador de Aire con Filtro HEPA H13 de 3 Etapas, con un Consumo de Energía de tan solo 5W",
+     "Levoit Purificador de Aire con Filtro HEPA, Portátil, Core Mini Blanco",
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco"
+    ]
+   }
+  },
   "46853995713": {
    "ean": "6978794731520",
    "lista": "to_verify",
@@ -12306,10 +12357,10 @@
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 6,
+  "no_esta": 7,
   "oferta_real": 16,
   "pvpr_inflado": 2,
-  "sin_precio": 3
+  "sin_precio": 4
  },
- "updated": "2026-12-11T14:30:57.749244+00:00"
+ "updated": "2026-12-11T15:01:14.233673+00:00"
 }
