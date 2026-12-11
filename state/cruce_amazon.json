@@ -4674,6 +4674,24 @@
     ]
    }
   },
+  "6978794731520": {
+   "a": "",
+   "t": "2026-12-11T12:31:00.771648+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Philips 2200 Purificador de Aire HEPA, 104m², Ultrasilencioso 13dB*, Blanco",
+     "Philips 900 Purificador de Aire HEPA, 65 m², Ultrasilencioso 20dB*, Blanco"
+    ]
+   }
+  },
   "6978794731919": {
    "a": "",
    "t": "2026-12-06T12:01:04.525490+00:00",
@@ -11372,22 +11390,22 @@
    "veredicto": "oferta_real"
   },
   "46599144130": {
-   "ahorro_vs_amazon": 36,
+   "ahorro_vs_amazon": 38,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 88.61,
+   "amz_price": 79.99,
    "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
    "asin": "B09ZWBT355",
    "disponible": true,
    "ean": "0850014119737",
    "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "36 % por debajo del habitual en Amazon (88.61)",
+   "lista": "to_verify",
+   "motivo": "38 % por debajo del habitual en Amazon (79.99)",
    "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
-   "pp_drop": 47,
+   "pp_drop": 54,
    "pp_median": 107.94,
-   "pp_price": 56.95,
-   "t": "2026-12-09T23:05:28.584793+00:00",
+   "pp_price": 49.95,
+   "t": "2026-12-11T12:31:00.771648+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11879,6 +11897,31 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46853995713": {
+   "ean": "6978794731520",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Purificador de aire MOVA Stellar X10 Plus Dorado HEPA App CADR 220m³/h",
+   "pp_drop": 51,
+   "pp_median": 187.95,
+   "pp_price": 91.95,
+   "t": "2026-12-11T12:31:00.771648+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco",
+     "Philips 2200 Purificador de Aire HEPA, 104m², Ultrasilencioso 13dB*, Blanco",
+     "Philips 900 Purificador de Aire HEPA, 65 m², Ultrasilencioso 20dB*, Blanco"
+    ]
+   }
+  },
   "46853995714": {
    "ean": "6978794731513",
    "lista": "to_verify",
@@ -12209,10 +12252,10 @@
  "resumen": {
   "amazon_mas_barato": 6,
   "dudoso": 0,
-  "no_esta": 5,
+  "no_esta": 6,
   "oferta_real": 16,
   "pvpr_inflado": 1,
   "sin_precio": 3
  },
- "updated": "2026-12-11T11:30:56.284622+00:00"
+ "updated": "2026-12-11T12:31:00.771648+00:00"
 }
