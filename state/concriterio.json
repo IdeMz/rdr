@@ -7,7 +7,7 @@
   "Altavoces": "2026-12-09T20:15:54.290194+00:00",
   "Aspiradoras": "2026-12-10T14:31:01.810651+00:00",
   "Auriculares": "2026-12-10T10:30:54.616452+00:00",
-  "Barras de sonido": "2026-12-09T21:30:59.619355+00:00",
+  "Barras de sonido": "2026-12-11T15:30:57.127787+00:00",
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T15:28:56.959140+00:00",
+ "next_at": "2026-12-11T15:59:13.611644+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -914,6 +914,19 @@
    "s": "ofertas",
    "t": "2026-12-01T18:16:27.424649+00:00",
    "title": "Gepäckträgerkorb School, Fahrradkorb, engmaschig, diebstahlsicher, für E-Bikes geeignet, Tragkraft 25 kg, Negro",
+   "v": []
+  },
+  "B07GPWY8S6": {
+   "c": "Barras de sonido",
+   "d": 38,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/71cHoHJZkYL._AC_UY218_.jpg",
+   "m": 1133,
+   "op": 29.99,
+   "p": 18.49,
+   "s": "ofertas",
+   "t": "2026-12-11T15:32:12.227931+00:00",
+   "title": "Trust Arys Barra de Sonido para PC/Ordenador Portátil, 12 W, Negro",
    "v": []
   },
   "B07GS6ZB7T": {
@@ -2468,17 +2481,6 @@
    "s": "ofertas",
    "t": "2026-12-05T11:01:32.892456+00:00",
    "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
-   "v": []
-  },
-  "B0CNS4SHT7": {
-   "c": "Cuidado del cabello",
-   "d": 47,
-   "e": "💇",
-   "m": 688,
-   "p": 36.99,
-   "s": "ambas",
-   "t": "2026-11-27T15:07:32.573277+00:00",
-   "title": "Remington Secador de Pelo Professional ONE, sensor Thermacare para proteger cabello, iónico, 8 ajustes, 4 accesorios, reductor encrespamiento, neceser para guardar, D6078",
    "v": []
   },
   "B0CPPLD6B2": {
@@ -5283,6 +5285,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 17
+  "n": 18
  }
 }

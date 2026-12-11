@@ -5805,6 +5805,26 @@
    "title": "Samsung Galaxy Book6 14\", U5, 16GB RAM, 1TB SSD Ordenador Portátil IA",
    "via": "ean"
   },
+  "8806099226404": {
+   "a": "",
+   "t": "2026-12-11T15:30:57.127787+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Samsung Galaxy Book5 Pro Copilot+ PC Intel Core Ultra 5 226V Computer portatile 35,6 cm [14] Touch s",
+     "Samsung NP960Q Book5 Pro 360 16'' Ultra7 32 GB+ 1 TB Gray - 1.000 GB - 32 GB (NP960QHA-KG4DE)",
+     "PC Portable Samsung Galaxy Book5 Pro écran tactile 14 120Hz Copilot+ Intel® Core™ Ultra 7 16 Go RAM "
+    ],
+    "nombre": [
+     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i7 13th Gen i7-1355",
+     "SAMSUNG Galaxy Book4 360 Laptop, 15,6\", Intel Core 7, 16 GB, 512 GB, Gris [versión Italiana]",
+     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i5-1335U, 16GB RAM,"
+    ]
+   }
+  },
   "8806099394516": {
    "a": "B0HHS3GPMP",
    "t": "2026-11-14T04:20:27.040644+00:00",
@@ -10520,22 +10540,22 @@
    "veredicto": "pvpr_inflado"
   },
   "46599140266": {
-   "ahorro_vs_amazon": 37,
+   "ahorro_vs_amazon": 36,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 213.89,
+   "amz_price": 210.89,
    "amz_title": "ViewSonic VG2409U-2 Monitor IPS sin marco FHD de 24 pulgadas con 2 HDMI, entrada DisplayPort, salida DisplayPort, USB tipo C, RJ45 Ethernet, USB, cadena de marg",
    "asin": "B0D459PVH5",
    "disponible": true,
    "ean": "0766907028775",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "37 % por debajo del habitual en Amazon (213.89)",
+   "motivo": "36 % por debajo del habitual en Amazon (210.89)",
    "name": "Monitor ViewSonic 23,8 pulgadas Full HD IPS 100Hz 4 ms Negro VG2409-MHDU-2",
    "pp_drop": 39,
    "pp_median": 220.62,
    "pp_price": 134.95,
-   "t": "2026-12-09T11:30:54.730349+00:00",
+   "t": "2026-12-11T15:30:57.127787+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10694,6 +10714,33 @@
     ]
    }
   },
+  "46599141107": {
+   "ean": "8806099226404",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Portátil Samsung Galaxy Book5 360 16GB/512GB 15,6 pulgadas AMOLED Táctil Intel Core Ultra 7 256V SSD Windows 11 Pro Gris NP754QHA-KA4ES",
+   "pp_drop": 32,
+   "pp_median": 1933.96,
+   "pp_price": 1320.94,
+   "t": "2026-12-11T15:30:57.127787+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Samsung Galaxy Book5 Pro Copilot+ PC Intel Core Ultra 5 226V Computer portatile 35,6 cm [14] Touch s",
+     "Samsung NP960Q Book5 Pro 360 16'' Ultra7 32 GB+ 1 TB Gray - 1.000 GB - 32 GB (NP960QHA-KG4DE)",
+     "PC Portable Samsung Galaxy Book5 Pro écran tactile 14 120Hz Copilot+ Intel® Core™ Ultra 7 16 Go RAM "
+    ],
+    "nombre": [
+     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i7 13th Gen i7-1355",
+     "SAMSUNG Galaxy Book4 360 Laptop, 15,6\", Intel Core 7, 16 GB, 512 GB, Gris [versión Italiana]",
+     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i5-1335U, 16GB RAM,"
+    ]
+   }
+  },
   "46599141130": {
    "ahorro_vs_amazon": 42,
    "amz_low30": null,
@@ -10773,26 +10820,6 @@
    "t": "2026-11-28T13:30:53.661281+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599141528": {
-   "ahorro_vs_amazon": 6,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 434.16,
-   "amz_title": "WD_BLACK SN850X NVMe SSD, 2TB M.2 2280, NVMe SSD con disipador de calor, Velocidades de lectura hasta 7300 MB/s, escritura 6600 MB/s, SSD para Juegos internos, ",
-   "asin": "B0B7CKZGN6",
-   "disponible": true,
-   "ean": "0718037891309",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 545.95 en PowerPlanet, pero en Amazon suele estar a 434.16",
-   "name": "WD Black SN850X 2TB NVMe M.2 PCIe 4.0 7300MB/s SSD",
-   "pp_drop": 26,
-   "pp_median": 545.95,
-   "pp_price": 405.96,
-   "t": "2026-11-27T15:05:34.336700+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46599141531": {
    "ahorro_vs_amazon": 1,
@@ -12357,10 +12384,10 @@
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 7,
+  "no_esta": 8,
   "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-11T15:01:14.233673+00:00"
+ "updated": "2026-12-11T15:30:57.127787+00:00"
 }
