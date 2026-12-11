@@ -13,7 +13,7 @@
   "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
   "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
   "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
-  "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
+  "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-07T18:05:33.129247+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T08:57:24.851442+00:00",
+ "next_at": "2026-12-11T09:30:18.667937+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1746,6 +1746,19 @@
    "s": "busqueda",
    "t": "2026-12-08T14:41:17.121596+00:00",
    "title": "CEEPUY 2x4000mAh Mini Motosierra Batería, 6 Pulgadas, sierra electrica podar arboles 880W Eléctrica, Minimotosierras de Batería, Sierra de Mano Pequeña para Podar Árboles y Jardín",
+   "v": []
+  },
+  "B09LLRNGSD": {
+   "c": "Cargadores y baterías",
+   "d": 37,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/51TuNcAsEuL._AC_UL320_.jpg",
+   "m": 1119,
+   "op": 29.99,
+   "p": 18.99,
+   "s": "ambas",
+   "t": "2026-12-11T09:01:35.284980+00:00",
+   "title": "Anker Nano II Cargador Carga Rapida USB C 65W con 3 Puertos PPS",
    "v": []
   },
   "B09MQ4KZ27": {
@@ -4806,19 +4819,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4WuAAmv",
    "v": []
   },
-  "ae:1005012105662413": {
-   "auto": true,
-   "c": "",
-   "d": 36,
-   "e": "",
-   "m": 675,
-   "p": 266.18,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-27T08:35:36.191735+00:00",
-   "title": "POCO X8 Pro 5G 8GB 256GB 12GB 512GB NFC Smartphone Dimensity 8500-Ultra Batería de 6500mAh",
-   "u": "https://s.click.aliexpress.com/e/_c3Riec3n",
-   "v": []
-  },
   "ae:1005012438588627": {
    "auto": true,
    "c": "",
@@ -5239,6 +5239,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 4
+  "n": 5
  }
 }
