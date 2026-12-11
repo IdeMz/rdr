@@ -9580,27 +9580,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46247661145": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "AMD EPYC 9355P - 3.55 GHz - 32 Kerne - 64 Threads - 256 MB Cache-Speicher - Socket SP5 - OEM",
-   "asin": "B0GMHSP1VX",
-   "disponible": false,
-   "ean": "8592978583903",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "AMD EPYC 9355P 32 Núcleos Socket SP5 Bandeja 64 hilos 4,4GHz Procesador",
-   "pista": "925242 bytes; 3 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
-   "pp_drop": 33,
-   "pp_median": 3198.95,
-   "pp_price": 2145.95,
-   "t": "2026-11-27T06:20:34.547635+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46247661216": {
    "ahorro_vs_amazon": -15,
    "amz_low30": null,
@@ -11908,11 +11887,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2033002 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2032643 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-11T00:35:27.798060+00:00",
+   "t": "2026-12-11T06:50:35.920031+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12156,7 +12135,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T05:50:30.288238+00:00",
+ "night_at": "2026-12-11T06:50:35.920031+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 0,
@@ -12165,5 +12144,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 10
  },
- "updated": "2026-12-11T05:50:30.288238+00:00"
+ "updated": "2026-12-11T06:50:35.920031+00:00"
 }
