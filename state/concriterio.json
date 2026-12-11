@@ -29,7 +29,7 @@
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-10T07:30:59.592789+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
-  "Herramientas": "2026-12-08T14:40:42.481857+00:00",
+  "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-10T09:30:59.227560+00:00",
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T07:58:39.737453+00:00",
+ "next_at": "2026-12-11T08:26:54.068454+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1063,15 +1063,17 @@
    "title": "PNY 64GB Pro Elite U3 V30 A1 microSDXC Tarjeta de Memoria Flash",
    "v": []
   },
-  "B07SSSCBDM": {
-   "c": "Accesorios de coche",
-   "d": 33,
-   "e": "🚗",
-   "m": 672,
-   "p": 40.41,
-   "s": "busqueda",
-   "t": "2026-11-27T07:31:29.004730+00:00",
-   "title": "Cecotec Aspirador de Mano Conga Immortal ExtremeSuction 22,2 V Animal Hand. 22,2 V. Potente. para sólidos y líquidos. Accesorio para Mascotas, casa y Coche. Tecnología ciclónica. Autonomía 25 min.",
+  "B07TFHGZXF": {
+   "c": "Herramientas",
+   "d": 37,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/71ITLPRvwyL._AC_UL320_.jpg",
+   "m": 1117,
+   "op": 39.95,
+   "p": 25.24,
+   "s": "ambas",
+   "t": "2026-12-11T08:01:40.956199+00:00",
+   "title": "Black+Decker BCF611CK-QW - Atornillador a Batería 3.6 V (1.5 Ah) Litio, 5.5 Nm, de Carga Rápida",
    "v": []
   },
   "B07VGS3QVB": {
@@ -5104,19 +5106,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46239687762&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599140629": {
-   "auto": true,
-   "c": "",
-   "d": 41,
-   "e": "",
-   "m": 673,
-   "p": 461.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-27T08:01:05.056718+00:00",
-   "title": "Monitor Acer 27 pulgadas 4K IPS 60Hz 4 ms Negro B278Kbemiqprcuzx",
-   "u": "https://www.awin1.com/pclick.php?p=46599140629&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599141130": {
    "auto": true,
    "c": "",
@@ -5191,6 +5180,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B0HF3W42ZY",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/71QgAJSKFBL._AC_UL320_.jpg",
+   "n": 231,
+   "op": 53.19,
+   "p": 29.99,
+   "r": 4.4,
+   "t": "2026-12-11T08:01:08.962014+00:00",
+   "title": "LEEIKOO Atornillador Electrico 21V, 42N.m con Baterías 2.0Ah"
+  },
+  {
    "a": "B0D5R765TM",
    "c": "Camping y montaña",
    "e": "🏕️",
@@ -5228,6 +5229,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 2
+  "n": 3
  }
 }
