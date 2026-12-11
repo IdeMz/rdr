@@ -20,6 +20,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0045496478674": {
+   "a": "B0BFRWYBJ1",
+   "t": "2026-12-11T19:01:11.363922+00:00",
+   "title": "Videogioco Nintendo Kirby'S Return To Dream Land Deluxe",
+   "v": 3,
+   "via": "ean"
+  },
   "0045496513016": {
    "a": "B0FBMC37JM",
    "t": "2026-11-24T01:05:24.134016+00:00",
@@ -8532,6 +8539,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46093615960": {
+   "ahorro_vs_amazon": 36,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 62.74,
+   "amz_title": "Videogioco Nintendo Kirby'S Return To Dream Land Deluxe",
+   "asin": "B0BFRWYBJ1",
+   "disponible": true,
+   "ean": "0045496478674",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "36 % por debajo del habitual en Amazon (62.74)",
+   "name": "Kirby's Return to Dream Land Deluxe Nintendo Switch",
+   "pp_drop": 43,
+   "pp_median": 69.95,
+   "pp_price": 39.95,
+   "t": "2026-12-11T19:01:11.363922+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46093615974": {
    "ean": "3307216292623",
    "lista": "to_verify",
@@ -10674,22 +10701,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599139972": {
-   "ahorro_vs_amazon": 5,
+   "ahorro_vs_amazon": 7,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 98.19,
+   "amz_price": 96.99,
    "amz_title": "ASUS VA259HGA Monitor Gaming Eye Care de 25 Pulgadas, IPS, Full HD, sin Marco, 120 Hz, Adaptive-Sync, MPRT de 1 ms, HDMI, VGA, luz Azul Baja, antiparpadeo, Mont",
    "asin": "B0DSW1V861",
    "disponible": true,
    "ean": "4711387740170",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 138.94 en PowerPlanet, pero en Amazon suele estar a 98.19",
+   "motivo": "antes 138.94 en PowerPlanet, pero en Amazon suele estar a 96.99",
    "name": "Monitor gaming ASUS 24,5 pulgadas FHD IPS 120Hz Negro VA259HGA",
-   "pp_drop": 33,
+   "pp_drop": 35,
    "pp_median": 138.94,
-   "pp_price": 92.9,
-   "t": "2026-12-10T03:50:31.451705+00:00",
+   "pp_price": 89.9,
+   "t": "2026-12-11T19:01:11.363922+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -12579,9 +12606,9 @@
   "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 9,
-  "oferta_real": 19,
+  "oferta_real": 20,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T18:30:59.266943+00:00"
+ "updated": "2026-12-11T19:01:11.363922+00:00"
 }

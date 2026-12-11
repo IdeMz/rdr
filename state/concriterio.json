@@ -60,14 +60,14 @@
   "Tablets": "2026-12-11T16:01:16.273970+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-11T09:31:00.968606+00:00",
-  "Videojuegos": "2026-12-10T10:01:22.316963+00:00",
+  "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
   "Zapatillas": "2026-12-10T15:31:02.334108+00:00",
   "eReaders": "2026-12-09T08:01:06.468362+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T19:00:03.642385+00:00",
+ "next_at": "2026-12-11T19:30:57.239105+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1450,6 +1450,19 @@
    "s": "ofertas",
    "t": "2026-12-05T17:32:02.599652+00:00",
    "title": "m zimoon Aviones de Juguete Transporte con 4 Coches y 1 Helicóptero",
+   "v": []
+  },
+  "B08FHXNT8X": {
+   "c": "Videojuegos",
+   "d": 46,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/716X+Z6ZwqL._AC_UY218_.jpg",
+   "m": 1140,
+   "op": 30.7,
+   "p": 16.48,
+   "s": "ofertas",
+   "t": "2026-12-11T19:01:58.267144+00:00",
+   "title": "Paladone Luz de Iconos Xbox - Lámpara Decorativa, Modo Dinámico, Accesorio de Escritorio, Producto Oficial",
    "v": []
   },
   "B08GPKTN2B": {
@@ -3534,17 +3547,6 @@
    "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
    "v": []
   },
-  "B0FH26VC52": {
-   "c": "Patinetes",
-   "d": 18,
-   "e": "🛴",
-   "m": 695,
-   "p": 246.99,
-   "s": "busqueda",
-   "t": "2026-11-27T18:38:19.707730+00:00",
-   "title": "RCB hoverboards SUV y Kart,con Bluetooth, Control de Aplicaciones, Hoverboards Todo Terreno 8.5\" Hummer, Mejor Regalo para Niños",
-   "v": []
-  },
   "B0FHHDZ5X4": {
    "c": "Ciclismo",
    "d": 34,
@@ -5244,10 +5246,6 @@
    "t": "2026-12-11T17:01:09.310813+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0HKHN9SXJ": {
-   "t": "2026-12-04T18:35:48.386879+00:00",
-   "why": "alta hace 29 dias"
-  },
   "B0HPNS8VXK": {
    "t": "2026-12-05T18:06:33.526662+00:00",
    "why": "alta hace 29 dias"
@@ -5313,6 +5311,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 24
+  "n": 25
  }
 }
