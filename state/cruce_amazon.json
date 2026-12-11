@@ -6637,26 +6637,6 @@
     ]
    }
   },
-  "40955887477": {
-   "ahorro_vs_amazon": -35,
-   "amz_low30": 69.14,
-   "amz_median": 56.23,
-   "amz_price": 39.99,
-   "amz_title": "Corsair HS55 Surround Auriculares con Cable para Juegos – Carbono",
-   "asin": "B09YHJLQ4X",
-   "disponible": true,
-   "ean": "0840006657866",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 39.99 frente a 75.95",
-   "name": "Corsair HS55 Negro Diadema Bluetooth 5.2 24h Auriculares gaming inalámbricos",
-   "pp_drop": 29,
-   "pp_median": 106.95,
-   "pp_price": 75.95,
-   "t": "2026-11-27T21:45:38.691716+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "41102205884": {
    "ean": "6976297860006",
    "lista": "candidates",
@@ -12638,7 +12618,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T06:50:35.920031+00:00",
+ "night_at": "2026-12-11T22:05:24.691728+00:00",
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
@@ -12647,5 +12627,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T21:30:58.735357+00:00"
+ "updated": "2026-12-11T22:05:24.691728+00:00"
 }
