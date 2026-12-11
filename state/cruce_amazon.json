@@ -5076,6 +5076,13 @@
    "v": 3,
    "via": "ean"
   },
+  "840353931480": {
+   "a": "B0FJFWMVSG",
+   "t": "2026-12-11T16:31:01.022005+00:00",
+   "title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la el Estado físico, y la Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Correa D",
+   "v": 3,
+   "via": "ean"
+  },
   "840353933781": {
    "a": "B0FJFSY7L6",
    "t": "2026-12-10T14:01:12.355161+00:00",
@@ -5969,6 +5976,13 @@
    "a": "B0FQCTR1BM",
    "t": "2026-12-04T18:35:48.386879+00:00",
    "title": "Razer BlackShark V3 Pro CS2 - Auriculares e-Sports inalámbricos con cancelación de Ruido ANC - Diafragmas 50 mm - Micrófono Desmontable - HyperSpeed 2,4 GHz & B",
+   "v": 3,
+   "via": "ean"
+  },
+  "8887910062357": {
+   "a": "B0HJCHJJKD",
+   "t": "2026-12-11T16:31:01.022005+00:00",
+   "title": "Razer Kraken Kitty V3 - Auriculares con Cable RGB Kitty para Streamers - Auriculares Que reaccionan a la retransmisión - Altavoces de 40 mm - Micrófono cardioid",
    "v": 3,
    "via": "ean"
   },
@@ -7159,26 +7173,6 @@
    "t": "2026-12-03T08:01:07.185522+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "45403202111": {
-   "ahorro_vs_amazon": -1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 995.0,
-   "amz_title": "Acer HL1810U - Proyector ultracorto de 3500 lúmenes ANSI DLP UHD 4K (3840 x 2160) 3D Blanco",
-   "asin": "B0HPVWX8SV",
-   "disponible": true,
-   "ean": "4711474818300",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 995.00 frente a 1000.95",
-   "name": "Acer HL1810U Láser RGB 4K UHD Tiro Ultracorto 0,25:1 3500 lúmenes ANSI altavoz 10W Proyector",
-   "pp_drop": 23,
-   "pp_median": 1298.95,
-   "pp_price": 1000.95,
-   "t": "2026-11-27T16:05:35.742384+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45403202130": {
    "ean": "6972436988266",
@@ -10296,6 +10290,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599139250": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 411.69,
+   "amz_title": "Google Pixel Watch 4 (45 mm) - Smartwatch Android con Seguimiento de la el Estado físico, y la Ayuda de Gemini - Caja de Aluminio en Color Negro Mate - Correa D",
+   "asin": "B0FJFWMVSG",
+   "disponible": true,
+   "ean": "840353931480",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (411.69)",
+   "name": "Google Pixel Watch 4 45 mm LTE Negro Correa Obsidiana AMOLED 5ATM",
+   "pp_drop": 32,
+   "pp_median": 499.95,
+   "pp_price": 338.95,
+   "t": "2026-12-11T16:31:01.022005+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599139251": {
    "ahorro_vs_amazon": -9,
    "amz_low30": null,
@@ -12405,16 +12419,36 @@
    "t": "2026-12-08T11:30:52.648697+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "47007155992": {
+   "ahorro_vs_amazon": -16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 109.99,
+   "amz_title": "Razer Kraken Kitty V3 - Auriculares con Cable RGB Kitty para Streamers - Auriculares Que reaccionan a la retransmisión - Altavoces de 40 mm - Micrófono cardioid",
+   "asin": "B0HJCHJJKD",
+   "disponible": true,
+   "ean": "8887910062357",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 109.99 frente a 127.95",
+   "name": "Auriculares Gaming Razer Kraken Kitty V3 con Micrófono Blanco",
+   "pp_drop": 39,
+   "pp_median": 209.95,
+   "pp_price": 127.95,
+   "t": "2026-12-11T16:31:01.022005+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   }
  },
  "night_at": "2026-12-11T06:50:35.920031+00:00",
  "resumen": {
-  "amazon_mas_barato": 7,
+  "amazon_mas_barato": 8,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 17,
+  "oferta_real": 18,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-11T16:01:16.273970+00:00"
+ "updated": "2026-12-11T16:31:01.022005+00:00"
 }
