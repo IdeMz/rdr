@@ -3771,6 +3771,21 @@
     ]
    }
   },
+  "6939236147101": {
+   "a": "",
+   "t": "2026-12-11T23:35:36.471710+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "TERRAMASTER D1 SSD Plus 40 Gbps M.2 NVMe Caja (sin Discos)",
+     "TERRAMASTER D1 SSD M.2 NVMe Caja USB-C 10 Gbps (sin Discos)",
+     "TERRAMASTER D1 SSD Pro 80 Gbps M.2 NVMe Caja (sin Discos)"
+    ]
+   }
+  },
   "6940017322341": {
    "a": "",
    "t": "2026-11-29T10:30:52.236634+00:00",
@@ -4194,6 +4209,21 @@
    "title": "EMEET Cámara Web 4K S600L, 4 Modos de Iluminación, Efecto Arcoíris, Sensor de 1/2\", Imágenes con IA, PDAF de 0.2 s, 2 Micrófonos, Control Giratorio, Webcam 4K c",
    "v": 3,
    "via": "modelo"
+  },
+  "6971362040666": {
+   "a": "",
+   "t": "2026-12-11T23:35:36.471710+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Timekettle W4 Plus Auriculares Traductores con IA, Sin Suscripción, Negro",
+     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Gris",
+     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Morado"
+    ]
+   }
   },
   "6971636400691": {
    "a": "",
@@ -8729,11 +8759,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1014241 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1020289 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 42,
    "pp_median": 124.94,
    "pp_price": 71.95,
-   "t": "2026-12-11T17:31:02.574003+00:00",
+   "t": "2026-12-11T23:35:36.471710+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9175,6 +9205,28 @@
    "t": "2026-12-03T00:35:41.002214+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46186036488": {
+   "ean": "6939236147101",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Caja externa TerraMaster D1 SSD Plus M.2 NVMe USB4 8TB máx 40Gb/s Gris",
+   "pp_drop": 30,
+   "pp_median": 133.95,
+   "pp_price": 93.94,
+   "t": "2026-12-11T23:35:36.471710+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "TERRAMASTER D1 SSD Plus 40 Gbps M.2 NVMe Caja (sin Discos)",
+     "TERRAMASTER D1 SSD M.2 NVMe Caja USB-C 10 Gbps (sin Discos)",
+     "TERRAMASTER D1 SSD Pro 80 Gbps M.2 NVMe Caja (sin Discos)"
+    ]
+   }
   },
   "46186037867": {
    "ean": "6948052903631",
@@ -12001,6 +12053,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144905": {
+   "ean": "6971362040666",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Auriculares Traductores Timekettle W4 Plus TWS Bluetooth 5.3 12h con estuche Dorado",
+   "pp_drop": 24,
+   "pp_median": 378.95,
+   "pp_price": 289.0,
+   "t": "2026-12-11T23:35:36.471710+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Timekettle W4 Plus Auriculares Traductores con IA, Sin Suscripción, Negro",
+     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Gris",
+     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Morado"
+    ]
+   }
+  },
   "46599144910": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12771,14 +12845,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T23:20:32.814454+00:00",
+ "night_at": "2026-12-11T23:35:36.471710+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
-  "no_esta": 13,
+  "no_esta": 15,
   "oferta_real": 24,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-11T23:20:32.814454+00:00"
+ "updated": "2026-12-11T23:35:36.471710+00:00"
 }
