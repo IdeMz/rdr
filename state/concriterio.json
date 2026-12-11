@@ -43,7 +43,7 @@
   "Monitores": "2026-12-11T07:01:17.894000+00:00",
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-10T18:01:14.851400+00:00",
-  "Oficina": "2026-12-09T17:01:12.179899+00:00",
+  "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Patinetes": "2026-12-11T20:01:09.064699+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T21:27:57.691021+00:00",
+ "next_at": "2026-12-11T22:00:57.846094+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1010,6 +1010,19 @@
    "s": "ambas",
    "t": "2026-11-30T19:31:49.946075+00:00",
    "title": "Brennenstuhl Ecolor regleta enchufes con 4 Tomas de Corriente y función de Carga USB (2 Puertos de Carga USB, Interruptor, 1,5m Cable) Blanco",
+   "v": []
+  },
+  "B07K96BMXB": {
+   "c": "Oficina",
+   "d": 30,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71SQF+ZHmSL._AC_UL320_.jpg",
+   "m": 1145,
+   "op": 17.19,
+   "p": 12.03,
+   "s": "ofertas",
+   "t": "2026-12-11T21:31:48.590500+00:00",
+   "title": "Amazon Basics Rectangular Organizador de cartas apilable de oficina, bandeja de escritorio, paquete de 2, Tamaño carta, negro",
    "v": []
   },
   "B07KDB3NNQ": {
@@ -2746,17 +2759,6 @@
    "s": "ofertas",
    "t": "2026-12-06T20:16:25.086451+00:00",
    "title": "Turtle Beach Recon 70 Wired Mando multiplataforma para PC, PS5, XBOX",
-   "v": []
-  },
-  "B0D4XDRRCQ": {
-   "c": "Altavoces",
-   "d": 44,
-   "e": "🔊",
-   "m": 700,
-   "p": 95.0,
-   "s": "ofertas",
-   "t": "2026-11-27T21:16:24.447096+00:00",
-   "title": "Beats Pill Altavoz Bluetooth - 24 h de batería - Champán",
    "v": []
   },
   "B0D4YZ3WQ7": {
@@ -5264,6 +5266,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B07VZNMNH9",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/812d7Tp1AeL._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 16.14,
+   "p": 11.3,
+   "r": 4.7,
+   "t": "2026-12-11T21:30:58.735357+00:00",
+   "title": "Amazon Basics Mesh Drawer Organizer, Black"
+  },
+  {
    "a": "B0FHGYVPS8",
    "c": "Perros",
    "e": "🐶",
@@ -5274,18 +5288,6 @@
    "r": 4.5,
    "t": "2026-12-11T20:30:59.216524+00:00",
    "title": "HEELE Arnés para Perro, Transpirable Chaleco Perro, Flores Nanranja, XS"
-  },
-  {
-   "a": "B0DGGB6NY1",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71bhEtMaiUL._AC_UL320_.jpg",
-   "n": 2000,
-   "op": 23.99,
-   "p": 14.92,
-   "r": 4.8,
-   "t": "2026-12-11T17:31:02.574003+00:00",
-   "title": "Pantene Pro-V Repara y Protege Champú para Pelo Seco y Dañado, 2x1L"
   }
  ],
  "store_skip": {
@@ -5309,6 +5311,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 29
+  "n": 30
  }
 }

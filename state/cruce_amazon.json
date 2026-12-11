@@ -4732,6 +4732,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6978602500027": {
+   "a": "",
+   "t": "2026-12-11T21:30:58.735357+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
+     "KOSPET TANK T3U2 Special Edition Reloj Inteligente Hombre con GPS Militar",
+     "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
+    ]
+   }
+  },
   "6978794731513": {
    "a": "",
    "t": "2026-12-11T11:30:56.284622+00:00",
@@ -6747,6 +6762,28 @@
     ]
    }
   },
+  "42093624140": {
+   "ean": "6978602500027",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "KOSPET Magic R10 Negro 1,43 pulgadas AMOLED GPS 13 días +180 deportes 5ATM IP69K Smartwatch",
+   "pp_drop": 31,
+   "pp_median": 158.95,
+   "pp_price": 109.0,
+   "t": "2026-12-11T21:30:58.735357+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
+     "KOSPET TANK T3U2 Special Edition Reloj Inteligente Hombre con GPS Militar",
+     "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
+    ]
+   }
+  },
   "42520354621": {
    "ahorro_vs_amazon": -10,
    "amz_low30": null,
@@ -7368,11 +7405,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "1600383 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1530741 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-11T15:01:14.233673+00:00",
+   "t": "2026-12-11T21:30:58.735357+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8976,26 +9013,6 @@
      "AMZCHEF Placa inducción 80cm, placa de inducción encastrable 5 zonas con booster y 9 niveles, funció"
     ]
    }
-  },
-  "46186025321": {
-   "ahorro_vs_amazon": 3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 31.99,
-   "amz_title": "Tristar Sandwichera 3 en 1, Placas Extraíbles, 2 Porciones, 750 W",
-   "asin": "B0B5GHCHWV",
-   "disponible": true,
-   "ean": "8712836972476",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 47.32 en PowerPlanet, pero en Amazon suele estar a 31.99",
-   "name": "TriStar 3 en 1 750W 2 bocadillos Negro SA-3071 Sandwichera",
-   "pp_drop": 35,
-   "pp_median": 47.32,
-   "pp_price": 30.95,
-   "t": "2026-11-27T20:45:38.822386+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46186027765": {
    "ahorro_vs_amazon": -23,
@@ -12625,10 +12642,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
-  "no_esta": 10,
+  "no_esta": 11,
   "oferta_real": 21,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T20:30:59.216524+00:00"
+ "updated": "2026-12-11T21:30:58.735357+00:00"
 }
