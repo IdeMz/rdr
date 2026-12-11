@@ -21,7 +21,7 @@
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
   "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
-  "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
+  "Decoración navideña": "2026-12-11T13:01:09.440832+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-11T08:30:59.073178+00:00",
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T12:58:50.847384+00:00",
+ "next_at": "2026-12-11T13:26:30.423098+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -532,6 +532,19 @@
    "title": "Granos de Café Enteros Kimbo Espresso Napoletano, Bolsa 1kg",
    "v": []
   },
+  "B015I0NRLU": {
+   "c": "Decoración navideña",
+   "d": 33,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/710BE85vQjL._AC_UL320_.jpg",
+   "m": 1128,
+   "op": 26.99,
+   "p": 17.99,
+   "s": "ofertas",
+   "t": "2026-12-11T13:01:56.484880+00:00",
+   "title": "2.7M / 9FT Guirnalda Navidad,Guirnaldas Navideñas con Luces,y 220 Puntas de Ramas, con 30 LED Luces,para Escaleras,Chimenea,Puerta, Interior/Exterior Decoracion Navidad",
+   "v": []
+  },
   "B016AFQPYI": {
    "c": "Colchones y almohadas",
    "d": 35,
@@ -921,17 +934,6 @@
    "s": "ambas",
    "t": "2026-12-03T12:32:57.061541+00:00",
    "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist",
-   "v": []
-  },
-  "B07HX2KMXK": {
-   "c": "Afeitado y depilación",
-   "d": 52,
-   "e": "🪒",
-   "m": 683,
-   "p": 279.99,
-   "s": "ambas",
-   "t": "2026-11-27T12:36:08.346185+00:00",
-   "title": "Philips Lumea serie 8000, dispositivo de depilación IPL, alternativa de depilación láser, tecnología SenseIQ, 4 accesorios para el cuerpo, lápiz recortador compacto satén, BRI949/00",
    "v": []
   },
   "B07HZ3MB19": {
@@ -5218,6 +5220,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B0H1H9TCYJ",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71NxNZVolWL._AC_UL320_.jpg",
+   "n": 97,
+   "op": 23.99,
+   "p": 15.99,
+   "r": 4.3,
+   "t": "2026-12-11T13:01:09.440832+00:00",
+   "title": "Luces para Árbol de Navidad, 2m x 12 Cadena Blanco Cálido"
+  },
+  {
    "a": "B092343CZ9",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5264,6 +5278,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 12
+  "n": 13
  }
 }
