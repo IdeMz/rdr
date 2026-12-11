@@ -20,7 +20,7 @@
   "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
   "Cuidado del cabello": "2026-12-10T11:30:56.038988+00:00",
-  "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
+  "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-11T08:30:59.073178+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T09:56:13.276451+00:00",
+ "next_at": "2026-12-11T10:27:08.585290+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1438,17 +1438,6 @@
    "title": "Moller’s ® | Cápsulas de omega 3 | Aceite de pescado | Suplemento dietético nórdico con omega 3 y EPA, DHA, vitaminas A, D y E | Marca con 166 años de historia | Daily Health | 112 cápsulas",
    "v": []
   },
-  "B08LFYYWNR": {
-   "c": "Decoración navideña",
-   "d": 30,
-   "e": "🎄",
-   "m": 677,
-   "p": 9.03,
-   "s": "ofertas",
-   "t": "2026-11-27T09:36:14.155774+00:00",
-   "title": "Luces de Hadas de Copo de Nieve, 20ft 40 luces LED alimentadas por batería, 2 modos, decorativas para interiores y exteriores, dormitorio, boda, fiesta, cumpleaños, San Valentín, Navidad",
-   "v": []
-  },
   "B08VJ2VH2J": {
    "c": "Accesorios de coche",
    "d": 34,
@@ -1471,6 +1460,19 @@
    "s": "busqueda",
    "t": "2026-12-09T19:48:29.598472+00:00",
    "title": "Braun YK-81CEU - Pulsioxímetro Braun 1 (Saturación de Oxígeno, Niveles de Oxígeno en Sangre, Dispositivo Médico Certificado Clínicamente Preciso) Yk-81Ceu",
+   "v": []
+  },
+  "B08X6DCJT2": {
+   "c": "Cámaras de seguridad",
+   "d": 28,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/51ibns6pBhL._AC_UL320_.jpg",
+   "m": 1121,
+   "op": 27.69,
+   "p": 19.84,
+   "s": "ambas",
+   "t": "2026-12-11T09:58:42.456938+00:00",
+   "title": "Imou Cámara IP WiFi Interior 2K/3MP Cámara de Vigilancia WiFi Interior 360°",
    "v": []
   },
   "B08XX2KMRH": {
@@ -5241,6 +5243,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 6
+  "n": 7
  }
 }
