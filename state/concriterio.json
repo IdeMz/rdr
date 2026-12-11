@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-09T18:30:54.507073+00:00",
   "Decoración navideña": "2026-12-08T19:30:58.510257+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
-  "Droguería": "2026-12-08T20:31:07.830209+00:00",
+  "Droguería": "2026-12-11T08:30:59.073178+00:00",
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
   "Fotografía": "2026-12-10T19:01:18.970917+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T08:26:54.068454+00:00",
+ "next_at": "2026-12-11T08:57:24.851442+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -736,17 +736,6 @@
    "s": "ofertas",
    "t": "2026-11-29T15:01:48.290629+00:00",
    "title": "Fischer Urban Levin Bicicleta Casco",
-   "v": []
-  },
-  "B06XRDTQFP": {
-   "c": "Limpieza del hogar",
-   "d": 32,
-   "e": "🧽",
-   "m": 674,
-   "p": 108.44,
-   "s": "ambas",
-   "t": "2026-11-27T08:05:21.339524+00:00",
-   "title": "Bosch limpiadora de alta presión UniversalAquatak 135 (1900 W, presión: 135 bar, caudal máx.: 410 l/h, en caja)",
    "v": []
   },
   "B06Y3HWBVS": {
@@ -2165,6 +2154,19 @@
    "s": "ambas",
    "t": "2026-11-28T14:32:00.977434+00:00",
    "title": "JBL Auriculares Tune 520 BT, inálambricos por Bluetooth, 57 horas de reproducción con JBL Pure Bass, plegables, negro",
+   "v": []
+  },
+  "B0BZ949HW8": {
+   "c": "Droguería",
+   "d": 44,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61VYRRPH7sL._AC_UL320_.jpg",
+   "m": 1118,
+   "op": 17.81,
+   "p": 10.06,
+   "s": "ambas",
+   "t": "2026-12-11T08:31:47.177402+00:00",
+   "title": "Dixan Gel Total 4 en 1, Detergente Lavadora Líquido para Ropa Blanca, 85D",
    "v": []
   },
   "B0BZJRFSYJ": {
@@ -5156,10 +5158,6 @@
    "t": "2026-12-10T21:45:44.250365+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BNJN4W2G": {
-   "t": "2026-12-10T08:01:13.882157+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DF7K6VDM": {
    "t": "2026-12-11T07:01:17.894000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5179,6 +5177,18 @@
  },
  "renew_day": "2026-12-11",
  "reserve": [
+  {
+   "a": "B00XA4DDKW",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/810+WxUDLkL._AC_UL320_.jpg",
+   "n": 322,
+   "op": 1.2,
+   "p": 0.8,
+   "r": 4.2,
+   "t": "2026-12-11T08:30:59.073178+00:00",
+   "title": "Marca Blanca - Mical Lejía con Detergente, 2L"
+  },
   {
    "a": "B0HF3W42ZY",
    "c": "Herramientas",
@@ -5229,6 +5239,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 3
+  "n": 4
  }
 }
