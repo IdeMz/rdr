@@ -11,7 +11,7 @@
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bricolaje": "2026-12-10T09:01:09.395373+00:00",
   "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
-  "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
+  "Café y cápsulas": "2026-12-11T14:30:57.749244+00:00",
   "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
@@ -49,7 +49,7 @@
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
   "Perros": "2026-12-02T15:45:41.056628+00:00",
-  "Portátiles": "2026-12-10T13:31:01.749321+00:00",
+  "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
   "Redes y wifi": "2026-12-11T11:30:56.284622+00:00",
   "Relojes": "2026-12-09T07:01:20.020038+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T14:26:14.681441+00:00",
+ "next_at": "2026-12-11T14:56:37.229287+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -358,17 +358,6 @@
    "s": "ambas",
    "t": "2026-12-03T08:02:03.720898+00:00",
    "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
-   "v": []
-  },
-  "B00CHHDY66": {
-   "c": "Periféricos",
-   "d": 45,
-   "e": "⌨️",
-   "m": 686,
-   "p": 16.4,
-   "s": "ambas",
-   "t": "2026-11-27T14:07:04.814229+00:00",
-   "title": "Logitech MK270 Combo Teclado y Ratón Inalámbrico para Windows",
    "v": []
   },
   "B00EBIGSBW": {
@@ -1213,6 +1202,19 @@
    "s": "ambas",
    "t": "2026-11-30T15:31:48.241381+00:00",
    "title": "HYCHIKA 18V Sierra Sable Inalámbrica, Sierra Alternativa de 2 Baterías 2.0Ah, 0-2800 SPM, 2 Hojas de sierra, Cargador Rápido, Luces LED, Ideal para Cortar Madera y Metal",
+   "v": []
+  },
+  "B0813YSMGN": {
+   "c": "Café y cápsulas",
+   "d": 40,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71z61sWhg-L._AC_UL320_.jpg",
+   "m": 1131,
+   "op": 2.0,
+   "p": 1.19,
+   "s": "busqueda",
+   "t": "2026-12-11T14:31:43.664670+00:00",
+   "title": "Ship - Té Verde de Jengibre y Limón - Caja de 25 Unidades - Aporta Vitaminas y Minerales - Sabor Dulce",
    "v": []
   },
   "B081CW6CVX": {
@@ -5222,6 +5224,18 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
+   "a": "B0BKT9Y94V",
+   "c": "Café y cápsulas",
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71oK9ALUIcL._AC_UL320_.jpg",
+   "n": 5300,
+   "op": 13.99,
+   "p": 9.99,
+   "r": 4.7,
+   "t": "2026-12-11T14:30:57.749244+00:00",
+   "title": "Creano® „Organic Herbal Tea“ – Caja Bio con 27 Bolsitas en 9 Variedades*"
+  },
+  {
    "a": "B0H1H9TCYJ",
    "c": "Decoración navideña",
    "e": "🎄",
@@ -5244,18 +5258,6 @@
    "r": 4.8,
    "t": "2026-12-11T12:31:00.771648+00:00",
    "title": "Provider Mochila - 33 L"
-  },
-  {
-   "a": "B07RP84WVP",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/61vGb8aizlL._AC_UL320_.jpg",
-   "n": 2500,
-   "op": 7.9,
-   "p": 6.76,
-   "r": 4.3,
-   "t": "2026-12-11T11:30:56.284622+00:00",
-   "title": "Cudy AC650 Dual-Band Nano Adaptador de Red USB para PC, 2,4/5 GHz, WU650"
   }
  ],
  "store_skip": {
@@ -5279,6 +5281,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 15
+  "n": 16
  }
 }

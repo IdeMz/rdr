@@ -10669,22 +10669,22 @@
    }
   },
   "46599141130": {
-   "ahorro_vs_amazon": 41,
+   "ahorro_vs_amazon": 42,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 978.37,
+   "amz_price": 995.62,
    "amz_title": "LG gram 16UD55U-G.AX55BN - Ordenador Portátil, 16 GB RAM, 512 GB SSD, 16\"",
    "asin": "B0H2FFW3CZ",
    "disponible": true,
    "ean": "8806096826386",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "41 % por debajo del habitual en Amazon (978.37)",
+   "motivo": "42 % por debajo del habitual en Amazon (995.62)",
    "name": "Portátil LG Gram 16GB/512GB 16 pulgadas AMD Ryzen AI 5 430 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX55BN",
    "pp_drop": 40,
    "pp_median": 967.95,
    "pp_price": 581.95,
-   "t": "2026-12-09T11:30:54.730349+00:00",
+   "t": "2026-12-11T14:30:57.749244+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12054,11 +12054,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2032643 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2055630 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-11T06:50:35.920031+00:00",
+   "t": "2026-12-11T14:30:57.749244+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12311,5 +12311,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2026-12-11T13:31:03.815063+00:00"
+ "updated": "2026-12-11T14:30:57.749244+00:00"
 }
