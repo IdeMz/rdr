@@ -12,7 +12,7 @@
   "Bricolaje": "2026-12-10T09:01:09.395373+00:00",
   "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
   "Café y cápsulas": "2026-12-09T10:01:20.497106+00:00",
-  "Camping y montaña": "2026-12-05T11:01:07.434830+00:00",
+  "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
   "Cargadores y baterías": "2026-12-03T17:45:42.625176+00:00",
   "Ciclismo": "2026-12-08T19:01:10.924568+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T07:28:18.779497+00:00",
+ "next_at": "2026-12-11T07:58:39.737453+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1480,6 +1480,19 @@
    "title": "Braun YK-81CEU - Pulsioxímetro Braun 1 (Saturación de Oxígeno, Niveles de Oxígeno en Sangre, Dispositivo Médico Certificado Clínicamente Preciso) Yk-81Ceu",
    "v": []
   },
+  "B08XX2KMRH": {
+   "c": "Camping y montaña",
+   "d": 48,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/81RvM0fjfWL._AC_UL320_.jpg",
+   "m": null,
+   "op": 50.99,
+   "p": 26.76,
+   "s": "ofertas",
+   "t": "2026-12-11T07:31:33.327670+00:00",
+   "title": "Oreunik Mochila Militar 45L Impermeable Táctica Mochila Molle Mochilas Gran Paquete de Asalto para Senderismo al aire libre, Camping, Senderismo, etc. (Negro)",
+   "v": []
+  },
   "B08ZK3SLN8": {
    "c": "Redes y wifi",
    "d": 45,
@@ -2697,17 +2710,6 @@
    "s": "ofertas",
    "t": "2026-12-03T15:16:43.291269+00:00",
    "title": "BISSELL Little Green Aspiradora de Agua Tapicería 340W 4098N",
-   "v": []
-  },
-  "B0D6FY1MKJ": {
-   "c": "Bricolaje",
-   "d": 30,
-   "e": "🪛",
-   "m": 671,
-   "p": 10.44,
-   "s": "ambas",
-   "t": "2026-11-27T07:01:37.340097+00:00",
-   "title": "MAXDONE Pistola Silicona Caliente 60W - Pistola de Silicona Caliente 60W con 50 Barras 7mm de Pegamento, Para Bricolaje Artesanía, Reparaciones Industriales y Decoración Festiva, Oficina y Escuela",
    "v": []
   },
   "B0D72LSDMD": {
@@ -5181,17 +5183,26 @@
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "alta hace 29 dias"
   },
-  "B0HNZSMGSH": {
-   "t": "2026-12-04T07:30:55.571395+00:00",
-   "why": "alta hace 29 dias"
-  },
   "B0HPNS8VXK": {
    "t": "2026-12-05T18:06:33.526662+00:00",
    "why": "alta hace 29 dias"
   }
  },
  "renew_day": "2026-12-11",
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0D5R765TM",
+   "c": "Camping y montaña",
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/51Z+E-Me-1L._AC_UL320_.jpg",
+   "n": 177,
+   "op": 100.0,
+   "p": 54.99,
+   "r": 4.5,
+   "t": "2026-12-11T07:30:59.355081+00:00",
+   "title": "MILLET Prolighter 22 Mochila Alpinismo 22 Litros Ligera Resistente"
+  }
+ ],
  "store_skip": {
   "ae:1005007010271748": "2026-12-10T11:01:14.832504+00:00",
   "pp:38559662465": "2026-12-10T20:05:34.698411+00:00",
@@ -5217,6 +5228,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 1
+  "n": 2
  }
 }
