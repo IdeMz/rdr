@@ -3193,6 +3193,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "5707119041119": {
+   "a": "B09ZLS5L29",
+   "t": "2026-12-11T10:30:56.959118+00:00",
+   "title": "SteelSeries Arctis Nova Pro - Cascos Xbox Con Cable - Audio alta res - Audio espacio 360° - GameDAC Gen 2 - Micro ClearCast Gen 2 - Xbox, PC, PS5, PS4, Switch 2",
+   "v": 3,
+   "via": "ean"
+  },
   "5707119047043": {
    "a": "B0B9T6S5S4",
    "t": "2026-11-21T12:01:05.183305+00:00",
@@ -7523,6 +7530,26 @@
     ]
    }
   },
+  "45948307542": {
+   "ahorro_vs_amazon": -14,
+   "amz_low30": 142.49,
+   "amz_median": 148.75,
+   "amz_price": 142.49,
+   "amz_title": "SteelSeries Arctis Nova Pro - Cascos Xbox Con Cable - Audio alta res - Audio espacio 360° - GameDAC Gen 2 - Micro ClearCast Gen 2 - Xbox, PC, PS5, PS4, Switch 2",
+   "asin": "B09ZLS5L29",
+   "disponible": true,
+   "ean": "5707119041119",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "Amazon 142.49 frente a 168.95",
+   "name": "SteelSeries Arctis Nova Pro X con micrófono Auriculares gaming",
+   "pp_drop": 56,
+   "pp_median": 382.95,
+   "pp_price": 168.95,
+   "t": "2026-12-11T10:30:56.959118+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45956990462": {
    "ahorro_vs_amazon": -18,
    "amz_low30": null,
@@ -11469,22 +11496,22 @@
    "veredicto": "oferta_real"
   },
   "46599144863": {
-   "ahorro_vs_amazon": 11,
+   "ahorro_vs_amazon": 57,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 185.95,
+   "amz_price": 183.74,
    "amz_title": "Sennheiser EPOS Impact SC 660 - Auriculares Profesionales de Doble Cara, Optimizados para Teléfonos de Escritorio y Certificados para Microsoft Teams",
    "asin": "B00FXWK2HQ",
    "disponible": true,
    "ean": "4044155083446",
    "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (185.95)",
+   "lista": "to_verify",
+   "motivo": "57 % por debajo del habitual en Amazon (183.74)",
    "name": "Auriculares EPOS IMPACT SC 660 Diadema Cable USB Negro",
-   "pp_drop": 49,
+   "pp_drop": 76,
    "pp_median": 325.95,
-   "pp_price": 165.95,
-   "t": "2026-12-09T17:30:59.417127+00:00",
+   "pp_price": 78.95,
+   "t": "2026-12-11T10:30:56.959118+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12137,12 +12164,12 @@
  },
  "night_at": "2026-12-11T06:50:35.920031+00:00",
  "resumen": {
-  "amazon_mas_barato": 25,
+  "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 19,
-  "oferta_real": 35,
-  "pvpr_inflado": 8,
-  "sin_precio": 10
+  "no_esta": 4,
+  "oferta_real": 15,
+  "pvpr_inflado": 1,
+  "sin_precio": 3
  },
- "updated": "2026-12-11T10:01:51.292697+00:00"
+ "updated": "2026-12-11T10:30:56.959118+00:00"
 }
