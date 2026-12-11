@@ -10177,26 +10177,6 @@
     ]
    }
   },
-  "46599138677": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": 499.0,
-   "amz_median": null,
-   "amz_price": 469.0,
-   "amz_title": "Garmin Venu X1, Smartwatch con GPS, Negro",
-   "asin": "B0FCYL9TPT",
-   "disponible": true,
-   "ean": "0753759342760",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (499.00)",
-   "name": "Garmin Venu X1 Caja de titanio Gris Correa Nailon Negro 2 pulgadas AMOLED 8 días 5ATM Smartwatch",
-   "pp_drop": 18,
-   "pp_median": 499.9,
-   "pp_price": 409.9,
-   "t": "2026-11-27T22:20:32.285749+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599138700": {
    "ean": "5904238486689",
    "lista": "to_verify",
@@ -12618,7 +12598,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T22:05:24.691728+00:00",
+ "night_at": "2026-12-11T22:20:33.658062+00:00",
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
@@ -12627,5 +12607,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T22:05:24.691728+00:00"
+ "updated": "2026-12-11T22:20:33.658062+00:00"
 }
