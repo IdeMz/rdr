@@ -27,7 +27,7 @@
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
   "Fotografía": "2026-12-10T19:01:18.970917+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
-  "Gaming": "2026-12-10T07:30:59.592789+00:00",
+  "Gaming": "2026-12-11T17:01:09.310813+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-10T09:30:59.227560+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T16:57:50.538529+00:00",
+ "next_at": "2026-12-11T17:29:30.797098+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1134,6 +1134,19 @@
    "title": "D.RECT Bandejas Oficina A4 de Metal, 3 Niveles, Plateado",
    "v": []
   },
+  "B07W5JKFQC": {
+   "c": "Gaming",
+   "d": 48,
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/61oE1NouXuL._AC_UL320_.jpg",
+   "m": 1136,
+   "op": 34.99,
+   "p": 18.1,
+   "s": "ambas",
+   "t": "2026-12-11T17:01:45.250873+00:00",
+   "title": "Logitech G G203 LIGHTSYNC Ratón Gaming Negro, 6 Botones Programables",
+   "v": []
+  },
   "B07W7KMK4W": {
    "c": "Gaming",
    "d": 43,
@@ -1657,17 +1670,6 @@
    "s": "busqueda",
    "t": "2026-12-01T10:01:55.001132+00:00",
    "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro",
-   "v": []
-  },
-  "B09BD7L35V": {
-   "c": "Cuidado de la piel",
-   "d": 46,
-   "e": "🧴",
-   "m": 691,
-   "p": 7.49,
-   "s": "ambas",
-   "t": "2026-11-27T16:36:26.070597+00:00",
-   "title": "Garnier Vitamina C Sérum AntiManchas Pieles Sensible, Nº1 del mundo, 30 ml",
    "v": []
   },
   "B09BFG8NQQ": {
@@ -5220,6 +5222,10 @@
    "t": "2026-12-11T07:01:17.894000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F5QBSRDR": {
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HKHN9SXJ": {
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "alta hace 29 dias"
@@ -5231,6 +5237,18 @@
  },
  "renew_day": "2026-12-11",
  "reserve": [
+  {
+   "a": "B0F1YS1QFS",
+   "c": "Gaming",
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/51q+aImvLoL._AC_UY218_.jpg",
+   "n": 774,
+   "op": 129.99,
+   "p": 79.99,
+   "r": 4.5,
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "title": "Logitech G Pro X Superlight 2 SE Ratón Inalámbrico, Blanco"
+  },
   {
    "a": "B0BKT9Y94V",
    "c": "Café y cápsulas",
@@ -5258,13 +5276,13 @@
   "pp:46599143626": "2026-12-10T20:05:34.698411+00:00"
  },
  "summary_day": "2026-12-10",
- "tg_offset": 511048277,
+ "tg_offset": 511048278,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 20
+  "n": 21
  }
 }

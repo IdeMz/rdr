@@ -1043,6 +1043,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0840006657545": {
+   "a": "B0BGPRJHJJ",
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "title": "Corsair KATAR Elite Wireless Ratón Ultraligero para Juegos FPS - Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0840006657866": {
    "a": "B09YHJLQ4X",
    "t": "2026-11-21T19:30:53.184977+00:00",
@@ -5049,6 +5056,13 @@
    "v": 3,
    "via": "ean"
   },
+  "810052983202": {
+   "a": "B0B8QMW657",
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "title": "SteelSeries Arctis Nova 1P - Auriculares multisistema para Videojuegos, Controladores de Alta fidelidad, Audio Espacial de 360°, diseño cómodo, duraderos, Liger",
+   "v": 3,
+   "via": "ean"
+  },
   "840006666493": {
    "a": "B0CP6BWBF5",
    "t": "2026-11-13T22:35:19.548446+00:00",
@@ -8278,6 +8292,26 @@
     ]
    }
   },
+  "46009647896": {
+   "ahorro_vs_amazon": -25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 39.99,
+   "amz_title": "SteelSeries Arctis Nova 1P - Auriculares multisistema para Videojuegos, Controladores de Alta fidelidad, Audio Espacial de 360°, diseño cómodo, duraderos, Liger",
+   "asin": "B0B8QMW657",
+   "disponible": true,
+   "ean": "810052983202",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 39.99 frente a 49.95",
+   "name": "SteelSeries Arctis Nova 1P ClearCast Gen 2 Diadema con micrófono Auriculares gaming",
+   "pp_drop": 46,
+   "pp_median": 91.95,
+   "pp_price": 49.95,
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46009647929": {
    "ahorro_vs_amazon": 15,
    "amz_low30": null,
@@ -9261,6 +9295,26 @@
    "t": "2026-12-02T23:20:33.263473+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46239682349": {
+   "ahorro_vs_amazon": -50,
+   "amz_low30": 49.99,
+   "amz_median": null,
+   "amz_price": 49.99,
+   "amz_title": "Corsair KATAR Elite Wireless Ratón Ultraligero para Juegos FPS - Negro",
+   "asin": "B0BGPRJHJJ",
+   "disponible": true,
+   "ean": "0840006657545",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 49.99 frente a 74.95",
+   "name": "Corsair Katar Elite Wireless 26000 DPI RGB Negro 6 botones 69 g Ratón gaming inalámbrico",
+   "pp_drop": 43,
+   "pp_median": 132.18,
+   "pp_price": 74.95,
+   "t": "2026-12-11T17:01:09.310813+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46239682490": {
    "ahorro_vs_amazon": 11,
@@ -12221,26 +12275,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46853995977": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 699.99,
-   "amz_title": "Razer Iskur V2 NewGen - Silla Gamer ergonómica con Comodidad Transpirable Cuero EPU 2.ª generación con tecnología Cooltouch - Sistema de Soporte Lumbar Hyperfle",
-   "asin": "B0FZVDRNK2",
-   "disponible": true,
-   "ean": "8886419354796",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "antes 842.95 en PowerPlanet, pero en Amazon suele estar a 699.99",
-   "name": "Silla Gaming Razer Iskur V2 NewGen Negro Cuero Reposabrazos 4D 136kg",
-   "pp_drop": 23,
-   "pp_median": 842.95,
-   "pp_price": 652.95,
-   "t": "2026-11-27T16:35:45.254038+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46853996026": {
    "ean": "6978794731919",
    "lista": "candidates",
@@ -12443,12 +12477,12 @@
  },
  "night_at": "2026-12-11T06:50:35.920031+00:00",
  "resumen": {
-  "amazon_mas_barato": 8,
+  "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 8,
   "oferta_real": 18,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-11T16:31:01.022005+00:00"
+ "updated": "2026-12-11T17:01:09.310813+00:00"
 }
