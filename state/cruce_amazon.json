@@ -3622,6 +3622,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6932169360456": {
+   "a": "B0FXBHS5GK",
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "title": "OPPO Enco X3s – Auriculares inalámbricos Bluetooth 5.4, Sonido Hi-Fi con Dynaudio, cancelación Activa de Ruido 55 dB, hasta 45 h de batería, Baja latencia 94 ms",
+   "v": 3,
+   "via": "ean"
+  },
   "6932554402914": {
    "a": "B0HJZ5ZL6D",
    "t": "2026-11-19T23:50:26.107609+00:00",
@@ -4689,6 +4696,26 @@
     ]
    }
   },
+  "6977728948683": {
+   "a": "",
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOVA E40 Ultra, robot aspirador, blanco",
+     "MOVA Z60 Ultra Roller Complete, Robot Aspirador, Blanco",
+     "MOVA V50 Ultra Complete, Robot Aspirador, Negro, Powered by dreame"
+    ],
+    "nombre": [
+     "Cecotec Parrilla Eléctrica con Grill Rock’nGrill 2200 Dual. 2200W, Apertura 180º, Dual Temp, RockSto",
+     "Cecotec Parrilla Eléctrica Rock’nGrill 2000 Stone Ceramic Mix&Grill. 2000 W, Grill, Parrilla, Planch",
+     "Cecotec Parrilla Eléctrica Rock?nGrill 2400 UltraRapid de 2400W de Potencia, Revestimiento de Piedra"
+    ]
+   }
+  },
   "6977905742240": {
    "a": "B0FWJMXXBL",
    "t": "2026-11-14T14:40:41.311125+00:00",
@@ -5521,6 +5548,13 @@
      "Oral-B iO Ultimate Clean Cabezales de Recambio Originales, Negro, Pack de 6"
     ]
    }
+  },
+  "8710103860822": {
+   "a": "B07BJT6DPK",
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "title": "Philips Viva Collection HR1888/70 - Exprimidor (Negro, Transparente, 0,75 L, 1 L, 7 cm, 1,05 m, China)",
+   "v": 3,
+   "via": "ean"
   },
   "8710103936077": {
    "a": "B08BF3PXPX",
@@ -6911,26 +6945,6 @@
    "t": "2026-12-03T06:50:34.749952+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "43310049324": {
-   "ahorro_vs_amazon": 41,
-   "amz_low30": 129.0,
-   "amz_median": null,
-   "amz_price": 54.99,
-   "amz_title": "Amazon Echo Dot Max (última generación): altavoz con sonido envolvente y controlador de Hogar digital integrado, Blanco, con Acceso Anticipado a Alexa+",
-   "asin": "B0DKLVWZPF",
-   "disponible": true,
-   "ean": "840414681804",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 54.99 frente a 75.95",
-   "name": "Amazon Echo Dot Max 2025 Blanco WiFi Altavoz inteligente Alexa",
-   "pp_drop": 24,
-   "pp_median": 99.95,
-   "pp_price": 75.95,
-   "t": "2026-11-27T23:05:26.359502+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "43341545411": {
    "ahorro_vs_amazon": 8,
@@ -9923,6 +9937,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46247662410": {
+   "ahorro_vs_amazon": -18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 87.99,
+   "amz_title": "OPPO Enco X3s – Auriculares inalámbricos Bluetooth 5.4, Sonido Hi-Fi con Dynaudio, cancelación Activa de Ruido 55 dB, hasta 45 h de batería, Baja latencia 94 ms",
+   "asin": "B0FXBHS5GK",
+   "disponible": true,
+   "ean": "6932169360456",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 87.99 frente a 103.95",
+   "name": "OPPO Enco X3s TWS ANC Bluetooth 5.4 IP55 Auriculares inalámbricos",
+   "pp_drop": 30,
+   "pp_median": 148.99,
+   "pp_price": 103.95,
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46256205688": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -10003,6 +10037,26 @@
    "t": "2026-12-02T05:50:33.824880+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46256205896": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 205.9,
+   "amz_title": "Philips Viva Collection HR1888/70 - Exprimidor (Negro, Transparente, 0,75 L, 1 L, 7 cm, 1,05 m, China)",
+   "asin": "B07BJT6DPK",
+   "disponible": true,
+   "ean": "8710103860822",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (205.90)",
+   "name": "Philips Viva Collection 1L 150W 4 velocidades Negro HR1888/70 Extractor de zumo lento",
+   "pp_drop": 27,
+   "pp_median": 226.95,
+   "pp_price": 164.95,
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46256206076": {
    "ean": "8721008412306",
@@ -10988,26 +11042,6 @@
    "t": "2026-12-07T01:20:33.780083+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599141430": {
-   "ahorro_vs_amazon": 21,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 304.78,
-   "amz_title": "WD Blue 6TB para Ordenadores de Sobremesa, Disco Duro Interno 3,5” - 5400 RPM, SATA 6 GB/s, 256 MB caché",
-   "asin": "B0BNGL4BND",
-   "disponible": true,
-   "ean": "0718037898612",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (304.78)",
-   "name": "Disco duro WD Blue 6TB 3,5 pulgadas 5400RPM WD60EZAX",
-   "pp_drop": 19,
-   "pp_median": 297.95,
-   "pp_price": 240.95,
-   "t": "2026-11-27T23:05:26.359502+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46599141437": {
    "ahorro_vs_amazon": 16,
@@ -12429,6 +12463,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46853995979": {
+   "ean": "6977728948683",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Parrilla eléctrica MOVA IG20 Pro 6,5L 3075W Negro",
+   "pp_drop": 32,
+   "pp_median": 112.95,
+   "pp_price": 76.96,
+   "t": "2026-12-11T23:05:30.124677+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOVA E40 Ultra, robot aspirador, blanco",
+     "MOVA Z60 Ultra Roller Complete, Robot Aspirador, Blanco",
+     "MOVA V50 Ultra Complete, Robot Aspirador, Negro, Powered by dreame"
+    ],
+    "nombre": [
+     "Cecotec Parrilla Eléctrica con Grill Rock’nGrill 2200 Dual. 2200W, Apertura 180º, Dual Temp, RockSto",
+     "Cecotec Parrilla Eléctrica Rock’nGrill 2000 Stone Ceramic Mix&Grill. 2000 W, Grill, Parrilla, Planch",
+     "Cecotec Parrilla Eléctrica Rock?nGrill 2400 UltraRapid de 2400W de Potencia, Revestimiento de Piedra"
+    ]
+   }
+  },
   "46853996026": {
    "ean": "6978794731919",
    "lista": "candidates",
@@ -12629,14 +12690,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T22:50:54.418982+00:00",
+ "night_at": "2026-12-11T23:05:30.124677+00:00",
  "resumen": {
-  "amazon_mas_barato": 10,
+  "amazon_mas_barato": 11,
   "dudoso": 0,
-  "no_esta": 12,
-  "oferta_real": 21,
+  "no_esta": 13,
+  "oferta_real": 22,
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-11T22:50:54.418982+00:00"
+ "updated": "2026-12-11T23:05:30.124677+00:00"
 }
