@@ -2527,6 +2527,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711474915184": {
+   "a": "B0GSVXF9DT",
+   "t": "2026-12-11T20:01:09.064699+00:00",
+   "title": "Acer Nitro XZ0 (XZ320QUP0bmiiphx) Monitor para Juegos QHD 31.5\" (31,5\"), VA, 1500R Curved, 144Hz, 2X HDMI, 1x DP, Salida de Audio (UM.JX0EE.009)",
+   "v": 3,
+   "via": "ean"
+  },
   "4711527002151": {
    "a": "B0DRRVYJBT",
    "t": "2026-11-27T00:35:32.565296+00:00",
@@ -7335,26 +7342,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45626822225": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1311.13,
-   "amz_title": "BenQ TK705i Proyector Home Cinema 4K HDR, 3000 LM, Google TV",
-   "asin": "B0FPQDW1P1",
-   "disponible": true,
-   "ean": "4718755096327",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (1311.13)",
-   "name": "BenQ TK705i LED 20000h 4K UHD 3000 lúmenes ANSI DLP Google TV WiFi 6 Bluetooth 5.2 altavoz 8W 26dB Proyector",
-   "pp_drop": 18,
-   "pp_median": 1345.96,
-   "pp_price": 1109.95,
-   "t": "2026-11-27T19:05:34.051750+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45626822241": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8039,11 +8026,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1641646 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1620747 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-11T04:20:32.035954+00:00",
+   "t": "2026-12-11T20:01:09.064699+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10827,6 +10814,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140675": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 249.0,
+   "amz_title": "Acer Nitro XZ0 (XZ320QUP0bmiiphx) Monitor para Juegos QHD 31.5\" (31,5\"), VA, 1500R Curved, 144Hz, 2X HDMI, 1x DP, Salida de Audio (UM.JX0EE.009)",
+   "asin": "B0GSVXF9DT",
+   "disponible": true,
+   "ean": "4711474915184",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (249.00)",
+   "name": "Monitor Acer Nitro XZ0 31,5 pulgadas 144Hz Curvo QHD VA Negro UM.JX0EE.009",
+   "pp_drop": 29,
+   "pp_median": 282.95,
+   "pp_price": 200.94,
+   "t": "2026-12-11T20:01:09.064699+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599140748": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -12606,9 +12613,9 @@
   "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 9,
-  "oferta_real": 20,
+  "oferta_real": 21,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T19:01:11.363922+00:00"
+ "updated": "2026-12-11T20:01:09.064699+00:00"
 }

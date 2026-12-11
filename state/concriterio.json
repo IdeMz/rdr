@@ -44,7 +44,7 @@
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-10T18:01:14.851400+00:00",
   "Oficina": "2026-12-09T17:01:12.179899+00:00",
-  "Patinetes": "2026-12-09T10:31:03.305493+00:00",
+  "Patinetes": "2026-12-11T20:01:09.064699+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-09T14:01:05.978654+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T19:56:40.630831+00:00",
+ "next_at": "2026-12-11T20:28:51.705773+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1047,6 +1047,19 @@
    "s": "ofertas",
    "t": "2026-12-07T18:06:13.262305+00:00",
    "title": "Amazon Basics Colchón de Espuma viscoelástica Topper con memoria con Funda removible y lavable, 80 x 190 cm, 4 cm, Blanco",
+   "v": []
+  },
+  "B07M63LBWP": {
+   "c": "Patinetes",
+   "d": 15,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/712S0rl1K8L._AC_UL320_.jpg",
+   "m": 1142,
+   "op": 189.99,
+   "p": 161.49,
+   "s": "ambas",
+   "t": "2026-12-11T20:02:20.501177+00:00",
+   "title": "RCB Hoverboard 6.5\" Overboard Hover Borad con LED Luces/Bluetooth Regalo para Adultos y Niños Monopatín Hoverboards, Regalo para niños",
    "v": []
   },
   "B07M69276N": {
@@ -4990,19 +5003,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3PE5beD",
    "v": []
   },
-  "pp:38299124911": {
-   "auto": true,
-   "c": "",
-   "d": 54,
-   "e": "",
-   "m": 697,
-   "p": 95.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-27T19:45:41.482106+00:00",
-   "title": "SJCAM A50 GPS Negro 4K 30fps WiFi Cámara deportiva",
-   "u": "https://www.awin1.com/pclick.php?p=38299124911&a=3134713&m=77138",
-   "v": []
-  },
   "pp:38992135779": {
    "auto": true,
    "c": "",
@@ -5258,18 +5258,6 @@
  "renew_day": "2026-12-11",
  "reserve": [
   {
-   "a": "B0FWRPBMQH",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/81QTaHwxUBL._AC_UL320_.jpg",
-   "n": 175,
-   "op": 69.99,
-   "p": 56.99,
-   "r": 4.2,
-   "t": "2026-12-11T18:01:06.116732+00:00",
-   "title": "Altavoz Bluetooth, altavoces para exteriores con potencia máxima de 80 W, Bluetooth inalámbrico, altavoces portátiles TWS para fiestas con subwoofer, graves profundos, luces LED de colores (Negro)"
-  },
-  {
    "a": "B0DGGB6NY1",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5315,6 +5303,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 26
+  "n": 27
  }
 }
