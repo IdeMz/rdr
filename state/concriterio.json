@@ -40,7 +40,7 @@
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-09T13:30:56.568752+00:00",
   "Mochilas y maletas": "2026-12-09T15:30:53.664565+00:00",
-  "Monitores": "2026-12-09T18:01:04.772052+00:00",
+  "Monitores": "2026-12-11T07:01:17.894000+00:00",
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-10T18:01:14.851400+00:00",
   "Oficina": "2026-12-09T17:01:12.179899+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-10T22:14:15.700098+00:00",
+ "next_at": "2026-12-11T07:28:18.779497+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3990,6 +3990,19 @@
    "title": "BedStory Colchón Híbrido 150x200 cm con Muelles Ensacados, Altura 31 cm",
    "v": []
   },
+  "B0GJ6VM6TR": {
+   "c": "Monitores",
+   "d": 17,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71fOx+rQSkL._AC_UL320_.jpg",
+   "m": 1116,
+   "op": 115.0,
+   "p": 94.99,
+   "s": "busqueda",
+   "t": "2026-12-11T07:01:58.439672+00:00",
+   "title": "DELL 27 Monitor - SE2726H, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT",
+   "v": []
+  },
   "B0GJTBKGDV": {
    "c": "Impresoras",
    "d": 39,
@@ -5156,6 +5169,10 @@
    "t": "2026-12-10T08:01:13.882157+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DF7K6VDM": {
+   "t": "2026-12-11T07:01:17.894000+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GCDSDMN8": {
    "t": "2026-12-10T13:01:15.155475+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5173,45 +5190,8 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-10",
- "reserve": [
-  {
-   "a": "B0CDQJVJ8Q",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/71llQ5ksq7L._AC_UL320_.jpg",
-   "n": 2500,
-   "op": 99.99,
-   "p": 69.99,
-   "r": 4.5,
-   "t": "2026-12-10T21:45:44.250365+00:00",
-   "title": "Calefactor de torre Philips serie 5000, 2000 W, oscilación de 60°, negro"
-  },
-  {
-   "a": "B0FPXBMY57",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71CokrdOVSL._AC_UL320_.jpg",
-   "n": 11400,
-   "op": 14.99,
-   "p": 11.99,
-   "r": 4.8,
-   "t": "2026-12-10T21:15:53.277637+00:00",
-   "title": "LEGO City Taxi Amarillo 60487"
-  },
-  {
-   "a": "B0GWYHTR7R",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61ElqXval0L._AC_UL320_.jpg",
-   "n": 1100,
-   "op": 24.65,
-   "p": 13.78,
-   "r": 4.4,
-   "t": "2026-12-10T20:35:34.657198+00:00",
-   "title": "Abib Airy Sunstick Smoothing Bar Amplio Espectro SPF50+ 23 g (Acabado semi-mate) | Barra de protector solar coreano, crema solar, sin efecto blanco, resistente al agua"
-  }
- ],
+ "renew_day": "2026-12-11",
+ "reserve": [],
  "store_skip": {
   "ae:1005007010271748": "2026-12-10T11:01:14.832504+00:00",
   "pp:38559662465": "2026-12-10T20:05:34.698411+00:00",
@@ -5236,7 +5216,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-10",
-  "n": 29
+  "day": "2026-12-11",
+  "n": 1
  }
 }
