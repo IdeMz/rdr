@@ -4076,16 +4076,16 @@
   },
   "6953281010470": {
    "a": "",
-   "t": "2026-12-04T02:35:27.666187+00:00",
+   "t": "2026-12-11T18:30:59.266943+00:00",
    "v": 3,
    "vistos": {
     "ean": [
-     "(sin resultados)"
+     "ZDD Silla de Oficina Cojín Asiento de Coche Asiento de Estudiante Cojín para computadora (Color : 00"
     ],
     "nombre": [
-     "imoo Reloj inteligente Phone X10, reloj inteligente para niños con video HD",
-     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze",
-     "imoo X10 - Reloj inteligente para niños con teléfono y videollamada"
+     "imoo Reloj Inteligente Phone X10, Reloj Inteligente para niños con Video HD",
+     "imoo X10 Reloj Inteligente Niño con Teléfono, Localizador GPS Niños Gris",
+     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze"
     ]
    }
   },
@@ -5669,6 +5669,21 @@
    "title": "HX7403 Cepillo de Dientes Eléctrico Recargable 3 Velocidades Temporizador Azul",
    "v": 3,
    "via": "ean"
+  },
+  "8721008412306": {
+   "a": "",
+   "t": "2026-12-11T18:30:59.266943+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Navimow Kit de Montaje de Antena, Compatible con Las Series X4, X3, i2 AWD, i1 de Navimow y Terranox",
+     "Yanmis Soporte de Montaje en Pared para Antena GPS para Segway Navimow",
+     "Segway Kit de extensión de Antena, Accesorio para cortacéspedes robóticos i2 AWD, i105E, i108E, H500"
+    ]
+   }
   },
   "8801643233556": {
    "a": "B07HPZ9ZDF",
@@ -8296,20 +8311,20 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Imoo Watch Phone X10 Gris 1,6 pulgadas AMOLED GPS Llamadas Bluetooth IP68",
-   "pp_drop": 28,
+   "pp_drop": 31,
    "pp_median": 336.99,
-   "pp_price": 241.95,
-   "t": "2026-12-10T03:05:25.934174+00:00",
+   "pp_price": 232.95,
+   "t": "2026-12-11T18:30:59.266943+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
     "ean": [
-     "(sin resultados)"
+     "ZDD Silla de Oficina Cojín Asiento de Coche Asiento de Estudiante Cojín para computadora (Color : 00"
     ],
     "nombre": [
-     "imoo Reloj inteligente Phone X10, reloj inteligente para niños con video HD",
-     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze",
-     "imoo X10 - Reloj inteligente para niños con teléfono y videollamada"
+     "imoo Reloj Inteligente Phone X10, Reloj Inteligente para niños con Video HD",
+     "imoo X10 Reloj Inteligente Niño con Teléfono, Localizador GPS Niños Gris",
+     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze"
     ]
    }
   },
@@ -9118,26 +9133,6 @@
    "t": "2026-12-03T00:35:41.002214+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46186036344": {
-   "ahorro_vs_amazon": 33,
-   "amz_low30": 199.99,
-   "amz_median": 180.49,
-   "amz_price": 171.47,
-   "amz_title": "NIIMBOT M3 Impresora de Etiquetas Transferencia Térmica",
-   "asin": "B0GQ9R1WM1",
-   "disponible": true,
-   "ean": "6978061958209",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "33 % por debajo del habitual en Amazon (180.49)",
-   "name": "NiiMbot M3 Blanco Impresora de etiquetas",
-   "pp_drop": 31,
-   "pp_median": 174.95,
-   "pp_price": 120.92,
-   "t": "2026-11-27T18:05:30.612634+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46186037867": {
    "ean": "6948052903631",
@@ -10001,6 +9996,28 @@
    "t": "2026-12-02T05:50:33.824880+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46256206076": {
+   "ean": "8721008412306",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Kit de montaje universal de antena Segway Navimow resistente a la intemperie Negro",
+   "pp_drop": 46,
+   "pp_median": 64.95,
+   "pp_price": 34.94,
+   "t": "2026-12-11T18:30:59.266943+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Navimow Kit de Montaje de Antena, Compatible con Las Series X4, X3, i2 AWD, i1 de Navimow y Terranox",
+     "Yanmis Soporte de Montaje en Pared para Antena GPS para Segway Navimow",
+     "Segway Kit de extensión de Antena, Accesorio para cortacéspedes robóticos i2 AWD, i105E, i108E, H500"
+    ]
+   }
   },
   "46256206119": {
    "ean": "8712581799960",
@@ -12561,10 +12578,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 0,
-  "no_esta": 8,
+  "no_esta": 9,
   "oferta_real": 19,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T18:01:06.116732+00:00"
+ "updated": "2026-12-11T18:30:59.266943+00:00"
 }
