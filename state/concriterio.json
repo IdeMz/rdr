@@ -57,7 +57,7 @@
   "Salud": "2026-12-09T19:45:49.252025+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
-  "Tablets": "2026-12-10T13:01:15.155475+00:00",
+  "Tablets": "2026-12-11T16:01:16.273970+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-11T09:31:00.968606+00:00",
   "Videojuegos": "2026-12-10T10:01:22.316963+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T15:59:13.611644+00:00",
+ "next_at": "2026-12-11T16:27:14.447771+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3325,17 +3325,6 @@
    "title": "MSI mag 274QF X24, Monitor Gaming 27 Pulgadas WQHD, IPS rápida de 2560 x 1440, 240 Hz, 0,5 ms, Preparado para HDR, AMD FreeSync, Eye Care, AI Vision, inclinación Ajustable, Soporte Vesa, Negro",
    "v": []
   },
-  "B0F45BLD1H": {
-   "c": "Televisores",
-   "d": 29,
-   "e": "📺",
-   "m": 689,
-   "p": 499.0,
-   "s": "ambas",
-   "t": "2026-11-27T15:36:06.854917+00:00",
-   "title": "XIAOMI TV F Pro 75 Pulgadas (190 cm), 4K UHD QLED Smart Fire TV, L75MB-FPEU",
-   "v": []
-  },
   "B0F4JZ3V7H": {
    "c": "Bebé",
    "d": 36,
@@ -3829,6 +3818,19 @@
    "s": "ofertas",
    "t": "2026-11-29T16:31:34.551546+00:00",
    "title": "Cinta de Correr Plegable, 6 en 1 Cinta de Correr con Inclinación 3 Niveles, Motor 3.0 HP, Velocidad 1-12 km/h, Manillar Extensible 15 cm, Cinta de Andar con Cinta RGB, App, Carga 150 kg",
+   "v": []
+  },
+  "B0G14W2ZWW": {
+   "c": "Tablets",
+   "d": 31,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/61U1OXOnAZL._AC_UL320_.jpg",
+   "m": 1134,
+   "op": 329.0,
+   "p": 225.99,
+   "s": "busqueda",
+   "t": "2026-12-11T16:01:45.034122+00:00",
+   "title": "Samsung Galaxy Tab A11+ 128GB, Tableta con IA, Pantalla de 11\" con 90 Hz, 6GB de Memoria, Altavoces Cuádruples Dolby, Garantía del Fabricante 3 Años + 1 Año Extra, Gris (Versión Española)",
    "v": []
   },
   "B0G1MFSYJ1": {
@@ -5238,30 +5240,6 @@
    "r": 4.7,
    "t": "2026-12-11T14:30:57.749244+00:00",
    "title": "Creano® „Organic Herbal Tea“ – Caja Bio con 27 Bolsitas en 9 Variedades*"
-  },
-  {
-   "a": "B0H1H9TCYJ",
-   "c": "Decoración navideña",
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/71NxNZVolWL._AC_UL320_.jpg",
-   "n": 97,
-   "op": 23.99,
-   "p": 15.99,
-   "r": 4.3,
-   "t": "2026-12-11T13:01:09.440832+00:00",
-   "title": "Luces para Árbol de Navidad, 2m x 12 Cadena Blanco Cálido"
-  },
-  {
-   "a": "B092343CZ9",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/81FDrOyNcBL._AC_UL320_.jpg",
-   "n": 8200,
-   "op": 100.0,
-   "p": 49.0,
-   "r": 4.8,
-   "t": "2026-12-11T12:31:00.771648+00:00",
-   "title": "Provider Mochila - 33 L"
   }
  ],
  "store_skip": {
@@ -5285,6 +5263,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 18
+  "n": 19
  }
 }
