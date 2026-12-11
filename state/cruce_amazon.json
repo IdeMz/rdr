@@ -2187,6 +2187,13 @@
    "title": "AOPEN QH12a Proyector LED portátil HD 1280x720, 135 lúmenes, Entrada de Gama, Blanco",
    "via": "ean"
   },
+  "4711121925191": {
+   "a": "B0F1YXSVYF",
+   "t": "2026-12-11T18:01:06.116732+00:00",
+   "title": "Acer Vero B8 B248WE5bemiqprcuzx Monitor PC 61 cm [24] 1920 x 1200 Pixel WUXGA LCD Nero (VERO B248WE5BEMIQPRCUZX 24IN - 1920X1200 HDMI DP TYPE-C RJ45 US)",
+   "v": 3,
+   "via": "modelo"
+  },
   "4711148598682": {
    "a": "",
    "t": "2026-12-02T12:01:08.136673+00:00",
@@ -10550,22 +10557,22 @@
    "veredicto": "sin_precio"
   },
   "46599139704": {
-   "ahorro_vs_amazon": 27,
+   "ahorro_vs_amazon": 17,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2297.57,
+   "amz_price": 2029.91,
    "amz_title": "GIGABYTE AORUS GeForce RTX 5070 Ti Master 16G Tarjeta Gráfica - 16GB GDDR7, 256 bits, PCI-E 5.0, 2670 MHz Core Clock, 3 x DP 2.1a, 1 x HDMI 2.1b, NVIDIA DLSS 4,",
    "asin": "B0DTGNZGNC",
    "disponible": true,
    "ean": "4719331355678",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (2297.57)",
+   "motivo": "17 % por debajo del habitual en Amazon (2029.91)",
    "name": "Gigabyte Aorus GeForce RTX 5070 Ti Master 16GB GDDR7 3 ventiladores HDMI 2.1 Tarjeta gráfica",
    "pp_drop": 29,
    "pp_median": 2378.94,
    "pp_price": 1677.96,
-   "t": "2026-12-09T18:01:04.772052+00:00",
+   "t": "2026-12-11T18:01:06.116732+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10773,6 +10780,26 @@
    "pp_median": 430.95,
    "pp_price": 311.95,
    "t": "2026-11-29T15:01:07.128568+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140748": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 370.24,
+   "amz_title": "Acer Vero B8 B248WE5bemiqprcuzx Monitor PC 61 cm [24] 1920 x 1200 Pixel WUXGA LCD Nero (VERO B248WE5BEMIQPRCUZX 24IN - 1920X1200 HDMI DP TYPE-C RJ45 US)",
+   "asin": "B0F1YXSVYF",
+   "disponible": true,
+   "ean": "4711121925191",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (370.24)",
+   "name": "Monitor Acer Vero B248W E5 24 pulgadas WUXGA IPS 100Hz 4 ms (GtG) Negro",
+   "pp_drop": 30,
+   "pp_median": 413.95,
+   "pp_price": 289.95,
+   "t": "2026-12-11T18:01:06.116732+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12535,9 +12562,9 @@
   "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 18,
+  "oferta_real": 19,
   "pvpr_inflado": 3,
   "sin_precio": 5
  },
- "updated": "2026-12-11T17:31:02.574003+00:00"
+ "updated": "2026-12-11T18:01:06.116732+00:00"
 }
