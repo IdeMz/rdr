@@ -3285,6 +3285,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5901969431612": {
+   "a": "B0BVZZCB7D",
+   "t": "2026-12-11T13:31:03.815063+00:00",
+   "title": "Genesis Auriculares con Micrófono Radon 800",
+   "v": 3,
+   "via": "ean"
+  },
   "5901969445664": {
    "a": "",
    "t": "2026-11-14T00:20:27.018416+00:00",
@@ -5995,7 +6002,7 @@
    }
   },
   "37600252683": {
-   "ahorro_vs_amazon": 36,
+   "ahorro_vs_amazon": 41,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 56.15,
@@ -6005,12 +6012,12 @@
    "ean": "6971085310497",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "36 % por debajo del habitual en Amazon (56.15)",
+   "motivo": "41 % por debajo del habitual en Amazon (56.15)",
    "name": "Imilab KW66 Negro 1,28 pulgadas TFT 30 días IP68 Smartwatch",
-   "pp_drop": 51,
+   "pp_drop": 55,
    "pp_median": 73.96,
-   "pp_price": 35.95,
-   "t": "2026-12-09T16:30:54.025713+00:00",
+   "pp_price": 32.95,
+   "t": "2026-12-11T13:31:03.815063+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11396,6 +11403,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144116": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 31.17,
+   "amz_title": "Genesis Auriculares con Micrófono Radon 800",
+   "asin": "B0BVZZCB7D",
+   "disponible": true,
+   "ean": "5901969431612",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "antes 61.95 en PowerPlanet, pero en Amazon suele estar a 31.17",
+   "name": "Auriculares Gaming Genesis Radon 800 con Micrófono Negro",
+   "pp_drop": 52,
+   "pp_median": 61.95,
+   "pp_price": 29.95,
+   "t": "2026-12-11T13:31:03.815063+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599144130": {
    "ahorro_vs_amazon": 38,
    "amz_low30": null,
@@ -12281,8 +12308,8 @@
   "dudoso": 0,
   "no_esta": 6,
   "oferta_real": 16,
-  "pvpr_inflado": 1,
+  "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2026-12-11T13:01:09.440832+00:00"
+ "updated": "2026-12-11T13:31:03.815063+00:00"
 }

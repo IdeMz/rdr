@@ -1,6 +1,6 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-09T16:30:54.025713+00:00",
+  "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
   "Accesorios de móvil": "2026-12-10T16:01:11.948999+00:00",
   "Afeitado y depilación": "2026-12-10T19:34:23.311836+00:00",
   "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-11T13:26:30.423098+00:00",
+ "next_at": "2026-12-11T14:00:18.630147+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3247,17 +3247,6 @@
    "title": "bugatti 321-auc30 Botas de forro fríoHombre",
    "v": []
   },
-  "B0DWSLJ7HQ": {
-   "c": "Freidoras de aire",
-   "d": 45,
-   "e": "🍟",
-   "m": 684,
-   "p": 59.99,
-   "s": "busqueda",
-   "t": "2026-11-27T13:07:18.201251+00:00",
-   "title": "Russell Hobbs Freidora de Aire Satisfry, 8,3L XXL, Compacta, 27632-56",
-   "v": []
-  },
   "B0DXQ27X44": {
    "c": "Televisores",
    "d": 29,
@@ -4058,6 +4047,19 @@
    "s": "ambas",
    "t": "2026-11-28T08:31:25.745317+00:00",
    "title": "Epson EcoTank ET-2955 Impresora de Depósito de Tinta | para Uso Intensivo en Hogar | Wi-Fi | A4 | Imprimir, Copiar, Escanear | Pantalla LCD 3,7cm | Imprime a Doble Cara | Tinta Incluida para 3 Años",
+   "v": []
+  },
+  "B0GKGSBWWH": {
+   "c": "Accesorios de coche",
+   "d": 34,
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/612ExJ54NEL._AC_UL320_.jpg",
+   "m": 1129,
+   "op": 69.99,
+   "p": 45.99,
+   "s": "ambas",
+   "t": "2026-12-11T13:33:59.483744+00:00",
+   "title": "70mai Cámara de Salpicadero M310 Plus 4K, Mini Cámara de Salpicadero 2160P, Cámara de Coche 4K para Monitor de Aparcamiento, Visión Nocturna, WDR, Time-Lapse, Gran Angular, Sensor G",
    "v": []
   },
   "B0GKPVQ86Z": {
@@ -5204,10 +5206,6 @@
    "t": "2026-12-11T07:01:17.894000+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GCDSDMN8": {
-   "t": "2026-12-10T13:01:15.155475+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HKHN9SXJ": {
    "t": "2026-12-04T18:35:48.386879+00:00",
    "why": "alta hace 29 dias"
@@ -5278,6 +5276,6 @@
  },
  "x_copy": {
   "day": "2026-12-11",
-  "n": 13
+  "n": 14
  }
 }
