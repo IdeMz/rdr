@@ -936,6 +936,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0766907008555": {
+   "a": "B08HDQBMJN",
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "title": "Monitor ViewSonic 27\" 4K Ultra HD 60 Hz",
+   "v": 3,
+   "via": "ean"
+  },
   "0766907018592": {
    "a": "B0CP4NSN83",
    "t": "2026-12-10T11:30:56.038988+00:00",
@@ -6111,6 +6118,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8887910060926": {
+   "a": "B0FP2QK2T2",
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "title": "Razer Barracuda X Chroma Phantom White - Auriculares inalámbricos para Juegos multiplataforma - 285 g - Triforce de 40mm - Dual Wireless HyperSpeed y Bluetooth ",
+   "v": 3,
+   "via": "ean"
+  },
   "8887910060995": {
    "a": "B0DVLWCNJL",
    "t": "2026-12-03T19:15:46.065308+00:00",
@@ -6122,6 +6136,13 @@
    "a": "B0FBWX8SPT",
    "t": "2026-12-03T11:30:54.267322+00:00",
    "title": "Razer Kraken Kitty V3 Pro - Auriculares inalámbricos RGB Kitty para Juegos - Orejas de Gato reactivas para Streaming - Diafragma 40mm - Hyperspeed Wireless y Bl",
+   "v": 3,
+   "via": "ean"
+  },
+  "8887910061176": {
+   "a": "B0F93SPR88",
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "title": "Razer BlackShark V3 Pro - Auriculares inalámbricos para Esports con cancelación Activa de Ruido (ANC) - Diafragmas 50mm - Micrófono extraíble - Wireless 2,4GHz ",
    "v": 3,
    "via": "ean"
   },
@@ -7310,6 +7331,26 @@
      "FOSMET Gafas Inteligentes IA con Cámara, 165 Traducción"
     ]
    }
+  },
+  "45403214460": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 255.99,
+   "amz_title": "Razer BlackShark V3 Pro - Auriculares inalámbricos para Esports con cancelación Activa de Ruido (ANC) - Diafragmas 50mm - Micrófono extraíble - Wireless 2,4GHz ",
+   "asin": "B0F93SPR88",
+   "disponible": true,
+   "ean": "8887910061176",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 312.95 en PowerPlanet, pero en Amazon suele estar a 255.99",
+   "name": "Razer BlackShark V3 Pro Diadema ANC Bluetooth 5.3 70h Auriculares gaming inalámbricos",
+   "pp_drop": 25,
+   "pp_median": 312.95,
+   "pp_price": 234.95,
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "45410578654": {
    "ahorro_vs_amazon": 7,
@@ -9714,6 +9755,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46239687461": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 140.53,
+   "amz_title": "Razer Barracuda X Chroma Phantom White - Auriculares inalámbricos para Juegos multiplataforma - 285 g - Triforce de 40mm - Dual Wireless HyperSpeed y Bluetooth ",
+   "asin": "B0FP2QK2T2",
+   "disponible": true,
+   "ean": "8887910060926",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (140.53)",
+   "name": "Razer Barracuda X Chroma Phantom Blanco Edition Diadema Auriculares gaming",
+   "pp_drop": 29,
+   "pp_median": 160.95,
+   "pp_price": 113.95,
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239687608": {
    "ahorro_vs_amazon": -58,
    "amz_low30": null,
@@ -10760,6 +10821,26 @@
    "t": "2026-12-11T19:01:11.363922+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46599140263": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 459.0,
+   "amz_title": "Monitor ViewSonic 27\" 4K Ultra HD 60 Hz",
+   "asin": "B08HDQBMJN",
+   "disponible": true,
+   "ean": "0766907008555",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (459.00)",
+   "name": "Monitor ViewSonic 27 pulgadas 4K IPS 75Hz 5 ms Negro VG2756-4K",
+   "pp_drop": 23,
+   "pp_median": 513.95,
+   "pp_price": 397.94,
+   "t": "2026-12-11T23:20:32.814454+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599140266": {
    "ahorro_vs_amazon": 36,
@@ -12690,14 +12771,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T23:05:30.124677+00:00",
+ "night_at": "2026-12-11T23:20:32.814454+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 13,
-  "oferta_real": 22,
-  "pvpr_inflado": 3,
+  "oferta_real": 24,
+  "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-11T23:05:30.124677+00:00"
+ "updated": "2026-12-11T23:20:32.814454+00:00"
 }
