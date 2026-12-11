@@ -8554,11 +8554,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1349944 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1401796 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 231.94,
    "pp_price": 158.95,
-   "t": "2026-12-10T20:35:34.657198+00:00",
+   "t": "2026-12-11T02:50:30.954178+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8753,26 +8753,6 @@
    "t": "2026-12-03T01:50:37.912806+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46186033233": {
-   "ahorro_vs_amazon": 29,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 324.49,
-   "amz_title": "Lexar Tarjeta SD 1 TB Silver, hasta 205 MB/s de Lectura, Tarjeta de Memoria SDXC UHS-I, Clase 10, U3, V30, SD Card para Fotógrafos Profesionales, Videógrafos y ",
-   "asin": "B0DJC6KPJJ",
-   "disponible": true,
-   "ean": "0843367134168",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "29 % por debajo del habitual en Amazon (324.49)",
-   "name": "Lexar Professional Silver Plus 1TB 205MB/s V30 UHS-I Tarjeta de memoria SDXC",
-   "pp_drop": 20,
-   "pp_median": 285.95,
-   "pp_price": 228.94,
-   "t": "2026-11-27T01:50:42.494749+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46186033849": {
    "ean": "8806095684352",
@@ -11197,26 +11177,6 @@
     ]
    }
   },
-  "46599143195": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 5848.56,
-   "amz_title": "Microsoft Surface Pro for Business 12th Edition - Tablet - Intel Core Ultra 7 366H / 2GHz - Win11Pro - Intel Graphics - 64GB RAM - 1TB SSD - 13\" OLED Touch 2880",
-   "asin": "B0HKFGMNMV",
-   "disponible": true,
-   "ean": "0196388684168",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (5848.56)",
-   "name": "Microsoft Surface Pro 12 64GB/1TB 5G 13 pulgadas OLED 120Hz Intel Core Ultra 7 366H",
-   "pp_drop": 13,
-   "pp_median": 5466.95,
-   "pp_price": 4777.95,
-   "t": "2026-11-27T01:50:42.494749+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599143208": {
    "ahorro_vs_amazon": 32,
    "amz_low30": null,
@@ -11236,28 +11196,6 @@
    "t": "2026-12-01T13:45:40.541569+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599143217": {
-   "ean": "0196388824182",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Microsoft Surface Pro 12 Copilot+ 24GB/512GB Negro 13 pulgadas LCD 120Hz PixelSense Snapdragon X2 Plus",
-   "pp_drop": 14,
-   "pp_median": 2161.96,
-   "pp_price": 1848.95,
-   "t": "2026-11-27T02:20:40.416077+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 512GB SSD",
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Elite | 16GB RAM, 512GB SSD",
-     "Microsoft Surface Pro, 13\" | Snapdragon X2 Plus | 16GB RAM, 256GB SSD"
-    ]
-   }
   },
   "46599143218": {
    "ahorro_vs_amazon": 29,
@@ -12217,7 +12155,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-11T01:35:26.681040+00:00",
+ "night_at": "2026-12-11T02:50:30.954178+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 0,
@@ -12226,5 +12164,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 9
  },
- "updated": "2026-12-11T01:35:26.681040+00:00"
+ "updated": "2026-12-11T02:50:30.954178+00:00"
 }
