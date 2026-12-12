@@ -1023,6 +1023,21 @@
    "title": "SHOKZ Openfit Air Auriculares Open-Ear Bluetooth Rosas",
    "via": "ean"
   },
+  "0810145320235": {
+   "a": "",
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass, Noise Isolating Over-E",
+     "Skullcandy Crusher ANC 2 Cascos Over-Ear Inalámbricos con Cancelación de Ruido y Sensory Bass, 50 h ",
+     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass and Charging Cable, Noi"
+    ]
+   }
+  },
   "0810145320365": {
    "a": "B0DK622V14",
    "t": "2026-12-03T13:15:45.398726+00:00",
@@ -3542,6 +3557,26 @@
    "v": 3,
    "via": "ean"
   },
+  "622356282956": {
+   "a": "",
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
+     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar",
+     "Ninja CRISPi, Freidora de Aire Portátil 4 en 1, 2 Recipientes, 3,8L, Gris"
+    ],
+    "nombre": [
+     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
+     "Philips 2000 Airfryer - Freidora de Aire 4,2L, 13 opciones, Táctil, Negro",
+     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar"
+    ]
+   }
+  },
   "622356301824": {
    "a": "",
    "t": "2026-11-21T18:01:02.914601+00:00",
@@ -4884,6 +4919,21 @@
      "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
      "KOSPET TANK T3U2 Special Edition Reloj Inteligente Hombre con GPS Militar",
      "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
+    ]
+   }
+  },
+  "6978602500041": {
+   "a": "",
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "KOSPET Tank T4 - Reloj inteligente para hombre, acero inoxidable, 6 GPS satelitales y mapas sin cone"
+    ],
+    "nombre": [
+     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
+     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
+     "KOSPET Tank T5 Reloj Inteligente Hombre,GPS, Apto para Buceo,10 ATM / IP69"
     ]
    }
   },
@@ -6992,6 +7042,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "42887633960": {
+   "ean": "6978602500041",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "KOSPET Tank T4 32GB Negro 1,43 pulgadas AMOLED GPS Llamadas Bluetooth 15 días 10ATM IP69K Smartwatch",
+   "pp_drop": 26,
+   "pp_median": 189.0,
+   "pp_price": 139.0,
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "KOSPET Tank T4 - Reloj inteligente para hombre, acero inoxidable, 6 GPS satelitales y mapas sin cone"
+    ],
+    "nombre": [
+     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
+     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
+     "KOSPET Tank T5 Reloj Inteligente Hombre,GPS, Apto para Buceo,10 ATM / IP69"
+    ]
+   }
+  },
   "42910824055": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -8231,6 +8303,33 @@
    "t": "2026-12-01T17:45:42.125049+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45956991641": {
+   "ean": "622356282956",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ninja AF140EU 4,7L 2000W 4 Funciones Freidora de aire",
+   "pp_drop": 27,
+   "pp_median": 150.95,
+   "pp_price": 109.95,
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
+     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar",
+     "Ninja CRISPi, Freidora de Aire Portátil 4 en 1, 2 Recipientes, 3,8L, Gris"
+    ],
+    "nombre": [
+     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
+     "Philips 2000 Airfryer - Freidora de Aire 4,2L, 13 opciones, Táctil, Negro",
+     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar"
+    ]
+   }
   },
   "45956991775": {
    "ahorro_vs_amazon": null,
@@ -12294,6 +12393,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144915": {
+   "ean": "0810145320235",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Auriculares Skullcandy Crusher Evo Wireless Cancelación de Ruido Diadema Blanco",
+   "pp_drop": 27,
+   "pp_median": 161.95,
+   "pp_price": 118.96,
+   "t": "2026-12-12T00:50:34.183545+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass, Noise Isolating Over-E",
+     "Skullcandy Crusher ANC 2 Cascos Over-Ear Inalámbricos con Cancelación de Ruido y Sensory Bass, 50 h ",
+     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass and Charging Cable, Noi"
+    ]
+   }
+  },
   "46599144920": {
    "ahorro_vs_amazon": -19,
    "amz_low30": null,
@@ -13063,14 +13184,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T00:35:26.202384+00:00",
+ "night_at": "2026-12-12T00:50:34.183545+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
-  "no_esta": 15,
+  "no_esta": 18,
   "oferta_real": 27,
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-12T00:35:26.202384+00:00"
+ "updated": "2026-12-12T00:50:34.183545+00:00"
 }
