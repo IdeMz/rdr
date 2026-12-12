@@ -36,7 +36,7 @@
   "Jardín": "2026-12-11T10:30:56.959118+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
   "Lego": "2026-12-12T12:30:57.805764+00:00",
-  "Limpieza del hogar": "2026-12-10T16:30:54.831585+00:00",
+  "Limpieza del hogar": "2026-12-12T15:45:46.472520+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
   "Mochilas y maletas": "2026-12-11T12:31:00.771648+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T15:44:51.460971+00:00",
+ "next_at": "2026-12-12T16:15:08.384815+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -122,17 +122,6 @@
    "s": "ofertas",
    "t": "2026-12-11T18:32:37.571357+00:00",
    "title": "Pro Diver - Scuba 0073 Men's Quartz Watch - 48 mm",
-   "v": []
-  },
-  "B00080XCIE": {
-   "c": "Menaje de cocina",
-   "d": 36,
-   "e": "🍳",
-   "m": 721,
-   "p": 86.99,
-   "s": "ambas",
-   "t": "2026-11-28T15:31:21.893735+00:00",
-   "title": "WMF - Olla Alta para Sopa de Verduras de Inducción de 28 cm, Tapa de Metal con Apertura de Vapor, Cacerola Grande de 14 l, Acero Inoxidable Cromargan Mate, Sin Recubrimiento, Apta para Hornos",
    "v": []
   },
   "B0009FHQO4": {
@@ -994,6 +983,19 @@
    "s": "ofertas",
    "t": "2026-12-11T15:32:12.227931+00:00",
    "title": "Trust Arys Barra de Sonido para PC/Ordenador Portátil, 12 W, Negro",
+   "v": []
+  },
+  "B07GXS35PG": {
+   "c": "Limpieza del hogar",
+   "d": 33,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71PEgi0LW+L._AC_UL320_.jpg",
+   "m": 1165,
+   "op": 149.98,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-12T15:48:08.525506+00:00",
+   "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
    "v": []
   },
   "B07H9B7D8F": {
@@ -5285,6 +5287,10 @@
    "t": "2026-12-11T17:01:09.310813+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0HNMZHTV4": {
+   "t": "2026-12-12T15:45:46.472520+00:00",
+   "why": "alta hace 29 dias"
+  },
   "B0HPNS8VXK": {
    "t": "2026-12-05T18:06:33.526662+00:00",
    "why": "alta hace 29 dias"
@@ -5292,6 +5298,18 @@
  },
  "renew_day": "2026-12-12",
  "reserve": [
+  {
+   "a": "B0HHJ8F3ZC",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71gWwhrX+UL._AC_UL320_.jpg",
+   "n": 662,
+   "op": 69.99,
+   "p": 47.15,
+   "r": 4.5,
+   "t": "2026-12-12T15:45:46.472520+00:00",
+   "title": "Limpiador de Vapor con Calentamiento Rápido en 10 s, Pantalla Táctil"
+  },
   {
    "a": "B0DGFJ25VH",
    "c": "Zapatillas",
@@ -5315,18 +5333,6 @@
    "r": 4.4,
    "t": "2026-12-12T14:45:41.951985+00:00",
    "title": "cimetech Alfombrilla Ratón,Mouse Pad,Fibra Extrafina Alfombrilla para Computadora con Base de Goma Antideslizante, para Ratón con Cable o Inalámbrico PC/Mac, 23x18x0.1cm, Ultradelgado Negro"
-  },
-  {
-   "a": "B0CFVZC2GF",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71kWNnvCL3L._AC_UL320_.jpg",
-   "n": 3100,
-   "op": 99.99,
-   "p": 69.99,
-   "r": 4.7,
-   "t": "2026-12-12T12:30:57.805764+00:00",
-   "title": "LEGO Star Wars R2-D2 75379"
   }
  ],
  "store_skip": {
@@ -5350,6 +5356,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 17
+  "n": 18
  }
 }

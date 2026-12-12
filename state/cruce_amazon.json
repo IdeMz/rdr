@@ -5448,6 +5448,19 @@
    "v": 3,
    "via": "ean"
   },
+  "8021735229193": {
+   "a": "",
+   "t": "2026-12-12T15:45:46.472520+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LOTUS Reloj Connected"
+    ]
+   }
+  },
   "8032958189485": {
    "a": "B08GMBX8XX",
    "t": "2026-11-19T17:01:09.614407+00:00",
@@ -8842,6 +8855,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46009647767": {
+   "ean": "8021735229193",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Celly Lotus 500 Collection 2,01 pulgadas Llamadas Bluetooth 4 días IP67 Smartwatch",
+   "pp_drop": 29,
+   "pp_median": 69.99,
+   "pp_price": 49.95,
+   "t": "2026-12-12T15:45:46.472520+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LOTUS Reloj Connected"
+    ]
+   }
+  },
   "46009647769": {
    "ean": "6953281010470",
    "lista": "candidates",
@@ -9455,24 +9488,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46186023027": {
-   "ahorro_vs_amazon": 0,
+   "ahorro_vs_amazon": 13,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 212.38,
+   "amz_price": 244.38,
    "amz_title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
    "asin": "B0CS9P4QQK",
    "disponible": true,
    "ean": "4251538816922",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 212.38 frente a 211.96",
+   "motivo": "13 % por debajo del habitual en Amazon (244.38)",
    "name": "Intel Core i5-14600T Tray 14 Núcleos LGA1700 20 hilos 5,1GHz Procesador",
    "pp_drop": 30,
    "pp_median": 300.95,
    "pp_price": 211.96,
-   "t": "2026-12-10T15:31:02.334108+00:00",
+   "t": "2026-12-12T15:45:46.472520+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46186023051": {
    "ahorro_vs_amazon": 58,
@@ -11736,26 +11769,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140756": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1192.48,
-   "amz_title": "PE320QXTBMIIPHCUZX",
-   "asin": "B0H2NC3X1X",
-   "disponible": true,
-   "ean": "4711721026571",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (1192.48)",
-   "name": "Monitor Acer ProCreator PE 31,5 pulgadas 6K TFT Negro PE320QXT",
-   "pp_drop": 28,
-   "pp_median": 1419.95,
-   "pp_price": 1026.95,
-   "t": "2026-11-28T15:30:55.396586+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140783": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13685,12 +13698,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 22,
-  "oferta_real": 26,
+  "no_esta": 23,
+  "oferta_real": 27,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T15:15:41.440485+00:00"
+ "updated": "2026-12-12T15:45:46.472520+00:00"
 }
