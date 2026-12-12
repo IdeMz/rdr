@@ -1421,6 +1421,13 @@
    "title": "HP Projektor MC475 200 ISO-Lumen FullHD (C42LPAA)",
    "via": "ean"
   },
+  "0850049670210": {
+   "a": "B0FJRXS9W5",
+   "t": "2026-12-12T16:45:45.667886+00:00",
+   "title": "Soporte Starlink Gen 3 pared metal Estándar V3/V4 Wall Mount Con adaptador de tubo | Stainless Steel Standard kit",
+   "v": 3,
+   "via": "nombre"
+  },
   "0850053009525": {
    "a": "B0DXVY3LSF",
    "t": "2026-11-14T07:35:33.414859+00:00",
@@ -5171,6 +5178,13 @@
     ]
    }
   },
+  "714346345793": {
+   "a": "B0DBRG2QFG",
+   "t": "2026-12-12T16:45:45.667886+00:00",
+   "title": "Bowers & Wilkins Pi6 Auriculares inalámbricos True Wireless con Bluetooth, aptX, cancelación de Ruido Activa y micrófonos Integrados - Storm Grey",
+   "v": 3,
+   "via": "ean"
+  },
   "714346345823": {
    "a": "B0DBRDZB7J",
    "t": "2026-12-04T16:01:10.089818+00:00",
@@ -8179,33 +8193,6 @@
    "t": "2026-11-29T11:31:02.302718+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45948306857": {
-   "ean": "622356301824",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ninja Luxe Café Essential ES501EU Molinillo Cónico Integrado 1650W 9 bares vaporizador de leche Cafetera",
-   "pp_drop": 27,
-   "pp_median": 654.95,
-   "pp_price": 480.95,
-   "t": "2026-11-28T16:30:54.179349+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Ninja Luxe Premier, Cafetera 3 en 1, con Molinillo y Espumador, Plata",
-     "Ninja Luxe Premier, Cafetera 3 en 1 para Expreso, Gris Metalizado",
-     "Ninja Speedi, Olla Eléctrica Multifunción Rápida 10 en 1, Piedra/Dorado"
-    ],
-    "nombre": [
-     "Ninja Luxe Café Mini Cafetera 2 en 1 para café de filtro y espresso y molinillo integrado, espumador",
-     "Ninja Luxe Café Mini Cafetera 2 en 1 para café de filtro y espresso con espumador automático de lech",
-     "Neretva 40 Precisión Molinillo Café Electrico con Conicas Acero Inoxidable"
-    ]
-   }
   },
   "45948306865": {
    "ean": "8720389034329",
@@ -12974,6 +12961,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144947": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 139.98,
+   "amz_title": "Bowers & Wilkins Pi6 Auriculares inalámbricos True Wireless con Bluetooth, aptX, cancelación de Ruido Activa y micrófonos Integrados - Storm Grey",
+   "asin": "B0DBRG2QFG",
+   "disponible": true,
+   "ean": "714346345793",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 139.98 frente a 155.94",
+   "name": "Auriculares Bowers & Wilkins Pi6 Cancelación de Ruido TWS Bluetooth 5.4 Gris tormentoso",
+   "pp_drop": 22,
+   "pp_median": 199.0,
+   "pp_price": 155.94,
+   "t": "2026-12-12T16:45:45.667886+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144954": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -13570,6 +13577,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46897587255": {
+   "ahorro_vs_amazon": -73,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 49.0,
+   "amz_title": "Soporte Starlink Gen 3 pared metal Estándar V3/V4 Wall Mount Con adaptador de tubo | Stainless Steel Standard kit",
+   "asin": "B0FJRXS9W5",
+   "disponible": true,
+   "ean": "0850049670210",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 49.00 frente a 84.99",
+   "name": "Soporte giratorio STARLINK para kit estándar V4 gris",
+   "pp_drop": 25,
+   "pp_median": 112.99,
+   "pp_price": 84.99,
+   "t": "2026-12-12T16:45:45.667886+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46897587661": {
    "ean": "5905156103511",
    "lista": "candidates",
@@ -13725,12 +13752,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 19,
   "dudoso": 0,
   "no_esta": 23,
   "oferta_real": 27,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T16:15:46.534119+00:00"
+ "updated": "2026-12-12T16:45:45.667886+00:00"
 }
