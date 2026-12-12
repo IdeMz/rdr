@@ -3945,6 +3945,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6941948707597": {
+   "a": "B0FNRFGSKY",
+   "t": "2026-12-12T01:20:40.186199+00:00",
+   "title": "Xiaomi TV S Pro Mini LED 55, Smart TV, Dolby Vision, 4k QLED, 1700 nits",
+   "v": 3,
+   "via": "ean"
+  },
   "6941948709614": {
    "a": "B0HN2ZFG5K",
    "t": "2026-11-19T22:20:31.563817+00:00",
@@ -4544,6 +4551,13 @@
    "t": "2026-11-17T00:05:35.720255+00:00",
    "title": "SHARGE ICEMAG 3 Qi2.2 25W Power Bank MagSafe 10000mAh con Refrigeración Activa",
    "via": "nombre"
+  },
+  "6973888262621": {
+   "a": "B0DGSMWXL2",
+   "t": "2026-12-12T01:20:40.186199+00:00",
+   "title": "AZDOME PG17 4K 12\" Mirror Dash CAM, Cámara de Espejo Retrovisor WiFi con Cámara Trasera Impermeable 1080P, Tarjeta de 64 GB Incluida, GPS, WDR, Visión Nocturna,",
+   "v": 3,
+   "via": "modelo"
   },
   "6974434223448": {
    "a": "B0DBJ2CRV4",
@@ -5697,6 +5711,21 @@
    "title": "Intel Core Ultra 5 250kf Plus - 4.2 Ghz - 18",
    "v": 3,
    "via": "ean"
+  },
+  "8700216199223": {
+   "a": "",
+   "t": "2026-12-12T01:20:40.186199+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Oral-B iO Ultimate Clean Recambios Originales, Negros, Pack de 10",
+     "Oral-B iO Ultimate Clean Recambios Originales, Blancos, Pack de 10",
+     "Oral-B iO Ultimate Clean Cabezales de Recambio Originales, Negro, Pack de 4"
+    ]
+   }
   },
   "8700216199483": {
    "a": "",
@@ -7060,6 +7089,26 @@
    "pp_median": 158.95,
    "pp_price": 123.95,
    "t": "2026-11-29T19:30:54.559292+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "42813051057": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 495.0,
+   "amz_title": "Xiaomi TV S Pro Mini LED 55, Smart TV, Dolby Vision, 4k QLED, 1700 nits",
+   "asin": "B0FNRFGSKY",
+   "disponible": true,
+   "ean": "6941948707597",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 495.00 frente a 518.99",
+   "name": "Xiaomi S Pro 2026 55 pulgadas 4K Mini LED 144Hz Dolby Vision HDR10+ Google TV",
+   "pp_drop": 20,
+   "pp_median": 649.9,
+   "pp_price": 518.99,
+   "t": "2026-12-12T01:20:40.186199+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11618,6 +11667,28 @@
     ]
    }
   },
+  "46599141748": {
+   "ean": "8700216199223",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cabezal de recambio Oral-B iO Ultimate Clean Pack 6 Blanco",
+   "pp_drop": 36,
+   "pp_median": 49.95,
+   "pp_price": 31.94,
+   "t": "2026-12-12T01:20:40.186199+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Oral-B iO Ultimate Clean Recambios Originales, Negros, Pack de 10",
+     "Oral-B iO Ultimate Clean Recambios Originales, Blancos, Pack de 10",
+     "Oral-B iO Ultimate Clean Cabezales de Recambio Originales, Negro, Pack de 4"
+    ]
+   }
+  },
   "46599141816": {
    "ahorro_vs_amazon": 35,
    "amz_low30": null,
@@ -12823,6 +12894,26 @@
     ]
    }
   },
+  "46772243521": {
+   "ahorro_vs_amazon": -49,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.99,
+   "amz_title": "AZDOME PG17 4K 12\" Mirror Dash CAM, Cámara de Espejo Retrovisor WiFi con Cámara Trasera Impermeable 1080P, Tarjeta de 64 GB Incluida, GPS, WDR, Visión Nocturna,",
+   "asin": "B0DGSMWXL2",
+   "disponible": true,
+   "ean": "6973888262621",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 99.99 frente a 149.00",
+   "name": "Dashcam AZDOME PG17 Max 64GB Negro 2CH 4K GPS",
+   "pp_drop": 25,
+   "pp_median": 199.0,
+   "pp_price": 149.0,
+   "t": "2026-12-12T01:20:40.186199+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46789633915": {
    "ahorro_vs_amazon": -8,
    "amz_low30": null,
@@ -13266,14 +13357,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T01:05:24.861363+00:00",
+ "night_at": "2026-12-12T01:20:40.186199+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 15,
   "dudoso": 0,
-  "no_esta": 18,
+  "no_esta": 19,
   "oferta_real": 27,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-12T01:05:24.861363+00:00"
+ "updated": "2026-12-12T01:20:40.186199+00:00"
 }
