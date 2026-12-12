@@ -51,7 +51,7 @@
   "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
-  "Redes y wifi": "2026-12-11T11:30:56.284622+00:00",
+  "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-11T18:30:59.266943+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-12T08:01:07.222900+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T16:15:08.384815+00:00",
+ "next_at": "2026-12-12T16:42:44.121231+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1949,6 +1949,19 @@
    "title": "UGREEN Soporte Móvil Coche Magsafe Suporte Telemovel Carro Magnético",
    "v": []
   },
+  "B09PRG6MJX": {
+   "c": "Redes y wifi",
+   "d": 25,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/71F6FaKpBpL._AC_UL320_.jpg",
+   "m": 1166,
+   "op": 79.99,
+   "p": 59.99,
+   "s": "ambas",
+   "t": "2026-12-12T16:16:42.704272+00:00",
+   "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh",
+   "v": []
+  },
   "B09X3FTL7F": {
    "c": "Redes y wifi",
    "d": 47,
@@ -3069,17 +3082,6 @@
    "s": "ofertas",
    "t": "2026-12-07T08:31:40.714981+00:00",
    "title": "medicube Collagen Jelly Cream",
-   "v": []
-  },
-  "B0DHG8XRVV": {
-   "c": "Proyectores",
-   "d": 40,
-   "e": "📽️",
-   "m": 722,
-   "p": 59.99,
-   "s": "busqueda",
-   "t": "2026-11-28T16:01:35.427705+00:00",
-   "title": "Proyector Portátil 2026 Upgraded 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4",
    "v": []
   },
   "B0DHSFHMJH": {
@@ -5356,6 +5358,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 18
+  "n": 19
  }
 }
