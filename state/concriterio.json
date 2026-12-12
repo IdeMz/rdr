@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T14:28:22.013931+00:00",
+ "next_at": "2026-12-12T14:40:55.984245+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4562,17 +4562,6 @@
    "title": "Cortina Luces Navidad Exterior Cortina Luces de Navidad Exterior Balcon 10M 400 LED Luz navidad Cascada Interior Adornos Navideños Decoración Home Decoration Guirnalda Christmas Light Hogar",
    "v": []
   },
-  "B0HD7BVQTP": {
-   "c": "Tablets",
-   "d": 50,
-   "e": "📲",
-   "m": 718,
-   "p": 49.99,
-   "s": "busqueda",
-   "t": "2026-11-28T14:01:37.305933+00:00",
-   "title": "Tablet Android, 7 Pulgadas Tablets, 64 GB ROM+1 TB, WiFi, GPS, BT 5.0, Táctil HD, TUV Certificación, Juegos Educativos, Control Parental, con Funda EVA, Azul",
-   "v": []
-  },
   "B0HD9Y8W59": {
    "c": "Monitores",
    "d": 38,
@@ -5262,7 +5251,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B004ISW5YY": {
    "t": "2026-12-11T17:31:02.574003+00:00",
