@@ -10,7 +10,7 @@
   "Barras de sonido": "2026-12-11T15:30:57.127787+00:00",
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
-  "Cafeteras": "2026-12-10T08:01:13.882157+00:00",
+  "Cafeteras": "2026-12-12T15:15:41.440485+00:00",
   "Café y cápsulas": "2026-12-11T14:30:57.749244+00:00",
   "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
@@ -32,7 +32,7 @@
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
-  "Impresoras": "2026-12-09T15:01:11.049517+00:00",
+  "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Jardín": "2026-12-11T10:30:56.959118+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
   "Lego": "2026-12-12T12:30:57.805764+00:00",
@@ -61,13 +61,13 @@
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
   "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
-  "Zapatillas": "2026-12-10T15:31:02.334108+00:00",
+  "Zapatillas": "2026-12-12T15:15:41.440485+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T15:15:36.123193+00:00",
+ "next_at": "2026-12-12T15:44:51.460971+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1168,6 +1168,19 @@
    "title": "PNY 64GB Pro Elite U3 V30 A1 microSDXC Tarjeta de Memoria Flash",
    "v": []
   },
+  "B07RDLPZ4B": {
+   "c": "Zapatillas",
+   "d": 37,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/71IPN5T2R+L._AC_UL320_.jpg",
+   "m": 1164,
+   "op": 150.0,
+   "p": 94.43,
+   "s": "ofertas",
+   "t": "2026-12-12T15:16:34.752744+00:00",
+   "title": "XA Pro 3d Zapatillas de Trail Running para Hombre",
+   "v": []
+  },
   "B07TD52VFP": {
    "c": "Gatos",
    "d": 21,
@@ -1586,17 +1599,6 @@
    "s": "ofertas",
    "t": "2026-12-11T10:31:30.927500+00:00",
    "title": "tectake® Conjunto Jardín de Ratán, Muebles Jardín Exterior 5 Sillones, 1 Mesa Cristal, 1 Caja Almacenamiento, Conjunto Terraza Resistente a la Intemperie, con Cojines, Estructura en Acero - Natural",
-   "v": []
-  },
-  "B08VJ2VH2J": {
-   "c": "Accesorios de coche",
-   "d": 34,
-   "e": "🚗",
-   "m": 720,
-   "p": 6.64,
-   "s": "ofertas",
-   "t": "2026-11-28T15:01:41.924532+00:00",
-   "title": "INIU Cargador Coche 60W, Carga RÁPIDA Cargador de Automóviles, Accesorios",
    "v": []
   },
   "B08WPRCV9Z": {
@@ -5271,6 +5273,10 @@
    "t": "2026-12-11T17:31:02.574003+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07J6JLW11": {
+   "t": "2026-12-12T15:15:41.440485+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07X5DGGMQ": {
    "t": "2026-12-12T07:01:07.215360+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5286,6 +5292,18 @@
  },
  "renew_day": "2026-12-12",
  "reserve": [
+  {
+   "a": "B0DGFJ25VH",
+   "c": "Zapatillas",
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/61SwmebkLPL._AC_UL320_.jpg",
+   "n": 257,
+   "op": 80.0,
+   "p": 47.99,
+   "r": 4.2,
+   "t": "2026-12-12T15:15:41.440485+00:00",
+   "title": "Men's Zapatilla Ultrarun 5 TR Running"
+  },
   {
    "a": "B0C5LRWM95",
    "c": "Periféricos",
@@ -5332,6 +5350,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 16
+  "n": 17
  }
 }
