@@ -1976,6 +1976,22 @@
     ]
    }
   },
+  "4044155051360": {
+   "a": "",
+   "t": "2026-12-12T20:45:41.473201+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Sennheiser Auriculares con Micrófono SC 260",
+     "Sennheiser SC 260 - Auriculares con micrófono"
+    ],
+    "nombre": [
+     "EPOS I SENNHEISER Adapt 165 USB-C II - Adapt 100 Series - Auriculares - en la Oreja - con Cable - Co",
+     "Venker Auriculares USB con micrófono para PC portátil, Auriculares Ajustables con cancelación de Rui",
+     "QD - Cable adaptador USB compatible con Plantronics QD (desconexión rápida), auriculares con cable a"
+    ]
+   }
+  },
   "4044155083446": {
    "a": "B00FXWK2HQ",
    "t": "2026-12-03T16:45:44.412720+00:00",
@@ -1987,6 +2003,13 @@
    "a": "B0794VJ2J1",
    "t": "2026-11-14T22:05:27.466329+00:00",
    "title": "KÄRCHER NT 30/1 Tact Te M Aspirador Multiuso en seco y húmedo, Elimina de Forma Segura los Polvos Respirables de Clase M, Gris",
+   "via": "ean"
+  },
+  "4061275222050": {
+   "a": "B0CRHWHTB3",
+   "t": "2026-12-12T20:45:41.473201+00:00",
+   "title": "MEDION P85333 Radio por Internet con Dab+ (WiFi, FM, Spotify Connect, Amazon Music, USB, Toma de Auriculares, AUX, Stereo Line-out Cinch, Temporizador de sueño)",
+   "v": 3,
    "via": "ean"
   },
   "4061275233445": {
@@ -10862,6 +10885,29 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46247662478": {
+   "ean": "4044155051360",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "EPOS Impact SC 260 Cable USB Diadema con micrófono Auriculares",
+   "pp_drop": 23,
+   "pp_median": 121.96,
+   "pp_price": 93.94,
+   "t": "2026-12-12T20:45:41.473201+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Sennheiser Auriculares con Micrófono SC 260",
+     "Sennheiser SC 260 - Auriculares con micrófono"
+    ],
+    "nombre": [
+     "EPOS I SENNHEISER Adapt 165 USB-C II - Adapt 100 Series - Auriculares - en la Oreja - con Cable - Co",
+     "Venker Auriculares USB con micrófono para PC portátil, Auriculares Ajustables con cancelación de Rui",
+     "QD - Cable adaptador USB compatible con Plantronics QD (desconexión rápida), auriculares con cable a"
+    ]
+   }
+  },
   "46256205688": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -11009,6 +11055,26 @@
      "CARGADOR ESP Cargador Corriente 9V Compatible con reemplazo para Altavoz Philips Fidelio DS3020/12 D"
     ]
    }
+  },
+  "46256206201": {
+   "ahorro_vs_amazon": -28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.95,
+   "amz_title": "MEDION P85333 Radio por Internet con Dab+ (WiFi, FM, Spotify Connect, Amazon Music, USB, Toma de Auriculares, AUX, Stereo Line-out Cinch, Temporizador de sueño)",
+   "asin": "B0CRHWHTB3",
+   "disponible": true,
+   "ean": "4061275222050",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 99.95 frente a 127.95",
+   "name": "Medion MD DAB+, FM WiFi, Bluetooth TFT 2,8 pulgadas Gris 89289 Radio por internet",
+   "pp_drop": 22,
+   "pp_median": 164.95,
+   "pp_price": 127.95,
+   "t": "2026-12-12T20:45:41.473201+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46265356492": {
    "ahorro_vs_amazon": 11,
@@ -13929,12 +13995,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 23,
+  "amazon_mas_barato": 24,
   "dudoso": 0,
-  "no_esta": 25,
+  "no_esta": 26,
   "oferta_real": 28,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T20:15:41.307128+00:00"
+ "updated": "2026-12-12T20:45:41.473201+00:00"
 }
