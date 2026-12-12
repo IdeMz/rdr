@@ -17,7 +17,7 @@
   "Ciclismo": "2026-12-12T07:30:54.552115+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-12T20:15:41.307128+00:00",
-  "Componentes PC": "2026-12-10T15:01:24.192749+00:00",
+  "Componentes PC": "2026-12-12T21:10:45.106959+00:00",
   "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
   "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T21:10:45.066274+00:00",
+ "next_at": "2026-12-12T21:36:49.225298+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1979,17 +1979,6 @@
    "title": "SanDisk 64 GB Extreme tarjeta de memoria microSDXC para drones y cámaras de acción+adaptador SD+RescuePRO Deluxe, hasta 170 MB/s, Clase A2 de rendimiento de las aplicaciones, UHS-I, Class 10, U3 y V30",
    "v": []
   },
-  "B09YYJWG4J": {
-   "c": "Afeitado y depilación",
-   "d": 47,
-   "e": "🪒",
-   "m": 732,
-   "p": 7.93,
-   "s": "ofertas",
-   "t": "2026-11-28T21:02:55.026908+00:00",
-   "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
-   "v": []
-  },
   "B09ZF2X1HP": {
    "c": "Freidoras de aire",
    "d": 50,
@@ -2850,6 +2839,19 @@
    "s": "ambas",
    "t": "2026-12-11T11:01:45.439859+00:00",
    "title": "Dreamzie - Edredón Cama 150 y 135 - Relleno Nórdico 4 Estaciones 220x240cm",
+   "v": []
+  },
+  "B0D7Q6BGW8": {
+   "c": "Componentes PC",
+   "d": 28,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71ldHlc3PJL._AC_UY218_.jpg",
+   "m": 1175,
+   "op": 22.36,
+   "p": 15.99,
+   "s": "ofertas",
+   "t": "2026-12-12T21:12:53.069699+00:00",
+   "title": "ELEGOO 3pcs Placa Nano pre-soldada con Cable USB, Placas Base Compatible con Arduino",
    "v": []
   },
   "B0D7ZVFSPW": {
@@ -5280,6 +5282,10 @@
    "t": "2026-12-12T07:01:07.215360+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BZD3BMZL": {
+   "t": "2026-12-12T21:10:45.106959+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DN5Y8SRT": {
    "t": "2026-12-12T19:45:40.764495+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5318,29 +5324,18 @@
    "r": 4.2,
    "t": "2026-12-12T19:45:40.764495+00:00",
    "title": "BLACK+DECKER Cortacésped eléctrico 1200W, Ancho de corte 32cm, Empuñadura engomada tipo bicicleta, Bolsa de 35L con indicador de llenado, Altura ajustable, BEMW451BH-QS"
-  },
-  {
-   "a": "B0FKNKD4L6",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71M6x9GHoUL._AC_UL320_.jpg",
-   "n": 214,
-   "op": 32.9,
-   "p": 27.9,
-   "r": 4.4,
-   "t": "2026-12-12T17:45:44.474341+00:00",
-   "title": "Cecotec Picadora Eléctrica TitanGlass 1000 Max. 500W, 4 Cuchillas Titanio, Pica, Trocea y Corta, ControlSpeed, Bol Cristal 1L, 2 Velocidades, Botón Pulso, Tapa a Presión, Regulable, Lavavajillas"
   }
  ],
  "store_skip": {
   "ae:1005012793691380": "2026-12-12T12:01:11.722337+00:00",
-  "pp:38559662465": "2026-12-11T21:01:13.244407+00:00",
+  "pp:45956991412": "2026-12-12T21:10:45.106959+00:00",
   "pp:46009647901": "2026-12-12T19:01:07.412476+00:00",
   "pp:46186023027": "2026-12-12T16:45:45.667886+00:00",
+  "pp:46186023354": "2026-12-12T21:10:45.106959+00:00",
   "pp:46239687438": "2026-12-12T12:01:11.722337+00:00",
   "pp:46239687461": "2026-12-12T14:01:03.393018+00:00",
   "pp:46256205896": "2026-12-12T14:01:03.393018+00:00",
-  "pp:46599139250": "2026-12-11T21:01:13.244407+00:00",
+  "pp:46599139250": "2026-12-12T21:10:45.106959+00:00",
   "pp:46599139704": "2026-12-12T12:01:11.722337+00:00",
   "pp:46599140263": "2026-12-12T14:01:03.393018+00:00",
   "pp:46599140266": "2026-12-12T16:45:45.667886+00:00",
@@ -5357,6 +5352,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 27
+  "n": 28
  }
 }
