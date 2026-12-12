@@ -40,7 +40,7 @@
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
   "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
-  "Monitores": "2026-12-11T07:01:17.894000+00:00",
+  "Monitores": "2026-12-12T19:01:07.412476+00:00",
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T18:55:40.559763+00:00",
+ "next_at": "2026-12-12T19:27:30.099600+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3360,6 +3360,19 @@
    "title": "HUTT S7 Robot Limpiacristales 6500Pa Pulverización Automática",
    "v": []
   },
+  "B0F1YWFNBT": {
+   "c": "Monitores",
+   "d": 23,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/613VQyejdaL._AC_UL320_.jpg",
+   "m": 1171,
+   "op": 89.0,
+   "p": 68.9,
+   "s": "busqueda",
+   "t": "2026-12-12T19:02:04.728664+00:00",
+   "title": "AOC 24B31H Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, (1920x1080 HDMI 1x 1.4) Negro",
+   "v": []
+  },
   "B0F1ZXKZ17": {
    "c": "Salud",
    "d": 14,
@@ -5254,10 +5267,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00NLBGD1A": {
    "t": "2026-12-12T07:01:07.215360+00:00",
@@ -5273,6 +5283,10 @@
   },
   "B07X5DGGMQ": {
    "t": "2026-12-12T07:01:07.215360+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GTR33L2Y": {
+   "t": "2026-12-12T19:01:07.412476+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HNMZHTV4": {
@@ -5293,23 +5307,12 @@
    "r": 4.4,
    "t": "2026-12-12T17:45:44.474341+00:00",
    "title": "Cecotec Picadora Eléctrica TitanGlass 1000 Max. 500W, 4 Cuchillas Titanio, Pica, Trocea y Corta, ControlSpeed, Bol Cristal 1L, 2 Velocidades, Botón Pulso, Tapa a Presión, Regulable, Lavavajillas"
-  },
-  {
-   "a": "B0HHJ8F3ZC",
-   "c": "Limpieza del hogar",
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71gWwhrX+UL._AC_UL320_.jpg",
-   "n": 662,
-   "op": 69.99,
-   "p": 47.15,
-   "r": 4.5,
-   "t": "2026-12-12T15:45:46.472520+00:00",
-   "title": "Limpiador de Vapor con Calentamiento Rápido en 10 s, Pantalla Táctil"
   }
  ],
  "store_skip": {
   "ae:1005012793691380": "2026-12-12T12:01:11.722337+00:00",
   "pp:38559662465": "2026-12-11T21:01:13.244407+00:00",
+  "pp:46009647901": "2026-12-12T19:01:07.412476+00:00",
   "pp:46186023027": "2026-12-12T16:45:45.667886+00:00",
   "pp:46239687438": "2026-12-12T12:01:11.722337+00:00",
   "pp:46239687461": "2026-12-12T14:01:03.393018+00:00",
@@ -5319,7 +5322,9 @@
   "pp:46599140263": "2026-12-12T14:01:03.393018+00:00",
   "pp:46599140266": "2026-12-12T16:45:45.667886+00:00",
   "pp:46599140269": "2026-12-12T16:45:45.667886+00:00",
-  "pp:46599140675": "2026-12-12T12:01:11.722337+00:00"
+  "pp:46599140675": "2026-12-12T12:01:11.722337+00:00",
+  "pp:46599142702": "2026-12-12T19:01:07.412476+00:00",
+  "pp:46599144926": "2026-12-12T19:01:07.412476+00:00"
  },
  "summary_day": "2026-12-11",
  "tg_offset": 511048286,
@@ -5329,6 +5334,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 23
+  "n": 24
  }
 }
