@@ -23,7 +23,7 @@
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-11T13:01:09.440832+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
-  "Droguería": "2026-12-11T08:30:59.073178+00:00",
+  "Droguería": "2026-12-12T13:30:54.337046+00:00",
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
   "Fotografía": "2026-12-12T07:01:07.215360+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T13:27:05.114326+00:00",
+ "next_at": "2026-12-12T13:58:51.652380+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2731,6 +2731,19 @@
    "title": "NYX PROFESSIONAL MAKEUP Rubor en polvo Buttermelt, resistente a la decoloración y a la transferencia, hasta 12 horas de uso, fórmula vegana - Feeling Butta",
    "v": []
   },
+  "B0CZ7GFP9C": {
+   "c": "Droguería",
+   "d": 43,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/81tIsE-KoHL._AC_UL320_.jpg",
+   "m": 1161,
+   "op": 34.99,
+   "p": 19.99,
+   "s": "ambas",
+   "t": "2026-12-12T13:31:25.335993+00:00",
+   "title": "Fairy Platinum Cápsulas Lavavajillas Para Máquina Limón, 126 Cápsulas",
+   "v": []
+  },
   "B0CZXWGK79": {
    "c": "eReaders",
    "d": 22,
@@ -3573,17 +3586,6 @@
    "s": "ofertas",
    "t": "2026-12-06T19:46:22.037168+00:00",
    "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
-   "v": []
-  },
-  "B0FHHDZ5X4": {
-   "c": "Ciclismo",
-   "d": 34,
-   "e": "🚴",
-   "m": 716,
-   "p": 23.23,
-   "s": "ofertas",
-   "t": "2026-11-28T13:01:40.561061+00:00",
-   "title": "CIRYCASE Luz Bicicleta Potente LED, 3+6 Modos & USB Recargable",
    "v": []
   },
   "B0FJ8JD13T": {
@@ -5344,6 +5346,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 13
+  "n": 14
  }
 }
