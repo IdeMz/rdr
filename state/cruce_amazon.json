@@ -7966,28 +7966,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45626822202": {
-   "ean": "6959422615818",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "JMGO PicoPlay+ 1080p Full HD 450 ISO Lúmenes DLP LED Google TV WiFi 5 Bluetooth 5.4 altavoz 10W Proyector",
-   "pp_drop": 29,
-   "pp_median": 418.95,
-   "pp_price": 297.95,
-   "t": "2026-11-28T17:30:55.422804+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "JMGO N1S 4K Proyector Portatil, Triple Laser, 1700 ISO Lumens, Google TV",
-     "JMGO N3 Ultimate 4K Proyector Triple Láser, 5800 lúmenes ISO, Google TV",
-     "JMGO N1S Ultimate Proyector 4K Triple Laser 3300 ISO Lúmenes, GTV, Netflix"
-    ]
-   }
-  },
   "45626822206": {
    "ahorro_vs_amazon": -3,
    "amz_low30": null,
@@ -8568,7 +8546,7 @@
    "pp_drop": 24,
    "pp_median": 500.95,
    "pp_price": 378.95,
-   "t": "2026-12-10T17:31:00.722973+00:00",
+   "t": "2026-12-12T17:45:44.474341+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12190,11 +12168,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "772294 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "779808 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-12T11:31:07.263935+00:00",
+   "t": "2026-12-12T17:45:44.474341+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13823,5 +13801,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T17:15:41.769359+00:00"
+ "updated": "2026-12-12T17:45:44.474341+00:00"
 }

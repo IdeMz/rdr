@@ -53,7 +53,7 @@
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-11T18:30:59.266943+00:00",
-  "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
+  "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Salud": "2026-12-12T08:01:07.222900+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T17:40:57.635904+00:00",
+ "next_at": "2026-12-12T18:15:07.920866+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3708,17 +3708,6 @@
    "title": "LEGO Botanicals Margaritas 11508",
    "v": []
   },
-  "B0FRFQC6PT": {
-   "c": "Fotografía",
-   "d": 27,
-   "e": "📷",
-   "m": 725,
-   "p": 58.51,
-   "s": "ambas",
-   "t": "2026-11-28T17:31:35.329887+00:00",
-   "title": "Apexcam M90 Cámara Deportiva 4K64MP con 64GB Tarjeta y Pantalla Táctil EIS",
-   "v": []
-  },
   "B0FRMC8FLH": {
    "c": "Tablets",
    "d": 39,
@@ -4139,6 +4128,19 @@
    "s": "ambas",
    "t": "2026-12-08T17:11:13.560088+00:00",
    "title": "Anker eufy C37 cámara vigilancia WiFi Exterior Solar 2K, Cobertura de 360°",
+   "v": []
+  },
+  "B0GPRPFCNW": {
+   "c": "Robots de cocina",
+   "d": 23,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/718Jh+4F8zL._AC_UY218_.jpg",
+   "m": 1169,
+   "op": 219.99,
+   "p": 169.99,
+   "s": "ofertas",
+   "t": "2026-12-12T17:46:20.923595+00:00",
+   "title": "Bosch, Picadora de carne, MultiPower Serie 8, 500W, MFWS840M",
    "v": []
   },
   "B0GQ3FLTL5": {
@@ -5265,20 +5267,12 @@
  },
  "problem": {},
  "rejected": {
-  "B004ISW5YY": {
-   "t": "2026-12-11T17:31:02.574003+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00NLBGD1A": {
    "t": "2026-12-12T07:01:07.215360+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00WN2BY7G": {
-   "t": "2026-12-11T17:31:02.574003+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07D37PQGL": {
-   "t": "2026-12-11T17:31:02.574003+00:00",
+  "B078J7JXKT": {
+   "t": "2026-12-12T17:45:44.474341+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07J6JLW11": {
@@ -5300,6 +5294,18 @@
  },
  "renew_day": "2026-12-12",
  "reserve": [
+  {
+   "a": "B0FKNKD4L6",
+   "c": "Robots de cocina",
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/71M6x9GHoUL._AC_UL320_.jpg",
+   "n": 214,
+   "op": 32.9,
+   "p": 27.9,
+   "r": 4.4,
+   "t": "2026-12-12T17:45:44.474341+00:00",
+   "title": "Cecotec Picadora Eléctrica TitanGlass 1000 Max. 500W, 4 Cuchillas Titanio, Pica, Trocea y Corta, ControlSpeed, Bol Cristal 1L, 2 Velocidades, Botón Pulso, Tapa a Presión, Regulable, Lavavajillas"
+  },
   {
    "a": "B0HHJ8F3ZC",
    "c": "Limpieza del hogar",
@@ -5323,18 +5329,6 @@
    "r": 4.2,
    "t": "2026-12-12T15:15:41.440485+00:00",
    "title": "Men's Zapatilla Ultrarun 5 TR Running"
-  },
-  {
-   "a": "B0C5LRWM95",
-   "c": "Periféricos",
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/71DzLjN1LNL._AC_UL320_.jpg",
-   "n": 17900,
-   "op": 7.99,
-   "p": 5.23,
-   "r": 4.4,
-   "t": "2026-12-12T14:45:41.951985+00:00",
-   "title": "cimetech Alfombrilla Ratón,Mouse Pad,Fibra Extrafina Alfombrilla para Computadora con Base de Goma Antideslizante, para Ratón con Cable o Inalámbrico PC/Mac, 23x18x0.1cm, Ultradelgado Negro"
   }
  ],
  "store_skip": {
@@ -5359,6 +5353,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 21
+  "n": 22
  }
 }
