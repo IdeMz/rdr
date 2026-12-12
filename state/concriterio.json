@@ -31,7 +31,7 @@
   "Gatos": "2026-12-12T10:31:00.975637+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
-  "Iluminación": "2026-12-09T20:45:44.258074+00:00",
+  "Iluminación": "2026-12-12T21:40:39.947449+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T21:36:49.225298+00:00",
+ "next_at": "2026-12-12T22:09:58.519560+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2306,6 +2306,19 @@
    "title": "B-Out, Mochila Escolar Unisex",
    "v": []
   },
+  "B0C3BC4QG2": {
+   "c": "Iluminación",
+   "d": 38,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/711p9Q6p0vL._AC_UL320_.jpg",
+   "m": 1176,
+   "op": 17.59,
+   "p": 10.99,
+   "s": "busqueda",
+   "t": "2026-12-12T21:41:14.859005+00:00",
+   "title": "Gritin 19 LED Luz de Lectura, Lámpara de Lectura Recargable, 360° Flexible",
+   "v": []
+  },
   "B0C6MBLKZZ": {
    "c": "Higiene personal",
    "d": 31,
@@ -4077,17 +4090,6 @@
    "title": "Samsung TV Full HD F6005 32\" Smart TV, emite contenidos en UHD 4K",
    "v": []
   },
-  "B0GJ5XWH52": {
-   "c": "Colchones y almohadas",
-   "d": 23,
-   "e": "🛏️",
-   "m": 733,
-   "p": 145.75,
-   "s": "ofertas",
-   "t": "2026-11-28T21:31:43.841937+00:00",
-   "title": "BedStory Colchón Híbrido 150x200 cm con Muelles Ensacados, Altura 31 cm",
-   "v": []
-  },
   "B0GJ6VM6TR": {
    "c": "Monitores",
    "d": 17,
@@ -5302,6 +5304,18 @@
  "renew_day": "2026-12-12",
  "reserve": [
   {
+   "a": "B09TZZXSK2",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/61tMcODA8VL._AC_UL320_.jpg",
+   "n": 3300,
+   "op": 89.99,
+   "p": 53.99,
+   "r": 4.6,
+   "t": "2026-12-12T21:40:39.947449+00:00",
+   "title": "Govee Lámpara de Pie LED, RGBIC Lámpara Regulable 2700-6500K, Color Negro"
+  },
+  {
    "a": "B07QMQVH58",
    "c": "Colchones y almohadas",
    "e": "🛏️",
@@ -5342,6 +5356,7 @@
   "pp:46599140269": "2026-12-12T16:45:45.667886+00:00",
   "pp:46599140675": "2026-12-12T12:01:11.722337+00:00",
   "pp:46599142702": "2026-12-12T19:01:07.412476+00:00",
+  "pp:46599144473": "2026-12-12T21:40:39.947449+00:00",
   "pp:46599144926": "2026-12-12T19:01:07.412476+00:00"
  },
  "summary_day": "2026-12-11",
@@ -5352,6 +5367,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 28
+  "n": 29
  }
 }
