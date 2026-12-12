@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
   "Accesorios de móvil": "2026-12-10T16:01:11.948999+00:00",
   "Afeitado y depilación": "2026-12-10T19:34:23.311836+00:00",
-  "Almacenamiento": "2026-12-08T08:01:06.723131+00:00",
+  "Almacenamiento": "2026-12-12T08:30:55.598707+00:00",
   "Altavoces": "2026-12-11T18:01:06.116732+00:00",
   "Aspiradoras": "2026-12-11T16:31:01.022005+00:00",
   "Auriculares": "2026-12-10T10:30:54.616452+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T08:28:40.235604+00:00",
+ "next_at": "2026-12-12T08:57:13.438377+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -628,17 +628,6 @@
    "s": "ofertas",
    "t": "2026-11-29T15:32:51.281769+00:00",
    "title": "Russell Hobbs Hervidor Eléctrico Retro Negro, 1,7L, 2400W,  21671-70",
-   "v": []
-  },
-  "B01J9LPTFG": {
-   "c": "Pequeño electrodoméstico",
-   "d": 47,
-   "e": "🍞",
-   "m": 706,
-   "p": 25.51,
-   "s": "ambas",
-   "t": "2026-11-28T08:01:40.165088+00:00",
-   "title": "Russell Hobbs Tostadora Retro Roja, 2 Ranuras Anchas, 1100W, 21680-56",
    "v": []
   },
   "B01KHILJ5O": {
@@ -3264,6 +3253,19 @@
    "title": "LEGO Star Wars Pack de Combate: Soldados Clon del 327 Cuerpo Estelar 75431",
    "v": []
   },
+  "B0DWFMD52T": {
+   "c": "Almacenamiento",
+   "d": 28,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/71jw0TILnsL._AC_UL320_.jpg",
+   "m": 1151,
+   "op": 302.99,
+   "p": 218.89,
+   "s": "busqueda",
+   "t": "2026-12-12T08:31:24.711217+00:00",
+   "title": "Samsung 9100 PRO SSD Interno, 1 TB, PCIe 5.0 x4, NVMe 2.0, M.2 2280",
+   "v": []
+  },
   "B0DWRGRBQG": {
    "c": "",
    "d": 0,
@@ -5317,6 +5319,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 3
+  "n": 4
  }
 }
