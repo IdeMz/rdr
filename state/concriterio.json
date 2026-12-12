@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T19:27:30.099600+00:00",
+ "next_at": "2026-12-12T19:41:01.899135+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4591,17 +4591,6 @@
    "title": "Cortina Luces Navidad Exterior Cortina Luces de Navidad Exterior Balcon 10M 400 LED Luz navidad Cascada Interior Adornos Navideños Decoración Home Decoration Guirnalda Christmas Light Hogar",
    "v": []
   },
-  "B0HD9Y8W59": {
-   "c": "Monitores",
-   "d": 38,
-   "e": "🖥️",
-   "m": 728,
-   "p": 159.99,
-   "s": "ofertas",
-   "t": "2026-11-28T19:03:00.558449+00:00",
-   "title": "KOORUI Monitor 32 Pulgadas 4k UHD 60Hz Pantalla PC Altavoces Integrados",
-   "v": []
-  },
   "B0HF7TWV46": {
    "c": "Smartwatch",
    "d": 27,
@@ -5267,7 +5256,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00NLBGD1A": {
    "t": "2026-12-12T07:01:07.215360+00:00",
