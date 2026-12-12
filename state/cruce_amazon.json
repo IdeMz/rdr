@@ -1353,6 +1353,19 @@
    "v": 3,
    "via": "ean"
   },
+  "0840493615165": {
+   "a": "",
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Moto Watch Premium Silver + Herbal Garden"
+    ],
+    "nombre": [
+     "Blackview Smartwatch, Llamadas Bluetooth, Pantalla AMOLED de 1.43 Pulgadas, SpO2/Pulsómetro/Monitor "
+    ]
+   }
+  },
   "0843367134168": {
    "a": "B0DJC6KPJJ",
    "t": "2026-11-27T01:50:42.494749+00:00",
@@ -3841,6 +3854,13 @@
     ]
    }
   },
+  "6934663605965": {
+   "a": "B0F667DLVX",
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "title": "AGM M10 Flip 4g Black - Rugerizado - Móvil 2.4\"",
+   "v": 3,
+   "via": "ean"
+  },
   "6934911796315": {
    "a": "B0DZ1SLF67",
    "t": "2026-11-29T19:30:54.559292+00:00",
@@ -5404,6 +5424,13 @@
    "a": "B08GMBX8XX",
    "t": "2026-11-19T17:01:09.614407+00:00",
    "title": "WP RWA-06604 Armario Mural 6U",
+   "v": 3,
+   "via": "ean"
+  },
+  "8052742553896": {
+   "a": "B0BLM5V3KQ",
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "title": "Celly, Auriculares inalámbricos Speed, línea Sparco, Auriculares Gaming Over Ear, con diseño Funcional y Diadema Ajustable, micrófono Incorporado y Control Remo",
    "v": 3,
    "via": "ean"
   },
@@ -7312,6 +7339,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "44002890341": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 56.95,
+   "amz_title": "AGM M10 Flip 4g Black - Rugerizado - Móvil 2.4\"",
+   "asin": "B0F667DLVX",
+   "disponible": true,
+   "ean": "6934663605965",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 56.95 frente a 56.99",
+   "name": "AGM M10 4G Rugged 2,4 pulgadas 1200mAh Móvil básico",
+   "pp_drop": 29,
+   "pp_median": 79.99,
+   "pp_price": 56.99,
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "44246461457": {
    "ahorro_vs_amazon": 13,
    "amz_low30": 299.0,
@@ -7573,6 +7620,26 @@
    "t": "2026-12-10T16:30:54.831585+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45235458355": {
+   "ean": "0840493615165",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Motorola Moto Watch 2 Plata 1,43 pulgadas AMOLED GPS 13 días 1ATM",
+   "pp_drop": 26,
+   "pp_median": 120.95,
+   "pp_price": 88.95,
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Moto Watch Premium Silver + Herbal Garden"
+    ],
+    "nombre": [
+     "Blackview Smartwatch, Llamadas Bluetooth, Pantalla AMOLED de 1.43 Pulgadas, SpO2/Pulsómetro/Monitor "
+    ]
+   }
   },
   "45283480475": {
    "ahorro_vs_amazon": 17,
@@ -8823,6 +8890,26 @@
    "t": "2026-12-11T17:01:09.310813+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46009647901": {
+   "ahorro_vs_amazon": 42,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 54.9,
+   "amz_title": "Celly, Auriculares inalámbricos Speed, línea Sparco, Auriculares Gaming Over Ear, con diseño Funcional y Diadema Ajustable, micrófono Incorporado y Control Remo",
+   "asin": "B0BLM5V3KQ",
+   "disponible": true,
+   "ean": "8052742553896",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "42 % por debajo del habitual en Amazon (54.90)",
+   "name": "Celly Sparco SPWHEADPHONE Speed Rainbow LED 15h Auriculares gaming inalámbricos",
+   "pp_drop": 34,
+   "pp_median": 48.46,
+   "pp_price": 31.94,
+   "t": "2026-12-12T02:20:31.432512+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46009647929": {
    "ahorro_vs_amazon": 15,
@@ -13603,14 +13690,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T02:05:28.545673+00:00",
+ "night_at": "2026-12-12T02:20:31.432512+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 21,
   "dudoso": 0,
-  "no_esta": 21,
-  "oferta_real": 28,
+  "no_esta": 22,
+  "oferta_real": 29,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-12T02:05:28.545673+00:00"
+ "updated": "2026-12-12T02:20:31.432512+00:00"
 }
