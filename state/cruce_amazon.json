@@ -1122,6 +1122,13 @@
    "title": "HP ProBook 450 G7 Ordenador portátil de Negocios, 15,6 Pulgadas FHD (1920x1080), Intel Core i5-10210U, 16 GB de RAM, 512 GB SSD, Teclado QWERTY, Windows 11 Pro ",
    "via": "nombre"
   },
+  "0829686005181": {
+   "a": "B0893P5JGN",
+   "t": "2026-12-12T19:45:40.764495+00:00",
+   "title": "Western Digital 8TB HGST Ultrastar DC HC320 HUS728T8TALE6L4 * Ent.",
+   "v": 3,
+   "via": "modelo"
+  },
   "0840006616214": {
    "a": "B083JL8CLF",
    "t": "2026-11-19T12:05:32.674217+00:00",
@@ -5737,6 +5744,13 @@
    "title": "Aiwa WHF-880: Auriculares Inalámbricos RF con PLL, de Diadema para TVs",
    "via": "ean"
   },
+  "8435256897784": {
+   "a": "B09LVDTHLT",
+   "t": "2026-12-12T19:45:40.764495+00:00",
+   "title": "Aiwa WHF-930D Auriculares TV Inalámbricos, Supraaurales HiFi con Conexión óptica. Transmisión Inalámbrica por RF, Selector de 3 Canales, Completamente Recargabl",
+   "v": 3,
+   "via": "ean"
+  },
   "8435484021807": {
    "a": "B0BQ13VH9S",
    "t": "2026-11-14T09:55:29.061293+00:00",
@@ -6699,26 +6713,6 @@
    "t": "2026-12-02T08:01:05.618309+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "37690389189": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 38.29,
-   "amz_title": "Batidora de Vaso Blaupunkt BP4002 Negro 1000 W",
-   "asin": "B09VQPNJR4",
-   "disponible": true,
-   "ean": "8436533796677",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (38.29)",
-   "name": "Blaupunkt BP4002 1000W Batidora de vaso",
-   "pp_drop": 34,
-   "pp_median": 50.24,
-   "pp_price": 32.95,
-   "t": "2026-11-28T19:30:53.919598+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "38123582600": {
    "ahorro_vs_amazon": -22,
@@ -9062,6 +9056,26 @@
    "t": "2026-11-30T06:20:32.595794+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46034946288": {
+   "ahorro_vs_amazon": 3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.9,
+   "amz_title": "Aiwa WHF-930D Auriculares TV Inalámbricos, Supraaurales HiFi con Conexión óptica. Transmisión Inalámbrica por RF, Selector de 3 Canales, Completamente Recargabl",
+   "asin": "B09LVDTHLT",
+   "disponible": true,
+   "ean": "8435256897784",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 69.90 frente a 67.95",
+   "name": "Aiwa WHF-930D con base de carga Diadema RF 15h Auriculares inalámbricos",
+   "pp_drop": 26,
+   "pp_median": 91.95,
+   "pp_price": 67.95,
+   "t": "2026-12-12T19:45:40.764495+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46034946289": {
    "ahorro_vs_amazon": -7,
@@ -11947,6 +11961,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599141427": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 573.18,
+   "amz_title": "Western Digital 8TB HGST Ultrastar DC HC320 HUS728T8TALE6L4 * Ent.",
+   "asin": "B0893P5JGN",
+   "disponible": true,
+   "ean": "0829686005181",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (573.18)",
+   "name": "WD Ultrastar DC HC320 8TB Gris SATA III 3,5 pulgadas 7200rpm Disco duro",
+   "pp_drop": 18,
+   "pp_median": 544.95,
+   "pp_price": 445.95,
+   "t": "2026-12-12T19:45:40.764495+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599141531": {
    "ahorro_vs_amazon": 1,
    "amz_low30": null,
@@ -13821,12 +13855,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 0,
   "no_esta": 24,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T19:01:07.412476+00:00"
+ "updated": "2026-12-12T19:45:40.764495+00:00"
 }
