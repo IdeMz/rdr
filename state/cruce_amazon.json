@@ -464,6 +464,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0198415001658": {
+   "a": "B0DSQ4L7VK",
+   "t": "2026-12-12T02:05:28.545673+00:00",
+   "title": "Hyperx Pulsefire Saga Pro - Ratón Gaming inalámbrico Modular RGB, Peso 72g, batería 90h, 4K, Sensor 26K, OMEN Instant Pair, 6 Botones, Color Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0198415435569": {
    "a": "B0F6NYQTJP",
    "t": "2026-12-03T11:30:54.267322+00:00",
@@ -913,6 +920,13 @@
    "a": "B0G2LRC883",
    "t": "2026-11-18T02:20:29.775184+00:00",
    "title": "WiiM Sound Lite, altavoz inteligente multiroom inalámbrico, Blanco",
+   "v": 3,
+   "via": "ean"
+  },
+  "0745883898244": {
+   "a": "B0DM9QZKJJ",
+   "t": "2026-12-12T02:05:28.545673+00:00",
+   "title": "Belkin SoundForm Isolate Auriculares Inalámbricos Bluetooth con Cancelación de Ruido Activa Híbrida, Cascos inalámbricos con micrófono, 60 Horas de autonomía, A",
    "v": 3,
    "via": "ean"
   },
@@ -7601,6 +7615,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "45368123297": {
+   "ahorro_vs_amazon": -126,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 49.99,
+   "amz_title": "Hyperx Pulsefire Saga Pro - Ratón Gaming inalámbrico Modular RGB, Peso 72g, batería 90h, 4K, Sensor 26K, OMEN Instant Pair, 6 Botones, Color Negro",
+   "asin": "B0DSQ4L7VK",
+   "disponible": true,
+   "ean": "0198415001658",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 49.99 frente a 112.95",
+   "name": "HyperX Pulsefire Saga Pro 26000 DPI RGB 6 botones Bluetooth + 2.4GHz 72 g Ratón gaming inalámbrico",
+   "pp_drop": 25,
+   "pp_median": 151.0,
+   "pp_price": 112.95,
+   "t": "2026-12-12T02:05:28.545673+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45403202074": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8430,11 +8464,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1620747 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1643072 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-11T20:01:09.064699+00:00",
+   "t": "2026-12-12T02:05:28.545673+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12635,6 +12669,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144655": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": 34.99,
+   "amz_median": 37.99,
+   "amz_price": 34.99,
+   "amz_title": "Belkin SoundForm Isolate Auriculares Inalámbricos Bluetooth con Cancelación de Ruido Activa Híbrida, Cascos inalámbricos con micrófono, 60 Horas de autonomía, A",
+   "asin": "B0DM9QZKJJ",
+   "disponible": true,
+   "ean": "0745883898244",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 34.99 frente a 39.95",
+   "name": "Auriculares Belkin SoundForm Isolate Cancelación de Ruido Bluetooth Negro AUD008HQBK",
+   "pp_drop": 32,
+   "pp_median": 58.95,
+   "pp_price": 39.95,
+   "t": "2026-12-12T02:05:28.545673+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144863": {
    "ahorro_vs_amazon": 57,
    "amz_low30": null,
@@ -13549,14 +13603,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T01:50:30.359268+00:00",
+ "night_at": "2026-12-12T02:05:28.545673+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 20,
   "dudoso": 0,
   "no_esta": 21,
   "oferta_real": 28,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-12T01:50:30.359268+00:00"
+ "updated": "2026-12-12T02:05:28.545673+00:00"
 }
