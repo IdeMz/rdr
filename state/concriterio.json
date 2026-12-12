@@ -42,7 +42,7 @@
   "Mochilas y maletas": "2026-12-11T12:31:00.771648+00:00",
   "Monitores": "2026-12-11T07:01:17.894000+00:00",
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
-  "Nutrición deportiva": "2026-12-10T18:01:14.851400+00:00",
+  "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Patinetes": "2026-12-11T20:01:09.064699+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T10:56:02.641317+00:00",
+ "next_at": "2026-12-12T11:29:42.246239+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -290,6 +290,19 @@
    "s": "ofertas",
    "t": "2026-12-11T12:32:07.775865+00:00",
    "title": "PADDED PAK'R Mochila, 24 L - Sunday Grey (Gris)",
+   "v": []
+  },
+  "B0057DVWYI": {
+   "c": "Nutrición deportiva",
+   "d": 24,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71YWIHMAE9L._AC_UL320_.jpg",
+   "m": 1156,
+   "op": 50.9,
+   "p": 38.43,
+   "s": "busqueda",
+   "t": "2026-12-12T11:01:55.107782+00:00",
+   "title": "ESN Designer Whey Protein, Vainilla, 1 kg",
    "v": []
   },
   "B005I5M2F8": {
@@ -2882,17 +2895,6 @@
    "title": "Asmodee Monkey Palace: Un Juego de Mesa de Lego, Juego Divertido",
    "v": []
   },
-  "B0D92CZC7Z": {
-   "c": "Cafeteras",
-   "d": 43,
-   "e": "☕",
-   "m": 711,
-   "p": 74.0,
-   "s": "busqueda",
-   "t": "2026-11-28T10:31:34.855879+00:00",
-   "title": "KRUPS Authentic, Cafetera Espresso Manual, Depósito de 2L, Inox",
-   "v": []
-  },
   "B0D9C3P46P": {
    "c": "Componentes PC",
    "d": 45,
@@ -5278,6 +5280,18 @@
  "renew_day": "2026-12-12",
  "reserve": [
   {
+   "a": "B0CV59P2WD",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71Wd-Osbm2L._AC_UL320_.jpg",
+   "n": 83,
+   "op": 44.9,
+   "p": 26.6,
+   "r": 4.2,
+   "t": "2026-12-12T11:01:15.896053+00:00",
+   "title": "Beverly HYDRO PROTEIN – Proteína Hidrolizada de Suero con DigeZyme® y Tolerase® | 29 g Proteína por Ración | 1 kg (28 Servicios) | Alta Digestibilidad (Piña)"
+  },
+  {
    "a": "B08V5JKDPM",
    "c": "Suplementos",
    "e": "💊",
@@ -5304,13 +5318,13 @@
   "pp:46599140269": "2026-12-11T14:01:10.344065+00:00"
  },
  "summary_day": "2026-12-11",
- "tg_offset": 511048278,
+ "tg_offset": 511048286,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 8
+  "n": 9
  }
 }
