@@ -1578,6 +1578,13 @@
    "v": 3,
    "via": "ean"
   },
+  "195950610123": {
+   "a": "B0FQFQJ7RP",
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "title": "Apple Watch Ultra 3 GPS + Cellular, reloj prémium para running y multideporte con caja de titanio resistente de 49 mm y Correa Loop Alpine negra - Talla S. Moni",
+   "v": 3,
+   "via": "ean"
+  },
   "195950610383": {
    "a": "B0FQGL21SH",
    "t": "2026-11-30T19:01:07.068372+00:00",
@@ -3361,6 +3368,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5707119059206": {
+   "a": "B0DFX34VNZ",
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "title": "SteelSeries Arctis GameBuds™ - Auriculares Gaming Inalámbricos para PlayStation - 2,4 GHz + BT5.3 - Modo ANC/Transparencia - Resistencia al Agua IP55-40 Horas d",
+   "v": 3,
+   "via": "ean"
+  },
   "5707119059534": {
    "a": "B0F5GKLH1P",
    "t": "2026-11-18T01:35:20.319820+00:00",
@@ -4645,6 +4659,13 @@
    "title": "Linsoul Kiwi Ears Cadenza Controlador Dinámico de Berlilio de 10Mm IEM",
    "v": 3,
    "via": "ean"
+  },
+  "6975715190008": {
+   "a": "B0BG7B6Z5J",
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "title": "Android TV Box KM2 Plus Android 11.0 Amlogic S905X4-B 2GB RAM 16GB ROM 2.4G & 5G WiFi BT5.0 USB 3.0 Soporta HDR10+, HDR10, H.265, Prime Video 4K HDR Box (Negro)",
+   "v": 3,
+   "via": "modelo"
   },
   "6975755967486": {
    "a": "",
@@ -7285,6 +7306,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "44787551166": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Android TV Box KM2 Plus Android 11.0 Amlogic S905X4-B 2GB RAM 16GB ROM 2.4G & 5G WiFi BT5.0 USB 3.0 Soporta HDR10+, HDR10, H.265, Prime Video 4K HDR Box (Negro)",
+   "asin": "B0BG7B6Z5J",
+   "disponible": true,
+   "ean": "6975715190008",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Mecool KM2 Plus 2GB/16GB Android 11 4K WiFi doble banda Bluetooth S905X4-B TV Box",
+   "pista": "1447268 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 27,
+   "pp_median": 149.0,
+   "pp_price": 109.0,
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "44863297596": {
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
@@ -8534,6 +8576,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "45992962794": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 799.0,
+   "amz_title": "Apple Watch Ultra 3 GPS + Cellular, reloj prémium para running y multideporte con caja de titanio resistente de 49 mm y Correa Loop Alpine negra - Talla S. Moni",
+   "asin": "B0FQFQJ7RP",
+   "disponible": true,
+   "ean": "195950610123",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 799.00 frente a 781.95",
+   "name": "Apple Watch Ultra 3 49mm GPS + Cellular Negro NFC 72h Titanio",
+   "pp_drop": 19,
+   "pp_median": 966.95,
+   "pp_price": 781.95,
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45992963498": {
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
@@ -8698,6 +8760,26 @@
    "t": "2026-11-30T06:20:32.595794+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46034946289": {
+   "ahorro_vs_amazon": -7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 119.99,
+   "amz_title": "SteelSeries Arctis GameBuds™ - Auriculares Gaming Inalámbricos para PlayStation - 2,4 GHz + BT5.3 - Modo ANC/Transparencia - Resistencia al Agua IP55-40 Horas d",
+   "asin": "B0DFX34VNZ",
+   "disponible": true,
+   "ean": "5707119059206",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 119.99 frente a 127.95",
+   "name": "SteelSeries Arctis GameBuds para PS5 Blanco ANC Bluetooth 5.3 40h IP55 Auriculares gaming inalámbricos",
+   "pp_drop": 26,
+   "pp_median": 172.95,
+   "pp_price": 127.95,
+   "t": "2026-12-12T01:05:24.861363+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46071185323": {
    "ahorro_vs_amazon": null,
@@ -13184,14 +13266,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T00:50:34.183545+00:00",
+ "night_at": "2026-12-12T01:05:24.861363+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 18,
   "oferta_real": 27,
   "pvpr_inflado": 7,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-12T00:50:34.183545+00:00"
+ "updated": "2026-12-12T01:05:24.861363+00:00"
 }
