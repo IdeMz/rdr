@@ -47,7 +47,7 @@
   "Patinetes": "2026-12-11T20:01:09.064699+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
-  "Periféricos": "2026-12-09T14:01:05.978654+00:00",
+  "Periféricos": "2026-12-12T14:45:41.951985+00:00",
   "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T14:40:55.984245+00:00",
+ "next_at": "2026-12-12T15:15:36.123193+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -957,6 +957,19 @@
    "s": "ambas",
    "t": "2026-12-07T13:31:37.748491+00:00",
    "title": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K, Negro",
+   "v": []
+  },
+  "B07D93JK17": {
+   "c": "Periféricos",
+   "d": 39,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/71Gv0FxJOWL._AC_UY218_.jpg",
+   "m": 1163,
+   "op": 74.99,
+   "p": 46.09,
+   "s": "ofertas",
+   "t": "2026-12-12T14:46:17.983745+00:00",
+   "title": "Razer Goliathus Extended Chroma - Alfombrilla Suave para Juegos con iluminación RGB (Soporte para Cables, Superficie de Tela, Borde Cosido, optimizado para Todos los Ratones) Negro",
    "v": []
   },
   "B07GN2YXXP": {
@@ -2268,17 +2281,6 @@
    "s": "ofertas",
    "t": "2026-12-02T16:31:53.965655+00:00",
    "title": "Yes4All Juego de mancuernas hexagonales de neopreno",
-   "v": []
-  },
-  "B0BYWMLVG1": {
-   "c": "Auriculares",
-   "d": 50,
-   "e": "🎧",
-   "m": 719,
-   "p": 29.99,
-   "s": "ambas",
-   "t": "2026-11-28T14:32:00.977434+00:00",
-   "title": "JBL Auriculares Tune 520 BT, inálambricos por Bluetooth, 57 horas de reproducción con JBL Pure Bass, plegables, negro",
    "v": []
   },
   "B0BZ949HW8": {
@@ -5251,10 +5253,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B004ISW5YY": {
    "t": "2026-12-11T17:31:02.574003+00:00",
@@ -5288,6 +5287,18 @@
  "renew_day": "2026-12-12",
  "reserve": [
   {
+   "a": "B0C5LRWM95",
+   "c": "Periféricos",
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/71DzLjN1LNL._AC_UL320_.jpg",
+   "n": 17900,
+   "op": 7.99,
+   "p": 5.23,
+   "r": 4.4,
+   "t": "2026-12-12T14:45:41.951985+00:00",
+   "title": "cimetech Alfombrilla Ratón,Mouse Pad,Fibra Extrafina Alfombrilla para Computadora con Base de Goma Antideslizante, para Ratón con Cable o Inalámbrico PC/Mac, 23x18x0.1cm, Ultradelgado Negro"
+  },
+  {
    "a": "B0CFVZC2GF",
    "c": "Lego",
    "e": "🧱",
@@ -5298,30 +5309,6 @@
    "r": 4.7,
    "t": "2026-12-12T12:30:57.805764+00:00",
    "title": "LEGO Star Wars R2-D2 75379"
-  },
-  {
-   "a": "B00D2X1CHM",
-   "c": "Textil hogar",
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/51+Jch6EhcL._AC_UL320_.jpg",
-   "n": 949,
-   "op": 17.5,
-   "p": 13.09,
-   "r": 4.3,
-   "t": "2026-12-12T11:31:07.263935+00:00",
-   "title": "Soleil d'ocre, Opaco Alix Cortina a Ojales Blanco, 135 × 250 cm"
-  },
-  {
-   "a": "B0CV59P2WD",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/71Wd-Osbm2L._AC_UL320_.jpg",
-   "n": 83,
-   "op": 44.9,
-   "p": 26.6,
-   "r": 4.2,
-   "t": "2026-12-12T11:01:15.896053+00:00",
-   "title": "Beverly HYDRO PROTEIN – Proteína Hidrolizada de Suero con DigeZyme® y Tolerase® | 29 g Proteína por Ración | 1 kg (28 Servicios) | Alta Digestibilidad (Piña)"
   }
  ],
  "store_skip": {
@@ -5345,6 +5332,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 15
+  "n": 16
  }
 }
