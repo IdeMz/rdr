@@ -7974,26 +7974,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45699875504": {
-   "ahorro_vs_amazon": 62,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 83.72,
-   "amz_title": "Endgame Gear XM2 8k Ratón Gaming con Cable, Negro",
-   "asin": "B0DG5YN8VT",
-   "disponible": true,
-   "ean": "4251442511180",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "62 % por debajo del habitual en Amazon (83.72)",
-   "name": "Endgame Gear XM2 8k Gaming Mouse 26000 DPI 52g Ultraligero Ratón gaming",
-   "pp_drop": 54,
-   "pp_median": 69.95,
-   "pp_price": 31.94,
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45769251749": {
    "ean": "0840353957022",
    "lista": "candidates",
@@ -8139,28 +8119,6 @@
    "t": "2026-12-03T15:15:44.086356+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "45948306728": {
-   "ean": "4251442511210",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Endgame Gear XM2 8K Gaming Mouse 26000 CPI 6 botones 52 g Ratón gaming",
-   "pp_drop": 56,
-   "pp_median": 67.95,
-   "pp_price": 29.95,
-   "t": "2026-11-28T12:01:08.412880+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Endgame Gear XM2 8K V2 Ratón Gaming con Cable, 8000 Hz, Negro",
-     "Endgame Gear XM2 8k Ratón Gaming con Cable",
-     "Endgame Gear XM2 8K V2 Ratón Gaming con Cable, 8000 Hz, Dark Frost"
-    ]
-   }
   },
   "45948306736": {
    "ahorro_vs_amazon": 44,
@@ -9325,11 +9283,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1014058 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1015960 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 42,
    "pp_median": 124.94,
    "pp_price": 71.95,
-   "t": "2026-12-12T05:50:38.935580+00:00",
+   "t": "2026-12-12T12:30:57.805764+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12886,11 +12844,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Auriculares Skullcandy Crusher 540 Active Diadema Bluetooth 5.0 40h Negro/Gris",
-   "pista": "2193181 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2198616 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 163.96,
    "pp_price": 114.95,
-   "t": "2026-12-12T05:09:46.837575+00:00",
+   "t": "2026-12-12T12:30:57.805764+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13754,5 +13712,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 9
  },
- "updated": "2026-12-12T11:31:07.263935+00:00"
+ "updated": "2026-12-12T12:30:57.805764+00:00"
 }

@@ -35,7 +35,7 @@
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-11T10:30:56.959118+00:00",
   "Juguetes": "2026-12-10T14:01:12.355161+00:00",
-  "Lego": "2026-12-10T21:15:53.277637+00:00",
+  "Lego": "2026-12-12T12:30:57.805764+00:00",
   "Limpieza del hogar": "2026-12-10T16:30:54.831585+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T12:30:13.136556+00:00",
+ "next_at": "2026-12-12T12:58:20.925565+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2461,17 +2461,6 @@
    "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE",
    "v": []
   },
-  "B0CG6NBJ61": {
-   "c": "Smartwatch",
-   "d": 31,
-   "e": "⌚",
-   "m": 714,
-   "p": 164.99,
-   "s": "ambas",
-   "t": "2026-11-28T12:02:13.750590+00:00",
-   "title": "Garmin Vívoactive 5, Smartwatch con GPS, Pantalla AMOLED, Funciones Esenciales de Salud y Forma física y hasta 11 días de autonomía",
-   "v": []
-  },
   "B0CGMCLRVV": {
    "c": "Mochilas y maletas",
    "d": 49,
@@ -3738,6 +3727,19 @@
    "s": "busqueda",
    "t": "2026-12-09T09:01:41.177247+00:00",
    "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
+   "v": []
+  },
+  "B0FRN6T4GH": {
+   "c": "Lego",
+   "d": 43,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81p99LJoz9L._AC_UL320_.jpg",
+   "m": 1159,
+   "op": 29.99,
+   "p": 17.14,
+   "s": "ofertas",
+   "t": "2026-12-12T12:34:26.727781+00:00",
+   "title": "54PCS Mini Bloques Magneticos Construccion para Niños 3-7+ Años",
    "v": []
   },
   "B0FS5JHH27": {
@@ -5286,6 +5288,18 @@
  "renew_day": "2026-12-12",
  "reserve": [
   {
+   "a": "B0CFVZC2GF",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71kWNnvCL3L._AC_UL320_.jpg",
+   "n": 3100,
+   "op": 99.99,
+   "p": 69.99,
+   "r": 4.7,
+   "t": "2026-12-12T12:30:57.805764+00:00",
+   "title": "LEGO Star Wars R2-D2 75379"
+  },
+  {
    "a": "B00D2X1CHM",
    "c": "Textil hogar",
    "e": "🧺",
@@ -5308,18 +5322,6 @@
    "r": 4.2,
    "t": "2026-12-12T11:01:15.896053+00:00",
    "title": "Beverly HYDRO PROTEIN – Proteína Hidrolizada de Suero con DigeZyme® y Tolerase® | 29 g Proteína por Ración | 1 kg (28 Servicios) | Alta Digestibilidad (Piña)"
-  },
-  {
-   "a": "B08V5JKDPM",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61LtoYw0wVL._AC_UL320_.jpg",
-   "n": 2100,
-   "op": 86.9,
-   "p": 69.5,
-   "r": 4.6,
-   "t": "2026-12-12T09:01:08.630223+00:00",
-   "title": "Omega 3 IFOS Certificado con Vitamina D3 y E PiùLife, 480 Cápsulas Blandas"
   }
  ],
  "store_skip": {
@@ -5340,6 +5342,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 11
+  "n": 12
  }
 }
