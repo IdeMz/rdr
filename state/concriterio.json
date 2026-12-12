@@ -28,7 +28,7 @@
   "Fotografía": "2026-12-12T07:01:07.215360+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-11T17:01:09.310813+00:00",
-  "Gatos": "2026-12-06T21:45:45.118769+00:00",
+  "Gatos": "2026-12-12T10:31:00.975637+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T10:30:50.862853+00:00",
+ "next_at": "2026-12-12T10:56:02.641317+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1151,6 +1151,19 @@
    "s": "ofertas",
    "t": "2026-12-08T08:01:44.769309+00:00",
    "title": "PNY 64GB Pro Elite U3 V30 A1 microSDXC Tarjeta de Memoria Flash",
+   "v": []
+  },
+  "B07TD52VFP": {
+   "c": "Gatos",
+   "d": 21,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/71EzHohKzfL._AC_UL320_.jpg",
+   "m": 1155,
+   "op": 49.99,
+   "p": 39.69,
+   "s": "ofertas",
+   "t": "2026-12-12T10:31:31.698903+00:00",
+   "title": "Yaheetech Árbol Rascador para Gatos 139cm Torre con Postes Sisal Gris Claro",
    "v": []
   },
   "B07TFHGZXF": {
@@ -4795,19 +4808,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3Q9LwJP",
    "v": []
   },
-  "ae:1005007602548509": {
-   "auto": true,
-   "c": "",
-   "d": 17,
-   "e": "",
-   "m": 710,
-   "p": 18.18,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-28T10:01:07.327694+00:00",
-   "title": "Sakeena Lattafa - Eau de Parfum 100 ml -  perfume mujer fragancia frutal y dulce con notas de rosa y vainilla - PERFUMES ÁRABES ORIGINALES 100 % MADE IN DUBAI -",
-   "u": "https://s.click.aliexpress.com/e/_c4oW4Dnb",
-   "v": []
-  },
   "ae:1005008077458765": {
    "auto": true,
    "c": "",
@@ -5288,30 +5288,6 @@
    "r": 4.6,
    "t": "2026-12-12T09:01:08.630223+00:00",
    "title": "Omega 3 IFOS Certificado con Vitamina D3 y E PiùLife, 480 Cápsulas Blandas"
-  },
-  {
-   "a": "B0BXRCKKYB",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/61le3RX6xSL._AC_UL320_.jpg",
-   "n": 6600,
-   "op": 18.99,
-   "p": 15.42,
-   "r": 4.6,
-   "t": "2026-12-12T07:30:54.552115+00:00",
-   "title": "Glangeh Luz Bicicleta Ultrafina y Ligera, 4+6 Modos y Resistente IP65"
-  },
-  {
-   "a": "B0744HT8Z4",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/51dfH2KfDBL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 199.99,
-   "p": 159.04,
-   "r": 4.6,
-   "t": "2026-12-12T07:01:07.215360+00:00",
-   "title": "NEEWER Mochila con Ruedas Convertible para cámaras réflex/DSLR y Accesorios"
   }
  ],
  "store_skip": {
@@ -5335,6 +5311,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 7
+  "n": 8
  }
 }
