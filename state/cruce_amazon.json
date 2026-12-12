@@ -8651,7 +8651,7 @@
   "45956991775": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
-   "amz_median": 327.37,
+   "amz_median": null,
    "amz_price": null,
    "amz_title": "G.Skill DDR4 32GB PC 3200 CL16 Kit (4X8GB) 32GVRB RIPJAWS 4",
    "asin": "B015FXU0SS",
@@ -8661,11 +8661,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "G.Skill Trident Z Neo 32GB 4x8GB DDR4 3000MHz CL16 DIMM RGB Memoria RAM",
-   "pista": "1091601 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1095332 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 24,
    "pp_median": 322.95,
    "pp_price": 243.95,
-   "t": "2026-12-12T00:05:24.391332+00:00",
+   "t": "2026-12-12T06:05:26.403408+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13772,7 +13772,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T05:50:38.935580+00:00",
+ "night_at": "2026-12-12T06:05:26.403408+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13781,5 +13781,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 9
  },
- "updated": "2026-12-12T05:50:38.935580+00:00"
+ "updated": "2026-12-12T06:05:26.403408+00:00"
 }
