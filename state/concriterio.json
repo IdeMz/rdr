@@ -56,7 +56,7 @@
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
   "Salud": "2026-12-12T08:01:07.222900+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
-  "Suplementos": "2026-12-09T12:30:52.587406+00:00",
+  "Suplementos": "2026-12-12T09:01:08.630223+00:00",
   "Tablets": "2026-12-11T16:01:16.273970+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-11T09:31:00.968606+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T08:57:13.438377+00:00",
+ "next_at": "2026-12-12T09:28:11.695916+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -473,6 +473,19 @@
    "s": "busqueda",
    "t": "2026-12-06T09:31:28.136882+00:00",
    "title": "ZWILLING Quadro Juego de ollas de 5 piezas, inducción, acero inoxidable",
+   "v": []
+  },
+  "B00SB0N878": {
+   "c": "Suplementos",
+   "d": 26,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61mSP7xKUqL._AC_UL320_.jpg",
+   "m": 1152,
+   "op": 30.99,
+   "p": 22.93,
+   "s": "ambas",
+   "t": "2026-12-12T09:01:51.103390+00:00",
+   "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
    "v": []
   },
   "B00T0C9XRK": {
@@ -4050,17 +4063,6 @@
    "title": "DELL 27 Monitor - SE2726H, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT",
    "v": []
   },
-  "B0GJTBKGDV": {
-   "c": "Impresoras",
-   "d": 39,
-   "e": "🖨️",
-   "m": 707,
-   "p": 224.99,
-   "s": "ambas",
-   "t": "2026-11-28T08:31:25.745317+00:00",
-   "title": "Epson EcoTank ET-2955 Impresora de Depósito de Tinta | para Uso Intensivo en Hogar | Wi-Fi | A4 | Imprimir, Copiar, Escanear | Pantalla LCD 3,7cm | Imprime a Doble Cara | Tinta Incluida para 3 Años",
-   "v": []
-  },
   "B0GKGSBWWH": {
    "c": "Accesorios de coche",
    "d": 34,
@@ -5274,6 +5276,18 @@
  "renew_day": "2026-12-12",
  "reserve": [
   {
+   "a": "B08V5JKDPM",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61LtoYw0wVL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 86.9,
+   "p": 69.5,
+   "r": 4.6,
+   "t": "2026-12-12T09:01:08.630223+00:00",
+   "title": "Omega 3 IFOS Certificado con Vitamina D3 y E PiùLife, 480 Cápsulas Blandas"
+  },
+  {
    "a": "B0BXRCKKYB",
    "c": "Ciclismo",
    "e": "🚴",
@@ -5319,6 +5333,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 4
+  "n": 5
  }
 }
