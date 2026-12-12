@@ -444,6 +444,13 @@
     ]
    }
   },
+  "0197498433110": {
+   "a": "B0CXSG73RL",
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "title": "Poly Auriculares Bluetooth HP 8X2J8A6 Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0198122306930": {
    "a": "B0DQQT2ZS3",
    "t": "2026-12-04T00:20:34.127957+00:00",
@@ -915,6 +922,13 @@
      "Kingston FURY Renegade 2000G PCIe 4.0 NVMe SSD W/Disipador térmico, Para jugadores, entusiastas y su"
     ]
    }
+  },
+  "0740617352221": {
+   "a": "B0FXY8BYJS",
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "title": "Kingston Dual Tragbare Ssd 1 Tb UsB-A/usB-C Usb 3.2 Gen 2 Schwarz, Rot",
+   "v": 3,
+   "via": "ean"
   },
   "0741365254638": {
    "a": "B0G2LRC883",
@@ -2381,6 +2395,13 @@
      "msi mag 275QFA E20 27\" Gaming Monitor, 2560x1440 WQHD Rapid IPS, 200 Hz, 0,5 ms, HDR Ready, AMD Free"
     ]
    }
+  },
+  "4711377251204": {
+   "a": "B0BV6TD7DM",
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "title": "MSI mag 255XF Monitor FHD Gaming de 24,5\", Panel IPS rápido de 1920 x 1080, 300 Hz / 0,5 ms (GtG, mín.) sRGB del 120%, Diseño sin Marcos, Preparado para HDR, Di",
+   "v": 3,
+   "via": "ean"
   },
   "4711377298933": {
    "a": "B0BSLK2LF8",
@@ -8438,6 +8459,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956991379": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 190.96,
+   "amz_title": "Kingston Dual Tragbare Ssd 1 Tb UsB-A/usB-C Usb 3.2 Gen 2 Schwarz, Rot",
+   "asin": "B0FXY8BYJS",
+   "disponible": true,
+   "ean": "0740617352221",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 235.95 en PowerPlanet, pero en Amazon suele estar a 190.96",
+   "name": "Kingston Dual Portable 1TB USB 3.2 Gen 2 1050MB/s SSD externo",
+   "pp_drop": 22,
+   "pp_median": 235.95,
+   "pp_price": 183.94,
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "45956991406": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -9156,6 +9197,26 @@
    "t": "2026-11-29T12:30:54.687008+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46082385763": {
+   "ahorro_vs_amazon": -65,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 139.0,
+   "amz_title": "MSI mag 255XF Monitor FHD Gaming de 24,5\", Panel IPS rápido de 1920 x 1080, 300 Hz / 0,5 ms (GtG, mín.) sRGB del 120%, Diseño sin Marcos, Preparado para HDR, Di",
+   "asin": "B0BV6TD7DM",
+   "disponible": true,
+   "ean": "4711377251204",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 139.00 frente a 229.99",
+   "name": "MSI MAG 255XF 24,5 pulgadas Full HD Rapid IPS 300Hz 0,5ms Monitor",
+   "pp_drop": 21,
+   "pp_median": 289.95,
+   "pp_price": 229.99,
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46093615960": {
    "ahorro_vs_amazon": 36,
@@ -12800,6 +12861,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144473": {
+   "ahorro_vs_amazon": 29,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 41.0,
+   "amz_title": "Poly Auriculares Bluetooth HP 8X2J8A6 Negro",
+   "asin": "B0CXSG73RL",
+   "disponible": true,
+   "ean": "0197498433110",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "29 % por debajo del habitual en Amazon (41.00)",
+   "name": "Poly Blackwire 3210 Monaural 8X2J8A6 USB-C Reducción de ruido Negro Diadema con micrófono Auriculares",
+   "pp_drop": 34,
+   "pp_median": 43.95,
+   "pp_price": 28.96,
+   "t": "2026-12-12T02:50:30.121890+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -13754,14 +13835,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T02:35:30.428653+00:00",
+ "night_at": "2026-12-12T02:50:30.121890+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 29,
-  "pvpr_inflado": 8,
+  "oferta_real": 30,
+  "pvpr_inflado": 9,
   "sin_precio": 9
  },
- "updated": "2026-12-12T02:35:30.428653+00:00"
+ "updated": "2026-12-12T02:50:30.121890+00:00"
 }
