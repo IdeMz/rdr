@@ -414,6 +414,21 @@
     ]
    }
   },
+  "0197497837896": {
+   "a": "",
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Plantronics Poly Savi 7400 Office - Auriculares inalámbricos con Arco, Escritorio, Centro de Llamada"
+    ],
+    "nombre": [
+     "POLY Savi 7310-M Ultra Sistema Seguro de Auriculares inalámbricos DECT™ - Versión certificada para M",
+     "POLY Savi 7320 Auricolare Wireless A Padiglione Ufficio Nero",
+     "HP Poly SAVI 7320 DECT estéreo"
+    ]
+   }
+  },
   "0197498115399": {
    "a": "",
    "t": "2026-11-17T22:05:22.962766+00:00",
@@ -2008,6 +2023,13 @@
    "a": "B0CS9P4QQK",
    "t": "2026-12-06T10:30:57.236297+00:00",
    "title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
+   "v": 3,
+   "via": "ean"
+  },
+  "4260113135303": {
+   "a": "B0D9QFZ86W",
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "title": "ADAM Audio Sistema de monitorización de sobremesa Activo D3V con conexión USB-C (par, Blanco)",
    "v": 3,
    "via": "ean"
   },
@@ -4057,6 +4079,13 @@
    "a": "B0GT2MQNKD",
    "t": "2026-12-01T17:15:41.734421+00:00",
    "title": "Hisense 55U7S PRO - MiniLED Pro 55 pulgadas Smart TV 4K, 165 Hz",
+   "v": 3,
+   "via": "ean"
+  },
+  "6942711308669": {
+   "a": "B0HC6QR531",
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "title": "Huawei Watch GT 7 Pro - Reloj Inteligente de 46 mm, ECG, GPS, batería de 21",
    "v": 3,
    "via": "ean"
   },
@@ -9555,6 +9584,28 @@
     ]
    }
   },
+  "46186037217": {
+   "ean": "0197497837896",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Poly Savi 7420 Office Stereo DECT 13h Negro Diadema con micrófono Auriculares",
+   "pp_drop": 21,
+   "pp_median": 439.96,
+   "pp_price": 345.95,
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Plantronics Poly Savi 7400 Office - Auriculares inalámbricos con Arco, Escritorio, Centro de Llamada"
+    ],
+    "nombre": [
+     "POLY Savi 7310-M Ultra Sistema Seguro de Auriculares inalámbricos DECT™ - Versión certificada para M",
+     "POLY Savi 7320 Auricolare Wireless A Padiglione Ufficio Nero",
+     "HP Poly SAVI 7320 DECT estéreo"
+    ]
+   }
+  },
   "46186037867": {
    "ean": "6948052903631",
    "lista": "candidates",
@@ -10735,6 +10786,26 @@
      "Garrett Vortex VX9 - Detector de metales profesional - Tecnología MD-MF, resistente al agua hasta 16"
     ]
    }
+  },
+  "46599138779": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 366.77,
+   "amz_title": "Huawei Watch GT 7 Pro - Reloj Inteligente de 46 mm, ECG, GPS, batería de 21",
+   "asin": "B0HC6QR531",
+   "disponible": true,
+   "ean": "6942711308669",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 366.77 frente a 359.90",
+   "name": "Huawei Watch GT 7 Pro 46 mm Verde 1,47 pulgadas AMOLED NFC Temperatura de la piel SpO2 FC 5ATM IP69",
+   "pp_drop": 21,
+   "pp_median": 455.95,
+   "pp_price": 359.9,
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599138783": {
    "ean": "3700546710278",
@@ -12752,6 +12823,26 @@
     ]
    }
   },
+  "46680832464": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 239.36,
+   "amz_title": "ADAM Audio Sistema de monitorización de sobremesa Activo D3V con conexión USB-C (par, Blanco)",
+   "asin": "B0D9QFZ86W",
+   "disponible": true,
+   "ean": "4260113135303",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 239.36 frente a 265.95",
+   "name": "Monitores de Estudio ADAM Audio D3V White 240W Clase D USB-C, TRS 6,3mm",
+   "pp_drop": 22,
+   "pp_median": 338.95,
+   "pp_price": 265.95,
+   "t": "2026-12-12T01:35:25.736037+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46680832680": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -13357,14 +13448,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T01:20:40.186199+00:00",
+ "night_at": "2026-12-12T01:35:25.736037+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 17,
   "dudoso": 0,
-  "no_esta": 19,
+  "no_esta": 20,
   "oferta_real": 27,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-12T01:20:40.186199+00:00"
+ "updated": "2026-12-12T01:35:25.736037+00:00"
 }
