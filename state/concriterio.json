@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T18:43:56.574383+00:00",
+ "next_at": "2026-12-12T18:55:40.559763+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -5238,19 +5238,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46599141130&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599143208": {
-   "auto": true,
-   "c": "",
-   "d": 46,
-   "e": "",
-   "m": 727,
-   "p": 1168.94,
-   "st": "POWERPLANET",
-   "t": "2026-11-28T18:30:54.645779+00:00",
-   "title": "Microsoft Surface Pro 11 Copilot+ PC Snapdragon X Elite 13 pulgadas 16GB/512GB Arena PixelSense Flow 120Hz",
-   "u": "https://www.awin1.com/pclick.php?p=46599143208&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599144258": {
    "auto": true,
    "c": "",
@@ -5267,7 +5254,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00NLBGD1A": {
    "t": "2026-12-12T07:01:07.215360+00:00",
