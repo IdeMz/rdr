@@ -3029,6 +3029,13 @@
     ]
    }
   },
+  "5031753006198": {
+   "a": "B00ANG0LZU",
+   "t": "2026-12-12T00:20:40.565415+00:00",
+   "title": "Motorola Walkie Talkie T50 - Pack 2 unidades - Largo alcance 6 km - 8 + 121 códigos - Batería recargable hasta 16 horas, Gris",
+   "v": 3,
+   "via": "ean"
+  },
   "5038061168112": {
    "a": "B0DWS7SR2C",
    "t": "2026-11-19T22:05:23.802139+00:00",
@@ -5489,6 +5496,13 @@
      "(sin resultados)"
     ]
    }
+  },
+  "8435771915888": {
+   "a": "B0G7HSS6JP",
+   "t": "2026-12-12T00:20:40.565415+00:00",
+   "title": "Cecotec Freidora de Aire 6,5 L Cecofry&Grill Duoheat 6500 Grill",
+   "v": 3,
+   "via": "nombre"
   },
   "843591088541": {
    "a": "B01G26166W",
@@ -9069,7 +9083,7 @@
    "pp_drop": 23,
    "pp_median": 1122.95,
    "pp_price": 867.95,
-   "t": "2026-12-10T00:05:28.192547+00:00",
+   "t": "2026-12-12T00:20:40.565415+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11742,6 +11756,27 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599143084": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Motorola Walkie Talkie T50 - Pack 2 unidades - Largo alcance 6 km - 8 + 121 códigos - Batería recargable hasta 16 horas, Gris",
+   "asin": "B00ANG0LZU",
+   "disponible": true,
+   "ean": "5031753006198",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Walkie Talkie Motorola TLKR T50 Gris 8 Canales Pareja",
+   "pista": "2117911 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 29,
+   "pp_median": 125.95,
+   "pp_price": 88.95,
+   "t": "2026-12-12T00:20:40.565415+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599143092": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12835,6 +12870,26 @@
     ]
    }
   },
+  "46871663218": {
+   "ahorro_vs_amazon": 9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 54.9,
+   "amz_title": "Cecotec Freidora de Aire 6,5 L Cecofry&Grill Duoheat 6500 Grill",
+   "asin": "B0G7HSS6JP",
+   "disponible": true,
+   "ean": "8435771915888",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "antes 75.00 en PowerPlanet, pero en Amazon suele estar a 54.90",
+   "name": "Cecotec Cecofry&Grill Duoheat 6500 6.5 L 2200 W Negro - Freidora de Aire",
+   "pp_drop": 33,
+   "pp_median": 75.0,
+   "pp_price": 49.95,
+   "t": "2026-12-12T00:20:40.565415+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46897584770": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -13008,14 +13063,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T00:05:24.391332+00:00",
+ "night_at": "2026-12-12T00:20:40.565415+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 15,
   "oferta_real": 27,
-  "pvpr_inflado": 6,
-  "sin_precio": 7
+  "pvpr_inflado": 7,
+  "sin_precio": 8
  },
- "updated": "2026-12-12T00:05:24.391332+00:00"
+ "updated": "2026-12-12T00:20:40.565415+00:00"
 }
