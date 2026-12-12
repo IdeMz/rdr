@@ -1465,6 +1465,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "17817859585": {
+   "a": "B0FDKR293G",
+   "t": "2026-12-12T01:50:30.359268+00:00",
+   "title": "Bose QuietComfort Ultra Bluetooth (2.ª generación) Auriculares de Diadema inalámbricos con Audio Espacial, cancelación de Ruido con micrófono, hasta 30 Horas de",
+   "v": 3,
+   "via": "nombre"
+  },
   "17817860444": {
    "a": "",
    "t": "2026-12-04T01:15:31.020380+00:00",
@@ -2133,6 +2140,26 @@
    "title": "Canon SELPHY QX20 Impresora de Viaje Mini Foto Teléfono 100 Años",
    "v": 3,
    "via": "ean"
+  },
+  "4549526113819": {
+   "a": "",
+   "t": "2026-12-12T01:50:30.359268+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Casio EDIFICE Reloj en caja sólida, 10 BAR, para Hombre"
+    ],
+    "modelo": [
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre"
+    ],
+    "nombre": [
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "Reloj Classic para Hombre en Acero - CA.EFR-571D-1AVUEF",
+     "03 Edifice CASIO"
+    ]
+   }
   },
   "4549821073429": {
    "a": "",
@@ -5981,6 +6008,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8720568106038": {
+   "a": "B0D96Q5P49",
+   "t": "2026-12-12T01:50:30.359268+00:00",
+   "title": "TCL S55H Barra de Sonido 2.1ch con Subwoofer Inalámbrico, Dolby Atmos",
+   "v": 3,
+   "via": "ean"
+  },
   "8720689027083": {
    "a": "B0GC4J6L69",
    "t": "2026-11-18T00:20:26.737343+00:00",
@@ -9584,6 +9618,26 @@
     ]
    }
   },
+  "46186036497": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 328.99,
+   "amz_title": "Bose QuietComfort Ultra Bluetooth (2.ª generación) Auriculares de Diadema inalámbricos con Audio Espacial, cancelación de Ruido con micrófono, hasta 30 Horas de",
+   "asin": "B0FDKR293G",
+   "disponible": true,
+   "ean": "17817859585",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 328.99 frente a 328.95",
+   "name": "Bose QuietComfort Ultra 2ª Gen Negro Diadema ANC con micrófono Auriculares",
+   "pp_drop": 21,
+   "pp_median": 413.95,
+   "pp_price": 328.95,
+   "t": "2026-12-12T01:50:30.359268+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46186037217": {
    "ean": "0197497837896",
    "lista": "candidates",
@@ -10829,6 +10883,33 @@
     ]
    }
   },
+  "46599138786": {
+   "ean": "4549526113819",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Casio Edifice EFR-552D-1A2VUEF Azul Batería 3 años Acero inoxidable 10ATM",
+   "pp_drop": 24,
+   "pp_median": 187.95,
+   "pp_price": 142.95,
+   "t": "2026-12-12T01:50:30.359268+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Casio EDIFICE Reloj en caja sólida, 10 BAR, para Hombre"
+    ],
+    "modelo": [
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre"
+    ],
+    "nombre": [
+     "EDIFICE Reloj en caja sólida, 10 BAR, para Hombre",
+     "Reloj Classic para Hombre en Acero - CA.EFR-571D-1AVUEF",
+     "03 Edifice CASIO"
+    ]
+   }
+  },
   "46599138866": {
    "ahorro_vs_amazon": 9,
    "amz_low30": null,
@@ -11949,6 +12030,26 @@
    "pp_median": 345.95,
    "pp_price": 219.95,
    "t": "2026-12-09T22:50:35.453058+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599142702": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.0,
+   "amz_title": "TCL S55H Barra de Sonido 2.1ch con Subwoofer Inalámbrico, Dolby Atmos",
+   "asin": "B0D96Q5P49",
+   "disponible": true,
+   "ean": "8720568106038",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (99.00)",
+   "name": "Barra de Sonido TCL S55H Dolby Atmos 2.1 Subwoofer inalámbrico Titanio",
+   "pp_drop": 27,
+   "pp_median": 109.0,
+   "pp_price": 79.9,
+   "t": "2026-12-12T01:50:30.359268+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13448,14 +13549,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-12T01:35:25.736037+00:00",
+ "night_at": "2026-12-12T01:50:30.359268+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 20,
-  "oferta_real": 27,
+  "no_esta": 21,
+  "oferta_real": 28,
   "pvpr_inflado": 7,
   "sin_precio": 9
  },
- "updated": "2026-12-12T01:35:25.736037+00:00"
+ "updated": "2026-12-12T01:50:30.359268+00:00"
 }
