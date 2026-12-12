@@ -471,6 +471,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0198157195912": {
+   "a": "B0FLQ82C5G",
+   "t": "2026-12-12T20:15:41.307128+00:00",
+   "title": "Lenovo Legion R27s - Monitor Gaming FHD 27\" (IPS, Tasa de Refresco 144 Hz, Tiempo de Respuesta 1 ms, 16:9, HDMI 2.1 - DP 1.2, VESA Media Sync, Montaje VESA 100 ",
+   "v": 3,
+   "via": "ean"
+  },
   "0198415001658": {
    "a": "B0DSQ4L7VK",
    "t": "2026-12-12T02:05:28.545673+00:00",
@@ -6369,6 +6376,26 @@
    "title": "Samsung Galaxy Tab S11 11\" 12GB/512GB WiFi Gris (Moonstone Grey) X730 [versión Polaca]",
    "via": "ean"
   },
+  "8806097942566": {
+   "a": "",
+   "t": "2026-12-12T20:15:41.307128+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA"
+    ],
+    "modelo": [
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 65\" 4K Smart TV con IA"
+    ],
+    "nombre": [
+     "Samsung TV Neo QLED QN73H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA"
+    ]
+   }
+  },
   "8806099003418": {
    "a": "B0HDT2R532",
    "t": "2026-11-14T05:08:32.344426+00:00",
@@ -7924,6 +7951,33 @@
    "t": "2026-12-08T16:10:44.558001+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45454760641": {
+   "ean": "8806097942566",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Samsung TQ50QN80H 50 pulgadas 4K Neo QLED 120Hz Tizen Smart TV",
+   "pp_drop": 17,
+   "pp_median": 749.0,
+   "pp_price": 619.0,
+   "t": "2026-12-12T20:15:41.307128+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA"
+    ],
+    "modelo": [
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 65\" 4K Smart TV con IA"
+    ],
+    "nombre": [
+     "Samsung TV Neo QLED QN73H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
+     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA"
+    ]
+   }
   },
   "45524178218": {
    "ean": "6978602500676",
@@ -11679,6 +11733,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46599140242": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": 99.99,
+   "amz_median": 108.99,
+   "amz_price": 99.9,
+   "amz_title": "Lenovo Legion R27s - Monitor Gaming FHD 27\" (IPS, Tasa de Refresco 144 Hz, Tiempo de Respuesta 1 ms, 16:9, HDMI 2.1 - DP 1.2, VESA Media Sync, Montaje VESA 100 ",
+   "asin": "B0FLQ82C5G",
+   "disponible": true,
+   "ean": "0198157195912",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 99.90 frente a 115.00",
+   "name": "Monitor gaming Lenovo Legion R27s 27 pulgadas 144Hz FHD IPS Negro Azabache",
+   "pp_drop": 23,
+   "pp_median": 149.0,
+   "pp_price": 115.0,
+   "t": "2026-12-12T20:15:41.307128+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599140263": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -13855,12 +13929,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
+  "amazon_mas_barato": 23,
   "dudoso": 0,
-  "no_esta": 24,
+  "no_esta": 25,
   "oferta_real": 28,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T19:45:40.764495+00:00"
+ "updated": "2026-12-12T20:15:41.307128+00:00"
 }
