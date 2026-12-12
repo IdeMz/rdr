@@ -1401,6 +1401,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0850033806267": {
+   "a": "B09BW29FJS",
+   "t": "2026-12-12T17:15:41.769359+00:00",
+   "title": "Shokz OpenMove Auriculares Conducción Ósea Bluetooth 5.1, Ligeros 29g, Gris",
+   "v": 3,
+   "via": "nombre"
+  },
   "0850033806298": {
    "a": "B09BW29FJS",
    "t": "2026-11-17T22:20:31.920357+00:00",
@@ -5104,6 +5111,21 @@
     ]
    }
   },
+  "6978602500676": {
+   "a": "",
+   "t": "2026-12-12T17:15:41.769359+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días",
+     "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
+    ]
+   }
+  },
   "6978794731513": {
    "a": "",
    "t": "2026-12-11T11:30:56.284622+00:00",
@@ -6751,6 +6773,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "38203615679": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 58.0,
+   "amz_title": "Shokz OpenMove Auriculares Conducción Ósea Bluetooth 5.1, Ligeros 29g, Gris",
+   "asin": "B09BW29FJS",
+   "disponible": true,
+   "ean": "0850033806267",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 58.00 frente a 59.71",
+   "name": "Shokz OpenMove Azul Conducción ósea Bluetooth 5.1 6h IP55 Auriculares inalámbricos",
+   "pp_drop": 27,
+   "pp_median": 81.95,
+   "pp_price": 59.71,
+   "t": "2026-12-12T17:15:41.769359+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "38299124911": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -7881,6 +7923,28 @@
    "t": "2026-12-08T16:10:44.558001+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45524178218": {
+   "ean": "6978602500676",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "KOSPET Pulse 2 Negro AMOLED GPS doble banda Llamadas Bluetooth 15 días +170 deportes 5ATM IP69 Smartwatch",
+   "pp_drop": 27,
+   "pp_median": 81.95,
+   "pp_price": 59.99,
+   "t": "2026-12-12T17:15:41.769359+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días",
+     "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
+    ]
+   }
   },
   "45524178908": {
    "ahorro_vs_amazon": 6,
@@ -13752,12 +13816,12 @@
  },
  "night_at": "2026-12-12T06:35:32.088438+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 0,
-  "no_esta": 23,
+  "no_esta": 24,
   "oferta_real": 27,
   "pvpr_inflado": 8,
   "sin_precio": 7
  },
- "updated": "2026-12-12T16:45:45.667886+00:00"
+ "updated": "2026-12-12T17:15:41.769359+00:00"
 }
