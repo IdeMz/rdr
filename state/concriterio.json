@@ -11,7 +11,7 @@
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-12T15:15:41.440485+00:00",
-  "Café y cápsulas": "2026-12-11T14:30:57.749244+00:00",
+  "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
   "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
   "Ciclismo": "2026-12-12T07:30:54.552115+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T18:15:07.920866+00:00",
+ "next_at": "2026-12-12T18:43:56.574383+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3408,6 +3408,19 @@
    "title": "Bebeconfort RevolveFix 360 i-Size, Silla Coche 360°, 40–150 cm, Full Black",
    "v": []
   },
+  "B0F4K4RCJK": {
+   "c": "Café y cápsulas",
+   "d": 23,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/61-RkelCI1L._AC_UL320_.jpg",
+   "m": 1170,
+   "op": 17.99,
+   "p": 13.81,
+   "s": "ofertas",
+   "t": "2026-12-12T18:18:36.216137+00:00",
+   "title": "L'OR Espresso Café Colombia | 50 Cápsulas",
+   "v": []
+  },
   "B0F53WCKZH": {
    "c": "Droguería",
    "d": 36,
@@ -3513,17 +3526,6 @@
    "s": "ambas",
    "t": "2026-12-09T11:31:28.324427+00:00",
    "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-N1650SI, Negro",
-   "v": []
-  },
-  "B0FB9NLXXZ": {
-   "c": "Barras de sonido",
-   "d": 49,
-   "e": "🎶",
-   "m": 726,
-   "p": 179.0,
-   "s": "ambas",
-   "t": "2026-11-28T18:02:00.971514+00:00",
-   "title": "LG DS60TR - Barra de Sonido, Bluetooth, 440W, Negro",
    "v": []
   },
   "B0FBWBVF71": {
@@ -5286,10 +5288,6 @@
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
-  },
-  "B0HPNS8VXK": {
-   "t": "2026-12-05T18:06:33.526662+00:00",
-   "why": "alta hace 29 dias"
   }
  },
  "renew_day": "2026-12-12",
@@ -5317,18 +5315,6 @@
    "r": 4.5,
    "t": "2026-12-12T15:45:46.472520+00:00",
    "title": "Limpiador de Vapor con Calentamiento Rápido en 10 s, Pantalla Táctil"
-  },
-  {
-   "a": "B0DGFJ25VH",
-   "c": "Zapatillas",
-   "e": "👟",
-   "img": "https://m.media-amazon.com/images/I/61SwmebkLPL._AC_UL320_.jpg",
-   "n": 257,
-   "op": 80.0,
-   "p": 47.99,
-   "r": 4.2,
-   "t": "2026-12-12T15:15:41.440485+00:00",
-   "title": "Men's Zapatilla Ultrarun 5 TR Running"
   }
  ],
  "store_skip": {
@@ -5353,6 +5339,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 22
+  "n": 23
  }
 }
