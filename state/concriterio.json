@@ -54,7 +54,7 @@
   "Redes y wifi": "2026-12-11T11:30:56.284622+00:00",
   "Relojes": "2026-12-11T18:30:59.266943+00:00",
   "Robots de cocina": "2026-12-06T20:45:37.602878+00:00",
-  "Salud": "2026-12-09T19:45:49.252025+00:00",
+  "Salud": "2026-12-12T08:01:07.222900+00:00",
   "Smartwatch": "2026-12-09T12:01:07.310851+00:00",
   "Suplementos": "2026-12-09T12:30:52.587406+00:00",
   "Tablets": "2026-12-11T16:01:16.273970+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T07:59:55.654380+00:00",
+ "next_at": "2026-12-12T08:28:40.235604+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1691,6 +1691,19 @@
    "title": "SPORTMAN - Go For It 250 ml, Colonia Hombre, Perfume Formato Spray, Eau de Toilette Natural y Masculina, Aroma Cítrico, Fragancia Fresca, Deportiva y de Larga Duración",
    "v": []
   },
+  "B095SVKHDX": {
+   "c": "Salud",
+   "d": 17,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/615pB8g0CdL._AC_UL320_.jpg",
+   "m": 1150,
+   "op": 29.99,
+   "p": 24.99,
+   "s": "busqueda",
+   "t": "2026-12-12T08:01:39.897602+00:00",
+   "title": "Pulsioxímetro de Dedo FARMAQO con App Bluetooth iOS Android – Medidor de Oxígeno en Sangre SpO2 y Pulso, Índice de Perfusión, Pantalla OLED, Oxímetro Profesional Certificado CE con Alarma y Funda",
+   "v": []
+  },
   "B097JSTC99": {
    "c": "Afeitado y depilación",
    "d": 52,
@@ -2293,17 +2306,6 @@
    "s": "ofertas",
    "t": "2026-12-03T11:31:50.524027+00:00",
    "title": "B-Out, Mochila Escolar Unisex",
-   "v": []
-  },
-  "B0C288NXTF": {
-   "c": "Gatos",
-   "d": 30,
-   "e": "🐱",
-   "m": 705,
-   "p": 27.98,
-   "s": "ambas",
-   "t": "2026-11-28T07:31:20.848136+00:00",
-   "title": "PETKIT CYBERTAIL Fuente de Agua para Gatos, con Bomba de Agua inalámbrica, Menos de 25 dB, Filtro 3.0, con Luces LED, Capacidad de 1,8 l, para Gatos, Perros y Otras Mascotas, Gris",
    "v": []
   },
   "B0C78G8ZPR": {
@@ -5315,6 +5317,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 2
+  "n": 3
  }
 }
