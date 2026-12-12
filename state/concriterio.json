@@ -30,7 +30,7 @@
   "Gaming": "2026-12-11T17:01:09.310813+00:00",
   "Gatos": "2026-12-06T21:45:45.118769+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
-  "Higiene personal": "2026-12-10T09:30:59.227560+00:00",
+  "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-09T20:45:44.258074+00:00",
   "Impresoras": "2026-12-09T15:01:11.049517+00:00",
   "Jardín": "2026-12-11T10:30:56.959118+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T09:58:03.523916+00:00",
+ "next_at": "2026-12-12T10:30:50.862853+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2310,6 +2310,19 @@
    "s": "ofertas",
    "t": "2026-12-03T11:31:50.524027+00:00",
    "title": "B-Out, Mochila Escolar Unisex",
+   "v": []
+  },
+  "B0C6MBLKZZ": {
+   "c": "Higiene personal",
+   "d": 31,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71n7eHqJOAL._AC_UL320_.jpg",
+   "m": 1154,
+   "op": 129.95,
+   "p": 89.9,
+   "s": "ambas",
+   "t": "2026-12-12T10:01:31.451701+00:00",
+   "title": "Oral-B Centro de Salud Bucal + Cepillo de Dientes Eléctrico Pro 1, Blanco",
    "v": []
   },
   "B0C78G8ZPR": {
@@ -5062,19 +5075,6 @@
    "u": "https://www.awin1.com/pclick.php?p=43126889727&a=3134713&m=77138",
    "v": []
   },
-  "pp:43985378931": {
-   "auto": true,
-   "c": "",
-   "d": 29,
-   "e": "",
-   "m": 709,
-   "p": 319.0,
-   "st": "POWERPLANET",
-   "t": "2026-11-28T09:30:57.804373+00:00",
-   "title": "Huion Kamvas Pro 16 GT156 Pantalla Laminada IPS 15,6\" Full HD - Tableta Gráfica",
-   "u": "https://www.awin1.com/pclick.php?p=43985378931&a=3134713&m=77138",
-   "v": []
-  },
   "pp:44787548982": {
    "auto": true,
    "c": "",
@@ -5335,6 +5335,6 @@
  },
  "x_copy": {
   "day": "2026-12-12",
-  "n": 6
+  "n": 7
  }
 }
