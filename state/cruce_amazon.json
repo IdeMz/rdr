@@ -6861,11 +6861,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL Tune 720BT Azul Diadema Bluetooth 5.3 76h Multipunto Auriculares inalámbricos",
-   "pista": "2293495 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2362282 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 53,
    "pp_median": 126.95,
    "pp_price": 59.99,
-   "t": "2026-12-13T16:50:42.355489+00:00",
+   "t": "2026-12-13T23:07:25.088430+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9988,26 +9988,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46217685664": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 379.6,
-   "amz_title": "LEXAR Carte microSDXC Silver Plus UHS-1 1TB V30 R205/W150MB/s",
-   "asin": "B0DRSRHLV4",
-   "disponible": true,
-   "ean": "0843367135363",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (379.60)",
-   "name": "Lexar Professional Plus 1TB Plata 205MB/s V30 U3 A2 Tarjeta microSD",
-   "pp_drop": 18,
-   "pp_median": 412.95,
-   "pp_price": 338.95,
-   "t": "2026-11-29T23:05:26.851710+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46217685799": {
    "ean": "6948052903440",
    "lista": "candidates",
@@ -11724,7 +11704,7 @@
    "pp_drop": 21,
    "pp_median": 1139.0,
    "pp_price": 898.99,
-   "t": "2026-12-11T22:50:54.418982+00:00",
+   "t": "2026-12-13T23:07:25.088430+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13659,11 +13639,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2030464 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2185155 bytes; 34 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-13T16:20:44.377902+00:00",
+   "t": "2026-12-13T23:07:25.088430+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13974,7 +13954,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T23:03:43.982658+00:00",
+ "night_at": "2026-12-13T23:07:25.088430+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13983,5 +13963,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T23:03:43.982658+00:00"
+ "updated": "2026-12-13T23:07:25.088430+00:00"
 }
