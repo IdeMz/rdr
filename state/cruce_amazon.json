@@ -81,6 +81,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0194644242275": {
+   "a": "B0F9XYP69W",
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "title": "Soundcore AeroFit 2 IA-Asistente de Anker Auriculares Open-Ear",
+   "v": 3,
+   "via": "nombre"
+  },
   "0194644243814": {
    "a": "B0BJ6PGFPM",
    "t": "2026-12-01T11:30:55.983637+00:00",
@@ -1788,6 +1795,13 @@
    "a": "B01H6KXGDY",
    "t": "2026-11-14T08:45:50.370542+00:00",
    "title": "Thrustmaster T16000M FCS HOTAS - Pack Joystick y Acelerador - PC",
+   "via": "ean"
+  },
+  "3362934001322": {
+   "a": "B013WB0OL8",
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "title": "Thrustmaster TX Racing Wheel Servo Base, Servo Base (Addon, Base Volante, XboxOne/PC, Force Feedback, Motor Brushless De Clase Industrial), USB 2.0, no_operatin",
+   "v": 3,
    "via": "ean"
   },
   "3362934004620": {
@@ -6008,6 +6022,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8712581779962": {
+   "a": "B0DV9JJYJX",
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "title": "Philips Teclado y Ratón SPT6607B/16 Negro - Marca EAN: 8712581779962",
+   "v": 3,
+   "via": "ean"
+  },
   "8712581799960": {
    "a": "",
    "t": "2026-12-03T23:35:27.491349+00:00",
@@ -10164,6 +10185,27 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46239682294": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Philips Teclado y Ratón SPT6607B/16 Negro - Marca EAN: 8712581779962",
+   "asin": "B0DV9JJYJX",
+   "disponible": true,
+   "ean": "8712581779962",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Philips Negro Bluetooth SPT6607B/16 Teclado y ratón inalámbrico",
+   "pista": "2426479 bytes; 50 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 45,
+   "pp_median": 53.99,
+   "pp_price": 29.95,
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46239682305": {
    "ahorro_vs_amazon": 1,
    "amz_low30": null,
@@ -13001,6 +13043,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144544": {
+   "ahorro_vs_amazon": -43,
+   "amz_low30": 89.99,
+   "amz_median": null,
+   "amz_price": 89.99,
+   "amz_title": "Soundcore AeroFit 2 IA-Asistente de Anker Auriculares Open-Ear",
+   "asin": "B0F9XYP69W",
+   "disponible": true,
+   "ean": "0194644242275",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 89.99 frente a 129.00",
+   "name": "Auriculares Anker Soundcore AeroFit 2 AI Open-Ear Bluetooth 5.4 42h con estuche Blanco",
+   "pp_drop": 28,
+   "pp_median": 177.95,
+   "pp_price": 129.0,
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -13349,6 +13411,26 @@
      "Logitech G Saitek Pro Flight Rudder Pedals"
     ]
    }
+  },
+  "46599145208": {
+   "ahorro_vs_amazon": 33,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 260.31,
+   "amz_title": "Thrustmaster TX Racing Wheel Servo Base, Servo Base (Addon, Base Volante, XboxOne/PC, Force Feedback, Motor Brushless De Clase Industrial), USB 2.0, no_operatin",
+   "asin": "B013WB0OL8",
+   "disponible": true,
+   "ean": "3362934001322",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "33 % por debajo del habitual en Amazon (260.31)",
+   "name": "Thrustmaster TX Racing Wheel Servo Base PC/Xbox One Negro",
+   "pp_drop": 28,
+   "pp_median": 242.96,
+   "pp_price": 174.95,
+   "t": "2026-12-13T04:20:33.761399+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46680832464": {
    "ahorro_vs_amazon": -11,
@@ -13995,14 +14077,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T04:05:25.409288+00:00",
+ "night_at": "2026-12-13T04:20:33.761399+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 0,
   "no_esta": 24,
-  "oferta_real": 25,
+  "oferta_real": 26,
   "pvpr_inflado": 6,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-13T04:05:25.409288+00:00"
+ "updated": "2026-12-13T04:20:33.761399+00:00"
 }
