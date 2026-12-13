@@ -83,7 +83,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T21:26:58.766783+00:00",
+ "next_at": "2026-12-13T21:41:04.745293+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1826,17 +1826,6 @@
    "s": "busqueda",
    "t": "2026-12-01T10:01:55.001132+00:00",
    "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro",
-   "v": []
-  },
-  "B09BFG8NQQ": {
-   "c": "Café y cápsulas",
-   "d": 38,
-   "e": "🫘",
-   "m": 764,
-   "p": 27.16,
-   "s": "busqueda",
-   "t": "2026-11-29T21:01:42.474107+00:00",
-   "title": "Lavazza, Qualità Oro, 100 Cápsulas de Café Compatibles con las Máquinas Nespresso* Original, con Notas Aromáticas Florales y Afrutadas, 100% Arábica, Intensidad 8, Tueste Ligero",
    "v": []
   },
   "B09BQQPW35": {
@@ -5351,7 +5340,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5363,10 +5355,6 @@
   },
   "B08QS85JBP": {
    "t": "2026-12-13T10:30:56.465276+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BZD3BMZL": {
-   "t": "2026-12-12T21:10:45.106959+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0C813PVBZ": {
