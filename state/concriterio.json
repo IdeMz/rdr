@@ -74,7 +74,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T16:05:35.537055+00:00",
+ "next_at": "2026-12-13T16:20:40.662025+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2648,17 +2648,6 @@
    "s": "ambas",
    "t": "2026-12-10T10:31:23.674088+00:00",
    "title": "Soundcore P30i de Anker Auriculares con Cancelación de Ruido, 45h",
-   "v": []
-  },
-  "B0CRV1X4X1": {
-   "c": "Patinetes",
-   "d": 10,
-   "e": "🛴",
-   "m": 754,
-   "p": 189.52,
-   "s": "ofertas",
-   "t": "2026-11-29T16:01:48.344521+00:00",
-   "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED",
    "v": []
   },
   "B0CSJMF6F6": {
@@ -5322,7 +5311,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B078J7JXKT": {
    "t": "2026-12-12T17:45:44.474341+00:00",
