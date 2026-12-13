@@ -8122,11 +8122,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "1755089 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1820302 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-13T04:35:25.065762+00:00",
+   "t": "2026-12-13T12:05:32.957266+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9941,26 +9941,6 @@
    "t": "2026-12-10T03:20:40.907008+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46186036000": {
-   "ahorro_vs_amazon": 23,
-   "amz_low30": 99.19,
-   "amz_median": 103.75,
-   "amz_price": 94.23,
-   "amz_title": "Kenwood - Accesorio Picadora de Carne para Robots de Cocina Chef Plateado",
-   "asin": "B00R6BO42G",
-   "disponible": true,
-   "ean": "5011423176987",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (103.75)",
-   "name": "Picadora de carne Kenwood Acero Inoxidable KAX950ME",
-   "pp_drop": 23,
-   "pp_median": 102.95,
-   "pp_price": 79.64,
-   "t": "2026-11-29T12:01:05.566273+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46186036011": {
    "ean": "8886419354901",
@@ -12514,11 +12494,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "778566 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "784181 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-13T05:50:37.317808+00:00",
+   "t": "2026-12-13T12:05:32.957266+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14207,5 +14187,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T11:35:38.556848+00:00"
+ "updated": "2026-12-13T12:05:32.957266+00:00"
 }
