@@ -12168,22 +12168,22 @@
    }
   },
   "46599141130": {
-   "ahorro_vs_amazon": 42,
+   "ahorro_vs_amazon": 47,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 995.62,
+   "amz_price": 1099.0,
    "amz_title": "LG gram 16UD55U-G.AX55BN - Ordenador Portátil, 16 GB RAM, 512 GB SSD, 16\"",
    "asin": "B0H2FFW3CZ",
    "disponible": true,
    "ean": "8806096826386",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "42 % por debajo del habitual en Amazon (995.62)",
+   "motivo": "47 % por debajo del habitual en Amazon (1099.00)",
    "name": "Portátil LG Gram 16GB/512GB 16 pulgadas AMD Ryzen AI 5 430 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX55BN",
    "pp_drop": 40,
    "pp_median": 967.95,
    "pp_price": 581.95,
-   "t": "2026-12-11T14:30:57.749244+00:00",
+   "t": "2026-12-13T14:35:33.013084+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12543,26 +12543,6 @@
    "t": "2026-12-12T01:50:30.359268+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599142764": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": 1099.0,
-   "amz_median": null,
-   "amz_price": 649.99,
-   "amz_title": "eufy by Anker S4 Camaras de vigilancia Exterior PoE NVR",
-   "asin": "B0F7Y1PZH4",
-   "disponible": true,
-   "ean": "0194644293185",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 649.99 frente a 924.99",
-   "name": "Sistema de seguridad Eufy NVR Security System S4 4K Exterior IP67 Visión Nocturna Negro",
-   "pp_drop": 29,
-   "pp_median": 1299.0,
-   "pp_price": 924.99,
-   "t": "2026-11-29T14:30:56.514673+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599142766": {
    "ean": "0194644280031",
@@ -14167,5 +14147,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T14:05:33.256148+00:00"
+ "updated": "2026-12-13T14:35:33.013084+00:00"
 }
