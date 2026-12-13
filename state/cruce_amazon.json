@@ -7874,7 +7874,7 @@
    "pp_drop": 25,
    "pp_median": 312.95,
    "pp_price": 234.95,
-   "t": "2026-12-11T23:20:32.814454+00:00",
+   "t": "2026-12-13T23:50:28.721881+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -10582,7 +10582,7 @@
    "pp_drop": 29,
    "pp_median": 160.95,
    "pp_price": 113.95,
-   "t": "2026-12-11T23:20:32.814454+00:00",
+   "t": "2026-12-13T23:50:28.721881+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11744,22 +11744,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599140263": {
-   "ahorro_vs_amazon": 13,
+   "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 459.0,
+   "amz_price": 448.15,
    "amz_title": "Monitor ViewSonic 27\" 4K Ultra HD 60 Hz",
    "asin": "B08HDQBMJN",
    "disponible": true,
    "ean": "0766907008555",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (459.00)",
+   "motivo": "11 % por debajo del habitual en Amazon (448.15)",
    "name": "Monitor ViewSonic 27 pulgadas 4K IPS 75Hz 5 ms Negro VG2756-4K",
    "pp_drop": 23,
    "pp_median": 513.95,
    "pp_price": 397.94,
-   "t": "2026-12-11T23:20:32.814454+00:00",
+   "t": "2026-12-13T23:50:28.721881+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13934,7 +13934,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T23:35:30.703130+00:00",
+ "night_at": "2026-12-13T23:50:28.721881+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13943,5 +13943,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T23:35:30.703130+00:00"
+ "updated": "2026-12-13T23:50:28.721881+00:00"
 }
