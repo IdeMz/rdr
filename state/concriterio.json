@@ -58,6 +58,7 @@
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
+  "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
@@ -70,7 +71,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T14:03:03.749938+00:00",
+ "next_at": "2026-12-13T14:31:07.636918+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -713,17 +714,6 @@
    "title": "Altair Pro - Aceite específico para compresores de aire de pistones para Abac, Ceccato, Fini, etc.",
    "v": []
   },
-  "B01M0NYC7N": {
-   "c": "Jardín",
-   "d": 24,
-   "e": "🌱",
-   "m": 750,
-   "p": 28.99,
-   "s": "busqueda",
-   "t": "2026-11-29T14:01:27.119239+00:00",
-   "title": "Jata Gr195 Plancha de Asar Cocina Por Igual en Toda La Superficie 46 X 25 Cm Antiadherente Libre de Pfoa Muy Resistente Al Rayado Fácil Limpieza con Bandeja Colectora de Salsas, 2200 W, Color Negro",
-   "v": []
-  },
   "B01M4J94WY": {
    "c": "Cafeteras",
    "d": 33,
@@ -968,6 +958,19 @@
    "s": "ambas",
    "t": "2026-12-07T13:31:37.748491+00:00",
    "title": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K, Negro",
+   "v": []
+  },
+  "B07CWV3PRS": {
+   "c": "Seguridad del hogar",
+   "d": 36,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/6106D6+GH9L._AC_UL320_.jpg",
+   "m": 1194,
+   "op": 19.99,
+   "p": 12.76,
+   "s": "ambas",
+   "t": "2026-12-13T14:06:12.858768+00:00",
+   "title": "X-Sense Detector de Humo, Alarma de Incendio con Batería de 10 Años para el Hogar, Indicador LED y Botón de Silencio, Alarma de Humo con Batería, Conforma al Estándar EN 14604, SD11",
    "v": []
   },
   "B07D93JK17": {
@@ -5374,18 +5377,6 @@
    "r": 4.8,
    "t": "2026-12-13T12:35:31.005618+00:00",
    "title": "LIQUI MOLY Motorbike 4T Synth 10W-50 Offroad Race | 4 L | Aceite de 4 tiempos de motocicleta | 3052"
-  },
-  {
-   "a": "B076MTNJCR",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/51wzf4rVT2L._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 36.9,
-   "p": 17.39,
-   "r": 4.5,
-   "t": "2026-12-13T11:01:05.319264+00:00",
-   "title": "BELLA AURORA Splendor 50 Crema Antiedad Global Día SPF20 50 ml"
   }
  ],
  "store_skip": {
@@ -5396,10 +5387,10 @@
   "pp:46186023027": "2026-12-12T16:45:45.667886+00:00",
   "pp:46186023354": "2026-12-12T21:10:45.106959+00:00",
   "pp:46239687438": "2026-12-13T12:35:31.005618+00:00",
-  "pp:46239687461": "2026-12-12T14:01:03.393018+00:00",
-  "pp:46256205896": "2026-12-12T14:01:03.393018+00:00",
+  "pp:46239687461": "2026-12-13T14:05:33.256148+00:00",
+  "pp:46256205896": "2026-12-13T14:05:33.256148+00:00",
   "pp:46599139250": "2026-12-12T21:10:45.106959+00:00",
-  "pp:46599140263": "2026-12-12T14:01:03.393018+00:00",
+  "pp:46599140263": "2026-12-13T14:05:33.256148+00:00",
   "pp:46599140266": "2026-12-12T16:45:45.667886+00:00",
   "pp:46599140269": "2026-12-12T16:45:45.667886+00:00",
   "pp:46599140762": "2026-12-13T09:01:13.725004+00:00",
@@ -5416,6 +5407,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 14
+  "n": 15
  }
 }
