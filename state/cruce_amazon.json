@@ -8082,11 +8082,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "1820302 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1808327 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-13T12:05:32.957266+00:00",
+   "t": "2026-12-13T18:20:47.057160+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12414,11 +12414,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "784181 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "776795 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-13T12:05:32.957266+00:00",
+   "t": "2026-12-13T18:20:47.057160+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12503,28 +12503,6 @@
      "eufy Security by Anker, Sensor de Puerta",
      "eufy by Anker 5 Piezas Smart Home Set, Sistema de Seguridad",
      "Sensor de Movimiento, eufy Security Home Alarm System Motion Detector"
-    ]
-   }
-  },
-  "46599142779": {
-   "ean": "0194644293208",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Sistema de videovigilancia Eufy NVR E41 2TB 3840x2160",
-   "pp_drop": 21,
-   "pp_median": 919.0,
-   "pp_price": 723.99,
-   "t": "2026-11-29T18:01:03.943475+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "eufy by Anker E41 Camaras de vigilancia Exterior PoE NVR"
-    ],
-    "nombre": [
-     "eufy by Anker E41 Camaras de vigilancia Exterior PoE NVR",
-     "eufy by Anker E41 Camaras de vigilancia Exterior PoE NVR",
-     "eufy by Anker S4 Camaras de vigilancia PoE NVR MAX"
     ]
    }
   },
@@ -14087,5 +14065,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T17:50:41.435542+00:00"
+ "updated": "2026-12-13T18:20:47.057160+00:00"
 }

@@ -25,6 +25,7 @@
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
+  "Deportes de equipo": "2026-12-13T18:20:47.057160+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-12T13:30:54.337046+00:00",
@@ -78,7 +79,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T18:16:36.187955+00:00",
+ "next_at": "2026-12-13T18:50:39.752237+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2658,6 +2659,19 @@
    "title": "Soundcore Boom 2 Altavoz Bluetooth Potente 80 W, 24 h, IPX7",
    "v": []
   },
+  "B0CQG718QX": {
+   "c": "Deportes de equipo",
+   "d": 34,
+   "e": "⚽",
+   "img": "https://m.media-amazon.com/images/I/71xPdZMgZcL._AC_UL320_.jpg",
+   "m": 1202,
+   "op": 13.99,
+   "p": 9.29,
+   "s": "ofertas",
+   "t": "2026-12-13T18:21:33.413163+00:00",
+   "title": "Calcetines de fútbol para hombre, 2 pares, 35-39 39-46 46-50, Calcetines de fútbol, calcetines deportivos antideslizantes",
+   "v": []
+  },
   "B0CR3PXT7T": {
    "c": "Videojuegos",
    "d": 29,
@@ -4530,17 +4544,6 @@
    "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Dorado",
    "v": []
   },
-  "B0H7W61WXL": {
-   "c": "Tablets",
-   "d": 24,
-   "e": "📲",
-   "m": 758,
-   "p": 151.99,
-   "s": "ofertas",
-   "t": "2026-11-29T18:01:44.692279+00:00",
-   "title": "ALLDOCUBE Tablet 8.4 Pulgadas,Android 16,SIM 4G LTE,16GB+128GB,UNISOC T7300",
-   "v": []
-  },
   "B0H87PQQ73": {
    "c": "Fitness en casa",
    "d": 44,
@@ -5358,8 +5361,16 @@
    "t": "2026-12-13T08:31:04.984689+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DHV4CXYR": {
+   "t": "2026-12-13T18:20:47.057160+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DN5Y8SRT": {
    "t": "2026-12-12T19:45:40.764495+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F6369F5K": {
+   "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GTR33L2Y": {
@@ -5373,6 +5384,18 @@
  },
  "renew_day": "2026-12-13",
  "reserve": [
+  {
+   "a": "B0F33S2C9D",
+   "c": "Deportes de equipo",
+   "e": "⚽",
+   "img": "https://m.media-amazon.com/images/I/61iGI5qgNVL._AC_UL320_.jpg",
+   "n": 109,
+   "op": 95.0,
+   "p": 57.63,
+   "r": 4.5,
+   "t": "2026-12-13T18:20:47.057160+00:00",
+   "title": "Unisex Adulto F50 League Mid Cut Firm Ground/Multi Ground Botas de fútbol"
+  },
   {
    "a": "B07PVC2WQN",
    "c": "Papelería y manualidades",
@@ -5396,18 +5419,6 @@
    "r": 4.5,
    "t": "2026-12-13T15:35:37.231792+00:00",
    "title": "Asmodee Potion Explosion, ¡Elabora Pociones Mágicas y Desata Su Poder!"
-  },
-  {
-   "a": "B0776TYXX3",
-   "c": "Instrumentos musicales",
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/71nnPBjPjcL._AC_UL320_.jpg",
-   "n": 72,
-   "op": 117.88,
-   "p": 84.99,
-   "r": 4.2,
-   "t": "2026-12-13T15:05:42.266690+00:00",
-   "title": "Schubert Etude Teclado - Piano, Piano electrónico, Teclado de aprendizaje, Grabación, Reproducción, Modos de aprendizaje, AUX, Altavoces estéreo, Red o batería, 255 ritmos, negro"
   }
  ],
  "store_skip": {
@@ -5438,6 +5449,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 21
+  "n": 22
  }
 }
