@@ -30,6 +30,7 @@
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-12T13:30:54.337046+00:00",
+  "Drones": "2026-12-13T20:01:05.047962+00:00",
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
   "Fotografía": "2026-12-12T07:01:07.215360+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
@@ -81,7 +82,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T19:58:51.436276+00:00",
+ "next_at": "2026-12-13T20:28:59.686757+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4122,17 +4123,6 @@
    "title": "Sistema de Riego Solar para Jardín 3W",
    "v": []
   },
-  "B0GHN9DR1C": {
-   "c": "Aspiradoras",
-   "d": 41,
-   "e": "🧹",
-   "m": 761,
-   "p": 349.99,
-   "s": "ofertas",
-   "t": "2026-11-29T19:33:43.934646+00:00",
-   "title": "roborock Qrevo S Pro Robot Aspirador (Versión Mejorada del QV 35A) Succión de 18500 Pa, Base Todo en Uno, 2,7L Bolsa para Polvo, Sistema antienredos, Evitación de Obstáculos, Negro",
-   "v": []
-  },
   "B0GHYGDSVX": {
    "c": "Televisores",
    "d": 10,
@@ -4657,6 +4647,19 @@
    "s": "ofertas",
    "t": "2026-12-03T18:02:49.379789+00:00",
    "title": "Cortina Luces Navidad Exterior Cortina Luces de Navidad Exterior Balcon 10M 400 LED Luz navidad Cascada Interior Adornos Navideños Decoración Home Decoration Guirnalda Christmas Light Hogar",
+   "v": []
+  },
+  "B0HDRZZGVJ": {
+   "c": "Drones",
+   "d": 53,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/71HNQ7EFxyL._AC_UL320_.jpg",
+   "m": 1205,
+   "op": 239.99,
+   "p": 113.99,
+   "s": "ofertas",
+   "t": "2026-12-13T20:01:37.819320+00:00",
+   "title": "Dron GPS con Cámara 4K, Pantalla FPV de 4.5\", Regreso Automático, Función Sígueme, Motor sin Escobillas, Quadcopter Plegable para Adultos, Niños y Principiantes, Control por Gestos, 22 Min de Vuelo",
    "v": []
   },
   "B0HF7TWV46": {
@@ -5371,10 +5374,6 @@
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DN5Y8SRT": {
-   "t": "2026-12-12T19:45:40.764495+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0F6369F5K": {
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5409,18 +5408,6 @@
    "r": 4.5,
    "t": "2026-12-13T18:20:47.057160+00:00",
    "title": "Unisex Adulto F50 League Mid Cut Firm Ground/Multi Ground Botas de fútbol"
-  },
-  {
-   "a": "B07PVC2WQN",
-   "c": "Papelería y manualidades",
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/71wNvriixuL._AC_UL320_.jpg",
-   "n": 11500,
-   "op": 42.99,
-   "p": 31.49,
-   "r": 4.7,
-   "t": "2026-12-13T16:50:42.355489+00:00",
-   "title": "Castle Art Supplies Set de 72 Lápices de Colores Adultos - Profesionales"
   }
  ],
  "store_skip": {
@@ -5451,6 +5438,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 24
+  "n": 25
  }
 }
