@@ -38,6 +38,7 @@
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Instrumentos musicales": "2026-12-13T15:05:42.266690+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
+  "Juegos de mesa": "2026-12-13T15:35:37.231792+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-12T12:30:57.805764+00:00",
   "Limpieza del hogar": "2026-12-12T15:45:46.472520+00:00",
@@ -73,7 +74,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T15:35:01.645874+00:00",
+ "next_at": "2026-12-13T16:05:35.537055+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -679,17 +680,6 @@
    "s": "busqueda",
    "t": "2026-12-01T16:47:11.788706+00:00",
    "title": "L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro Retinol, 30ml",
-   "v": []
-  },
-  "B01J1RJH7Y": {
-   "c": "Pequeño electrodoméstico",
-   "d": 44,
-   "e": "🍞",
-   "m": 753,
-   "p": 25.98,
-   "s": "ofertas",
-   "t": "2026-11-29T15:32:51.281769+00:00",
-   "title": "Russell Hobbs Hervidor Eléctrico Retro Negro, 1,7L, 2400W,  21671-70",
    "v": []
   },
   "B01KHILJ5O": {
@@ -1560,6 +1550,19 @@
    "s": "ofertas",
    "t": "2026-12-11T19:01:58.267144+00:00",
    "title": "Paladone Luz de Iconos Xbox - Lámpara Decorativa, Modo Dinámico, Accesorio de Escritorio, Producto Oficial",
+   "v": []
+  },
+  "B08GMD6ZGK": {
+   "c": "Juegos de mesa",
+   "d": 36,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71+vpwJ2rfL._AC_UL320_.jpg",
+   "m": 1197,
+   "op": 47.99,
+   "p": 30.69,
+   "s": "ofertas",
+   "t": "2026-12-13T15:36:36.775307+00:00",
+   "title": "Asmodee 7 Wonders, Juego de Civilizaciones Ganador de Varios Premios",
    "v": []
   },
   "B08GPKTN2B": {
@@ -5325,10 +5328,6 @@
    "t": "2026-12-12T17:45:44.474341+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07J6JLW11": {
-   "t": "2026-12-12T15:15:41.440485+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08QS85JBP": {
    "t": "2026-12-13T10:30:56.465276+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5361,6 +5360,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B01E1FHHNW",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71CMBBcqaIL._AC_UL320_.jpg",
+   "n": 211,
+   "op": 34.95,
+   "p": 23.39,
+   "r": 4.5,
+   "t": "2026-12-13T15:35:37.231792+00:00",
+   "title": "Asmodee Potion Explosion, ¡Elabora Pociones Mágicas y Desata Su Poder!"
+  },
+  {
    "a": "B0776TYXX3",
    "c": "Instrumentos musicales",
    "e": "🎸",
@@ -5383,18 +5394,6 @@
    "r": 4.6,
    "t": "2026-12-13T13:35:30.726836+00:00",
    "title": "Carteras para Hombre Ultrafina co Monedero y protección RFID"
-  },
-  {
-   "a": "B00N5ZPHQO",
-   "c": "Cuidado del coche",
-   "e": "🚙",
-   "img": "https://m.media-amazon.com/images/I/61sqy26PHhL._AC_UL320_.jpg",
-   "n": 222,
-   "op": 55.83,
-   "p": 49.52,
-   "r": 4.8,
-   "t": "2026-12-13T12:35:31.005618+00:00",
-   "title": "LIQUI MOLY Motorbike 4T Synth 10W-50 Offroad Race | 4 L | Aceite de 4 tiempos de motocicleta | 3052"
   }
  ],
  "store_skip": {
@@ -5425,6 +5424,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 16
+  "n": 17
  }
 }

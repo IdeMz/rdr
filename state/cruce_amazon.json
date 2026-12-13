@@ -6949,26 +6949,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "38299124911": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 178.26,
-   "amz_title": "SJCAM Cámara Corporal A50",
-   "asin": "B0B9R1YKQP",
-   "disponible": true,
-   "ean": "6972476162213",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (178.26)",
-   "name": "SJCAM A50 GPS Negro 4K 30fps WiFi Cámara deportiva",
-   "pp_drop": 33,
-   "pp_median": 209.0,
-   "pp_price": 139.0,
-   "t": "2026-11-29T15:30:55.328792+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "38334868147": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -11926,22 +11906,22 @@
    "veredicto": "oferta_real"
   },
   "46599140266": {
-   "ahorro_vs_amazon": 36,
+   "ahorro_vs_amazon": 34,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 210.89,
+   "amz_price": 205.89,
    "amz_title": "ViewSonic VG2409U-2 Monitor IPS sin marco FHD de 24 pulgadas con 2 HDMI, entrada DisplayPort, salida DisplayPort, USB tipo C, RJ45 Ethernet, USB, cadena de marg",
    "asin": "B0D459PVH5",
    "disponible": true,
    "ean": "0766907028775",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "36 % por debajo del habitual en Amazon (210.89)",
+   "motivo": "34 % por debajo del habitual en Amazon (205.89)",
    "name": "Monitor ViewSonic 23,8 pulgadas Full HD IPS 100Hz 4 ms Negro VG2409-MHDU-2",
    "pp_drop": 39,
    "pp_median": 220.62,
    "pp_price": 134.95,
-   "t": "2026-12-11T15:30:57.127787+00:00",
+   "t": "2026-12-13T15:35:37.231792+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12128,7 +12108,7 @@
    "pp_drop": 32,
    "pp_median": 1933.96,
    "pp_price": 1320.94,
-   "t": "2026-12-11T15:30:57.127787+00:00",
+   "t": "2026-12-13T15:35:37.231792+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14127,5 +14107,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T15:05:42.266690+00:00"
+ "updated": "2026-12-13T15:35:37.231792+00:00"
 }
