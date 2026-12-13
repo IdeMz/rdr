@@ -6949,26 +6949,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "38334868149": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": 24.0,
-   "amz_median": 29.98,
-   "amz_price": 22.8,
-   "amz_title": "CYCPLUS Ciclocomputador GPS G1, Pantalla 2\", IPX6 Impermeable",
-   "asin": "B08R75164S",
-   "disponible": true,
-   "ean": "6976297860235",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 22.80 frente a 27.99",
-   "name": "Cycplus G1 GPS+Galileo+Glonass+Beidou Negro",
-   "pp_drop": 30,
-   "pp_median": 39.95,
-   "pp_price": 27.99,
-   "t": "2026-11-29T18:30:55.528961+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "38343972802": {
    "ean": "6974608315665",
    "lista": "candidates",
@@ -9042,7 +9022,7 @@
    "pp_drop": 31,
    "pp_median": 336.99,
    "pp_price": 232.95,
-   "t": "2026-12-11T18:30:59.266943+00:00",
+   "t": "2026-12-13T19:01:08.541203+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12008,7 +11988,7 @@
    "pp_drop": 30,
    "pp_median": 413.95,
    "pp_price": 289.95,
-   "t": "2026-12-11T18:01:06.116732+00:00",
+   "t": "2026-12-13T19:01:08.541203+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14065,5 +14045,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T18:20:47.057160+00:00"
+ "updated": "2026-12-13T19:01:08.541203+00:00"
 }

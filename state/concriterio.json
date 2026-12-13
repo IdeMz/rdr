@@ -62,6 +62,7 @@
   "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
+  "Pádel y raqueta": "2026-12-13T19:01:08.541203+00:00",
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
@@ -79,7 +80,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T19:00:46.839203+00:00",
+ "next_at": "2026-12-13T19:27:32.010163+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2212,6 +2213,19 @@
    "s": "ofertas",
    "t": "2026-12-05T17:01:40.249569+00:00",
    "title": "B.K.Licht - Tira LED USB de 3 m con mando a distancia, multicolor RGB, regulable, tirar, listón, decoración de habitaciones, videojuegos, cinta de luz, 300 x 0,2 x 1 cm, color blanco, interior",
+   "v": []
+  },
+  "B0BGYLHF9N": {
+   "c": "Pádel y raqueta",
+   "d": 20,
+   "e": "🎾",
+   "img": "https://m.media-amazon.com/images/I/81aquexKvbL._AC_UL320_.jpg",
+   "m": 1203,
+   "op": 109.0,
+   "p": 87.2,
+   "s": "ofertas",
+   "t": "2026-12-13T19:02:10.437163+00:00",
+   "title": "RYZE IKARUS Pala de Padel 100% Fibra de Carbono - Máxima Potencia y Control - 360g con Superficie 3D Spin - Raqueta de Padel Duradera - Espuma EVA-17 Flex - para Hombre y Mujer con Funda Incluido",
    "v": []
   },
   "B0BHJ2ZMV7": {
@@ -5324,10 +5338,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5365,10 +5376,6 @@
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GTR33L2Y": {
-   "t": "2026-12-12T19:01:07.412476+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
@@ -5376,6 +5383,18 @@
  },
  "renew_day": "2026-12-13",
  "reserve": [
+  {
+   "a": "B0F6CJRQ1V",
+   "c": "Pádel y raqueta",
+   "e": "🎾",
+   "img": "https://m.media-amazon.com/images/I/817kIV7CnJL._AC_UL320_.jpg",
+   "n": 260,
+   "op": 36.17,
+   "p": 28.97,
+   "r": 4.5,
+   "t": "2026-12-13T19:01:08.541203+00:00",
+   "title": "Amazon Basics Set de 2 Palas de Pickleball Aprobadas por USAPA con Marco de Vidrio, 4 Pelotas y 2 Grips, Negro Stealth"
+  },
   {
    "a": "B0F33S2C9D",
    "c": "Deportes de equipo",
@@ -5399,18 +5418,6 @@
    "r": 4.7,
    "t": "2026-12-13T16:50:42.355489+00:00",
    "title": "Castle Art Supplies Set de 72 Lápices de Colores Adultos - Profesionales"
-  },
-  {
-   "a": "B01E1FHHNW",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71CMBBcqaIL._AC_UL320_.jpg",
-   "n": 211,
-   "op": 34.95,
-   "p": 23.39,
-   "r": 4.5,
-   "t": "2026-12-13T15:35:37.231792+00:00",
-   "title": "Asmodee Potion Explosion, ¡Elabora Pociones Mágicas y Desata Su Poder!"
   }
  ],
  "store_skip": {
@@ -5441,6 +5448,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 22
+  "n": 23
  }
 }
