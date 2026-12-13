@@ -7572,26 +7572,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "44787550480": {
-   "ahorro_vs_amazon": 27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 109.0,
-   "amz_title": "Consola de Juegos portátil ANBERNIC RG 34XX, 64 GB Integrados con más de 5000 Juegos, Pantalla IPS de 3,4 Pulgadas, 3500 mAh, Compatible con Consola Retro, mult",
-   "asin": "B0DRVDWPV1",
-   "disponible": true,
-   "ean": "8434388447881",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (109.00)",
-   "name": "Anbernic RG DS Negra - Consola retro",
-   "pp_drop": 27,
-   "pp_median": 109.0,
-   "pp_price": 79.99,
-   "t": "2026-11-29T22:05:25.523832+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "44787551166": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13994,7 +13974,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T22:05:24.868849+00:00",
+ "night_at": "2026-12-13T22:35:25.570436+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -14003,5 +13983,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T22:05:24.868849+00:00"
+ "updated": "2026-12-13T22:35:25.570436+00:00"
 }
