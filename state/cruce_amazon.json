@@ -2254,6 +2254,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4548736179721": {
+   "a": "B0HBRFPTFB",
+   "t": "2026-12-13T05:09:41.846243+00:00",
+   "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
+   "v": 3,
+   "via": "ean"
+  },
   "4548736181434": {
    "a": "B0HBRN7DTG",
    "t": "2026-12-04T02:20:35.197618+00:00",
@@ -5115,6 +5122,13 @@
    "a": "B0FWJMXXBL",
    "t": "2026-11-14T14:40:41.311125+00:00",
    "title": "Creality Sermoon X1 Escáner 3D, láser y luz estructurada, precisión 0,02 mm (Rango 5-4000 mm), sin Polvo con escaneo de Agujeros, móvil inalámbrico para CAD, in",
+   "via": "nombre"
+  },
+  "6978061950401": {
+   "a": "B0FH562RNQ",
+   "t": "2026-12-13T05:09:41.846243+00:00",
+   "title": "NIIMBOT Etiquetadora B21 Pro,Impresora de Etiquetas HD 300DPI-Blanco",
+   "v": 3,
    "via": "nombre"
   },
   "6978061958209": {
@@ -9386,6 +9400,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46082386300": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": 94.0,
+   "amz_median": null,
+   "amz_price": 89.0,
+   "amz_title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
+   "asin": "B0HBRFPTFB",
+   "disponible": true,
+   "ean": "4548736179721",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 89.00 frente a 99.99",
+   "name": "Sony WH-CH730N Negro Diadema ANC Bluetooth 6.0 Multipunto Auriculares inalámbricos",
+   "pp_drop": 24,
+   "pp_median": 131.95,
+   "pp_price": 99.99,
+   "t": "2026-12-13T05:09:41.846243+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46093615960": {
    "ahorro_vs_amazon": 36,
    "amz_low30": null,
@@ -10007,6 +10041,26 @@
    "pp_median": 70.11,
    "pp_price": 50.95,
    "t": "2026-12-03T00:35:41.002214+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46186036335": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": 66.49,
+   "amz_median": null,
+   "amz_price": 66.49,
+   "amz_title": "NIIMBOT Etiquetadora B21 Pro,Impresora de Etiquetas HD 300DPI-Blanco",
+   "asin": "B0FH562RNQ",
+   "disponible": true,
+   "ean": "6978061950401",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 66.49 frente a 68.95",
+   "name": "Niimbot B4 Azul Impresora de etiquetas",
+   "pp_drop": 26,
+   "pp_median": 92.95,
+   "pp_price": 68.95,
+   "t": "2026-12-13T05:09:41.846243+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14205,14 +14259,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T04:50:36.211141+00:00",
+ "night_at": "2026-12-13T05:09:41.846243+00:00",
  "resumen": {
-  "amazon_mas_barato": 23,
+  "amazon_mas_barato": 25,
   "dudoso": 0,
   "no_esta": 24,
   "oferta_real": 28,
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T04:50:36.211141+00:00"
+ "updated": "2026-12-13T05:09:41.846243+00:00"
 }
