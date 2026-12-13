@@ -123,6 +123,13 @@
     ]
    }
   },
+  "0194644289546": {
+   "a": "B0DT1CZVLG",
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "title": "Soundcore Liberty 5 by Anker Auriculares Inalámbricos Bluetooth",
+   "v": 3,
+   "via": "ean"
+  },
   "0194644293185": {
    "a": "B0F7Y1PZH4",
    "t": "2026-11-27T13:35:33.037664+00:00",
@@ -2774,6 +2781,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711474933300": {
+   "a": "B0GZWWNR83",
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "title": "Acer CE320QKXw OLED 31,5\" 80,0cm 16:9 240Hz 3840x2160 white (UM.JC0EE.X01)",
+   "v": 3,
+   "via": "ean"
+  },
   "4711527002151": {
    "a": "B0DRRVYJBT",
    "t": "2026-11-27T00:35:32.565296+00:00",
@@ -4781,6 +4795,13 @@
    "a": "B0DBJ2CRV4",
    "t": "2026-11-17T01:20:27.817734+00:00",
    "title": "Nothing Ear (Open) Auriculares inalambricos Bluetooth con Tecnología Open Sound, Dos micrófonos + Clear Voice por IA, 30 Horas de reproducción de música y EQ av",
+   "via": "ean"
+  },
+  "6974434224179": {
+   "a": "B0F66XD5LF",
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "title": "Nothing Headphone (1) Auriculares de Diadema iInalámbricos con Cancelación Activa de Ruido, hasta 80h de Batería, Hi-Res, Audio Espacial, Resistentes al Agua – ",
+   "v": 3,
    "via": "ean"
   },
   "6974608315665": {
@@ -7355,6 +7376,26 @@
      "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
     ]
    }
+  },
+  "42160532179": {
+   "ahorro_vs_amazon": -15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 199.0,
+   "amz_title": "Nothing Headphone (1) Auriculares de Diadema iInalámbricos con Cancelación Activa de Ruido, hasta 80h de Batería, Hi-Res, Audio Espacial, Resistentes al Agua – ",
+   "asin": "B0F66XD5LF",
+   "disponible": true,
+   "ean": "6974434224179",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 199.00 frente a 229.00",
+   "name": "Nothing Headphone 1 Blanco ANC Bluetooth 5.3 80h IP52 Multipunto Auriculares inalámbricos",
+   "pp_drop": 21,
+   "pp_median": 289.0,
+   "pp_price": 229.0,
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "42520354621": {
    "ahorro_vs_amazon": -10,
@@ -12057,6 +12098,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140762": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1039.87,
+   "amz_title": "Acer CE320QKXw OLED 31,5\" 80,0cm 16:9 240Hz 3840x2160 white (UM.JC0EE.X01)",
+   "asin": "B0GZWWNR83",
+   "disponible": true,
+   "ean": "4711474933300",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (1039.87)",
+   "name": "Monitor Acer X CE 31,5 pulgadas 240Hz 4K TFT Blanco CE320QK",
+   "pp_drop": 19,
+   "pp_median": 1055.95,
+   "pp_price": 850.94,
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599140783": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13110,6 +13171,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144548": {
+   "ahorro_vs_amazon": -82,
+   "amz_low30": 59.99,
+   "amz_median": null,
+   "amz_price": 59.99,
+   "amz_title": "Soundcore Liberty 5 by Anker Auriculares Inalámbricos Bluetooth",
+   "asin": "B0DT1CZVLG",
+   "disponible": true,
+   "ean": "0194644289546",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 59.99 frente a 109.00",
+   "name": "Auriculares Anker Soundcore Liberty 5 Cancelación de Ruido Adaptativa TWS In-Ear Rosa",
+   "pp_drop": 24,
+   "pp_median": 143.99,
+   "pp_price": 109.0,
+   "t": "2026-12-13T04:50:36.211141+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144599": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -14124,14 +14205,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T04:35:25.065762+00:00",
+ "night_at": "2026-12-13T04:50:36.211141+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 23,
   "dudoso": 0,
   "no_esta": 24,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T04:35:25.065762+00:00"
+ "updated": "2026-12-13T04:50:36.211141+00:00"
 }
