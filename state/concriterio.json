@@ -46,7 +46,7 @@
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Patinetes": "2026-12-13T07:01:09.648003+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
-  "Perfumes": "2026-12-09T07:30:55.792700+00:00",
+  "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
   "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T08:28:45.615220+00:00",
+ "next_at": "2026-12-13T09:00:20.342818+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -305,6 +305,19 @@
    "s": "ambas",
    "t": "2026-12-10T14:01:39.716540+00:00",
    "title": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
+   "v": []
+  },
+  "B005LU5G44": {
+   "c": "Perfumes",
+   "d": 37,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/71DZG0bxa3L._AC_UL320_.jpg",
+   "m": 1183,
+   "op": 49.16,
+   "p": 31.09,
+   "s": "ambas",
+   "t": "2026-12-13T08:31:42.035780+00:00",
+   "title": "ESCADA ESPECIALLY Eau de Parfum",
    "v": []
   },
   "B005U94N9A": {
@@ -2414,17 +2427,6 @@
    "s": "busqueda",
    "t": "2026-12-09T21:31:26.631294+00:00",
    "title": "Hisense HS2100 - Barra de Sonido 2.1, 240W, Dolby Audio, DTS Virtual X, Bluetooth 5.3, HDMI ARC/Optical/AUX/USB, 6 Modos de Sonido, Modo TV, EzPlay",
-   "v": []
-  },
-  "B0CCS84RSX": {
-   "c": "Bricolaje",
-   "d": 14,
-   "e": "🪛",
-   "m": 738,
-   "p": 14.53,
-   "s": "busqueda",
-   "t": "2026-11-29T08:01:47.579165+00:00",
-   "title": "BURNNOVE Cubo Enchufe 8 en 1, 4000W con USB y USB-C, Interruptor",
    "v": []
   },
   "B0CFW274ZS": {
@@ -4989,19 +4991,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3PdM6R7",
    "v": []
   },
-  "ae:1005012594342463": {
-   "auto": true,
-   "c": "",
-   "d": 16,
-   "e": "",
-   "m": 739,
-   "p": 155.78,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-29T08:30:51.740118+00:00",
-   "title": "Mini PC portátil de Xiaman, con Windows 11 Pro, procesador Intel Core i3 6100U, 16 GB de RAM, SSD de 512 GB, pantalla 4K HD, puerto USB tipo C, mini PC de escri",
-   "u": "https://s.click.aliexpress.com/e/_c4tL5eBF",
-   "v": []
-  },
   "ae:1005012650049661": {
    "auto": true,
    "c": "",
@@ -5312,6 +5301,10 @@
    "t": "2026-12-12T21:10:45.106959+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D4R2DVLR": {
+   "t": "2026-12-13T08:31:04.984689+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DN5Y8SRT": {
    "t": "2026-12-12T19:45:40.764495+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5394,6 +5387,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 3
+  "n": 4
  }
 }
