@@ -7391,26 +7391,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "42729794985": {
-   "ahorro_vs_amazon": 56,
-   "amz_low30": null,
-   "amz_median": 279.11,
-   "amz_price": 125.43,
-   "amz_title": "Beats Powerbeats Fit - Auriculares inalámbricos con cancelación del Ruido, Ajuste Seguro, IPX4, hasta 30 Horas de autonomía con Estuche de Carga, compatibles co",
-   "asin": "B0FPNX9SCT",
-   "disponible": true,
-   "ean": "0195950384888",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 125.43 frente a 123.95",
-   "name": "Beats Powerbeats Fit Naranja Eléctrico TWS 30h IPX4 Auriculares inalámbricos",
-   "pp_drop": 22,
-   "pp_median": 158.95,
-   "pp_price": 123.95,
-   "t": "2026-11-29T19:30:54.559292+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "42813051057": {
    "ahorro_vs_amazon": -5,
    "amz_low30": null,
@@ -9321,22 +9301,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46093615960": {
-   "ahorro_vs_amazon": 36,
+   "ahorro_vs_amazon": 34,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 62.74,
+   "amz_price": 60.25,
    "amz_title": "Videogioco Nintendo Kirby'S Return To Dream Land Deluxe",
    "asin": "B0BFRWYBJ1",
    "disponible": true,
    "ean": "0045496478674",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "36 % por debajo del habitual en Amazon (62.74)",
+   "motivo": "34 % por debajo del habitual en Amazon (60.25)",
    "name": "Kirby's Return to Dream Land Deluxe Nintendo Switch",
    "pp_drop": 43,
    "pp_median": 69.95,
    "pp_price": 39.95,
-   "t": "2026-12-11T19:01:11.363922+00:00",
+   "t": "2026-12-13T19:31:10.101003+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11063,7 +11043,7 @@
    "pp_drop": 46,
    "pp_median": 64.95,
    "pp_price": 34.94,
-   "t": "2026-12-11T18:30:59.266943+00:00",
+   "t": "2026-12-13T19:31:10.101003+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14045,5 +14025,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T19:01:08.541203+00:00"
+ "updated": "2026-12-13T19:31:10.101003+00:00"
 }

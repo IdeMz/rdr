@@ -9,6 +9,7 @@
   "Audio y hi-fi": "2026-12-13T14:35:33.013084+00:00",
   "Auriculares": "2026-12-10T10:30:54.616452+00:00",
   "Barras de sonido": "2026-12-11T15:30:57.127787+00:00",
+  "Baño": "2026-12-13T19:31:10.101003+00:00",
   "Bebé": "2026-12-10T12:01:19.367156+00:00",
   "Bolsos y carteras": "2026-12-13T13:35:30.726836+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
@@ -80,7 +81,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T19:27:32.010163+00:00",
+ "next_at": "2026-12-13T19:58:51.436276+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2649,6 +2650,19 @@
    "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
    "v": []
   },
+  "B0CN4LTP3K": {
+   "c": "Baño",
+   "d": 49,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/61gf6SWpRCL._AC_UL320_.jpg",
+   "m": 1204,
+   "op": 32.03,
+   "p": 16.49,
+   "s": "ambas",
+   "t": "2026-12-13T19:32:46.673560+00:00",
+   "title": "GROHE Vitalio Start 110 Teleducha (ahorro de agua, patrón de chorro perfecto, sistema antidesgaste, duradero), redonda, cromo 27940001",
+   "v": []
+  },
   "B0CPPLD6B2": {
    "c": "Impresoras",
    "d": 17,
@@ -3657,17 +3671,6 @@
    "s": "ofertas",
    "t": "2026-12-01T08:01:49.240054+00:00",
    "title": "Lenor Perlas De Perfume para la Ropa, 89 Lavados (4 x 270g), Brisa Marina Y Jazmín, Edición Limitada Costa Mediterránea, Frescor Ininterrumpido Hasta 12 Semanas",
-   "v": []
-  },
-  "B0FDQT1FVK": {
-   "c": "Droguería",
-   "d": 47,
-   "e": "🧴",
-   "m": 760,
-   "p": 19.99,
-   "s": "ofertas",
-   "t": "2026-11-29T19:03:48.946181+00:00",
-   "title": "Lenor Frescor Flores Silvestres 8x700 ml.",
    "v": []
   },
   "B0FFLP5QRJ": {
@@ -5448,6 +5451,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 23
+  "n": 24
  }
 }
