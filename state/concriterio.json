@@ -34,7 +34,7 @@
   "Iluminación": "2026-12-12T21:40:39.947449+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
-  "Juguetes": "2026-12-10T14:01:12.355161+00:00",
+  "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-12T12:30:57.805764+00:00",
   "Limpieza del hogar": "2026-12-12T15:45:46.472520+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T09:29:42.647578+00:00",
+ "next_at": "2026-12-13T09:57:01.447379+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2764,6 +2764,19 @@
    "title": "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
    "v": []
   },
+  "B0D1XZL4NF": {
+   "c": "Juguetes",
+   "d": 40,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81gn8J87ObL._AC_UL320_.jpg",
+   "m": 1185,
+   "op": 99.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-13T09:31:24.845453+00:00",
+   "title": "PLAYMOBIL Action Heroes 71615 Hospital Moderno, con Cuatro Figuras y Equipo médico, Hecho de más del 80% de Materiales reciclados y de Base biológica, Juguetes para niños y niñas a Partir de 4 años",
+   "v": []
+  },
   "B0D3JFVGFV": {
    "c": "Auriculares",
    "d": 46,
@@ -3200,17 +3213,6 @@
    "s": "ambas",
    "t": "2026-12-06T10:31:33.785529+00:00",
    "title": "Kinderkraft Patinete Solis a Partir de 5 años, Patinete para niños de hasta 100 kg, Patinete, Freno de Acero",
-   "v": []
-  },
-  "B0DQR94DFG": {
-   "c": "Perfumes",
-   "d": 38,
-   "e": "🌸",
-   "m": 740,
-   "p": 15.61,
-   "s": "busqueda",
-   "t": "2026-11-29T09:01:39.833592+00:00",
-   "title": "GUESS SEDUCTIVE DREAM WOMEN",
    "v": []
   },
   "B0DS2B3P2B": {
@@ -5403,6 +5405,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 5
+  "n": 6
  }
 }

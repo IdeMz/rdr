@@ -8756,11 +8756,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1637904 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1637754 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-13T03:20:32.867567+00:00",
+   "t": "2026-12-13T09:30:53.538297+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11858,26 +11858,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599139847": {
-   "ahorro_vs_amazon": 65,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 79.15,
-   "amz_title": "Endgame Gear OP1 RGB Ratón Gaming con Cable",
-   "asin": "B0CSP7NKLF",
-   "disponible": true,
-   "ean": "4251442509026",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "65 % por debajo del habitual en Amazon (79.15)",
-   "name": "Endgame Gear OP1 RGB Cableado USB-A 26000 DPI 51.5g 6 botones Ratón gaming",
-   "pp_drop": 52,
-   "pp_median": 57.95,
-   "pp_price": 27.95,
-   "t": "2026-11-29T09:30:53.426802+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599139898": {
    "ahorro_vs_amazon": -10,
    "amz_low30": null,
@@ -14268,5 +14248,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T08:31:04.984689+00:00"
+ "updated": "2026-12-13T09:30:53.538297+00:00"
 }
