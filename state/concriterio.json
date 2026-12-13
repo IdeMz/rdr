@@ -18,7 +18,7 @@
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-12T20:15:41.307128+00:00",
   "Componentes PC": "2026-12-12T21:10:45.106959+00:00",
-  "Cuidado de la piel": "2026-12-10T20:35:34.657198+00:00",
+  "Cuidado de la piel": "2026-12-13T11:01:05.319264+00:00",
   "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T10:58:37.298618+00:00",
+ "next_at": "2026-12-13T11:30:57.195728+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2768,6 +2768,19 @@
    "title": "PLAYMOBIL Action Heroes 71615 Hospital Moderno, con Cuatro Figuras y Equipo médico, Hecho de más del 80% de Materiales reciclados y de Base biológica, Juguetes para niños y niñas a Partir de 4 años",
    "v": []
   },
+  "B0D2Z3GGCY": {
+   "c": "Cuidado de la piel",
+   "d": 41,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61rR7R-zsML._AC_UL320_.jpg",
+   "m": 1188,
+   "op": 21.3,
+   "p": 12.48,
+   "s": "ambas",
+   "t": "2026-12-13T11:01:39.219701+00:00",
+   "title": "medicube Capsule Cream with Deep Vitamin C",
+   "v": []
+  },
   "B0D3JFVGFV": {
    "c": "Auriculares",
    "d": 46,
@@ -2964,17 +2977,6 @@
    "s": "busqueda",
    "t": "2026-12-01T08:31:41.167554+00:00",
    "title": "Xiaomi 120W HyperCharge Combo (Type-A) - Cargador de 120W, Puerto USB, Cable USB-C, identificación Inteligente de Dispositivos, Blanco (Versión ES)",
-   "v": []
-  },
-  "B0DB7WNDWN": {
-   "c": "Iluminación",
-   "d": 42,
-   "e": "🪔",
-   "m": 743,
-   "p": 28.99,
-   "s": "ambas",
-   "t": "2026-11-29T10:31:26.198238+00:00",
-   "title": "Lepro S1 AI Tira LED 15M MagicColor Fonciona con Alexa y Google Assistant",
    "v": []
   },
   "B0DC71V3ZD": {
@@ -5346,6 +5348,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B076MTNJCR",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/51wzf4rVT2L._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 36.9,
+   "p": 17.39,
+   "r": 4.5,
+   "t": "2026-12-13T11:01:05.319264+00:00",
+   "title": "BELLA AURORA Splendor 50 Crema Antiedad Global Día SPF20 50 ml"
+  },
+  {
    "a": "B083JJMP3J",
    "c": "Ciclismo",
    "e": "🚴",
@@ -5401,6 +5415,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 8
+  "n": 9
  }
 }
