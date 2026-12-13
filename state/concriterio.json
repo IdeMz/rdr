@@ -57,7 +57,7 @@
   "Salud": "2026-12-12T08:01:07.222900+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
-  "Tablets": "2026-12-11T16:01:16.273970+00:00",
+  "Tablets": "2026-12-13T11:35:38.556848+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
   "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T11:30:57.195728+00:00",
+ "next_at": "2026-12-13T12:02:31.215402+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -682,17 +682,6 @@
    "s": "ofertas",
    "t": "2026-12-02T10:01:34.187435+00:00",
    "title": "Exerz organizador de escritorio 7 compartimentos malla metálica",
-   "v": []
-  },
-  "B01LZDYR7N": {
-   "c": "Zapatillas",
-   "d": 39,
-   "e": "👟",
-   "m": 745,
-   "p": 36.71,
-   "s": "busqueda",
-   "t": "2026-11-29T11:31:28.971944+00:00",
-   "title": "Mujer Graceful Get Connected Trainers",
    "v": []
   },
   "B01M0NYC7N": {
@@ -1868,6 +1857,19 @@
    "s": "busqueda",
    "t": "2026-12-03T14:46:41.614621+00:00",
    "title": "Batidora Amasadora 8.5L 2000W Facelle Amasadora de Pan Para Repostería",
+   "v": []
+  },
+  "B09FL1YV4X": {
+   "c": "Tablets",
+   "d": 14,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71FthRkXb1L._AC_UL320_.jpg",
+   "m": 1189,
+   "op": 139.99,
+   "p": 119.99,
+   "s": "ambas",
+   "t": "2026-12-13T11:36:06.499627+00:00",
+   "title": "TECLAST P50T Tablet 11\" con 10 Accesorios Android16, 90Hz 128GB+5TB 8000mAh",
    "v": []
   },
   "B09GKLCP95": {
@@ -3982,17 +3984,6 @@
    "title": "Lefant M210 Pro Omni Robot Aspirador y Fregasuelo, Rodillo Autolimpiante",
    "v": []
   },
-  "B0GCFH4M8Q": {
-   "c": "Limpieza del hogar",
-   "d": 29,
-   "e": "🧽",
-   "m": 744,
-   "p": 499.0,
-   "s": "ambas",
-   "t": "2026-11-29T11:01:47.040693+00:00",
-   "title": "ECOVACS WINBOT W3 OMNI Robot Limpiacristales con Estación Multifunción, Autolavado de Mopa, Limpieza Inteligente de Bordes, Atomizador Triple, Control vía App, Protección de 12 Fases",
-   "v": []
-  },
   "B0GD23KKHC": {
    "c": "Jardín",
    "d": 39,
@@ -5370,18 +5361,6 @@
    "r": 4.5,
    "t": "2026-12-13T10:30:56.465276+00:00",
    "title": "Fischer Urban Lano - Casco de Ciclismo para Adultos con Sistema de Anillo Interior Iluminado"
-  },
-  {
-   "a": "B0H1M9GBWB",
-   "c": "Proyectores",
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
-   "n": 333,
-   "op": 339.99,
-   "p": 176.69,
-   "r": 4.5,
-   "t": "2026-12-13T08:01:11.154904+00:00",
-   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W"
   }
  ],
  "store_skip": {
@@ -5415,6 +5394,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 9
+  "n": 10
  }
 }

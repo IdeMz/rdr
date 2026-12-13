@@ -8359,26 +8359,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45948306832": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 162.73,
-   "amz_title": "Philips NeoPix 256, proyector portátil LCD LED Full HD 1080p, 250 lúmenes ANSI, Pantalla de hasta 80”, Wi-Fi, Bluetooth, HDMI, USB-A, Enfoque y corrección Trape",
-   "asin": "B0H124RCBV",
-   "disponible": true,
-   "ean": "7640186963374",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "antes 216.95 en PowerPlanet, pero en Amazon suele estar a 162.73",
-   "name": "Philips NeoPix 160 Full HD 1080p 250 Lúmenes ANSI LED Android TV WiFi 6 Bluetooth autoenfoque Proyector",
-   "pp_drop": 29,
-   "pp_median": 216.95,
-   "pp_price": 153.95,
-   "t": "2026-11-29T11:31:02.302718+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "45948306865": {
    "ean": "8720389034329",
    "lista": "candidates",
@@ -13430,24 +13410,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599144954": {
-   "ahorro_vs_amazon": 12,
+   "ahorro_vs_amazon": 0,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 176.42,
+   "amz_price": 154.95,
    "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
    "asin": "B07MB83BZ2",
    "disponible": true,
    "ean": "4711387348154",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "12 % por debajo del habitual en Amazon (176.42)",
+   "motivo": "Amazon 154.95 frente a 154.95",
    "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
    "pp_drop": 56,
    "pp_median": 349.94,
    "pp_price": 154.95,
-   "t": "2026-12-11T11:01:17.021776+00:00",
+   "t": "2026-12-13T11:35:38.556848+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46599144995": {
    "ahorro_vs_amazon": -11,
@@ -13833,7 +13813,7 @@
    "pp_drop": 58,
    "pp_median": 152.94,
    "pp_price": 64.95,
-   "t": "2026-12-11T11:30:56.284622+00:00",
+   "t": "2026-12-13T11:35:38.556848+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14220,12 +14200,12 @@
  },
  "night_at": "2026-12-13T05:50:37.317808+00:00",
  "resumen": {
-  "amazon_mas_barato": 25,
+  "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 24,
-  "oferta_real": 28,
+  "oferta_real": 27,
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T11:01:05.319264+00:00"
+ "updated": "2026-12-13T11:35:38.556848+00:00"
 }
