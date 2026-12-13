@@ -32,6 +32,7 @@
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gaming": "2026-12-11T17:01:09.310813+00:00",
   "Gatos": "2026-12-12T10:31:00.975637+00:00",
+  "Grandes electrodomésticos": "2026-12-13T16:20:44.377902+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-12T21:40:39.947449+00:00",
@@ -74,7 +75,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T16:20:40.662025+00:00",
+ "next_at": "2026-12-13T16:50:06.142665+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -928,6 +929,19 @@
    "s": "ambas",
    "t": "2026-11-30T11:31:30.437542+00:00",
    "title": "TRANVERZ M Maleta, 67 x 35.5 x 30 cm, 78 L",
+   "v": []
+  },
+  "B078SYM7X5": {
+   "c": "Grandes electrodomésticos",
+   "d": 34,
+   "e": "🧊",
+   "img": "https://m.media-amazon.com/images/I/71XB13hJY-L._AC_UY218_.jpg",
+   "m": 1198,
+   "op": 196.64,
+   "p": 129.99,
+   "s": "ofertas",
+   "t": "2026-12-13T16:22:37.866323+00:00",
+   "title": "Klarstein Congelador vertical pequeño 34 litros, 4 estrellas, silencioso, con estante, depósito de hielo y rascador, para casa y oficina, blanco",
    "v": []
   },
   "B07BLR16PB": {
@@ -5311,10 +5325,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B078J7JXKT": {
    "t": "2026-12-12T17:45:44.474341+00:00",
@@ -5416,6 +5427,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 17
+  "n": 18
  }
 }
