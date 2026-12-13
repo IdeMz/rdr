@@ -44,7 +44,7 @@
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
-  "Patinetes": "2026-12-11T20:01:09.064699+00:00",
+  "Patinetes": "2026-12-13T07:01:09.648003+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-09T07:30:55.792700+00:00",
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
@@ -65,24 +65,9 @@
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0DK8M5VJN",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71qgji5TwiL._AC_SL1500_.jpg",
-   "m": 1390,
-   "n": 6,
-   "op": null,
-   "p": 39.99,
-   "q": "2026-12-12T21:47:58.591000+00:00",
-   "r": 4.1,
-   "t": "2026-12-12T21:46:22.103775+00:00",
-   "title": "Uten Árbol de Navidad Artificial 225 cm, Lujo Árbol Nieve Decoración Interiores, 1200 Aspecto Natural Puntas PVC, 39 Grupo Bayas Rojas & Piñas, Rama de Bisagra, Base de Metal, Reutilizable"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-12T22:09:58.519560+00:00",
+ "next_at": "2026-12-13T07:26:30.701253+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -3039,6 +3024,19 @@
    "title": "Marshall Emberton III Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 32 Horas de Tiempo de reproducción - Negro y latón",
    "v": []
   },
+  "B0DDDBJBPQ": {
+   "c": "Patinetes",
+   "d": 25,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/61US-1K0zKL._AC_UL320_.jpg",
+   "m": 1179,
+   "op": 199.99,
+   "p": 149.99,
+   "s": "ofertas",
+   "t": "2026-12-13T07:01:45.578174+00:00",
+   "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
+   "v": []
+  },
   "B0DDY4LY35": {
    "c": "Barras de sonido",
    "d": 36,
@@ -5283,20 +5281,12 @@
  },
  "problem": {},
  "rejected": {
-  "B00NLBGD1A": {
-   "t": "2026-12-12T07:01:07.215360+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B078J7JXKT": {
    "t": "2026-12-12T17:45:44.474341+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07J6JLW11": {
    "t": "2026-12-12T15:15:41.440485+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07X5DGGMQ": {
-   "t": "2026-12-12T07:01:07.215360+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BZD3BMZL": {
@@ -5316,43 +5306,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-12",
+ "renew_day": "2026-12-13",
  "reserve": [
   {
-   "a": "B09TZZXSK2",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/61tMcODA8VL._AC_UL320_.jpg",
-   "n": 3300,
-   "op": 89.99,
-   "p": 53.99,
-   "r": 4.6,
-   "t": "2026-12-12T21:40:39.947449+00:00",
-   "title": "Govee Lámpara de Pie LED, RGBIC Lámpara Regulable 2700-6500K, Color Negro"
-  },
-  {
-   "a": "B07QMQVH58",
-   "c": "Colchones y almohadas",
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/71j9iFLYh6L._AC_UL320_.jpg",
-   "n": 8500,
-   "op": 39.99,
-   "p": 34.99,
-   "r": 4.4,
-   "t": "2026-12-12T20:15:41.307128+00:00",
-   "title": "Bedsure Edredon Cama 135/150 Nordico - Relleno Nordico 220x240, Blanco"
-  },
-  {
-   "a": "B0787CN57J",
-   "c": "Jardín",
-   "e": "🌱",
-   "img": "https://m.media-amazon.com/images/I/51ZPEmvYxUL._AC_UL320_.jpg",
-   "n": 845,
-   "op": 83.95,
-   "p": 69.29,
-   "r": 4.2,
-   "t": "2026-12-12T19:45:40.764495+00:00",
-   "title": "BLACK+DECKER Cortacésped eléctrico 1200W, Ancho de corte 32cm, Empuñadura engomada tipo bicicleta, Bolsa de 35L con indicador de llenado, Altura ajustable, BEMW451BH-QS"
+   "a": "B0DDDCVN2P",
+   "c": "Patinetes",
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/51bx6dQp-8L._AC_UL320_.jpg",
+   "n": 471,
+   "op": 219.99,
+   "p": 169.99,
+   "r": 4.3,
+   "t": "2026-12-13T07:01:09.648003+00:00",
+   "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h"
   }
  ],
  "store_skip": {
@@ -5381,7 +5347,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-12",
-  "n": 29
+  "day": "2026-12-13",
+  "n": 1
  }
 }
