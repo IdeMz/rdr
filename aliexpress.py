@@ -264,7 +264,8 @@ def keywords_from_channel(path: Path, legacy: tuple[str, ...] = ()) -> list[str]
     """Palabras de busqueda: las `legacy` primero y despues una por categoria del canal.
 
     Con `legacy`, una categoria cuya primera palabra ya esta cubierta (o ya anadida) no suma otra consulta:
-    el canal tiene 63 categorias y la API se limita a MAX_CALLS llamadas al dia."""
+    el canal tiene 83 categorias y la API se limita a MAX_CALLS llamadas al dia. Las categorias con
+    "aliexpress": false no se buscan alli."""
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -272,6 +273,8 @@ def keywords_from_channel(path: Path, legacy: tuple[str, ...] = ()) -> list[str]
     words: list[str] = list(legacy)
     firsts = {w.split()[0] for w in legacy if w.split()}
     for cat in data.get("categories") or []:
+        if isinstance(cat, dict) and cat.get("aliexpress") is False:  # categoria que no tiene sentido en AliExpress
+            continue
         word = category_word(cat) if isinstance(cat, dict) else ""
         if not word or word in words:
             continue

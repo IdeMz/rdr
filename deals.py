@@ -313,6 +313,7 @@ class Channel:
     x_min_discount: int = 30  # solo ofertas con al menos este descuento (en %)
     x_max_per_day: int = 6  # como mucho tantos textos al dia
     x_button: bool = True  # boton que abre X con el texto ya escrito (solo si x_copy esta activo)
+    wa_button: bool = True  # boton que abre WhatsApp con el mismo texto ya escrito (eliges tu el chat o canal)
     x_hashtags: str = ""  # por ejemplo "#chollo #amazon"; vacio = sin etiquetas
     x_disclosure: str = ""  # por ejemplo "Enlace afiliado"; vacio = sin aviso
     x_strike_mark: str = X_STRIKE_MARK  # signo que tacha el PVPR en el texto para X (se puede cambiar sin tocar codigo)
@@ -437,6 +438,8 @@ def load_channel(path: Path) -> Channel:
         raise ConfigError(f"{path.name}: 'deals_search' debe ser true o false")
     if not isinstance(ch.x_button, bool):
         raise ConfigError(f"{path.name}: 'x_button' debe ser true o false")
+    if not isinstance(ch.wa_button, bool):
+        raise ConfigError(f"{path.name}: 'wa_button' debe ser true o false")
     return ch
 
 
@@ -444,7 +447,7 @@ CATEGORY_OVERRIDES = (
     "min_discount", "max_discount", "min_price", "max_price", "min_rating", "min_reviews", "pages",
     "search_params", "deals_search",
 )
-CATEGORY_KEYS = {"nombre", "emoji", "url", "query", "busquedas", *CATEGORY_OVERRIDES}
+CATEGORY_KEYS = {"nombre", "emoji", "url", "query", "busquedas", "aliexpress", *CATEGORY_OVERRIDES}
 
 
 def category_target(cat: dict) -> dict:
@@ -1726,6 +1729,26 @@ def x_intent_url(text: str) -> str | None:
     return url if len(url) <= X_BUTTON_MAX else None
 
 
+WA_SHARE = "https://wa.me/?text="
+
+
+def wa_share_url(text: str) -> str | None:
+    """Direccion que abre WhatsApp con el texto ya escrito (se elige el chat o el canal al enviarlo); None si no cabe
+    en un boton. Sirve tanto en el movil como en WhatsApp Web."""
+    url = WA_SHARE + quote(text, safe="")
+    return url if len(url) <= X_BUTTON_MAX else None
+
+
+def share_markup(x_link: str | None, wa_link: str | None, x_label: str) -> dict | None:
+    """Fila de botones del mensaje privado: X (con el contador del dia) y WhatsApp, los que haya."""
+    row = []
+    if x_link:
+        row.append({"text": x_label, "url": x_link})
+    if wa_link:
+        row.append({"text": "💬 WhatsApp", "url": wa_link})
+    return {"inline_keyboard": [row]} if row else None
+
+
 def maybe_send_x_copy(
     ch: Channel, state_path: Path, p: Product, cat: dict | None, tag: str | None,
     photo: bytes | None, photo_url: str | None, now: datetime, force: bool = False,
@@ -1750,7 +1773,8 @@ def maybe_send_x_copy(
     text = build_x_text(p, p.url or affiliate_url(p.asin, tag), ch, cat)
     link = x_intent_url(text) if ch.x_button else None
     count = f"{sent_today + 1}/{ch.x_max_per_day}"
-    markup = {"inline_keyboard": [[{"text": f"𝕏 Abrir en X ({count} de hoy)", "url": link}]]} if link else None
+    wa_link = wa_share_url(text) if ch.wa_button else None
+    markup = share_markup(link, wa_link, f"𝕏 Abrir en X ({count} de hoy)")
     # Solo el texto: al copiar el mensaje entero (para X o para WhatsApp) no se cuela ninguna explicacion. El
     # contador del dia va en el boton.
     caption = f"<code>{escape(text)}</code>"
@@ -2965,10 +2989,21 @@ def send_whatsapp_summary(ch: Channel, entries: list[tuple[str, dict]], day: dat
         return False
     try:
         for text in whatsapp_summary_texts(entries, day, tag, ch.footer):
-            tg_call("sendMessage", token, {
+            data = {
                 "chat_id": chat, "text": f"<pre>{escape(text)}</pre>", "parse_mode": "HTML",
                 "disable_web_page_preview": "true",
-            })
+            }
+            markup = share_markup(None, wa_share_url(text) if ch.wa_button else None, "")
+            if markup:  # solo si el texto cabe en el boton (los resumenes largos casi nunca caben)
+                try:
+                    tg_call("sendMessage", token, {**data, "reply_markup": json.dumps(markup)})
+                    sleep(1)
+                    continue
+                except TelegramError as exc:
+                    if exc.ambiguous:
+                        raise
+                    log.warning("%s: Telegram no acepto el boton de WhatsApp (%s); se envia sin boton", ch.name, exc)
+            tg_call("sendMessage", token, data)
             sleep(1)
     except TelegramError as exc:
         log.warning("%s: no se pudo enviar el resumen para WhatsApp (%s)", ch.name, exc)

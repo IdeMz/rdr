@@ -479,3 +479,14 @@ def test_short_link_is_taken_from_the_nested_response_and_sent_with_the_product_
 def test_short_link_falls_back_when_the_api_gives_nothing_usable(resp, msg):
     link, why = ax.short_link("1005", "k", "s", "t", post=lambda *a, **k: FakeResp(resp), now=lambda: 0)
     assert link is None and msg in why
+
+
+def test_categories_marked_out_of_aliexpress_are_not_searched(tmp_path):
+    import json
+    f = tmp_path / "c.json"
+    f.write_text(json.dumps({"categories": [
+        {"nombre": "A", "emoji": "a", "busquedas": ["drone con camara"]},
+        {"nombre": "B", "emoji": "b", "aliexpress": False, "busquedas": ["aceite de oliva"]},
+    ]}), encoding="utf-8")
+    words = ax.keywords_from_channel(f)
+    assert "aceite de oliva" not in words and len(words) == 1

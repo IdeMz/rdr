@@ -2380,9 +2380,35 @@ def test_x_copy_has_a_button_that_opens_x_with_the_text(tmp_path, monkeypatch):
 
 def test_x_button_can_be_turned_off(tmp_path, monkeypatch):
     tg = x_env(monkeypatch)
-    deals.run_channel(channel(x_copy=True, x_min_discount=10, x_button=False), state_dir=tmp_path, now=NOW_IN)
+    deals.run_channel(channel(x_copy=True, x_min_discount=10, x_button=False, wa_button=False), state_dir=tmp_path,
+                      now=NOW_IN)
     sent = x_sent(tg)[0]
     assert "reply_markup" not in sent and sent["caption"].startswith("<code>") and "Para X" not in sent["caption"]
+
+
+def test_whatsapp_button_next_to_x_with_same_text(tmp_path, monkeypatch):
+    from urllib.parse import parse_qs, urlparse
+    tg = x_env(monkeypatch)
+    deals.run_channel(channel(x_copy=True, x_min_discount=10), state_dir=tmp_path, now=NOW_IN)
+    row = json.loads(x_sent(tg)[0]["reply_markup"])["inline_keyboard"][0]
+    assert [b["text"].split(" ")[0] for b in row] == ["𝕏", "💬"]
+    x_text = parse_qs(urlparse(row[0]["url"]).query)["text"][0]
+    assert row[1]["url"].startswith("https://wa.me/?text=")
+    assert parse_qs(urlparse(row[1]["url"]).query)["text"][0] == x_text
+
+
+def test_whatsapp_button_alone_when_x_button_off(tmp_path, monkeypatch):
+    tg = x_env(monkeypatch)
+    deals.run_channel(channel(x_copy=True, x_min_discount=10, x_button=False), state_dir=tmp_path, now=NOW_IN)
+    row = json.loads(x_sent(tg)[0]["reply_markup"])["inline_keyboard"][0]
+    assert len(row) == 1 and row[0]["text"] == "💬 WhatsApp"
+
+
+def test_wa_share_url_and_markup():
+    assert deals.wa_share_url("hola & adiós") == "https://wa.me/?text=hola%20%26%20adi%C3%B3s"
+    assert deals.wa_share_url("x" * 3000) is None
+    assert deals.share_markup(None, None, "X") is None
+    assert deals.share_markup("https://x", None, "X") == {"inline_keyboard": [[{"text": "X", "url": "https://x"}]]}
 
 
 def test_x_copy_is_resent_without_the_button_if_telegram_refuses_it(tmp_path, monkeypatch, caplog):
@@ -3664,3 +3690,29 @@ def test_whatsapp_summary_splits_and_links_store_offers():
     assert "\nhttps://s.click.aliexpress.com/e/_abc" in texts[0]
     assert texts[-1].endswith("_Pie_") and "_Pie_" not in texts[0]
     assert sum(t.count("\nhttps://") for t in texts) == 60
+
+
+def test_whatsapp_summary_has_share_button_when_it_fits(tmp_path, monkeypatch):
+    entries = [posted("B000000001", 9, "Lego")]
+    ch = channel(summary_time="22:50", whatsapp_summary=True)
+    ch, path, sent = summary_setup(monkeypatch, tmp_path, entries, ch)
+    monkeypatch.setenv(ch.alert_chat_env, "123")
+    deals.maybe_send_summary(ch, path, deals.load_state(path, 14, utc(2026, 11, 3, 22, 0)), utc(2026, 11, 3, 22, 0))
+    wa = sent[1][1]
+    assert json.loads(wa["reply_markup"])["inline_keyboard"][0][0]["url"].startswith("https://wa.me/?text=")
+
+
+def test_whatsapp_summary_resent_without_button_if_refused(tmp_path, monkeypatch):
+    entries = [posted("B000000001", 9, "Lego")]
+    ch = channel(summary_time="22:50", whatsapp_summary=True)
+    ch, path, sent = summary_setup(monkeypatch, tmp_path, entries, ch)
+    monkeypatch.setenv(ch.alert_chat_env, "123")
+
+    def call(method, token, data, **kw):
+        if "reply_markup" in data:
+            raise deals.TelegramError("sendMessage: HTTP 400 BUTTON_URL_INVALID")
+        sent.append((method, data))
+
+    monkeypatch.setattr(deals, "tg_call", call)
+    deals.maybe_send_summary(ch, path, deals.load_state(path, 14, utc(2026, 11, 3, 22, 0)), utc(2026, 11, 3, 22, 0))
+    assert [d["chat_id"] for _, d in sent] == ["@canal", "123"]
