@@ -2,6 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
   "Accesorios de móvil": "2026-12-10T16:01:11.948999+00:00",
+  "Accesorios de portátil": "2026-12-13T21:01:08.050245+00:00",
   "Afeitado y depilación": "2026-12-10T19:34:23.311836+00:00",
   "Almacenamiento": "2026-12-12T08:30:55.598707+00:00",
   "Altavoces": "2026-12-11T18:01:06.116732+00:00",
@@ -82,7 +83,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T20:57:34.276651+00:00",
+ "next_at": "2026-12-13T21:26:58.766783+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2291,6 +2292,19 @@
    "s": "ofertas",
    "t": "2026-12-04T10:01:49.726953+00:00",
    "title": "DARKBEAM Linterna Frontal LED Recargable, Brillante Linterna, paquete de 2",
+   "v": []
+  },
+  "B0BR3M8XHK": {
+   "c": "Accesorios de portátil",
+   "d": 34,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61ZrDcJ4nYL._AC_UL320_.jpg",
+   "m": 1207,
+   "op": 19.99,
+   "p": 13.29,
+   "s": "ofertas",
+   "t": "2026-12-13T21:01:42.591956+00:00",
+   "title": "UGREEN Revodok 105 Hub USB C 5 en 1 Adaptador de USB-C a HDMI",
    "v": []
   },
   "B0BS49D1G5": {
@@ -4592,17 +4606,6 @@
    "title": "GXTrust Ezaro Altavoces PC 2.0 con Iluminación RGB y Mando con Cable",
    "v": []
   },
-  "B0HB9DWZT6": {
-   "c": "Cargadores y baterías",
-   "d": 48,
-   "e": "🔌",
-   "m": 763,
-   "p": 12.99,
-   "s": "busqueda",
-   "t": "2026-11-29T20:31:27.530561+00:00",
-   "title": "Externer Akku, 22,5 W, 20.000 mAh, Schnellladung, tragbarer Akku, USB C Eingang & Ausgang PD3.0 QC4.0 Power Bank, kompatibel mit iPhone 17 16 15 14 13 Pro MAX Mini Plus Smartphones",
-   "v": []
-  },
   "B0HBRFPTFB": {
    "c": "Auriculares",
    "d": 41,
@@ -5390,6 +5393,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B087QZVQJX",
+   "c": "Accesorios de portátil",
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/71zuiK5poRL._AC_UL320_.jpg",
+   "n": 9600,
+   "op": 45.99,
+   "p": 29.99,
+   "r": 4.5,
+   "t": "2026-12-13T21:01:08.050245+00:00",
+   "title": "Anker 555 Hub USB C 8 en 1, 100W, HDMI 4K 60Hz, 10Gbps"
+  },
+  {
    "a": "B0F6CJRQ1V",
    "c": "Pádel y raqueta",
    "e": "🎾",
@@ -5440,6 +5455,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 26
+  "n": 27
  }
 }
