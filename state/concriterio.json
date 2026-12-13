@@ -50,7 +50,7 @@
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
   "Perros": "2026-12-11T20:30:59.216524+00:00",
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
-  "Proyectores": "2026-12-10T17:01:15.930208+00:00",
+  "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T08:00:32.461989+00:00",
+ "next_at": "2026-12-13T08:28:45.615220+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -4616,6 +4616,19 @@
    "title": "Blackview Reloj Inteligente Hombre con Linterna LED, Llamadas Bluetooth",
    "v": []
   },
+  "B0HG9NB3QV": {
+   "c": "Proyectores",
+   "d": 41,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71RB+FcIAHL._AC_UL320_.jpg",
+   "m": 1182,
+   "op": 99.99,
+   "p": 58.99,
+   "s": "busqueda",
+   "t": "2026-12-13T08:01:53.209904+00:00",
+   "title": "Proyector Portátil 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4 Android TV",
+   "v": []
+  },
   "B0HHF4Y6GQ": {
    "c": "Aspiradoras",
    "d": 50,
@@ -5315,6 +5328,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B0H1M9GBWB",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
+   "n": 333,
+   "op": 339.99,
+   "p": 176.69,
+   "r": 4.5,
+   "t": "2026-12-13T08:01:11.154904+00:00",
+   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W"
+  },
+  {
    "a": "B0FC41TV3N",
    "c": "Relojes",
    "e": "🕰️",
@@ -5369,6 +5394,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 2
+  "n": 3
  }
 }
