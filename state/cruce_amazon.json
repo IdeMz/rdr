@@ -9421,26 +9421,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46146892838": {
-   "ean": "8435484092746",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Cecotec Bongo Y65 Connected 500W 65km 25km/h 10 pulgadas Negro/Verde Azulado 120kg plegable Patinete eléctrico",
-   "pp_drop": 17,
-   "pp_median": 545.95,
-   "pp_price": 454.95,
-   "t": "2026-11-29T23:35:29.526459+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "46165550597": {
    "ahorro_vs_amazon": 1,
    "amz_low30": null,
@@ -13954,7 +13934,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T23:20:32.166149+00:00",
+ "night_at": "2026-12-13T23:35:30.703130+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13963,5 +13943,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-13T23:20:32.166149+00:00"
+ "updated": "2026-12-13T23:35:30.703130+00:00"
 }
