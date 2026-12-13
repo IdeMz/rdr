@@ -51,6 +51,7 @@
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
+  "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
   "Patinetes": "2026-12-13T07:01:09.648003+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
@@ -75,7 +76,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T16:50:06.142665+00:00",
+ "next_at": "2026-12-13T17:20:17.686067+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -204,6 +205,19 @@
    "s": "busqueda",
    "t": "2026-12-06T07:31:39.636307+00:00",
    "title": "Brennenstuhl Eco-Line regleta de enchufes con 8 Tomas (regleta eléctrica con protección de Contacto Aumentada, Interruptor y Cable de 3m) Negro",
+   "v": []
+  },
+  "B000MQHDKM": {
+   "c": "Papelería y manualidades",
+   "d": 41,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/81StyvaUeCL._AC_UL320_.jpg",
+   "m": 1199,
+   "op": 22.5,
+   "p": 13.22,
+   "s": "ofertas",
+   "t": "2026-12-13T16:51:29.810667+00:00",
+   "title": "STABILO - lápiz de color, acuarela y cera - woody 3 in 1",
    "v": []
   },
   "B000OZEY3A": {
@@ -3889,17 +3903,6 @@
    "title": "RIENOK Altavoz Bluetooth 40W Portátil Potente Impermeable IPX7 Negro",
    "v": []
   },
-  "B0G14B1753": {
-   "c": "Fitness en casa",
-   "d": 42,
-   "e": "🏋️",
-   "m": 755,
-   "p": 231.79,
-   "s": "ofertas",
-   "t": "2026-11-29T16:31:34.551546+00:00",
-   "title": "Cinta de Correr Plegable, 6 en 1 Cinta de Correr con Inclinación 3 Niveles, Motor 3.0 HP, Velocidad 1-12 km/h, Manillar Extensible 15 cm, Cinta de Andar con Cinta RGB, App, Carga 150 kg",
-   "v": []
-  },
   "B0G14W2ZWW": {
    "c": "Tablets",
    "d": 31,
@@ -5327,8 +5330,16 @@
  },
  "problem": {},
  "rejected": {
+  "B00SF4NTF6": {
+   "t": "2026-12-13T16:50:42.355489+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B078J7JXKT": {
    "t": "2026-12-12T17:45:44.474341+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0876QGTWY": {
+   "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B08QS85JBP": {
@@ -5363,6 +5374,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B07PVC2WQN",
+   "c": "Papelería y manualidades",
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/71wNvriixuL._AC_UL320_.jpg",
+   "n": 11500,
+   "op": 42.99,
+   "p": 31.49,
+   "r": 4.7,
+   "t": "2026-12-13T16:50:42.355489+00:00",
+   "title": "Castle Art Supplies Set de 72 Lápices de Colores Adultos - Profesionales"
+  },
+  {
    "a": "B01E1FHHNW",
    "c": "Juegos de mesa",
    "e": "🎲",
@@ -5385,18 +5408,6 @@
    "r": 4.2,
    "t": "2026-12-13T15:05:42.266690+00:00",
    "title": "Schubert Etude Teclado - Piano, Piano electrónico, Teclado de aprendizaje, Grabación, Reproducción, Modos de aprendizaje, AUX, Altavoces estéreo, Red o batería, 255 ritmos, negro"
-  },
-  {
-   "a": "B0FQJFJWX6",
-   "c": "Bolsos y carteras",
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/817xMuVNxCL._AC_UL320_.jpg",
-   "n": 6400,
-   "op": 39.99,
-   "p": 23.99,
-   "r": 4.6,
-   "t": "2026-12-13T13:35:30.726836+00:00",
-   "title": "Carteras para Hombre Ultrafina co Monedero y protección RFID"
   }
  ],
  "store_skip": {
@@ -5427,6 +5438,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 18
+  "n": 19
  }
 }
