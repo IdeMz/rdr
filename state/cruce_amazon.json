@@ -20,6 +20,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0043859529759": {
+   "a": "B001DJ9JEK",
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "title": "Fellowes - Smart Suites Plus - Soporte Elevador para Monitor y Portátil, Ajustable a 3 Alturas - Ajusta la Pantalla a la Altura de los Ojos para Prevenir Malas ",
+   "v": 3,
+   "via": "nombre"
+  },
   "0045496478674": {
    "a": "B0BFRWYBJ1",
    "t": "2026-12-11T19:01:11.363922+00:00",
@@ -1816,6 +1823,13 @@
    "a": "B0F24NDP7K",
    "t": "2026-11-14T21:35:30.640432+00:00",
    "title": "Thrustmaster T598 Direct Axial Drive Volante y Pedalier - XBOX y PC",
+   "via": "ean"
+  },
+  "3362934403645": {
+   "a": "B0BS1L1CPF",
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "title": "Thrustmaster ESWAP XR PRO CONTROLLER FORZA HORIZON 5 EDITION, Gamepad Modular con Cable, Racing Wheel Module, Oficial de FORZA HORIZON 5/Xbox Series X|S",
+   "v": 3,
    "via": "ean"
   },
   "3391892031072": {
@@ -3860,6 +3874,13 @@
    "title": "Vexilar V10Pro Aspiradora sin Cable 45KPa Potente,Aspiradora Fácil Limpieza,Autonomía 45 Min,Batería Extraíble,Accesorios Multiusos,Aspirador Escoba Ligero para",
    "v": 3,
    "via": "nombre"
+  },
+  "6925281967085": {
+   "a": "B0BYWKRJVY",
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "title": "JBL Auriculares Tune 720 BT, inálambricos por Bluetooth, 76 horas de reproducción con JBL Pure Bass, plegables, azul",
+   "v": 3,
+   "via": "ean"
   },
   "6925281977480": {
    "a": "B08FB4RSDJ",
@@ -6764,6 +6785,27 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "37600260859": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "JBL Auriculares Tune 720 BT, inálambricos por Bluetooth, 76 horas de reproducción con JBL Pure Bass, plegables, azul",
+   "asin": "B0BYWKRJVY",
+   "disponible": true,
+   "ean": "6925281967085",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "JBL Tune 720BT Azul Diadema Bluetooth 5.3 76h Multipunto Auriculares inalámbricos",
+   "pista": "2342166 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 53,
+   "pp_median": 126.95,
+   "pp_price": 59.99,
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "38123582600": {
    "ahorro_vs_amazon": -22,
    "amz_low30": null,
@@ -8256,6 +8298,26 @@
     ]
    }
   },
+  "45948306883": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 155.13,
+   "amz_title": "Thrustmaster ESWAP XR PRO CONTROLLER FORZA HORIZON 5 EDITION, Gamepad Modular con Cable, Racing Wheel Module, Oficial de FORZA HORIZON 5/Xbox Series X|S",
+   "asin": "B0BS1L1CPF",
+   "disponible": true,
+   "ean": "3362934403645",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (155.13)",
+   "name": "Thrustmaster eSwap XR Pro Controller Forza Horizon 5 Edition PC/Xbox con cable Mando",
+   "pp_drop": 37,
+   "pp_median": 200.94,
+   "pp_price": 125.95,
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45948307542": {
    "ahorro_vs_amazon": -14,
    "amz_low30": 142.49,
@@ -8395,6 +8457,26 @@
    "t": "2026-12-01T00:05:26.678171+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "45956991089": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 57.72,
+   "amz_title": "Fellowes - Smart Suites Plus - Soporte Elevador para Monitor y Portátil, Ajustable a 3 Alturas - Ajusta la Pantalla a la Altura de los Ojos para Prevenir Malas ",
+   "asin": "B001DJ9JEK",
+   "disponible": true,
+   "ean": "0043859529759",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (57.72)",
+   "name": "Elevador de monitor Fellowes Premium Monitor Riser Plus Certificación FIRA",
+   "pp_drop": 40,
+   "pp_median": 77.95,
+   "pp_price": 46.95,
+   "t": "2026-12-13T04:05:25.409288+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45956991232": {
    "ahorro_vs_amazon": -17,
@@ -13913,14 +13995,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-13T03:50:32.974069+00:00",
+ "night_at": "2026-12-13T04:05:25.409288+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 19,
   "dudoso": 0,
-  "no_esta": 26,
-  "oferta_real": 28,
-  "pvpr_inflado": 8,
-  "sin_precio": 7
+  "no_esta": 24,
+  "oferta_real": 25,
+  "pvpr_inflado": 6,
+  "sin_precio": 8
  },
- "updated": "2026-12-13T03:50:32.974069+00:00"
+ "updated": "2026-12-13T04:05:25.409288+00:00"
 }
