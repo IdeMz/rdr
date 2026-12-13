@@ -14,7 +14,7 @@
   "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
   "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
-  "Ciclismo": "2026-12-12T07:30:54.552115+00:00",
+  "Ciclismo": "2026-12-13T10:30:56.465276+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-12T20:15:41.307128+00:00",
   "Componentes PC": "2026-12-12T21:10:45.106959+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T10:30:02.468556+00:00",
+ "next_at": "2026-12-13T10:58:37.298618+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -1122,17 +1122,6 @@
    "s": "busqueda",
    "t": "2026-12-05T15:32:33.402707+00:00",
    "title": "TP-Link Archer T3U - Adaptador WiFi USB, AC1300, 867 Mbps, USB 3.0, para PC",
-   "v": []
-  },
-  "B07NQ8DBF3": {
-   "c": "Mochilas y maletas",
-   "d": 43,
-   "e": "🎒",
-   "m": 742,
-   "p": 8.03,
-   "s": "ambas",
-   "t": "2026-11-29T10:01:36.144909+00:00",
-   "title": "Beauty Case Medium | Neceser portacosméticos mediano",
    "v": []
   },
   "B07PGKT35J": {
@@ -3487,6 +3476,19 @@
    "title": "tectake® Silla de Jardín Elegante de Madera Acacia, Respaldo de Cuerda, Sillas Jardin Exterior, Cojines Desmontables, Muebles Terraza Exterior, Silla con Reposabrazos Cómoda - Set de 6 Arena",
    "v": []
   },
+  "B0F6MVFDRZ": {
+   "c": "Ciclismo",
+   "d": 38,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/61jt2Qeap9L._AC_UL320_.jpg",
+   "m": 1187,
+   "op": 39.99,
+   "p": 24.81,
+   "s": "ambas",
+   "t": "2026-12-13T10:31:38.434777+00:00",
+   "title": "Favoto Casco Bicicleta Adulto Unisex - Casco Ligero de Bicicleta de Montaña (MTB) con Triple Capa de Protección, 14 Ventilaciones, Visera Desmontable y Forro Lavable",
+   "v": []
+  },
   "B0F6VQBY29": {
    "c": "Freidoras de aire",
    "d": 37,
@@ -5316,6 +5318,10 @@
    "t": "2026-12-12T15:15:41.440485+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B08QS85JBP": {
+   "t": "2026-12-13T10:30:56.465276+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BZD3BMZL": {
    "t": "2026-12-12T21:10:45.106959+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5340,6 +5346,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B083JJMP3J",
+   "c": "Ciclismo",
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/71PGRrfTooL._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 21.45,
+   "p": 16.86,
+   "r": 4.5,
+   "t": "2026-12-13T10:30:56.465276+00:00",
+   "title": "Fischer Urban Lano - Casco de Ciclismo para Adultos con Sistema de Anillo Interior Iluminado"
+  },
+  {
    "a": "B0H1M9GBWB",
    "c": "Proyectores",
    "e": "📽️",
@@ -5350,30 +5368,6 @@
    "r": 4.5,
    "t": "2026-12-13T08:01:11.154904+00:00",
    "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W"
-  },
-  {
-   "a": "B0FC41TV3N",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/71Siu8aMAXL._AC_UL320_.jpg",
-   "n": 10700,
-   "op": 126.75,
-   "p": 93.85,
-   "r": 4.6,
-   "t": "2026-12-13T07:29:16.950255+00:00",
-   "title": "Reloj Analógico Multifuncional de Cuarzo para Hombres con Correa de Silicona, Acero Inoxidable o Cuero, Subesferas para Día y Fecha, Resistente al Agua hasta 5ATM."
-  },
-  {
-   "a": "B0DDDCVN2P",
-   "c": "Patinetes",
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/51bx6dQp-8L._AC_UL320_.jpg",
-   "n": 471,
-   "op": 219.99,
-   "p": 169.99,
-   "r": 4.3,
-   "t": "2026-12-13T07:01:09.648003+00:00",
-   "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h"
   }
  ],
  "store_skip": {
@@ -5407,6 +5401,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 7
+  "n": 8
  }
 }
