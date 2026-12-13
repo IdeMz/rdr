@@ -20,6 +20,7 @@
   "Componentes PC": "2026-12-12T21:10:45.106959+00:00",
   "Cuidado de la piel": "2026-12-13T11:01:05.319264+00:00",
   "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
+  "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
@@ -67,7 +68,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T12:32:36.280986+00:00",
+ "next_at": "2026-12-13T13:01:16.162221+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -682,6 +683,19 @@
    "s": "ofertas",
    "t": "2026-12-02T10:01:34.187435+00:00",
    "title": "Exerz organizador de escritorio 7 compartimentos malla metálica",
+   "v": []
+  },
+  "B01LTC3PZE": {
+   "c": "Cuidado del coche",
+   "d": 24,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/519Ttw+bgIL._AC_UL320_.jpg",
+   "m": 1191,
+   "op": 17.16,
+   "p": 12.98,
+   "s": "ofertas",
+   "t": "2026-12-13T12:36:09.733504+00:00",
+   "title": "Altair Pro - Aceite específico para compresores de aire de pistones para Abac, Ceccato, Fini, etc.",
    "v": []
   },
   "B01M0NYC7N": {
@@ -3005,17 +3019,6 @@
    "title": "Plafon LED Techo,15W 1500LM Bajo Consumo lampara techo,3000K/4000K/6500K regulableØIP44 Impermeable Ultra Delgado Plafones Para Techo Led,Adecuado para Baño cocina Ø18CM",
    "v": []
   },
-  "B0DCGC3SDW": {
-   "c": "Videojuegos",
-   "d": 25,
-   "e": "🎮",
-   "m": 747,
-   "p": 89.99,
-   "s": "ofertas",
-   "t": "2026-11-29T12:31:31.404916+00:00",
-   "title": "Thrustmaster SimTask FarmStick - Joystick Multifunción - PS5 y PC",
-   "v": []
-  },
   "B0DDCJMDJC": {
    "c": "Altavoces",
    "d": 34,
@@ -5321,6 +5324,10 @@
    "t": "2026-12-12T21:10:45.106959+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C813PVBZ": {
+   "t": "2026-12-13T12:35:31.005618+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D4R2DVLR": {
    "t": "2026-12-13T08:31:04.984689+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5340,6 +5347,18 @@
  },
  "renew_day": "2026-12-13",
  "reserve": [
+  {
+   "a": "B00N5ZPHQO",
+   "c": "Cuidado del coche",
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/61sqy26PHhL._AC_UL320_.jpg",
+   "n": 222,
+   "op": 55.83,
+   "p": 49.52,
+   "r": 4.8,
+   "t": "2026-12-13T12:35:31.005618+00:00",
+   "title": "LIQUI MOLY Motorbike 4T Synth 10W-50 Offroad Race | 4 L | Aceite de 4 tiempos de motocicleta | 3052"
+  },
   {
    "a": "B076MTNJCR",
    "c": "Cuidado de la piel",
@@ -5366,22 +5385,19 @@
   }
  ],
  "store_skip": {
-  "ae:1005012793691380": "2026-12-12T12:01:11.722337+00:00",
   "pp:45912508631": "2026-12-13T07:33:07.952835+00:00",
   "pp:45948306883": "2026-12-13T07:33:07.952835+00:00",
   "pp:45956991412": "2026-12-12T21:10:45.106959+00:00",
   "pp:46009647901": "2026-12-12T19:01:07.412476+00:00",
   "pp:46186023027": "2026-12-12T16:45:45.667886+00:00",
   "pp:46186023354": "2026-12-12T21:10:45.106959+00:00",
-  "pp:46239687438": "2026-12-12T12:01:11.722337+00:00",
+  "pp:46239687438": "2026-12-13T12:35:31.005618+00:00",
   "pp:46239687461": "2026-12-12T14:01:03.393018+00:00",
   "pp:46256205896": "2026-12-12T14:01:03.393018+00:00",
   "pp:46599139250": "2026-12-12T21:10:45.106959+00:00",
-  "pp:46599139704": "2026-12-12T12:01:11.722337+00:00",
   "pp:46599140263": "2026-12-12T14:01:03.393018+00:00",
   "pp:46599140266": "2026-12-12T16:45:45.667886+00:00",
   "pp:46599140269": "2026-12-12T16:45:45.667886+00:00",
-  "pp:46599140675": "2026-12-12T12:01:11.722337+00:00",
   "pp:46599140762": "2026-12-13T09:01:13.725004+00:00",
   "pp:46599142702": "2026-12-12T19:01:07.412476+00:00",
   "pp:46599144473": "2026-12-12T21:40:39.947449+00:00",
@@ -5396,6 +5412,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 11
+  "n": 12
  }
 }
