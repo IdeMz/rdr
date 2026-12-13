@@ -52,7 +52,7 @@
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-10T17:01:15.930208+00:00",
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
-  "Relojes": "2026-12-11T18:30:59.266943+00:00",
+  "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Salud": "2026-12-12T08:01:07.222900+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
@@ -67,7 +67,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T07:26:30.701253+00:00",
+ "next_at": "2026-12-13T07:57:54.301452+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -2538,6 +2538,19 @@
    "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
    "v": []
   },
+  "B0CK2L1CW1": {
+   "c": "Relojes",
+   "d": 33,
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/715A8Ib3goL._AC_UL320_.jpg",
+   "m": 1180,
+   "op": 75.0,
+   "p": 50.52,
+   "s": "ofertas",
+   "t": "2026-12-13T07:29:52.369495+00:00",
+   "title": "Speedway Stainless Steel Men's Quartz Watch - 42mm",
+   "v": []
+  },
   "B0CK77HQYC": {
    "c": "Impresoras",
    "d": 13,
@@ -2745,17 +2758,6 @@
    "s": "ambas",
    "t": "2026-12-12T13:31:25.335993+00:00",
    "title": "Fairy Platinum Cápsulas Lavavajillas Para Máquina Limón, 126 Cápsulas",
-   "v": []
-  },
-  "B0CZXWGK79": {
-   "c": "eReaders",
-   "d": 22,
-   "e": "📖",
-   "m": 736,
-   "p": 239.0,
-   "s": "busqueda",
-   "t": "2026-11-29T07:01:43.904223+00:00",
-   "title": "Kobo Libra Colour eReader | Pantalla E Ink Kaleido™ 3 de 7\" | Temperatura del Color y Brillo Ajustables | Reducción luz Azul | eBooks y AudioBooks | Memoría 32 GB | Resistente al Agua | Blanco",
    "v": []
   },
   "B0CZY23DYB": {
@@ -5309,6 +5311,18 @@
  "renew_day": "2026-12-13",
  "reserve": [
   {
+   "a": "B0FC41TV3N",
+   "c": "Relojes",
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/71Siu8aMAXL._AC_UL320_.jpg",
+   "n": 10700,
+   "op": 126.75,
+   "p": 93.85,
+   "r": 4.6,
+   "t": "2026-12-13T07:29:16.950255+00:00",
+   "title": "Reloj Analógico Multifuncional de Cuarzo para Hombres con Correa de Silicona, Acero Inoxidable o Cuero, Subesferas para Día y Fecha, Resistente al Agua hasta 5ATM."
+  },
+  {
    "a": "B0DDDCVN2P",
    "c": "Patinetes",
    "e": "🛴",
@@ -5348,6 +5362,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 1
+  "n": 2
  }
 }
