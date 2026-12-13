@@ -25,6 +25,7 @@
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
+  "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-08T15:10:44.489569+00:00",
   "Droguería": "2026-12-12T13:30:54.337046+00:00",
   "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
@@ -77,7 +78,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T17:49:26.661675+00:00",
+ "next_at": "2026-12-13T18:16:36.187955+00:00",
  "offer": {
   "a": "B0GGRHTZQ5",
   "m": 1206,
@@ -883,17 +884,6 @@
    "s": "ofertas",
    "t": "2026-12-11T15:02:01.960388+00:00",
    "title": "Amazon Basics Juego de llaves (201 unidades)",
-   "v": []
-  },
-  "B0757SCGR9": {
-   "c": "Perros",
-   "d": 47,
-   "e": "🐶",
-   "m": 757,
-   "p": 57.49,
-   "s": "ofertas",
-   "t": "2026-11-29T17:31:38.274234+00:00",
-   "title": "Lily's Kitchen Completo Pienso seco para perros adultos, con pato, salmón y ciervo, 12 kg",
    "v": []
   },
   "B075JHQX38": {
@@ -2029,6 +2019,19 @@
    "s": "ambas",
    "t": "2026-12-12T16:16:42.704272+00:00",
    "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh",
+   "v": []
+  },
+  "B09QT2C1BL": {
+   "c": "Despensa",
+   "d": 42,
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/71jPalM7EvL._AC_UL320_.jpg",
+   "m": 1201,
+   "op": 59.99,
+   "p": 34.9,
+   "s": "ofertas",
+   "t": "2026-12-13T17:51:52.631782+00:00",
+   "title": "Lindt Lindor Bolsa 1Kg Bombones de Chocolate",
    "v": []
   },
   "B09X3FTL7F": {
@@ -5335,10 +5338,6 @@
    "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B078J7JXKT": {
-   "t": "2026-12-12T17:45:44.474341+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0876QGTWY": {
    "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5439,6 +5438,6 @@
  },
  "x_copy": {
   "day": "2026-12-13",
-  "n": 20
+  "n": 21
  }
 }
