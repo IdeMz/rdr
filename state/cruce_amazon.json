@@ -7370,24 +7370,25 @@
    "veredicto": "amazon_mas_barato"
   },
   "42813051057": {
-   "ahorro_vs_amazon": -5,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 495.0,
+   "amz_price": null,
    "amz_title": "Xiaomi TV S Pro Mini LED 55, Smart TV, Dolby Vision, 4k QLED, 1700 nits",
    "asin": "B0FNRFGSKY",
    "disponible": true,
    "ean": "6941948707597",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 495.00 frente a 518.99",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Xiaomi S Pro 2026 55 pulgadas 4K Mini LED 144Hz Dolby Vision HDR10+ Google TV",
+   "pista": "2196043 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 649.9,
    "pp_price": 518.99,
-   "t": "2026-12-12T01:20:40.186199+00:00",
+   "t": "2026-12-14T01:35:23.435394+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "sin_precio"
   },
   "42887633960": {
    "ean": "6978602500041",
@@ -8884,11 +8885,11 @@
    "encontrado_por": "ean",
    "lista": "candidates",
    "motivo": "Amazon 799.00 frente a 781.95",
-   "name": "Apple Watch Ultra 3 49mm GPS + Cellular Negro NFC 72h Titanio",
+   "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Negro Correa Loop Alpine Talla S NFC 72h Titanio 10ATM",
    "pp_drop": 19,
    "pp_median": 966.95,
    "pp_price": 781.95,
-   "t": "2026-12-12T01:05:24.861363+00:00",
+   "t": "2026-12-14T01:35:23.435394+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9133,7 +9134,7 @@
    "pp_drop": 26,
    "pp_median": 172.95,
    "pp_price": 127.95,
-   "t": "2026-12-12T01:05:24.861363+00:00",
+   "t": "2026-12-14T01:35:23.435394+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13934,14 +13935,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T01:20:46.229202+00:00",
+ "night_at": "2026-12-14T01:35:23.435394+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
+  "amazon_mas_barato": 25,
   "dudoso": 0,
   "no_esta": 24,
   "oferta_real": 27,
   "pvpr_inflado": 6,
-  "sin_precio": 9
+  "sin_precio": 10
  },
- "updated": "2026-12-14T01:20:46.229202+00:00"
+ "updated": "2026-12-14T01:35:23.435394+00:00"
 }
