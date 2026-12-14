@@ -80,7 +80,21 @@
   "Zapatillas": "2026-12-12T15:15:41.440485+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
- "manual": {},
+ "manual": {
+  "B0DK9N2YSC": {
+   "a": "B0DK9N2YSC",
+   "c": "",
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/518lAuqUhEL._AC_SL1000_.jpg",
+   "m": 1431,
+   "n": 51,
+   "op": 73.9,
+   "p": 26.46,
+   "r": 4.2,
+   "t": "2026-12-14T06:35:25.687757+00:00",
+   "title": "XIAOMI C500 Dual Camara Vigilancia WiFi Interior, Doble 4MP Barrera Virtual"
+  }
+ },
  "manual_queue": [],
  "manual_todo": [],
  "next_at": "2026-12-13T21:55:50.427648+00:00",
@@ -5424,7 +5438,7 @@
   "pp:46599145208": "2026-12-13T07:33:07.952835+00:00"
  },
  "summary_day": "2026-12-13",
- "tg_offset": 511048292,
+ "tg_offset": 511048294,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
