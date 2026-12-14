@@ -88,11 +88,7 @@
  "manual_queue": [],
  "manual_todo": [],
  "next_at": "2026-12-14T16:41:08.101932+00:00",
- "offer": {
-  "a": "B0GK6Q2WC4",
-  "m": 1454,
-  "t": "2026-12-14T16:31:08.101932+00:00"
- },
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -5404,6 +5400,10 @@
    "t": "2026-12-14T08:30:56.846202+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GK6Q2WC4": {
+   "t": "2026-12-14T16:35:37.729834+00:00",
+   "why": "descartada a mano"
+  },
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
@@ -5411,18 +5411,6 @@
  },
  "renew_day": "2026-12-14",
  "reserve": [
-  {
-   "a": "B0GK6Q2WC4",
-   "c": "Aspiradoras",
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/71ui53zH+hL._AC_UL320_.jpg",
-   "n": 1600,
-   "op": 199.99,
-   "p": 123.49,
-   "r": 4.6,
-   "t": "2026-12-14T15:45:45.318951+00:00",
-   "title": "Aspiradora sin Cable 70KPa/680W/80Min Alfombras/Pelos Mascotas/Suelos Duros"
-  },
   {
    "a": "B0CQ5FYZY3",
    "c": "Camping y montaña",
@@ -5434,18 +5422,6 @@
    "r": 4.6,
    "t": "2026-12-14T14:45:46.039229+00:00",
    "title": "Millet Hanang 40"
-  },
-  {
-   "a": "B0BY2R4BHW",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/910YMvnTh5L._AC_UL320_.jpg",
-   "n": 606,
-   "op": 499.0,
-   "p": 399.0,
-   "r": 4.3,
-   "t": "2026-12-14T13:20:47.016305+00:00",
-   "title": "ASUS ProArt PA279CRV - Monitor USB-C Profesional 4K IPS de 27\""
   }
  ],
  "store_skip": {
@@ -5468,7 +5444,7 @@
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-13",
- "tg_offset": 511048297,
+ "tg_offset": 511048298,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
