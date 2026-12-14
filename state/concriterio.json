@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-13T16:20:44.377902+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
-  "Iluminación": "2026-12-12T21:40:39.947449+00:00",
+  "Iluminación": "2026-12-14T16:45:44.640704+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Instrumentos musicales": "2026-12-13T15:05:42.266690+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
@@ -84,10 +84,24 @@
   "Zapatillas": "2026-12-12T15:15:41.440485+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
- "manual": {},
+ "manual": {
+  "B0FS1XXLLJ": {
+   "a": "B0FS1XXLLJ",
+   "c": "",
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/81Igib3GtGL._AC_SL1500_.jpg",
+   "m": 1458,
+   "n": 20,
+   "op": 32.24,
+   "p": 9.9,
+   "r": 4.1,
+   "t": "2026-12-14T16:48:38.873809+00:00",
+   "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero"
+  }
+ },
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T16:41:08.101932+00:00",
+ "next_at": "2026-12-14T17:11:03.420997+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -754,17 +768,6 @@
    "s": "ofertas",
    "t": "2026-12-13T12:36:09.733504+00:00",
    "title": "Altair Pro - Aceite específico para compresores de aire de pistones para Abac, Ceccato, Fini, etc.",
-   "v": []
-  },
-  "B01M4J94WY": {
-   "c": "Cafeteras",
-   "d": 33,
-   "e": "☕",
-   "m": 787,
-   "p": 39.92,
-   "s": "ofertas",
-   "t": "2026-11-30T16:31:31.833557+00:00",
-   "title": "WACACO Minipresso NS Cafetera portatil para cápsulas Nespresso, Negro",
    "v": []
   },
   "B01MFDF226": {
@@ -2110,6 +2113,19 @@
    "s": "ambas",
    "t": "2026-12-06T10:01:34.501893+00:00",
    "title": "Guirnaldas Luces Exterior 50M, 500 LED Cadena de Luces, Luces Exterior con 8 Modos, Impermeables Luces LED Exterior, Decoración para Navidad, Fiesta, Boda, Patio, Jardín, Festival, etc",
+   "v": []
+  },
+  "B0BD58BZ6F": {
+   "c": "Iluminación",
+   "d": 45,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71QuXJioJDL._AC_UL320_.jpg",
+   "m": null,
+   "op": 99.99,
+   "p": 54.99,
+   "s": "ofertas",
+   "t": "2026-12-14T16:46:18.460503+00:00",
+   "title": "Tapo L930-10 -Tiras LED Adhesivas Wi-Fi, 2x5M, RGBW Multicolor 1000 lúmenes",
    "v": []
   },
   "B0BF8RBDFR": {
@@ -5355,10 +5371,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5412,6 +5425,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B0CL6KNT72",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71BcIY2zwJL._AC_UL320_.jpg",
+   "n": 7600,
+   "op": 89.99,
+   "p": 53.99,
+   "r": 4.4,
+   "t": "2026-12-14T16:45:44.640704+00:00",
+   "title": "Govee TV Backlight 3 Lite, 3,6m para TVs 55-65 pulgadas"
+  },
+  {
    "a": "B0CQ5FYZY3",
    "c": "Camping y montaña",
    "e": "🏕️",
@@ -5444,13 +5469,13 @@
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-13",
- "tg_offset": 511048298,
+ "tg_offset": 511048299,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 17
+  "n": 18
  }
 }
