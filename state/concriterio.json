@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-14T15:45:45.318951+00:00",
   "Audio y hi-fi": "2026-12-13T14:35:33.013084+00:00",
   "Auriculares": "2026-12-14T09:31:06.407313+00:00",
-  "Barras de sonido": "2026-12-11T15:30:57.127787+00:00",
+  "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
   "Bebé": "2026-12-14T10:15:50.132579+00:00",
   "Bolsos y carteras": "2026-12-13T13:35:30.726836+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T21:12:06.930056+00:00",
+ "next_at": "2026-12-14T21:42:15.955212+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -4333,6 +4333,19 @@
    "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
    "v": []
   },
+  "B0H29D4R26": {
+   "c": "Barras de sonido",
+   "d": 44,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/71G89IHoiWL._AC_UY218_.jpg",
+   "m": 1234,
+   "op": 319.99,
+   "p": 179.18,
+   "s": "ofertas",
+   "t": "2026-12-14T21:16:23.556720+00:00",
+   "title": "【Google TV 14.0 Auténtico/Autoenfoque y 6D Keystone】Proyector 4K Control por Voz 1080P FHD Nativo HDR10,Dolby,WiFi 6 & Bluetooth5.4,Proyector Portatil Tiro ultracorto0,8:1 para Exterior/Techo/HDMI/USB",
+   "v": []
+  },
   "B0H2CYWPTN": {
    "c": "Barras de sonido",
    "d": 13,
@@ -4959,19 +4972,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3ZiRS7n",
    "v": []
   },
-  "ae:1005008932765731": {
-   "auto": true,
-   "c": "",
-   "d": 9,
-   "e": "",
-   "m": 796,
-   "p": 15.49,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-30T21:01:07.428316+00:00",
-   "title": "Bloques de Construcción de Mini Auto de Carreras Fantasma, 562 Piezas, MOC RetroAmbulancia, Ladrillos para Armar, Juguete DIY para Adultos, Regalo de Halloween,",
-   "u": "https://s.click.aliexpress.com/e/_c3QdIv8Z",
-   "v": []
-  },
   "ae:1005010572731728": {
    "auto": true,
    "c": "",
@@ -5400,6 +5400,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B01N997C1B",
+   "c": "Barras de sonido",
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/81CpgwRqSFL._AC_UL320_.jpg",
+   "n": 267,
+   "op": 159.99,
+   "p": 99.99,
+   "r": 4.4,
+   "t": "2026-12-14T21:15:45.231386+00:00",
+   "title": "GXTrust Tytan 5.1 Sistema de Altavoces con Iluminación LED, Negro"
+  },
+  {
    "a": "B00ATULLC2",
    "c": "Relojes",
    "e": "🕰️",
@@ -5410,30 +5422,6 @@
    "r": 4.7,
    "t": "2026-12-14T20:15:43.892150+00:00",
    "title": "Pro Diver Stainless Steel Women's Quartz Watch - 38mm"
-  },
-  {
-   "a": "B0GZL6RZ7Z",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/71iOr6hCk3L._AC_UL320_.jpg",
-   "n": 105,
-   "op": 599.99,
-   "p": 472.99,
-   "r": 4.2,
-   "t": "2026-12-14T18:15:44.074005+00:00",
-   "title": "SIEMENS, Cafetera superautomática EQ500 iAroma, Negro, TP551E07"
-  },
-  {
-   "a": "B0HJ1P4LD8",
-   "c": "Smartwatch",
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/91aTplWXSsL._AC_UL320_.jpg",
-   "n": 163,
-   "op": 49.99,
-   "p": 27.48,
-   "r": 4.3,
-   "t": "2026-12-14T17:45:45.787154+00:00",
-   "title": "Reloj Inteligente para Xiaomi Apple Samsung, Llamadas Bluetooth y WhatsApp"
   }
  ],
  "store_skip": {
@@ -5462,6 +5450,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 25
+  "n": 26
  }
 }
