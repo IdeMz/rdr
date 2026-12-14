@@ -41,6 +41,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "0192143000693": {
+   "a": "B088PRX3BD",
+   "t": "2026-12-14T04:20:33.357870+00:00",
+   "title": "KODAK Dock Plus Impresora de Fotos 10x15cm con Base, 4PASS, 50 Hojas",
+   "v": 3,
+   "via": "modelo"
+  },
   "0194253097297": {
    "a": "B0BJMMFCDX",
    "t": "2026-11-13T12:15:38.991127+00:00",
@@ -3445,6 +3452,13 @@
    "title": "CREATIVE Aurvana Ace 2 Auriculares in-Ear True Wireless, Ligeros con Controlador xMEMS, aptX Lossless y Audio Bluetooth LE, aptX Adaptable, ANC adaptativo, Modo",
    "v": 3,
    "via": "ean"
+  },
+  "5397184356951": {
+   "a": "B08F81KGCX",
+   "t": "2026-12-14T04:20:33.357870+00:00",
+   "title": "Alienware Teclado USB de bajo Perfil RGB para Juegos AW410K: Alienfx por tecla RGB LED - Interruptores Cherry MX Brown",
+   "v": 3,
+   "via": "nombre"
   },
   "5397184688090": {
    "a": "B09L544CK3",
@@ -7696,27 +7710,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "44905996777": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "TCL 55C8L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 3.000 Nits",
-   "asin": "B0GTZS35X6",
-   "disponible": true,
-   "ean": "5901292531560",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "TCL 55C8L 55 pulgadas 4K QD-Mini LED 144Hz Dolby Vision HDR10+ Google TV",
-   "pista": "2165029 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 20,
-   "pp_median": 999.0,
-   "pp_price": 799.89,
-   "t": "2026-11-30T04:05:40.711513+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45172493559": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -8216,27 +8209,6 @@
    "pp_median": 161.15,
    "pp_price": 101.95,
    "t": "2026-12-04T06:20:41.803148+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
-  "45948306722": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Endgame Gear XM2w 4k Ratón Gaming Inalámbrico, Blanco",
-   "asin": "B0DG612SH5",
-   "disponible": true,
-   "ean": "4251442511296",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Endgame Gear XM2w White Frost 4K Wireless 2,4 GHz 26000 DPI 7 botones 62 g Ratón gaming inalámbrico",
-   "pista": "1981657 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 31,
-   "pp_median": 63.95,
-   "pp_price": 43.95,
-   "t": "2026-11-30T04:05:40.711513+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11429,6 +11401,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599139092": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 149.99,
+   "amz_title": "KODAK Dock Plus Impresora de Fotos 10x15cm con Base, 4PASS, 50 Hojas",
+   "asin": "B088PRX3BD",
+   "disponible": true,
+   "ean": "0192143000693",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (149.99)",
+   "name": "Impresora de fotos Kodak Dock Plus PD460 10x15cm 4PASS Blanco",
+   "pp_drop": 30,
+   "pp_median": 170.95,
+   "pp_price": 119.95,
+   "t": "2026-12-14T04:20:33.357870+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599139249": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -11638,6 +11630,27 @@
    "t": "2026-12-11T18:01:06.116732+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599139780": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Alienware Teclado USB de bajo Perfil RGB para Juegos AW410K: Alienfx por tecla RGB LED - Interruptores Cherry MX Brown",
+   "asin": "B08F81KGCX",
+   "disponible": true,
+   "ean": "5397184356951",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
+   "pista": "1284528 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 27,
+   "pp_median": 138.94,
+   "pp_price": 100.95,
+   "t": "2026-12-14T04:20:33.357870+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46599139830": {
    "ahorro_vs_amazon": 17,
@@ -13080,11 +13093,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Auriculares Skullcandy Crusher 540 Active Diadema Bluetooth 5.0 40h Negro/Gris",
-   "pista": "2193410 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2122088 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 163.96,
    "pp_price": 114.95,
-   "t": "2026-12-13T22:05:24.868849+00:00",
+   "t": "2026-12-14T04:20:33.357870+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14000,14 +14013,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T04:05:28.617898+00:00",
+ "night_at": "2026-12-14T04:20:33.357870+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
   "no_esta": 22,
-  "oferta_real": 24,
+  "oferta_real": 25,
   "pvpr_inflado": 8,
-  "sin_precio": 11
+  "sin_precio": 12
  },
- "updated": "2026-12-14T04:05:28.617898+00:00"
+ "updated": "2026-12-14T04:20:33.357870+00:00"
 }
