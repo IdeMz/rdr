@@ -7190,33 +7190,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "39374754693": {
-   "ean": "6952268959511",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Stylus Chuwi HiPen H7 para UBook/UBook Pro/Ubook X/Hi 10X/Hi10 Max/SurPad/FreeBook",
-   "pp_drop": 57,
-   "pp_median": 69.99,
-   "pp_price": 29.9,
-   "t": "2026-11-30T11:30:56.189058+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Chuwi Hi10X Tablet PC 10.1\" Sistema Operativo Windows 10 (Intel Gemini-Lake N4100) Quad-Core hasta 2",
-     "CHUWI CoreBook - Ordenador portátil de 14 Pulgadas Intel Core i3-10100Y, 8 GB de RAM, 256 GB SSD, W1",
-     "Tablet Android 15 Gemini AI, 128GB ROM+2TB TF, 30 RAM, 10 Pulgadas Tableta táctil con Teclado y rató"
-    ],
-    "nombre": [
-     "Hipen H7 - Lápiz capacitivo para UBook X, 4096 Pressure",
-     "Metapen M2 Lápiz para Surface Stylus Pen con 4096 Nivel de Presión",
-     "Lápiz MoKo MPP 2.0 Inclinable Para Portátiles 2en1 HP,4096 Niveles Presión"
-    ]
-   }
-  },
   "39633852791": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -8651,11 +8624,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1635922 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1651974 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-14T06:20:32.366506+00:00",
+   "t": "2026-12-14T12:20:46.136799+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9090,28 +9063,6 @@
    "t": "2026-12-08T20:31:07.830209+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46009647947": {
-   "ean": "0840023294310",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Motorola Moto Buds Loop Swarovski Beige Open-Ear ANC Bluetooth 5.0 37h Auriculares inalámbricos",
-   "pp_drop": 42,
-   "pp_median": 270.96,
-   "pp_price": 156.95,
-   "t": "2026-11-30T12:01:13.464324+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Auriculares Moto Buds Loop Color Pantone Trekking Green, Diseño Open-Ear, Integración con Smartphone",
-     "Moto Buds Loop - Verde",
-     "Energy Sistem ChicPods Auriculares Inalambricos Bluetooth, Champagne"
-    ]
-   }
   },
   "46034946288": {
    "ahorro_vs_amazon": 3,
@@ -11846,19 +11797,19 @@
    "ahorro_vs_amazon": 39,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 495.75,
+   "amz_price": 494.06,
    "amz_title": "ViewSonic Monitor VG3456C 34\" UltraWide Quad HD",
    "asin": "B0CP4NSN83",
    "disponible": true,
    "ean": "0766907018592",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "39 % por debajo del habitual en Amazon (495.75)",
+   "motivo": "39 % por debajo del habitual en Amazon (494.06)",
    "name": "Monitor ViewSonic 34 pulgadas Curvo UltraWide QHD VA 100Hz Negro VG3456C",
    "pp_drop": 41,
    "pp_median": 513.95,
    "pp_price": 301.96,
-   "t": "2026-12-12T11:31:07.263935+00:00",
+   "t": "2026-12-14T12:20:46.136799+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14005,5 +13956,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-14T11:20:44.137197+00:00"
+ "updated": "2026-12-14T12:20:46.136799+00:00"
 }

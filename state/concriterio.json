@@ -32,7 +32,7 @@
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
   "Droguería": "2026-12-12T13:30:54.337046+00:00",
   "Drones": "2026-12-13T20:01:05.047962+00:00",
-  "Fitness en casa": "2026-12-10T19:30:30.271880+00:00",
+  "Fitness en casa": "2026-12-14T12:20:46.136799+00:00",
   "Fotografía": "2026-12-12T07:01:07.215360+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T12:16:21.787926+00:00",
+ "next_at": "2026-12-14T12:48:49.868241+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -2696,6 +2696,19 @@
    "title": "GROHE Vitalio Start 110 Teleducha (ahorro de agua, patrón de chorro perfecto, sistema antidesgaste, duradero), redonda, cromo 27940001",
    "v": []
   },
+  "B0CPF41NRM": {
+   "c": "Fitness en casa",
+   "d": 44,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/61NQKfinTvL._AC_UL320_.jpg",
+   "m": 1221,
+   "op": 12.99,
+   "p": 7.21,
+   "s": "ambas",
+   "t": "2026-12-14T12:21:21.817753+00:00",
+   "title": "Fokky 2M Gomas Elasticas Musculacion,4 Niveles Bandas Elasticas Musculacion",
+   "v": []
+  },
   "B0CPPLD6B2": {
    "c": "Impresoras",
    "d": 17,
@@ -3527,17 +3540,6 @@
    "s": "ambas",
    "t": "2026-12-12T11:31:41.118722+00:00",
    "title": "Topfinel Cortinas Verde Salvia Salon 2 Piezas 140x245cm(Ancho x Alto) Semitranslúcido Boho Cortinas de Imitación de Lino con Ojales Modernas Decorativas para Dormitorio Ventanas",
-   "v": []
-  },
-  "B0F4JZ3V7H": {
-   "c": "Bebé",
-   "d": 36,
-   "e": "🍼",
-   "m": 778,
-   "p": 108.99,
-   "s": "ambas",
-   "t": "2026-11-30T12:01:43.790445+00:00",
-   "title": "Bebeconfort RevolveFix 360 i-Size, Silla Coche 360°, 40–150 cm, Full Black",
    "v": []
   },
   "B0F4K4RCJK": {
@@ -5375,6 +5377,10 @@
    "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01FN7XCZ4": {
+   "t": "2026-12-14T12:20:46.136799+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07F9YRRCV": {
    "t": "2026-12-14T08:01:12.632878+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5437,18 +5443,6 @@
    "r": 4.6,
    "t": "2026-12-14T10:15:50.132579+00:00",
    "title": "Love & Green Toallitas con Flor de Naranjo 64 Toallitas"
-  },
-  {
-   "a": "B0CPY1CYD8",
-   "c": "Streaming y TV",
-   "e": "📡",
-   "img": "https://m.media-amazon.com/images/I/71SD4H6cjcL._AC_UY218_.jpg",
-   "n": 230,
-   "op": 79.99,
-   "p": 55.99,
-   "r": 4.4,
-   "t": "2026-12-14T08:30:56.846202+00:00",
-   "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
   }
  ],
  "store_skip": {
@@ -5477,6 +5471,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 10
+  "n": 11
  }
 }
