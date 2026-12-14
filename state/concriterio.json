@@ -57,6 +57,7 @@
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
   "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
+  "Organización del hogar": "2026-12-14T07:01:11.109827+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
   "Patinetes": "2026-12-13T07:01:09.648003+00:00",
   "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
@@ -97,7 +98,7 @@
  },
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-13T21:55:50.427648+00:00",
+ "next_at": "2026-12-14T07:28:43.282548+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -2195,6 +2196,19 @@
    "s": "ofertas",
    "t": "2026-12-04T20:41:12.584012+00:00",
    "title": "DOQAUS auriculares inalambricos diadema Con App,Negro",
+   "v": []
+  },
+  "B0BG463JTZ": {
+   "c": "Organización del hogar",
+   "d": 41,
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/619nujqXVQL._AC_UL320_.jpg",
+   "m": 1210,
+   "op": 44.99,
+   "p": 26.72,
+   "s": "ambas",
+   "t": "2026-12-14T07:01:44.495850+00:00",
+   "title": "HOOBRO Zapatero, Estantería para Zapatos de 4 Niveles, 3 Compartimentos de Tela Oxford y Placa Superior, para 12-16 Pares de Zapatos, para Entrada, Aparador, Marrón Rústico EBF47XJ01G1",
    "v": []
   },
   "B0BG6DH4NY": {
@@ -5343,10 +5357,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5381,43 +5392,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-13",
+ "renew_day": "2026-12-14",
  "reserve": [
   {
-   "a": "B087QZVQJX",
-   "c": "Accesorios de portátil",
-   "e": "🖲️",
-   "img": "https://m.media-amazon.com/images/I/71zuiK5poRL._AC_UL320_.jpg",
-   "n": 9600,
-   "op": 45.99,
-   "p": 29.99,
-   "r": 4.5,
-   "t": "2026-12-13T21:01:08.050245+00:00",
-   "title": "Anker 555 Hub USB C 8 en 1, 100W, HDMI 4K 60Hz, 10Gbps"
-  },
-  {
-   "a": "B0F6CJRQ1V",
-   "c": "Pádel y raqueta",
-   "e": "🎾",
-   "img": "https://m.media-amazon.com/images/I/817kIV7CnJL._AC_UL320_.jpg",
-   "n": 260,
-   "op": 36.17,
-   "p": 28.97,
-   "r": 4.5,
-   "t": "2026-12-13T19:01:08.541203+00:00",
-   "title": "Amazon Basics Set de 2 Palas de Pickleball Aprobadas por USAPA con Marco de Vidrio, 4 Pelotas y 2 Grips, Negro Stealth"
-  },
-  {
-   "a": "B0F33S2C9D",
-   "c": "Deportes de equipo",
-   "e": "⚽",
-   "img": "https://m.media-amazon.com/images/I/61iGI5qgNVL._AC_UL320_.jpg",
-   "n": 109,
-   "op": 95.0,
-   "p": 57.63,
-   "r": 4.5,
-   "t": "2026-12-13T18:20:47.057160+00:00",
-   "title": "Unisex Adulto F50 League Mid Cut Firm Ground/Multi Ground Botas de fútbol"
+   "a": "B0GSR4S9HZ",
+   "c": "Organización del hogar",
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/71ZGW2kH-9L._AC_UL320_.jpg",
+   "n": 63,
+   "op": 71.99,
+   "p": 53.99,
+   "r": 4.2,
+   "t": "2026-12-14T07:01:11.109827+00:00",
+   "title": "SONGMICS HOME Mueble Zapatero, Montaje Rápido Sin Herramientas Toolless"
   }
  ],
  "store_skip": {
@@ -5444,7 +5431,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-13",
-  "n": 27
+  "day": "2026-12-14",
+  "n": 1
  }
 }
