@@ -33,7 +33,7 @@
   "Droguería": "2026-12-12T13:30:54.337046+00:00",
   "Drones": "2026-12-13T20:01:05.047962+00:00",
   "Fitness en casa": "2026-12-14T12:20:46.136799+00:00",
-  "Fotografía": "2026-12-12T07:01:07.215360+00:00",
+  "Fotografía": "2026-12-14T18:45:43.534690+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
   "Gaming": "2026-12-11T17:01:09.310813+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T18:43:20.904108+00:00",
+ "next_at": "2026-12-14T19:13:23.922525+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -923,6 +923,19 @@
    "s": "ofertas",
    "t": "2026-12-13T16:22:37.866323+00:00",
    "title": "Klarstein Congelador vertical pequeño 34 litros, 4 estrellas, silencioso, con estante, depósito de hielo y rascador, para casa y oficina, blanco",
+   "v": []
+  },
+  "B07B2R998Y": {
+   "c": "Fotografía",
+   "d": 28,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/71bniLu0g7L._AC_UY218_.jpg",
+   "m": 1230,
+   "op": 99.99,
+   "p": 72.19,
+   "s": "ofertas",
+   "t": "2026-12-14T18:46:34.771679+00:00",
+   "title": "AKASO Brave 4 Cámara Deportiva 4K 20MP Cámara de Acción para Motociclismo",
    "v": []
   },
   "B07BLR16PB": {
@@ -2832,17 +2845,6 @@
    "s": "busqueda",
    "t": "2026-12-05T21:36:26.602151+00:00",
    "title": "KIKO Milano Jelly Stylo - Tono 508 Rosy Mauve",
-   "v": []
-  },
-  "B0CZ5VPJ81": {
-   "c": "Maquillaje",
-   "d": 40,
-   "e": "💄",
-   "m": 791,
-   "p": 5.97,
-   "s": "ambas",
-   "t": "2026-11-30T18:31:40.076029+00:00",
-   "title": "NYX PROFESSIONAL MAKEUP Rubor en polvo Buttermelt, resistente a la decoloración y a la transferencia, hasta 12 horas de uso, fórmula vegana - Feeling Butta",
    "v": []
   },
   "B0CZ7GFP9C": {
@@ -5381,17 +5383,9 @@
    "t": "2026-12-14T10:15:50.132579+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DHV4CXYR": {
-   "t": "2026-12-13T18:20:47.057160+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
-  },
-  "B0F6369F5K": {
-   "t": "2026-12-13T18:20:47.057160+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FX9SFX21": {
    "t": "2026-12-14T08:30:56.846202+00:00",
@@ -5472,6 +5466,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 21
+  "n": 22
  }
 }
