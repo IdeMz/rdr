@@ -67,7 +67,7 @@
   "Portátiles": "2026-12-11T14:30:57.749244+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-13T19:01:08.541203+00:00",
-  "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
+  "Redes y wifi": "2026-12-14T12:50:46.605652+00:00",
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T12:48:49.868241+00:00",
+ "next_at": "2026-12-14T13:18:59.635811+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -2783,6 +2783,19 @@
    "title": "Soundcore P30i de Anker Auriculares con Cancelación de Ruido, 45h",
    "v": []
   },
+  "B0CS3FD17C": {
+   "c": "Redes y wifi",
+   "d": 32,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/71W+5CRTwNL._AC_UL320_.jpg",
+   "m": 1222,
+   "op": 65.99,
+   "p": 44.99,
+   "s": "ambas",
+   "t": "2026-12-14T12:51:21.539344+00:00",
+   "title": "TP-Link TL-MR110 - Router 4G LTE SIM, WiFi 4 300 Mbps, 2 Puertos Ethernet",
+   "v": []
+  },
   "B0CSJMF6F6": {
    "c": "Afeitado y depilación",
    "d": 34,
@@ -5256,19 +5269,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45956991620&a=3134713&m=77138",
    "v": []
   },
-  "pp:45992962768": {
-   "auto": true,
-   "c": "",
-   "d": 58,
-   "e": "",
-   "m": 779,
-   "p": 176.95,
-   "st": "POWERPLANET",
-   "t": "2026-11-30T12:31:10.322091+00:00",
-   "title": "Huawei Watch GT 4 41 mm Plata 1,32 pulgadas AMOLED GPS NFC 5ATM",
-   "u": "https://www.awin1.com/pclick.php?p=45992962768&a=3134713&m=77138",
-   "v": []
-  },
   "pp:45992962771": {
    "auto": true,
    "c": "",
@@ -5397,10 +5397,6 @@
    "t": "2026-12-14T10:15:50.132579+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0C813PVBZ": {
-   "t": "2026-12-13T12:35:31.005618+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DHV4CXYR": {
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5471,6 +5467,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 11
+  "n": 12
  }
 }
