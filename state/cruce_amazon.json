@@ -2160,6 +2160,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4251442513351": {
+   "a": "B0FL3NN3TQ",
+   "t": "2026-12-14T04:35:26.701283+00:00",
+   "title": "Endgame Gear XM2 8K V2 Ratón Gaming con Cable, 8000 Hz, White Frost",
+   "v": 3,
+   "via": "ean"
+  },
   "4251538816922": {
    "a": "B0CS9P4QQK",
    "t": "2026-12-06T10:30:57.236297+00:00",
@@ -2246,6 +2253,21 @@
    "title": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
    "v": 3,
    "via": "ean"
+  },
+  "4548736155756": {
+   "a": "",
+   "t": "2026-12-14T04:35:26.701283+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Sony ZV-1 II | Cámara para Viajes híbrida Premium, Negro",
+     "Sony ZV-1 II - Cámara híbrida compacta para fotografías HR y vídeo 4K",
+     "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power "
+    ]
+   }
   },
   "4548736163751": {
    "a": "B0DPN71NQR",
@@ -8232,6 +8254,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45948306726": {
+   "ahorro_vs_amazon": 27,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 54.89,
+   "amz_title": "Endgame Gear XM2 8K V2 Ratón Gaming con Cable, 8000 Hz, White Frost",
+   "asin": "B0FL3NN3TQ",
+   "disponible": true,
+   "ean": "4251442513351",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "27 % por debajo del habitual en Amazon (54.89)",
+   "name": "Endgame Gear XM2 8k v2 30000 DPI 51,5g 6 botones Ratón gaming",
+   "pp_drop": 30,
+   "pp_median": 56.95,
+   "pp_price": 39.95,
+   "t": "2026-12-14T04:35:26.701283+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45948306736": {
    "ahorro_vs_amazon": 44,
    "amz_low30": null,
@@ -9151,6 +9193,28 @@
    "t": "2026-12-14T01:35:23.435394+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46071185319": {
+   "ean": "4548736155756",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Sony ZV-1 II Vlogging 4K, Sensor 1 pulgada Objetivo 18-50mm 20,1MP estabilizador WiFi Bluetooth 4.2 Cámara compacta",
+   "pp_drop": 18,
+   "pp_median": 779.95,
+   "pp_price": 639.94,
+   "t": "2026-12-14T04:35:26.701283+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Sony ZV-1 II | Cámara para Viajes híbrida Premium, Negro",
+     "Sony ZV-1 II - Cámara híbrida compacta para fotografías HR y vídeo 4K",
+     "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power "
+    ]
+   }
   },
   "46071185323": {
    "ahorro_vs_amazon": null,
@@ -14013,14 +14077,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T04:20:33.357870+00:00",
+ "night_at": "2026-12-14T04:35:26.701283+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
-  "no_esta": 22,
-  "oferta_real": 25,
+  "no_esta": 23,
+  "oferta_real": 26,
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-14T04:20:33.357870+00:00"
+ "updated": "2026-12-14T04:35:26.701283+00:00"
 }
