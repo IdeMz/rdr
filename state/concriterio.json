@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-13T15:35:37.231792+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-12T12:30:57.805764+00:00",
-  "Limpieza del hogar": "2026-12-12T15:45:46.472520+00:00",
+  "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
   "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T20:44:51.036246+00:00",
+ "next_at": "2026-12-14T21:12:06.930056+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -4003,6 +4003,19 @@
    "title": "Lefant M210 Pro Omni Robot Aspirador y Fregasuelo, Rodillo Autolimpiante",
    "v": []
   },
+  "B0GCFH4M8Q": {
+   "c": "Limpieza del hogar",
+   "d": 30,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/51TgRBO9xCL._AC_UL320_.jpg",
+   "m": 1233,
+   "op": 699.0,
+   "p": 489.76,
+   "s": "ofertas",
+   "t": "2026-12-14T20:46:19.076611+00:00",
+   "title": "ECOVACS WINBOT W3 OMNI Robot Limpiacristales con Estación Multifunción, Autolavado de Mopa, Limpieza Inteligente de Bordes, Atomizador Triple, Control vía App, Protección de 12 Fases",
+   "v": []
+  },
   "B0GD23KKHC": {
    "c": "Jardín",
    "d": 39,
@@ -5002,19 +5015,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4WD0VQz",
    "v": []
   },
-  "ae:1005011872827575": {
-   "auto": true,
-   "c": "",
-   "d": 8,
-   "e": "",
-   "m": 795,
-   "p": 13.77,
-   "st": "ALIEXPRESS",
-   "t": "2026-11-30T20:30:57.123269+00:00",
-   "title": "Tensiómetros de brazo con gran pantalla LCD tricolor, clínicamente validado, brazalete ajustable tamaño 22-42cm, Detector defrec",
-   "u": "https://s.click.aliexpress.com/e/_c4WuAAmv",
-   "v": []
-  },
   "ae:1005012297293142": {
    "auto": true,
    "c": "",
@@ -5451,7 +5451,7 @@
   "pp:46599140269": "2026-12-14T20:01:23.541332+00:00",
   "pp:46599140762": "2026-12-14T13:20:47.016305+00:00",
   "pp:46599144473": "2026-12-13T21:45:50.427648+00:00",
-  "pp:46599144926": "2026-12-13T20:30:54.433574+00:00",
+  "pp:46599144926": "2026-12-14T20:45:45.409218+00:00",
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-13",
@@ -5462,6 +5462,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 24
+  "n": 25
  }
 }
