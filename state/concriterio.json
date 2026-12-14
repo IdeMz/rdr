@@ -84,8 +84,9 @@
   "Zapatillas": "2026-12-12T15:15:41.440485+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
- "manual": {
-  "B0FS1XXLLJ": {
+ "manual": {},
+ "manual_queue": [
+  {
    "a": "B0FS1XXLLJ",
    "c": "",
    "e": "",
@@ -94,12 +95,12 @@
    "n": 20,
    "op": 32.24,
    "p": 9.9,
+   "q": "2026-12-14T16:50:46.185370+00:00",
    "r": 4.1,
    "t": "2026-12-14T16:48:38.873809+00:00",
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero"
   }
- },
- "manual_queue": [],
+ ],
  "manual_todo": [],
  "next_at": "2026-12-14T17:11:03.420997+00:00",
  "offer": null,
@@ -5469,7 +5470,7 @@
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-13",
- "tg_offset": 511048299,
+ "tg_offset": 511048300,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
