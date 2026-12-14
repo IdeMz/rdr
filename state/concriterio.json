@@ -70,6 +70,7 @@
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
+  "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
@@ -82,24 +83,9 @@
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B0DK9N2YSC",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/518lAuqUhEL._AC_SL1000_.jpg",
-   "m": 1431,
-   "n": 51,
-   "op": 73.9,
-   "p": 26.46,
-   "q": "2026-12-14T07:06:29.937569+00:00",
-   "r": 4.2,
-   "t": "2026-12-14T06:35:25.687757+00:00",
-   "title": "XIAOMI C500 Dual Camara Vigilancia WiFi Interior, Doble 4MP Barrera Virtual"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T07:58:08.595236+00:00",
+ "next_at": "2026-12-14T08:29:38.211248+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -803,17 +789,6 @@
    "s": "busqueda",
    "t": "2026-12-10T16:31:22.956552+00:00",
    "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad",
-   "v": []
-  },
-  "B06XBX156R": {
-   "c": "Relojes",
-   "d": 36,
-   "e": "🕰️",
-   "m": 769,
-   "p": 72.14,
-   "s": "ambas",
-   "t": "2026-11-30T07:31:50.261898+00:00",
-   "title": "Pro Diver - Reloj automático para Hombre con Correa de Acero Inoxidable, Color Negro, 19 (Modelo: 23678)",
    "v": []
   },
   "B06XCBPFRN": {
@@ -2670,6 +2645,19 @@
    "s": "ofertas",
    "t": "2026-12-05T11:01:32.892456+00:00",
    "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
+   "v": []
+  },
+  "B0CN3XNLB1": {
+   "c": "Ropa deportiva",
+   "d": 39,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/61bcELrRHVL._AC_UL320_.jpg",
+   "m": 1212,
+   "op": 90.0,
+   "p": 54.56,
+   "s": "ofertas",
+   "t": "2026-12-14T08:02:09.541513+00:00",
+   "title": "Watertight II Jacket, Chubasquero Impermeable para Hombre",
    "v": []
   },
   "B0CN4LTP3K": {
@@ -5368,6 +5356,10 @@
    "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07F9YRRCV": {
+   "t": "2026-12-14T08:01:12.632878+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0876QGTWY": {
    "t": "2026-12-13T16:50:42.355489+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5399,6 +5391,18 @@
  },
  "renew_day": "2026-12-14",
  "reserve": [
+  {
+   "a": "B07ZPTZ2GH",
+   "c": "Ropa deportiva",
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/71j7zXi4NOL._AC_UL320_.jpg",
+   "n": 17600,
+   "op": 14.99,
+   "p": 10.49,
+   "r": 4.6,
+   "t": "2026-12-14T08:01:12.632878+00:00",
+   "title": "Pasamontañas Térmico y Cortaviento para Ciclismo y Motociclismo"
+  },
   {
    "a": "B0GSR4S9HZ",
    "c": "Organización del hogar",
@@ -5439,6 +5443,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 2
+  "n": 3
  }
 }
