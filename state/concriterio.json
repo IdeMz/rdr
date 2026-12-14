@@ -68,7 +68,7 @@
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-13T19:01:08.541203+00:00",
   "Redes y wifi": "2026-12-14T12:50:46.605652+00:00",
-  "Relojes": "2026-12-13T07:29:16.950255+00:00",
+  "Relojes": "2026-12-14T20:15:43.892150+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T20:11:23.541332+00:00",
+ "next_at": "2026-12-14T20:44:51.036246+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -179,17 +179,6 @@
    "s": "ofertas",
    "t": "2026-12-04T18:32:59.201490+00:00",
    "title": "Champion CVO - Zapatillas Mujer",
-   "v": []
-  },
-  "B000JCDV32": {
-   "c": "Perfumes",
-   "d": 26,
-   "e": "🌸",
-   "m": 794,
-   "p": 12.59,
-   "s": "ofertas",
-   "t": "2026-11-30T20:01:57.684986+00:00",
-   "title": "Cerruti 1881 Femme EDT",
    "v": []
   },
   "B000JQFX1G": {
@@ -1739,6 +1728,19 @@
    "s": "busqueda",
    "t": "2026-12-01T10:01:55.001132+00:00",
    "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro",
+   "v": []
+  },
+  "B09BN1ZTVN": {
+   "c": "Relojes",
+   "d": 31,
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/51OBfDQPbyL._AC_UL320_.jpg",
+   "m": 1232,
+   "op": 142.43,
+   "p": 97.99,
+   "s": "ofertas",
+   "t": "2026-12-14T20:16:46.798601+00:00",
+   "title": "Reloj Analógico de Cuarzo Multifunción para Mujer con Correa de Acero Inoxidable",
    "v": []
   },
   "B09C1ZY9RB": {
@@ -5360,10 +5362,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B01FN7XCZ4": {
    "t": "2026-12-14T12:20:46.136799+00:00",
@@ -5401,6 +5400,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B00ATULLC2",
+   "c": "Relojes",
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/61yx1nshJlL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 74.45,
+   "p": 61.18,
+   "r": 4.7,
+   "t": "2026-12-14T20:15:43.892150+00:00",
+   "title": "Pro Diver Stainless Steel Women's Quartz Watch - 38mm"
+  },
+  {
    "a": "B0GZL6RZ7Z",
    "c": "Cafeteras",
    "e": "☕",
@@ -5423,18 +5434,6 @@
    "r": 4.3,
    "t": "2026-12-14T17:45:45.787154+00:00",
    "title": "Reloj Inteligente para Xiaomi Apple Samsung, Llamadas Bluetooth y WhatsApp"
-  },
-  {
-   "a": "B0CL6KNT72",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71BcIY2zwJL._AC_UL320_.jpg",
-   "n": 7600,
-   "op": 89.99,
-   "p": 53.99,
-   "r": 4.4,
-   "t": "2026-12-14T16:45:44.640704+00:00",
-   "title": "Govee TV Backlight 3 Lite, 3,6m para TVs 55-65 pulgadas"
   }
  ],
  "store_skip": {
@@ -5463,6 +5462,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 23
+  "n": 24
  }
 }
