@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T16:12:16.095580+00:00",
+ "next_at": "2026-12-14T16:25:59.440799+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1069,17 +1069,6 @@
    "s": "busqueda",
    "t": "2026-12-05T07:31:22.084223+00:00",
    "title": "Apple iPad 9.7 (5.ª Generación) 32GB Wi-Fi - Plata (Reacondicionado)",
-   "v": []
-  },
-  "B07JNL7K5B": {
-   "c": "Textil hogar",
-   "d": 28,
-   "e": "🧺",
-   "m": 786,
-   "p": 12.62,
-   "s": "busqueda",
-   "t": "2026-11-30T16:01:37.794157+00:00",
-   "title": "MIULEE Cortinas Salon Modernas con Ojales 2 Piezas Blanco 140x245 cm",
    "v": []
   },
   "B07K769CY2": {
@@ -5366,7 +5355,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
