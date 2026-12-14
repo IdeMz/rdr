@@ -11,7 +11,7 @@
   "Auriculares": "2026-12-14T09:31:06.407313+00:00",
   "Barras de sonido": "2026-12-11T15:30:57.127787+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
-  "Bebé": "2026-12-10T12:01:19.367156+00:00",
+  "Bebé": "2026-12-14T10:15:50.132579+00:00",
   "Bolsos y carteras": "2026-12-13T13:35:30.726836+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-12T15:15:41.440485+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T10:11:19.564827+00:00",
+ "next_at": "2026-12-14T10:41:38.046032+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -597,6 +597,19 @@
    "s": "busqueda",
    "t": "2026-12-12T20:46:09.629709+00:00",
    "title": "Vichy, Dercos Technique, Champú anticaspa, Para cabello graso, 390 ml",
+   "v": []
+  },
+  "B00WW8XR4O": {
+   "c": "Bebé",
+   "d": 42,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/51vAVSPyb7L._AC_UL320_.jpg",
+   "m": 1216,
+   "op": 12.39,
+   "p": 7.22,
+   "s": "ofertas",
+   "t": "2026-12-14T10:16:35.707425+00:00",
+   "title": "Naty Toallitas para Recién Nacidos y Bebés, 98% Agua, 168 uds (3 pqtes)",
    "v": []
   },
   "B00XVN7T70": {
@@ -3197,17 +3210,6 @@
    "title": "Lenovo L27h-4A - Monitor QHD 27\" (IPS, 4 Lados Ultrafinos, HDMI - DP - USB-C, 16:9, Tasa de Refresco 100 Hz, Tiempo Respuesta 1ms, Montaje VESA 100 mm, Ajuste Inclinación/Altura/Pivote/Giro) - Gris",
    "v": []
   },
-  "B0DFQ4H1BD": {
-   "c": "Accesorios de móvil",
-   "d": 37,
-   "e": "🤳",
-   "m": 774,
-   "p": 18.99,
-   "s": "busqueda",
-   "t": "2026-11-30T10:01:42.648939+00:00",
-   "title": "Lamicall 15W Cargador Inalámbrico Coche para MagSafe - [Carga Súper Rápida]",
-   "v": []
-  },
   "B0DGPSZVW3": {
    "c": "Cuidado de la piel",
    "d": 41,
@@ -5346,10 +5348,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5359,8 +5358,16 @@
    "t": "2026-12-14T08:01:12.632878+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B082N3CB8G": {
+   "t": "2026-12-14T10:15:50.132579+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0876QGTWY": {
    "t": "2026-12-13T16:50:42.355489+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B08MXSBRSB": {
+   "t": "2026-12-14T10:15:50.132579+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B08QS85JBP": {
@@ -5391,6 +5398,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B01EL02CVY",
+   "c": "Bebé",
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/71JqsYbPyTL._AC_UL320_.jpg",
+   "n": 2000,
+   "op": 3.2,
+   "p": 2.7,
+   "r": 4.6,
+   "t": "2026-12-14T10:15:50.132579+00:00",
+   "title": "Love & Green Toallitas con Flor de Naranjo 64 Toallitas"
+  },
+  {
    "a": "B0CPY1CYD8",
    "c": "Streaming y TV",
    "e": "📡",
@@ -5413,18 +5432,6 @@
    "r": 4.6,
    "t": "2026-12-14T08:01:12.632878+00:00",
    "title": "Pasamontañas Térmico y Cortaviento para Ciclismo y Motociclismo"
-  },
-  {
-   "a": "B0GSR4S9HZ",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/71ZGW2kH-9L._AC_UL320_.jpg",
-   "n": 63,
-   "op": 71.99,
-   "p": 53.99,
-   "r": 4.2,
-   "t": "2026-12-14T07:01:11.109827+00:00",
-   "title": "SONGMICS HOME Mueble Zapatero, Montaje Rápido Sin Herramientas Toolless"
   }
  ],
  "store_skip": {
@@ -5454,6 +5461,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 6
+  "n": 7
  }
 }
