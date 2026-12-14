@@ -10081,7 +10081,7 @@
    "pp_drop": 24,
    "pp_median": 372.95,
    "pp_price": 284.96,
-   "t": "2026-12-11T23:50:33.964706+00:00",
+   "t": "2026-12-14T00:20:31.545545+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -11672,7 +11672,7 @@
    "pp_drop": 27,
    "pp_median": 194.96,
    "pp_price": 141.99,
-   "t": "2026-12-12T00:05:24.391332+00:00",
+   "t": "2026-12-14T00:20:31.545545+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13089,19 +13089,19 @@
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 69.47,
+   "amz_price": 69.39,
    "amz_title": "Skullcandy Hesh 360 Cascos Inalámbricos Bluetooth Circumaurales, hasta 100 Horas de Autonomía, Ajuste Aislante del Ruido, Diseño Plegable Plano, Micrófono, para",
    "asin": "B0FJ3VXF3Q",
    "disponible": true,
    "ean": "0810145320952",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "12 % por debajo del habitual en Amazon (69.47)",
+   "motivo": "12 % por debajo del habitual en Amazon (69.39)",
    "name": "Auriculares Skullcandy Hesh 360 Wireless Diadema Bluetooth 5.3 100h Negro",
    "pp_drop": 33,
    "pp_median": 90.96,
    "pp_price": 60.95,
-   "t": "2026-12-11T23:50:33.964706+00:00",
+   "t": "2026-12-14T00:20:31.545545+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13934,7 +13934,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T00:05:23.738734+00:00",
+ "night_at": "2026-12-14T00:20:31.545545+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
@@ -13943,5 +13943,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-14T00:05:23.738734+00:00"
+ "updated": "2026-12-14T00:20:31.545545+00:00"
 }
