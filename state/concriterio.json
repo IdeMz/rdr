@@ -70,6 +70,7 @@
   "Redes y wifi": "2026-12-12T16:15:46.534119+00:00",
   "Relojes": "2026-12-13T07:29:16.950255+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
+  "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
@@ -86,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T08:59:49.048814+00:00",
+ "next_at": "2026-12-14T09:30:18.461267+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -957,6 +958,19 @@
    "title": "12V 30A Fuente de alimentación DC 30A 360W Adaptador Transformador Alimentación Conmutada para Impresoras 3D, CCTV, Tira LED Luces, Industrial",
    "v": []
   },
+  "B07BMP1FVZ": {
+   "c": "Ropa de abrigo",
+   "d": 39,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/71jUINE2O4L._AC_UL320_.jpg",
+   "m": 1214,
+   "op": 35.9,
+   "p": 21.78,
+   "s": "ofertas",
+   "t": "2026-12-14T09:01:38.692214+00:00",
+   "title": "Chaqueta Acolchada con Capucha, Ligera e Impermeable Mujer",
+   "v": []
+  },
   "B07CGPZ3ZQ": {
    "c": "Periféricos",
    "d": 48,
@@ -1307,17 +1321,6 @@
    "s": "ofertas",
    "t": "2026-12-07T13:01:52.866730+00:00",
    "title": "Amazon Basics Juego de herramientas para el hogar, 65 Unidad, Negro",
-   "v": []
-  },
-  "B07XW759S5": {
-   "c": "",
-   "d": 57,
-   "e": "",
-   "m": 772,
-   "manual": true,
-   "p": 19.95,
-   "t": "2026-11-30T09:01:10.073157+00:00",
-   "title": "Orbegozo RN 1000 - Radiador de aceite, 5 elementos, 1000 W, luz LED, termostato regulable, recogecables, ruedas pivotantes",
    "v": []
   },
   "B07YFR5FJF": {
@@ -4004,17 +4007,6 @@
    "title": "Mercusys Halo H1200G(3-Pack)-Sistema WiFi 5 Mesh, AC1200, Doble Banda,500m²",
    "v": []
   },
-  "B0G4W7Q1F3": {
-   "c": "Oficina",
-   "d": 47,
-   "e": "🖊️",
-   "m": 771,
-   "p": 39.99,
-   "s": "busqueda",
-   "t": "2026-11-30T08:31:43.854054+00:00",
-   "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
-   "v": []
-  },
   "B0G5ZVY78T": {
    "c": "Afeitado y depilación",
    "d": 32,
@@ -5375,10 +5367,6 @@
    "t": "2026-12-13T12:35:31.005618+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D4R2DVLR": {
-   "t": "2026-12-13T08:31:04.984689+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DHV4CXYR": {
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5462,6 +5450,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 4
+  "n": 5
  }
 }
