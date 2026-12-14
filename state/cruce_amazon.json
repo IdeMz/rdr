@@ -6919,11 +6919,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL Tune 720BT Azul Diadema Bluetooth 5.3 76h Multipunto Auriculares inalámbricos",
-   "pista": "2347278 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2338210 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 53,
    "pp_median": 126.95,
    "pp_price": 59.99,
-   "t": "2026-12-14T05:10:18.011615+00:00",
+   "t": "2026-12-14T11:20:44.137197+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9195,26 +9195,6 @@
    "t": "2026-12-05T05:09:29.743088+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46071185324": {
-   "ahorro_vs_amazon": -2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 479.0,
-   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Sa",
-   "asin": "B0FQG21TCY",
-   "disponible": true,
-   "ean": "195950476798",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 479.00 frente a 486.99",
-   "name": "Apple Watch Series 11 46mm Gris Espacial 5G/LTE NFC 38h Aluminio 5ATM",
-   "pp_drop": 31,
-   "pp_median": 700.99,
-   "pp_price": 486.99,
-   "t": "2026-11-30T11:01:12.886236+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46071185325": {
    "ahorro_vs_amazon": 6,
@@ -13721,11 +13701,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2094980 bytes; 20 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2026156 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-14T05:10:18.011615+00:00",
+   "t": "2026-12-14T11:20:44.137197+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14025,5 +14005,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-14T10:47:48.214157+00:00"
+ "updated": "2026-12-14T11:20:44.137197+00:00"
 }

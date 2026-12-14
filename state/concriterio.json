@@ -55,7 +55,7 @@
   "Monitores": "2026-12-12T19:01:07.412476+00:00",
   "Muebles": "2026-12-13T13:05:31.320870+00:00",
   "Móviles": "2026-12-10T18:30:59.670437+00:00",
-  "Nutrición deportiva": "2026-12-12T11:01:15.896053+00:00",
+  "Nutrición deportiva": "2026-12-14T11:20:44.137197+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Organización del hogar": "2026-12-14T07:01:11.109827+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T11:16:04.014516+00:00",
+ "next_at": "2026-12-14T11:49:48.803201+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -338,6 +338,19 @@
    "s": "busqueda",
    "t": "2026-12-12T11:01:55.107782+00:00",
    "title": "ESN Designer Whey Protein, Vainilla, 1 kg",
+   "v": []
+  },
+  "B0057ED9AM": {
+   "c": "Nutrición deportiva",
+   "d": 30,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61rwcZl7qrL._AC_UL320_.jpg",
+   "m": 1219,
+   "op": 29.9,
+   "p": 20.93,
+   "s": "ofertas",
+   "t": "2026-12-14T11:21:16.294425+00:00",
+   "title": "ESN Creatina Monohidrato Ultrapura, 500 g, 142 porciones",
    "v": []
   },
   "B005I5M2F8": {
@@ -1271,17 +1284,6 @@
    "s": "busqueda",
    "t": "2026-12-04T19:41:12.323177+00:00",
    "title": "Philips Secador de Pelo, motor AC, cuidado iónico, boquilla 9 mm y 6 velocidades, temperatura ThermoProtect, 2200 W, BHD274/00, negro",
-   "v": []
-  },
-  "B07VP5X239": {
-   "c": "Almacenamiento",
-   "d": 12,
-   "e": "💾",
-   "m": 776,
-   "p": 169.15,
-   "s": "busqueda",
-   "t": "2026-11-30T11:01:45.040233+00:00",
-   "title": "WD 5TB My Passport Disco Duro Externo Portátil, USB 3.2 Gen 1/USB 3.0, Copia de seguridad y protección con contraseña, Formateado para Windows, ChromeOS y MacOS, Negro",
    "v": []
   },
   "B07W5JKFQC": {
@@ -5409,6 +5411,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B072C4VWZ2",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61Ky2lZH6UL._AC_UL320_.jpg",
+   "n": 3800,
+   "op": 40.9,
+   "p": 28.68,
+   "r": 4.7,
+   "t": "2026-12-14T11:20:44.137197+00:00",
+   "title": "HSN Creatina Excell 100% Creapure® en Polvo - Sin Sabor 500 g"
+  },
+  {
    "a": "B01EL02CVY",
    "c": "Bebé",
    "e": "🍼",
@@ -5431,18 +5445,6 @@
    "r": 4.4,
    "t": "2026-12-14T08:30:56.846202+00:00",
    "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
-  },
-  {
-   "a": "B07ZPTZ2GH",
-   "c": "Ropa deportiva",
-   "e": "🏃",
-   "img": "https://m.media-amazon.com/images/I/71j7zXi4NOL._AC_UL320_.jpg",
-   "n": 17600,
-   "op": 14.99,
-   "p": 10.49,
-   "r": 4.6,
-   "t": "2026-12-14T08:01:12.632878+00:00",
-   "title": "Pasamontañas Térmico y Cortaviento para Ciclismo y Motociclismo"
   }
  ],
  "store_skip": {
@@ -5472,6 +5474,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 8
+  "n": 9
  }
 }
