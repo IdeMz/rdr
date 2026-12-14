@@ -74,7 +74,7 @@
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
-  "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
+  "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T17:45:27.990430+00:00",
+ "next_at": "2026-12-14T18:13:10.619112+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -669,17 +669,6 @@
    "s": "ambas",
    "t": "2026-12-02T11:02:07.824421+00:00",
    "title": "Deconovo Cortinas Opacas Térmicas para Dormitorio y Salón, 2 Piezas",
-   "v": []
-  },
-  "B01B0YVKBW": {
-   "c": "Pequeño electrodoméstico",
-   "d": 51,
-   "e": "🍞",
-   "m": 789,
-   "p": 28.14,
-   "s": "ambas",
-   "t": "2026-11-30T17:31:42.648965+00:00",
-   "title": "Russell Hobbs Tostadora Colours Plus+ Crema, Ranura Larga, 21395-56",
    "v": []
   },
   "B01DZXE9NC": {
@@ -4230,6 +4219,19 @@
    "title": "Xiaomi Smart Band 10 Pro, Pulsera Inteligente, 21 días, Plata",
    "v": []
   },
+  "B0GQL9JZS7": {
+   "c": "Smartwatch",
+   "d": 32,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/61Axxs+8H4L._AC_UL320_.jpg",
+   "m": 1228,
+   "op": 109.99,
+   "p": 74.3,
+   "s": "busqueda",
+   "t": "2026-12-14T17:46:20.632256+00:00",
+   "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
+   "v": []
+  },
   "B0GQVLW917": {
    "c": "Tablets",
    "d": 11,
@@ -5405,6 +5407,18 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
+   "a": "B0HJ1P4LD8",
+   "c": "Smartwatch",
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/91aTplWXSsL._AC_UL320_.jpg",
+   "n": 163,
+   "op": 49.99,
+   "p": 27.48,
+   "r": 4.3,
+   "t": "2026-12-14T17:45:45.787154+00:00",
+   "title": "Reloj Inteligente para Xiaomi Apple Samsung, Llamadas Bluetooth y WhatsApp"
+  },
+  {
    "a": "B0CL6KNT72",
    "c": "Iluminación",
    "e": "🪔",
@@ -5456,6 +5470,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 19
+  "n": 20
  }
 }
