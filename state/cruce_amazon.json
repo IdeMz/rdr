@@ -2240,6 +2240,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4548736163751": {
+   "a": "B0DPN71NQR",
+   "t": "2026-12-14T04:05:28.617898+00:00",
+   "title": "Sony Alpha 6400 cámara mirrorless (APS-C) con Objetivo 18-135mm f/3.5-5.6, 24.2MP, vídeo 4K, Enfoque automático ultrarrápido 0.02s y Pantalla abatible, Ideal pa",
+   "v": 3,
+   "via": "ean"
+  },
   "4548736164215": {
    "a": "B0FDBFDWLD",
    "t": "2026-12-04T01:00:30.170007+00:00",
@@ -4098,6 +4105,21 @@
      "TERRAMASTER Caja RAID USB D2-320 de 2 bahías (sin disco)",
      "TERRAMASTER D8 Hybrid 2 Caja híbrida 4 HDD + 4 NVMe SSD (sin discos)",
      "TERRAMASTER F8 SSD NAS 8 bahías todo SSD N95 8GB DDR5 (sin discos)"
+    ]
+   }
+  },
+  "6939236146050": {
+   "a": "",
+   "t": "2026-12-14T04:05:28.617898+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "TERRAMASTER T12-500 Pro NAS Almacenamiento 12 Bahías, CPU Core i7 1255U",
+     "TERRAMASTER T12-500 Pro NAS 12Bay Intel Core i7 1255U, 16GB DDR5 (sin disco",
+     "Asustor FLASHSTOR 12 Pro Gen2 FS6812X, M.2 SSD Almacenamiento NAS de 12 Bahías, AMD Ryzen Quad Core "
     ]
    }
   },
@@ -7553,6 +7575,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "44787548786": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 986.5,
+   "amz_title": "Sony Alpha 6400 cámara mirrorless (APS-C) con Objetivo 18-135mm f/3.5-5.6, 24.2MP, vídeo 4K, Enfoque automático ultrarrápido 0.02s y Pantalla abatible, Ideal pa",
+   "asin": "B0DPN71NQR",
+   "disponible": true,
+   "ean": "4548736163751",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 1508.95 en PowerPlanet, pero en Amazon suele estar a 986.50",
+   "name": "Sony Alpha ILCE-6400AM APS-C 24,2MP 4K Kit 18-135mm WiFi Cámara EVIL",
+   "pp_drop": 37,
+   "pp_median": 1508.95,
+   "pp_price": 951.96,
+   "t": "2026-12-14T04:05:28.617898+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "44787548799": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -10334,22 +10376,22 @@
    }
   },
   "46239685093": {
-   "ahorro_vs_amazon": 43,
+   "ahorro_vs_amazon": 31,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 88.19,
+   "amz_price": 64.84,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "43 % por debajo del habitual en Amazon (88.19)",
+   "motivo": "31 % por debajo del habitual en Amazon (64.84)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
-   "pp_drop": 42,
+   "pp_drop": 48,
    "pp_median": 85.95,
-   "pp_price": 49.95,
-   "t": "2026-12-08T14:10:41.714249+00:00",
+   "pp_price": 44.95,
+   "t": "2026-12-14T04:05:28.617898+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12005,6 +12047,28 @@
    "t": "2026-12-13T14:35:33.013084+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599141135": {
+   "ean": "6939236146050",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Terramaster 12 Bahías Sin Discos DDR5 U12-500 Plus 16GB Gris Servidor NAS",
+   "pp_drop": 27,
+   "pp_median": 2117.95,
+   "pp_price": 1545.94,
+   "t": "2026-12-14T04:05:28.617898+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "TERRAMASTER T12-500 Pro NAS Almacenamiento 12 Bahías, CPU Core i7 1255U",
+     "TERRAMASTER T12-500 Pro NAS 12Bay Intel Core i7 1255U, 16GB DDR5 (sin disco",
+     "Asustor FLASHSTOR 12 Pro Gen2 FS6812X, M.2 SSD Almacenamiento NAS de 12 Bahías, AMD Ryzen Quad Core "
+    ]
+   }
   },
   "46599141331": {
    "ahorro_vs_amazon": -178,
@@ -13936,14 +14000,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T03:05:24.348867+00:00",
+ "night_at": "2026-12-14T04:05:28.617898+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 22,
   "dudoso": 0,
-  "no_esta": 24,
-  "oferta_real": 26,
-  "pvpr_inflado": 7,
+  "no_esta": 22,
+  "oferta_real": 24,
+  "pvpr_inflado": 8,
   "sin_precio": 11
  },
- "updated": "2026-12-14T03:05:24.348867+00:00"
+ "updated": "2026-12-14T04:05:28.617898+00:00"
 }
