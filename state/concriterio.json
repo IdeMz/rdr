@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-12T15:15:41.440485+00:00",
   "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
-  "Camping y montaña": "2026-12-11T07:30:59.355081+00:00",
+  "Camping y montaña": "2026-12-14T14:45:46.039229+00:00",
   "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
   "Ciclismo": "2026-12-13T10:30:56.465276+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
@@ -87,12 +87,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T14:41:18.123229+00:00",
- "offer": {
-  "a": "B0DTTNGTP7",
-  "m": 1449,
-  "t": "2026-12-14T14:31:18.123229+00:00"
- },
+ "next_at": "2026-12-14T15:11:53.100922+00:00",
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -2173,6 +2169,19 @@
    "s": "ofertas",
    "t": "2026-12-01T10:31:42.347845+00:00",
    "title": "Reloj Neutra para Hombre, Movimiento cronógrafo de Cuarzo con Correa de Piel",
+   "v": []
+  },
+  "B0BGKYB199": {
+   "c": "Camping y montaña",
+   "d": 31,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/71UgohelP4L._AC_UL320_.jpg",
+   "m": 1225,
+   "op": 44.99,
+   "p": 30.94,
+   "s": "ofertas",
+   "t": "2026-12-14T14:46:50.470244+00:00",
+   "title": "SKYSPER 20L Mochila Pequeña de Senderismo Trekking para Hombres Mujeres",
    "v": []
   },
   "B0BGM5PV28": {
@@ -4517,17 +4526,6 @@
    "title": "FOSMET Nuevo Reloj Inteligente Hombre con ECG/HRV/BMI, Android iOS Negro",
    "v": []
   },
-  "B0H6XR2DZN": {
-   "c": "Móviles",
-   "d": 33,
-   "e": "📱",
-   "m": 783,
-   "p": 807.4,
-   "s": "ofertas",
-   "t": "2026-11-30T14:31:32.600496+00:00",
-   "title": "POCO F9 Ultra, 16+512, Negro, 8050mAh, carga 100 W",
-   "v": []
-  },
   "B0H7R5MFMF": {
    "c": "Afeitado y depilación",
    "d": 44,
@@ -5364,10 +5362,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00SF4NTF6": {
    "t": "2026-12-13T16:50:42.355489+00:00",
@@ -5397,6 +5392,10 @@
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DTTNGTP7": {
+   "t": "2026-12-14T14:45:46.039229+00:00",
+   "why": "descartada a mano"
+  },
   "B0F6369F5K": {
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5413,16 +5412,16 @@
  "renew_day": "2026-12-14",
  "reserve": [
   {
-   "a": "B0DTTNGTP7",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/71DZktYEnHL._AC_UL320_.jpg",
-   "n": 277,
-   "op": 24.68,
-   "p": 13.77,
+   "a": "B0CQ5FYZY3",
+   "c": "Camping y montaña",
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/51uS2EoOgJL._AC_UL320_.jpg",
+   "n": 123,
+   "op": 200.0,
+   "p": 107.19,
    "r": 4.6,
-   "t": "2026-12-14T13:50:45.855547+00:00",
-   "title": "GilletteLabs Maquinilla de Afeitar Neon Night Edition con 2 Recambios"
+   "t": "2026-12-14T14:45:46.039229+00:00",
+   "title": "Millet Hanang 40"
   },
   {
    "a": "B0BY2R4BHW",
@@ -5435,18 +5434,6 @@
    "r": 4.3,
    "t": "2026-12-14T13:20:47.016305+00:00",
    "title": "ASUS ProArt PA279CRV - Monitor USB-C Profesional 4K IPS de 27\""
-  },
-  {
-   "a": "B072C4VWZ2",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/61Ky2lZH6UL._AC_UL320_.jpg",
-   "n": 3800,
-   "op": 40.9,
-   "p": 28.68,
-   "r": 4.7,
-   "t": "2026-12-14T11:20:44.137197+00:00",
-   "title": "HSN Creatina Excell 100% Creapure® en Polvo - Sin Sabor 500 g"
   }
  ],
  "store_skip": {
@@ -5469,13 +5456,13 @@
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-13",
- "tg_offset": 511048295,
+ "tg_offset": 511048296,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 14
+  "n": 15
  }
 }
