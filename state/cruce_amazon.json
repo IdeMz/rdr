@@ -7413,11 +7413,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Xiaomi S Pro 2026 55 pulgadas 4K Mini LED 144Hz Dolby Vision HDR10+ Google TV",
-   "pista": "2231499 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2255531 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 649.9,
    "pp_price": 518.99,
-   "t": "2026-12-14T15:15:48.498536+00:00",
+   "t": "2026-12-14T22:50:33.229774+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9320,11 +9320,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1031225 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1081783 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 120.95,
    "pp_price": 71.95,
-   "t": "2026-12-14T15:45:45.318951+00:00",
+   "t": "2026-12-14T22:50:33.229774+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13232,11 +13232,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Monitores de Estudio ADAM Audio D3V White 240W Clase D USB-C, TRS 6,3mm",
-   "pista": "2350005 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2251047 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 22,
    "pp_median": 338.95,
    "pp_price": 265.95,
-   "t": "2026-12-14T15:15:48.498536+00:00",
+   "t": "2026-12-14T22:50:33.229774+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13825,7 +13825,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-14T22:35:26.433790+00:00",
+ "night_at": "2026-12-14T22:50:33.229774+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13834,5 +13834,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-14T22:35:26.433790+00:00"
+ "updated": "2026-12-14T22:50:33.229774+00:00"
 }
