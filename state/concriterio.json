@@ -74,6 +74,7 @@
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
   "Smartwatch": "2026-12-12T16:45:45.667886+00:00",
+  "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
@@ -85,7 +86,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T08:29:38.211248+00:00",
+ "next_at": "2026-12-14T08:59:49.048814+00:00",
  "offer": {
   "a": "B087QZVQJX",
   "m": 1427,
@@ -1619,17 +1620,6 @@
    "title": "OULAC Pintalabios Oro Desnudo Brillo Metálico, Brillo 3D de Larga Duración, Barras de Labios de Alta Pigmentación y Cobertura Total, Fórmula Cremosa e Hidratante, Vegan, 4.3 g, (10) Sahara Gold",
    "v": []
   },
-  "B08JZ6MPF3": {
-   "c": "Suplementos",
-   "d": 37,
-   "e": "💊",
-   "m": 770,
-   "p": 12.63,
-   "s": "busqueda",
-   "t": "2026-11-30T08:01:39.926635+00:00",
-   "title": "Moller’s ® | Cápsulas de omega 3 | Aceite de pescado | Suplemento dietético nórdico con omega 3 y EPA, DHA, vitaminas A, D y E | Marca con 166 años de historia | Daily Health | 112 cápsulas",
-   "v": []
-  },
   "B08RYXNN6T": {
    "c": "Jardín",
    "d": 10,
@@ -2608,6 +2598,19 @@
    "s": "ofertas",
    "t": "2026-12-03T16:47:15.740153+00:00",
    "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
+   "v": []
+  },
+  "B0CK1971VB": {
+   "c": "Streaming y TV",
+   "d": 50,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/41e-hrkd1hL._AC_UY218_.jpg",
+   "m": 1213,
+   "op": 29.99,
+   "p": 14.99,
+   "s": "ofertas",
+   "t": "2026-12-14T08:31:32.339059+00:00",
+   "title": "Mando por voz Alexa para el Fire TV de Amazon con controles para el televisor (se necesita un dispositivo Fire TV compatible)",
    "v": []
   },
   "B0CK2L1CW1": {
@@ -5384,6 +5387,10 @@
    "t": "2026-12-13T18:20:47.057160+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FX9SFX21": {
+   "t": "2026-12-14T08:30:56.846202+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
@@ -5391,6 +5398,18 @@
  },
  "renew_day": "2026-12-14",
  "reserve": [
+  {
+   "a": "B0CPY1CYD8",
+   "c": "Streaming y TV",
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/71SD4H6cjcL._AC_UY218_.jpg",
+   "n": 230,
+   "op": 79.99,
+   "p": 55.99,
+   "r": 4.4,
+   "t": "2026-12-14T08:30:56.846202+00:00",
+   "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
+  },
   {
    "a": "B07ZPTZ2GH",
    "c": "Ropa deportiva",
@@ -5443,6 +5462,6 @@
  },
  "x_copy": {
   "day": "2026-12-14",
-  "n": 3
+  "n": 4
  }
 }
