@@ -21,7 +21,7 @@
   "Ciclismo": "2026-12-15T08:03:13.169681+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
-  "Componentes PC": "2026-12-12T21:10:45.106959+00:00",
+  "Componentes PC": "2026-12-15T09:05:34.850336+00:00",
   "Cuidado de la piel": "2026-12-13T11:01:05.319264+00:00",
   "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T09:05:12.384131+00:00",
+ "next_at": "2026-12-15T09:33:11.180175+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -801,6 +801,19 @@
    "s": "ambas",
    "t": "2026-12-09T20:46:20.547165+00:00",
    "title": "Amazon Basics Bombilla LED E27 Edison, de 7 W (equivalente a 60 W), filamento transparente, no regulable, paquete de 6, CRI80",
+   "v": []
+  },
+  "B06Y3TZP84": {
+   "c": "Componentes PC",
+   "d": 15,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/81k7HtjqTXL._AC_UY218_.jpg",
+   "m": 1242,
+   "op": 22.25,
+   "p": 18.99,
+   "s": "ofertas",
+   "t": "2026-12-15T09:06:12.420175+00:00",
+   "title": "ELEGOO Placa controladora Mega 2560 R3 Compatible con Arduino (versión Negra)",
    "v": []
   },
   "B071CK7FKF": {
@@ -3544,17 +3557,6 @@
    "title": "Garmin HRM-600, Monitor de Frecuencia Cardiaca Premium, Datos HRV, Dinámica de Carrera, Pasos, Velocidad, Distancia, Registra y sincroniza Datos sin Reloj, Correa Lavable a máquina, Talla M-XL",
    "v": []
   },
-  "B0F84455ZV": {
-   "c": "Cuidado del cabello",
-   "d": 30,
-   "e": "💇",
-   "m": 804,
-   "p": 59.89,
-   "s": "busqueda",
-   "t": "2026-12-01T09:01:47.501047+00:00",
-   "title": "Cecotec Plancha de Pelo con Aire AirLisse 2in1 ForceDry Champagne",
-   "v": []
-  },
   "B0F8HPL2L3": {
    "c": "Cafeteras",
    "d": 10,
@@ -5388,6 +5390,14 @@
    "t": "2026-12-14T10:15:50.132579+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09KB8GGN1": {
+   "t": "2026-12-15T09:05:34.850336+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0BZD3BMZL": {
+   "t": "2026-12-15T09:05:34.850336+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
@@ -5466,6 +5476,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 4
+  "n": 5
  }
 }
