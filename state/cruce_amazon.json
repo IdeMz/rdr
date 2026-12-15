@@ -11359,11 +11359,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1170057 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1225306 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 138.94,
    "pp_price": 100.95,
-   "t": "2026-12-15T08:06:55.411385+00:00",
+   "t": "2026-12-15T15:01:19.155414+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11428,24 +11428,24 @@
    "veredicto": "pvpr_inflado"
   },
   "46599139907": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 234.76,
    "amz_title": "ASUS ProArt Display PA278QV Gen2 - Monitor Profesional de 27\", IPS, QHD (2560 x 1440), 95% DCI-P3, ΔE < 2, Calman, 120 Hz, HDR-10, Light Sync, Soporte ergonómic",
    "asin": "B0G1TK5G72",
-   "disponible": false,
+   "disponible": true,
    "ean": "4711636032674",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 234.76 frente a 230.99",
    "name": "Monitor ASUS ProArt Display Gen2 27 pulgadas QHD IPS 120Hz 5 ms Negro/Plata PA278QGV",
    "pp_drop": 21,
    "pp_median": 290.94,
    "pp_price": 230.99,
-   "t": "2026-12-15T05:10:13.730082+00:00",
+   "t": "2026-12-15T15:01:19.155414+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "46599139910": {
    "ean": "4711636073097",
@@ -13623,12 +13623,12 @@
  },
  "night_at": "2026-12-15T06:05:26.344697+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 25,
   "pvpr_inflado": 7,
-  "sin_precio": 12
+  "sin_precio": 11
  },
- "updated": "2026-12-15T14:31:02.122448+00:00"
+ "updated": "2026-12-15T15:01:19.155414+00:00"
 }

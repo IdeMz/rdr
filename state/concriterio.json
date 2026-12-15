@@ -64,7 +64,7 @@
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
   "Perros": "2026-12-14T10:44:03.596419+00:00",
-  "Portátiles": "2026-12-11T14:30:57.749244+00:00",
+  "Portátiles": "2026-12-15T15:01:19.155414+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-13T19:01:08.541203+00:00",
   "Redes y wifi": "2026-12-14T12:50:46.605652+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T14:57:29.686732+00:00",
+ "next_at": "2026-12-15T15:28:20.503206+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -3034,6 +3034,19 @@
    "title": "Hisense HS2000 - Barra de Sonido 2.1, 240W, Dolby Digital Plus, EZ Play",
    "v": []
   },
+  "B0D8KBN958": {
+   "c": "Portátiles",
+   "d": 13,
+   "e": "💻",
+   "img": "https://m.media-amazon.com/images/I/71Tbst2824L._AC_UY218_.jpg",
+   "m": 1254,
+   "op": 299.99,
+   "p": 259.99,
+   "s": "ofertas",
+   "t": "2026-12-15T15:01:48.922688+00:00",
+   "title": "Portátil 14 Pulgadas 8GB RAM 256GB SSD Ordenador portatil Core i3 Silver-B",
+   "v": []
+  },
   "B0D8QQ2LY5": {
    "c": "Robots de cocina",
    "d": 35,
@@ -4040,17 +4053,6 @@
    "s": "ofertas",
    "t": "2026-12-14T10:44:33.360868+00:00",
    "title": "Edgard & Cooper Pienso para Perros Adultos Mini, Venado y Pato Fresco (3kg), Comida Perro Seca Sin Cereales, Hipoalergénica, Ingredientes Naturales, con Equilibrio de Fibra añadido",
-   "v": []
-  },
-  "B0G7TKZS21": {
-   "c": "",
-   "d": 69,
-   "e": "",
-   "m": 815,
-   "manual": true,
-   "p": 219.99,
-   "t": "2026-12-01T14:45:42.755472+00:00",
-   "title": "Lefant M210 Pro Omni Robot Aspirador y Fregasuelo, Rodillo Autolimpiante",
    "v": []
   },
   "B0GCFH4M8Q": {
@@ -5483,6 +5485,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 14
+  "n": 15
  }
 }
