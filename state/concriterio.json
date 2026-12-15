@@ -88,11 +88,7 @@
  "manual_queue": [],
  "manual_todo": [],
  "next_at": "2026-12-15T20:13:44.292562+00:00",
- "offer": {
-  "a": "B0DGKSS989",
-  "m": 1498,
-  "t": "2026-12-15T19:30:59.908373+00:00"
- },
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -5428,6 +5424,10 @@
    "t": "2026-12-15T18:45:45.560751+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DGKSS989": {
+   "t": "2026-12-15T19:50:45.292601+00:00",
+   "why": "descartada a mano"
+  },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
@@ -5443,18 +5443,6 @@
  },
  "renew_day": "2026-12-15",
  "reserve": [
-  {
-   "a": "B0DGKSS989",
-   "c": "Decoración navideña",
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/71IKhGLEupL._AC_UL320_.jpg",
-   "n": 619,
-   "op": 24.99,
-   "p": 18.99,
-   "r": 4.2,
-   "t": "2026-12-15T18:45:45.560751+00:00",
-   "title": "Decoración Navideña Árbol Pequeño con Luces"
-  },
   {
    "a": "B0C816CSRW",
    "c": "Juegos de mesa",
@@ -5499,7 +5487,7 @@
   "pp:46599145208": "2026-12-14T11:50:46.758080+00:00"
  },
  "summary_day": "2026-12-14",
- "tg_offset": 511048300,
+ "tg_offset": 511048301,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
