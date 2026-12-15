@@ -8679,26 +8679,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45992962768": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 227.7,
-   "amz_title": "Huawei Watch GT 4, 41mm, Silver",
-   "asin": "B0CFPCBG15",
-   "disponible": true,
-   "ean": "6942103105081",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (227.70)",
-   "name": "Huawei Watch GT 4 41 mm Plata 1,32 pulgadas AMOLED GPS NFC 5ATM",
-   "pp_drop": 50,
-   "pp_median": 352.94,
-   "pp_price": 176.95,
-   "t": "2026-12-01T13:15:38.211540+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45992962773": {
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
@@ -12104,11 +12084,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "915274 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "774782 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-15T07:30:58.298725+00:00",
+   "t": "2026-12-15T13:31:04.092384+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13386,11 +13366,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2035500 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1879592 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-15T05:50:32.819031+00:00",
+   "t": "2026-12-15T13:31:04.092384+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13690,5 +13670,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 12
  },
- "updated": "2026-12-15T13:05:36.458292+00:00"
+ "updated": "2026-12-15T13:31:04.092384+00:00"
 }

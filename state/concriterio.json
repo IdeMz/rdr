@@ -81,13 +81,13 @@
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
   "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
-  "Zapatillas": "2026-12-12T15:15:41.440485+00:00",
+  "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T13:30:51.506268+00:00",
+ "next_at": "2026-12-15T13:57:22.411809+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -2652,6 +2652,19 @@
    "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
    "v": []
   },
+  "B0CKXT51LV": {
+   "c": "Zapatillas",
+   "d": 40,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/51tZGjMiXzL._AC_UL320_.jpg",
+   "m": 1251,
+   "op": 60.0,
+   "p": 36.0,
+   "s": "busqueda",
+   "t": "2026-12-15T13:31:32.982969+00:00",
+   "title": "Hombre Runfalcon 5 Zapatillas de Correr",
+   "v": []
+  },
   "B0CN3XNLB1": {
    "c": "Ropa deportiva",
    "d": 39,
@@ -3106,17 +3119,6 @@
    "s": "ambas",
    "t": "2026-12-11T18:01:40.491275+00:00",
    "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
-   "v": []
-  },
-  "B0DC71V3ZD": {
-   "c": "Smartwatch",
-   "d": 33,
-   "e": "⌚",
-   "m": 812,
-   "p": 599.0,
-   "s": "busqueda",
-   "t": "2026-12-01T13:16:14.199766+00:00",
-   "title": "Garmin fēnix 8, 51mm, Reloj de Alto Rendimiento GPS Multideporte, Negro",
    "v": []
   },
   "B0DCBHR3W7": {
@@ -5489,6 +5491,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 11
+  "n": 12
  }
 }
