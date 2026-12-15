@@ -2852,6 +2852,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "4711636032674": {
+   "a": "B0G1TK5G72",
+   "t": "2026-12-15T05:10:13.730082+00:00",
+   "title": "ASUS ProArt Display PA278QV Gen2 - Monitor Profesional de 27\", IPS, QHD (2560 x 1440), 95% DCI-P3, ΔE < 2, Calman, 120 Hz, HDR-10, Light Sync, Soporte ergonómic",
+   "v": 3,
+   "via": "ean"
+  },
   "4711636059459": {
    "a": "B0F94H18X8",
    "t": "2026-11-20T14:01:07.067138+00:00",
@@ -7360,22 +7367,22 @@
    }
   },
   "42160532179": {
-   "ahorro_vs_amazon": -15,
+   "ahorro_vs_amazon": -28,
    "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 199.0,
+   "amz_median": 179.0,
+   "amz_price": 164.46,
    "amz_title": "Nothing Headphone (1) Auriculares de Diadema iInalámbricos con Cancelación Activa de Ruido, hasta 80h de Batería, Hi-Res, Audio Espacial, Resistentes al Agua – ",
    "asin": "B0F66XD5LF",
    "disponible": true,
    "ean": "6974434224179",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 199.00 frente a 229.00",
+   "motivo": "Amazon 164.46 frente a 229.00",
    "name": "Nothing Headphone 1 Blanco ANC Bluetooth 5.3 80h IP52 Multipunto Auriculares inalámbricos",
    "pp_drop": 21,
    "pp_median": 289.0,
    "pp_price": 229.0,
-   "t": "2026-12-13T04:50:36.211141+00:00",
+   "t": "2026-12-15T05:10:13.730082+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11465,6 +11472,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46599139907": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "ASUS ProArt Display PA278QV Gen2 - Monitor Profesional de 27\", IPS, QHD (2560 x 1440), 95% DCI-P3, ΔE < 2, Calman, 120 Hz, HDR-10, Light Sync, Soporte ergonómic",
+   "asin": "B0G1TK5G72",
+   "disponible": false,
+   "ean": "4711636032674",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Monitor ASUS ProArt Display Gen2 27 pulgadas QHD IPS 120Hz 5 ms Negro/Plata PA278QGV",
+   "pp_drop": 21,
+   "pp_median": 290.94,
+   "pp_price": 230.99,
+   "t": "2026-12-15T05:10:13.730082+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599139910": {
    "ean": "4711636073097",
    "lista": "candidates",
@@ -11683,19 +11710,19 @@
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1039.87,
+   "amz_price": 1039.77,
    "amz_title": "Acer CE320QKXw OLED 31,5\" 80,0cm 16:9 240Hz 3840x2160 white (UM.JC0EE.X01)",
    "asin": "B0GZWWNR83",
    "disponible": true,
    "ean": "4711474933300",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (1039.87)",
+   "motivo": "18 % por debajo del habitual en Amazon (1039.77)",
    "name": "Monitor Acer X CE 31,5 pulgadas 240Hz 4K TFT Blanco CE320QK",
    "pp_drop": 19,
    "pp_median": 1055.95,
    "pp_price": 850.94,
-   "t": "2026-12-13T04:50:36.211141+00:00",
+   "t": "2026-12-15T05:10:13.730082+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13640,14 +13667,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T04:50:33.483303+00:00",
+ "night_at": "2026-12-15T05:10:13.730082+00:00",
  "resumen": {
   "amazon_mas_barato": 24,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 25,
   "pvpr_inflado": 7,
-  "sin_precio": 11
+  "sin_precio": 12
  },
- "updated": "2026-12-15T04:50:33.483303+00:00"
+ "updated": "2026-12-15T05:10:13.730082+00:00"
 }
