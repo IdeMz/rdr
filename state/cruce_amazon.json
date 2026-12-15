@@ -5557,6 +5557,26 @@
    "title": "Ariete 00c462800ar0 Hei?luftfritteuse 7 L Antihaftbeschichtung, BpA-Frei, Digitaler Timer, F?r Lebensmittel, Hei?lufT-Funktion, LcD-Display, UmlufT-F",
    "via": "ean"
   },
+  "8003705122444": {
+   "a": "",
+   "t": "2026-12-15T04:05:32.080466+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Ariete Vintage Air Fryer MinI- Ofen Gr?n (00c463204ar0)"
+    ],
+    "modelo": [
+     "Ariete 1368 Cafetera eléctrica Moka Aroma, 480 W, Plástico Aluminio, Negro",
+     "Ariete 1389 Verde - Cafetera espresso vintage, color verde",
+     "Ariete 1588/04 Robot de Cocina, Color Verde"
+    ],
+    "nombre": [
+     "Ariete forno 10 litri beige",
+     "Ariete 3919 Vintage Horno 10L para hornear o calentar alimentos, temperatura hasta 230 °C, temporiza",
+     "Ariete 979/04< Horno, 1380 W, 18 litros, Acero Inoxidable, verde/blanco"
+    ]
+   }
+  },
   "8003705122697": {
    "a": "B0CP3SCVL9",
    "t": "2026-12-08T14:10:41.714249+00:00",
@@ -6028,6 +6048,13 @@
    "a": "B0FKSY8RC2",
    "t": "2026-11-20T10:30:53.027422+00:00",
    "title": "Cecotec Freidora de Aire 10L Cecofry DuoLevel 10000 DuoSize Window 2500W",
+   "v": 3,
+   "via": "ean"
+  },
+  "8592978425982": {
+   "a": "B0GL4GQD62",
+   "t": "2026-12-15T04:05:32.080466+00:00",
+   "title": "AMD EPYC 9454P - 2,75 GHz - 48 Kerne - 96 Threads - 256MB Cache-Speicher - Socket SP5 - OEM (100-000000873)",
    "v": 3,
    "via": "ean"
   },
@@ -8179,7 +8206,7 @@
    "pp_drop": 37,
    "pp_median": 200.94,
    "pp_price": 125.95,
-   "t": "2026-12-13T04:05:25.409288+00:00",
+   "t": "2026-12-15T04:05:32.080466+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10511,6 +10538,26 @@
     ]
    }
   },
+  "46256205588": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1935.99,
+   "amz_title": "AMD EPYC 9454P - 2,75 GHz - 48 Kerne - 96 Threads - 256MB Cache-Speicher - Socket SP5 - OEM (100-000000873)",
+   "asin": "B0GL4GQD62",
+   "disponible": true,
+   "ean": "8592978425982",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (1935.99)",
+   "name": "AMD EPYC 9454P Tray 48 Núcleos Socket SP5 96 hilos 3,8GHz Procesador",
+   "pp_drop": 26,
+   "pp_median": 2137.95,
+   "pp_price": 1579.95,
+   "t": "2026-12-15T04:05:32.080466+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46256205688": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -10570,6 +10617,33 @@
    "t": "2026-12-11T13:01:09.440832+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46256205892": {
+   "ean": "8003705122444",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Ariete Vintage Mini Horno 4632 16L 1400W Temporizador 60min Verde Freidora de aire",
+   "pp_drop": 38,
+   "pp_median": 135.96,
+   "pp_price": 83.95,
+   "t": "2026-12-15T04:05:32.080466+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Ariete Vintage Air Fryer MinI- Ofen Gr?n (00c463204ar0)"
+    ],
+    "modelo": [
+     "Ariete 1368 Cafetera eléctrica Moka Aroma, 480 W, Plástico Aluminio, Negro",
+     "Ariete 1389 Verde - Cafetera espresso vintage, color verde",
+     "Ariete 1588/04 Robot de Cocina, Color Verde"
+    ],
+    "nombre": [
+     "Ariete forno 10 litri beige",
+     "Ariete 3919 Vintage Horno 10L para hornear o calentar alimentos, temperatura hasta 230 °C, temporiza",
+     "Ariete 979/04< Horno, 1380 W, 18 litros, Acero Inoxidable, verde/blanco"
+    ]
+   }
   },
   "46256205894": {
    "ahorro_vs_amazon": null,
@@ -13511,14 +13585,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T03:20:41.777992+00:00",
+ "night_at": "2026-12-15T04:05:32.080466+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
+  "amazon_mas_barato": 23,
   "dudoso": 0,
-  "no_esta": 23,
-  "oferta_real": 26,
-  "pvpr_inflado": 8,
-  "sin_precio": 12
+  "no_esta": 20,
+  "oferta_real": 25,
+  "pvpr_inflado": 7,
+  "sin_precio": 10
  },
- "updated": "2026-12-15T03:20:41.777992+00:00"
+ "updated": "2026-12-15T04:05:32.080466+00:00"
 }
