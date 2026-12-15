@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
   "Suplementos": "2026-12-15T12:35:36.295782+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
-  "Televisores": "2026-12-10T17:31:00.722973+00:00",
+  "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
   "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T15:59:53.087053+00:00",
+ "next_at": "2026-12-15T16:27:10.298225+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -3536,6 +3536,19 @@
    "title": "Topfinel Cortinas Verde Salvia Salon 2 Piezas 140x245cm(Ancho x Alto) Semitranslúcido Boho Cortinas de Imitación de Lino con Ojales Modernas Decorativas para Dormitorio Ventanas",
    "v": []
   },
+  "B0F45BLD1H": {
+   "c": "Televisores",
+   "d": 29,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71jFpWHltjL._AC_UL320_.jpg",
+   "m": 1256,
+   "op": 699.0,
+   "p": 499.0,
+   "s": "ambas",
+   "t": "2026-12-15T16:01:43.212786+00:00",
+   "title": "Xiaomi TV F Pro 75 Pulgadas (190 cm), 4K UHD QLED Smart Fire TV, L75MB-FPEU",
+   "v": []
+  },
   "B0F4K4RCJK": {
    "c": "Café y cápsulas",
    "d": 23,
@@ -4131,17 +4144,6 @@
    "s": "ambas",
    "t": "2026-12-09T18:01:59.529686+00:00",
    "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
-   "v": []
-  },
-  "B0GHFR8LH5": {
-   "c": "Jardín",
-   "d": 43,
-   "e": "🌱",
-   "m": 817,
-   "p": 28.49,
-   "s": "ambas",
-   "t": "2026-12-01T15:46:15.321383+00:00",
-   "title": "Sistema de Riego Solar para Jardín 3W",
    "v": []
   },
   "B0GHYGDSVX": {
@@ -5499,6 +5501,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 16
+  "n": 17
  }
 }
