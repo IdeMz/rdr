@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T19:12:45.732709+00:00",
+ "next_at": "2026-12-15T19:25:45.029673+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -2348,17 +2348,6 @@
    "s": "ofertas",
    "t": "2026-12-08T19:03:13.439999+00:00",
    "title": "Mini Bomba eléctrica Bici AS2, Carcasa Aluminio, 87g",
-   "v": []
-  },
-  "B0BWFM6PBN": {
-   "c": "Bebé",
-   "d": 35,
-   "e": "🍼",
-   "m": 823,
-   "p": 12.99,
-   "s": "ambas",
-   "t": "2026-12-01T18:46:42.385075+00:00",
-   "title": "Philips Avent Biberón Natural Response: 2 biberones de 125 ml con sistema AirFree, sin BPA, para recién nacidos a partir de 0 meses (modelo SCY670/02)",
    "v": []
   },
   "B0BYP2R4VN": {
@@ -5423,7 +5412,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B09KB8GGN1": {
    "t": "2026-12-15T09:05:34.850336+00:00",
