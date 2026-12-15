@@ -7725,7 +7725,7 @@
    "pp_drop": 25,
    "pp_median": 312.95,
    "pp_price": 234.95,
-   "t": "2026-12-13T23:50:28.721881+00:00",
+   "t": "2026-12-15T23:50:33.135486+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -10068,22 +10068,22 @@
    "veredicto": "oferta_real"
   },
   "46239687461": {
-   "ahorro_vs_amazon": 19,
+   "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 140.53,
+   "amz_price": 139.34,
    "amz_title": "Razer Barracuda X Chroma Phantom White - Auriculares inalámbricos para Juegos multiplataforma - 285 g - Triforce de 40mm - Dual Wireless HyperSpeed y Bluetooth ",
    "asin": "B0FP2QK2T2",
    "disponible": true,
    "ean": "8887910060926",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (140.53)",
+   "motivo": "18 % por debajo del habitual en Amazon (139.34)",
    "name": "Razer Barracuda X Chroma Phantom Blanco Edition Diadema Auriculares gaming",
    "pp_drop": 29,
    "pp_median": 160.95,
    "pp_price": 113.95,
-   "t": "2026-12-13T23:50:28.721881+00:00",
+   "t": "2026-12-15T23:50:33.135486+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11253,19 +11253,19 @@
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 448.15,
+   "amz_price": 445.5,
    "amz_title": "Monitor ViewSonic 27\" 4K Ultra HD 60 Hz",
    "asin": "B08HDQBMJN",
    "disponible": true,
    "ean": "0766907008555",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (448.15)",
+   "motivo": "11 % por debajo del habitual en Amazon (445.50)",
    "name": "Monitor ViewSonic 27 pulgadas 4K IPS 75Hz 5 ms Negro VG2756-4K",
    "pp_drop": 23,
    "pp_median": 513.95,
    "pp_price": 397.94,
-   "t": "2026-12-13T23:50:28.721881+00:00",
+   "t": "2026-12-15T23:50:33.135486+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13240,7 +13240,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T23:35:26.371771+00:00",
+ "night_at": "2026-12-15T23:50:33.135486+00:00",
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
@@ -13249,5 +13249,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T23:35:26.371771+00:00"
+ "updated": "2026-12-15T23:50:33.135486+00:00"
 }
