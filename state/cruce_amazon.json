@@ -7911,11 +7911,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2102109 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2060037 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-15T14:31:02.122448+00:00",
+   "t": "2026-12-15T20:45:43.113225+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10951,26 +10951,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599139067": {
-   "ahorro_vs_amazon": 59,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 119.0,
-   "amz_title": "AOCHUAN XE AI Gimbal Estabilizador para Móvil, Seguimiento IA sin App, Estabilizador Plegable de 3 Ejes, Modo Inception 360°, Control de Gestos, para iPhone y A",
-   "asin": "B0D78NVZWJ",
-   "disponible": true,
-   "ean": "6972467714698",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "59 % por debajo del habitual en Amazon (119.00)",
-   "name": "Gimbal AOCHUAN Smart X2 Blanco 3 Ejes Sensor IA Seguimiento Facial Plegable",
-   "pp_drop": 27,
-   "pp_median": 66.99,
-   "pp_price": 48.99,
-   "t": "2026-12-01T20:20:44.623296+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599139072": {
    "ean": "6972467710218",
    "lista": "candidates",
@@ -11507,7 +11487,7 @@
    "pp_drop": 30,
    "pp_median": 413.95,
    "pp_price": 289.95,
-   "t": "2026-12-13T19:01:08.541203+00:00",
+   "t": "2026-12-15T20:45:43.113225+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13431,5 +13411,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T19:45:48.461481+00:00"
+ "updated": "2026-12-15T20:45:43.113225+00:00"
 }

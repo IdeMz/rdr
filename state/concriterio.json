@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-15T11:30:57.758047+00:00",
   "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
-  "Muebles": "2026-12-13T13:05:31.320870+00:00",
+  "Muebles": "2026-12-15T20:45:43.113225+00:00",
   "Móviles": "2026-12-14T15:15:48.498536+00:00",
   "Nutrición deportiva": "2026-12-14T11:20:44.137197+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T20:40:49.177774+00:00",
+ "next_at": "2026-12-15T21:10:53.573551+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1369,17 +1369,6 @@
    "title": "Ship - Té Verde de Jengibre y Limón - Caja de 25 Unidades - Aporta Vitaminas y Minerales - Sabor Dulce",
    "v": []
   },
-  "B082DP67BT": {
-   "c": "Cafeteras",
-   "d": 20,
-   "e": "☕",
-   "m": 826,
-   "p": 85.0,
-   "s": "busqueda",
-   "t": "2026-12-01T20:21:14.075985+00:00",
-   "title": "Orbegozo EX 6000 Cafetera Express, 1050 W, 1,5 L, 20 bar, Plata",
-   "v": []
-  },
   "B082XFTS6H": {
    "c": "Nutrición deportiva",
    "d": 30,
@@ -2255,6 +2244,19 @@
    "s": "busqueda",
    "t": "2026-12-04T16:31:52.832205+00:00",
    "title": "JATA JEBT1500 - Batidora de vaso de 1,5 litros. 2 velocidades + turbo. Cuerpo de acero inoxidable. Cuchilla dentada de acero inoxidable. Apta para picar hielo. Pies antideslizantes. 1500 W",
+   "v": []
+  },
+  "B0BM9HR6NX": {
+   "c": "Muebles",
+   "d": 27,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/71HwRjWEjuL._AC_UL320_.jpg",
+   "m": 1264,
+   "op": 51.99,
+   "p": 37.89,
+   "s": "ofertas",
+   "t": "2026-12-15T20:46:09.601087+00:00",
+   "title": "VASAGLE Mesa de Centro Redonda, Juego de 2 Mesas Auxiliares, Marco de Acero",
    "v": []
   },
   "B0BN8FKY44": {
@@ -5458,18 +5460,6 @@
    "r": 4.8,
    "t": "2026-12-15T18:01:15.375956+00:00",
    "title": "Hitster Temazos – Juego de Fiesta Musical – para Fiestas, Amigos y Familia"
-  },
-  {
-   "a": "B0CCYPDLCQ",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71leadKIJ6L._AC_UL320_.jpg",
-   "n": 6800,
-   "op": 249.0,
-   "p": 171.99,
-   "r": 4.3,
-   "t": "2026-12-15T17:01:25.571862+00:00",
-   "title": "ghd Gold - Plancha de Pelo Profesional Avanzada"
   }
  ],
  "store_skip": {
@@ -5489,6 +5479,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 24
+  "n": 25
  }
 }
