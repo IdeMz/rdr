@@ -30,7 +30,7 @@
   "Deportes de equipo": "2026-12-13T18:20:47.057160+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
-  "Droguería": "2026-12-12T13:30:54.337046+00:00",
+  "Droguería": "2026-12-15T07:30:58.298725+00:00",
   "Drones": "2026-12-13T20:01:05.047962+00:00",
   "Fitness en casa": "2026-12-14T12:20:46.136799+00:00",
   "Fotografía": "2026-12-14T18:45:43.534690+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T07:27:46.892383+00:00",
+ "next_at": "2026-12-15T08:00:04.620320+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -942,17 +942,6 @@
    "s": "ofertas",
    "t": "2026-12-14T18:46:34.771679+00:00",
    "title": "AKASO Brave 4 Cámara Deportiva 4K 20MP Cámara de Acción para Motociclismo",
-   "v": []
-  },
-  "B07BLR16PB": {
-   "c": "Componentes PC",
-   "d": 30,
-   "e": "🧩",
-   "m": 800,
-   "p": 20.24,
-   "s": "ofertas",
-   "t": "2026-12-01T07:01:43.755995+00:00",
-   "title": "12V 30A Fuente de alimentación DC 30A 360W Adaptador Transformador Alimentación Conmutada para Impresoras 3D, CCTV, Tira LED Luces, Industrial",
    "v": []
   },
   "B07BMP1FVZ": {
@@ -4307,6 +4296,19 @@
    "title": "Get Trend Harry Potter Calendario de Adviento 2026 para Adulto, Adolescente",
    "v": []
   },
+  "B0H17ZSKRY": {
+   "c": "Droguería",
+   "d": 40,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/6177xuc6piL._AC_UL320_.jpg",
+   "m": 1238,
+   "op": 19.96,
+   "p": 11.99,
+   "s": "ofertas",
+   "t": "2026-12-15T07:31:31.295013+00:00",
+   "title": "Fairy Poder Sin Remojo Limón Spray Recambio, Vajilla y Cocina, Antigrasa, 500ml (Paquete de 4)",
+   "v": []
+  },
   "B0H1QGSTRV": {
    "c": "Droguería",
    "d": 45,
@@ -5402,6 +5404,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B0F32LHPQV",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/81rDNoNz9LL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 23.89,
+   "p": 14.99,
+   "r": 4.7,
+   "t": "2026-12-15T07:30:58.298725+00:00",
+   "title": "Fairy Original Todo en Uno Pastillas Lavavajillas Limón, 100 Cápsulas"
+  },
+  {
    "a": "B0CRBB2Z7N",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5440,6 +5454,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 1
+  "n": 2
  }
 }
