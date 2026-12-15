@@ -8979,7 +8979,7 @@
    "pp_drop": 43,
    "pp_median": 69.95,
    "pp_price": 39.95,
-   "t": "2026-12-13T19:31:10.101003+00:00",
+   "t": "2026-12-15T21:45:42.133568+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9040,26 +9040,6 @@
    "pp_median": 312.95,
    "pp_price": 191.95,
    "t": "2026-12-02T13:45:42.283098+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46146891358": {
-   "ahorro_vs_amazon": 3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 139.9,
-   "amz_title": "Robot Aspirador Xiaomi Hutt DDC55 Window",
-   "asin": "B08G4JBL4M",
-   "disponible": true,
-   "ean": "6971820280290",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 139.90 frente a 135.99",
-   "name": "HUTT DDC55 Blanco 3800Pa 20 min Robot limpiacristales",
-   "pp_drop": 20,
-   "pp_median": 169.0,
-   "pp_price": 135.99,
-   "t": "2026-12-01T21:30:56.111618+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10453,26 +10433,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46256205846": {
-   "ahorro_vs_amazon": -4023,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 9.49,
-   "amz_title": "Ufixt & # 174; 2 x Numatic AS200, as200b, GVE370, HENRY, HETTY y paño de reutilizable lavable HVR200 aspiradora bolsas de polvo",
-   "asin": "B0774RDWC3",
-   "disponible": true,
-   "ean": "5028965847534",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 9.49 frente a 391.30",
-   "name": "Numatic GVE370-2 Seca y húmeda Verde 1000W Aspiradora cilíndrica",
-   "pp_drop": 16,
-   "pp_median": 467.96,
-   "pp_price": 391.3,
-   "t": "2026-12-01T21:30:56.111618+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46256205890": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -11327,7 +11287,7 @@
    "pp_drop": 35,
    "pp_median": 138.94,
    "pp_price": 89.9,
-   "t": "2026-12-13T20:01:05.047962+00:00",
+   "t": "2026-12-15T21:45:42.133568+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13391,5 +13351,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T21:15:46.835814+00:00"
+ "updated": "2026-12-15T21:45:42.133568+00:00"
 }
