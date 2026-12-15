@@ -9196,11 +9196,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1081783 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1021886 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 120.95,
    "pp_price": 71.95,
-   "t": "2026-12-14T22:50:33.229774+00:00",
+   "t": "2026-12-15T04:50:33.483303+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11912,7 +11912,7 @@
    "pp_drop": 26,
    "pp_median": 200.94,
    "pp_price": 147.95,
-   "t": "2026-12-13T04:35:25.065762+00:00",
+   "t": "2026-12-15T04:50:33.483303+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13069,11 +13069,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Monitores de Estudio ADAM Audio D3V White 240W Clase D USB-C, TRS 6,3mm",
-   "pista": "2251047 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2026337 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 22,
    "pp_median": 338.95,
    "pp_price": 265.95,
-   "t": "2026-12-14T22:50:33.229774+00:00",
+   "t": "2026-12-15T04:50:33.483303+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13640,7 +13640,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T04:35:36.028724+00:00",
+ "night_at": "2026-12-15T04:50:33.483303+00:00",
  "resumen": {
   "amazon_mas_barato": 24,
   "dudoso": 0,
@@ -13649,5 +13649,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 11
  },
- "updated": "2026-12-15T04:35:36.028724+00:00"
+ "updated": "2026-12-15T04:50:33.483303+00:00"
 }
