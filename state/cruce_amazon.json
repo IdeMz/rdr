@@ -11574,33 +11574,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140566": {
-   "ean": "6940017322341",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Monitor Koorui 27 pulgadas 144Hz FHD IPS Negro E2711K",
-   "pp_drop": 34,
-   "pp_median": 133.95,
-   "pp_price": 88.95,
-   "t": "2026-12-01T16:15:45.740644+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "KOORUI Monitor Gaming 27 Pulgadas IPS FHD 180Hz Fino VESA Pantalla G2711V",
-     "KOORUI Monitor 27 Pulgadas FHD 144Hz VA AdaptiveSync HDMI EyeCare VESA",
-     "KOORUI Monitor Gaming 27 Pulgadas 180Hz IPS FHD Pantalla PC Plana G2711V"
-    ],
-    "nombre": [
-     "KOORUI Monitor Gaming 27 Pulgadas 180Hz IPS FHD Pantalla PC Plana G2711V",
-     "KOORUI Monitor Gaming 27 Pulgadas IPS FHD 180Hz Fino VESA Pantalla G2711V",
-     "KOORUI Gaming Monitor 27 Pulgada WQHD 260Hz IPS 1ms HDR400 Adaptive Sync"
-    ]
-   }
-  },
   "46599140675": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -13610,5 +13583,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 11
  },
- "updated": "2026-12-15T16:01:19.227669+00:00"
+ "updated": "2026-12-15T16:31:03.671716+00:00"
 }
