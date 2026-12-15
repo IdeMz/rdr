@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
-  "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
+  "Decoración navideña": "2026-12-15T18:45:45.560751+00:00",
   "Deportes de equipo": "2026-12-13T18:20:47.057160+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T18:41:02.125201+00:00",
+ "next_at": "2026-12-15T19:12:45.732709+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -1523,6 +1523,19 @@
    "s": "ofertas",
    "t": "2026-12-11T19:01:58.267144+00:00",
    "title": "Paladone Luz de Iconos Xbox - Lámpara Decorativa, Modo Dinámico, Accesorio de Escritorio, Producto Oficial",
+   "v": []
+  },
+  "B08G548Z1W": {
+   "c": "Decoración navideña",
+   "d": 29,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71rKNfzxtKL._AC_UL320_.jpg",
+   "m": 1261,
+   "op": 21.99,
+   "p": 15.69,
+   "s": "ofertas",
+   "t": "2026-12-15T18:47:52.862846+00:00",
+   "title": "Kinamy Arbol LED Decorativo, Lámpara de Mesita de Decoración con 108 Luces, Alambre de Cobre Ajustable, Decoración del Hogar, Navidad, Crea un Ambiente Romántico y Cálido",
    "v": []
   },
   "B08GMD6ZGK": {
@@ -5410,10 +5423,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B09KB8GGN1": {
    "t": "2026-12-15T09:05:34.850336+00:00",
@@ -5421,6 +5431,10 @@
   },
   "B0BZD3BMZL": {
    "t": "2026-12-15T09:05:34.850336+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CFLX7QZZ": {
+   "t": "2026-12-15T18:45:45.560751+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DTTNGTP7": {
@@ -5438,6 +5452,18 @@
  },
  "renew_day": "2026-12-15",
  "reserve": [
+  {
+   "a": "B0DGKSS989",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71IKhGLEupL._AC_UL320_.jpg",
+   "n": 619,
+   "op": 24.99,
+   "p": 18.99,
+   "r": 4.2,
+   "t": "2026-12-15T18:45:45.560751+00:00",
+   "title": "Decoración Navideña Árbol Pequeño con Luces"
+  },
   {
    "a": "B0C816CSRW",
    "c": "Juegos de mesa",
@@ -5461,18 +5487,6 @@
    "r": 4.3,
    "t": "2026-12-15T17:01:25.571862+00:00",
    "title": "ghd Gold - Plancha de Pelo Profesional Avanzada"
-  },
-  {
-   "a": "B0BKL638FZ",
-   "c": "Drones",
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/61fbYPFOoSL._AC_UL320_.jpg",
-   "n": 2300,
-   "op": 249.99,
-   "p": 216.99,
-   "r": 4.4,
-   "t": "2026-12-15T15:31:00.555032+00:00",
-   "title": "Potensic ATOM SE Combo GPS Drone con Cámara 4K, 62 Mins de Vuelo, Menos de 249g, EIS, Max 4KM Transmisión, Velocidad Max 16m/s, Tecnología ShakeVanish, FPV con Auto-Retorno para Adulto, C0"
   }
  ],
  "store_skip": {
@@ -5501,6 +5515,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 21
+  "n": 22
  }
 }
