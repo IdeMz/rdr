@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
   "Componentes PC": "2026-12-15T09:05:34.850336+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
-  "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
+  "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-13T10:01:06.301132+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T16:59:26.872564+00:00",
+ "next_at": "2026-12-15T17:26:50.833062+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -679,17 +679,6 @@
    "s": "ofertas",
    "t": "2026-12-07T11:01:44.106777+00:00",
    "title": "Amazon Basics Sabana Bajera Ajustable, 180 x 200 x 30 cm, de Poliéster Microfibra, Blanco",
-   "v": []
-  },
-  "B01H5VO9QM": {
-   "c": "Cuidado de la piel",
-   "d": 42,
-   "e": "🧴",
-   "m": 819,
-   "p": 6.5,
-   "s": "busqueda",
-   "t": "2026-12-01T16:47:11.788706+00:00",
-   "title": "L'Oréal Paris Revitalift Clásico Sérum Reparador con Pro Retinol, 30ml",
    "v": []
   },
   "B01KHILJ5O": {
@@ -1610,6 +1599,19 @@
    "s": "ofertas",
    "t": "2026-12-11T10:31:30.927500+00:00",
    "title": "tectake® Conjunto Jardín de Ratán, Muebles Jardín Exterior 5 Sillones, 1 Mesa Cristal, 1 Caja Almacenamiento, Conjunto Terraza Resistente a la Intemperie, con Cojines, Estructura en Acero - Natural",
+   "v": []
+  },
+  "B08WMTXJVF": {
+   "c": "Cuidado del cabello",
+   "d": 50,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71DiQs42I+L._AC_UL320_.jpg",
+   "m": 1258,
+   "op": 99.9,
+   "p": 49.9,
+   "s": "ambas",
+   "t": "2026-12-15T17:01:57.491960+00:00",
+   "title": "BaByliss Plancha Straight And Curl Brilliance – Alisa y Ondula, Placas de titanio, Tecnología iónica, Calentamiento Rápido en 15 s, Diseño curvo, Peinado fácil, 5 temperaturas hasta 235°C, ST482E",
    "v": []
   },
   "B08WPRCV9Z": {
@@ -5441,6 +5443,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B0CCYPDLCQ",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71leadKIJ6L._AC_UL320_.jpg",
+   "n": 6800,
+   "op": 249.0,
+   "p": 171.99,
+   "r": 4.3,
+   "t": "2026-12-15T17:01:25.571862+00:00",
+   "title": "ghd Gold - Plancha de Pelo Profesional Avanzada"
+  },
+  {
    "a": "B0BKL638FZ",
    "c": "Drones",
    "e": "🚁",
@@ -5463,18 +5477,6 @@
    "r": 4.4,
    "t": "2026-12-15T14:31:02.122448+00:00",
    "title": "EVERCROSS E6 Patinete Electrico Niño, Música Bluetooth, Autonomía 20KM"
-  },
-  {
-   "a": "B014QRMO2O",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/51fxAMo5ScL._AC_UL320_.jpg",
-   "n": 7200,
-   "op": 9.52,
-   "p": 5.97,
-   "r": 4.2,
-   "t": "2026-12-15T14:01:12.578364+00:00",
-   "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid"
   }
  ],
  "store_skip": {
@@ -5503,6 +5505,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 18
+  "n": 19
  }
 }
