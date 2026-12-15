@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Instrumentos musicales": "2026-12-13T15:05:42.266690+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
-  "Juegos de mesa": "2026-12-13T15:35:37.231792+00:00",
+  "Juegos de mesa": "2026-12-15T18:01:15.375956+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T17:57:43.585646+00:00",
+ "next_at": "2026-12-15T18:26:53.253214+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -666,6 +666,19 @@
    "s": "ambas",
    "t": "2026-12-13T15:06:16.014340+00:00",
    "title": "Alesis Recital Piano Digital de 88 Teclas Semicontrapesadas",
+   "v": []
+  },
+  "B01E1FHHNW": {
+   "c": "Juegos de mesa",
+   "d": 33,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71CMBBcqaIL._AC_UL320_.jpg",
+   "m": 1260,
+   "op": 34.95,
+   "p": 23.39,
+   "s": "ofertas",
+   "t": "2026-12-15T18:01:47.615662+00:00",
+   "title": "Asmodee Potion Explosion, ¡Elabora Pociones Mágicas y Desata Su Poder!",
    "v": []
   },
   "B01E6XAT4S": {
@@ -3188,17 +3201,6 @@
    "title": "Trust Liro Barra de Sonido PC 12W, Soundbar con Iluminación LED, Negro",
    "v": []
   },
-  "B0DF2651JN": {
-   "c": "Fotografía",
-   "d": 24,
-   "e": "📷",
-   "m": 821,
-   "p": 67.64,
-   "s": "ofertas",
-   "t": "2026-12-01T17:46:34.825208+00:00",
-   "title": "hohem Estabilizador de Movil iSteady X3 SE, Estabilizador de cardán 3 Ejes, diseño Ligero y Plegable con Control Remoto Desmontable, Batería de 11 Horas, Gimbal para Vlogs, Selfies y Viajes",
-   "v": []
-  },
   "B0DF84JPCW": {
    "c": "Monitores",
    "d": 24,
@@ -5445,6 +5447,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B0C816CSRW",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71pJekmcYSL._AC_UL320_.jpg",
+   "n": 611,
+   "op": 24.99,
+   "p": 18.35,
+   "r": 4.8,
+   "t": "2026-12-15T18:01:15.375956+00:00",
+   "title": "Hitster Temazos – Juego de Fiesta Musical – para Fiestas, Amigos y Familia"
+  },
+  {
    "a": "B0CCYPDLCQ",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5467,18 +5481,6 @@
    "r": 4.4,
    "t": "2026-12-15T15:31:00.555032+00:00",
    "title": "Potensic ATOM SE Combo GPS Drone con Cámara 4K, 62 Mins de Vuelo, Menos de 249g, EIS, Max 4KM Transmisión, Velocidad Max 16m/s, Tecnología ShakeVanish, FPV con Auto-Retorno para Adulto, C0"
-  },
-  {
-   "a": "B0HC1H13GR",
-   "c": "Patinetes",
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/61oPmCvCrcL._AC_UL320_.jpg",
-   "n": 141,
-   "op": 209.99,
-   "p": 159.99,
-   "r": 4.4,
-   "t": "2026-12-15T14:31:02.122448+00:00",
-   "title": "EVERCROSS E6 Patinete Electrico Niño, Música Bluetooth, Autonomía 20KM"
   }
  ],
  "store_skip": {
@@ -5507,6 +5509,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 20
+  "n": 21
  }
 }
