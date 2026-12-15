@@ -47,7 +47,7 @@
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
   "Juegos de mesa": "2026-12-13T15:35:37.231792+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
-  "Lego": "2026-12-12T12:30:57.805764+00:00",
+  "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
   "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T08:29:36.250215+00:00",
+ "next_at": "2026-12-15T08:33:53.938436+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -3777,6 +3777,19 @@
    "title": "UBPET C31 Arenero Gatos Autolimpiable, Arenero Autolimpiable Abierto con Control por App, Desodorizador, Diseño de Doble Peine, Gran Capacidad, Arenero Automatico para Múltiples Gatos",
    "v": []
   },
+  "B0FPXDXXYR": {
+   "c": "Lego",
+   "d": 32,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71GYS7L0XIL._AC_UL320_.jpg",
+   "m": 1240,
+   "op": 27.99,
+   "p": 18.99,
+   "s": "busqueda",
+   "t": "2026-12-15T08:07:34.898779+00:00",
+   "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
+   "v": []
+  },
   "B0FPXDY3X2": {
    "c": "Lego",
    "d": 33,
@@ -5391,16 +5404,16 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
-   "a": "B0FQPBQHRD",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/71aGi6d6xaL._AC_UL320_.jpg",
-   "n": 415,
-   "op": 129.9,
-   "p": 95.46,
-   "r": 4.3,
-   "t": "2026-12-15T08:03:13.169681+00:00",
-   "title": "Kinderkraft Aveo 2 Pro, Triciclo evolutivo, Plegable, Dos cestas, Gris"
+   "a": "B0DWDWH5MZ",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71QO0uWVydL._AC_UL320_.jpg",
+   "n": 840,
+   "op": 89.99,
+   "p": 60.41,
+   "r": 4.8,
+   "t": "2026-12-15T08:06:55.411385+00:00",
+   "title": "LEGO Star Wars Droide de Seguridad K-2SO 75434"
   },
   {
    "a": "B0F32LHPQV",
