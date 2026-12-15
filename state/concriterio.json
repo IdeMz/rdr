@@ -59,7 +59,7 @@
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Organización del hogar": "2026-12-14T07:01:11.109827+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
-  "Patinetes": "2026-12-13T07:01:09.648003+00:00",
+  "Patinetes": "2026-12-15T14:31:02.122448+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T14:28:47.863364+00:00",
+ "next_at": "2026-12-15T14:57:29.686732+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -2717,17 +2717,6 @@
    "title": "Fokky 2M Gomas Elasticas Musculacion,4 Niveles Bandas Elasticas Musculacion",
    "v": []
   },
-  "B0CPPLD6B2": {
-   "c": "Impresoras",
-   "d": 17,
-   "e": "🖨️",
-   "m": 814,
-   "p": 189.89,
-   "s": "busqueda",
-   "t": "2026-12-01T14:16:22.358679+00:00",
-   "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
-   "v": []
-  },
   "B0CQ53RVTW": {
    "c": "Altavoces",
    "d": 38,
@@ -3156,6 +3145,19 @@
    "s": "ofertas",
    "t": "2026-12-13T07:01:45.578174+00:00",
    "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
+   "v": []
+  },
+  "B0DDDCVN2P": {
+   "c": "Patinetes",
+   "d": 23,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/51bx6dQp-8L._AC_UL320_.jpg",
+   "m": 1253,
+   "op": 219.99,
+   "p": 169.99,
+   "s": "ambas",
+   "t": "2026-12-15T14:31:41.081789+00:00",
+   "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h",
    "v": []
   },
   "B0DDY4LY35": {
@@ -5431,6 +5433,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B0HC1H13GR",
+   "c": "Patinetes",
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/61oPmCvCrcL._AC_UL320_.jpg",
+   "n": 141,
+   "op": 209.99,
+   "p": 159.99,
+   "r": 4.4,
+   "t": "2026-12-15T14:31:02.122448+00:00",
+   "title": "EVERCROSS E6 Patinete Electrico Niño, Música Bluetooth, Autonomía 20KM"
+  },
+  {
    "a": "B014QRMO2O",
    "c": "Maquillaje",
    "e": "💄",
@@ -5441,30 +5455,6 @@
    "r": 4.2,
    "t": "2026-12-15T14:01:12.578364+00:00",
    "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid"
-  },
-  {
-   "a": "B08GHN366K",
-   "c": "Menaje de cocina",
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/61z-vKUYCAL._AC_UL320_.jpg",
-   "n": 16900,
-   "op": 19.96,
-   "p": 12.8,
-   "r": 4.5,
-   "t": "2026-12-15T11:30:57.758047+00:00",
-   "title": "Emsa Clip & Close Set Batch Cooking - Set de 5 Recipientes Herméticos de Plástico Rectangular de 0.8 L, higiénico, no retiene olores ni sabores, certificado \"Baby Care\", Transparente/Azul"
-  },
-  {
-   "a": "B0G38FGSKL",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/51LWywtzNBL._AC_UL320_.jpg",
-   "n": 3300,
-   "op": 22.0,
-   "p": 12.67,
-   "r": 4.4,
-   "t": "2026-12-15T11:01:15.178991+00:00",
-   "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs"
   }
  ],
  "store_skip": {
@@ -5493,6 +5483,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 13
+  "n": 14
  }
 }
