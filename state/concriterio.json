@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
-  "Accesorios de móvil": "2026-12-10T16:01:11.948999+00:00",
+  "Accesorios de móvil": "2026-12-15T17:31:00.553450+00:00",
   "Accesorios de portátil": "2026-12-13T21:01:08.050245+00:00",
   "Afeitado y depilación": "2026-12-14T13:50:45.855547+00:00",
   "Almacenamiento": "2026-12-12T08:30:55.598707+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T17:26:50.833062+00:00",
+ "next_at": "2026-12-15T17:57:43.585646+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -2033,17 +2033,6 @@
    "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
    "v": []
   },
-  "B09ZF2X1HP": {
-   "c": "Freidoras de aire",
-   "d": 50,
-   "e": "🍟",
-   "m": 820,
-   "p": 30.0,
-   "s": "busqueda",
-   "t": "2026-12-01T17:16:09.468809+00:00",
-   "title": "JATA JEFR1222 - Freidora de Aire 2 L sin Aceite 200ºC, Air Fryer Compacta, Termostato Regulable, Temporizador 30 min, Cestillo Antiadherente sin BPA, Cocina Saludable para 2-3 Personas",
-   "v": []
-  },
   "B0B18V9KNR": {
    "c": "Café y cápsulas",
    "d": 34,
@@ -3438,6 +3427,19 @@
    "p": 57.18,
    "t": "2026-12-04T09:30:56.003986+00:00",
    "title": "bugatti 321-auc30 Botas de forro fríoHombre",
+   "v": []
+  },
+  "B0DXDTX47W": {
+   "c": "Accesorios de móvil",
+   "d": 44,
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/7118kMkU5rL._AC_UL320_.jpg",
+   "m": 1259,
+   "op": 18.99,
+   "p": 10.59,
+   "s": "ambas",
+   "t": "2026-12-15T17:31:26.078001+00:00",
+   "title": "Anker Zolo 240W Cable USB C Carga Rapida, [1,8m+1,8m] 2Pack PD 3.1, Nylon",
    "v": []
   },
   "B0DXQ27X44": {
@@ -5505,6 +5507,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 19
+  "n": 20
  }
 }
