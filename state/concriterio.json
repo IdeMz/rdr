@@ -8,7 +8,7 @@
   "Altavoces": "2026-12-11T18:01:06.116732+00:00",
   "Aspiradoras": "2026-12-14T15:45:45.318951+00:00",
   "Audio y hi-fi": "2026-12-13T14:35:33.013084+00:00",
-  "Auriculares": "2026-12-14T09:31:06.407313+00:00",
+  "Auriculares": "2026-12-15T19:45:48.461481+00:00",
   "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
   "Bebé": "2026-12-14T10:15:50.132579+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T19:40:59.908373+00:00",
+ "next_at": "2026-12-15T20:13:44.292562+00:00",
  "offer": {
   "a": "B0DGKSS989",
   "m": 1498,
@@ -3583,6 +3583,19 @@
    "title": "Handy Bag Bolsas de Basura 30L Resistentes Triple Capa, Antigoteo, Autocierre, 100% Plástico Reciclado, 20 Unidades",
    "v": []
   },
+  "B0F5B56X84": {
+   "c": "Auriculares",
+   "d": 43,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/71UdcEWUgAL._AC_UY218_.jpg",
+   "m": 1262,
+   "op": 64.95,
+   "p": 36.95,
+   "s": "ofertas",
+   "t": "2026-12-15T19:46:28.948226+00:00",
+   "title": "CMF by Nothing Buds Pro 2 Auriculares inalámbricos con Sonido HiFi, 50 dB Cancelación Activa de Ruido híbrida, 6 micrófonos HD y Efecto Audio Espacial, 2025 - Gris Oscuro",
+   "v": []
+  },
   "B0F62ZD56P": {
    "c": "Jardín",
    "d": 13,
@@ -5401,10 +5414,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B09KB8GGN1": {
    "t": "2026-12-15T09:05:34.850336+00:00",
@@ -5496,6 +5506,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 22
+  "n": 23
  }
 }

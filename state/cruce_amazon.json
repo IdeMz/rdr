@@ -6890,28 +6890,6 @@
   }
  },
  "items": {
-  "37600252530": {
-   "ean": "6972596104797",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Amazfit Bip 3 Pro Rosa 1,69 pulgadas TFT 14 días +60 deportes 5ATM Smartwatch",
-   "pp_drop": 35,
-   "pp_median": 77.95,
-   "pp_price": 50.95,
-   "t": "2026-12-01T19:20:45.800728+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Amazfit Bip 6 Smartwatch 46mm, Batería 14 días, AMOLED 1,97\", GPS con Mapas, IA, Llamadas Bluetooth,",
-     "Amazfit Bip MAX Smartwatch Reloj Inteligente 50mm, Batería 20 Días, 4 GB",
-     "Amazfit Bip MAX Smartwatch Reloj Inteligente 50mm, Batería 20 Días, 4 GB"
-    ]
-   }
-  },
   "37600252683": {
    "ahorro_vs_amazon": 41,
    "amz_low30": null,
@@ -11936,11 +11914,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "774782 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "783171 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-15T13:31:04.092384+00:00",
+   "t": "2026-12-15T19:45:48.461481+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13198,11 +13176,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "1879592 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2151359 bytes; 40 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-15T13:31:04.092384+00:00",
+   "t": "2026-12-15T19:45:48.461481+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13340,28 +13318,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46897587664": {
-   "ean": "5905156109506",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Cinta de andar MERACH Negro 2.5HP 6.1km/h Inclinación 9% MR-T14",
-   "pp_drop": 19,
-   "pp_median": 394.94,
-   "pp_price": 319.95,
-   "t": "2026-12-01T18:46:08.919617+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "MERACH T25 Cinta de Correr, 10%/12% Inclinación Automática Cinta de Andar",
-     "Vannect 6 en 1 Cinta de Correr Plegable, 9% Inclinación Cinta de Andar con 12KM/H, Dual Pantalla LED",
-     "MERACH T12 Cinta de Correr Plegable, 15% Cinta de Andar con Inclinación"
-    ]
-   }
-  },
   "46951850341": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -13475,5 +13431,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T18:45:45.560751+00:00"
+ "updated": "2026-12-15T19:45:48.461481+00:00"
 }
