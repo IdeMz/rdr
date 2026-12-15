@@ -7971,11 +7971,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2165072 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2244261 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-14T19:15:48.954176+00:00",
+   "t": "2026-12-15T01:20:45.355733+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8039,26 +8039,6 @@
    "pp_median": 200.94,
    "pp_price": 145.95,
    "t": "2026-12-13T04:35:25.065762+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "45948306619": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 95.8,
-   "amz_title": "GIGABYTE A520M DS3H WIFI6E Placa Base – Compatible con CPUs AMD Ryzen 5000 Series AM4, hasta 4733 MHz DDR4 (OC), 1x PCIe 3.0 M.2, Wi-Fi 6E, LAN GbE, USB 3.2 Gen",
-   "asin": "B0GVZCM5S7",
-   "disponible": true,
-   "ean": "4719331880743",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (95.80)",
-   "name": "Gigabyte A520M DS3H WIFI6E AMD A520 AM4 DDR4 Micro ATX Placa base",
-   "pp_drop": 22,
-   "pp_median": 94.95,
-   "pp_price": 74.43,
-   "t": "2026-12-01T01:20:36.581772+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10115,28 +10095,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46239685496": {
-   "ean": "6975755967486",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Flextail Zero 1200 Negra USB-C IP67 1200 lúmenes 900mAh Linterna LED recargable",
-   "pp_drop": 27,
-   "pp_median": 43.95,
-   "pp_price": 31.94,
-   "t": "2026-12-01T01:20:36.581772+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "FLEXTAILGEAR Zero Lantern, Linterna Portátil para Camping de 56g Superligera, Recargable de 1100 mAh",
-     "FLEXTAILGEAR MAX Pump 3 Bomba Eléctrica con Linterna de 3 Niveles, 500 l/min, 5,0 kPa, 6 Boquillas, ",
-     "FLEXTAILGEAR Tiny Helio Linterna Frontal LED Recargable, 600 Lúmenes Ultrabrillantes, 6 Modos, Haz A"
-    ]
-   }
-  },
   "46239686416": {
    "ean": "6975377554965",
    "lista": "candidates",
@@ -12078,11 +12036,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "780517 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "791785 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 63,
    "pp_median": 103.95,
    "pp_price": 38.95,
-   "t": "2026-12-14T19:15:48.954176+00:00",
+   "t": "2026-12-15T01:20:45.355733+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13174,28 +13132,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46725327773": {
-   "ean": "6975165000599",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Cinta de correr UREVO Strol 2E Negro Plegable 2,5CV 10km/h",
-   "pp_drop": 17,
-   "pp_median": 299.0,
-   "pp_price": 248.99,
-   "t": "2026-12-01T01:20:36.581772+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "UREVO Foldi Mini 2 Cinta de Correr Plegable, Motor Sin Escobillas de 2,5 CV, hasta 10 km/h, Capacida",
-     "UREVO Cinta de Correr Plegable 2 en 1 con aplicación para el hogar",
-     "UREVO Walking Pad, Cinta de Andar, Cinta de Correr Debajo Escritorio, Ultra Delgado y Silencioso par"
-    ]
-   }
-  },
   "46772243521": {
    "ahorro_vs_amazon": -49,
    "amz_low30": null,
@@ -13639,7 +13575,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T01:05:39.520247+00:00",
+ "night_at": "2026-12-15T01:20:45.355733+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13648,5 +13584,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-15T01:05:39.520247+00:00"
+ "updated": "2026-12-15T01:20:45.355733+00:00"
 }
