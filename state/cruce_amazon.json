@@ -1535,6 +1535,13 @@
    "title": "AKG N5 Hybrid TWS Auriculares – Sonido nítido inalámbrico, Cancelación de Ruido Adaptativa, Calidad de Llamadas certificada por Zoom, 40h de reproducción, Prote",
    "via": "ean"
   },
+  "1200130033193": {
+   "a": "B0GLPKD7KL",
+   "t": "2026-12-15T04:20:32.765129+00:00",
+   "title": "JBL Live 680NC, Auriculares Supraaurales Inalámbricos con Bluetooth, Azul",
+   "v": 3,
+   "via": "ean"
+  },
   "1200130035692": {
    "a": "B0GSC35Q21",
    "t": "2026-12-08T11:30:52.648697+00:00",
@@ -5544,6 +5551,13 @@
    "title": "Oral-B Pro Series 1 Cepillo de Dientes Eléctrico con Mango Recargable y Cabezal, Diseñado por Braun, Regalos Originales para Mujer y Hombre - Negro",
    "via": "nombre"
   },
+  "8003705114883": {
+   "a": "B01MYLJ4WM",
+   "t": "2026-12-15T04:20:32.765129+00:00",
+   "title": "Ariete 155 Tostador 2 ranuras vintage, 810 W, Metal, Verde",
+   "v": 3,
+   "via": "ean"
+  },
   "8003705118416": {
    "a": "B085WMRLJJ",
    "t": "2026-11-29T10:30:52.236634+00:00",
@@ -8311,22 +8325,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45956991089": {
-   "ahorro_vs_amazon": 19,
+   "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 57.72,
+   "amz_price": 57.0,
    "amz_title": "Fellowes - Smart Suites Plus - Soporte Elevador para Monitor y Portátil, Ajustable a 3 Alturas - Ajusta la Pantalla a la Altura de los Ojos para Prevenir Malas ",
    "asin": "B001DJ9JEK",
    "disponible": true,
    "ean": "0043859529759",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (57.72)",
+   "motivo": "18 % por debajo del habitual en Amazon (57.00)",
    "name": "Elevador de monitor Fellowes Premium Monitor Riser Plus Certificación FIRA",
    "pp_drop": 40,
    "pp_median": 77.95,
    "pp_price": 46.95,
-   "t": "2026-12-13T04:05:25.409288+00:00",
+   "t": "2026-12-15T04:20:32.765129+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10434,6 +10448,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46247662259": {
+   "ahorro_vs_amazon": -14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 95.04,
+   "amz_title": "JBL Live 680NC, Auriculares Supraaurales Inalámbricos con Bluetooth, Azul",
+   "asin": "B0GLPKD7KL",
+   "disponible": true,
+   "ean": "1200130033193",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 95.04 frente a 107.99",
+   "name": "JBL Live 680NC Azul Diadema ANC Bluetooth 6.0 80h Auriculares inalámbricos",
+   "pp_drop": 35,
+   "pp_median": 164.95,
+   "pp_price": 107.99,
+   "t": "2026-12-15T04:20:32.765129+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46247662349": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12306,6 +12340,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143346": {
+   "ahorro_vs_amazon": 29,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 54.55,
+   "amz_title": "Ariete 155 Tostador 2 ranuras vintage, 810 W, Metal, Verde",
+   "asin": "B01MYLJ4WM",
+   "disponible": true,
+   "ean": "8003705114883",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "29 % por debajo del habitual en Amazon (54.55)",
+   "name": "Ariete Vintage 155 810W 2 Ranuras Verde Tostadora",
+   "pp_drop": 43,
+   "pp_median": 67.95,
+   "pp_price": 38.95,
+   "t": "2026-12-15T04:20:32.765129+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143448": {
    "ean": "7630997900071",
    "lista": "candidates",
@@ -13585,14 +13639,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T04:05:32.080466+00:00",
+ "night_at": "2026-12-15T04:20:32.765129+00:00",
  "resumen": {
-  "amazon_mas_barato": 23,
+  "amazon_mas_barato": 24,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 25,
+  "oferta_real": 26,
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T04:05:32.080466+00:00"
+ "updated": "2026-12-15T04:20:32.765129+00:00"
 }
