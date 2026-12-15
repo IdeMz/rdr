@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-15T12:35:36.295782+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
-  "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
+  "Textil hogar": "2026-12-15T21:15:46.835814+00:00",
   "Videojuegos": "2026-12-11T19:01:11.363922+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
   "eReaders": "2026-12-12T13:01:10.367794+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T21:10:53.573551+00:00",
+ "next_at": "2026-12-15T21:45:06.952484+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -588,6 +588,19 @@
    "s": "ambas",
    "t": "2026-12-09T14:33:57.063198+00:00",
    "title": "Tristar Tostadora, 2 Rebanadas, Soporte para Panecillos, 800 W",
+   "v": []
+  },
+  "B010S5VXKC": {
+   "c": "Textil hogar",
+   "d": 33,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/610UzCDhebL._AC_UL320_.jpg",
+   "m": 1265,
+   "op": 20.88,
+   "p": 13.89,
+   "s": "ambas",
+   "t": "2026-12-15T21:16:23.965800+00:00",
+   "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
    "v": []
   },
   "B015FYOD8K": {
@@ -2007,17 +2020,6 @@
    "s": "ofertas",
    "t": "2026-12-08T20:01:50.333000+00:00",
    "title": "TP-Link Archer TX20U Plus - Adaptador WiFi 6 USB, AX1800 Doble Banda",
-   "v": []
-  },
-  "B09X7CXWQQ": {
-   "c": "Almacenamiento",
-   "d": 19,
-   "e": "💾",
-   "m": 827,
-   "p": 20.99,
-   "s": "busqueda",
-   "t": "2026-12-01T20:51:04.634608+00:00",
-   "title": "SanDisk 64 GB Extreme tarjeta de memoria microSDXC para drones y cámaras de acción+adaptador SD+RescuePRO Deluxe, hasta 170 MB/s, Clase A2 de rendimiento de las aplicaciones, UHS-I, Class 10, U3 y V30",
    "v": []
   },
   "B09YYJWG4J": {
@@ -5448,20 +5450,7 @@
   }
  },
  "renew_day": "2026-12-15",
- "reserve": [
-  {
-   "a": "B0C816CSRW",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71pJekmcYSL._AC_UL320_.jpg",
-   "n": 611,
-   "op": 24.99,
-   "p": 18.35,
-   "r": 4.8,
-   "t": "2026-12-15T18:01:15.375956+00:00",
-   "title": "Hitster Temazos – Juego de Fiesta Musical – para Fiestas, Amigos y Familia"
-  }
- ],
+ "reserve": [],
  "store_skip": {
   "pp:45956991412": "2026-12-14T21:45:54.701677+00:00",
   "pp:46239685093": "2026-12-15T20:15:44.398543+00:00",
@@ -5479,6 +5468,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 25
+  "n": 26
  }
 }
