@@ -7257,31 +7257,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "40001582052": {
-   "ean": "8434388427968",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Hello ET585 Silicona Azul 2,04 pulgadas AMOLED NFC 10 días +130 deportes IP68 - Reloj inteligente",
-   "pp_drop": 54,
-   "pp_median": 64.95,
-   "pp_price": 29.95,
-   "t": "2026-12-01T11:30:55.983637+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Epson EcoTank ET-8500 Impresora de Depósito de Tinta | Impresión Fotográfica | Tintas 6 Colores | Wi",
-     "Epson EcoTank ET-8550 Impresora de Depósito de Tinta | Impresión Fotográfica | Tintas 6 Colores | Wi",
-     "Epson Impresora multifunción EcoTank ET-5805 A4 con depósito de Tinta, conexión Wi-Fi y fax"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "41102205884": {
    "ean": "6976297860006",
    "lista": "candidates",
@@ -9244,11 +9219,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1021886 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "945893 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 120.95,
    "pp_price": 71.95,
-   "t": "2026-12-15T04:50:33.483303+00:00",
+   "t": "2026-12-15T11:30:57.758047+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13123,25 +13098,24 @@
    "veredicto": "oferta_real"
   },
   "46680832464": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 240.83,
    "amz_title": "ADAM Audio Sistema de monitorización de sobremesa Activo D3V con conexión USB-C (par, Blanco)",
    "asin": "B0D9QFZ86W",
    "disponible": true,
    "ean": "4260113135303",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 240.83 frente a 265.95",
    "name": "Monitores de Estudio ADAM Audio D3V White 240W Clase D USB-C, TRS 6,3mm",
-   "pista": "2026337 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 22,
    "pp_median": 338.95,
    "pp_price": 265.95,
-   "t": "2026-12-15T04:50:33.483303+00:00",
+   "t": "2026-12-15T11:30:57.758047+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "46680832680": {
    "ahorro_vs_amazon": 0,
@@ -13708,12 +13682,12 @@
  },
  "night_at": "2026-12-15T06:05:26.344697+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 28,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 25,
   "pvpr_inflado": 7,
-  "sin_precio": 12
+  "sin_precio": 11
  },
- "updated": "2026-12-15T11:01:15.178991+00:00"
+ "updated": "2026-12-15T11:30:57.758047+00:00"
 }

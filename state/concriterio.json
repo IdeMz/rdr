@@ -50,7 +50,7 @@
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
   "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
-  "Menaje de cocina": "2026-12-12T09:30:57.334469+00:00",
+  "Menaje de cocina": "2026-12-15T11:30:57.758047+00:00",
   "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
   "Muebles": "2026-12-13T13:05:31.320870+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T11:29:45.029796+00:00",
+ "next_at": "2026-12-15T11:59:25.756856+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -1545,6 +1545,19 @@
    "s": "ambas",
    "t": "2026-12-10T13:31:46.262103+00:00",
    "title": "OULAC Pintalabios Oro Desnudo Brillo Metálico, Brillo 3D de Larga Duración, Barras de Labios de Alta Pigmentación y Cobertura Total, Fórmula Cremosa e Hidratante, Vegan, 4.3 g, (10) Sahara Gold",
+   "v": []
+  },
+  "B08H9ZNPCV": {
+   "c": "Menaje de cocina",
+   "d": 42,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/81+qrNid41L._AC_UL320_.jpg",
+   "m": 1247,
+   "op": 24.66,
+   "p": 14.3,
+   "s": "ofertas",
+   "t": "2026-12-15T11:31:30.094986+00:00",
+   "title": "Sistema Heat and Eat microondas juego | 4 recipientes rectangulares con tapas para alimentos (2 de 1,25 l + 2 de 525 ml) | Clips de cierre y sistemas de ventilación del vapor | Sin BPA",
    "v": []
   },
   "B08RYXNN6T": {
@@ -4618,17 +4631,6 @@
    "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
    "v": []
   },
-  "B0HBW5SM2M": {
-   "c": "",
-   "d": 63,
-   "e": "",
-   "m": 808,
-   "manual": true,
-   "p": 21.99,
-   "t": "2026-12-01T11:01:19.489127+00:00",
-   "title": "Reloj Inteligente Mujer Hombre,1.96\" Smartwatch con Llamada Bluetooth Negro",
-   "v": []
-  },
   "B0HCTBBS6G": {
    "c": "Decoración navideña",
    "d": 40,
@@ -5427,6 +5429,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B08GHN366K",
+   "c": "Menaje de cocina",
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/61z-vKUYCAL._AC_UL320_.jpg",
+   "n": 16900,
+   "op": 19.96,
+   "p": 12.8,
+   "r": 4.5,
+   "t": "2026-12-15T11:30:57.758047+00:00",
+   "title": "Emsa Clip & Close Set Batch Cooking - Set de 5 Recipientes Herméticos de Plástico Rectangular de 0.8 L, higiénico, no retiene olores ni sabores, certificado \"Baby Care\", Transparente/Azul"
+  },
+  {
    "a": "B0G38FGSKL",
    "c": "Cuidado de la piel",
    "e": "🧴",
@@ -5449,18 +5463,6 @@
    "r": 4.6,
    "t": "2026-12-15T10:35:43.863810+00:00",
    "title": "Schesir, Variety Pack, Alimento Húmedo para Gatos, en Caldo, con Vitaminas Añadidas, 100% Filetes Naturales, 6 latas de 70 g"
-  },
-  {
-   "a": "B0DWDWH5MZ",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71QO0uWVydL._AC_UL320_.jpg",
-   "n": 840,
-   "op": 89.99,
-   "p": 60.41,
-   "r": 4.8,
-   "t": "2026-12-15T08:06:55.411385+00:00",
-   "title": "LEGO Star Wars Droide de Seguridad K-2SO 75434"
   }
  ],
  "store_skip": {
@@ -5489,6 +5491,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 7
+  "n": 8
  }
 }
