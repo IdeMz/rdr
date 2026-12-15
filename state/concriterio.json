@@ -49,7 +49,7 @@
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
-  "Maquillaje": "2026-12-10T13:31:01.749321+00:00",
+  "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-15T11:30:57.758047+00:00",
   "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T13:57:22.411809+00:00",
+ "next_at": "2026-12-15T14:28:47.863364+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -998,6 +998,19 @@
    "s": "ambas",
    "t": "2026-12-13T14:06:12.858768+00:00",
    "title": "X-Sense Detector de Humo, Alarma de Incendio con Batería de 10 Años para el Hogar, Indicador LED y Botón de Silencio, Alarma de Humo con Batería, Conforma al Estándar EN 14604, SD11",
+   "v": []
+  },
+  "B07D7LGK8X": {
+   "c": "Maquillaje",
+   "d": 31,
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/41c6t38BP2L._AC_UL320_.jpg",
+   "m": 1252,
+   "op": 17.49,
+   "p": 11.99,
+   "s": "busqueda",
+   "t": "2026-12-15T14:01:52.634800+00:00",
+   "title": "L'Oréal Paris Infaillible 32H Fresh Wear Base de Maquillaje, 200 Sable Doré",
    "v": []
   },
   "B07D93JK17": {
@@ -2969,17 +2982,6 @@
    "s": "ambas",
    "t": "2026-12-12T20:17:16.448617+00:00",
    "title": "Dreamzie - Edredón Cama 150 y 135 - Acolchado Ligero 220x240cm - 300 gsm",
-   "v": []
-  },
-  "B0D4YZ3WQ7": {
-   "c": "Colchones y almohadas",
-   "d": 20,
-   "e": "🛏️",
-   "m": 813,
-   "p": 20.89,
-   "s": "ambas",
-   "t": "2026-12-01T13:46:14.495729+00:00",
-   "title": "DUÉRMETE ONLINE - Almohada Viscoelástica Aloe Vera Visco | Máximo Confort y Excelente Adaptabilidad con Propiedades Antiestrés | 90 x 40 cm",
    "v": []
   },
   "B0D5DJFDBQ": {
@@ -5429,6 +5431,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B014QRMO2O",
+   "c": "Maquillaje",
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/51fxAMo5ScL._AC_UL320_.jpg",
+   "n": 7200,
+   "op": 9.52,
+   "p": 5.97,
+   "r": 4.2,
+   "t": "2026-12-15T14:01:12.578364+00:00",
+   "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid"
+  },
+  {
    "a": "B08GHN366K",
    "c": "Menaje de cocina",
    "e": "🍳",
@@ -5451,18 +5465,6 @@
    "r": 4.4,
    "t": "2026-12-15T11:01:15.178991+00:00",
    "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs"
-  },
-  {
-   "a": "B0G7JC57FF",
-   "c": "Gatos",
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/71+z-L6AEFL._AC_UL320_.jpg",
-   "n": 714,
-   "op": 7.99,
-   "p": 6.06,
-   "r": 4.6,
-   "t": "2026-12-15T10:35:43.863810+00:00",
-   "title": "Schesir, Variety Pack, Alimento Húmedo para Gatos, en Caldo, con Vitaminas Añadidas, 100% Filetes Naturales, 6 latas de 70 g"
   }
  ],
  "store_skip": {
@@ -5491,6 +5493,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 12
+  "n": 13
  }
 }

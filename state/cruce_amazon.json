@@ -6928,7 +6928,7 @@
    "pp_drop": 55,
    "pp_median": 73.96,
    "pp_price": 32.95,
-   "t": "2026-12-13T13:35:30.726836+00:00",
+   "t": "2026-12-15T14:01:12.578364+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10596,26 +10596,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46256205688": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 131.27,
-   "amz_title": "Corsair Scimitar Elite Wireless SE MMO Ratón para Juegos – Gunmetal",
-   "asin": "B0F6NGCDFN",
-   "disponible": true,
-   "ean": "0840440492276",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (131.27)",
-   "name": "Corsair Scimitar Elite Wireless SE 33000 DPI RGB Blanco 16 botones Ratón gaming inalámbrico",
-   "pp_drop": 48,
-   "pp_median": 191.95,
-   "pp_price": 98.95,
-   "t": "2026-12-01T13:45:40.541569+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46256205846": {
    "ahorro_vs_amazon": -4023,
    "amz_low30": null,
@@ -12302,26 +12282,6 @@
     ]
    }
   },
-  "46599143208": {
-   "ahorro_vs_amazon": 32,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1728.57,
-   "amz_title": "Microsoft Surface Pro (no Incluye el Cargador) | Copilot+ PC | Pantalla táctil OLED 13”| Snapdragon® X Elite | 16GB RAM | 512GB SSD | Último Modelo, 11a edición",
-   "asin": "B0DQV76PH7",
-   "disponible": true,
-   "ean": "0196388419647",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "32 % por debajo del habitual en Amazon (1728.57)",
-   "name": "Microsoft Surface Pro 11 Copilot+ PC Snapdragon X Elite 13 pulgadas 16GB/512GB Arena PixelSense Flow 120Hz",
-   "pp_drop": 31,
-   "pp_median": 1681.95,
-   "pp_price": 1168.94,
-   "t": "2026-12-01T13:45:40.541569+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599143346": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -12464,7 +12424,7 @@
    "pp_drop": 52,
    "pp_median": 61.95,
    "pp_price": 29.95,
-   "t": "2026-12-13T13:35:30.726836+00:00",
+   "t": "2026-12-15T14:01:12.578364+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -13670,5 +13630,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 12
  },
- "updated": "2026-12-15T13:31:04.092384+00:00"
+ "updated": "2026-12-15T14:01:12.578364+00:00"
 }
