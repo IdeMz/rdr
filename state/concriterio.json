@@ -22,7 +22,7 @@
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
   "Componentes PC": "2026-12-15T09:05:34.850336+00:00",
-  "Cuidado de la piel": "2026-12-13T11:01:05.319264+00:00",
+  "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-12T20:45:41.473201+00:00",
   "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T11:00:51.839895+00:00",
+ "next_at": "2026-12-15T11:29:45.029796+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -855,6 +855,19 @@
    "s": "ofertas",
    "t": "2026-12-07T19:08:44.604067+00:00",
    "title": "Arcos Juego de 6 Cuchillos Mondadores Acero Inoxidable 100 mm",
+   "v": []
+  },
+  "B073Y72LJ8": {
+   "c": "Cuidado de la piel",
+   "d": 49,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71p4zV8TBiL._AC_UL320_.jpg",
+   "m": 1246,
+   "op": 29.99,
+   "p": 15.25,
+   "s": "ambas",
+   "t": "2026-12-15T11:01:48.274729+00:00",
+   "title": "Olay Eyes Ultimate Contorno de Ojos Antiarrugas para Ojeras y Bolsas, 15ml",
    "v": []
   },
   "B074MFYGSF": {
@@ -5413,6 +5426,18 @@
  },
  "renew_day": "2026-12-15",
  "reserve": [
+  {
+   "a": "B0G38FGSKL",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/51LWywtzNBL._AC_UL320_.jpg",
+   "n": 3300,
+   "op": 22.0,
+   "p": 12.67,
+   "r": 4.4,
+   "t": "2026-12-15T11:01:15.178991+00:00",
+   "title": "medicube Eye Patch PDRN Caffeine Collagen - Firming Gel Patches, 30 Pairs"
+  },
   {
    "a": "B0G7JC57FF",
    "c": "Gatos",
