@@ -6863,28 +6863,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "37600257937": {
-   "ean": "8434388253512",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ciclocomputador XOSS Sprint Bike con GPS y ANT+",
-   "pp_drop": 21,
-   "pp_median": 89.0,
-   "pp_price": 69.99,
-   "t": "2026-12-01T01:50:36.971255+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "iGPSPORT BSC100S Ciclocomputador GPS,Pantalla de 2,6\" y 40+ Datos",
-     "Magene C706 Ciclocomputador GPS, Pantalla Táctil en Color de 3,3\" con Navegación con Mapas, GNSS de ",
-     "CYCPLUS Ciclocomputador GPS M1, Pantalla LCD 2,9\", IPX6"
-    ]
-   }
-  },
   "37600259956": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9023,26 +9001,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46071185336": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 449.0,
-   "amz_title": "Apple Watch Series 12 GPS 46 mm, Caja de Aluminio en Gris Espacial",
-   "asin": "B0HJB8F1TG",
-   "disponible": true,
-   "ean": "195949566257",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 449.00 frente a 439.90",
-   "name": "Apple Watch Series 10 46mm GPS + Cellular Negro Azabache",
-   "pp_drop": 15,
-   "pp_median": 515.0,
-   "pp_price": 439.9,
-   "t": "2026-12-01T01:50:36.971255+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46082385763": {
    "ahorro_vs_amazon": -65,
    "amz_low30": null,
@@ -9881,11 +9839,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Philips Negro Bluetooth SPT6607B/16 Teclado y ratón inalámbrico",
-   "pista": "1480013 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1476637 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 53.99,
    "pp_price": 29.95,
-   "t": "2026-12-14T20:15:43.892150+00:00",
+   "t": "2026-12-15T02:20:41.612697+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12340,28 +12298,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599143762": {
-   "ean": "6932704934135",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Secador de filamento Elegoo H1 HT FDM 85°C máx PLA, PETG, TPU, PA, PC, CF",
-   "pp_drop": 22,
-   "pp_median": 89.99,
-   "pp_price": 69.99,
-   "t": "2026-12-01T01:35:24.792682+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "ELEGOO Secador de filamentos H1 HT para PLA, PETG, TPU, ABS, ASA",
-     "SUNLU Oficial AMS Heater, Secado e impresión simultáneos, Secador de filamento para impresoras 3D AM",
-     "Sovol SH03 Secador Filamento 3D 4 Rollos 85 ℃ Máx，Gris"
-    ]
-   }
-  },
   "46599143952": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -13575,7 +13511,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T01:20:45.355733+00:00",
+ "night_at": "2026-12-15T02:20:41.612697+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13584,5 +13520,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-15T01:20:45.355733+00:00"
+ "updated": "2026-12-15T02:20:41.612697+00:00"
 }
