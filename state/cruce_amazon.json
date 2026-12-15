@@ -8042,30 +8042,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45769251749": {
-   "ean": "0840353957022",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Google Pixel 11 Pro 5G 12GB/256GB Fog 6,3 pulgadas OLED 120Hz 50MP 4850mAh NFC",
-   "pp_drop": 14,
-   "pp_median": 1159.0,
-   "pp_price": 999.0,
-   "t": "2026-12-01T00:35:29.824380+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Google Pixel 11 Pro – Smartphone Android libre - Gris niebla, 256GB",
-     "Google Pixel 11 Pro - Gris Niebla, 256GB + Funda Pixelsnap – Gris Niebla",
-     "Google Pixel 11 Pro - Gris Niebla, 256GB + Pixel Buds Pro 2 - Verde Liquen"
-    ],
-    "nombre": [
-     "Google Pixel 11 Pro – Smartphone Android libre - Gris niebla, 256GB",
-     "Google Pixel 11 Pro – Smartphone Android libre - Obsidiana, 256GB",
-     "Google Pixel 11 Pro XL – Smartphone Android libre - Gris niebla, 256GB"
-    ]
-   }
-  },
   "45912508631": {
    "ahorro_vs_amazon": 33,
    "amz_low30": null,
@@ -13705,7 +13681,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T00:20:36.306654+00:00",
+ "night_at": "2026-12-15T00:50:31.116544+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13714,5 +13690,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-15T00:20:36.306654+00:00"
+ "updated": "2026-12-15T00:50:31.116544+00:00"
 }
