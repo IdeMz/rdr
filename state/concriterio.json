@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
-  "Suplementos": "2026-12-12T09:01:08.630223+00:00",
+  "Suplementos": "2026-12-15T12:35:36.295782+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
   "Televisores": "2026-12-10T17:31:00.722973+00:00",
   "Textil hogar": "2026-12-12T11:31:07.263935+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T12:31:06.167146+00:00",
+ "next_at": "2026-12-15T13:03:25.741037+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -629,6 +629,19 @@
    "s": "ofertas",
    "t": "2026-12-06T11:01:43.762880+00:00",
    "title": "Dormio Ortopédico – Colchón Firme 90x190 cm, Altura 20 cm, Núcleo Eliocel Alta Densidad, Capa Viscoelástica, Sin Muelles, Transpirable, Antiácaros, Fabricado en España",
+   "v": []
+  },
+  "B017DSP0G0": {
+   "c": "Suplementos",
+   "d": 37,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61zzxDKaSpL._AC_UL320_.jpg",
+   "m": 1249,
+   "op": 15.9,
+   "p": 9.99,
+   "s": "busqueda",
+   "t": "2026-12-15T12:36:02.916509+00:00",
+   "title": "HSN Evovits Multivitamínico Vitaminas y Minerales - 120 Cápsulas Vegetales",
    "v": []
   },
   "B019JNA68O": {
@@ -5390,10 +5403,6 @@
  },
  "problem": {},
  "rejected": {
-  "B01FN7XCZ4": {
-   "t": "2026-12-14T12:20:46.136799+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09KB8GGN1": {
    "t": "2026-12-15T09:05:34.850336+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5480,6 +5489,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 9
+  "n": 10
  }
 }
