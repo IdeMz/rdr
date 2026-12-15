@@ -8420,11 +8420,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1563349 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1489952 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-15T14:31:02.122448+00:00",
+   "t": "2026-12-15T22:05:23.931950+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9721,11 +9721,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Philips Negro Bluetooth SPT6607B/16 Teclado y ratón inalámbrico",
-   "pista": "1408275 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1420144 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 53.99,
    "pp_price": 29.95,
-   "t": "2026-12-15T15:31:00.555032+00:00",
+   "t": "2026-12-15T22:05:23.931950+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9970,7 +9970,7 @@
    "pp_drop": 26,
    "pp_median": 472.95,
    "pp_price": 351.95,
-   "t": "2026-12-13T21:01:08.050245+00:00",
+   "t": "2026-12-15T22:05:23.931950+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13342,7 +13342,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T06:05:26.344697+00:00",
+ "night_at": "2026-12-15T22:05:23.931950+00:00",
  "resumen": {
   "amazon_mas_barato": 29,
   "dudoso": 0,
@@ -13351,5 +13351,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-15T21:45:42.133568+00:00"
+ "updated": "2026-12-15T22:05:23.931950+00:00"
 }
