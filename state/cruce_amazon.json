@@ -3886,6 +3886,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "649528921611": {
+   "a": "B0BJYXPZPQ",
+   "t": "2026-12-15T05:35:25.576816+00:00",
+   "title": "Crucial Ct8g4sfra32at SO-Dimm 8 Gb Ram Ddr4 3200 Mhz Cl22",
+   "v": 3,
+   "via": "ean"
+  },
   "649528935687": {
    "a": "B0C3KKY6TL",
    "t": "2026-12-04T15:30:55.566341+00:00",
@@ -8663,6 +8670,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956991967": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 84.06,
+   "amz_title": "Crucial Ct8g4sfra32at SO-Dimm 8 Gb Ram Ddr4 3200 Mhz Cl22",
+   "asin": "B0BJYXPZPQ",
+   "disponible": true,
+   "ean": "649528921611",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 84.06 frente a 87.95",
+   "name": "Crucial CT8G4SFRA32AT DDR4 8GB 1x8GB 3200MHz CL22 SO-DIMM Memoria RAM",
+   "pp_drop": 25,
+   "pp_median": 116.95,
+   "pp_price": 87.95,
+   "t": "2026-12-15T05:35:25.576816+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45992962768": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -9086,7 +9113,7 @@
    "pp_drop": 24,
    "pp_median": 131.95,
    "pp_price": 99.99,
-   "t": "2026-12-13T05:09:41.846243+00:00",
+   "t": "2026-12-15T05:35:25.576816+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9648,7 +9675,7 @@
    "pp_drop": 26,
    "pp_median": 92.95,
    "pp_price": 68.95,
-   "t": "2026-12-13T05:09:41.846243+00:00",
+   "t": "2026-12-15T05:35:25.576816+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13667,14 +13694,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T05:10:13.730082+00:00",
+ "night_at": "2026-12-15T05:35:25.576816+00:00",
  "resumen": {
-  "amazon_mas_barato": 24,
+  "amazon_mas_barato": 25,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 25,
   "pvpr_inflado": 7,
   "sin_precio": 12
  },
- "updated": "2026-12-15T05:10:13.730082+00:00"
+ "updated": "2026-12-15T05:35:25.576816+00:00"
 }
