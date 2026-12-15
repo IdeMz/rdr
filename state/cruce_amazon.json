@@ -12976,24 +12976,25 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599144954": {
-   "ahorro_vs_amazon": 0,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 154.95,
+   "amz_price": null,
    "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
    "asin": "B07MB83BZ2",
    "disponible": true,
    "ean": "4711387348154",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "Amazon 154.95 frente a 154.95",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
+   "pista": "1685922 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 56,
    "pp_median": 349.94,
    "pp_price": 154.95,
-   "t": "2026-12-13T11:35:38.556848+00:00",
+   "t": "2026-12-15T12:01:15.314538+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "sin_precio"
   },
   "46599144995": {
    "ahorro_vs_amazon": -11,
@@ -13335,7 +13336,7 @@
    "pp_drop": 58,
    "pp_median": 152.94,
    "pp_price": 64.95,
-   "t": "2026-12-13T11:35:38.556848+00:00",
+   "t": "2026-12-15T12:01:15.314538+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13682,12 +13683,12 @@
  },
  "night_at": "2026-12-15T06:05:26.344697+00:00",
  "resumen": {
-  "amazon_mas_barato": 28,
+  "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 25,
   "pvpr_inflado": 7,
-  "sin_precio": 11
+  "sin_precio": 12
  },
- "updated": "2026-12-15T11:30:57.758047+00:00"
+ "updated": "2026-12-15T12:01:15.314538+00:00"
 }

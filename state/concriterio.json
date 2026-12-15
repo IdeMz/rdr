@@ -36,7 +36,7 @@
   "Fotografía": "2026-12-14T18:45:43.534690+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
-  "Gaming": "2026-12-11T17:01:09.310813+00:00",
+  "Gaming": "2026-12-15T12:01:15.314538+00:00",
   "Gatos": "2026-12-15T10:35:43.863810+00:00",
   "Grandes electrodomésticos": "2026-12-13T16:20:44.377902+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T11:59:25.756856+00:00",
+ "next_at": "2026-12-15T12:31:06.167146+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -1638,6 +1638,19 @@
    "title": "Mellerware Hotty Parrilla Eléctrica Sandwichera Grill 2200W, Apertura 180º",
    "v": []
   },
+  "B092R5MCB3": {
+   "c": "Gaming",
+   "d": 45,
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/81Wl3jXuL6L._AC_UL320_.jpg",
+   "m": 1248,
+   "op": 29.99,
+   "p": 16.52,
+   "s": "busqueda",
+   "t": "2026-12-15T12:01:48.998066+00:00",
+   "title": "Razer DeathAdder Essential - Ratón Gaming con sensor óptico, 6400 DPI (5 botones programables, interruptores mecánicos, agarres laterales de goma), Negro",
+   "v": []
+  },
   "B093H8RJVY": {
    "c": "Accesorios de coche",
    "d": 31,
@@ -2301,17 +2314,6 @@
    "s": "ambas",
    "t": "2026-12-01T18:46:42.385075+00:00",
    "title": "Philips Avent Biberón Natural Response: 2 biberones de 125 ml con sistema AirFree, sin BPA, para recién nacidos a partir de 0 meses (modelo SCY670/02)",
-   "v": []
-  },
-  "B0BXNCRVRC": {
-   "c": "Redes y wifi",
-   "d": 35,
-   "e": "📶",
-   "m": 809,
-   "p": 51.37,
-   "s": "ofertas",
-   "t": "2026-12-01T11:34:03.572916+00:00",
-   "title": "Cudy AX3000 Wi-Fi 6 2.5G Router VPN de Viaje, 6 Modos, OpenWRT, TR3000",
    "v": []
   },
   "B0BYP2R4VN": {
@@ -5239,19 +5241,6 @@
    "u": "https://www.awin1.com/pclick.php?p=39633852791&a=3134713&m=77138",
    "v": []
   },
-  "pp:43126889727": {
-   "auto": true,
-   "c": "",
-   "d": 50,
-   "e": "",
-   "m": 810,
-   "p": 100.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-01T12:01:14.161197+00:00",
-   "title": "Huawei FreeBuds 5 Plata Bluetooth 5.2 30h IP54 Auriculares inalámbricos",
-   "u": "https://www.awin1.com/pclick.php?p=43126889727&a=3134713&m=77138",
-   "v": []
-  },
   "pp:45185399949": {
    "auto": true,
    "c": "",
@@ -5491,6 +5480,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 8
+  "n": 9
  }
 }
