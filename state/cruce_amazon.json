@@ -7423,26 +7423,6 @@
     ]
    }
   },
-  "42910824055": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 71.07,
-   "amz_title": "Pokémon Legends: Z-A - Nintendo Switch 2 Edition",
-   "asin": "B0FBMC37JM",
-   "disponible": true,
-   "ean": "0045496513016",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (71.07)",
-   "name": "Leyendas Pokémon: Z-A - Nintendo Switch",
-   "pp_drop": 24,
-   "pp_median": 69.95,
-   "pp_price": 53.39,
-   "t": "2026-12-01T00:50:39.361931+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "43126889727": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -8540,11 +8520,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "2428343 bytes; 39 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1699121 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 133.95,
    "pp_price": 86.95,
-   "t": "2026-12-14T18:45:43.534690+00:00",
+   "t": "2026-12-15T01:05:39.520247+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11392,11 +11372,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1489477 bytes; 29 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1341979 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 138.94,
    "pp_price": 100.95,
-   "t": "2026-12-14T18:45:43.534690+00:00",
+   "t": "2026-12-15T01:05:39.520247+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13033,28 +13013,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599145177": {
-   "ean": "3362934004620",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Kit de célula de carga para pedales Thrustmaster Raceline LC Upgrade Negro",
-   "pp_drop": 19,
-   "pp_median": 182.95,
-   "pp_price": 148.95,
-   "t": "2026-12-01T00:50:39.361931+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Thrustmaster TFRP T.Flight Rudder Pedals - PS5, XBOX y PC",
-     "Thrustmaster Pedales Raceline III LC Load Cell - PS5, XBOX y PC, Raceline Pedals III LC Edition",
-     "Logitech G Saitek Pro Flight Rudder Pedals"
-    ]
-   }
-  },
   "46599145208": {
    "ahorro_vs_amazon": 33,
    "amz_low30": null,
@@ -13681,7 +13639,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-15T00:50:31.116544+00:00",
+ "night_at": "2026-12-15T01:05:39.520247+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 0,
@@ -13690,5 +13648,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 12
  },
- "updated": "2026-12-15T00:50:31.116544+00:00"
+ "updated": "2026-12-15T01:05:39.520247+00:00"
 }
