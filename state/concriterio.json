@@ -31,7 +31,7 @@
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
   "Droguería": "2026-12-15T07:30:58.298725+00:00",
-  "Drones": "2026-12-13T20:01:05.047962+00:00",
+  "Drones": "2026-12-15T15:31:00.555032+00:00",
   "Fitness en casa": "2026-12-14T12:20:46.136799+00:00",
   "Fotografía": "2026-12-14T18:45:43.534690+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T15:28:20.503206+00:00",
+ "next_at": "2026-12-15T15:59:53.087053+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -3897,17 +3897,6 @@
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
    "v": []
   },
-  "B0FTG9TQYN": {
-   "c": "Perros",
-   "d": 18,
-   "e": "🐶",
-   "m": 816,
-   "p": 46.49,
-   "s": "busqueda",
-   "t": "2026-12-01T15:16:29.609108+00:00",
-   "title": "EUKANUBA Alimento Seco para Perros de Razas Grandes sin Cereales, 12kg",
-   "v": []
-  },
   "B0FWCJYML5": {
    "c": "Monitores",
    "d": 24,
@@ -4626,6 +4615,19 @@
    "s": "ambas",
    "t": "2026-12-05T21:06:10.579364+00:00",
    "title": "Arrancador de Baterías de Coche 9000A con Compresor de Aire, 160 PSI Inflador Ruedas Coche,12V Jump Starter Portátil (Todo Gasolina o 12L Diésel), Ricarica rapida da 65W, LED 1000LM,Pantalla LCD",
+   "v": []
+  },
+  "B0H9LMXD4M": {
+   "c": "Drones",
+   "d": 38,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/81T-B68hzDL._AC_UL320_.jpg",
+   "m": 1255,
+   "op": 75.99,
+   "p": 47.48,
+   "s": "ambas",
+   "t": "2026-12-15T15:33:46.897840+00:00",
+   "title": "Drones con Camara 1080P Adultos, Dron para Adultos/Niños 1080P Quadcopter RC Drones Plegable, Aterriza con Un Clic, 3D Flip. Regalos para Niñas/Niños",
    "v": []
   },
   "B0H9MRMDY8": {
@@ -5435,6 +5437,18 @@
  "renew_day": "2026-12-15",
  "reserve": [
   {
+   "a": "B0BKL638FZ",
+   "c": "Drones",
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/61fbYPFOoSL._AC_UL320_.jpg",
+   "n": 2300,
+   "op": 249.99,
+   "p": 216.99,
+   "r": 4.4,
+   "t": "2026-12-15T15:31:00.555032+00:00",
+   "title": "Potensic ATOM SE Combo GPS Drone con Cámara 4K, 62 Mins de Vuelo, Menos de 249g, EIS, Max 4KM Transmisión, Velocidad Max 16m/s, Tecnología ShakeVanish, FPV con Auto-Retorno para Adulto, C0"
+  },
+  {
    "a": "B0HC1H13GR",
    "c": "Patinetes",
    "e": "🛴",
@@ -5485,6 +5499,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 15
+  "n": 16
  }
 }
