@@ -11767,27 +11767,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140783": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Acer Monitor PC (VERO B277UGBMIIQPRZX 27IN - WQHD 120HZ HDMI/DP USB HUB BLACK)",
-   "asin": "B0GXJJFRPP",
-   "disponible": true,
-   "ean": "4711474363435",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Monitor Acer Vero B7 B277U G 27 pulgadas QHD HDR10 Negro",
-   "pista": "989881 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 19,
-   "pp_median": 190.79,
-   "pp_price": 154.95,
-   "t": "2026-12-01T06:50:36.931537+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599140858": {
    "ean": "0199896824279",
    "lista": "to_verify",
@@ -13757,5 +13736,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 12
  },
- "updated": "2026-12-15T06:05:26.344697+00:00"
+ "updated": "2026-12-15T07:01:15.684514+00:00"
 }

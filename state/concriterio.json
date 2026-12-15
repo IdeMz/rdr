@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-14T07:01:11.109827+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
   "Patinetes": "2026-12-13T07:01:09.648003+00:00",
-  "Pequeño electrodoméstico": "2026-12-11T10:01:51.292697+00:00",
+  "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-12T14:45:41.951985+00:00",
   "Perros": "2026-12-14T10:44:03.596419+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-14T21:55:54.701677+00:00",
+ "next_at": "2026-12-15T07:27:46.892383+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -760,6 +760,19 @@
    "s": "ambas",
    "t": "2026-12-03T11:01:41.838292+00:00",
    "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
+   "v": []
+  },
+  "B01MYDNDXZ": {
+   "c": "Pequeño electrodoméstico",
+   "d": 43,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/51b0ruoeNYL._AC_UL320_.jpg",
+   "m": 1237,
+   "op": 44.55,
+   "p": 25.3,
+   "s": "busqueda",
+   "t": "2026-12-15T07:01:51.037500+00:00",
+   "title": "Russell Hobbs 20415-70 Hervidor Classic, Filtro extraíble y lavable, Color Crema, 1.7 l",
    "v": []
   },
   "B01N4RN5YZ": {
@@ -4513,17 +4526,6 @@
    "title": "FOSMET Nuevo Reloj Inteligente Hombre con ECG/HRV/BMI, Android iOS Negro",
    "v": []
   },
-  "B0H7R5MFMF": {
-   "c": "Afeitado y depilación",
-   "d": 44,
-   "e": "🪒",
-   "m": 797,
-   "p": 89.99,
-   "s": "ofertas",
-   "t": "2026-11-30T21:46:45.918672+00:00",
-   "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Dorado",
-   "v": []
-  },
   "B0H87PQQ73": {
    "c": "Fitness en casa",
    "d": 44,
@@ -5362,10 +5364,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B01FN7XCZ4": {
    "t": "2026-12-14T12:20:46.136799+00:00",
@@ -5400,31 +5399,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-14",
+ "renew_day": "2026-12-15",
  "reserve": [
   {
-   "a": "B01N997C1B",
-   "c": "Barras de sonido",
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/81CpgwRqSFL._AC_UL320_.jpg",
-   "n": 267,
-   "op": 159.99,
-   "p": 99.99,
+   "a": "B0CRBB2Z7N",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/51vSNTLmHEL._AC_UY218_.jpg",
+   "n": 1900,
+   "op": 40.95,
+   "p": 25.95,
    "r": 4.4,
-   "t": "2026-12-14T21:15:45.231386+00:00",
-   "title": "GXTrust Tytan 5.1 Sistema de Altavoces con Iluminación LED, Negro"
-  },
-  {
-   "a": "B00ATULLC2",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61yx1nshJlL._AC_UL320_.jpg",
-   "n": 2100,
-   "op": 74.45,
-   "p": 61.18,
-   "r": 4.7,
-   "t": "2026-12-14T20:15:43.892150+00:00",
-   "title": "Pro Diver Stainless Steel Women's Quartz Watch - 38mm"
+   "t": "2026-12-15T07:01:15.684514+00:00",
+   "title": "CREATE/KETTLE RETRO M/Hervidor de agua eléctrico verde sage/Ebullición rápida, capacidad 1l, apagado automático, filtrado anti-cal, autoapagado, indicador de nivel de agua, Ø17,2 cm, 1200 W"
   }
  ],
  "store_skip": {
@@ -5452,7 +5439,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-14",
-  "n": 26
+  "day": "2026-12-15",
+  "n": 1
  }
 }
