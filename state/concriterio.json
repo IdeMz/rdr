@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
-  "Seguridad del hogar": "2026-12-13T14:05:33.256148+00:00",
+  "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
   "Suplementos": "2026-12-12T09:01:08.630223+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T10:02:28.517854+00:00",
+ "next_at": "2026-12-15T10:33:45.646558+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -1710,17 +1710,6 @@
    "s": "busqueda",
    "t": "2026-12-06T20:46:06.938769+00:00",
    "title": "Kenwood Easy Chop, Picadora con Recipiente de 0,5L, 2 Velocidades, Cuatro Cuchillas, Anillo Antideslizante para Mayor Estabilidad, 500W, Apta para Lavavajillas, Blanca CHP61.100WH",
-   "v": []
-  },
-  "B09B13XFGY": {
-   "c": "Barras de sonido",
-   "d": 31,
-   "e": "🎶",
-   "m": 806,
-   "p": 346.0,
-   "s": "busqueda",
-   "t": "2026-12-01T10:01:55.001132+00:00",
-   "title": "Sonos Barra de Sonido Beam (2.ª Gen.) compacta con Dolby Atmos y Control por Voz - Negro",
    "v": []
   },
   "B09BN1ZTVN": {
@@ -3731,6 +3720,19 @@
    "title": "WOLFANG Camara Vigilancia WiFi Interior 1080P, Lente Fijo,2.4G WiFi",
    "v": []
   },
+  "B0FM3XM3BW": {
+   "c": "Seguridad del hogar",
+   "d": 39,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/61w80utPCvL._AC_UL320_.jpg",
+   "m": 1244,
+   "op": 17.99,
+   "p": 10.99,
+   "s": "ambas",
+   "t": "2026-12-15T10:06:06.456872+00:00",
+   "title": "Smartwares Detector de Humo, Sensor de 10 Años, Pila Reemplazable de 5 Años",
+   "v": []
+  },
   "B0FMSHV4RD": {
    "c": "Tablets",
    "d": 32,
@@ -5440,18 +5442,6 @@
    "r": 4.7,
    "t": "2026-12-15T07:30:58.298725+00:00",
    "title": "Fairy Original Todo en Uno Pastillas Lavavajillas Limón, 100 Cápsulas"
-  },
-  {
-   "a": "B0CRBB2Z7N",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/51vSNTLmHEL._AC_UY218_.jpg",
-   "n": 1900,
-   "op": 40.95,
-   "p": 25.95,
-   "r": 4.4,
-   "t": "2026-12-15T07:01:15.684514+00:00",
-   "title": "CREATE/KETTLE RETRO M/Hervidor de agua eléctrico verde sage/Ebullición rápida, capacidad 1l, apagado automático, filtrado anti-cal, autoapagado, indicador de nivel de agua, Ø17,2 cm, 1200 W"
   }
  ],
  "store_skip": {
