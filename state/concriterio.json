@@ -38,7 +38,7 @@
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
   "Gatos": "2026-12-15T10:35:43.863810+00:00",
-  "Grandes electrodomésticos": "2026-12-13T16:20:44.377902+00:00",
+  "Grandes electrodomésticos": "2026-12-15T13:05:36.458292+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-14T16:45:44.640704+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T13:03:25.741037+00:00",
+ "next_at": "2026-12-15T13:30:51.506268+00:00",
  "offer": {
   "a": "B0GZL6RZ7Z",
   "m": 1465,
@@ -2869,6 +2869,19 @@
    "title": "Fairy Platinum Cápsulas Lavavajillas Para Máquina Limón, 126 Cápsulas",
    "v": []
   },
+  "B0CZ7GRCPR": {
+   "c": "Grandes electrodomésticos",
+   "d": 28,
+   "e": "🧊",
+   "img": "https://m.media-amazon.com/images/I/81+Q0Lyj5qL._AC_UL320_.jpg",
+   "m": 1250,
+   "op": 28.99,
+   "p": 20.99,
+   "s": "ambas",
+   "t": "2026-12-15T13:06:06.315180+00:00",
+   "title": "Fairy Original TodoEn1 Cápsulas Lavavajillas Máquina Limón, 5x29 Cápsulas",
+   "v": []
+  },
   "B0CZY23DYB": {
    "c": "Freidoras de aire",
    "d": 37,
@@ -5284,19 +5297,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45956991620&a=3134713&m=77138",
    "v": []
   },
-  "pp:45992962771": {
-   "auto": true,
-   "c": "",
-   "d": 32,
-   "e": "",
-   "m": 811,
-   "p": 669.0,
-   "st": "POWERPLANET",
-   "t": "2026-12-01T12:45:38.115902+00:00",
-   "title": "Apple Watch Series 11 GPS 46mm Titanio NFC Batería 38h",
-   "u": "https://www.awin1.com/pclick.php?p=45992962771&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46009647901": {
    "auto": true,
    "c": "",
@@ -5489,6 +5489,6 @@
  },
  "x_copy": {
   "day": "2026-12-15",
-  "n": 10
+  "n": 11
  }
 }

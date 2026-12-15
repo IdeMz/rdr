@@ -12489,22 +12489,22 @@
    "veredicto": "pvpr_inflado"
   },
   "46599144130": {
-   "ahorro_vs_amazon": 38,
+   "ahorro_vs_amazon": 44,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 80.83,
+   "amz_price": 89.5,
    "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
    "asin": "B09ZWBT355",
    "disponible": true,
    "ean": "0850014119737",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "38 % por debajo del habitual en Amazon (80.83)",
+   "motivo": "44 % por debajo del habitual en Amazon (89.50)",
    "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
    "pp_drop": 54,
    "pp_median": 107.94,
    "pp_price": 49.95,
-   "t": "2026-12-13T12:35:31.005618+00:00",
+   "t": "2026-12-15T13:05:36.458292+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12646,7 +12646,7 @@
    "pp_drop": 51,
    "pp_median": 106.95,
    "pp_price": 51.95,
-   "t": "2026-12-13T13:05:31.320870+00:00",
+   "t": "2026-12-15T13:05:36.458292+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13690,5 +13690,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 12
  },
- "updated": "2026-12-15T12:35:36.295782+00:00"
+ "updated": "2026-12-15T13:05:36.458292+00:00"
 }
