@@ -9165,33 +9165,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186024598": {
-   "ean": "5905156109643",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Placa de inducción Amzchef 7200W Negro CE-FS-I72S-FFDD06",
-   "pp_drop": 28,
-   "pp_median": 158.95,
-   "pp_price": 114.95,
-   "t": "2026-12-02T22:05:37.661984+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "AMZCHEF Placa de Inducción 60cm, 4 zonas (2 Flex 2-en-1), 7200W, 9 niveles",
-     "AMZCHEF Extractor de Zumos, Licuadora de Prensado en Frío con Boca de 160MM",
-     "AMZCHEF Extractor de Zumo Automático Multifuncional de 250W, 150MM de Apertura, Exprimidor de Frutas"
-    ],
-    "nombre": [
-     "AMZCHEF Placa de Inducción 60cm, 4 zonas (2 Flex 2-en-1), 7200W, 9 niveles",
-     "AMZCHEF Placa de Inducción 60 cm, 4 Zonas con 2 Flex, Boost 7200W",
-     "AMZCHEF Placa de inducción de 60 cm, 7200 W, 4 zonas, con zona flexible 2"
-    ]
-   }
-  },
   "46186024602": {
    "ean": "9331911828744",
    "lista": "candidates",
@@ -9300,28 +9273,6 @@
    "t": "2026-12-10T03:20:40.907008+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46186036011": {
-   "ean": "8886419354901",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Razer Iskur V2 NewGen Rosa Cuero sintético 4D 136kg reclinable reposacabezas pistón clase 4 Silla gaming",
-   "pp_drop": 20,
-   "pp_median": 813.95,
-   "pp_price": 652.95,
-   "t": "2026-12-02T22:05:37.661984+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Razer Iskur V2 NewGen - Silla Gamer ergonómica con Comodidad Transpirable Cuero EPU 2.ª generación c",
-     "Razer Iskur V2 - Silla para Gamers con Soporte Lumbar adaptativo (Cojines de Espuma de Alta Densidad",
-     "Razer Enki - Silla de Juego con Soporte Lumbar Integrado, Silla de Oficina (Cuero sintético Multicap"
-    ]
-   }
   },
   "46186036016": {
    "ahorro_vs_amazon": 18,
@@ -13076,7 +13027,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T22:05:23.717122+00:00",
+ "night_at": "2026-12-16T22:20:27.753643+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -13085,5 +13036,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T22:05:23.717122+00:00"
+ "updated": "2026-12-16T22:20:27.753643+00:00"
 }
