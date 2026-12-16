@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T19:34:41.948057+00:00",
+ "next_at": "2026-12-16T19:45:37.506398+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2131,17 +2131,6 @@
    "s": "ofertas",
    "t": "2026-12-05T12:32:05.868843+00:00",
    "title": "Teabloom Tés florecientes - 12 tés en un hermoso recipiente de regalo",
-   "v": []
-  },
-  "B0B2QPR65W": {
-   "c": "Decoración navideña",
-   "d": 42,
-   "e": "🎄",
-   "m": 853,
-   "p": 75.99,
-   "s": "ofertas",
-   "t": "2026-12-02T19:31:34.548089+00:00",
-   "title": "SHareconn 180 cm Arbol de Navidad con Luces Incorporadas, Árbol Navidad",
    "v": []
   },
   "B0B2VQ462Z": {
@@ -5516,7 +5505,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00ECMM898": {
    "t": "2026-12-15T21:45:42.133568+00:00",
