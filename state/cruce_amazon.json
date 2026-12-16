@@ -4223,6 +4223,13 @@
     ]
    }
   },
+  "6939554961731": {
+   "a": "B0FYPBBXFX",
+   "t": "2026-12-16T04:35:21.660575+00:00",
+   "title": "Dahua Monitor para juegos DHI-LM25-E231BN FHD de 24.5 pulgadas, Full HD 1080p, frecuencia de actualización de 165 Hz, tiempo de respuesta de 1 ms, juego ultrasu",
+   "v": 3,
+   "via": "ean"
+  },
   "6940017322341": {
    "a": "",
    "t": "2026-11-29T10:30:52.236634+00:00",
@@ -9722,11 +9729,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Philips Negro Bluetooth SPT6607B/16 Teclado y ratón inalámbrico",
-   "pista": "1420144 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1503725 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 53.99,
    "pp_price": 29.95,
-   "t": "2026-12-15T22:05:23.931950+00:00",
+   "t": "2026-12-16T04:35:21.660575+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10950,7 +10957,7 @@
    "pp_drop": 30,
    "pp_median": 170.95,
    "pp_price": 119.95,
-   "t": "2026-12-14T04:20:33.357870+00:00",
+   "t": "2026-12-16T04:35:21.660575+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11388,6 +11395,26 @@
    "pp_median": 133.67,
    "pp_price": 87.95,
    "t": "2026-12-04T03:05:26.218022+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140343": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 130.89,
+   "amz_title": "Dahua Monitor para juegos DHI-LM25-E231BN FHD de 24.5 pulgadas, Full HD 1080p, frecuencia de actualización de 165 Hz, tiempo de respuesta de 1 ms, juego ultrasu",
+   "asin": "B0FYPBBXFX",
+   "disponible": true,
+   "ean": "6939554961731",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (130.89)",
+   "name": "Monitor gaming Dahua Technology 24,5 pulgadas 200Hz FHD IPS 0,5ms Negro LM25-E231BN",
+   "pp_drop": 33,
+   "pp_median": 163.96,
+   "pp_price": 109.95,
+   "t": "2026-12-16T04:35:21.660575+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13322,14 +13349,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T04:20:26.537377+00:00",
+ "night_at": "2026-12-16T04:35:21.660575+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 0,
   "no_esta": 19,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-16T04:20:26.537377+00:00"
+ "updated": "2026-12-16T04:35:21.660575+00:00"
 }
