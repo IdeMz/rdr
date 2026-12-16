@@ -39,7 +39,7 @@
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
   "Gatos": "2026-12-15T10:35:43.863810+00:00",
   "Grandes electrodomésticos": "2026-12-15T13:05:36.458292+00:00",
-  "Herramientas": "2026-12-11T08:01:08.962014+00:00",
+  "Herramientas": "2026-12-16T10:01:08.765250+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
   "Iluminación": "2026-12-14T16:45:44.640704+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T09:56:25.993624+00:00",
+ "next_at": "2026-12-16T10:29:37.390560+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2126,6 +2126,19 @@
    "title": "Epson Impresora de inyección de Tinta multifunción Workforce WF-2930DWF A4 con conectividad inalámbrica y 3 Meses Gratis de suscripción de Tinta ReadyPrint*",
    "v": []
   },
+  "B0B94523BB": {
+   "c": "Herramientas",
+   "d": 50,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61lFecygMoL._AC_UL320_.jpg",
+   "m": 1275,
+   "op": 59.99,
+   "p": 29.99,
+   "s": "ofertas",
+   "t": "2026-12-16T10:01:37.272645+00:00",
+   "title": "HOTO Juego de Destornillador Eléctrico 3.6V Inalámbrico, 4 N.m de Par",
+   "v": []
+  },
   "B0BBR56P9D": {
    "c": "Decoración navideña",
    "d": 44,
@@ -2478,17 +2491,6 @@
    "s": "ambas",
    "t": "2026-12-04T13:01:57.635861+00:00",
    "title": "Sawyer Bikes - Patinete Freestyle Volt 10 - Niños +10 Años y Adultos",
-   "v": []
-  },
-  "B0CB1T51C2": {
-   "c": "Zapatillas",
-   "d": 40,
-   "e": "👟",
-   "m": 836,
-   "p": 48.3,
-   "s": "ofertas",
-   "t": "2026-12-02T09:31:29.747990+00:00",
-   "title": "Mujer Bobs Squad Chaos In Color Slip-In Entrenador",
    "v": []
   },
   "B0CBMVQQSK": {
@@ -5546,6 +5548,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 6
+  "n": 7
  }
 }
