@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-14T18:15:44.074005+00:00",
   "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
-  "Camping y montaña": "2026-12-14T14:45:46.039229+00:00",
+  "Camping y montaña": "2026-12-16T13:01:17.556451+00:00",
   "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
   "Ciclismo": "2026-12-15T08:03:13.169681+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T12:59:50.641084+00:00",
+ "next_at": "2026-12-16T13:30:17.896096+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1238,6 +1238,19 @@
    "s": "ambas",
    "t": "2026-12-11T08:01:40.956199+00:00",
    "title": "Black+Decker BCF611CK-QW - Atornillador a Batería 3.6 V (1.5 Ah) Litio, 5.5 Nm, de Carga Rápida",
+   "v": []
+  },
+  "B07TRG2Y57": {
+   "c": "Camping y montaña",
+   "d": 43,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/61ADJ7bEKwL._AC_UL320_.jpg",
+   "m": 1281,
+   "op": 30.99,
+   "p": 17.79,
+   "s": "ofertas",
+   "t": "2026-12-16T13:03:03.885811+00:00",
+   "title": "Contigo West Loop Mug Térmico AUTOSEAL, Antifugas, 5h Caliente, 470 ml",
    "v": []
   },
   "B07VGS3QVB": {
@@ -3996,17 +4009,6 @@
    "title": "Escritorio Elevable Eléctrico, Mesa de Trabajo Ajustable en Altura, Mesa de Oficina en Casa con Tablero Ensamblado, 120 x 60 cm, para Trabajo, Redacción, Juegos",
    "v": []
   },
-  "B0FZT1XB5L": {
-   "c": "Altavoces",
-   "d": 32,
-   "e": "🔊",
-   "m": 842,
-   "p": 27.07,
-   "s": "ambas",
-   "t": "2026-12-02T12:46:17.862459+00:00",
-   "title": "RIENOK Altavoz Bluetooth 40W Portátil Potente Impermeable IPX7 Negro",
-   "v": []
-  },
   "B0G14W2ZWW": {
    "c": "Tablets",
    "d": 31,
@@ -5587,6 +5589,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 12
+  "n": 13
  }
 }
