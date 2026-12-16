@@ -38,7 +38,7 @@
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
   "Gatos": "2026-12-15T10:35:43.863810+00:00",
-  "Grandes electrodomésticos": "2026-12-15T13:05:36.458292+00:00",
+  "Grandes electrodomésticos": "2026-12-16T21:45:45.780265+00:00",
   "Herramientas": "2026-12-16T10:01:08.765250+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
   "Iluminación": "2026-12-16T15:31:01.211861+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T21:41:16.531098+00:00",
+ "next_at": "2026-12-16T22:15:18.637162+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3673,6 +3673,19 @@
    "title": "Xiaomi TV F Pro 75 Pulgadas (190 cm), 4K UHD QLED Smart Fire TV, L75MB-FPEU",
    "v": []
   },
+  "B0F4JQVQ84": {
+   "c": "Grandes electrodomésticos",
+   "d": 26,
+   "e": "🧊",
+   "img": "https://m.media-amazon.com/images/I/51fwb3ceB5L._AC_UY218_.jpg",
+   "m": 1298,
+   "op": 214.99,
+   "p": 159.99,
+   "s": "ofertas",
+   "t": "2026-12-16T21:47:50.767425+00:00",
+   "title": "COMFEE' 143L Congelador Arcón Pequeño, Convertible en Refrigerador, Blanco",
+   "v": []
+  },
   "B0F4K4RCJK": {
    "c": "Café y cápsulas",
    "d": 23,
@@ -4141,17 +4154,6 @@
    "s": "ofertas",
    "t": "2026-12-03T19:46:24.022612+00:00",
    "title": "Mercusys Halo H1200G(3-Pack)-Sistema WiFi 5 Mesh, AC1200, Doble Banda,500m²",
-   "v": []
-  },
-  "B0G5ZVY78T": {
-   "c": "Afeitado y depilación",
-   "d": 32,
-   "e": "🪒",
-   "m": 856,
-   "p": 15.26,
-   "s": "ambas",
-   "t": "2026-12-02T21:16:14.896786+00:00",
-   "title": "Gillette Fusion5 Maquinilla de Afeitar Hombre con 5 Recambios, Azul/Negro",
    "v": []
   },
   "B0G64ZJ5MQ": {
@@ -5522,10 +5524,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00ECMM898": {
-   "t": "2026-12-15T21:45:42.133568+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00GY1ZRA2": {
    "t": "2026-12-16T07:01:15.043126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5610,6 +5608,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B0GCD4C8GH",
+   "c": "Grandes electrodomésticos",
+   "e": "🧊",
+   "img": "https://m.media-amazon.com/images/I/51gAIzFqAvL._AC_UY218_.jpg",
+   "n": 197,
+   "op": 229.99,
+   "p": 169.99,
+   "r": 4.4,
+   "t": "2026-12-16T21:45:45.780265+00:00",
+   "title": "COMFEE' 88L Congelador Vertical Independiente, Puerta reversible, Blanco"
+  },
+  {
    "a": "B0DJFH4D2K",
    "c": "Barras de sonido",
    "e": "🎶",
@@ -5638,7 +5648,7 @@
   "ae:1005011605160615": "2026-12-16T17:05:55.645833+00:00",
   "ae:1005013164594279": "2026-12-16T19:05:36.360470+00:00",
   "pp:45948306726": "2026-12-16T17:05:55.645833+00:00",
-  "pp:45948306883": "2026-12-15T21:45:42.133568+00:00",
+  "pp:45948306883": "2026-12-16T21:45:45.780265+00:00",
   "pp:45956991412": "2026-12-16T09:01:23.648634+00:00",
   "pp:46239687461": "2026-12-16T11:01:12.534574+00:00",
   "pp:46256205896": "2026-12-16T11:01:12.534574+00:00",
@@ -5647,9 +5657,8 @@
   "pp:46599140269": "2026-12-16T20:35:43.393497+00:00",
   "pp:46599140343": "2026-12-16T09:01:23.648634+00:00",
   "pp:46599141529": "2026-12-16T09:01:23.648634+00:00",
-  "pp:46599143346": "2026-12-15T21:45:42.133568+00:00",
   "pp:46599144473": "2026-12-16T17:05:55.645833+00:00",
-  "pp:46599145208": "2026-12-15T21:45:42.133568+00:00"
+  "pp:46599145208": "2026-12-16T21:45:45.780265+00:00"
  },
  "summary_day": "2026-12-15",
  "tg_offset": 511048304,
@@ -5659,6 +5668,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 28
+  "n": 29
  }
 }

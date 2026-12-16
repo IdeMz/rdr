@@ -7106,7 +7106,7 @@
    "pp_drop": 27,
    "pp_median": 81.95,
    "pp_price": 59.71,
-   "t": "2026-12-14T21:15:45.231386+00:00",
+   "t": "2026-12-16T21:45:45.780265+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10857,26 +10857,6 @@
     ]
    }
   },
-  "46599139446": {
-   "ahorro_vs_amazon": 1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 79.99,
-   "amz_title": "Razer Kiyo V2 X - Full-HD-Webcam 1080p, 60 FPS para creadores - Enfoque automático - Objetivo gran angular - Micrófono integrado -Compatible con Open Broadcaste",
-   "asin": "B0FK4KHF2L",
-   "disponible": true,
-   "ean": "8887910000601",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 79.99 frente a 78.95",
-   "name": "Razer Kiyo V2 X 1440p 30fps 1080p 60fps Rosa autoenfoque micrófono Webcam",
-   "pp_drop": 30,
-   "pp_median": 112.95,
-   "pp_price": 78.95,
-   "t": "2026-12-02T21:45:39.598726+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599139460": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -13105,5 +13085,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T21:16:00.313901+00:00"
+ "updated": "2026-12-16T21:45:45.780265+00:00"
 }
