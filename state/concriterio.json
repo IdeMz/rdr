@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
   "Iluminación": "2026-12-14T16:45:44.640704+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
-  "Instrumentos musicales": "2026-12-13T15:05:42.266690+00:00",
+  "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
   "Juegos de mesa": "2026-12-15T18:01:15.375956+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T07:59:07.134561+00:00",
+ "next_at": "2026-12-16T08:29:06.073989+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -140,17 +140,6 @@
    "s": "ofertas",
    "t": "2026-12-07T16:36:05.053358+00:00",
    "title": "REXEL IB410086 - Calculadora de sobremesa IBICO 212 X color blanco/azul",
-   "v": []
-  },
-  "B000C21BK4": {
-   "c": "Perfumes",
-   "d": 40,
-   "e": "🌸",
-   "m": 832,
-   "p": 42.53,
-   "s": "ofertas",
-   "t": "2026-12-02T07:31:56.077112+00:00",
-   "title": "Ghost Eau De Toilette for Women, 100 ml",
    "v": []
   },
   "B000EPYLGU": {
@@ -227,6 +216,19 @@
    "s": "ofertas",
    "t": "2026-12-13T13:36:12.823432+00:00",
    "title": "Crew Single Billetera",
+   "v": []
+  },
+  "B002VA464S": {
+   "c": "Instrumentos musicales",
+   "d": 36,
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/61rsWwkSp7L._AC_UL320_.jpg",
+   "m": 1271,
+   "op": 119.99,
+   "p": 76.93,
+   "s": "ofertas",
+   "t": "2026-12-16T08:01:49.717288+00:00",
+   "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
    "v": []
   },
   "B002VXY9VA": {
@@ -5465,6 +5467,10 @@
    "t": "2026-12-16T07:01:15.043126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CMTQPWQ8": {
+   "t": "2026-12-16T08:01:09.454039+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5484,6 +5490,18 @@
  },
  "renew_day": "2026-12-16",
  "reserve": [
+  {
+   "a": "B0DQ5CWB2X",
+   "c": "Instrumentos musicales",
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/71JhS27ARaL._AC_UL320_.jpg",
+   "n": 298,
+   "op": 112.52,
+   "p": 74.58,
+   "r": 4.5,
+   "t": "2026-12-16T08:01:09.454039+00:00",
+   "title": "MAONO Micrófono PD300X para Podcast, Micro Profesional XLR/USB, Hi-FI 192 kHz/24 bits, reducción de Ruido, Software Link, para podcasting y grabaciones de Voz en Estudio"
+  },
   {
    "a": "B0DMN4FHQG",
    "c": "Oficina",
@@ -5528,6 +5546,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 2
+  "n": 3
  }
 }
