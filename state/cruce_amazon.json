@@ -3636,6 +3636,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5707119043595": {
+   "a": "B0B7X66NR5",
+   "t": "2026-12-16T04:50:37.058996+00:00",
+   "title": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros",
+   "v": 3,
+   "via": "ean"
+  },
   "5707119047043": {
    "a": "B0B9T6S5S4",
    "t": "2026-11-21T12:01:05.183305+00:00",
@@ -12245,6 +12252,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144135": {
+   "ahorro_vs_amazon": -25,
+   "amz_low30": 39.99,
+   "amz_median": null,
+   "amz_price": 39.99,
+   "amz_title": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros",
+   "asin": "B0B7X66NR5",
+   "disponible": true,
+   "ean": "5707119043595",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 39.99 frente a 49.95",
+   "name": "Auriculares Gaming SteelSeries Arctis Nova 1P con Micrófono Negro",
+   "pp_drop": 34,
+   "pp_median": 75.95,
+   "pp_price": 49.95,
+   "t": "2026-12-16T04:50:37.058996+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144256": {
    "ahorro_vs_amazon": -81,
    "amz_low30": null,
@@ -13349,14 +13376,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T04:35:21.660575+00:00",
+ "night_at": "2026-12-16T04:50:37.058996+00:00",
  "resumen": {
-  "amazon_mas_barato": 25,
+  "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 19,
   "oferta_real": 24,
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-16T04:35:21.660575+00:00"
+ "updated": "2026-12-16T04:50:37.058996+00:00"
 }
