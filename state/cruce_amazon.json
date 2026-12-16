@@ -7275,26 +7275,6 @@
     ]
    }
   },
-  "41887696311": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 392.53,
-   "amz_title": "Samsung Galaxy Watch8 Classic 46mm LTE Negro (Black) L505 - [Versiones italiano, húngaro, polaco, rumano, austriaco y suizo]",
-   "asin": "B0G2RM5BK9",
-   "disponible": true,
-   "ean": "8806097480167",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (392.53)",
-   "name": "Samsung Galaxy Watch8 Classic L505 46 mm LTE Negro 1,34 pulgadas AMOLED GPS 5ATM",
-   "pp_drop": 32,
-   "pp_median": 449.95,
-   "pp_price": 306.18,
-   "t": "2026-12-02T15:45:41.056628+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "41955007624": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -7972,11 +7952,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2431916 bytes; 45 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2186926 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-16T09:31:01.573032+00:00",
+   "t": "2026-12-16T16:01:16.293253+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8463,26 +8443,6 @@
    "pp_median": 231.94,
    "pp_price": 141.95,
    "t": "2026-12-10T12:01:19.367156+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "45956991506": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": null,
-   "amz_median": 617.99,
-   "amz_price": 544.14,
-   "amz_title": "Epson EH-TW840",
-   "asin": "B0FTFNJR5N",
-   "disponible": true,
-   "ean": "8715946738604",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (617.99)",
-   "name": "Epson EH-TW840 1080p 4000 Lúmenes ANSI 3LCD Sin Smart TV altavoz 2W 37dB Proyector",
-   "pp_drop": 26,
-   "pp_median": 700.95,
-   "pp_price": 518.94,
-   "t": "2026-12-02T15:45:41.056628+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13371,5 +13331,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T15:31:01.211861+00:00"
+ "updated": "2026-12-16T16:01:16.293253+00:00"
 }
