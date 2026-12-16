@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-15T11:30:57.758047+00:00",
-  "Mochilas y maletas": "2026-12-12T17:15:41.769359+00:00",
+  "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
   "Móviles": "2026-12-14T15:15:48.498536+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T14:01:01.139685+00:00",
+ "next_at": "2026-12-16T14:30:57.426451+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -904,6 +904,19 @@
    "s": "busqueda",
    "t": "2026-12-06T15:31:27.388135+00:00",
    "title": "Mochila Lenovo casual para equipos portátiles de 39,6 cm (15,6\") B210 (Color Gris)",
+   "v": []
+  },
+  "B0771KH8FL": {
+   "c": "Mochilas y maletas",
+   "d": 55,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/61rQNLR7TeL._AC_UL320_.jpg",
+   "m": 1283,
+   "op": 165.0,
+   "p": 74.0,
+   "s": "ofertas",
+   "t": "2026-12-16T14:01:50.357943+00:00",
+   "title": "TRANVERZ S Maleta, 45 cm, 42 L",
    "v": []
   },
   "B078SYM7X5": {
@@ -2121,17 +2134,6 @@
    "s": "ofertas",
    "t": "2026-12-16T12:04:01.708115+00:00",
    "title": "Anker 511 Nano 3 Cargador USB-C GAN 30W Carga Rapida",
-   "v": []
-  },
-  "B0B52QRYVG": {
-   "c": "Colchones y almohadas",
-   "d": 20,
-   "e": "🛏️",
-   "m": 843,
-   "p": 15.99,
-   "s": "ofertas",
-   "t": "2026-12-02T13:46:26.285132+00:00",
-   "title": "Aoihrraan 40x40cm Juego de 4 Fundas de Cojin Negro Blanco Moderno Geométrico Patrón Cuadrado Decorativo Corto De Felpa Suave Funda De Almohada Dormitorio Exterior Jardín Canapé Patio Sofá",
    "v": []
   },
   "B0B7BPKW8Y": {
@@ -5544,6 +5546,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B095J4CSPC",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71bzPlEoosL._AC_UL320_.jpg",
+   "n": 107,
+   "op": 99.99,
+   "p": 51.99,
+   "r": 4.8,
+   "t": "2026-12-16T14:01:15.416023+00:00",
+   "title": "Avengers Team, Equipaje Para Niños, Marino, 38x55x20 Cms"
+  },
+  {
    "a": "B0B7NV73PJ",
    "c": "Almacenamiento",
    "e": "💾",
@@ -5566,18 +5580,6 @@
    "r": 4.6,
    "t": "2026-12-16T11:31:01.681148+00:00",
    "title": "Bebeconfort Ever i-Safe, Alzador Coche Niño, 76–150 cm, Full Black"
-  },
-  {
-   "a": "B000S69958",
-   "c": "Cuidado del coche",
-   "e": "🚙",
-   "img": "https://m.media-amazon.com/images/I/61amrYPPeEL._AC_UL320_.jpg",
-   "n": 1900,
-   "op": 14.69,
-   "p": 9.99,
-   "r": 4.6,
-   "t": "2026-12-16T11:01:12.534574+00:00",
-   "title": "SONAX Cera dura líquida para pinturas (500 ml) cuida y mantiene la pintura y protege contra la intemperie,Antiguo modelo, etiqueta en alemán"
   }
  ],
  "store_skip": {
@@ -5602,6 +5604,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 14
+  "n": 15
  }
 }

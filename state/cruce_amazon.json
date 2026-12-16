@@ -9103,26 +9103,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46146890964": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": 219.99,
-   "amz_price": 195.99,
-   "amz_title": "ASUS ROG Azoth - Teclado Gaming mecánico inalámbrico de 75%",
-   "asin": "B0BRB3TWKC",
-   "disponible": true,
-   "ean": "4711081875369",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 195.99 frente a 191.95",
-   "name": "ASUS ROG Azoth 75% RGB QWERTY Inglés Negro Teclado gaming inalámbrico mecánico",
-   "pp_drop": 39,
-   "pp_median": 312.95,
-   "pp_price": 191.95,
-   "t": "2026-12-02T13:45:42.283098+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46146892376": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11974,7 +11954,7 @@
    "pp_drop": 33,
    "pp_median": 380.94,
    "pp_price": 254.95,
-   "t": "2026-12-14T13:50:45.855547+00:00",
+   "t": "2026-12-16T14:01:15.416023+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12111,32 +12091,6 @@
    "t": "2026-12-15T04:20:32.765129+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599143448": {
-   "ean": "7630997900071",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "SoFlow SO ONE+ 500W 40km 22km/h Verde 120kg 374Wh plegable Patinete eléctrico",
-   "pp_drop": 46,
-   "pp_median": 619.96,
-   "pp_price": 335.94,
-   "t": "2026-12-02T13:45:42.283098+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Repuesto para Xiaomi Balance Two Wheeler Smart Twist Auto Hoverboard Carretilla Monociclo 54V 4.9Ah ",
-     "Puerto de Carga de Patinete Eléctrico para ES1 ES2"
-    ],
-    "nombre": [
-     "SOFLOW So One Lite Pro Scooter eléctrico, Unisex Adulto",
-     "SoFlow - SO4 Pro GT",
-     "Placa base Scooter eléctrico 36V 500W para Xiaomi"
-    ]
-   }
   },
   "46599143481": {
    "ahorro_vs_amazon": 13,
@@ -13135,11 +13089,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "1996662 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2379547 bytes; 47 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-16T08:01:09.454039+00:00",
+   "t": "2026-12-16T14:01:15.416023+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13417,5 +13371,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T13:31:10.257437+00:00"
+ "updated": "2026-12-16T14:01:15.416023+00:00"
 }
