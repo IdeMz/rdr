@@ -32,7 +32,7 @@
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
   "Droguería": "2026-12-15T07:30:58.298725+00:00",
   "Drones": "2026-12-15T15:31:00.555032+00:00",
-  "Fitness en casa": "2026-12-14T12:20:46.136799+00:00",
+  "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
   "Fotografía": "2026-12-14T18:45:43.534690+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T14:30:57.426451+00:00",
+ "next_at": "2026-12-16T14:56:09.466779+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -917,6 +917,19 @@
    "s": "ofertas",
    "t": "2026-12-16T14:01:50.357943+00:00",
    "title": "TRANVERZ S Maleta, 45 cm, 42 L",
+   "v": []
+  },
+  "B0775PGLD7": {
+   "c": "Fitness en casa",
+   "d": 50,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/71d+fWXyjWL._AC_UL320_.jpg",
+   "m": 1284,
+   "op": 47.99,
+   "p": 23.99,
+   "s": "ambas",
+   "t": "2026-12-16T14:31:39.479845+00:00",
+   "title": "SONGMICS 2 mancuernas hexagonales con revestimiento de neopreno para entrenamiento de fuerza, fitness y hogar",
    "v": []
   },
   "B078SYM7X5": {
@@ -5121,19 +5134,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4s0ZxLP",
    "v": []
   },
-  "ae:1005011558728469": {
-   "auto": true,
-   "c": "",
-   "d": 15,
-   "e": "",
-   "m": 844,
-   "p": 261.12,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-02T14:15:44.006091+00:00",
-   "title": "Versión Global POCO Pad X1 Tablet Snapdragon 7+ Gen 3 11.2\" 3:2 3.2K 144Hz Pantalla Ultra Nítida Carga Turbo de 45W 8850mAh",
-   "u": "https://s.click.aliexpress.com/e/_c4WD0VQz",
-   "v": []
-  },
   "ae:1005012297293142": {
    "auto": true,
    "c": "",
@@ -5522,6 +5522,10 @@
    "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DG3TJ356": {
+   "t": "2026-12-16T14:31:03.782615+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5546,6 +5550,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B0DMD4G5XH",
+   "c": "Fitness en casa",
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/71wq-phoZmL._AC_UL320_.jpg",
+   "n": 1100,
+   "op": 45.99,
+   "p": 34.19,
+   "r": 4.6,
+   "t": "2026-12-16T14:31:03.782615+00:00",
+   "title": "Amazon Basics Rubber Encased Hex Dumbbell Weights Set"
+  },
+  {
    "a": "B095J4CSPC",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5568,18 +5584,6 @@
    "r": 4.7,
    "t": "2026-12-16T13:31:10.257437+00:00",
    "title": "SanDisk Ultra Tarjeta Micro SDXC 256 GB + adaptador SD (Compatibles con tabletas y móviles Android, UHS-I, hasta 150 MB/s, Video Full HDD, Clase A1 de rendimiento, Class 10, U1)"
-  },
-  {
-   "a": "B0F489KXJR",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/61t6ViZaPcL._AC_UL320_.jpg",
-   "n": 397,
-   "op": 99.99,
-   "p": 64.99,
-   "r": 4.6,
-   "t": "2026-12-16T11:31:01.681148+00:00",
-   "title": "Bebeconfort Ever i-Safe, Alzador Coche Niño, 76–150 cm, Full Black"
   }
  ],
  "store_skip": {
@@ -5604,6 +5608,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 15
+  "n": 16
  }
 }
