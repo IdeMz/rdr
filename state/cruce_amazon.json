@@ -7501,7 +7501,7 @@
    "pp_drop": 37,
    "pp_median": 1508.95,
    "pp_price": 951.96,
-   "t": "2026-12-14T04:05:28.617898+00:00",
+   "t": "2026-12-16T04:20:26.537377+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -9917,22 +9917,22 @@
    }
   },
   "46239685093": {
-   "ahorro_vs_amazon": 31,
+   "ahorro_vs_amazon": 24,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 64.84,
+   "amz_price": 59.51,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "31 % por debajo del habitual en Amazon (64.84)",
+   "motivo": "24 % por debajo del habitual en Amazon (59.51)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
    "pp_drop": 48,
    "pp_median": 85.95,
    "pp_price": 44.95,
-   "t": "2026-12-14T04:05:28.617898+00:00",
+   "t": "2026-12-16T04:20:26.537377+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11533,7 +11533,7 @@
    "pp_drop": 27,
    "pp_median": 2117.95,
    "pp_price": 1545.94,
-   "t": "2026-12-14T04:05:28.617898+00:00",
+   "t": "2026-12-16T04:20:26.537377+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13322,7 +13322,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T04:05:26.698346+00:00",
+ "night_at": "2026-12-16T04:20:26.537377+00:00",
  "resumen": {
   "amazon_mas_barato": 25,
   "dudoso": 0,
@@ -13331,5 +13331,5 @@
   "pvpr_inflado": 6,
   "sin_precio": 8
  },
- "updated": "2026-12-16T04:05:26.698346+00:00"
+ "updated": "2026-12-16T04:20:26.537377+00:00"
 }
