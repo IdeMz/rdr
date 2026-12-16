@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-14T18:15:44.074005+00:00",
   "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
   "Camping y montaña": "2026-12-14T14:45:46.039229+00:00",
-  "Cargadores y baterías": "2026-12-11T09:01:09.150176+00:00",
+  "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
   "Ciclismo": "2026-12-15T08:03:13.169681+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T11:58:24.390228+00:00",
+ "next_at": "2026-12-16T12:27:57.880044+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2069,6 +2069,19 @@
    "s": "ofertas",
    "t": "2026-12-02T19:31:34.548089+00:00",
    "title": "SHareconn 180 cm Arbol de Navidad con Luces Incorporadas, Árbol Navidad",
+   "v": []
+  },
+  "B0B2VQ462Z": {
+   "c": "Cargadores y baterías",
+   "d": 38,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/61ZORB1e7bL._AC_UL320_.jpg",
+   "m": 1279,
+   "op": 15.99,
+   "p": 9.99,
+   "s": "ofertas",
+   "t": "2026-12-16T12:04:01.708115+00:00",
+   "title": "Anker 511 Nano 3 Cargador USB-C GAN 30W Carga Rapida",
    "v": []
   },
   "B0B52QRYVG": {
@@ -5568,6 +5581,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 10
+  "n": 11
  }
 }
