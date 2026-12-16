@@ -24,7 +24,7 @@
   "Componentes PC": "2026-12-15T09:05:34.850336+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
-  "Cuidado del coche": "2026-12-13T12:35:31.005618+00:00",
+  "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
   "Decoración navideña": "2026-12-15T18:45:45.560751+00:00",
   "Deportes de equipo": "2026-12-13T18:20:47.057160+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T10:58:32.169745+00:00",
+ "next_at": "2026-12-16T11:30:48.790530+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1377,6 +1377,19 @@
    "s": "ofertas",
    "t": "2026-12-07T18:36:04.470655+00:00",
    "title": "EAA Aminoácidos Esenciales Vegavero | BCCAS Aminoacids | 300 Comprimidos | 9 Aminoácidos Esenaciales | Vegano | Aminos Ramificados",
+   "v": []
+  },
+  "B0833KHBWB": {
+   "c": "Cuidado del coche",
+   "d": 35,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/71NZPXQRXkL._AC_UL320_.jpg",
+   "m": 1277,
+   "op": 18.0,
+   "p": 11.73,
+   "s": "ofertas",
+   "t": "2026-12-16T11:02:12.774278+00:00",
+   "title": "Champú y cera para coche Turtle Wax Hybrid Solutions Ceramic, limpiador y abrillantador 2 en 1 con revestimiento cerámico, aroma afrutado, pH equilibrado, elimina la suciedad y deja brillo",
    "v": []
   },
   "B084ZLV279": {
@@ -3660,17 +3673,6 @@
    "title": "Gofunly Camara Fotos Infantil Instantanea con Papel de Foto & Tarjeta",
    "v": []
   },
-  "B0F8QFTXW9": {
-   "c": "Televisores",
-   "d": 17,
-   "e": "📺",
-   "m": 838,
-   "p": 274.0,
-   "s": "busqueda",
-   "t": "2026-12-02T10:31:43.989165+00:00",
-   "title": "TCL 43T69C 43 Pulgadas QLED 4K HDR10+ Smart TV, Google TV, Dolby Atmos",
-   "v": []
-  },
   "B0F9F9T5ZV": {
    "c": "Ciclismo",
    "d": 42,
@@ -5495,6 +5497,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B000S69958",
+   "c": "Cuidado del coche",
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/61amrYPPeEL._AC_UL320_.jpg",
+   "n": 1900,
+   "op": 14.69,
+   "p": 9.99,
+   "r": 4.6,
+   "t": "2026-12-16T11:01:12.534574+00:00",
+   "title": "SONAX Cera dura líquida para pinturas (500 ml) cuida y mantiene la pintura y protege contra la intemperie,Antiguo modelo, etiqueta en alemán"
+  },
+  {
    "a": "B01CYTTJJW",
    "c": "Bolsos y carteras",
    "e": "👜",
@@ -5505,24 +5519,15 @@
    "r": 4.5,
    "t": "2026-12-16T10:31:01.317092+00:00",
    "title": "Nano Boy Cartera Minimalista Slim Wallet Pequeña Tarjetera Fina Pinza para Billetes Billetero Hombre (Negro)"
-  },
-  {
-   "a": "B0DQ5CWB2X",
-   "c": "Instrumentos musicales",
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/71JhS27ARaL._AC_UL320_.jpg",
-   "n": 298,
-   "op": 112.52,
-   "p": 74.58,
-   "r": 4.5,
-   "t": "2026-12-16T08:01:09.454039+00:00",
-   "title": "MAONO Micrófono PD300X para Podcast, Micro Profesional XLR/USB, Hi-FI 192 kHz/24 bits, reducción de Ruido, Software Link, para podcasting y grabaciones de Voz en Estudio"
   }
  ],
  "store_skip": {
   "pp:45948306883": "2026-12-15T21:45:42.133568+00:00",
   "pp:45956991412": "2026-12-16T09:01:23.648634+00:00",
   "pp:46239685093": "2026-12-15T20:15:44.398543+00:00",
+  "pp:46239687461": "2026-12-16T11:01:12.534574+00:00",
+  "pp:46256205896": "2026-12-16T11:01:12.534574+00:00",
+  "pp:46599140263": "2026-12-16T11:01:12.534574+00:00",
   "pp:46599140266": "2026-12-15T20:15:44.398543+00:00",
   "pp:46599140269": "2026-12-15T20:15:44.398543+00:00",
   "pp:46599140343": "2026-12-16T09:01:23.648634+00:00",
@@ -5538,6 +5543,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 8
+  "n": 9
  }
 }
