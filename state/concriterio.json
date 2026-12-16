@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-12T08:30:55.598707+00:00",
   "Altavoces": "2026-12-11T18:01:06.116732+00:00",
   "Aspiradoras": "2026-12-14T15:45:45.318951+00:00",
-  "Audio y hi-fi": "2026-12-13T14:35:33.013084+00:00",
+  "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
   "Auriculares": "2026-12-15T19:45:48.461481+00:00",
   "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
@@ -75,7 +75,7 @@
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
-  "Streaming y TV": "2026-12-14T08:30:56.846202+00:00",
+  "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
   "Suplementos": "2026-12-15T12:35:36.295782+00:00",
   "Tablets": "2026-12-13T11:35:38.556848+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T12:27:57.880044+00:00",
+ "next_at": "2026-12-16T12:59:50.641084+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1199,6 +1199,19 @@
    "s": "ambas",
    "t": "2026-12-16T09:31:31.755854+00:00",
    "title": "Old Spice Deep Sea Desodorante en Barra para Hombre Sin Aluminio, 6x50ml",
+   "v": []
+  },
+  "B07SJTPNMK": {
+   "c": "Audio y hi-fi",
+   "d": 25,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/71FZ7isSkAL._AC_UL320_.jpg",
+   "m": 1280,
+   "op": 99.9,
+   "p": 74.99,
+   "s": "ambas",
+   "t": "2026-12-16T12:31:43.413641+00:00",
+   "title": "Energy Sistem Home Audio 7 Micro Hi-Fi",
    "v": []
   },
   "B07TD52VFP": {
@@ -3364,17 +3377,6 @@
    "title": "BOTSLAB Dash Cam Delantera y Trasera, Kit de Cableado, 64 GB",
    "v": []
   },
-  "B0DT413MQ3": {
-   "c": "Gaming",
-   "d": 50,
-   "e": "🕹️",
-   "m": 841,
-   "p": 70.0,
-   "s": "ofertas",
-   "t": "2026-12-02T12:02:59.306138+00:00",
-   "title": "EPOMAKER P65 Teclado Gaming Inalámbrico de Aluminio QMK/VIA, Blanco Retro",
-   "v": []
-  },
   "B0DT4KC68Y": {
    "c": "Droguería",
    "d": 28,
@@ -5475,6 +5477,10 @@
    "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C69H1X49": {
+   "t": "2026-12-16T12:31:03.366818+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CFLX7QZZ": {
    "t": "2026-12-15T18:45:45.560751+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5581,6 +5587,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 11
+  "n": 12
  }
 }
