@@ -9198,11 +9198,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1176397 bytes; 27 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1074523 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 120.95,
    "pp_price": 71.95,
-   "t": "2026-12-16T00:05:21.188137+00:00",
+   "t": "2026-12-16T06:20:25.900887+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10664,27 +10664,6 @@
      "Ariete 979/04< Horno, 1380 W, 18 litros, Acero Inoxidable, verde/blanco"
     ]
    }
-  },
-  "46256205894": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Ninja Combi, Olla Eléctrica Multifunción 12 en 1, Comidas Familiares, Gris",
-   "asin": "B0CZPKSGFV",
-   "disponible": false,
-   "ean": "0622356282222",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2121853 bytes; 9 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
-   "pp_drop": 25,
-   "pp_median": 390.95,
-   "pp_price": 293.95,
-   "t": "2026-12-02T05:50:33.824880+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "46256205896": {
    "ahorro_vs_amazon": 20,
@@ -12869,25 +12848,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599144954": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": 8,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 169.0,
    "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
    "asin": "B07MB83BZ2",
    "disponible": true,
    "ean": "4711387348154",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "antes 349.94 en PowerPlanet, pero en Amazon suele estar a 169.00",
    "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
-   "pista": "1818573 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 56,
    "pp_median": 349.94,
    "pp_price": 154.95,
-   "t": "2026-12-16T00:05:21.188137+00:00",
+   "t": "2026-12-16T06:20:25.900887+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "pvpr_inflado"
   },
   "46599144995": {
    "ahorro_vs_amazon": -11,
@@ -13552,14 +13530,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T05:50:25.146869+00:00",
+ "night_at": "2026-12-16T06:20:25.900887+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 22,
   "oferta_real": 24,
-  "pvpr_inflado": 6,
-  "sin_precio": 9
+  "pvpr_inflado": 7,
+  "sin_precio": 8
  },
- "updated": "2026-12-16T05:50:25.146869+00:00"
+ "updated": "2026-12-16T06:20:25.900887+00:00"
 }
