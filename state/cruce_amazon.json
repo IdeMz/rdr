@@ -5138,6 +5138,13 @@
     ]
    }
   },
+  "6977328065452": {
+   "a": "B0DXPVD1NR",
+   "t": "2026-12-16T05:35:21.133967+00:00",
+   "title": "dreame X50 Ultra Complete Robot Aspirador y Friegasuelos con Base de Vaciado Automático Blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "6977388390044": {
    "a": "B0H6LCS1HS",
    "t": "2026-11-13T14:35:34.102055+00:00",
@@ -7848,6 +7855,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45418557923": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "dreame X50 Ultra Complete Robot Aspirador y Friegasuelos con Base de Vaciado Automático Blanco",
+   "asin": "B0DXPVD1NR",
+   "disponible": true,
+   "ean": "6977328065452",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
+   "pista": "1267955 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 19,
+   "pp_median": 859.0,
+   "pp_price": 699.0,
+   "t": "2026-12-16T05:35:21.133967+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "45454760641": {
    "ean": "8806097942566",
    "lista": "candidates",
@@ -8947,7 +8975,7 @@
    "pp_drop": 18,
    "pp_median": 779.95,
    "pp_price": 639.94,
-   "t": "2026-12-14T04:35:26.701283+00:00",
+   "t": "2026-12-16T05:35:21.133967+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11234,11 +11262,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1187594 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1291065 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 138.94,
    "pp_price": 100.95,
-   "t": "2026-12-15T22:20:39.008415+00:00",
+   "t": "2026-12-16T05:35:21.133967+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13440,14 +13468,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T05:10:09.345791+00:00",
+ "night_at": "2026-12-16T05:35:21.133967+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 20,
   "oferta_real": 24,
   "pvpr_inflado": 6,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-16T05:10:09.345791+00:00"
+ "updated": "2026-12-16T05:35:21.133967+00:00"
 }
