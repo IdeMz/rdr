@@ -6944,11 +6944,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL Tune 720BT Azul Diadema Bluetooth 5.3 76h Multipunto Auriculares inalámbricos",
-   "pista": "2374932 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2342904 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 53,
    "pp_median": 126.95,
    "pp_price": 59.99,
-   "t": "2026-12-15T18:45:45.560751+00:00",
+   "t": "2026-12-16T00:50:24.472607+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9826,7 +9826,7 @@
    "pp_drop": 24,
    "pp_median": 338.95,
    "pp_price": 256.96,
-   "t": "2026-12-14T00:35:26.716889+00:00",
+   "t": "2026-12-16T00:50:24.472607+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13240,7 +13240,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T00:35:22.497587+00:00",
+ "night_at": "2026-12-16T00:50:24.472607+00:00",
  "resumen": {
   "amazon_mas_barato": 30,
   "dudoso": 0,
@@ -13249,5 +13249,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 10
  },
- "updated": "2026-12-16T00:35:22.497587+00:00"
+ "updated": "2026-12-16T00:50:24.472607+00:00"
 }
