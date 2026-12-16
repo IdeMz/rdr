@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-15T17:31:00.553450+00:00",
   "Accesorios de portátil": "2026-12-13T21:01:08.050245+00:00",
   "Afeitado y depilación": "2026-12-14T13:50:45.855547+00:00",
-  "Almacenamiento": "2026-12-12T08:30:55.598707+00:00",
+  "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-11T18:01:06.116732+00:00",
   "Aspiradoras": "2026-12-14T15:45:45.318951+00:00",
   "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T13:30:17.896096+00:00",
+ "next_at": "2026-12-16T14:01:01.139685+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1160,6 +1160,19 @@
    "s": "ofertas",
    "t": "2026-12-10T15:31:49.772787+00:00",
    "title": "Barefoot Zapatillas de Trail Running Minimalistas Zapatillas de Deporte Exterior Interior Zapatos de Deportes Acuaticos,Unisex-Adulto",
+   "v": []
+  },
+  "B07R59FHVG": {
+   "c": "Almacenamiento",
+   "d": 36,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_UY218_.jpg",
+   "m": 1282,
+   "op": 9.29,
+   "p": 5.99,
+   "s": "ofertas",
+   "t": "2026-12-16T13:33:48.771828+00:00",
+   "title": "PNY Performance Plus microSDHC Card 32GB Class 10",
    "v": []
   },
   "B07R7C3PW5": {
@@ -5531,6 +5544,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B0B7NV73PJ",
+   "c": "Almacenamiento",
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/61lQ5n-udzL._AC_UY218_.jpg",
+   "n": 179800,
+   "op": 53.99,
+   "p": 44.28,
+   "r": 4.7,
+   "t": "2026-12-16T13:31:10.257437+00:00",
+   "title": "SanDisk Ultra Tarjeta Micro SDXC 256 GB + adaptador SD (Compatibles con tabletas y móviles Android, UHS-I, hasta 150 MB/s, Video Full HDD, Clase A1 de rendimiento, Class 10, U1)"
+  },
+  {
    "a": "B0F489KXJR",
    "c": "Bebé",
    "e": "🍼",
@@ -5553,18 +5578,6 @@
    "r": 4.6,
    "t": "2026-12-16T11:01:12.534574+00:00",
    "title": "SONAX Cera dura líquida para pinturas (500 ml) cuida y mantiene la pintura y protege contra la intemperie,Antiguo modelo, etiqueta en alemán"
-  },
-  {
-   "a": "B01CYTTJJW",
-   "c": "Bolsos y carteras",
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/712UPhcy4VL._AC_UL320_.jpg",
-   "n": 4700,
-   "op": 24.9,
-   "p": 17.43,
-   "r": 4.5,
-   "t": "2026-12-16T10:31:01.317092+00:00",
-   "title": "Nano Boy Cartera Minimalista Slim Wallet Pequeña Tarjetera Fina Pinza para Billetes Billetero Hombre (Negro)"
   }
  ],
  "store_skip": {
@@ -5589,6 +5602,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 13
+  "n": 14
  }
 }
