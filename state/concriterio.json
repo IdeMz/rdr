@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-15T13:05:36.458292+00:00",
   "Herramientas": "2026-12-16T10:01:08.765250+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
-  "Iluminación": "2026-12-14T16:45:44.640704+00:00",
+  "Iluminación": "2026-12-16T15:31:01.211861+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-12T19:45:40.764495+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T15:29:58.082136+00:00",
+ "next_at": "2026-12-16T15:59:02.421770+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3837,6 +3837,19 @@
    "title": "Fitabok Calefactor Cerámico PTC 2000W",
    "v": []
   },
+  "B0FJ8X8D1R": {
+   "c": "Iluminación",
+   "d": 36,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71+XPG3-L5L._AC_UL320_.jpg",
+   "m": 1287,
+   "op": 69.99,
+   "p": 44.99,
+   "s": "busqueda",
+   "t": "2026-12-16T15:31:30.454921+00:00",
+   "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4",
+   "v": []
+  },
   "B0FKMWNS4J": {
    "c": "Ciclismo",
    "d": 10,
@@ -5623,6 +5636,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 17
+  "n": 18
  }
 }
