@@ -44,7 +44,7 @@
   "Iluminación": "2026-12-16T15:31:01.211861+00:00",
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
-  "Jardín": "2026-12-12T19:45:40.764495+00:00",
+  "Jardín": "2026-12-16T20:45:48.759193+00:00",
   "Juegos de mesa": "2026-12-15T18:01:15.375956+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T20:45:43.393497+00:00",
+ "next_at": "2026-12-16T21:11:45.709990+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -101,6 +101,19 @@
    "s": "ofertas",
    "t": "2026-12-04T15:02:02.772936+00:00",
    "title": "Azzaro Chrome, Agua de Colonia en Vaporizador Spray para Hombre, Fragancia Cítrica Fresca",
+   "v": []
+  },
+  "B0001IOZ98": {
+   "c": "Jardín",
+   "d": 21,
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/51+qvXwvNrL._AC_UL320_.jpg",
+   "m": 1296,
+   "op": 14.02,
+   "p": 11.09,
+   "s": "busqueda",
+   "t": "2026-12-16T20:46:27.253857+00:00",
+   "title": "Blumat - Mecanismo para riego automático (3 unidades) [Importado de Alemania]",
    "v": []
   },
   "B000273HTW": {
@@ -5494,11 +5507,7 @@
    "v": []
   }
  },
- "problem": {
-  "alerted_at": "2026-12-16T20:01:12.812052+00:00",
-  "fails": 4,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00ECMM898": {
    "t": "2026-12-15T21:45:42.133568+00:00",
@@ -5588,16 +5597,16 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
-   "a": "B08JTP4RTT",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/71ax4EuG51L._AC_UL320_.jpg",
-   "n": 2400,
-   "op": 14.99,
-   "p": 10.49,
-   "r": 4.6,
-   "t": "2026-12-16T17:05:55.645833+00:00",
-   "title": "Braga de Cuello Térmica y Multifuncional para Ciclismo y Moto"
+   "a": "B0D6VVP41K",
+   "c": "Jardín",
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/81b7UYlp5rL._AC_UL320_.jpg",
+   "n": 144,
+   "op": 37.99,
+   "p": 28.87,
+   "r": 4.2,
+   "t": "2026-12-16T20:45:48.759193+00:00",
+   "title": "Recycled Claim Standard Blended"
   }
  ],
  "store_skip": {
@@ -5625,6 +5634,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 26
+  "n": 27
  }
 }

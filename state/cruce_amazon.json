@@ -7643,26 +7643,6 @@
     ]
    }
   },
-  "45283480475": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": 167.99,
-   "amz_price": 139.99,
-   "amz_title": "ASUS ROG Strix Scope II 96 Wireless - Teclado Gaming mecánico inalámbrico",
-   "asin": "B0BRYG1XM7",
-   "disponible": true,
-   "ean": "4711387140093",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 139.99 frente a 138.94",
-   "name": "ASUS ROG Strix Scope II 96 Wireless ROG NX Snow mecánico switch Lineal RGB 96% Teclado gaming inalámbrico",
-   "pp_drop": 28,
-   "pp_median": 192.95,
-   "pp_price": 138.94,
-   "t": "2026-12-02T19:31:01.499520+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45368123293": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8346,26 +8326,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "45956991406": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 116.86,
-   "amz_title": "Toshiba Canvio Basics 2TB Disco Externo Portátil USB 3.2 Negro",
-   "asin": "B0BMGTK46D",
-   "disponible": true,
-   "ean": "4260557511275",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (116.86)",
-   "name": "Toshiba Canvio Advance 2TB Rojo USB 3.2 2,5 pulgadas Disco duro externo",
-   "pp_drop": 38,
-   "pp_median": 141.95,
-   "pp_price": 88.05,
-   "t": "2026-12-02T19:04:43.981389+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45956991412": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -9003,26 +8963,6 @@
     ]
    }
   },
-  "46146890961": {
-   "ahorro_vs_amazon": 3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 69.9,
-   "amz_title": "ASUS TUF Gaming K3 Gen II - Teclado Gaming mecánico",
-   "asin": "B07M6J19TK",
-   "disponible": true,
-   "ean": "4711387335949",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 69.90 frente a 67.95",
-   "name": "ASUS TUF Gaming K3 Gen II Switch Optomecánico RGB 96% QWERTY Negro Teclado",
-   "pp_drop": 33,
-   "pp_median": 100.95,
-   "pp_price": 67.95,
-   "t": "2026-12-02T19:31:01.499520+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46146892376": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9574,28 +9514,6 @@
     "nombre": [
      "Plyisty Caja De Botones CB1 Racing, Control De Conducción Simulada Con 19 Botones, 30 Opciones Progr",
      "Halearo RGB Racing Control Box Simulator con Teclas Programables para PC"
-    ]
-   }
-  },
-  "46239681210": {
-   "ean": "6934399224638",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Oneisall 2L Acero Inoxidable PWF-001-1 30dB Bebedero automático",
-   "pp_drop": 43,
-   "pp_median": 52.99,
-   "pp_price": 29.95,
-   "t": "2026-12-02T20:30:54.071766+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Oneisall Fuente de agua para gato de 3,5 L, inalámbrico, ABS/304 de acero",
-     "oneisall Fuente para Gatos sin Cables, Fuente de 3,2L con Sensor",
-     "FEELNEEDY 2.8L Fuente para Gatos Acero Inoxidable con 3 Filtros"
     ]
    }
   },
@@ -11824,28 +11742,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599142766": {
-   "ean": "0194644280031",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Sirena de alarma Eufy E20 Blanco",
-   "pp_drop": 37,
-   "pp_median": 69.99,
-   "pp_price": 43.99,
-   "t": "2026-12-02T20:30:54.071766+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "eufy Security by Anker, Sensor de Puerta",
-     "eufy by Anker 5 Piezas Smart Home Set, Sistema de Seguridad",
-     "Sensor de Movimiento, eufy Security Home Alarm System Motion Detector"
-    ]
-   }
-  },
   "46599142791": {
    "ean": "4823114015342",
    "lista": "candidates",
@@ -12560,22 +12456,22 @@
    "veredicto": "oferta_real"
   },
   "46599144947": {
-   "ahorro_vs_amazon": -11,
+   "ahorro_vs_amazon": -17,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 139.98,
+   "amz_price": 132.99,
    "amz_title": "Bowers & Wilkins Pi6 Auriculares inalámbricos True Wireless con Bluetooth, aptX, cancelación de Ruido Activa y micrófonos Integrados - Storm Grey",
    "asin": "B0DBRG2QFG",
    "disponible": true,
    "ean": "714346345793",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 139.98 frente a 155.94",
+   "motivo": "Amazon 132.99 frente a 155.94",
    "name": "Auriculares Bowers & Wilkins Pi6 Cancelación de Ruido TWS Bluetooth 5.4 Gris tormentoso",
    "pp_drop": 22,
    "pp_median": 199.0,
    "pp_price": 155.94,
-   "t": "2026-12-14T20:15:43.892150+00:00",
+   "t": "2026-12-16T20:45:48.759193+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12989,11 +12885,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Silla Gaming Razer Enki Quartz Rosa Cuero sintético Reposabrazos 4D 136kg",
-   "pista": "2379547 bytes; 47 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1981980 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 48,
    "pp_median": 721.95,
    "pp_price": 374.95,
-   "t": "2026-12-16T14:01:15.416023+00:00",
+   "t": "2026-12-16T20:45:48.759193+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13251,5 +13147,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T18:35:41.250449+00:00"
+ "updated": "2026-12-16T20:45:48.759193+00:00"
 }
