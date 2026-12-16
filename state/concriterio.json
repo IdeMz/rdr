@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
   "Suplementos": "2026-12-15T12:35:36.295782+00:00",
-  "Tablets": "2026-12-13T11:35:38.556848+00:00",
+  "Tablets": "2026-12-16T18:05:38.404049+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-15T21:15:46.835814+00:00",
   "Videojuegos": "2026-12-16T17:35:36.837484+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T18:04:03.015449+00:00",
+ "next_at": "2026-12-16T18:34:34.017367+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1960,6 +1960,19 @@
    "s": "busqueda",
    "t": "2026-12-03T14:46:41.614621+00:00",
    "title": "Batidora Amasadora 8.5L 2000W Facelle Amasadora de Pan Para Repostería",
+   "v": []
+  },
+  "B09FL1QBTM": {
+   "c": "Tablets",
+   "d": 19,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71gM88LwWTL._AC_UY218_.jpg",
+   "m": 1292,
+   "op": 209.99,
+   "p": 169.99,
+   "s": "ofertas",
+   "t": "2026-12-16T18:06:58.952985+00:00",
+   "title": "TECLAST Tablet 13.4 Pulgadas Android 17, 32GB+128GB, Tablet 4G LTE",
    "v": []
   },
   "B09FL1YV4X": {
@@ -4034,17 +4047,6 @@
    "title": "LG Ultragear 27G610A-B Monitor Gaming 27\" QHD (2560x1440), IPS, 200Hz, 1ms",
    "v": []
   },
-  "B0FWCTL8CW": {
-   "c": "Monitores",
-   "d": 25,
-   "e": "🖥️",
-   "m": 850,
-   "p": 99.0,
-   "s": "ambas",
-   "t": "2026-12-02T17:49:25.106308+00:00",
-   "title": "MSI PRO MP273WA E14A Monitor profesional de 27\" FHD",
-   "v": []
-  },
   "B0FWK64DB8": {
    "c": "Nutrición deportiva",
    "d": 20,
@@ -5663,6 +5665,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 22
+  "n": 23
  }
 }
