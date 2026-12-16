@@ -7573,7 +7573,7 @@
    "pp_drop": 26,
    "pp_median": 120.95,
    "pp_price": 88.95,
-   "t": "2026-12-14T02:20:36.434942+00:00",
+   "t": "2026-12-16T02:35:20.140299+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -8721,24 +8721,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "46009647901": {
-   "ahorro_vs_amazon": 6,
+   "ahorro_vs_amazon": 37,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 34.0,
+   "amz_price": 50.9,
    "amz_title": "Celly, Auriculares inalámbricos Speed, línea Sparco, Auriculares Gaming Over Ear, con diseño Funcional y Diadema Ajustable, micrófono Incorporado y Control Remo",
    "asin": "B0BLM5V3KQ",
    "disponible": true,
    "ean": "8052742553896",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 48.46 en PowerPlanet, pero en Amazon suele estar a 34.00",
+   "motivo": "37 % por debajo del habitual en Amazon (50.90)",
    "name": "Celly Sparco SPWHEADPHONE Speed Rainbow LED 15h Auriculares gaming inalámbricos",
    "pp_drop": 34,
    "pp_median": 48.46,
    "pp_price": 31.94,
-   "t": "2026-12-14T02:20:36.434942+00:00",
+   "t": "2026-12-16T02:35:20.140299+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "46009647929": {
    "ahorro_vs_amazon": 15,
@@ -12394,7 +12394,7 @@
    "pp_drop": 32,
    "pp_median": 58.95,
    "pp_price": 39.95,
-   "t": "2026-12-14T02:20:36.434942+00:00",
+   "t": "2026-12-16T02:35:20.140299+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13240,14 +13240,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T02:20:27.458291+00:00",
+ "night_at": "2026-12-16T02:35:20.140299+00:00",
  "resumen": {
   "amazon_mas_barato": 30,
   "dudoso": 0,
   "no_esta": 20,
-  "oferta_real": 24,
-  "pvpr_inflado": 7,
+  "oferta_real": 25,
+  "pvpr_inflado": 6,
   "sin_precio": 10
  },
- "updated": "2026-12-16T02:20:27.458291+00:00"
+ "updated": "2026-12-16T02:35:20.140299+00:00"
 }
