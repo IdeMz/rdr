@@ -5048,6 +5048,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6975532171228": {
+   "a": "",
+   "t": "2026-12-16T05:50:25.146869+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Neakasa M1 Lite Arenero Gatos Autolimpiable XXL Abierto, para Gatos Grandes",
+     "TrevoPet Neo - Arenero Gato Autolimpiable XXL 95L con App - Caja de Arena Automática Cubierta para G",
+     "Neakasa Protector de arena de entrada para caja de arena para gatos M1 Plus"
+    ]
+   }
+  },
   "6975715190008": {
    "a": "B0BG7B6Z5J",
    "t": "2026-12-12T01:05:24.861363+00:00",
@@ -6026,6 +6041,26 @@
      "dé Cargador Coche Electrico 7,4 kW APP [6m, Monofásico, 6A-32A] Tipo 2 CEE",
      "dé Cargador Coche Electrico Schuko 3,7kW 7m con App, 6-16A Ajustable",
      "Cargador Coche Electrico Wallbox 3,7kW - 7M/6-16A Monofasico Cable carga coche electrico, Cargador T"
+    ]
+   }
+  },
+  "8434388459815": {
+   "a": "",
+   "t": "2026-12-16T05:50:25.146869+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 16GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon",
+     "Dell Precision 7540 I7-9850H 512GB 16GB 15\" 1920 x 1080 NVIDIA T1000 - QWERTY Español (Reacondiciona",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 1TB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacondi"
+    ],
+    "nombre": [
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 1TB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacondi",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 16GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon"
     ]
    }
   },
@@ -8166,7 +8201,7 @@
    "pp_drop": 30,
    "pp_median": 56.95,
    "pp_price": 39.95,
-   "t": "2026-12-14T04:35:26.701283+00:00",
+   "t": "2026-12-16T05:50:25.146869+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10355,6 +10390,28 @@
    "t": "2026-12-09T23:50:41.581752+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46247660815": {
+   "ean": "6975532171228",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Escalón para arenero Neakasa AirStep 216 Blanco m³/h CADR 40dB",
+   "pp_drop": 28,
+   "pp_median": 68.99,
+   "pp_price": 49.95,
+   "t": "2026-12-16T05:50:25.146869+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Neakasa M1 Lite Arenero Gatos Autolimpiable XXL Abierto, para Gatos Grandes",
+     "TrevoPet Neo - Arenero Gato Autolimpiable XXL 95L con App - Caja de Arena Automática Cubierta para G",
+     "Neakasa Protector de arena de entrada para caja de arena para gatos M1 Plus"
+    ]
+   }
   },
   "46247660852": {
    "ahorro_vs_amazon": 5,
@@ -13364,6 +13421,33 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46941225257": {
+   "ean": "8434388459815",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Dell Precision 5540 15,5 Core i7-9850H 32GB- 512GB SSD - QWERTY Renovado - Estado Excelente",
+   "pp_drop": 17,
+   "pp_median": 769.0,
+   "pp_price": 639.0,
+   "t": "2026-12-16T05:50:25.146869+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 16GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon",
+     "Dell Precision 7540 I7-9850H 512GB 16GB 15\" 1920 x 1080 NVIDIA T1000 - QWERTY Español (Reacondiciona",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 1TB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacondi"
+    ],
+    "nombre": [
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 1TB 32GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacondi",
+     "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 16GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon"
+    ]
+   }
+  },
   "46951850341": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -13468,14 +13552,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T05:35:21.133967+00:00",
+ "night_at": "2026-12-16T05:50:25.146869+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
-  "no_esta": 20,
+  "no_esta": 22,
   "oferta_real": 24,
   "pvpr_inflado": 6,
   "sin_precio": 9
  },
- "updated": "2026-12-16T05:35:21.133967+00:00"
+ "updated": "2026-12-16T05:50:25.146869+00:00"
 }
