@@ -7493,11 +7493,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Mecool KM2 Plus 2GB/16GB Android 11 4K WiFi doble banda Bluetooth S905X4-B TV Box",
-   "pista": "1487355 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1352283 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 149.0,
    "pp_price": 109.0,
-   "t": "2026-12-16T17:35:36.837484+00:00",
+   "t": "2026-12-16T23:50:44.312745+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -7856,26 +7856,6 @@
    "t": "2026-12-03T00:05:24.450919+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45626822206": {
-   "ahorro_vs_amazon": -3,
-   "amz_low30": null,
-   "amz_median": 1740.01,
-   "amz_price": 1689.0,
-   "amz_title": "Hisense C2 Ultra - Projector 4K, 3000 Lumens, 0.9~1.5 Short Throw",
-   "asin": "B0DHHWGY8T",
-   "disponible": true,
-   "ean": "6942351409405",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 1689.00 frente a 1795.95",
-   "name": "Hisense C2 Ultra Láser RGB TriChroma 4K UHD DLP 3000 lúmenes ANSI WiFi 6E Bluetooth 5.3 Proyector",
-   "pp_drop": 15,
-   "pp_median": 2111.17,
-   "pp_price": 1795.95,
-   "t": "2026-12-02T23:35:27.910465+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45626822241": {
    "ahorro_vs_amazon": null,
@@ -8752,7 +8732,7 @@
    "pp_drop": 26,
    "pp_median": 91.95,
    "pp_price": 67.95,
-   "t": "2026-12-14T23:20:31.910404+00:00",
+   "t": "2026-12-16T23:50:44.312745+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9122,31 +9102,6 @@
    "t": "2026-12-09T23:20:36.585719+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46186024602": {
-   "ean": "9331911828744",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Placa de inducción Amzchef Función Boost 7400W Negro CE-FS-I74S-FFDD10",
-   "pp_drop": 28,
-   "pp_median": 150.95,
-   "pp_price": 108.95,
-   "t": "2026-12-02T23:35:27.910465+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "AMZCHEF Placa de Inducción 60 cm, 4 Zonas con 2 Flex, Boost 7200W"
-    ],
-    "nombre": [
-     "AMZCHEF Placa de Inducción 60 cm, 4 Zonas con 2 Flex, Boost 7200W",
-     "AMZCHEF Placa de Inducción 60cm, 4 zonas (2 Flex 2-en-1), 7200W, 9 niveles",
-     "AMZCHEF Placa inducción 80cm, placa de inducción encastrable 5 zonas con booster y 9 niveles, funció"
-    ]
-   }
   },
   "46186027765": {
    "ahorro_vs_amazon": -23,
@@ -9596,30 +9551,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46239685051": {
-   "ean": "6977132450390",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "IsEasy Extracción/Recirculación 594,2 m³/h Blanco TV1390D4-CC-I2 pantalla táctil Campana extractora",
-   "pp_drop": 27,
-   "pp_median": 156.95,
-   "pp_price": 113.95,
-   "t": "2026-12-02T23:35:27.910465+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "IsEasy Campana Extractora 60 cm de Recirculación con Potencia de Succión de 578 m³/h, 4 Ajustes, Mod",
-     "Campana extractora de 60 cm, extractor de aire recirculante con potente potencia de succión de 578 m"
-    ]
-   }
-  },
   "46239685093": {
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
@@ -9688,22 +9619,22 @@
    }
   },
   "46239686435": {
-   "ahorro_vs_amazon": -60,
+   "ahorro_vs_amazon": -65,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 203.62,
+   "amz_price": 197.06,
    "amz_title": "ULTRAHUMAN Ring Air: Rastreador de sueño y Actividad física, Anillo Inteligente para Mujeres y Hombres, Sin Tarifa de aplicación para Funciones estándar, 7, Oro",
    "asin": "B0CHF54FW6",
    "disponible": true,
    "ean": "8906184873831",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 203.62 frente a 325.95",
+   "motivo": "Amazon 197.06 frente a 325.95",
    "name": "Ultrahuman Ring Air Talla 12 Gris Bluetooth Anillo inteligente",
    "pp_drop": 19,
    "pp_median": 402.95,
    "pp_price": 325.95,
-   "t": "2026-12-14T23:20:31.910404+00:00",
+   "t": "2026-12-16T23:50:44.312745+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12945,7 +12876,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T23:35:23.708721+00:00",
+ "night_at": "2026-12-16T23:50:44.312745+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -12954,5 +12885,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T23:35:23.708721+00:00"
+ "updated": "2026-12-16T23:50:44.312745+00:00"
 }
