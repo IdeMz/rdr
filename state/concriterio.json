@@ -40,7 +40,7 @@
   "Gatos": "2026-12-15T10:35:43.863810+00:00",
   "Grandes electrodomésticos": "2026-12-15T13:05:36.458292+00:00",
   "Herramientas": "2026-12-11T08:01:08.962014+00:00",
-  "Higiene personal": "2026-12-12T10:01:06.114640+00:00",
+  "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
   "Iluminación": "2026-12-14T16:45:44.640704+00:00",
   "Impresoras": "2026-12-12T15:15:41.440485+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T09:27:16.751057+00:00",
+ "next_at": "2026-12-16T09:56:25.993624+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -229,17 +229,6 @@
    "s": "ofertas",
    "t": "2026-12-16T08:01:49.717288+00:00",
    "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
-   "v": []
-  },
-  "B002VXY9VA": {
-   "c": "Menaje de cocina",
-   "d": 45,
-   "e": "🍳",
-   "m": 835,
-   "p": 131.28,
-   "s": "ofertas",
-   "t": "2026-12-02T09:01:50.116743+00:00",
-   "title": "LE CREUSET 3-Ply Stainless Steel Sauté Pan with Lid - 24 cm, 96202124001000",
    "v": []
   },
   "B002YXGACI": {
@@ -1219,6 +1208,19 @@
    "s": "ofertas",
    "t": "2026-12-12T15:16:34.752744+00:00",
    "title": "XA Pro 3d Zapatillas de Trail Running para Hombre",
+   "v": []
+  },
+  "B07RLFCDZS": {
+   "c": "Higiene personal",
+   "d": 39,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71TaA3uwYAL._AC_UL320_.jpg",
+   "m": 1274,
+   "op": 21.42,
+   "p": 12.99,
+   "s": "ambas",
+   "t": "2026-12-16T09:31:31.755854+00:00",
+   "title": "Old Spice Deep Sea Desodorante en Barra para Hombre Sin Aluminio, 6x50ml",
    "v": []
   },
   "B07TD52VFP": {
@@ -5457,14 +5459,6 @@
    "t": "2026-12-16T07:01:15.043126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09KB8GGN1": {
-   "t": "2026-12-15T09:05:34.850336+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BZD3BMZL": {
-   "t": "2026-12-15T09:05:34.850336+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CFLX7QZZ": {
    "t": "2026-12-15T18:45:45.560751+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5552,6 +5546,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 5
+  "n": 6
  }
 }
