@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T19:03:31.780039+00:00",
+ "next_at": "2026-12-16T19:34:41.948057+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1773,17 +1773,6 @@
    "s": "ofertas",
    "t": "2026-12-09T16:31:27.931529+00:00",
    "title": "Upgrade4cars Funda Volante Coche Rojo Negro Universal Poli-Piel 37-38 cm",
-   "v": []
-  },
-  "B094DHCY2G": {
-   "c": "Gatos",
-   "d": 24,
-   "e": "🐱",
-   "m": 852,
-   "p": 9.36,
-   "s": "ambas",
-   "t": "2026-12-02T19:05:24.121805+00:00",
-   "title": "Brekkies Pienso para Gatos con Salmon, Atun y Verduras 3,5kg",
    "v": []
   },
   "B094JRQCJF": {
@@ -5129,6 +5118,21 @@
    "u": "https://s.click.aliexpress.com/e/_c3ZiRS7n",
    "v": []
   },
+  "ae:1005008660202641": {
+   "auto": true,
+   "c": "",
+   "d": 10,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S5f3a96ed697844c99e632b53c90257a6y.jpg",
+   "m": 1294,
+   "op": 48.88,
+   "p": 43.99,
+   "st": "ALIEXPRESS",
+   "t": "2026-12-16T19:05:36.360470+00:00",
+   "title": "Soporte de Escritorio Ajustable y Giratorio para Tablets Kimdoole Pad Galaxy y Kindle, Soporte Magnético con Clip para Teléfono Móvil",
+   "u": "https://s.click.aliexpress.com/e/_c3tH5fbb",
+   "v": []
+  },
   "ae:1005010114604823": {
    "auto": true,
    "c": "",
@@ -5542,10 +5546,6 @@
    "t": "2026-12-16T12:31:03.366818+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CFLX7QZZ": {
-   "t": "2026-12-15T18:45:45.560751+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CLDC7XHF": {
    "t": "2026-12-16T07:01:15.043126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5644,6 +5644,7 @@
  ],
  "store_skip": {
   "ae:1005011605160615": "2026-12-16T17:05:55.645833+00:00",
+  "ae:1005013164594279": "2026-12-16T19:05:36.360470+00:00",
   "pp:45948306726": "2026-12-16T17:05:55.645833+00:00",
   "pp:45948306883": "2026-12-15T21:45:42.133568+00:00",
   "pp:45956991412": "2026-12-16T09:01:23.648634+00:00",
@@ -5667,6 +5668,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 24
+  "n": 25
  }
 }
