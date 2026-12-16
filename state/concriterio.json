@@ -55,7 +55,7 @@
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
   "Móviles": "2026-12-14T15:15:48.498536+00:00",
-  "Nutrición deportiva": "2026-12-14T11:20:44.137197+00:00",
+  "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
   "Oficina": "2026-12-11T21:30:58.735357+00:00",
   "Organización del hogar": "2026-12-15T21:45:42.133568+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-15T22:10:46.369171+00:00",
+ "next_at": "2026-12-16T07:30:48.574035+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -651,6 +651,19 @@
    "s": "ambas",
    "t": "2026-12-02T11:02:07.824421+00:00",
    "title": "Deconovo Cortinas Opacas Térmicas para Dormitorio y Salón, 2 Piezas",
+   "v": []
+  },
+  "B01C8XGXW0": {
+   "c": "Nutrición deportiva",
+   "d": 22,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71O7CTJEvLL._AC_UL320_.jpg",
+   "m": 1269,
+   "op": 26.99,
+   "p": 20.99,
+   "s": "ofertas",
+   "t": "2026-12-16T07:02:03.370797+00:00",
+   "title": "Grenade Barra de Proteína - White Chocolate Cookie, 12 x 60 g",
    "v": []
   },
   "B01DZXE9NC": {
@@ -5426,6 +5439,14 @@
    "t": "2026-12-15T21:45:42.133568+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00GY1ZRA2": {
+   "t": "2026-12-16T07:01:15.043126+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B086DVDWXT": {
+   "t": "2026-12-16T07:01:15.043126+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09KB8GGN1": {
    "t": "2026-12-15T09:05:34.850336+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5436,6 +5457,10 @@
   },
   "B0CFLX7QZZ": {
    "t": "2026-12-15T18:45:45.560751+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CLDC7XHF": {
+   "t": "2026-12-16T07:01:15.043126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGKSS989": {
@@ -5455,19 +5480,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-15",
+ "renew_day": "2026-12-16",
  "reserve": [
   {
-   "a": "B01M7S9C6N",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/81331aSHcAL._AC_UL320_.jpg",
-   "n": 238800,
-   "op": 16.14,
-   "p": 11.3,
-   "r": 4.7,
-   "t": "2026-12-15T21:45:42.133568+00:00",
-   "title": "Amazon Basics Perchas de Terciopelo para Trajes, Paquete de 30, Plateado/Marfil"
+   "a": "B0DHH7TMGF",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/81uCuIFLHHL._AC_UL320_.jpg",
+   "n": 1700,
+   "op": 19.02,
+   "p": 16.99,
+   "r": 4.4,
+   "t": "2026-12-16T07:01:15.043126+00:00",
+   "title": "Nākd. Pack Multisabores | Barritas Raw de Fruta y Frutos Secos | 18 x 35g"
   }
  ],
  "store_skip": {
@@ -5488,7 +5513,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-15",
-  "n": 27
+  "day": "2026-12-16",
+  "n": 1
  }
 }
