@@ -54,7 +54,7 @@
   "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
-  "Móviles": "2026-12-14T15:15:48.498536+00:00",
+  "Móviles": "2026-12-16T14:58:16.039466+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
   "Oficina": "2026-12-16T07:31:00.410751+00:00",
   "Organización del hogar": "2026-12-15T21:45:42.133568+00:00",
@@ -67,7 +67,7 @@
   "Portátiles": "2026-12-15T15:01:19.155414+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-16T08:30:59.546212+00:00",
-  "Redes y wifi": "2026-12-14T12:50:46.605652+00:00",
+  "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-14T20:15:43.892150+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T14:56:09.466779+00:00",
+ "next_at": "2026-12-16T15:27:06.857686+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -153,6 +153,19 @@
    "s": "ofertas",
    "t": "2026-12-04T18:32:59.201490+00:00",
    "title": "Champion CVO - Zapatillas Mujer",
+   "v": []
+  },
+  "B000FNFSPY": {
+   "c": "Redes y wifi",
+   "d": 40,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61BSHSj2AIL._AC_UL320_.jpg",
+   "m": 1285,
+   "op": 12.9,
+   "p": 7.76,
+   "s": "busqueda",
+   "t": "2026-12-16T14:58:51.274125+00:00",
+   "title": "TP-Link TL-SG1005D - Switch Ethernet Gigabit de 5 Puertos, Plug & Play, Carcasa de Plástico, Silencioso, Sobremesa",
    "v": []
   },
   "B000JQFX1G": {
@@ -570,17 +583,6 @@
    "s": "ambas",
    "t": "2026-12-15T21:16:23.965800+00:00",
    "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
-   "v": []
-  },
-  "B015FYOD8K": {
-   "c": "Café y cápsulas",
-   "d": 31,
-   "e": "🫘",
-   "m": 845,
-   "p": 21.9,
-   "s": "busqueda",
-   "t": "2026-12-02T14:46:43.913019+00:00",
-   "title": "Granos de Café Enteros Kimbo Espresso Napoletano, Bolsa 1kg",
    "v": []
   },
   "B015I0NRLU": {
@@ -5608,6 +5610,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 16
+  "n": 17
  }
 }

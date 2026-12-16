@@ -8407,22 +8407,22 @@
    "veredicto": "oferta_real"
   },
   "45956991412": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 519.95,
+   "amz_price": 489.8,
    "amz_title": "Crucial T500 SSD 2TB PCIe Gen4 NVMe M.2, hasta 7400 MB/s, TLC NAND, Compatible con Ordenador Portátil y de Sobremesa, Disco Duro Interno, Microsoft DirectStorag",
    "asin": "B0CK2TC9XQ",
    "disponible": true,
    "ean": "649528939234",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (519.95)",
+   "motivo": "10 % por debajo del habitual en Amazon (489.80)",
    "name": "Crucial T500 2TB NVMe M.2 PCIe 4.0 2280 7400MB/s SSD",
    "pp_drop": 29,
    "pp_median": 620.95,
    "pp_price": 438.95,
-   "t": "2026-12-14T14:45:46.039229+00:00",
+   "t": "2026-12-16T14:58:16.039466+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13371,5 +13371,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T14:31:03.782615+00:00"
+ "updated": "2026-12-16T14:58:16.039466+00:00"
 }
