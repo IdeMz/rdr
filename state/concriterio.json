@@ -87,12 +87,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T20:11:12.812052+00:00",
- "offer": {
-  "a": "B0DDCFZBQD",
-  "m": 1536,
-  "t": "2026-12-16T19:45:54.783043+00:00"
- },
+ "next_at": "2026-12-16T20:33:40.404771+00:00",
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -3217,6 +3213,19 @@
    "title": "Plafon LED Techo,15W 1500LM Bajo Consumo lampara techo,3000K/4000K/6500K regulableØIP44 Impermeable Ultra Delgado Plafones Para Techo Led,Adecuado para Baño cocina Ø18CM",
    "v": []
   },
+  "B0DDCFZBQD": {
+   "c": "Videojuegos",
+   "d": 29,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/81MbBnW0LkL._AC_UL320_.jpg",
+   "m": 1295,
+   "manual": true,
+   "op": 29.99,
+   "p": 21.4,
+   "t": "2026-12-16T20:05:46.458724+00:00",
+   "title": "Poppy Playtime Triple Pack - PS5",
+   "v": []
+  },
   "B0DDCJMDJC": {
    "c": "Altavoces",
    "d": 34,
@@ -5362,19 +5371,6 @@
    "u": "https://www.awin1.com/pclick.php?p=39147029473&a=3134713&m=77138",
    "v": []
   },
-  "pp:39633852791": {
-   "auto": true,
-   "c": "",
-   "d": 65,
-   "e": "",
-   "m": 854,
-   "p": 86.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-02T20:01:13.538457+00:00",
-   "title": "SanDisk SDSQXAO-512G-GNCZN 512GB 100MB/s Tarjeta microSD",
-   "u": "https://www.awin1.com/pclick.php?p=39633852791&a=3134713&m=77138",
-   "v": []
-  },
   "pp:45185399949": {
    "auto": true,
    "c": "",
@@ -5603,18 +5599,6 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
-   "a": "B0DDCFZBQD",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/81MbBnW0LkL._AC_UL320_.jpg",
-   "n": 784,
-   "op": 29.99,
-   "p": 21.4,
-   "r": 4.7,
-   "t": "2026-12-16T17:35:36.837484+00:00",
-   "title": "Poppy Playtime Triple Pack - PS5"
-  },
-  {
    "a": "B08JTP4RTT",
    "c": "Ciclismo",
    "e": "🚴",
@@ -5625,18 +5609,6 @@
    "r": 4.6,
    "t": "2026-12-16T17:05:55.645833+00:00",
    "title": "Braga de Cuello Térmica y Multifuncional para Ciclismo y Moto"
-  },
-  {
-   "a": "B01NCTNZRC",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/61uPVybYWlL._AC_UL320_.jpg",
-   "n": 5100,
-   "op": 109.0,
-   "p": 92.6,
-   "r": 4.8,
-   "t": "2026-12-16T16:35:49.040898+00:00",
-   "title": "Edifier R1280DB Altavoces de Estante con Bluetooth - Entrada óptica - Monitores de Estudio Inalámbricos - Altavoz de Campo Cercano de 4 pulgadas - 42w RMS - Grano de madera"
   }
  ],
  "store_skip": {
@@ -5658,13 +5630,13 @@
   "pp:46599145208": "2026-12-15T21:45:42.133568+00:00"
  },
  "summary_day": "2026-12-15",
- "tg_offset": 511048303,
+ "tg_offset": 511048304,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 25
+  "n": 26
  }
 }
