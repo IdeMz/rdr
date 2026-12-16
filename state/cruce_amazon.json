@@ -7910,11 +7910,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2186926 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2181519 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-16T16:01:16.293253+00:00",
+   "t": "2026-12-16T23:05:20.682588+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9867,11 +9867,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1388900 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1512366 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.99,
    "pp_price": 195.0,
-   "t": "2026-12-16T16:35:49.040898+00:00",
+   "t": "2026-12-16T23:05:20.682588+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11480,26 +11480,6 @@
     ]
    }
   },
-  "46599141843": {
-   "ahorro_vs_amazon": -31,
-   "amz_low30": null,
-   "amz_median": 27.42,
-   "amz_price": 23.16,
-   "amz_title": "vhbw Filtro HEPA compatible con Xiaomi Mi Air Purifier 2H",
-   "asin": "B096SYTYJK",
-   "disponible": true,
-   "ean": "6934177745430",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 23.16 frente a 35.99",
-   "name": "Filtro HEPA Purificador de Aire Xiaomi Mi Purifier 4",
-   "pp_drop": 35,
-   "pp_median": 55.0,
-   "pp_price": 35.99,
-   "t": "2026-12-02T22:50:44.830425+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599142076": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13027,7 +13007,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T22:50:25.626419+00:00",
+ "night_at": "2026-12-16T23:05:20.682588+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -13036,5 +13016,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T22:50:25.626419+00:00"
+ "updated": "2026-12-16T23:05:20.682588+00:00"
 }
