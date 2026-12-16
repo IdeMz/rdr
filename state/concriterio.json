@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T19:55:54.783043+00:00",
+ "next_at": "2026-12-16T20:11:12.812052+00:00",
  "offer": {
   "a": "B0DDCFZBQD",
   "m": 1536,
@@ -5510,7 +5510,8 @@
   }
  },
  "problem": {
-  "fails": 2,
+  "alerted_at": "2026-12-16T20:01:12.812052+00:00",
+  "fails": 3,
   "last": "HTTP 503"
  },
  "rejected": {
