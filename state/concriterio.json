@@ -56,7 +56,7 @@
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
   "Móviles": "2026-12-14T15:15:48.498536+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
-  "Oficina": "2026-12-11T21:30:58.735357+00:00",
+  "Oficina": "2026-12-16T07:31:00.410751+00:00",
   "Organización del hogar": "2026-12-15T21:45:42.133568+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
   "Patinetes": "2026-12-15T14:31:02.122448+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T07:30:48.574035+00:00",
+ "next_at": "2026-12-16T07:59:07.134561+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -490,17 +490,6 @@
    "s": "ambas",
    "t": "2026-12-12T09:01:51.103390+00:00",
    "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
-   "v": []
-  },
-  "B00T0C9XRK": {
-   "c": "Maquillaje",
-   "d": 29,
-   "e": "💄",
-   "m": 831,
-   "p": 2.98,
-   "s": "ambas",
-   "t": "2026-12-02T07:01:47.730065+00:00",
-   "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
    "v": []
   },
   "B00TQPVIHY": {
@@ -3965,6 +3954,19 @@
    "title": "Mornwell Irrigador Dental Inalámbrico, 3 Modos 6 Boquillas IPX7 300ml Verde",
    "v": []
   },
+  "B0FYYGGYPZ": {
+   "c": "Oficina",
+   "d": 43,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71jGFsaj9nL._AC_UL320_.jpg",
+   "m": 1270,
+   "op": 133.33,
+   "p": 75.99,
+   "s": "ambas",
+   "t": "2026-12-16T07:31:35.810348+00:00",
+   "title": "Escritorio Elevable Eléctrico, Mesa de Trabajo Ajustable en Altura, Mesa de Oficina en Casa con Tablero Ensamblado, 120 x 60 cm, para Trabajo, Redacción, Juegos",
+   "v": []
+  },
   "B0FZT1XB5L": {
    "c": "Altavoces",
    "d": 32,
@@ -5483,6 +5485,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B0DMN4FHQG",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71vc32QiTcL._AC_UL320_.jpg",
+   "n": 5700,
+   "op": 54.99,
+   "p": 46.74,
+   "r": 4.6,
+   "t": "2026-12-16T07:31:00.410751+00:00",
+   "title": "VASAGLE Escritorio con 2 Estantes, Estructura de Acero"
+  },
+  {
    "a": "B0DHH7TMGF",
    "c": "Nutrición deportiva",
    "e": "💪",
@@ -5514,6 +5528,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 1
+  "n": 2
  }
 }
