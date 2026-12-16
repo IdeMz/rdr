@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2026-12-14T13:50:45.855547+00:00",
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-16T16:35:49.040898+00:00",
-  "Aspiradoras": "2026-12-14T15:45:45.318951+00:00",
+  "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
   "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
   "Auriculares": "2026-12-15T19:45:48.461481+00:00",
   "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T18:34:34.017367+00:00",
+ "next_at": "2026-12-16T19:03:31.780039+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3971,17 +3971,6 @@
    "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
    "v": []
   },
-  "B0FPXDY3X2": {
-   "c": "Lego",
-   "d": 33,
-   "e": "🧱",
-   "m": 851,
-   "p": 9.99,
-   "s": "busqueda",
-   "t": "2026-12-02T18:15:14.383608+00:00",
-   "title": "LEGO Botanicals Margaritas 11508",
-   "v": []
-  },
   "B0FQJFJWX6": {
    "c": "Bolsos y carteras",
    "d": 40,
@@ -4157,6 +4146,19 @@
    "s": "ambas",
    "t": "2026-12-02T21:16:14.896786+00:00",
    "title": "Gillette Fusion5 Maquinilla de Afeitar Hombre con 5 Recambios, Azul/Negro",
+   "v": []
+  },
+  "B0G64ZJ5MQ": {
+   "c": "Aspiradoras",
+   "d": 48,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/81wbZL3DVaL._AC_UL320_.jpg",
+   "m": 1293,
+   "op": 239.99,
+   "p": 124.68,
+   "s": "ambas",
+   "t": "2026-12-16T18:36:11.166399+00:00",
+   "title": "Aspiradora sin Cable 55KPa/650W/70Min(ECO), Aspiradora Escoba Vertical Potente con Cepillo para Colchón, Manguera 1M, Cepillo Anti-Enredo con Luz, Modo Automático, Carga Pared, Coche/Suelos/Alfombras",
    "v": []
   },
   "B0G6ZX2MLQ": {
@@ -5665,6 +5667,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 23
+  "n": 24
  }
 }
