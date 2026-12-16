@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
   "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
   "Auriculares": "2026-12-15T19:45:48.461481+00:00",
-  "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
+  "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
   "Bebé": "2026-12-16T11:31:01.681148+00:00",
   "Bolsos y carteras": "2026-12-16T10:31:01.317092+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T21:11:45.709990+00:00",
+ "next_at": "2026-12-16T21:41:16.531098+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2872,6 +2872,19 @@
    "title": "VG VOGCREST Recortador facial de cejas: 2 en 1, recargable, depilación facial y afeitadora de cejas, afeitadora facial sin dolor para cara, labios y cuerpo, con luz LED integrada (Rosa)",
    "v": []
   },
+  "B0CVGZBYBQ": {
+   "c": "Barras de sonido",
+   "d": 40,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_UY218_.jpg",
+   "m": 1297,
+   "op": 39.99,
+   "p": 23.99,
+   "s": "ofertas",
+   "t": "2026-12-16T21:16:32.419973+00:00",
+   "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris",
+   "v": []
+  },
   "B0CWY22136": {
    "c": "Cámaras de seguridad",
    "d": 47,
@@ -5597,6 +5610,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B0DJFH4D2K",
+   "c": "Barras de sonido",
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/41BmmMUHplL._AC_UY218_.jpg",
+   "n": 432,
+   "op": 99.9,
+   "p": 84.9,
+   "r": 4.5,
+   "t": "2026-12-16T21:16:00.313901+00:00",
+   "title": "THOMSON SB401BT Soundbar - 200W de Potencia Musical Total - Bluetooth 5.0 - Entrada Óptica, USB y AUX - Preajustes de Ecualización - Control Remoto - Indicador de Fuente LED - Diseño Blanco y Madera"
+  },
+  {
    "a": "B0D6VVP41K",
    "c": "Jardín",
    "e": "🌱",
@@ -5634,6 +5659,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 27
+  "n": 28
  }
 }

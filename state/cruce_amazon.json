@@ -7253,28 +7253,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "41102205884": {
-   "ean": "6976297860006",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Cycplus A8 Gris Inflador de ruedas eléctrico",
-   "pp_drop": 38,
-   "pp_median": 59.96,
-   "pp_price": 36.99,
-   "t": "2026-12-02T21:15:40.179233+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Cycplus"
-    ],
-    "nombre": [
-     "CYCPLUS Mini Bomba eléctrica Bici AS2, Carcasa Aluminio, 87g",
-     "CYCPLUS Bomba de Aire I50PSI Compresor eléctrico portátil para Bicicleta Mini Bomba de neumáticos co",
-     "CYCPLUS Mini bomba eléctrica bici AS2Ultra, carcasa magnesio, 90g"
-    ]
-   }
-  },
   "41955007624": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -7865,7 +7843,7 @@
    "pp_drop": 27,
    "pp_median": 81.95,
    "pp_price": 59.99,
-   "t": "2026-12-14T20:45:45.409218+00:00",
+   "t": "2026-12-16T21:16:00.313901+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12677,26 +12655,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46693747513": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 112.0,
-   "amz_title": "Nilox NXM272K1204 Monitor Gaming 27'' 2K QHD 2560×1440 IPS, frecuencia 120 Hz, Tiempo de Respuesta 4 ms, Salida Audio 3,5 mm, Conexiones HDMI/DisplayPort, Sopor",
-   "asin": "B0GTW8VRGC",
-   "disponible": true,
-   "ean": "8431775136595",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 150.95 en PowerPlanet, pero en Amazon suele estar a 112.00",
-   "name": "Monitor Nilox 27 pulgadas QHD IPS 120Hz 4 ms Negro NXM272K1204",
-   "pp_drop": 29,
-   "pp_median": 150.95,
-   "pp_price": 106.95,
-   "t": "2026-12-02T21:15:40.179233+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46693748041": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -13003,7 +12961,7 @@
    "pp_drop": 25,
    "pp_median": 112.99,
    "pp_price": 84.99,
-   "t": "2026-12-14T20:45:45.409218+00:00",
+   "t": "2026-12-16T21:16:00.313901+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13147,5 +13105,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T20:45:48.759193+00:00"
+ "updated": "2026-12-16T21:16:00.313901+00:00"
 }
