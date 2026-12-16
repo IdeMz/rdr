@@ -12,7 +12,7 @@
   "Barras de sonido": "2026-12-14T21:15:45.231386+00:00",
   "Baño": "2026-12-13T19:31:10.101003+00:00",
   "Bebé": "2026-12-14T10:15:50.132579+00:00",
-  "Bolsos y carteras": "2026-12-13T13:35:30.726836+00:00",
+  "Bolsos y carteras": "2026-12-16T10:31:01.317092+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-14T18:15:44.074005+00:00",
   "Café y cápsulas": "2026-12-12T18:15:41.994389+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-16T10:29:37.390560+00:00",
+ "next_at": "2026-12-16T10:58:32.169745+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -696,17 +696,6 @@
    "s": "ambas",
    "t": "2026-12-07T10:01:32.773795+00:00",
    "title": "Philips Classic Foco LED PAR16 GU10 2700K 355lm 4.6W/50W Blanco, Pack de 6",
-   "v": []
-  },
-  "B01L9A7188": {
-   "c": "Oficina",
-   "d": 20,
-   "e": "🖊️",
-   "m": 837,
-   "p": 12.91,
-   "s": "ofertas",
-   "t": "2026-12-02T10:01:34.187435+00:00",
-   "title": "Exerz organizador de escritorio 7 compartimentos malla metálica",
    "v": []
   },
   "B01LTC3PZE": {
@@ -3873,6 +3862,19 @@
    "title": "LEGO Botanicals Margaritas 11508",
    "v": []
   },
+  "B0FQJFJWX6": {
+   "c": "Bolsos y carteras",
+   "d": 40,
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/817xMuVNxCL._AC_UL320_.jpg",
+   "m": 1276,
+   "op": 39.99,
+   "p": 23.99,
+   "s": "ofertas",
+   "t": "2026-12-16T10:31:42.483065+00:00",
+   "title": "Carteras para Hombre Ultrafina co Monedero y protección RFID",
+   "v": []
+  },
   "B0FRMC8FLH": {
    "c": "Tablets",
    "d": 39,
@@ -5493,6 +5495,18 @@
  "renew_day": "2026-12-16",
  "reserve": [
   {
+   "a": "B01CYTTJJW",
+   "c": "Bolsos y carteras",
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/712UPhcy4VL._AC_UL320_.jpg",
+   "n": 4700,
+   "op": 24.9,
+   "p": 17.43,
+   "r": 4.5,
+   "t": "2026-12-16T10:31:01.317092+00:00",
+   "title": "Nano Boy Cartera Minimalista Slim Wallet Pequeña Tarjetera Fina Pinza para Billetes Billetero Hombre (Negro)"
+  },
+  {
    "a": "B0DQ5CWB2X",
    "c": "Instrumentos musicales",
    "e": "🎸",
@@ -5503,30 +5517,6 @@
    "r": 4.5,
    "t": "2026-12-16T08:01:09.454039+00:00",
    "title": "MAONO Micrófono PD300X para Podcast, Micro Profesional XLR/USB, Hi-FI 192 kHz/24 bits, reducción de Ruido, Software Link, para podcasting y grabaciones de Voz en Estudio"
-  },
-  {
-   "a": "B0DMN4FHQG",
-   "c": "Oficina",
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/71vc32QiTcL._AC_UL320_.jpg",
-   "n": 5700,
-   "op": 54.99,
-   "p": 46.74,
-   "r": 4.6,
-   "t": "2026-12-16T07:31:00.410751+00:00",
-   "title": "VASAGLE Escritorio con 2 Estantes, Estructura de Acero"
-  },
-  {
-   "a": "B0DHH7TMGF",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/81uCuIFLHHL._AC_UL320_.jpg",
-   "n": 1700,
-   "op": 19.02,
-   "p": 16.99,
-   "r": 4.4,
-   "t": "2026-12-16T07:01:15.043126+00:00",
-   "title": "Nākd. Pack Multisabores | Barritas Raw de Fruta y Frutos Secos | 18 x 35g"
   }
  ],
  "store_skip": {
@@ -5548,6 +5538,6 @@
  },
  "x_copy": {
   "day": "2026-12-16",
-  "n": 7
+  "n": 8
  }
 }
