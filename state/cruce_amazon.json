@@ -8745,11 +8745,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "1086212 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1083128 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 37,
    "pp_median": 114.95,
    "pp_price": 71.95,
-   "t": "2026-12-17T16:01:10.151129+00:00",
+   "t": "2026-12-17T22:05:24.668088+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9430,7 +9430,7 @@
    "pp_drop": 26,
    "pp_median": 472.95,
    "pp_price": 351.95,
-   "t": "2026-12-15T22:05:23.931950+00:00",
+   "t": "2026-12-17T22:05:24.668088+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10725,7 +10725,7 @@
    "pp_drop": 35,
    "pp_median": 138.94,
    "pp_price": 89.9,
-   "t": "2026-12-15T21:45:42.133568+00:00",
+   "t": "2026-12-17T22:05:24.668088+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -12673,7 +12673,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-17T06:35:21.400818+00:00",
+ "night_at": "2026-12-17T22:05:24.668088+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
@@ -12682,5 +12682,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T21:31:15.654540+00:00"
+ "updated": "2026-12-17T22:05:24.668088+00:00"
 }
