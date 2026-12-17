@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-14T20:15:43.892150+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
-  "Ropa de abrigo": "2026-12-14T09:01:11.247288+00:00",
+  "Ropa de abrigo": "2026-12-17T08:30:59.303833+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-13T12:05:32.957266+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T08:30:29.246259+00:00",
+ "next_at": "2026-12-17T08:58:08.479573+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -383,17 +383,6 @@
    "s": "ofertas",
    "t": "2026-12-12T07:01:48.988375+00:00",
    "title": "Amazon Basics Bolso Bandolera Estilo Funda para Cuerpo de Cámara SLR y Objetivo, Correa Desmontable, Impermeable, Antiimpactos, Acolchado, Sólido, Bolsillo para Accesorios - Negro, 17,5 x 16 x 23 cm",
-   "v": []
-  },
-  "B00B80JEGC": {
-   "c": "Salud",
-   "d": 15,
-   "e": "🩺",
-   "m": 862,
-   "p": 16.9,
-   "s": "ambas",
-   "t": "2026-12-03T08:02:03.720898+00:00",
-   "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
    "v": []
   },
   "B00EBIGSBW": {
@@ -1372,6 +1361,19 @@
    "s": "busqueda",
    "t": "2026-12-13T10:01:34.838491+00:00",
    "title": "PURE LIVING INTERIOR DESIGN Árbol de Navidad Artificial, 180 cm, Mezcla de PE y PVC, Sin Luces LED",
+   "v": []
+  },
+  "B07Z4XRRWS": {
+   "c": "Ropa de abrigo",
+   "d": 30,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/71ppt5JNIvL._AC_UL320_.jpg",
+   "m": 1304,
+   "op": 90.98,
+   "p": 63.69,
+   "s": "ambas",
+   "t": "2026-12-17T08:31:48.208972+00:00",
+   "title": "Hombre Impermeables Lana Chaquetas Impermeables Esquí Cálidos Invierno Abrigos Térmicos Exteriores Abrigos con Capucha Desmontable",
    "v": []
   },
   "B07Z5JD3T4": {
@@ -5550,6 +5552,10 @@
    "t": "2026-12-16T12:31:03.366818+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CN3VDG4T": {
+   "t": "2026-12-17T08:30:59.303833+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CPY89WS1": {
    "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5602,6 +5608,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0BLNRYSF1",
+   "c": "Ropa de abrigo",
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/614mAeDlmkL._AC_UL320_.jpg",
+   "n": 935,
+   "op": 34.99,
+   "p": 27.99,
+   "r": 4.5,
+   "t": "2026-12-17T08:30:59.303833+00:00",
+   "title": "Chaqueta polar hombre cálida con 3 bolsillos"
+  },
+  {
    "a": "B0HFSKPQXY",
    "c": "Drones",
    "e": "🚁",
@@ -5632,13 +5650,16 @@
   "pp:45948306726": "2026-12-16T17:05:55.645833+00:00",
   "pp:45948306883": "2026-12-16T21:45:45.780265+00:00",
   "pp:45956991412": "2026-12-16T09:01:23.648634+00:00",
+  "pp:46239682341": "2026-12-17T08:30:59.303833+00:00",
   "pp:46239687461": "2026-12-16T11:01:12.534574+00:00",
   "pp:46256205896": "2026-12-16T11:01:12.534574+00:00",
+  "pp:46599139820": "2026-12-17T08:30:59.303833+00:00",
   "pp:46599140263": "2026-12-16T11:01:12.534574+00:00",
   "pp:46599140266": "2026-12-16T20:35:43.393497+00:00",
   "pp:46599140269": "2026-12-16T20:35:43.393497+00:00",
   "pp:46599140343": "2026-12-16T09:01:23.648634+00:00",
   "pp:46599141529": "2026-12-16T09:01:23.648634+00:00",
+  "pp:46599142380": "2026-12-17T08:30:59.303833+00:00",
   "pp:46599144473": "2026-12-16T17:05:55.645833+00:00",
   "pp:46599145208": "2026-12-16T21:45:45.780265+00:00"
  },
@@ -5650,6 +5671,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 3
+  "n": 4
  }
 }
