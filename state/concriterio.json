@@ -62,7 +62,7 @@
   "Patinetes": "2026-12-17T19:41:45.597270+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
-  "Periféricos": "2026-12-15T16:31:03.671716+00:00",
+  "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-17T15:31:03.653746+00:00",
   "Portátiles": "2026-12-15T15:01:19.155414+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T21:28:25.511856+00:00",
+ "next_at": "2026-12-17T21:57:52.987503+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2793,6 +2793,19 @@
    "s": "ambas",
    "t": "2026-12-13T19:32:46.673560+00:00",
    "title": "GROHE Vitalio Start 110 Teleducha (ahorro de agua, patrón de chorro perfecto, sistema antidesgaste, duradero), redonda, cromo 27940001",
+   "v": []
+  },
+  "B0CNT61VMZ": {
+   "c": "Periféricos",
+   "d": 28,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/61EtsD0mfLL._AC_UY218_.jpg",
+   "m": 1329,
+   "op": 99.99,
+   "p": 72.19,
+   "s": "ofertas",
+   "t": "2026-12-17T21:31:41.001053+00:00",
+   "title": "EPOMAKER x Aula F75 Teclado Gaming Mecánico Inalámbrico con Perilla del 75%",
    "v": []
   },
   "B0CPF41NRM": {
@@ -5686,6 +5699,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 25
+  "n": 26
  }
 }
