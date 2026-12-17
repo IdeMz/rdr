@@ -69,7 +69,7 @@
   "Pádel y raqueta": "2026-12-16T08:30:59.546212+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-17T13:01:14.476810+00:00",
-  "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
+  "Robots de cocina": "2026-12-17T17:31:01.023186+00:00",
   "Ropa de abrigo": "2026-12-17T08:30:59.303833+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T17:28:13.768139+00:00",
+ "next_at": "2026-12-17T18:00:18.732533+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2172,17 +2172,6 @@
    "title": "Anker 511 Nano 3 Cargador USB-C GAN 30W Carga Rapida",
    "v": []
   },
-  "B0B87X42R1": {
-   "c": "Cámaras de seguridad",
-   "d": 46,
-   "e": "📹",
-   "m": 880,
-   "p": 109.93,
-   "s": "ambas",
-   "t": "2026-12-03T17:16:32.041902+00:00",
-   "title": "Vimar K40990 Kit videoportero 7in 1Fam.aliment.multiclavija",
-   "v": []
-  },
   "B0B8JF4WFB": {
    "c": "Bebé",
    "d": 30,
@@ -2917,6 +2906,19 @@
    "s": "ambas",
    "t": "2026-12-04T21:11:07.586111+00:00",
    "title": "SYMYNELEC Cámara de Vigilancia WiFi Interior 2K 4MP, 5GHz/2,4GHz, 360°",
+   "v": []
+  },
+  "B0CX23H3G6": {
+   "c": "Robots de cocina",
+   "d": 43,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/51CtpCIXleL._AC_UL320_.jpg",
+   "m": 1322,
+   "op": 104.99,
+   "p": 59.98,
+   "s": "ambas",
+   "t": "2026-12-17T17:31:27.271362+00:00",
+   "title": "Philips 5000 Batidora de Vaso ProBlend Plus, 1200W, vaso de 2L + acc, Negro",
    "v": []
   },
   "B0CX8MQF7R": {
@@ -5572,10 +5574,6 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07KQR9VXG": {
-   "t": "2026-12-16T17:05:55.645833+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07P5K7DQP": {
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5690,6 +5688,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 18
+  "n": 19
  }
 }
