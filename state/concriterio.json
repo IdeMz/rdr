@@ -59,7 +59,7 @@
   "Oficina": "2026-12-16T07:31:00.410751+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
-  "Patinetes": "2026-12-15T14:31:02.122448+00:00",
+  "Patinetes": "2026-12-17T19:41:45.597270+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-15T16:31:03.671716+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T19:41:06.727104+00:00",
+ "next_at": "2026-12-17T20:11:33.410398+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -4563,6 +4563,19 @@
    "title": "Fitpolo Reloj Inteligente Hombre con Llamadas, Whatsapp Notificaciones, 1.85\" Smartwatch Hombre 110 Modos Deportes 3 ATM SpO2/Pulsómetro/Monitor de Sueño Pulsera para iPhone Android",
    "v": []
   },
+  "B0H33GM5KB": {
+   "c": "Patinetes",
+   "d": 19,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/61u-HDHQcYL._AC_UL320_.jpg",
+   "m": 1326,
+   "op": 249.99,
+   "p": 201.87,
+   "s": "ambas",
+   "t": "2026-12-17T19:42:15.309437+00:00",
+   "title": "RCB Hoverboard 8.5\" Todo Terreno, Función de App Control, Estándar de la UE- Bluetooth Integrado con Potente Motor, Monopatín Eléctrico Auto-Equilibrio, Regalo para Adolescentes y Adultos",
+   "v": []
+  },
   "B0H448LDSH": {
    "c": "Televisores",
    "d": 24,
@@ -5555,10 +5568,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00802C26U": {
    "t": "2026-12-17T16:01:10.151129+00:00",
@@ -5620,6 +5630,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0CRV1X4X1",
+   "c": "Patinetes",
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/716dW95rZbL._AC_UL320_.jpg",
+   "n": 240,
+   "op": 209.99,
+   "p": 189.52,
+   "r": 4.3,
+   "t": "2026-12-17T19:41:45.597270+00:00",
+   "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED"
+  },
+  {
    "a": "B0DZ1YS3PV",
    "c": "Limpieza del hogar",
    "e": "🧽",
@@ -5642,18 +5664,6 @@
    "r": 4.5,
    "t": "2026-12-17T17:01:12.051229+00:00",
    "title": "Multimagnesio 7in1 con B6 y D3, 240 capsulas, 4 Meses, Complex de Magnesio"
-  },
-  {
-   "a": "B0CSYHQC44",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/91LmLlIGKIL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 17.99,
-   "p": 13.59,
-   "r": 4.6,
-   "t": "2026-12-17T16:35:37.648797+00:00",
-   "title": "SONGMICS Juego de 3 Cajas de Almacenaje Plegables, 40 x 30 x 24 cm"
   }
  ],
  "store_skip": {
@@ -5685,6 +5695,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 22
+  "n": 23
  }
 }
