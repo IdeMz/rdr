@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-17T10:01:13.898347+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
-  "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
+  "Limpieza del hogar": "2026-12-17T19:01:35.893300+00:00",
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T18:57:38.441731+00:00",
+ "next_at": "2026-12-17T19:30:20.990301+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -231,17 +231,6 @@
    "s": "ofertas",
    "t": "2026-12-13T16:51:29.810667+00:00",
    "title": "STABILO - lápiz de color, acuarela y cera - woody 3 in 1",
-   "v": []
-  },
-  "B000OZEY3A": {
-   "c": "Oficina",
-   "d": 29,
-   "e": "🖊️",
-   "m": 883,
-   "p": 8.99,
-   "s": "busqueda",
-   "t": "2026-12-03T18:46:34.728167+00:00",
-   "title": "Double A 3613630000042 - Pack de 500 hojas papel folio, 80 gr",
    "v": []
   },
   "B000V12E2U": {
@@ -3556,6 +3545,19 @@
    "title": "Purina ONE Bifensis pienso gato Adulto Esterilizado Pollo 1x7,5 kg",
    "v": []
   },
+  "B0DX1XK7ZJ": {
+   "c": "Limpieza del hogar",
+   "d": 35,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71uof+Z5IgL._AC_UL320_.jpg",
+   "m": 1325,
+   "op": 19.99,
+   "p": 12.99,
+   "s": "ambas",
+   "t": "2026-12-17T19:02:06.090933+00:00",
+   "title": "Swiffer Mopa Seco Y Húmedo Kit (1 Mopa, 8 Paños Secos, 3 Paños Húmedos)",
+   "v": []
+  },
   "B0DXDTX47W": {
    "c": "Accesorios de móvil",
    "d": 44,
@@ -5626,6 +5628,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0DZ1YS3PV",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/711a-Xe9hsL._AC_UL320_.jpg",
+   "n": 1700,
+   "op": 15.49,
+   "p": 10.99,
+   "r": 4.7,
+   "t": "2026-12-17T19:01:35.893300+00:00",
+   "title": "Swiffer Plumero Kit Básico (1 Mango, 13 Recambios)"
+  },
+  {
    "a": "B0GP1Z26MD",
    "c": "Suplementos",
    "e": "💊",
@@ -5648,18 +5662,6 @@
    "r": 4.6,
    "t": "2026-12-17T16:35:37.648797+00:00",
    "title": "SONGMICS Juego de 3 Cajas de Almacenaje Plegables, 40 x 30 x 24 cm"
-  },
-  {
-   "a": "B0FC1XB22K",
-   "c": "eReaders",
-   "e": "📖",
-   "img": "https://m.media-amazon.com/images/I/71NyPrTT4AL._AC_UL320_.jpg",
-   "n": 251,
-   "op": 519.99,
-   "p": 364.99,
-   "r": 4.5,
-   "t": "2026-12-17T16:01:10.151129+00:00",
-   "title": "Amazon Kindle Scribe (última generación): más fino, ligero y rápido, con pantalla similar al papel de 11\" y luz frontal; escribe en cuadernos, documentos y libros (32 GB)"
   }
  ],
  "store_skip": {
@@ -5691,6 +5693,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 21
+  "n": 22
  }
 }
