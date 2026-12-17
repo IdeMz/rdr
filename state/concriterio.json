@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
-  "Suplementos": "2026-12-15T12:35:36.295782+00:00",
+  "Suplementos": "2026-12-17T17:01:12.051229+00:00",
   "Tablets": "2026-12-16T18:05:38.404049+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-15T21:15:46.835814+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T17:01:05.044416+00:00",
+ "next_at": "2026-12-17T17:28:13.768139+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2713,17 +2713,6 @@
    "title": "Retos en Familia - Juegos de Mesa para Niños y Adultos - Regalos Originales",
    "v": []
   },
-  "B0CJJ1R4H3": {
-   "c": "Zapatillas",
-   "d": 28,
-   "e": "👟",
-   "m": 879,
-   "p": 30.77,
-   "s": "ofertas",
-   "t": "2026-12-03T16:47:15.740153+00:00",
-   "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
-   "v": []
-  },
   "B0CK1971VB": {
    "c": "Streaming y TV",
    "d": 50,
@@ -3045,6 +3034,19 @@
    "s": "busqueda",
    "t": "2026-12-13T09:31:24.845453+00:00",
    "title": "PLAYMOBIL Action Heroes 71615 Hospital Moderno, con Cuatro Figuras y Equipo médico, Hecho de más del 80% de Materiales reciclados y de Base biológica, Juguetes para niños y niñas a Partir de 4 años",
+   "v": []
+  },
+  "B0D2Y15NJ5": {
+   "c": "Suplementos",
+   "d": 33,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71MDqKKASCL._AC_UL320_.jpg",
+   "m": 1321,
+   "op": 23.95,
+   "p": 16.06,
+   "s": "ambas",
+   "t": "2026-12-17T17:02:04.596441+00:00",
+   "title": "Magnesio Complex 4 en 1 - Citrato, Bisglicinato Quelado, Malato y Taurato",
    "v": []
   },
   "B0D2Z3GGCY": {
@@ -5574,6 +5576,10 @@
    "t": "2026-12-16T17:05:55.645833+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07P5K7DQP": {
+   "t": "2026-12-17T17:01:12.051229+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09KB8GGN1": {
    "t": "2026-12-17T07:01:22.953129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5581,6 +5587,10 @@
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
+  },
+  "B0BBW2CT32": {
+   "t": "2026-12-17T17:01:12.051229+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CN3VDG4T": {
    "t": "2026-12-17T08:30:59.303833+00:00",
@@ -5614,6 +5624,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0GP1Z26MD",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61mzdoZUeaL._AC_UL320_.jpg",
+   "n": 4400,
+   "op": 23.97,
+   "p": 16.99,
+   "r": 4.5,
+   "t": "2026-12-17T17:01:12.051229+00:00",
+   "title": "Multimagnesio 7in1 con B6 y D3, 240 capsulas, 4 Meses, Complex de Magnesio"
+  },
+  {
    "a": "B0CSYHQC44",
    "c": "Organización del hogar",
    "e": "🗃️",
@@ -5644,10 +5666,13 @@
   "pp:45948306726": "2026-12-16T17:05:55.645833+00:00",
   "pp:45948306883": "2026-12-16T21:45:45.780265+00:00",
   "pp:45956991412": "2026-12-17T12:01:10.674654+00:00",
+  "pp:45956991755": "2026-12-17T17:01:12.051229+00:00",
+  "pp:46146892178": "2026-12-17T17:01:12.051229+00:00",
   "pp:46239682341": "2026-12-17T08:30:59.303833+00:00",
   "pp:46239687461": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599139580": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599139820": "2026-12-17T08:30:59.303833+00:00",
+  "pp:46599140033": "2026-12-17T17:01:12.051229+00:00",
   "pp:46599140263": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599140266": "2026-12-16T20:35:43.393497+00:00",
   "pp:46599140269": "2026-12-16T20:35:43.393497+00:00",
@@ -5665,6 +5690,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 17
+  "n": 18
  }
 }
