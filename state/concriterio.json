@@ -31,7 +31,7 @@
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
   "Droguería": "2026-12-16T15:02:04.721755+00:00",
-  "Drones": "2026-12-15T15:31:00.555032+00:00",
+  "Drones": "2026-12-17T08:01:10.288594+00:00",
   "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
   "Fotografía": "2026-12-14T18:45:43.534690+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T07:58:21.953564+00:00",
+ "next_at": "2026-12-17T08:30:29.246259+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2413,6 +2413,19 @@
    "title": "UGREEN Revodok 105 Hub USB C 5 en 1 Adaptador de USB-C a HDMI",
    "v": []
   },
+  "B0BRZYCWKP": {
+   "c": "Drones",
+   "d": 38,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/71-IKlBRL8L._AC_UL320_.jpg",
+   "m": 1303,
+   "op": 59.99,
+   "p": 36.99,
+   "s": "ofertas",
+   "t": "2026-12-17T08:01:40.398943+00:00",
+   "title": "Tomzon Mini Drone para Niños, avión teledirigido con modo de combate, cuadricóptero RC con 24 min de vuelo, protección de hélices 360°, lanzamiento, giros 3D, vuelo circular, mini dron, azul",
+   "v": []
+  },
   "B0BS49D1G5": {
    "c": "Nutrición deportiva",
    "d": 28,
@@ -4702,17 +4715,6 @@
    "title": "Ginour 100Nm Taladro Percutor a Bateria sin escobillas, 21V Atornillador",
    "v": []
   },
-  "B0H97FQXKV": {
-   "c": "Accesorios de coche",
-   "d": 28,
-   "e": "🚗",
-   "m": 861,
-   "p": 23.46,
-   "s": "ambas",
-   "t": "2026-12-03T07:31:28.214314+00:00",
-   "title": "SCOVEE Aspiradora de Mano,Aspiradora de Teclado,26000Pa Fuerza de succión Fuerte con Motor sin Cepillo,4 en 1 portátil sin Cable,2 etapas Mini Aspirateur Fácil Llevar módem (Negro)",
-   "v": []
-  },
   "B0H9LDHYBT": {
    "c": "Accesorios de coche",
    "d": 28,
@@ -5548,10 +5550,6 @@
    "t": "2026-12-16T12:31:03.366818+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CMTQPWQ8": {
-   "t": "2026-12-16T08:01:09.454039+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CPY89WS1": {
    "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5604,6 +5602,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0HFSKPQXY",
+   "c": "Drones",
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/61hcuLebyjL._AC_UL320_.jpg",
+   "n": 76,
+   "op": 99.99,
+   "p": 72.19,
+   "r": 4.3,
+   "t": "2026-12-17T08:01:10.288594+00:00",
+   "title": "Dron FPV con pantalla de 4,3'' en el mando, cámara WiFi de 4K, sistema de evitación de obstáculos, flujo óptico, motor sin escobillas, 20 minutos de vuelo, plegable, para principiantes y adultos"
+  },
+  {
    "a": "B0CL77T86L",
    "c": "Cafeteras",
    "e": "☕",
@@ -5640,6 +5650,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 2
+  "n": 3
  }
 }
