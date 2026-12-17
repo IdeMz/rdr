@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
   "Accesorios de móvil": "2026-12-15T17:31:00.553450+00:00",
   "Accesorios de portátil": "2026-12-13T21:01:08.050245+00:00",
-  "Afeitado y depilación": "2026-12-14T13:50:45.855547+00:00",
+  "Afeitado y depilación": "2026-12-17T08:59:25.088081+00:00",
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-16T16:35:49.040898+00:00",
   "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T08:58:08.479573+00:00",
+ "next_at": "2026-12-17T09:25:59.956605+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1478,17 +1478,6 @@
    "s": "busqueda",
    "t": "2026-12-04T17:01:39.250697+00:00",
    "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo",
-   "v": []
-  },
-  "B085D9M5MP": {
-   "c": "Videojuegos",
-   "d": 29,
-   "e": "🎮",
-   "m": 863,
-   "p": 9.99,
-   "s": "ofertas",
-   "t": "2026-12-03T08:31:52.812069+00:00",
-   "title": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
    "v": []
   },
   "B089NGC4ZZ": {
@@ -4472,6 +4461,19 @@
    "title": "Fairy Poder Sin Remojo Limón Spray Recambio, Vajilla y Cocina, Antigrasa, 500ml (Paquete de 4)",
    "v": []
   },
+  "B0H1CWKZ8J": {
+   "c": "Afeitado y depilación",
+   "d": 43,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/718sTWWFfyL._AC_UL320_.jpg",
+   "m": 1305,
+   "op": 34.99,
+   "p": 19.99,
+   "s": "ambas",
+   "t": "2026-12-17T08:59:59.698367+00:00",
+   "title": "Braun Mini Depiladora Facial para Mujer, FS1005, Blanco",
+   "v": []
+  },
   "B0H1QGSTRV": {
    "c": "Droguería",
    "d": 45,
@@ -5671,6 +5673,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 4
+  "n": 5
  }
 }
