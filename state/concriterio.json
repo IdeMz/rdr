@@ -82,12 +82,12 @@
   "Textil hogar": "2026-12-15T21:15:46.835814+00:00",
   "Videojuegos": "2026-12-16T17:35:36.837484+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
-  "eReaders": "2026-12-12T13:01:10.367794+00:00"
+  "eReaders": "2026-12-17T16:01:10.151129+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T15:56:26.964955+00:00",
+ "next_at": "2026-12-17T16:31:10.078439+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2917,6 +2917,19 @@
    "title": "SYMYNELEC Cámara de Vigilancia WiFi Interior 2K 4MP, 5GHz/2,4GHz, 360°",
    "v": []
   },
+  "B0CX8MQF7R": {
+   "c": "eReaders",
+   "d": 45,
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/51pmm0EECYL._AC_UL320_.jpg",
+   "m": 1319,
+   "op": 299.99,
+   "p": 164.0,
+   "s": "busqueda",
+   "t": "2026-12-17T16:02:57.298373+00:00",
+   "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
+   "v": []
+  },
   "B0CX91BJWG": {
    "c": "Almacenamiento",
    "d": 10,
@@ -3045,17 +3058,6 @@
    "s": "busqueda",
    "t": "2026-12-16T08:31:28.854069+00:00",
    "title": "Dunlop Pelotas de pádel Team Padel, 3 pelotas",
-   "v": []
-  },
-  "B0D3JFVGFV": {
-   "c": "Auriculares",
-   "d": 46,
-   "e": "🎧",
-   "m": 877,
-   "p": 49.0,
-   "s": "busqueda",
-   "t": "2026-12-03T15:46:34.150098+00:00",
-   "title": "Beats Solo Buds Auriculares inalámbricos - Gris tormenta",
    "v": []
   },
   "B0D412FWZH": {
@@ -5554,6 +5556,10 @@
  },
  "problem": {},
  "rejected": {
+  "B00802C26U": {
+   "t": "2026-12-17T16:01:10.151129+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00KVGRZ6A": {
    "t": "2026-12-17T11:31:08.968131+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5610,16 +5616,16 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
-   "a": "B0BY2R4BHW",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/910YMvnTh5L._AC_UL320_.jpg",
-   "n": 613,
-   "op": 499.0,
-   "p": 399.0,
-   "r": 4.3,
-   "t": "2026-12-17T12:31:23.784414+00:00",
-   "title": "ASUS ProArt PA279CRV - Monitor USB-C Profesional 4K IPS de 27\""
+   "a": "B0FC1XB22K",
+   "c": "eReaders",
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/71NyPrTT4AL._AC_UL320_.jpg",
+   "n": 251,
+   "op": 519.99,
+   "p": 364.99,
+   "r": 4.5,
+   "t": "2026-12-17T16:01:10.151129+00:00",
+   "title": "Amazon Kindle Scribe (última generación): más fino, ligero y rápido, con pantalla similar al papel de 11\" y luz frontal; escribe en cuadernos, documentos y libros (32 GB)"
   }
  ],
  "store_skip": {
@@ -5649,6 +5655,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 15
+  "n": 16
  }
 }

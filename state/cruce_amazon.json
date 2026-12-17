@@ -7873,28 +7873,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "45626822243": {
-   "ean": "194644270452",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Eufy Omni C28 15000Pa LiDAR friegasuelos autovaciado autolimpieza 5200mAh compatible con Alexa y Google Robot aspirador",
-   "pp_drop": 48,
-   "pp_median": 837.95,
-   "pp_price": 431.95,
-   "t": "2026-12-03T15:46:02.165845+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "eufy C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa",
-     "eufy Anker C28 Omni Robot Aspirador y fregasuelos, HydroJet 15.000 Pa,Blanco",
-     "Anker eufy Omni E25 Robot Aspirador y fregador 20.000 Pa, Negro"
-    ]
-   }
-  },
   "45626822264": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -8807,11 +8785,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "952317 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1086212 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 37,
    "pp_median": 114.95,
    "pp_price": 71.95,
-   "t": "2026-12-17T07:01:22.953129+00:00",
+   "t": "2026-12-17T16:01:10.151129+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12406,7 +12384,7 @@
    "pp_drop": 46,
    "pp_median": 290.94,
    "pp_price": 155.94,
-   "t": "2026-12-15T15:31:00.555032+00:00",
+   "t": "2026-12-17T16:01:10.151129+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12808,5 +12786,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T15:31:03.653746+00:00"
+ "updated": "2026-12-17T16:01:10.151129+00:00"
 }
