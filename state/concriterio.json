@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-16T20:45:48.759193+00:00",
-  "Juegos de mesa": "2026-12-15T18:01:15.375956+00:00",
+  "Juegos de mesa": "2026-12-17T10:01:13.898347+00:00",
   "Juguetes": "2026-12-13T09:30:53.538297+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T09:59:46.543926+00:00",
+ "next_at": "2026-12-17T10:27:02.347132+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2573,17 +2573,6 @@
    "title": "Oral-B Centro de Salud Bucal + Cepillo de Dientes Eléctrico Pro 1, Blanco",
    "v": []
   },
-  "B0C78G8ZPR": {
-   "c": "Maquillaje",
-   "d": 36,
-   "e": "💄",
-   "m": 865,
-   "p": 2.68,
-   "s": "ambas",
-   "t": "2026-12-03T09:31:29.081548+00:00",
-   "title": "essence MÁSCARA WITHOUT LIMITS EXTREME LENGTHENING & VOLUME, de larga duración, dar volumen, Ultranegro, alargar (13ml)",
-   "v": []
-  },
   "B0C9873PMZ": {
    "c": "Componentes PC",
    "d": 14,
@@ -2724,6 +2713,19 @@
    "s": "busqueda",
    "t": "2026-12-14T15:47:20.847186+00:00",
    "title": "Levoit LVAC200 Aspiradora sin Cable, Anti-Enredos, 4 en 1, Ligero, Blanco",
+   "v": []
+  },
+  "B0CHZ523X6": {
+   "c": "Juegos de mesa",
+   "d": 35,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71Z2xYjFsRL._AC_UL320_.jpg",
+   "m": 1308,
+   "op": 29.99,
+   "p": 19.49,
+   "s": "ofertas",
+   "t": "2026-12-17T10:01:45.852949+00:00",
+   "title": "Retos en Familia - Juegos de Mesa para Niños y Adultos - Regalos Originales",
    "v": []
   },
   "B0CJJ1R4H3": {
@@ -5688,6 +5690,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 6
+  "n": 7
  }
 }
