@@ -10905,7 +10905,7 @@
    "pp_drop": 30,
    "pp_median": 413.95,
    "pp_price": 289.95,
-   "t": "2026-12-15T20:45:43.113225+00:00",
+   "t": "2026-12-17T21:01:14.026417+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11402,28 +11402,6 @@
    "t": "2026-12-12T06:35:32.088438+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599143170": {
-   "ean": "6942711310655",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Huawei MatePad Air 12 WiFi 12GB/256GB Azul Claro M-Pencil Pro OLED PaperMatte 144Hz 12 pulgadas",
-   "pp_drop": 29,
-   "pp_median": 990.95,
-   "pp_price": 703.95,
-   "t": "2026-12-03T20:45:44.281191+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "HUAWEI MatePad 11.5 S 2026 Tablet 2.8K Pantalla PaperMatte Ultranítida,Gris",
-     "HUAWEI MatePad Air Tablet 12\" PaperMatte con Teclado Magnético M-Pencil Pro",
-     "HUAWEI MatePad 12 X 2025 Tablet, 12'' Pantalla PaperMatte Ultraclara, Verde"
-    ]
-   }
   },
   "46599143346": {
    "ahorro_vs_amazon": 29,
@@ -12704,5 +12682,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T20:31:17.726617+00:00"
+ "updated": "2026-12-17T21:01:14.026417+00:00"
 }
