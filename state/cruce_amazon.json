@@ -2096,6 +2096,13 @@
     ]
    }
   },
+  "4242003862070": {
+   "a": "B09P5CSXXN",
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "title": "SIEMENS TE653M11RW EQ. 6 Plus Marca",
+   "v": 3,
+   "via": "ean"
+  },
   "4242003927786": {
    "a": "B0GZL6RZ7Z",
    "t": "2026-11-17T23:05:21.933104+00:00",
@@ -3668,6 +3675,13 @@
    "a": "B09ZLS5L29",
    "t": "2026-12-11T10:30:56.959118+00:00",
    "title": "SteelSeries Arctis Nova Pro - Cascos Xbox Con Cable - Audio alta res - Audio espacio 360° - GameDAC Gen 2 - Micro ClearCast Gen 2 - Xbox, PC, PS5, PS4, Switch 2",
+   "v": 3,
+   "via": "ean"
+  },
+  "5707119043212": {
+   "a": "B0966VYKG3",
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "title": "SteelSeries Aerox 3 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Core 8500 DPI - Snow",
    "v": 3,
    "via": "ean"
   },
@@ -6638,6 +6652,13 @@
    "a": "B0CXY22YM4",
    "t": "2026-12-04T18:01:09.774593+00:00",
    "title": "Samsung Altavoz HW-LS60D/ZF Bluetooth y Q-Symphony",
+   "v": 3,
+   "via": "ean"
+  },
+  "8806095524641": {
+   "a": "B0D4R7CDYT",
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "title": "Samsung - Pantalla para PC ViewFinity S60D de 27 Pulgadas, 100 Hz, Panel IPS, QHD (2560 x 1440), 5 ms, reclinable, orientable, Giratorio, Interruptor automático",
    "v": 3,
    "via": "ean"
   },
@@ -10727,6 +10748,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599139856": {
+   "ahorro_vs_amazon": -68,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 25.5,
+   "amz_title": "SteelSeries Aerox 3 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Core 8500 DPI - Snow",
+   "asin": "B0966VYKG3",
+   "disponible": true,
+   "ean": "5707119043212",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 25.50 frente a 42.96",
+   "name": "SteelSeries Aerox 3 (2022) Snow 8500 DPI RGB Blanco 6 botones USB 59 g Ratón gaming",
+   "pp_drop": 32,
+   "pp_median": 63.19,
+   "pp_price": 42.96,
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599139905": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -10813,6 +10854,26 @@
    "t": "2026-12-15T21:45:42.133568+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "46599140033": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 345.94,
+   "amz_title": "Samsung - Pantalla para PC ViewFinity S60D de 27 Pulgadas, 100 Hz, Panel IPS, QHD (2560 x 1440), 5 ms, reclinable, orientable, Giratorio, Interruptor automático",
+   "asin": "B0D4R7CDYT",
+   "disponible": true,
+   "ean": "8806095524641",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (345.94)",
+   "name": "Samsung S60D Negro 27 pulgadas 2K IPS 100Hz 5ms Monitor",
+   "pp_drop": 22,
+   "pp_median": 353.95,
+   "pp_price": 275.95,
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599140242": {
    "ahorro_vs_amazon": -6,
@@ -12801,16 +12862,36 @@
    "t": "2026-12-15T17:01:25.571862+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "47041355843": {
+   "ahorro_vs_amazon": 5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 776.99,
+   "amz_title": "SIEMENS TE653M11RW EQ. 6 Plus Marca",
+   "asin": "B09P5CSXXN",
+   "disponible": true,
+   "ean": "4242003862070",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 894.95 en PowerPlanet, pero en Amazon suele estar a 776.99",
+   "name": "Cafetera Superautomática Siemens EQ.6 plus s300 1,7L con Molinillo Plata TE653M11RW",
+   "pp_drop": 18,
+   "pp_median": 894.95,
+   "pp_price": 734.95,
+   "t": "2026-12-17T05:50:29.547001+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-17T05:35:23.346087+00:00",
+ "night_at": "2026-12-17T05:50:29.547001+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
+  "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 25,
-  "pvpr_inflado": 8,
+  "oferta_real": 26,
+  "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T05:35:23.346087+00:00"
+ "updated": "2026-12-17T05:50:29.547001+00:00"
 }
