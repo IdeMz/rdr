@@ -50,7 +50,7 @@
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-14T20:45:45.409218+00:00",
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
-  "Menaje de cocina": "2026-12-15T11:30:57.758047+00:00",
+  "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
   "Monitores": "2026-12-14T13:20:47.016305+00:00",
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T10:27:02.347132+00:00",
+ "next_at": "2026-12-17T10:57:35.549795+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3123,17 +3123,6 @@
    "title": "BISSELL Little Green Aspiradora de Agua Tapicería 340W 4098N",
    "v": []
   },
-  "B0D72LSDMD": {
-   "c": "Jardín",
-   "d": 12,
-   "e": "🌱",
-   "m": 866,
-   "p": 69.95,
-   "s": "ofertas",
-   "t": "2026-12-03T10:01:36.493302+00:00",
-   "title": "tectake® Conjunto Muebles Jardín Exterior de Mesa de Bistró y 2 Sillas, Plegables, Tapas Antideslizantes, Mesa y Sillas Terraza Estilo Retro con Estructura de Acero, Ideal Balcones Pequeños - Crema",
-   "v": []
-  },
   "B0D7MMF6HW": {
    "c": "Colchones y almohadas",
    "d": 32,
@@ -3210,6 +3199,19 @@
    "s": "ofertas",
    "t": "2026-12-07T07:01:46.953231+00:00",
    "title": "Asmodee Monkey Palace: Un Juego de Mesa de Lego, Juego Divertido",
+   "v": []
+  },
+  "B0D9B67WJS": {
+   "c": "Menaje de cocina",
+   "d": 42,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/61tm054DWcL._AC_UL320_.jpg",
+   "m": 1309,
+   "op": 16.99,
+   "p": 9.79,
+   "s": "ambas",
+   "t": "2026-12-17T10:31:30.739574+00:00",
+   "title": "TATAY Porta Embutidos Fresh 17x3,2x25,2 cm Set de 4 Estándar Apilable",
    "v": []
   },
   "B0D9C3P46P": {
@@ -5690,6 +5692,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 7
+  "n": 8
  }
 }
