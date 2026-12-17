@@ -72,7 +72,7 @@
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Ropa de abrigo": "2026-12-17T08:30:59.303833+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
-  "Salud": "2026-12-13T12:05:32.957266+00:00",
+  "Salud": "2026-12-17T09:31:03.530365+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T09:29:35.155857+00:00",
+ "next_at": "2026-12-17T09:59:46.543926+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -383,6 +383,19 @@
    "s": "ofertas",
    "t": "2026-12-12T07:01:48.988375+00:00",
    "title": "Amazon Basics Bolso Bandolera Estilo Funda para Cuerpo de Cámara SLR y Objetivo, Correa Desmontable, Impermeable, Antiimpactos, Acolchado, Sólido, Bolsillo para Accesorios - Negro, 17,5 x 16 x 23 cm",
+   "v": []
+  },
+  "B00B80JEGC": {
+   "c": "Salud",
+   "d": 15,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/71yW+qFE8RL._AC_UL320_.jpg",
+   "m": 1307,
+   "op": 19.99,
+   "p": 16.9,
+   "s": "ambas",
+   "t": "2026-12-17T09:31:30.467074+00:00",
+   "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
    "v": []
   },
   "B00EBIGSBW": {
@@ -5675,6 +5688,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 5
+  "n": 6
  }
 }
