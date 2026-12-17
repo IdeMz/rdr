@@ -3695,6 +3695,13 @@
    "title": "SteelSeries Rival 3 Wireless Gen 2 - Raton Gaming - 2,4GHz y Bluetooth - Sensor óptico TrueMove Air de 18000 dpi - Durabilidad de 60 M de clics - Ligero - Desli",
    "via": "ean"
   },
+  "5707119062947": {
+   "a": "B0DWFSLF8R",
+   "t": "2026-12-17T04:05:28.144340+00:00",
+   "title": "SteelSeries Apex Pro – Teclado Gaming Magnético Mini con Switches OmniPoint 3.0, Actuación Ajustable, Features Exclusivas Rapid Trigger + Rapid Tap + Quickset, ",
+   "v": 3,
+   "via": "ean"
+  },
   "5715063064993": {
    "a": "B00ZOOKDU4",
    "t": "2026-12-12T16:15:46.534119+00:00",
@@ -9243,6 +9250,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46239682320": {
+   "ahorro_vs_amazon": -11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 138.24,
+   "amz_title": "SteelSeries Apex Pro – Teclado Gaming Magnético Mini con Switches OmniPoint 3.0, Actuación Ajustable, Features Exclusivas Rapid Trigger + Rapid Tap + Quickset, ",
+   "asin": "B0DWFSLF8R",
+   "disponible": true,
+   "ean": "5707119062947",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 138.24 frente a 153.95",
+   "name": "SteelSeries Apex Pro Mini Gen 3 Magnetic-mechanical RGB Negro 60% Teclado gaming mecánico",
+   "pp_drop": 41,
+   "pp_median": 258.95,
+   "pp_price": 153.95,
+   "t": "2026-12-17T04:05:28.144340+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239682349": {
    "ahorro_vs_amazon": -50,
    "amz_low30": 49.99,
@@ -9346,22 +9373,22 @@
    "veredicto": "sin_precio"
   },
   "46239685093": {
-   "ahorro_vs_amazon": 24,
+   "ahorro_vs_amazon": 28,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 59.51,
+   "amz_price": 58.39,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "24 % por debajo del habitual en Amazon (59.51)",
+   "lista": "to_verify",
+   "motivo": "28 % por debajo del habitual en Amazon (58.39)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
-   "pp_drop": 48,
+   "pp_drop": 51,
    "pp_median": 85.95,
-   "pp_price": 44.95,
-   "t": "2026-12-16T04:20:26.537377+00:00",
+   "pp_price": 41.95,
+   "t": "2026-12-17T04:05:28.144340+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12343,6 +12370,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46853995973": {
+   "ahorro_vs_amazon": 30,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 699.99,
+   "amz_title": "Razer Iskur V2 - Silla para Gamers con Soporte Lumbar adaptativo (Cojines de Espuma de Alta Densidad, Cuero sintético de Calidad EPU, Reposabrazos 4D) Negro",
+   "asin": "B0CL9T5BSH",
+   "disponible": true,
+   "ean": "8886419354932",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "30 % por debajo del habitual en Amazon (699.99)",
+   "name": "Silla Gaming Razer Iskur V2 NewGen Negro/Gris Claro Cuero Reposabrazos 4D 136kg",
+   "pp_drop": 39,
+   "pp_median": 798.95,
+   "pp_price": 487.94,
+   "t": "2026-12-17T04:05:28.144340+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46853995979": {
    "ean": "6977728948683",
    "lista": "candidates",
@@ -12588,14 +12635,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T02:50:29.354614+00:00",
+ "night_at": "2026-12-17T04:05:28.144340+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
-  "no_esta": 22,
-  "oferta_real": 24,
+  "no_esta": 18,
+  "oferta_real": 18,
   "pvpr_inflado": 7,
-  "sin_precio": 8
+  "sin_precio": 6
  },
- "updated": "2026-12-17T02:50:29.354614+00:00"
+ "updated": "2026-12-17T04:05:28.144340+00:00"
 }
