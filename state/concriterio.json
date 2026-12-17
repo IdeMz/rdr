@@ -39,7 +39,7 @@
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
   "Gatos": "2026-12-17T11:31:08.968131+00:00",
   "Grandes electrodomésticos": "2026-12-16T21:45:45.780265+00:00",
-  "Herramientas": "2026-12-16T10:01:08.765250+00:00",
+  "Herramientas": "2026-12-17T18:31:07.895629+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
   "Iluminación": "2026-12-16T15:31:01.211861+00:00",
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T18:29:30.552995+00:00",
+ "next_at": "2026-12-17T18:57:38.441731+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3298,17 +3298,6 @@
    "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h",
    "v": []
   },
-  "B0DDY4LY35": {
-   "c": "Barras de sonido",
-   "d": 36,
-   "e": "🎶",
-   "m": 882,
-   "p": 17.99,
-   "s": "ambas",
-   "t": "2026-12-03T18:17:50.994783+00:00",
-   "title": "Trust Liro Barra de Sonido PC 12W, Soundbar con Iluminación LED, Negro",
-   "v": []
-  },
   "B0DF84JPCW": {
    "c": "Monitores",
    "d": 24,
@@ -3773,6 +3762,19 @@
    "s": "ambas",
    "t": "2026-12-05T14:31:27.143640+00:00",
    "title": "Cecotec Cafetera Express para Espresso y Cappuccino y Café Frío Cafelizzia ColdBrew Essential. 20 Bares, Sistema ColdBrew, Pantalla Táctil, Vaporizador, Calientatazas, Depósito Agua 1,5L Extraible",
+   "v": []
+  },
+  "B0F8HWGNV7": {
+   "c": "Herramientas",
+   "d": 23,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/71aurNmbjIL._AC_UL320_.jpg",
+   "m": 1324,
+   "op": 59.99,
+   "p": 46.29,
+   "s": "ofertas",
+   "t": "2026-12-17T18:31:41.078054+00:00",
+   "title": "Martillo perforador rotativo inalámbrico de 21 V, juego de destornilladores inalámbricos sin escobillas con 2 baterías de 2000 mAh, portabrocas de 3/8 pulgadas, par de torsión 21+3",
    "v": []
   },
   "B0F8NY642L": {
@@ -4791,17 +4793,6 @@
    "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
    "v": []
   },
-  "B0HCTBBS6G": {
-   "c": "Decoración navideña",
-   "d": 40,
-   "e": "🎄",
-   "m": 881,
-   "p": 18.04,
-   "s": "ofertas",
-   "t": "2026-12-03T18:02:49.379789+00:00",
-   "title": "Cortina Luces Navidad Exterior Cortina Luces de Navidad Exterior Balcon 10M 400 LED Luz navidad Cascada Interior Adornos Navideños Decoración Home Decoration Guirnalda Christmas Light Hogar",
-   "v": []
-  },
   "B0HDRZZGVJ": {
    "c": "Drones",
    "d": 53,
@@ -5623,6 +5614,10 @@
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
   },
+  "B0H9WYKXL1": {
+   "t": "2026-12-17T18:31:07.895629+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
@@ -5696,6 +5691,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 20
+  "n": 21
  }
 }
