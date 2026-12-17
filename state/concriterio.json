@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
   "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
-  "Decoración navideña": "2026-12-15T18:45:45.560751+00:00",
+  "Decoración navideña": "2026-12-17T11:01:17.987980+00:00",
   "Deportes de equipo": "2026-12-16T11:31:01.681148+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-14T10:47:48.214157+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T10:57:35.549795+00:00",
+ "next_at": "2026-12-17T11:28:13.146051+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1378,14 +1378,15 @@
   },
   "B07YFR5FJF": {
    "c": "Decoración navideña",
-   "d": 35,
+   "d": 50,
    "e": "🎄",
    "img": "https://m.media-amazon.com/images/I/91XeQ9wKHjL._AC_UL320_.jpg",
-   "m": 1186,
+   "m": 1310,
    "op": 199.95,
-   "p": 129.95,
-   "s": "busqueda",
-   "t": "2026-12-13T10:01:34.838491+00:00",
+   "p": 99.95,
+   "pa": 129.95,
+   "s": "ambas",
+   "t": "2026-12-17T11:01:53.432593+00:00",
    "title": "PURE LIVING INTERIOR DESIGN Árbol de Navidad Artificial, 180 cm, Mezcla de PE y PVC, Sin Luces LED",
    "v": []
   },
@@ -2163,17 +2164,6 @@
    "s": "ofertas",
    "t": "2026-12-16T12:04:01.708115+00:00",
    "title": "Anker 511 Nano 3 Cargador USB-C GAN 30W Carga Rapida",
-   "v": []
-  },
-  "B0B7BPKW8Y": {
-   "c": "Cafeteras",
-   "d": 17,
-   "e": "☕",
-   "m": 867,
-   "p": 99.0,
-   "s": "busqueda",
-   "t": "2026-12-03T10:31:21.235013+00:00",
-   "title": "AEG Cafetera Espresso Manual, EC6-1-6ST, 15 Bares",
    "v": []
   },
   "B0B87X42R1": {
@@ -5639,30 +5629,6 @@
    "r": 4.5,
    "t": "2026-12-17T08:30:59.303833+00:00",
    "title": "Chaqueta polar hombre cálida con 3 bolsillos"
-  },
-  {
-   "a": "B0HFSKPQXY",
-   "c": "Drones",
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/61hcuLebyjL._AC_UL320_.jpg",
-   "n": 76,
-   "op": 99.99,
-   "p": 72.19,
-   "r": 4.3,
-   "t": "2026-12-17T08:01:10.288594+00:00",
-   "title": "Dron FPV con pantalla de 4,3'' en el mando, cámara WiFi de 4K, sistema de evitación de obstáculos, flujo óptico, motor sin escobillas, 20 minutos de vuelo, plegable, para principiantes y adultos"
-  },
-  {
-   "a": "B0CL77T86L",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/71FyMBhjXNL._AC_UL320_.jpg",
-   "n": 560,
-   "op": 113.99,
-   "p": 74.0,
-   "r": 4.5,
-   "t": "2026-12-17T07:31:04.205159+00:00",
-   "title": "De'Longhi Dolce Gusto Genio S EDG226.A, Máquina de Café en Cápsulas, Incluye 3 Paquetes de Cápsulas, Diseño Compacto, Tamaño de Bebida Ajustable, Depósito de Agua Extraíble de 0,8L, 1600 W, Gris"
   }
  ],
  "store_skip": {
@@ -5692,6 +5658,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 8
+  "n": 9
  }
 }
