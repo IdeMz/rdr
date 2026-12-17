@@ -5113,6 +5113,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6976233674148": {
+   "a": "B0D3RDDP93",
+   "t": "2026-12-17T04:50:24.403049+00:00",
+   "title": "Mova S10 Robot Aspirador y Fregasuelos, 7000Pa Succión",
+   "v": 3,
+   "via": "ean"
+  },
   "6976297860006": {
    "a": "",
    "t": "2026-11-30T15:31:05.461872+00:00",
@@ -8369,7 +8376,7 @@
    "veredicto": "oferta_real"
   },
   "45956991967": {
-   "ahorro_vs_amazon": -5,
+   "ahorro_vs_amazon": 5,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 84.06,
@@ -8379,14 +8386,14 @@
    "ean": "649528921611",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 84.06 frente a 87.95",
+   "motivo": "antes 116.95 en PowerPlanet, pero en Amazon suele estar a 84.06",
    "name": "Crucial CT8G4SFRA32AT DDR4 8GB 1x8GB 3200MHz CL22 SO-DIMM Memoria RAM",
-   "pp_drop": 25,
+   "pp_drop": 32,
    "pp_median": 116.95,
-   "pp_price": 87.95,
-   "t": "2026-12-15T05:35:25.576816+00:00",
+   "pp_price": 79.94,
+   "t": "2026-12-17T04:50:24.403049+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "45992962773": {
    "ahorro_vs_amazon": 17,
@@ -11871,7 +11878,7 @@
    "pp_drop": 28,
    "pp_median": 177.95,
    "pp_price": 129.0,
-   "t": "2026-12-15T04:35:36.028724+00:00",
+   "t": "2026-12-17T04:50:24.403049+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12322,6 +12329,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46772243427": {
+   "ahorro_vs_amazon": 31,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 232.99,
+   "amz_title": "Mova S10 Robot Aspirador y Fregasuelos, 7000Pa Succión",
+   "asin": "B0D3RDDP93",
+   "disponible": true,
+   "ean": "6976233674148",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "31 % por debajo del habitual en Amazon (232.99)",
+   "name": "Dreame Mova S10 Blanco",
+   "pp_drop": 27,
+   "pp_median": 219.95,
+   "pp_price": 159.9,
+   "t": "2026-12-17T04:50:24.403049+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46772243521": {
    "ahorro_vs_amazon": -49,
    "amz_low30": null,
@@ -12743,14 +12770,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T04:35:18.733771+00:00",
+ "night_at": "2026-12-17T04:50:24.403049+00:00",
  "resumen": {
-  "amazon_mas_barato": 27,
+  "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 22,
-  "pvpr_inflado": 7,
+  "oferta_real": 23,
+  "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-17T04:35:18.733771+00:00"
+ "updated": "2026-12-17T04:50:24.403049+00:00"
 }
