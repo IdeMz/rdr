@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T14:58:52.675355+00:00",
+ "next_at": "2026-12-17T15:11:11.780792+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1949,17 +1949,6 @@
    "s": "busqueda",
    "t": "2026-12-08T09:31:54.617946+00:00",
    "title": "d'alba Loción Solar Tonificante Waterfull SPF50+PA++++ de Trufa Blanca italiana, Crema Solar Teñida con Filtros UV Veganos, Loción Solar Brillante e iluminadora, Skincare Coreano",
-   "v": []
-  },
-  "B09DVHVXYG": {
-   "c": "Robots de cocina",
-   "d": 40,
-   "e": "🥣",
-   "m": 875,
-   "p": 119.99,
-   "s": "busqueda",
-   "t": "2026-12-03T14:46:41.614621+00:00",
-   "title": "Batidora Amasadora 8.5L 2000W Facelle Amasadora de Pan Para Repostería",
    "v": []
   },
   "B09FL1QBTM": {
@@ -5561,7 +5550,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00KVGRZ6A": {
    "t": "2026-12-17T11:31:08.968131+00:00",
@@ -5577,10 +5569,6 @@
   },
   "B0CN3VDG4T": {
    "t": "2026-12-17T08:30:59.303833+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DG3TJ356": {
-   "t": "2026-12-16T14:31:03.782615+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGKSS989": {
