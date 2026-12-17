@@ -63,7 +63,7 @@
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-15T16:31:03.671716+00:00",
-  "Perros": "2026-12-14T10:44:03.596419+00:00",
+  "Perros": "2026-12-17T15:31:03.653746+00:00",
   "Portátiles": "2026-12-15T15:01:19.155414+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-16T08:30:59.546212+00:00",
@@ -87,12 +87,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T15:25:44.463414+00:00",
- "offer": {
-  "a": "B09PV7LM3T",
-  "m": 1564,
-  "t": "2026-12-17T15:15:44.463414+00:00"
- },
+ "next_at": "2026-12-17T15:56:26.964955+00:00",
+ "offer": null,
  "posted": {
   "9790781261": {
    "c": "Perfumes",
@@ -1500,6 +1496,19 @@
    "s": "busqueda",
    "t": "2026-12-04T17:01:39.250697+00:00",
    "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo",
+   "v": []
+  },
+  "B087MJ6B9J": {
+   "c": "Perros",
+   "d": 15,
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/61qWOAKGxpL._AC_UL320_.jpg",
+   "m": 1318,
+   "op": 38.22,
+   "p": 32.49,
+   "s": "ofertas",
+   "t": "2026-12-17T15:31:42.132689+00:00",
+   "title": "MjAMjAM - comida húmeda premium para perros - pura carne disfrute - delicioso puro caballo, paquete de 6 (6 x 800 g), sin cereales con carne extra",
    "v": []
   },
   "B089NGC4ZZ": {
@@ -3073,17 +3082,6 @@
    "s": "ambas",
    "t": "2026-12-12T20:17:16.448617+00:00",
    "title": "Dreamzie - Edredón Cama 150 y 135 - Acolchado Ligero 220x240cm - 300 gsm",
-   "v": []
-  },
-  "B0D5DJFDBQ": {
-   "c": "Limpieza del hogar",
-   "d": 31,
-   "e": "🧽",
-   "m": 876,
-   "p": 89.98,
-   "s": "ofertas",
-   "t": "2026-12-03T15:16:43.291269+00:00",
-   "title": "BISSELL Little Green Aspiradora de Agua Tapicería 340W 4098N",
    "v": []
   },
   "B0D7MMF6HW": {
@@ -5554,13 +5552,14 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KVGRZ6A": {
    "t": "2026-12-17T11:31:08.968131+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07C6WQL1N": {
+   "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07KQR9VXG": {
@@ -5570,6 +5569,10 @@
   "B09KB8GGN1": {
    "t": "2026-12-17T07:01:22.953129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09PV7LM3T": {
+   "t": "2026-12-17T15:31:03.653746+00:00",
+   "why": "descartada a mano"
   },
   "B0CN3VDG4T": {
    "t": "2026-12-17T08:30:59.303833+00:00",
@@ -5607,18 +5610,6 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
-   "a": "B09PV7LM3T",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/51QYaZSsjWL._AC_UL320_.jpg",
-   "n": 6600,
-   "op": 49.0,
-   "p": 33.49,
-   "r": 4.3,
-   "t": "2026-12-17T13:01:14.476810+00:00",
-   "title": "Expedition Acadia"
-  },
-  {
    "a": "B0BY2R4BHW",
    "c": "Monitores",
    "e": "🖥️",
@@ -5629,18 +5620,6 @@
    "r": 4.3,
    "t": "2026-12-17T12:31:23.784414+00:00",
    "title": "ASUS ProArt PA279CRV - Monitor USB-C Profesional 4K IPS de 27\""
-  },
-  {
-   "a": "B0738K7PFB",
-   "c": "Gatos",
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/51wh5j3GQQL._AC_UL320_.jpg",
-   "n": 665,
-   "op": 14.99,
-   "p": 12.76,
-   "r": 4.6,
-   "t": "2026-12-17T11:31:08.968131+00:00",
-   "title": "Schesir Comida Seca para Gatos Esterilizados con Jamón - 1500 gr"
   }
  ],
  "store_skip": {
@@ -5663,13 +5642,13 @@
   "pp:46599145208": "2026-12-16T21:45:45.780265+00:00"
  },
  "summary_day": "2026-12-16",
- "tg_offset": 511048304,
+ "tg_offset": 511048305,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 14
+  "n": 15
  }
 }

@@ -7091,19 +7091,19 @@
    "ahorro_vs_amazon": 41,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 56.15,
+   "amz_price": 56.11,
    "amz_title": "IMILab KW 66 Reloj Inteligente TFT de 1.28 '', IP68 Pantalla táctil a Prueba de Agua Monitor de sueño Entrenamiento Rastreador de Ejercicios Podómetro con notif",
    "asin": "B08H8HW1H7",
    "disponible": true,
    "ean": "6971085310497",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "41 % por debajo del habitual en Amazon (56.15)",
+   "motivo": "41 % por debajo del habitual en Amazon (56.11)",
    "name": "Imilab KW66 Negro 1,28 pulgadas TFT 30 días IP68 Smartwatch",
    "pp_drop": 55,
    "pp_median": 73.96,
    "pp_price": 32.95,
-   "t": "2026-12-15T14:01:12.578364+00:00",
+   "t": "2026-12-17T15:31:03.653746+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8016,26 +8016,6 @@
    "t": "2026-12-04T06:20:41.803148+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "45948306723": {
-   "ahorro_vs_amazon": 47,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 54.97,
-   "amz_title": "Endgame Gear XM2 8k Ratón Gaming con Cable",
-   "asin": "B0DG5YKCDT",
-   "disponible": true,
-   "ean": "4251442511203",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "47 % por debajo del habitual en Amazon (54.97)",
-   "name": "Endgame Gear XM2 8k 30000 DPI 51,5g 6 botones Ratón gaming",
-   "pp_drop": 53,
-   "pp_median": 61.95,
-   "pp_price": 28.96,
-   "t": "2026-12-03T15:15:44.086356+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "45948306726": {
    "ahorro_vs_amazon": 27,
@@ -11665,7 +11645,7 @@
    "pp_drop": 52,
    "pp_median": 61.95,
    "pp_price": 29.95,
-   "t": "2026-12-15T14:01:12.578364+00:00",
+   "t": "2026-12-17T15:31:03.653746+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -12175,26 +12155,6 @@
    "t": "2026-12-16T06:20:25.900887+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46599144995": {
-   "ahorro_vs_amazon": -11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 35.98,
-   "amz_title": "JVC Auriculares Inalambricos Bluetooth | 27 Horas de batería | Ultraligero | Auriculares Bluetooth Cancelación Ruido y Modo Corte de Viento | Resistente al Sudo",
-   "asin": "B0D4DYCL3B",
-   "disponible": true,
-   "ean": "4975769480317",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 35.98 frente a 39.95",
-   "name": "Auriculares JVC TWS Bluetooth 27h Blanco HA-A30T2-W-U",
-   "pp_drop": 58,
-   "pp_median": 95.95,
-   "pp_price": 39.95,
-   "t": "2026-12-03T13:45:43.147414+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599144997": {
    "ahorro_vs_amazon": 24,
@@ -12848,5 +12808,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T13:31:01.191197+00:00"
+ "updated": "2026-12-17T15:31:03.653746+00:00"
 }
