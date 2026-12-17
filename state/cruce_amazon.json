@@ -3311,6 +3311,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "5030937125380": {
+   "a": "B0HC4FMHPV",
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "title": "F1 25 Standard Edition PS5 | Videojuegos | Castellano + EA SPORTS UFC 5 Standard Edition PS5 | Videojuegos | Castellano",
+   "v": 3,
+   "via": "ean"
+  },
   "5030943125466": {
    "a": "",
    "t": "2026-11-17T19:45:42.626266+00:00",
@@ -3445,6 +3452,13 @@
    "a": "B0DB5G5QC5",
    "t": "2026-11-16T16:15:49.892288+00:00",
    "title": "Logitech Ergo M575S ratón con trackball inalámbrico",
+   "via": "ean"
+  },
+  "5099206123465": {
+   "a": "B0DBZGCQHX",
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "title": "Logitech G Pro 2 Lightspeed Ratón Inalámbrico Gamer, Negro",
+   "v": 3,
    "via": "ean"
   },
   "5099206124745": {
@@ -6794,6 +6808,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8886419334897": {
+   "a": "B0FCMHHCYZ",
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "title": "Razer Cobra Pokémon Edition - Ratón de Juego Ligero con Cable - Sensor 8500 dpi - 58g - Interruptores ópticos de ratón 3th Gen - Iluminación Chroma - Speedflex ",
+   "v": 3,
+   "via": "ean"
+  },
   "8886419354253": {
    "a": "B09DD5LMVD",
    "t": "2026-12-09T11:01:14.488074+00:00",
@@ -9270,6 +9291,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239682341": {
+   "ahorro_vs_amazon": 15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 102.52,
+   "amz_title": "Logitech G Pro 2 Lightspeed Ratón Inalámbrico Gamer, Negro",
+   "asin": "B0DBZGCQHX",
+   "disponible": true,
+   "ean": "5099206123465",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "15 % por debajo del habitual en Amazon (102.52)",
+   "name": "Logitech G Pro 2 Lightspeed 32000 DPI RGB Negro 8 botones 80 g Ratón gaming inalámbrico",
+   "pp_drop": 37,
+   "pp_median": 137.95,
+   "pp_price": 86.95,
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239682349": {
    "ahorro_vs_amazon": -50,
    "amz_low30": 49.99,
@@ -10579,6 +10620,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599139820": {
+   "ahorro_vs_amazon": 15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 39.99,
+   "amz_title": "Razer Cobra Pokémon Edition - Ratón de Juego Ligero con Cable - Sensor 8500 dpi - 58g - Interruptores ópticos de ratón 3th Gen - Iluminación Chroma - Speedflex ",
+   "asin": "B0FCMHHCYZ",
+   "disponible": true,
+   "ean": "8886419334897",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "15 % por debajo del habitual en Amazon (39.99)",
+   "name": "Razer Cobra Pokémon Kanto Starters Edition Negro/Amarillo 6 botones USB RGB 58 g Ratón gaming",
+   "pp_drop": 49,
+   "pp_median": 66.95,
+   "pp_price": 33.95,
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599139841": {
    "ahorro_vs_amazon": 32,
    "amz_low30": null,
@@ -11216,6 +11277,26 @@
    "t": "2026-12-16T01:50:24.250672+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46599142380": {
+   "ahorro_vs_amazon": 34,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 46.89,
+   "amz_title": "F1 25 Standard Edition PS5 | Videojuegos | Castellano + EA SPORTS UFC 5 Standard Edition PS5 | Videojuegos | Castellano",
+   "asin": "B0HC4FMHPV",
+   "disponible": true,
+   "ean": "5030937125380",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "34 % por debajo del habitual en Amazon (46.89)",
+   "name": "EA Sports F1 25 - PlayStation 5",
+   "pp_drop": 47,
+   "pp_median": 58.95,
+   "pp_price": 30.95,
+   "t": "2026-12-17T04:20:26.442409+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599142511": {
    "ean": "4711148598682",
@@ -12635,14 +12716,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T04:05:28.144340+00:00",
+ "night_at": "2026-12-17T04:20:26.442409+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 18,
+  "oferta_real": 21,
   "pvpr_inflado": 7,
   "sin_precio": 6
  },
- "updated": "2026-12-17T04:05:28.144340+00:00"
+ "updated": "2026-12-17T04:20:26.442409+00:00"
 }
