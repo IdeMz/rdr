@@ -68,7 +68,7 @@
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
   "Pádel y raqueta": "2026-12-16T08:30:59.546212+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
-  "Relojes": "2026-12-14T20:15:43.892150+00:00",
+  "Relojes": "2026-12-17T13:01:14.476810+00:00",
   "Robots de cocina": "2026-12-12T17:45:44.474341+00:00",
   "Ropa de abrigo": "2026-12-17T08:30:59.303833+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T13:00:12.516136+00:00",
+ "next_at": "2026-12-17T13:30:31.787198+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -153,6 +153,19 @@
    "s": "ofertas",
    "t": "2026-12-07T16:36:05.053358+00:00",
    "title": "REXEL IB410086 - Calculadora de sobremesa IBICO 212 X color blanco/azul",
+   "v": []
+  },
+  "B000EI8596": {
+   "c": "Relojes",
+   "d": 29,
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/61rCkwYqG-L._AC_UL320_.jpg",
+   "m": 1314,
+   "op": 129.0,
+   "p": 91.66,
+   "s": "busqueda",
+   "t": "2026-12-17T13:01:46.455918+00:00",
+   "title": "Men's Watch",
    "v": []
   },
   "B000EPYLGU": {
@@ -1055,17 +1068,6 @@
    "s": "ofertas",
    "t": "2026-12-12T15:48:08.525506+00:00",
    "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
-   "v": []
-  },
-  "B07H9B7D8F": {
-   "c": "Perfumes",
-   "d": 34,
-   "e": "🌸",
-   "m": 871,
-   "p": 19.55,
-   "s": "ambas",
-   "t": "2026-12-03T12:32:57.061541+00:00",
-   "title": "Jennifer Lopez Live Eau De Parfum Spray, 100ml Fine Fragrance from an Approved Stockist",
    "v": []
   },
   "B07HZ3MB19": {
@@ -5603,6 +5605,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B09PV7LM3T",
+   "c": "Relojes",
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/51QYaZSsjWL._AC_UL320_.jpg",
+   "n": 6600,
+   "op": 49.0,
+   "p": 33.49,
+   "r": 4.3,
+   "t": "2026-12-17T13:01:14.476810+00:00",
+   "title": "Expedition Acadia"
+  },
+  {
    "a": "B0BY2R4BHW",
    "c": "Monitores",
    "e": "🖥️",
@@ -5651,6 +5665,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 11
+  "n": 12
  }
 }
