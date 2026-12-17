@@ -7780,11 +7780,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1564052 bytes; 38 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1214597 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-16T18:05:38.404049+00:00",
+   "t": "2026-12-17T00:20:27.332522+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -7836,26 +7836,6 @@
      "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
     ]
    }
-  },
-  "45524178908": {
-   "ahorro_vs_amazon": 6,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 42.99,
-   "amz_title": "Polar H9 Sensor de Frecuencia Cardíaca Bluetooth y ANT+",
-   "asin": "B08411DQ96",
-   "disponible": true,
-   "ean": "0725882053929",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 57.45 en PowerPlanet, pero en Amazon suele estar a 42.99",
-   "name": "Polar H9 ANT+ M-XXL Negro para el pecho",
-   "pp_drop": 29,
-   "pp_median": 57.45,
-   "pp_price": 40.52,
-   "t": "2026-12-03T00:05:24.450919+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "45626822241": {
    "ahorro_vs_amazon": null,
@@ -9333,32 +9313,6 @@
     ]
    }
   },
-  "46217685799": {
-   "ean": "6948052903440",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Panel de Botones PXN CB1 RGB 7 efectos 184x144x78,5mm Negro",
-   "pp_drop": 26,
-   "pp_median": 100.95,
-   "pp_price": 74.95,
-   "t": "2026-12-03T00:05:24.450919+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, "
-    ],
-    "modelo": [
-     "PXN CB1 Button Box - Panel Lateral para Volante, Controlador Auxiliar ETS2 - Solo PC | +19 Botones, ",
-     "Cocoarm Caja de Botones Sim Racing, 30 Teclas Programables, 184mm",
-     "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Alumini"
-    ],
-    "nombre": [
-     "Plyisty Caja De Botones CB1 Racing, Control De Conducción Simulada Con 19 Botones, 30 Opciones Progr",
-     "Halearo RGB Racing Control Box Simulator con Teclas Programables para PC"
-    ]
-   }
-  },
   "46239681324": {
    "ean": "6978099570053",
    "lista": "candidates",
@@ -10772,11 +10726,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1336697 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1215240 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 138.94,
    "pp_price": 100.95,
-   "t": "2026-12-16T18:05:38.404049+00:00",
+   "t": "2026-12-17T00:20:27.332522+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12876,7 +12830,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-16T23:50:44.312745+00:00",
+ "night_at": "2026-12-17T00:20:27.332522+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -12885,5 +12839,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-16T23:50:44.312745+00:00"
+ "updated": "2026-12-17T00:20:27.332522+00:00"
 }
