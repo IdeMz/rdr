@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-13T17:20:46.583968+00:00",
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
-  "Gatos": "2026-12-15T10:35:43.863810+00:00",
+  "Gatos": "2026-12-17T11:31:08.968131+00:00",
   "Grandes electrodomésticos": "2026-12-16T21:45:45.780265+00:00",
   "Herramientas": "2026-12-16T10:01:08.765250+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T11:28:13.146051+00:00",
+ "next_at": "2026-12-17T11:58:47.002899+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -730,17 +730,6 @@
    "s": "ambas",
    "t": "2026-12-05T18:07:12.638807+00:00",
    "title": "Purina Gourmet Perle Delicias en Salsa, Comida Húmeda para Gato con Pollo y Buey, 60 sobres de 85g",
-   "v": []
-  },
-  "B01MUGZN2D": {
-   "c": "Bricolaje",
-   "d": 16,
-   "e": "🪛",
-   "m": 868,
-   "p": 73.14,
-   "s": "ambas",
-   "t": "2026-12-03T11:01:41.838292+00:00",
-   "title": "Amig - Escalera Plegable con 5 peldaños - Fabricado en Aluminio - Medida de Peldaños Pequeños: 28 cm x 8 cm - Medida de Peldaño Grande: 25 cm x 25 cm x 28 cm - Uso Doméstico - Carga Máxima: 150 kg",
    "v": []
   },
   "B01MYDNDXZ": {
@@ -3562,6 +3551,19 @@
    "title": "bugatti 321-auc30 Botas de forro fríoHombre",
    "v": []
   },
+  "B0DWT5XL24": {
+   "c": "Gatos",
+   "d": 27,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/71w0mJlPYtL._AC_UL320_.jpg",
+   "m": 1311,
+   "op": 48.1,
+   "p": 35.26,
+   "s": "ambas",
+   "t": "2026-12-17T11:31:45.690668+00:00",
+   "title": "Purina ONE Bifensis pienso gato Adulto Esterilizado Pollo 1x7,5 kg",
+   "v": []
+  },
   "B0DXDTX47W": {
    "c": "Accesorios de móvil",
    "d": 44,
@@ -5543,16 +5545,12 @@
  },
  "problem": {},
  "rejected": {
+  "B00KVGRZ6A": {
+   "t": "2026-12-17T11:31:08.968131+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07KQR9VXG": {
    "t": "2026-12-16T17:05:55.645833+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B093TCR6BM": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B09478LJ2L": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09KB8GGN1": {
@@ -5567,18 +5565,6 @@
    "t": "2026-12-17T08:30:59.303833+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CPY89WS1": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0D2LHYF8V": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0D962CNSQ": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DG3TJ356": {
    "t": "2026-12-16T14:31:03.782615+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5589,10 +5575,6 @@
   },
   "B0DLGNT4V3": {
    "t": "2026-12-16T17:35:36.837484+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DT9YT8YG": {
-   "t": "2026-12-16T11:31:01.681148+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DTTNGTP7": {
@@ -5619,16 +5601,16 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
-   "a": "B0BLNRYSF1",
-   "c": "Ropa de abrigo",
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/614mAeDlmkL._AC_UL320_.jpg",
-   "n": 935,
-   "op": 34.99,
-   "p": 27.99,
-   "r": 4.5,
-   "t": "2026-12-17T08:30:59.303833+00:00",
-   "title": "Chaqueta polar hombre cálida con 3 bolsillos"
+   "a": "B0738K7PFB",
+   "c": "Gatos",
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/51wh5j3GQQL._AC_UL320_.jpg",
+   "n": 665,
+   "op": 14.99,
+   "p": 12.76,
+   "r": 4.6,
+   "t": "2026-12-17T11:31:08.968131+00:00",
+   "title": "Schesir Comida Seca para Gatos Esterilizados con Jamón - 1500 gr"
   }
  ],
  "store_skip": {
@@ -5658,6 +5640,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 9
+  "n": 10
  }
 }
