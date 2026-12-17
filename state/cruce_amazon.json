@@ -2954,6 +2954,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4713294237934": {
+   "a": "B0F36GXKC7",
+   "t": "2026-12-17T05:10:31.374604+00:00",
+   "title": "G.skill Flare X5 F5-6000j2836g32gx2-Fx5 Memoria 64 Gb 2 X 32 Gb Ddr5 6000 Mt/s 288-Pin Dimm (g.skill Ddr5 64gb Pc 6000 Cl28 [2x32gb] 64-Gx2-Fx5 Flare",
+   "v": 3,
+   "via": "ean"
+  },
   "4713436150800": {
    "a": "B0BVLRFFWQ",
    "t": "2026-11-13T21:15:42.495405+00:00",
@@ -7623,27 +7630,6 @@
     ]
    }
   },
-  "45368123293": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Corsair Sabre v2 Pro - Ratón inalámbrico Ultraligero para Juegos FPS, 33.000 dpi, Peso de 36 g, Hyper-Polling 8000 Hz, interruptores mecánicos, duración inalámb",
-   "asin": "B0FKJ2J2R8",
-   "disponible": true,
-   "ean": "0840440498193",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Corsair Sabre Pro V2 Ultralight Wireless 2,4 GHz 6 botones RGB 36 g Ratón gaming inalámbrico",
-   "pista": "1819478 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 29,
-   "pp_median": 100.95,
-   "pp_price": 71.95,
-   "t": "2026-12-03T05:09:24.362697+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45368123297": {
    "ahorro_vs_amazon": -126,
    "amz_low30": null,
@@ -7872,11 +7858,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2181519 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2249789 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-16T23:05:20.682588+00:00",
+   "t": "2026-12-17T05:10:31.374604+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8333,6 +8319,26 @@
      "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar"
     ]
    }
+  },
+  "45956991755": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2290.0,
+   "amz_title": "G.skill Flare X5 F5-6000j2836g32gx2-Fx5 Memoria 64 Gb 2 X 32 Gb Ddr5 6000 Mt/s 288-Pin Dimm (g.skill Ddr5 64gb Pc 6000 Cl28 [2x32gb] 64-Gx2-Fx5 Flare",
+   "asin": "B0F36GXKC7",
+   "disponible": true,
+   "ean": "4713294237934",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (2290.00)",
+   "name": "G.Skill Flare X5 DDR5-6000 CL28 2x32GB AMD EXPO DIMM Memoria RAM",
+   "pp_drop": 18,
+   "pp_median": 2225.95,
+   "pp_price": 1834.95,
+   "t": "2026-12-17T05:10:31.374604+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45956991775": {
    "ahorro_vs_amazon": null,
@@ -9612,11 +9618,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1512366 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1612303 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.99,
    "pp_price": 195.0,
-   "t": "2026-12-16T23:05:20.682588+00:00",
+   "t": "2026-12-17T05:10:31.374604+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12770,14 +12776,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T04:50:24.403049+00:00",
+ "night_at": "2026-12-17T05:10:31.374604+00:00",
  "resumen": {
   "amazon_mas_barato": 26,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-17T04:50:24.403049+00:00"
+ "updated": "2026-12-17T05:10:31.374604+00:00"
 }
