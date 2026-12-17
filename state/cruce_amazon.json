@@ -8872,11 +8872,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Panasonic EW-DJ66 Blanco inalámbrico 60 min Irrigador oral",
-   "pista": "994799 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1073863 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 41,
    "pp_median": 120.95,
    "pp_price": 71.95,
-   "t": "2026-12-16T18:35:41.250449+00:00",
+   "t": "2026-12-17T00:50:26.317435+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9186,26 +9186,6 @@
    "t": "2026-12-10T00:35:25.263388+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46186036317": {
-   "ahorro_vs_amazon": -12,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 45.5,
-   "amz_title": "Princess Raclette y Parrilla de Piedra, 43 x 30 cm, 1200 W, para 8 Personas",
-   "asin": "B00P8VIN64",
-   "disponible": true,
-   "ean": "8712836319950",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 45.50 frente a 50.95",
-   "name": "Princess Oval Stone Grill & Raclette Party 1200W 8 personas Negro 162720",
-   "pp_drop": 27,
-   "pp_median": 70.11,
-   "pp_price": 50.95,
-   "t": "2026-12-03T00:35:41.002214+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46186036335": {
    "ahorro_vs_amazon": -4,
@@ -12329,26 +12309,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46680832680": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 359.99,
-   "amz_title": "TCL Proyector A1s MTV, 600 lúmenes ISO, proyector portátil 1080P, Licencia de Netflix, WiFi y Bluetooth, 30.000 Horas de Vida útil, Enfoque automático",
-   "asin": "B0FPM1PJ58",
-   "disponible": true,
-   "ean": "4894461807454",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 359.99 frente a 358.95",
-   "name": "Proyector TCL A1S 1080p Full HD 600 Lúmenes ISO LCD LED Google TV Autoenfoque",
-   "pp_drop": 18,
-   "pp_median": 438.95,
-   "pp_price": 358.95,
-   "t": "2026-12-03T00:35:41.002214+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46693747132": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -12830,7 +12790,7 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T00:20:27.332522+00:00",
+ "night_at": "2026-12-17T00:50:26.317435+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
@@ -12839,5 +12799,5 @@
   "pvpr_inflado": 7,
   "sin_precio": 8
  },
- "updated": "2026-12-17T00:20:27.332522+00:00"
+ "updated": "2026-12-17T00:50:26.317435+00:00"
 }
