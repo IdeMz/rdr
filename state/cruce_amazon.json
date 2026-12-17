@@ -6227,6 +6227,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8592978583910": {
+   "a": "B0GLFCL68L",
+   "t": "2026-12-17T04:35:18.733771+00:00",
+   "title": "AMD Epyc 9555P - Procesador 3,2 Ghz 256 Mb L3, W129019983 (256 Mb L3)",
+   "v": 3,
+   "via": "ean"
+  },
   "8592978595500": {
    "a": "",
    "t": "2026-11-17T14:01:04.582833+00:00",
@@ -8151,22 +8158,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45956991089": {
-   "ahorro_vs_amazon": 18,
+   "ahorro_vs_amazon": 19,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 57.0,
+   "amz_price": 57.72,
    "amz_title": "Fellowes - Smart Suites Plus - Soporte Elevador para Monitor y Portátil, Ajustable a 3 Alturas - Ajusta la Pantalla a la Altura de los Ojos para Prevenir Malas ",
    "asin": "B001DJ9JEK",
    "disponible": true,
    "ean": "0043859529759",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (57.00)",
+   "motivo": "19 % por debajo del habitual en Amazon (57.72)",
    "name": "Elevador de monitor Fellowes Premium Monitor Riser Plus Certificación FIRA",
    "pp_drop": 40,
    "pp_median": 77.95,
    "pp_price": 46.95,
-   "t": "2026-12-15T04:20:32.765129+00:00",
+   "t": "2026-12-17T04:35:18.733771+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9846,7 +9853,7 @@
    "pp_drop": 35,
    "pp_median": 164.95,
    "pp_price": 107.99,
-   "t": "2026-12-15T04:20:32.765129+00:00",
+   "t": "2026-12-17T04:35:18.733771+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10557,6 +10564,26 @@
    "t": "2026-12-11T05:50:30.288238+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46599139580": {
+   "ahorro_vs_amazon": 25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 5354.85,
+   "amz_title": "AMD Epyc 9555P - Procesador 3,2 Ghz 256 Mb L3, W129019983 (256 Mb L3)",
+   "asin": "B0GLFCL68L",
+   "disponible": true,
+   "ean": "8592978583910",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "25 % por debajo del habitual en Amazon (5354.85)",
+   "name": "AMD EPYC 9555P 64 Núcleos Socket SP5 Tray",
+   "pp_drop": 18,
+   "pp_median": 4884.95,
+   "pp_price": 4008.95,
+   "t": "2026-12-17T04:35:18.733771+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599139698": {
    "ahorro_vs_amazon": null,
@@ -12716,14 +12743,14 @@
    "veredicto": "amazon_mas_barato"
   }
  },
- "night_at": "2026-12-17T04:20:26.442409+00:00",
+ "night_at": "2026-12-17T04:35:18.733771+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 21,
+  "oferta_real": 22,
   "pvpr_inflado": 7,
   "sin_precio": 6
  },
- "updated": "2026-12-17T04:20:26.442409+00:00"
+ "updated": "2026-12-17T04:35:18.733771+00:00"
 }
