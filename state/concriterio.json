@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
-  "Monitores": "2026-12-14T13:20:47.016305+00:00",
+  "Monitores": "2026-12-17T12:31:23.784414+00:00",
   "Muebles": "2026-12-15T20:45:43.113225+00:00",
   "Móviles": "2026-12-16T14:58:16.039466+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T12:28:40.495670+00:00",
+ "next_at": "2026-12-17T13:00:12.516136+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3616,17 +3616,6 @@
    "title": "SwitchBot Lock Ultra, Cerradura Inteligente WiFi con Teclado De Pantalla Táctil, Huella Dactilar, Cerradura Electrónica con Batería Recargable, Compatible con Cilindro Europeo, Matter/Alexa/Google",
    "v": []
   },
-  "B0F1N2K3QW": {
-   "c": "Proyectores",
-   "d": 38,
-   "e": "📽️",
-   "m": 870,
-   "p": 218.49,
-   "s": "ofertas",
-   "t": "2026-12-03T12:01:57.908938+00:00",
-   "title": "【Google TV Oficial】HAPPRUN Smart Proyector Google TV, Soporte 4K, Proyector Full HD Nativo con Dolby Audio, WiFi6 Bluetooth5.2 Projector Cine en Casa, Control de Voz, con Netflix, Prime Video, Youtube",
-   "v": []
-  },
   "B0F1YWFNBT": {
    "c": "Monitores",
    "d": 23,
@@ -3881,6 +3870,19 @@
    "s": "busqueda",
    "t": "2026-12-14T13:21:25.760228+00:00",
    "title": "ASUS ROG Strix XG32UCWG - Monitor OLED Gaming 4K 165Hz de 32\"",
+   "v": []
+  },
+  "B0FHL1P65V": {
+   "c": "Monitores",
+   "d": 35,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71T5zpfXsIL._AC_UL320_.jpg",
+   "m": 1313,
+   "op": 339.99,
+   "p": 219.99,
+   "s": "busqueda",
+   "t": "2026-12-17T12:31:57.057849+00:00",
+   "title": "Lenovo Monitor Gaming Legion 27U‑10 27\" 4K UHD (160Hz, IPS, 0.5ms, HDR10, G‑Sync Compatible, FreeSync Premium, HDMI 2.1, ergonómico) – Negro Azabache",
    "v": []
   },
   "B0FJ8JD13T": {
@@ -5561,10 +5563,6 @@
    "t": "2026-12-17T07:01:22.953129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0C69H1X49": {
-   "t": "2026-12-16T12:31:03.366818+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CN3VDG4T": {
    "t": "2026-12-17T08:30:59.303833+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5605,6 +5603,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B0BY2R4BHW",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/910YMvnTh5L._AC_UL320_.jpg",
+   "n": 613,
+   "op": 499.0,
+   "p": 399.0,
+   "r": 4.3,
+   "t": "2026-12-17T12:31:23.784414+00:00",
+   "title": "ASUS ProArt PA279CRV - Monitor USB-C Profesional 4K IPS de 27\""
+  },
+  {
    "a": "B0738K7PFB",
    "c": "Gatos",
    "e": "🐱",
@@ -5641,6 +5651,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 10
+  "n": 11
  }
 }
