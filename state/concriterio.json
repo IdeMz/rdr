@@ -10,7 +10,7 @@
   "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
   "Auriculares": "2026-12-15T19:45:48.461481+00:00",
   "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
-  "Baño": "2026-12-13T19:31:10.101003+00:00",
+  "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-16T11:31:01.681148+00:00",
   "Bolsos y carteras": "2026-12-16T10:31:01.317092+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T20:25:44.624195+00:00",
+ "next_at": "2026-12-17T21:00:26.568961+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -398,17 +398,6 @@
    "s": "ambas",
    "t": "2026-12-17T09:31:30.467074+00:00",
    "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
-   "v": []
-  },
-  "B00EBIGSBW": {
-   "c": "Lego",
-   "d": 25,
-   "e": "🧱",
-   "m": 886,
-   "p": 29.9,
-   "s": "ofertas",
-   "t": "2026-12-03T20:16:35.767666+00:00",
-   "title": "LEGO City Hormigonera 60478",
    "v": []
   },
   "B00GSLVV7G": {
@@ -3417,6 +3406,19 @@
    "title": "Kinderkraft Patinete Solis a Partir de 5 años, Patinete para niños de hasta 100 kg, Patinete, Freno de Acero",
    "v": []
   },
+  "B0DR8QQSWK": {
+   "c": "Baño",
+   "d": 34,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/61UbPcRephL._AC_UL320_.jpg",
+   "m": 1327,
+   "op": 29.99,
+   "p": 19.93,
+   "s": "ambas",
+   "t": "2026-12-17T20:31:52.445055+00:00",
+   "title": "JUPPLIES Estanteria Baño sobre Inodoro (47×26×153 cm) – Mueble Baño Auxiliar de 3 Niveles de Metal con Patas Regulables y Soporte Antivuelco, Organizador para Toallas, Lavadora o WC - Blanco",
+   "v": []
+  },
   "B0DS2B3P2B": {
    "c": "Fotografía",
    "d": 22,
@@ -5557,10 +5559,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00802C26U": {
    "t": "2026-12-17T16:01:10.151129+00:00",
@@ -5622,6 +5621,18 @@
  "renew_day": "2026-12-17",
  "reserve": [
   {
+   "a": "B07KC4T4SB",
+   "c": "Baño",
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/518GrpIzJLL._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 59.99,
+   "p": 42.99,
+   "r": 4.5,
+   "t": "2026-12-17T20:31:17.726617+00:00",
+   "title": "WOLTU Mueble Bajo Lavabo con 2 Puertas, 60 x 30 x 60 cm, Blanco"
+  },
+  {
    "a": "B0CRV1X4X1",
    "c": "Patinetes",
    "e": "🛴",
@@ -5644,18 +5655,6 @@
    "r": 4.7,
    "t": "2026-12-17T19:01:35.893300+00:00",
    "title": "Swiffer Plumero Kit Básico (1 Mango, 13 Recambios)"
-  },
-  {
-   "a": "B0GP1Z26MD",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61mzdoZUeaL._AC_UL320_.jpg",
-   "n": 4400,
-   "op": 23.97,
-   "p": 16.99,
-   "r": 4.5,
-   "t": "2026-12-17T17:01:12.051229+00:00",
-   "title": "Multimagnesio 7in1 con B6 y D3, 240 capsulas, 4 Meses, Complex de Magnesio"
   }
  ],
  "store_skip": {
@@ -5687,6 +5686,6 @@
  },
  "x_copy": {
   "day": "2026-12-17",
-  "n": 23
+  "n": 24
  }
 }
