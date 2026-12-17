@@ -2339,6 +2339,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4549292168037": {
+   "a": "B08CMQX13F",
+   "t": "2026-12-17T06:35:21.400818+00:00",
+   "title": "Canon Objetivo RF 100-500mm F4.5-7.1L IS USM - Lente Zoom Teleobjetivo Serie L, Ideal en Viaje y Naturaleza, Ligero, AF de Motores USM y estabilizador óptico 5 ",
+   "v": 3,
+   "via": "ean"
+  },
   "4549292238457": {
    "a": "B0DG8LLL9N",
    "t": "2026-11-26T10:30:55.810022+00:00",
@@ -9173,7 +9180,7 @@
    "pp_drop": 26,
    "pp_median": 92.95,
    "pp_price": 68.95,
-   "t": "2026-12-15T05:35:25.576816+00:00",
+   "t": "2026-12-17T06:35:21.400818+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10076,6 +10083,26 @@
      "QD - Cable adaptador USB compatible con Plantronics QD (desconexión rápida), auriculares con cable a"
     ]
    }
+  },
+  "46256205369": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2799.2,
+   "amz_title": "Canon Objetivo RF 100-500mm F4.5-7.1L IS USM - Lente Zoom Teleobjetivo Serie L, Ideal en Viaje y Naturaleza, Ligero, AF de Motores USM y estabilizador óptico 5 ",
+   "asin": "B08CMQX13F",
+   "disponible": true,
+   "ean": "4549292168037",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 8 % por debajo del habitual en Amazon (2799.20)",
+   "name": "Canon RF 100-500mm F4.5-7.1L IS USM Objetivo fotográfico",
+   "pp_drop": 14,
+   "pp_median": 3004.95,
+   "pp_price": 2577.95,
+   "t": "2026-12-17T06:35:21.400818+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
   },
   "46256205588": {
    "ahorro_vs_amazon": 18,
@@ -12939,14 +12966,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-17T06:20:30.392678+00:00",
+ "night_at": "2026-12-17T06:35:21.400818+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
-  "dudoso": 0,
+  "dudoso": 1,
   "no_esta": 18,
   "oferta_real": 27,
   "pvpr_inflado": 9,
   "sin_precio": 7
  },
- "updated": "2026-12-17T06:20:30.392678+00:00"
+ "updated": "2026-12-17T06:35:21.400818+00:00"
 }
