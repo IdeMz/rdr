@@ -7683,24 +7683,24 @@
    "veredicto": "pvpr_inflado"
   },
   "45403214460": {
-   "ahorro_vs_amazon": 8,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 255.99,
+   "amz_price": 261.04,
    "amz_title": "Razer BlackShark V3 Pro - Auriculares inalámbricos para Esports con cancelación Activa de Ruido (ANC) - Diafragmas 50mm - Micrófono extraíble - Wireless 2,4GHz ",
    "asin": "B0F93SPR88",
    "disponible": true,
    "ean": "8887910061176",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 312.95 en PowerPlanet, pero en Amazon suele estar a 255.99",
+   "motivo": "10 % por debajo del habitual en Amazon (261.04)",
    "name": "Razer BlackShark V3 Pro Diadema ANC Bluetooth 5.3 70h Auriculares gaming inalámbricos",
    "pp_drop": 25,
    "pp_median": 312.95,
    "pp_price": 234.95,
-   "t": "2026-12-15T23:50:33.135486+00:00",
+   "t": "2026-12-18T00:20:30.181733+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "45410578654": {
    "ahorro_vs_amazon": 7,
@@ -9564,7 +9564,7 @@
    "pp_drop": 29,
    "pp_median": 160.95,
    "pp_price": 113.95,
-   "t": "2026-12-15T23:50:33.135486+00:00",
+   "t": "2026-12-18T00:20:30.181733+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12633,14 +12633,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T00:05:22.671295+00:00",
+ "night_at": "2026-12-18T00:20:30.181733+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 28,
-  "pvpr_inflado": 9,
+  "oferta_real": 29,
+  "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-18T00:05:22.671295+00:00"
+ "updated": "2026-12-18T00:20:30.181733+00:00"
 }
