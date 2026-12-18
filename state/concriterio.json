@@ -56,7 +56,7 @@
   "Muebles": "2026-12-18T08:58:18.797821+00:00",
   "Móviles": "2026-12-18T18:45:49.019755+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
-  "Oficina": "2026-12-16T07:31:00.410751+00:00",
+  "Oficina": "2026-12-18T20:45:51.812257+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
   "Patinetes": "2026-12-17T19:41:45.597270+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T20:44:44.284270+00:00",
+ "next_at": "2026-12-18T21:15:40.647398+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2327,19 +2327,6 @@
    "title": "Tapo L930-10 -Tiras LED Adhesivas Wi-Fi, 2x5M, RGBW Multicolor 1000 lúmenes",
    "v": []
   },
-  "B0BF8RBDFR": {
-   "c": "Auriculares",
-   "d": 31,
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/71GatowlE+L._AC_UY218_.jpg",
-   "m": 918,
-   "op": 25.99,
-   "p": 18.04,
-   "s": "ofertas",
-   "t": "2026-12-04T20:41:12.584012+00:00",
-   "title": "DOQAUS auriculares inalambricos diadema Con App,Negro",
-   "v": []
-  },
   "B0BG463JTZ": {
    "c": "Organización del hogar",
    "d": 41,
@@ -4212,6 +4199,19 @@
    "title": "CeraVe, Fluido Protector Invisible Hidratante SPF50, UVB + UVA, 50 ml",
    "v": []
   },
+  "B0G4W7Q1F3": {
+   "c": "Oficina",
+   "d": 25,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/613gzRFNqSL._AC_UL320_.jpg",
+   "m": 1362,
+   "op": 79.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-18T20:46:25.246043+00:00",
+   "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
+   "v": []
+  },
   "B0G64ZJ5MQ": {
    "c": "Aspiradoras",
    "d": 48,
@@ -5736,6 +5736,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0DMN4FHQG",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71vc32QiTcL._AC_UL320_.jpg",
+   "n": 5700,
+   "op": 54.99,
+   "p": 46.74,
+   "r": 4.6,
+   "t": "2026-12-18T20:45:51.812257+00:00",
+   "title": "VASAGLE Escritorio con 2 Estantes, Estructura de Acero"
+  },
+  {
    "a": "B00JWJ7HG0",
    "c": "Relojes",
    "e": "🕰️",
@@ -5782,6 +5794,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 28
+  "n": 29
  }
 }
