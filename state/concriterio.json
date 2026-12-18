@@ -54,7 +54,7 @@
   "Mochilas y maletas": "2026-12-18T13:01:31.888834+00:00",
   "Monitores": "2026-12-17T12:31:23.784414+00:00",
   "Muebles": "2026-12-18T08:58:18.797821+00:00",
-  "Móviles": "2026-12-16T14:58:16.039466+00:00",
+  "Móviles": "2026-12-18T18:45:49.019755+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
   "Oficina": "2026-12-16T07:31:00.410751+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T18:43:50.685583+00:00",
+ "next_at": "2026-12-18T19:13:37.963099+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -153,19 +153,6 @@
    "s": "busqueda",
    "t": "2026-12-17T13:01:46.455918+00:00",
    "title": "Men's Watch",
-   "v": []
-  },
-  "B000EPYLGU": {
-   "c": "Zapatillas",
-   "d": 26,
-   "e": "👟",
-   "img": "https://m.media-amazon.com/images/I/61VMzXeEAML._AC_UL320_.jpg",
-   "m": 913,
-   "op": 60.0,
-   "p": 44.7,
-   "s": "ofertas",
-   "t": "2026-12-04T18:32:59.201490+00:00",
-   "title": "Champion CVO - Zapatillas Mujer",
    "v": []
   },
   "B000FNFSPY": {
@@ -4784,6 +4771,19 @@
    "title": "FOSMET Nuevo Reloj Inteligente Hombre con ECG/HRV/BMI, Android iOS Negro",
    "v": []
   },
+  "B0H6XHDKSH": {
+   "c": "Móviles",
+   "d": 37,
+   "e": "📱",
+   "img": "https://m.media-amazon.com/images/I/61lf0oTxCEL._AC_UY218_.jpg",
+   "m": 1357,
+   "op": 899.9,
+   "p": 569.9,
+   "s": "ofertas",
+   "t": "2026-12-18T18:46:58.638691+00:00",
+   "title": "POCO F9 Pro, Smartphone 12+256, Verde, batería de 6330mAh, carga de 100 W",
+   "v": []
+  },
   "B0H87PQQ73": {
    "c": "Fitness en casa",
    "d": 44,
@@ -5016,19 +5016,6 @@
    "s": "ofertas",
    "t": "2026-12-05T20:37:34.163410+00:00",
    "title": "ThermoMaven P1 Termómetro para Carne Inalámbrico con Base y Pantalla Gris",
-   "v": []
-  },
-  "B0HMC1WDDH": {
-   "c": "Proyectores",
-   "d": 33,
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/81o1UTz8t+L._AC_UY218_.jpg",
-   "m": 914,
-   "op": 399.99,
-   "p": 269.99,
-   "s": "ofertas",
-   "t": "2026-12-04T18:36:57.916580+00:00",
-   "title": "Proyector 4K 2500 ANSI Gira 360 °, Official Apps, Bluetooth Proyectores",
    "v": []
   },
   "B0HMZNWPWW": {
@@ -5684,6 +5671,10 @@
    "t": "2026-12-18T15:46:06.174051+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DGJDQP2N": {
+   "t": "2026-12-18T18:45:49.019755+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5720,10 +5711,6 @@
    "t": "2026-12-18T08:58:18.797821+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0H9WYKXL1": {
-   "t": "2026-12-17T18:31:07.895629+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HNMZHTV4": {
    "t": "2026-12-12T15:45:46.472520+00:00",
    "why": "alta hace 29 dias"
@@ -5754,18 +5741,6 @@
    "r": 4.6,
    "t": "2026-12-18T16:15:49.591402+00:00",
    "title": "Bolso Mujer Grande, Puffer Shopper Tote, Ordenador Portatil Bag"
-  },
-  {
-   "a": "B0H834DZYZ",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/717sBPRXqpL._AC_UL320_.jpg",
-   "n": 175,
-   "op": 59.99,
-   "p": 43.69,
-   "r": 4.4,
-   "t": "2026-12-18T15:31:20.380803+00:00",
-   "title": "Calefactor Bajo Consumo, 2000W PTC Calefactor, 4 Modos, Temporizador 12H"
   }
  ],
  "store_skip": {
@@ -5790,6 +5765,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 24
+  "n": 25
  }
 }

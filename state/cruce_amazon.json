@@ -8171,11 +8171,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2086915 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2101344 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-18T12:31:06.979495+00:00",
+   "t": "2026-12-18T18:45:49.019755+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9161,26 +9161,6 @@
     ]
    }
   },
-  "46186022569": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 869.99,
-   "amz_title": "Huawei Reloj Inteligente Watch Ultimate 2, Rendimiento Profesional de Golf, Reloj de Buceo de 150 Metros, comunicación submarina basada en Sonar, tecnología X-T",
-   "asin": "B0GL91XHNV",
-   "disponible": true,
-   "ean": "6942103178948",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (869.99)",
-   "name": "Huawei Watch Ultimate 2 LTE eSIM Verde 1,5 pulgadas AMOLED Tensión arterial 11 días 20ATM IP69",
-   "pp_drop": 22,
-   "pp_median": 946.95,
-   "pp_price": 736.95,
-   "t": "2026-12-04T18:35:48.386879+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46186022691": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9949,11 +9929,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1531718 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1510431 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.99,
    "pp_price": 195.0,
-   "t": "2026-12-18T12:31:06.979495+00:00",
+   "t": "2026-12-18T18:45:49.019755+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13373,5 +13353,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T18:15:47.068527+00:00"
+ "updated": "2026-12-18T18:45:49.019755+00:00"
 }
