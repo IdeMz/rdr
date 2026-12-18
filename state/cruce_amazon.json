@@ -9134,22 +9134,22 @@
    }
   },
   "46239681410": {
-   "ahorro_vs_amazon": 5,
+   "ahorro_vs_amazon": 7,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 301.05,
+   "amz_price": 307.07,
    "amz_title": "Denon DP-300F - Giradiscos automático, Plata",
    "asin": "B000KVWBKQ",
    "disponible": true,
    "ean": "4560119536112",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "antes 372.95 en PowerPlanet, pero en Amazon suele estar a 301.05",
+   "motivo": "antes 372.95 en PowerPlanet, pero en Amazon suele estar a 307.07",
    "name": "Denon Belt Drive, Cartucho MM Negro DP-300F 33/45 rpm Giradiscos",
    "pp_drop": 24,
    "pp_median": 372.95,
    "pp_price": 284.96,
-   "t": "2026-12-16T00:35:22.497587+00:00",
+   "t": "2026-12-18T00:35:27.630974+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -10618,7 +10618,7 @@
    "pp_drop": 27,
    "pp_median": 194.96,
    "pp_price": 141.99,
-   "t": "2026-12-16T00:35:22.497587+00:00",
+   "t": "2026-12-18T00:35:27.630974+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -11322,26 +11322,6 @@
     ]
    }
   },
-  "46599142904": {
-   "ahorro_vs_amazon": 25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 679.0,
-   "amz_title": "Dyson Airwrap Multi Styler Complete Long HS05 (Blue Blush) - Hair Styler - Special Edition",
-   "asin": "B0CJF5TYRL",
-   "disponible": true,
-   "ean": "5025155098943",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (679.00)",
-   "name": "Dyson Airwrap Negro/Azul/Verde/Naranja Multi-styler",
-   "pp_drop": 27,
-   "pp_median": 700.95,
-   "pp_price": 509.95,
-   "t": "2026-12-04T00:20:34.127957+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599143084": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11926,7 +11906,7 @@
    "pp_drop": 33,
    "pp_median": 90.96,
    "pp_price": 60.95,
-   "t": "2026-12-16T00:35:22.497587+00:00",
+   "t": "2026-12-18T00:35:27.630974+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12633,7 +12613,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T00:20:30.181733+00:00",
+ "night_at": "2026-12-18T00:35:27.630974+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
@@ -12642,5 +12622,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-18T00:20:30.181733+00:00"
+ "updated": "2026-12-18T00:35:27.630974+00:00"
 }
