@@ -21,7 +21,7 @@
   "Ciclismo": "2026-12-16T17:05:55.645833+00:00",
   "Climatización": "2026-12-10T21:45:44.250365+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
-  "Componentes PC": "2026-12-17T07:01:22.953129+00:00",
+  "Componentes PC": "2026-12-18T15:01:19.322079+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T14:57:08.132352+00:00",
+ "next_at": "2026-12-18T15:30:58.845100+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2156,6 +2156,19 @@
    "s": "ofertas",
    "t": "2026-12-13T17:51:52.631782+00:00",
    "title": "Lindt Lindor Bolsa 1Kg Bombones de Chocolate",
+   "v": []
+  },
+  "B09T9P4MSL": {
+   "c": "Componentes PC",
+   "d": 27,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/71bo29SOLmL._AC_UL320_.jpg",
+   "m": 1349,
+   "op": 259.9,
+   "p": 188.99,
+   "s": "ambas",
+   "t": "2026-12-18T15:02:35.468859+00:00",
+   "title": "ASUS ROG Strix 1200W Platinum - Fuente de Alimentación",
    "v": []
   },
   "B09X3FTL7F": {
@@ -4329,19 +4342,6 @@
    "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
    "v": []
   },
-  "B0GHYGDSVX": {
-   "c": "Televisores",
-   "d": 10,
-   "e": "📺",
-   "img": "https://m.media-amazon.com/images/I/71txbnB6jQL._AC_UL320_.jpg",
-   "m": 905,
-   "op": 265.0,
-   "p": 239.0,
-   "s": "busqueda",
-   "t": "2026-12-04T14:31:39.183482+00:00",
-   "title": "Samsung TV Full HD F6005 32\" Smart TV, emite contenidos en UHD 4K",
-   "v": []
-  },
   "B0GJ6VM6TR": {
    "c": "Monitores",
    "d": 17,
@@ -5676,6 +5676,10 @@
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CD2KG7ZL": {
+   "t": "2026-12-18T15:01:19.322079+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CJ4WLZRM": {
    "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5791,6 +5795,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 16
+  "n": 17
  }
 }
