@@ -8347,26 +8347,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "45992963498": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 107.62,
-   "amz_title": "LEGO Editions Lionel Messi: Celebración 43018",
-   "asin": "B0FTFTDTGR",
-   "disponible": true,
-   "ean": "5702018069585",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (107.62)",
-   "name": "Set LEGO Editions 43018 Lionel Messi Celebración 1427 piezas 14+ años",
-   "pp_drop": 36,
-   "pp_median": 150.95,
-   "pp_price": 95.95,
-   "t": "2026-12-04T01:35:33.696492+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46009647765": {
    "ahorro_vs_amazon": -116,
    "amz_low30": null,
@@ -12593,7 +12573,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T01:20:28.816040+00:00",
+ "night_at": "2026-12-18T01:50:29.649173+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
@@ -12602,5 +12582,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-18T01:20:28.816040+00:00"
+ "updated": "2026-12-18T01:50:29.649173+00:00"
 }
