@@ -33,7 +33,7 @@
   "Droguería": "2026-12-16T15:02:04.721755+00:00",
   "Drones": "2026-12-17T08:01:10.288594+00:00",
   "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
-  "Fotografía": "2026-12-14T18:45:43.534690+00:00",
+  "Fotografía": "2026-12-18T10:01:15.738649+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-17T18:01:10.245315+00:00",
   "Gaming": "2026-12-15T12:01:15.314538+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T10:00:07.060302+00:00",
+ "next_at": "2026-12-18T10:27:23.252300+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -4861,6 +4861,19 @@
    "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
    "v": []
   },
+  "B0HCZT6663": {
+   "c": "Fotografía",
+   "d": 37,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/71sfOAvvxkL._AC_UL320_.jpg",
+   "m": 1339,
+   "op": 99.99,
+   "p": 63.17,
+   "s": "ambas",
+   "t": "2026-12-18T10:01:44.216394+00:00",
+   "title": "Cámara Digital 4K 64 MP, Cámara Compacta con Autofoco y Zoom 16x Negro",
+   "v": []
+  },
   "B0HDRZZGVJ": {
    "c": "Drones",
    "d": 53,
@@ -5727,6 +5740,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 6
+  "n": 7
  }
 }
