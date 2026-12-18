@@ -4251,6 +4251,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6932704902325": {
+   "a": "B0FQ5CB2D6",
+   "t": "2026-12-18T11:31:04.553914+00:00",
+   "title": "Elegoo Mercury Plus 3.0 Wash & Cure Station 2-IN-1 Waschen Aush?rten ResiN-3D-Drucker Gro?es Volumen",
+   "v": 3,
+   "via": "ean"
+  },
   "6932704934135": {
    "a": "",
    "t": "2026-12-01T01:35:24.792682+00:00",
@@ -5787,6 +5794,13 @@
      "Cecotec Batidora de Vaso Power Black Titanium 2000MAX PerfectMix. 2000W Máxima Potencia, Cuchilla co"
     ]
    }
+  },
+  "6979181920640": {
+   "a": "B0GD78Z9JT",
+   "t": "2026-12-18T11:31:04.553914+00:00",
+   "title": "dreame L50 Ultra Ae Robot Aspirado, Autolimpia 100 °C, Succión de 28.000 Pa",
+   "v": 3,
+   "via": "ean"
   },
   "714346345793": {
    "a": "B0DBRG2QFG",
@@ -7878,6 +7892,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45154019882": {
+   "ahorro_vs_amazon": 26,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 161.66,
+   "amz_title": "Elegoo Mercury Plus 3.0 Wash & Cure Station 2-IN-1 Waschen Aush?rten ResiN-3D-Drucker Gro?es Volumen",
+   "asin": "B0FQ5CB2D6",
+   "disponible": true,
+   "ean": "6932704902325",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "26 % por debajo del habitual en Amazon (161.66)",
+   "name": "ELEGOO Mercury Plus V3.0 Volumen de 214 x 135 x 180 mm - Máquina de lavado y secado",
+   "pp_drop": 19,
+   "pp_median": 149.0,
+   "pp_price": 119.95,
+   "t": "2026-12-18T11:31:04.553914+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45185399949": {
    "ahorro_vs_amazon": 16,
    "amz_low30": null,
@@ -7959,6 +7993,26 @@
      "FOSMET Gafas Inteligentes IA con Cámara, 165 Traducción"
     ]
    }
+  },
+  "45403202659": {
+   "ahorro_vs_amazon": -25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 416.84,
+   "amz_title": "dreame L50 Ultra Ae Robot Aspirado, Autolimpia 100 °C, Succión de 28.000 Pa",
+   "asin": "B0GD78Z9JT",
+   "disponible": true,
+   "ean": "6979181920640",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 416.84 frente a 519.90",
+   "name": "Dreame L50 Ultra AE 28000Pa friegasuelos autovaciado autolimpieza 5200mAh Robot aspirador",
+   "pp_drop": 15,
+   "pp_median": 608.94,
+   "pp_price": 519.9,
+   "t": "2026-12-18T11:31:04.553914+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45403202661": {
    "ean": "6978515253386",
@@ -13320,12 +13374,12 @@
  },
  "night_at": "2026-12-18T06:50:27.407682+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 27,
-  "oferta_real": 14,
+  "oferta_real": 15,
   "pvpr_inflado": 5,
   "sin_precio": 10
  },
- "updated": "2026-12-18T11:01:10.757788+00:00"
+ "updated": "2026-12-18T11:31:04.553914+00:00"
 }

@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-16T16:35:49.040898+00:00",
   "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
-  "Audio y hi-fi": "2026-12-16T12:31:03.366818+00:00",
+  "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
   "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T11:29:11.815931+00:00",
+ "next_at": "2026-12-18T11:57:07.749313+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3997,17 +3997,6 @@
    "title": "T'nB Vizion - Casco de bicicleta y patinete eléctrico para hombre y mujer, LED conectados, detección de frenado automático, intermitentes remotos, visera antirrayos UV, batería recargable",
    "v": []
   },
-  "B0FL32LSR5": {
-   "c": "Monitores",
-   "d": 28,
-   "e": "🖥️",
-   "m": 899,
-   "p": 79.0,
-   "s": "ambas",
-   "t": "2026-12-04T11:01:49.144141+00:00",
-   "title": "Monitor gaming LG UltraGear 24G411A-B - 24'', IPS, 144Hz, 1 ms, Morado",
-   "v": []
-  },
   "B0FLY11LF1": {
    "c": "Cámaras de seguridad",
    "d": 33,
@@ -4097,6 +4086,19 @@
    "s": "ofertas",
    "t": "2026-12-16T10:31:42.483065+00:00",
    "title": "Carteras para Hombre Ultrafina co Monedero y protección RFID",
+   "v": []
+  },
+  "B0FQNZWLKC": {
+   "c": "Audio y hi-fi",
+   "d": 22,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/71MgO92E3BL._AC_UL320_.jpg",
+   "m": 1342,
+   "op": 179.0,
+   "p": 138.99,
+   "s": "ambas",
+   "t": "2026-12-18T11:31:39.383103+00:00",
+   "title": "Energy Sistem Woodspin",
    "v": []
   },
   "B0FRMC8FLH": {
@@ -5669,6 +5671,10 @@
    "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GFG86MCK": {
+   "t": "2026-12-18T11:31:04.553914+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
@@ -5754,6 +5760,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 9
+  "n": 10
  }
 }
