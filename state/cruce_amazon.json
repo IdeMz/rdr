@@ -2838,6 +2838,26 @@
    "v": 3,
    "via": "ean"
   },
+  "4711474159458": {
+   "a": "",
+   "t": "2026-12-18T07:31:01.056022+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Oikabio Bomba de Agua de 5 V Bomba Sumergible de Repuesto para Pecera Bomba de Filtro de CirculacióN"
+    ],
+    "modelo": [
+     "Acer XL1528Ki Blanco",
+     "Acer Predator XB323QKV4 Gaming Monitor 80 cm (31,5\") - 4K UHD, Panel IPS de Splendor ágil, HDMI, Dis",
+     "Acer Nitro XZ2 XZ322QU V3, Monitor Gaming Curvo 31,5\" WQHD 180 Hz (2560x1440, 16:9, 400 Nits, Tiempo"
+    ],
+    "nombre": [
+     "Acer Predator X32 X5bmiiphuzx - X Series - OLED-Monitor - Gaming - 81.3 cm (32\")",
+     "Acer Predator Gaming Monitor | 26,5 Pulgadas WQHD 2560 x 1440 OLED | AMD FreeSync Premium | 240Hz | ",
+     "Acer Predator X27U W3bmiiprx - X Series - OLED-Monitor - Gaming - 68.6 cm (27\")"
+    ]
+   }
+  },
   "4711474183941": {
    "a": "B0BD8B6MGH",
    "t": "2026-11-18T17:30:58.281773+00:00",
@@ -5360,10 +5380,19 @@
    "via": "ean"
   },
   "6977388390044": {
-   "a": "B0H6LCS1HS",
-   "t": "2026-11-13T14:35:34.102055+00:00",
-   "title": "NIIMBOT B31 Impresora de etiquetas con etiquetas, Bluetooth gris y blanco",
-   "via": "nombre"
+   "a": "",
+   "t": "2026-12-18T07:31:01.056022+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "NIIMBOT B21 Etiquetadora, Mini etiquetadora térmica sin tinta compatible con iOS y Android, para org",
+     "NIIMBOT B1 Etiquetadora,Impresora Etiquetas Autoadhesivas(Azul)",
+     "NIIMBOT Etiquetadora D11 con Etiquetas-Blanco"
+    ]
+   }
   },
   "6977390120479": {
    "a": "",
@@ -9166,6 +9195,28 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46186036340": {
+   "ean": "6977388390044",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Niimbot B31 Térmica 203 dpi Azul Oscuro Impresora de etiquetas",
+   "pp_drop": 27,
+   "pp_median": 61.95,
+   "pp_price": 44.95,
+   "t": "2026-12-18T07:31:01.056022+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "NIIMBOT B21 Etiquetadora, Mini etiquetadora térmica sin tinta compatible con iOS y Android, para org",
+     "NIIMBOT B1 Etiquetadora,Impresora Etiquetas Autoadhesivas(Azul)",
+     "NIIMBOT Etiquetadora D11 con Etiquetas-Blanco"
+    ]
+   }
+  },
   "46186036488": {
    "ean": "6939236147101",
    "lista": "candidates",
@@ -11002,6 +11053,33 @@
    "t": "2026-12-18T04:50:45.383875+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599140551": {
+   "ean": "4711474159458",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Monitor Acer Predator 31,5 pulgadas OLED 240Hz 4K Negro X32X3",
+   "pp_drop": 15,
+   "pp_median": 1146.95,
+   "pp_price": 979.95,
+   "t": "2026-12-18T07:31:01.056022+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Oikabio Bomba de Agua de 5 V Bomba Sumergible de Repuesto para Pecera Bomba de Filtro de CirculacióN"
+    ],
+    "modelo": [
+     "Acer XL1528Ki Blanco",
+     "Acer Predator XB323QKV4 Gaming Monitor 80 cm (31,5\") - 4K UHD, Panel IPS de Splendor ágil, HDMI, Dis",
+     "Acer Nitro XZ2 XZ322QU V3, Monitor Gaming Curvo 31,5\" WQHD 180 Hz (2560x1440, 16:9, 400 Nits, Tiempo"
+    ],
+    "nombre": [
+     "Acer Predator X32 X5bmiiphuzx - X Series - OLED-Monitor - Gaming - 81.3 cm (32\")",
+     "Acer Predator Gaming Monitor | 26,5 Pulgadas WQHD 2560 x 1440 OLED | AMD FreeSync Premium | 240Hz | ",
+     "Acer Predator X27U W3bmiiprx - X Series - OLED-Monitor - Gaming - 68.6 cm (27\")"
+    ]
+   }
   },
   "46599140675": {
    "ahorro_vs_amazon": 19,
@@ -12926,10 +13004,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 19,
+  "no_esta": 21,
   "oferta_real": 14,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T07:01:31.894248+00:00"
+ "updated": "2026-12-18T07:31:01.056022+00:00"
 }
