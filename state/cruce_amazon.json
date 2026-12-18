@@ -2913,6 +2913,26 @@
    "v": 3,
    "via": "modelo"
   },
+  "4711527003936": {
+   "a": "",
+   "t": "2026-12-18T06:50:27.407682+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "darkFlash ATX - Carcasa para PC de Torre Media con Pantalla, Vidrio de Tres Lados, Carcasa Curva de ",
+     "darkFlash ATX DS900 - Carcasa para PC de Torre Media, preinstalada, 4 Ventiladores PWM ARGB, Carcasa",
+     "DarkFlash DQX80 Caja de PC Gaming ATX Negro"
+    ],
+    "nombre": [
+     "darkFlash ATX - Carcasa para PC de Torre Media con Pantalla, Vidrio de Tres Lados, Carcasa Curva de ",
+     "Caja de cristal para juegos ATX/M-ATX/ITX en forma de K430, ventilador 6ARGB preinstalado, soporte d",
+     "darkFlash - Carcasa para PC ATX de torre completa, placa base enchufable, 1 ventilador, doble cámara"
+    ]
+   }
+  },
   "4711549511112": {
    "a": "B09R5YWZJW",
    "t": "2026-12-03T01:35:27.504367+00:00",
@@ -4353,6 +4373,13 @@
      "TERRAMASTER D1 SSD Pro 80 Gbps M.2 NVMe Caja (sin Discos)"
     ]
    }
+  },
+  "6939554921513": {
+   "a": "B0GWDT895J",
+   "t": "2026-12-18T06:50:27.407682+00:00",
+   "title": "Dahua Technology Monitor QHD de 23,8 Pulgadas 2560 x 1440 LM24-C301B, relación 16:9, Contraste 1200:1, Tiempo de Respuesta 5 ms, frecuencia de actualización 100",
+   "v": 3,
+   "via": "ean"
   },
   "6939554961731": {
    "a": "B0FYPBBXFX",
@@ -10621,6 +10648,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599139656": {
+   "ean": "4711527003936",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Darkflash Cristal Templado ATX 360mm Radiador Negro DS900WD Midi Tower 4 ventiladores Caja PC",
+   "pp_drop": 27,
+   "pp_median": 65.29,
+   "pp_price": 47.95,
+   "t": "2026-12-18T06:50:27.407682+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "darkFlash ATX - Carcasa para PC de Torre Media con Pantalla, Vidrio de Tres Lados, Carcasa Curva de ",
+     "darkFlash ATX DS900 - Carcasa para PC de Torre Media, preinstalada, 4 Ventiladores PWM ARGB, Carcasa",
+     "DarkFlash DQX80 Caja de PC Gaming ATX Negro"
+    ],
+    "nombre": [
+     "darkFlash ATX - Carcasa para PC de Torre Media con Pantalla, Vidrio de Tres Lados, Carcasa Curva de ",
+     "Caja de cristal para juegos ATX/M-ATX/ITX en forma de K430, ventilador 6ARGB preinstalado, soporte d",
+     "darkFlash - Carcasa para PC ATX de torre completa, placa base enchufable, 1 ventilador, doble cámara"
+    ]
+   }
+  },
   "46599139698": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -10927,6 +10981,26 @@
    "pp_median": 513.95,
    "pp_price": 301.96,
    "t": "2026-12-16T12:31:03.366818+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140338": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 130.07,
+   "amz_title": "Dahua Technology Monitor QHD de 23,8 Pulgadas 2560 x 1440 LM24-C301B, relación 16:9, Contraste 1200:1, Tiempo de Respuesta 5 ms, frecuencia de actualización 100",
+   "asin": "B0GWDT895J",
+   "disponible": true,
+   "ean": "6939554921513",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (130.07)",
+   "name": "Monitor Dahua Technology 23,8 pulgadas QHD IPS 100Hz 5ms Negro LM24-C301B",
+   "pp_drop": 22,
+   "pp_median": 149.96,
+   "pp_price": 116.95,
+   "t": "2026-12-18T06:50:27.407682+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11853,9 +11927,9 @@
    "veredicto": "oferta_real"
   },
   "46599144543": {
-   "ahorro_vs_amazon": -14,
+   "ahorro_vs_amazon": -167,
    "amz_low30": 139.99,
-   "amz_median": null,
+   "amz_median": 59.99,
    "amz_price": 139.99,
    "amz_title": "Soundcore by Anker Liberty 5 Pro Auriculares inalámbricos Bluetooth con IA",
    "asin": "B0GWLKRWH7",
@@ -11868,7 +11942,7 @@
    "pp_drop": 21,
    "pp_median": 202.95,
    "pp_price": 159.99,
-   "t": "2026-12-15T06:05:26.344697+00:00",
+   "t": "2026-12-18T06:50:27.407682+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12869,14 +12943,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T06:35:30.550402+00:00",
+ "night_at": "2026-12-18T06:50:27.407682+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 18,
-  "oferta_real": 13,
+  "no_esta": 19,
+  "oferta_real": 14,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T06:35:30.550402+00:00"
+ "updated": "2026-12-18T06:50:27.407682+00:00"
 }
