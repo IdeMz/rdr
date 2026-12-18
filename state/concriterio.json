@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-17T13:01:14.476810+00:00",
   "Robots de cocina": "2026-12-17T17:31:01.023186+00:00",
-  "Ropa de abrigo": "2026-12-17T08:30:59.303833+00:00",
+  "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T19:13:37.963099+00:00",
+ "next_at": "2026-12-18T19:45:30.268938+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3446,19 +3446,6 @@
    "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
    "v": []
   },
-  "B0DP66HG7W": {
-   "c": "Componentes PC",
-   "d": 42,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71i6bBc1H8L._AC_UL320_.jpg",
-   "m": 915,
-   "op": 142.95,
-   "p": 82.95,
-   "s": "busqueda",
-   "t": "2026-12-04T19:11:41.760763+00:00",
-   "title": "Seasonic PC-Netzteil FocuS-GX-850-V4-White / Focus GX-850 Wei?",
-   "v": []
-  },
   "B0DQ9KDKT2": {
    "c": "Smartwatch",
    "d": 31,
@@ -4849,6 +4836,19 @@
    "title": "GXTrust Ezaro Altavoces PC 2.0 con Iluminación RGB y Mando con Cable",
    "v": []
   },
+  "B0H9SLT9WH": {
+   "c": "Ropa de abrigo",
+   "d": 30,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/71Guop683bL._AC_UL320_.jpg",
+   "m": 1358,
+   "op": 19.99,
+   "p": 13.99,
+   "s": "ambas",
+   "t": "2026-12-18T19:18:42.849254+00:00",
+   "title": "Guantes Termicos Mujer 100% Lana Tactiles Invierno Espesado Doble Forro",
+   "v": []
+  },
   "B0HBD524RW": {
    "c": "Cafeteras",
    "d": 34,
@@ -5655,6 +5655,10 @@
    "t": "2026-12-18T16:45:56.063023+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CGXTWT1M": {
+   "t": "2026-12-18T19:15:55.587470+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CJ4WLZRM": {
    "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5719,6 +5723,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0BMXHBZQ6",
+   "c": "Ropa de abrigo",
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/711scxosorL._AC_UL320_.jpg",
+   "n": 538,
+   "op": 23.99,
+   "p": 19.83,
+   "r": 4.2,
+   "t": "2026-12-18T19:15:55.587470+00:00",
+   "title": "Guantes de piel de primera calidad para motocicleta, guantes de pantalla táctil, guantes de carreras para hombre, guantes de equitación ATV"
+  },
+  {
    "a": "B0F1CS4VC2",
    "c": "Iluminación",
    "e": "🪔",
@@ -5729,18 +5745,6 @@
    "r": 4.6,
    "t": "2026-12-18T17:15:52.297652+00:00",
    "title": "Govee Lampara de Pie de Tres Zonas Independientes RGBIC,Compatible Matter"
-  },
-  {
-   "a": "B0DQD2K994",
-   "c": "Bolsos y carteras",
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/61lDBtMjV0L._AC_UL320_.jpg",
-   "n": 264,
-   "op": 39.99,
-   "p": 28.49,
-   "r": 4.6,
-   "t": "2026-12-18T16:15:49.591402+00:00",
-   "title": "Bolso Mujer Grande, Puffer Shopper Tote, Ordenador Portatil Bag"
   }
  ],
  "store_skip": {
@@ -5765,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 25
+  "n": 26
  }
 }
