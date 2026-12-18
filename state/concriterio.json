@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
-  "Accesorios de portátil": "2026-12-13T21:01:08.050245+00:00",
+  "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
   "Afeitado y depilación": "2026-12-17T08:59:25.088081+00:00",
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T13:30:22.745847+00:00",
+ "next_at": "2026-12-18T13:59:08.419104+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -411,6 +411,19 @@
    "s": "ambas",
    "t": "2026-12-17T09:31:30.467074+00:00",
    "title": "beurer Pulsoximeter PO 30, 1 pzas Dispositivo",
+   "v": []
+  },
+  "B00CD8AFFW": {
+   "c": "Accesorios de portátil",
+   "d": 25,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/71vYTtpjq9L._AC_UL320_.jpg",
+   "m": 1346,
+   "op": 11.47,
+   "p": 8.6,
+   "s": "ambas",
+   "t": "2026-12-18T13:31:39.605359+00:00",
+   "title": "Amazon Basics Funda para portátiles de hasta 14-Pulgadas, Color Negro",
    "v": []
   },
   "B00GSLVV7G": {
@@ -2596,17 +2609,6 @@
    "s": "ofertas",
    "t": "2026-12-06T12:01:47.301163+00:00",
    "title": "Wancle Picadora Eléctrica 350W, Picadora de Carne Multifuncional 600ML, Fácil de Limpiar, Silenciosa, Ideal para Cocinar en Casa (Negro)",
-   "v": []
-  },
-  "B0C9HJGCDG": {
-   "c": "Patinetes",
-   "d": 10,
-   "e": "🛴",
-   "m": 902,
-   "p": 62.99,
-   "s": "ambas",
-   "t": "2026-12-04T13:01:57.635861+00:00",
-   "title": "Sawyer Bikes - Patinete Freestyle Volt 10 - Niños +10 Años y Adultos",
    "v": []
   },
   "B0CBMVQQSK": {
@@ -5626,6 +5628,10 @@
    "t": "2026-12-17T16:01:10.151129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00XVN7MKO": {
+   "t": "2026-12-18T13:31:05.862962+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B014VWIUXQ": {
    "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5781,6 +5787,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 13
+  "n": 14
  }
 }

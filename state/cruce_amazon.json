@@ -2609,6 +2609,13 @@
    "title": "Seasonic Netzteil 850w FocuS-GX-850 Atx3 Modular Gold (focuS-GX-850-V4)",
    "via": "ean"
   },
+  "4711342290115": {
+   "a": "B0C74VLBH6",
+   "t": "2026-12-18T13:31:05.862962+00:00",
+   "title": "Sparkle Intel ARC A750 Titan OC Edition, 8 GB GDDR6, ThermalSync, refrigeración Rasgada, Ventilador axial, Placa Trasera de Metal, SA750T-8GOC",
+   "v": 3,
+   "via": "ean"
+  },
   "4711377212793": {
    "a": "",
    "t": "2026-11-19T11:35:32.511367+00:00",
@@ -10984,6 +10991,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599139734": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 405.42,
+   "amz_title": "Sparkle Intel ARC A750 Titan OC Edition, 8 GB GDDR6, ThermalSync, refrigeración Rasgada, Ventilador axial, Placa Trasera de Metal, SA750T-8GOC",
+   "asin": "B0C74VLBH6",
+   "disponible": true,
+   "ean": "4711342290115",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 405.42 frente a 421.95",
+   "name": "SPARKLE Arc A750 TITAN OC Edition 8GB GDDR6 3 ventiladores HDMI 2.0 3 DisplayPort Tarjeta gráfica",
+   "pp_drop": 15,
+   "pp_median": 497.95,
+   "pp_price": 421.95,
+   "t": "2026-12-18T13:31:05.862962+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599139780": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -10997,11 +11024,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1273452 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1266555 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 119.95,
    "pp_price": 92.95,
-   "t": "2026-12-18T07:01:31.894248+00:00",
+   "t": "2026-12-18T13:31:05.862962+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13374,12 +13401,12 @@
  },
  "night_at": "2026-12-18T06:50:27.407682+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 1,
   "no_esta": 27,
   "oferta_real": 15,
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T13:01:31.888834+00:00"
+ "updated": "2026-12-18T13:31:05.862962+00:00"
 }
