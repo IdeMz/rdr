@@ -7383,7 +7383,7 @@
    "pp_drop": 26,
    "pp_median": 189.0,
    "pp_price": 139.0,
-   "t": "2026-12-16T01:20:24.506045+00:00",
+   "t": "2026-12-18T01:20:28.816040+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10050,26 +10050,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46265356496": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 599.97,
-   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio en Color Pizarra de 42 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Sal",
-   "asin": "B0FQFJJ5PB",
-   "disponible": true,
-   "ean": "0195950471687",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 749.99 en PowerPlanet, pero en Amazon suele estar a 599.97",
-   "name": "Apple Watch Series 11 GPS + Cellular 42mm Titanio Pizarra NFC",
-   "pp_drop": 26,
-   "pp_median": 749.99,
-   "pp_price": 554.95,
-   "t": "2026-12-04T01:15:31.020380+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46599138621": {
    "ean": "6975069309002",
    "lista": "candidates",
@@ -11856,7 +11836,7 @@
    "pp_drop": 27,
    "pp_median": 161.95,
    "pp_price": 118.96,
-   "t": "2026-12-16T01:20:24.506045+00:00",
+   "t": "2026-12-18T01:20:28.816040+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12613,7 +12593,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T01:05:28.232594+00:00",
+ "night_at": "2026-12-18T01:20:28.816040+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
@@ -12622,5 +12602,5 @@
   "pvpr_inflado": 8,
   "sin_precio": 6
  },
- "updated": "2026-12-18T01:05:28.232594+00:00"
+ "updated": "2026-12-18T01:20:28.816040+00:00"
 }
