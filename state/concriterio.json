@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
   "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
-  "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
+  "Barras de sonido": "2026-12-18T17:45:49.972753+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T17:41:52.205700+00:00",
+ "next_at": "2026-12-18T18:12:21.973009+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3290,19 +3290,6 @@
    "title": "CORSAIR RM1000x Fuente de Alimentación ATX – Negro",
    "v": []
   },
-  "B0D9KGVQCG": {
-   "c": "Textil hogar",
-   "d": 15,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/61F3snVtJNL._AC_UL320_.jpg",
-   "m": 911,
-   "op": 8.51,
-   "p": 7.2,
-   "s": "ofertas",
-   "t": "2026-12-04T17:31:47.011501+00:00",
-   "title": "Degrees Home Collection - Sábana Bajera Ajustable 90x200x33 cm - Microfibra de poliéster, Calidad Oeko Tex sin tóxicos, Super Suave - Celeste",
-   "v": []
-  },
   "B0D9MDV5L5": {
    "c": "Cámaras de seguridad",
    "d": 34,
@@ -3418,6 +3405,19 @@
    "s": "busqueda",
    "t": "2026-12-10T21:16:25.591488+00:00",
    "title": "LEGO City Ambulancia de Emergencias 60451",
+   "v": []
+  },
+  "B0DJ9H1K74": {
+   "c": "Barras de sonido",
+   "d": 23,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/61WbdzYBy8L._AC_UL320_.jpg",
+   "m": 1355,
+   "op": 1099.0,
+   "p": 849.0,
+   "s": "busqueda",
+   "t": "2026-12-18T17:46:17.561681+00:00",
+   "title": "Sonos Barra de Sonido ARC Ultra con Dolby Atmos y Control por Voz - Sonido Envolvente 9.1.4 para la Tele y la música - Negro",
    "v": []
   },
   "B0DK14GTR2": {
@@ -5794,6 +5794,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 22
+  "n": 23
  }
 }
