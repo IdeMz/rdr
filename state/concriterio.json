@@ -12,7 +12,7 @@
   "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
-  "Bolsos y carteras": "2026-12-16T10:31:01.317092+00:00",
+  "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
   "Café y cápsulas": "2026-12-17T09:03:06.984868+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T16:12:57.731692+00:00",
+ "next_at": "2026-12-18T16:42:38.875852+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -660,6 +660,19 @@
    "s": "ofertas",
    "t": "2026-12-16T07:02:03.370797+00:00",
    "title": "Grenade Barra de Proteína - White Chocolate Cookie, 12 x 60 g",
+   "v": []
+  },
+  "B01CP05DFE": {
+   "c": "Bolsos y carteras",
+   "d": 33,
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/81albYwYLYL._AC_UL320_.jpg",
+   "m": 1352,
+   "op": 29.99,
+   "p": 19.99,
+   "s": "ambas",
+   "t": "2026-12-18T16:16:26.672321+00:00",
+   "title": "Bolso de hombro de lona para mujer, bolso de mano y bolso cruzado, bolsa de mensajero, bolsa de viaje para mamá para mujer",
    "v": []
   },
   "B01DZXE9NC": {
@@ -3015,19 +3028,6 @@
    "s": "ofertas",
    "t": "2026-12-06T14:46:35.355196+00:00",
    "title": "Fikwot FX815 SSD Interno 512GB Serie 2.5 SATA III, 6GB/s, hasta 560MB/s",
-   "v": []
-  },
-  "B0CXJ6R5RP": {
-   "c": "Menaje de cocina",
-   "d": 46,
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/81gBwDRhyIL._AC_UL320_.jpg",
-   "m": 908,
-   "op": 58.99,
-   "p": 31.7,
-   "s": "ofertas",
-   "t": "2026-12-04T16:01:44.098500+00:00",
-   "title": "SHAN ZU Cuchillo Multiusos Japonés 15cm de Cocina Hoja Forjada 7 Capas",
    "v": []
   },
   "B0CXJBY3FP": {
@@ -5628,10 +5628,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00802C26U": {
-   "t": "2026-12-17T16:01:10.151129+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00XVN7MKO": {
    "t": "2026-12-18T13:31:05.862962+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5744,6 +5740,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0DQD2K994",
+   "c": "Bolsos y carteras",
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/61lDBtMjV0L._AC_UL320_.jpg",
+   "n": 264,
+   "op": 39.99,
+   "p": 28.49,
+   "r": 4.6,
+   "t": "2026-12-18T16:15:49.591402+00:00",
+   "title": "Bolso Mujer Grande, Puffer Shopper Tote, Ordenador Portatil Bag"
+  },
+  {
    "a": "B0H834DZYZ",
    "c": "Climatización",
    "e": "🌬️",
@@ -5766,18 +5774,6 @@
    "r": 4.9,
    "t": "2026-12-18T14:01:17.607603+00:00",
    "title": "Mini Proyector Compatible con 4K WiFi Bluetooth y Aplicaciones Integradas"
-  },
-  {
-   "a": "B07QN9NPKN",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/817+hYEwjWL._AC_UL320_.jpg",
-   "n": 9000,
-   "op": 37.99,
-   "p": 26.99,
-   "r": 4.7,
-   "t": "2026-12-18T13:01:31.888834+00:00",
-   "title": "MATEIN Mochila Portatil 17 Pulgadas Grande, Mochilas Escolares, Gris"
   }
  ],
  "store_skip": {
@@ -5807,6 +5803,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 19
+  "n": 20
  }
 }
