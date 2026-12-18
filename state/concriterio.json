@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
-  "Cámaras de seguridad": "2026-12-11T09:58:06.938460+00:00",
+  "Cámaras de seguridad": "2026-12-18T07:01:31.894248+00:00",
   "Decoración navideña": "2026-12-17T11:01:17.987980+00:00",
   "Deportes de equipo": "2026-12-16T11:31:01.681148+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-17T21:57:52.987503+00:00",
+ "next_at": "2026-12-18T07:29:40.142817+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1851,17 +1851,6 @@
    "s": "ambas",
    "t": "2026-12-10T19:34:59.720151+00:00",
    "title": "GilletteLabs Cuchillas de Afeitar Hombre, Pack de 9",
-   "v": []
-  },
-  "B097NFHRPN": {
-   "c": "Iluminación",
-   "d": 55,
-   "e": "🪔",
-   "m": 888,
-   "p": 8.0,
-   "s": "ofertas",
-   "t": "2026-12-03T21:31:48.220580+00:00",
-   "title": "OSRAM DULUX D/E 13 Lámpara LED para casquillo G24Q-2, 6 vatios, 660 lúmenes, blanco frío (4000K), giratoria, sustituye a la lámpara Dulux convencional de 13W",
    "v": []
   },
   "B0989WQ8LP": {
@@ -4437,6 +4426,19 @@
    "title": "WAYPLUS Patinete urbano para niños, jóvenes y adultos a partir de 6 años",
    "v": []
   },
+  "B0GVKDWMTF": {
+   "c": "Cámaras de seguridad",
+   "d": 27,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/71AhICdBZpL._AC_UL320_.jpg",
+   "m": 1332,
+   "op": 69.99,
+   "p": 50.99,
+   "s": "busqueda",
+   "t": "2026-12-18T07:01:57.341348+00:00",
+   "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
+   "v": []
+  },
   "B0GX1G31S7": {
    "c": "Fotografía",
    "d": 47,
@@ -5397,19 +5399,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3PaKZkl",
    "v": []
   },
-  "ae:1005013483757892": {
-   "auto": true,
-   "c": "",
-   "d": 20,
-   "e": "",
-   "m": 891,
-   "p": 54.69,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-04T07:01:08.641762+00:00",
-   "title": "1675 Piezas, Bloques de Construcción de Coche de Carreras MCL39 Naranja de Alto Rendimiento, Modelo de Coche de Carreras MOC, Juguete de Ensamblaje, Regalo de C",
-   "u": "https://s.click.aliexpress.com/e/_c3PE5beD",
-   "v": []
-  },
   "pp:39147029473": {
    "auto": true,
    "c": "",
@@ -5592,10 +5581,6 @@
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09KB8GGN1": {
-   "t": "2026-12-17T07:01:22.953129+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5633,45 +5618,8 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-17",
- "reserve": [
-  {
-   "a": "B07KC4T4SB",
-   "c": "Baño",
-   "e": "🛁",
-   "img": "https://m.media-amazon.com/images/I/518GrpIzJLL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 59.99,
-   "p": 42.99,
-   "r": 4.5,
-   "t": "2026-12-17T20:31:17.726617+00:00",
-   "title": "WOLTU Mueble Bajo Lavabo con 2 Puertas, 60 x 30 x 60 cm, Blanco"
-  },
-  {
-   "a": "B0CRV1X4X1",
-   "c": "Patinetes",
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/716dW95rZbL._AC_UL320_.jpg",
-   "n": 240,
-   "op": 209.99,
-   "p": 189.52,
-   "r": 4.3,
-   "t": "2026-12-17T19:41:45.597270+00:00",
-   "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED"
-  },
-  {
-   "a": "B0DZ1YS3PV",
-   "c": "Limpieza del hogar",
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/711a-Xe9hsL._AC_UL320_.jpg",
-   "n": 1700,
-   "op": 15.49,
-   "p": 10.99,
-   "r": 4.7,
-   "t": "2026-12-17T19:01:35.893300+00:00",
-   "title": "Swiffer Plumero Kit Básico (1 Mango, 13 Recambios)"
-  }
- ],
+ "renew_day": "2026-12-18",
+ "reserve": [],
  "store_skip": {
   "pp:45948306883": "2026-12-16T21:45:45.780265+00:00",
   "pp:45956991412": "2026-12-17T12:01:10.674654+00:00",
@@ -5698,7 +5646,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-17",
-  "n": 26
+  "day": "2026-12-18",
+  "n": 1
  }
 }

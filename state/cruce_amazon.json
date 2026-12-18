@@ -8721,10 +8721,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Sony ZV-1 II Vlogging 4K, Sensor 1 pulgada Objetivo 18-50mm 20,1MP estabilizador WiFi Bluetooth 4.2 Cámara compacta",
-   "pp_drop": 18,
-   "pp_median": 779.95,
+   "pp_drop": 16,
+   "pp_median": 759.95,
    "pp_price": 639.94,
-   "t": "2026-12-16T05:35:21.133967+00:00",
+   "t": "2026-12-18T07:01:31.894248+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10459,27 +10459,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599139090": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Canon SELPHY QX20 Impresora de Viaje Mini Foto Teléfono 100 Años",
-   "asin": "B0DG8LLL9N",
-   "disponible": true,
-   "ean": "4549292238457",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Impresora fotográfica Canon SELPHY QX20 Color WiFi Blanco",
-   "pista": "2241836 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 58,
-   "pp_median": 323.95,
-   "pp_price": 136.95,
-   "t": "2026-12-04T06:50:41.694719+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599139092": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -10729,11 +10708,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico",
-   "pista": "1215240 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 27,
-   "pp_median": 138.94,
-   "pp_price": 100.95,
-   "t": "2026-12-17T00:20:27.332522+00:00",
+   "pista": "1273452 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 23,
+   "pp_median": 119.95,
+   "pp_price": 92.95,
+   "t": "2026-12-18T07:01:31.894248+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12952,5 +12931,5 @@
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T06:50:27.407682+00:00"
+ "updated": "2026-12-18T07:01:31.894248+00:00"
 }
