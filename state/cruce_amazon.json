@@ -7494,28 +7494,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "38343972802": {
-   "ean": "6974608315665",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Nubia Pad 3D 8GB/128GB 12,4 pulgadas IPS 120Hz 16MP 9070mAh",
-   "pp_drop": 27,
-   "pp_median": 335.99,
-   "pp_price": 245.99,
-   "t": "2026-12-04T15:30:55.566341+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Xiaomi Pad 7 11\" 3.2K 144Hz 8GB/256GB 8850mAh 45W Snapdragon 7+ Gen 3 Azul",
-     "XIAOMI REDMI Pad 2 8+256GB Tablet de 11\" 2.5K Gris Batería de 9000 mAh",
-     "OnePlus Pad Go 2 Wi-Fi,12,1 Pulgadas, 128 GB de Almacenamiento 8 GB de Memoria, Batería 10050 mAh, P"
-    ]
-   }
-  },
   "38559662465": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -9032,11 +9010,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "MSI MAG 255XF 24,5 pulgadas Full HD Rapid IPS 300Hz 0,5ms Monitor",
-   "pista": "1532685 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1538771 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 21,
    "pp_median": 289.95,
    "pp_price": 229.99,
-   "t": "2026-12-18T09:31:07.206707+00:00",
+   "t": "2026-12-18T15:31:20.380803+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13415,5 +13393,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T15:01:19.322079+00:00"
+ "updated": "2026-12-18T15:31:20.380803+00:00"
 }

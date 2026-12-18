@@ -19,7 +19,7 @@
   "Camping y montaña": "2026-12-18T09:02:23.564088+00:00",
   "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
   "Ciclismo": "2026-12-16T17:05:55.645833+00:00",
-  "Climatización": "2026-12-10T21:45:44.250365+00:00",
+  "Climatización": "2026-12-18T15:31:20.380803+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
   "Componentes PC": "2026-12-18T15:01:19.322079+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
@@ -87,22 +87,9 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T15:30:58.845100+00:00",
+ "next_at": "2026-12-18T16:01:15.729750+00:00",
  "offer": null,
  "posted": {
-  "9790781261": {
-   "c": "Perfumes",
-   "d": 31,
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/51FVRmFx-VL._AC_UL320_.jpg",
-   "m": 906,
-   "op": 45.9,
-   "p": 31.78,
-   "s": "ofertas",
-   "t": "2026-12-04T15:02:02.772936+00:00",
-   "title": "Azzaro Chrome, Agua de Colonia en Vaporizador Spray para Hombre, Fragancia Cítrica Fresca",
-   "v": []
-  },
   "B0001IOZ98": {
    "c": "Jardín",
    "d": 21,
@@ -751,6 +738,19 @@
    "s": "ambas",
    "t": "2026-12-17T09:03:35.372446+00:00",
    "title": "Marcilla Gran Aroma Café Molido Natural | 250 g",
+   "v": []
+  },
+  "B01LZRFWVN": {
+   "c": "Climatización",
+   "d": 47,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/61xfU6Hv1qL._AC_UL320_.jpg",
+   "m": 1350,
+   "op": 147.0,
+   "p": 78.43,
+   "s": "ambas",
+   "t": "2026-12-18T15:31:57.170071+00:00",
+   "title": "De'Longhi TRNS 0808M - Radiador de aceite, 800 w, termostato de seguridad, función Eco, controles digitales, blanco",
    "v": []
   },
   "B01MFDF226": {
@@ -5648,10 +5648,6 @@
    "t": "2026-12-18T13:01:31.888834+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07C6WQL1N": {
-   "t": "2026-12-17T15:31:03.653746+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07P5K7DQP": {
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5716,6 +5712,10 @@
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
   },
+  "B0GYKJNXF9": {
+   "t": "2026-12-18T15:31:20.380803+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0H2XJM9RF": {
    "t": "2026-12-18T08:58:18.797821+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5731,6 +5731,18 @@
  },
  "renew_day": "2026-12-18",
  "reserve": [
+  {
+   "a": "B0H834DZYZ",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/717sBPRXqpL._AC_UL320_.jpg",
+   "n": 175,
+   "op": 59.99,
+   "p": 43.69,
+   "r": 4.4,
+   "t": "2026-12-18T15:31:20.380803+00:00",
+   "title": "Calefactor Bajo Consumo, 2000W PTC Calefactor, 4 Modos, Temporizador 12H"
+  },
   {
    "a": "B0HKHH1DT9",
    "c": "Proyectores",
@@ -5754,18 +5766,6 @@
    "r": 4.7,
    "t": "2026-12-18T13:01:31.888834+00:00",
    "title": "MATEIN Mochila Portatil 17 Pulgadas Grande, Mochilas Escolares, Gris"
-  },
-  {
-   "a": "B07TFGZ33M",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/61dLqr3xwhL._AC_UL320_.jpg",
-   "n": 5000,
-   "op": 24.99,
-   "p": 17.99,
-   "r": 4.2,
-   "t": "2026-12-18T12:31:06.979495+00:00",
-   "title": "Energy Sistem Urban Box 2 Ocean"
   }
  ],
  "store_skip": {
@@ -5795,6 +5795,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 17
+  "n": 18
  }
 }
