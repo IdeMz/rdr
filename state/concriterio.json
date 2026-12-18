@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T16:01:15.729750+00:00",
+ "next_at": "2026-12-18T15:45:09.538043+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4225,19 +4225,6 @@
    "title": "CeraVe, Fluido Protector Invisible Hidratante SPF50, UVB + UVA, 50 ml",
    "v": []
   },
-  "B0G1SYKS8K": {
-   "c": "Accesorios de móvil",
-   "d": 54,
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71DLOBZXA6L._AC_UL320_.jpg",
-   "m": 907,
-   "op": 26.99,
-   "p": 12.45,
-   "s": "ambas",
-   "t": "2026-12-04T15:31:37.896999+00:00",
-   "title": "Glangeh Soporte Movil Coche Magnetico Totalmente Metálico Ultra Delgado",
-   "v": []
-  },
   "B0G64ZJ5MQ": {
    "c": "Aspiradoras",
    "d": 48,
@@ -5626,7 +5613,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00802C26U": {
    "t": "2026-12-17T16:01:10.151129+00:00",
