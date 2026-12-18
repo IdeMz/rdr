@@ -80,14 +80,14 @@
   "Tablets": "2026-12-18T19:46:12.005055+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
-  "Videojuegos": "2026-12-16T17:35:36.837484+00:00",
+  "Videojuegos": "2026-12-18T21:45:47.990806+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
   "eReaders": "2026-12-17T16:01:10.151129+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T21:45:32.810721+00:00",
+ "next_at": "2026-12-18T22:11:09.229046+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1219,6 +1219,19 @@
    "s": "ambas",
    "t": "2026-12-15T16:31:29.748628+00:00",
    "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p",
+   "v": []
+  },
+  "B07P6QCPS8": {
+   "c": "Videojuegos",
+   "d": 41,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71yFBLU59HL._AC_UL320_.jpg",
+   "m": 1364,
+   "op": 34.99,
+   "p": 20.58,
+   "s": "ambas",
+   "t": "2026-12-18T21:46:14.174107+00:00",
+   "title": "Hollow Knight",
    "v": []
   },
   "B07PGKT35J": {
@@ -4992,19 +5005,6 @@
    "title": "Proyector 4K【SO Inteligente 2027 | 1080P Nativo |800 ANSI】Proyector Portátil Control de Voz y App,Calibración Visual IA,Auto Focus/Keystone,soporte135°,ExteriorWiFi 6 BT bidireccional 5.4,Zoom 60-100%",
    "v": []
   },
-  "B0HJYKJYLS": {
-   "c": "Videojuegos",
-   "d": 28,
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/81MZDOozNHL._AC_UY218_.jpg",
-   "m": 920,
-   "op": 24.99,
-   "p": 17.99,
-   "s": "ofertas",
-   "t": "2026-12-04T21:41:54.763584+00:00",
-   "title": "Turtle Beach PlayTrek Estuche de viaje rígido para Nintendo Switch 2",
-   "v": []
-  },
   "B0HJZD66VX": {
    "c": "Altavoces",
    "d": 27,
@@ -5806,6 +5806,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 30
+  "n": 31
  }
 }
