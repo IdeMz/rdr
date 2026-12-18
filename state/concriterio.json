@@ -11,7 +11,7 @@
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
   "Barras de sonido": "2026-12-16T21:16:00.313901+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
-  "Bebé": "2026-12-16T11:31:01.681148+00:00",
+  "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-16T10:31:01.317092+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T09:28:56.116261+00:00",
+ "next_at": "2026-12-18T10:00:07.060302+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -3592,17 +3592,6 @@
    "title": "Samsung 9100 PRO SSD Interno, 1 TB, PCIe 5.0 x4, NVMe 2.0, M.2 2280",
    "v": []
   },
-  "B0DWRGRBQG": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "m": 896,
-   "manual": true,
-   "p": 57.18,
-   "t": "2026-12-04T09:30:56.003986+00:00",
-   "title": "bugatti 321-auc30 Botas de forro fríoHombre",
-   "v": []
-  },
   "B0DWT5XL24": {
    "c": "Gatos",
    "d": 27,
@@ -3744,6 +3733,19 @@
    "s": "ambas",
    "t": "2026-12-15T16:01:43.212786+00:00",
    "title": "Xiaomi TV F Pro 75 Pulgadas (190 cm), 4K UHD QLED Smart Fire TV, L75MB-FPEU",
+   "v": []
+  },
+  "B0F489KXJR": {
+   "c": "Bebé",
+   "d": 35,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/61t6ViZaPcL._AC_UL320_.jpg",
+   "m": 1338,
+   "op": 99.99,
+   "p": 64.99,
+   "s": "ambas",
+   "t": "2026-12-18T09:31:36.292447+00:00",
+   "title": "Bebeconfort Ever i-Safe, Alzador Coche Niño, 76–150 cm, Full Black",
    "v": []
   },
   "B0F4JQVQ84": {
@@ -5725,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 5
+  "n": 6
  }
 }
