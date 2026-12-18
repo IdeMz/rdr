@@ -71,7 +71,7 @@
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-17T17:31:01.023186+00:00",
   "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
-  "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
+  "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T21:15:40.647398+00:00",
+ "next_at": "2026-12-18T21:45:32.810721+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1573,6 +1573,19 @@
    "title": "SONGMICS Juego de 30 Perchas Aterciopeladas, 41,5 cm de Largo, Finas",
    "v": []
   },
+  "B089Z79YM4": {
+   "c": "Ropa deportiva",
+   "d": 36,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/51Sk+7+bM0L._AC_UL320_.jpg",
+   "m": 1363,
+   "op": 22.95,
+   "p": 14.63,
+   "s": "ambas",
+   "t": "2026-12-18T21:16:32.502795+00:00",
+   "title": "Camiseta Train All Day Essentials Solid Cat Hombre",
+   "v": []
+  },
   "B08CBJ8W9W": {
    "c": "Cafeteras",
    "d": 37,
@@ -2950,19 +2963,6 @@
    "s": "ofertas",
    "t": "2026-12-16T21:16:32.419973+00:00",
    "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris",
-   "v": []
-  },
-  "B0CWY22136": {
-   "c": "Cámaras de seguridad",
-   "d": 47,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/71keXNUzfXL._AC_UL320_.jpg",
-   "m": 919,
-   "op": 35.99,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-12-04T21:11:07.586111+00:00",
-   "title": "SYMYNELEC Cámara de Vigilancia WiFi Interior 2K 4MP, 5GHz/2,4GHz, 360°",
    "v": []
   },
   "B0CX23H3G6": {
@@ -5644,6 +5644,14 @@
    "t": "2026-12-18T13:01:31.888834+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0874V8THD": {
+   "t": "2026-12-18T21:15:47.558659+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09168B8ZZ": {
+   "t": "2026-12-18T21:15:47.558659+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B091MNPRVS": {
    "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5659,6 +5667,10 @@
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
+  },
+  "B0B6P7L3Q5": {
+   "t": "2026-12-18T21:15:47.558659+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CD2KG7ZL": {
    "t": "2026-12-18T15:01:19.322079+00:00",
@@ -5794,6 +5806,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 29
+  "n": 30
  }
 }
