@@ -7603,11 +7603,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Krups NESCAFÉ DOLCE GUSTO KP1A31 Semi-automática 0,8 L Blanco 1600W 15 bares vaporizador de leche Cafetera de cápsulas",
-   "pista": "1479223 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1473393 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 26,
    "pp_median": 69.9,
    "pp_price": 51.9,
-   "t": "2026-12-18T08:01:13.985756+00:00",
+   "t": "2026-12-18T14:01:17.607603+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12650,11 +12650,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Anclaje de mesa Thrustmaster T818 Desk Mounting Kit PC Negro",
-   "pista": "1466986 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1448211 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 26,
    "pp_median": 69.95,
    "pp_price": 51.95,
-   "t": "2026-12-18T08:01:13.985756+00:00",
+   "t": "2026-12-18T14:01:17.607603+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12912,26 +12912,6 @@
      "Levoit Core 300S Purificador de Aire con Filtro Hepa, Modo Inteligente"
     ]
    }
-  },
-  "46853995970": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 468.38,
-   "amz_title": "Corsair TC500 Luxe Silla para Juegos – Tejido Transpirable Premium – Asientos Anchos – Reposabrazos Ajustables en 5 Direcciones – Soporte Lumbar Ajustable – Rec",
-   "asin": "B0D47FMZH3",
-   "disponible": true,
-   "ean": "0840006678427",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 468.38 frente a 459.95",
-   "name": "Silla Gaming Corsair TC500 LUXE Negro Tela Transpirable Reposabrazos 3D 120kg",
-   "pp_drop": 27,
-   "pp_median": 627.95,
-   "pp_price": 459.95,
-   "t": "2026-12-04T14:01:06.225121+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46853995971": {
    "ahorro_vs_amazon": null,
@@ -13408,5 +13388,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T13:31:05.862962+00:00"
+ "updated": "2026-12-18T14:01:17.607603+00:00"
 }

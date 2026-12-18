@@ -65,7 +65,7 @@
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-17T15:31:03.653746+00:00",
   "Portátiles": "2026-12-15T15:01:19.155414+00:00",
-  "Proyectores": "2026-12-13T08:01:11.154904+00:00",
+  "Proyectores": "2026-12-18T14:01:17.607603+00:00",
   "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-17T13:01:14.476810+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T13:59:08.419104+00:00",
+ "next_at": "2026-12-18T14:30:01.805046+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -283,17 +283,6 @@
    "s": "ofertas",
    "t": "2026-12-04T18:02:20.189491+00:00",
    "title": "Tayg Maleta para herramienta eléctrica n. 42, Verde, Transparente, Amarillo, 385 x 330 x 130 mm",
-   "v": []
-  },
-  "B0033XCC34": {
-   "c": "Salud",
-   "d": 32,
-   "e": "🩺",
-   "m": 903,
-   "p": 14.99,
-   "s": "ofertas",
-   "t": "2026-12-04T13:31:42.463551+00:00",
-   "title": "Beurer GS 14 - Báscula de baño de vidrio, vidrio de seguridad, apagado automático, puesta en marcha con sensor vibración, 150 kg / 100 gr, color transparente/ Blanco/ Plateado",
    "v": []
   },
   "B0039UT5OK": {
@@ -4559,6 +4548,19 @@
    "title": "Braun Mini Depiladora Facial para Mujer, FS1005, Blanco",
    "v": []
   },
+  "B0H1M9GBWB": {
+   "c": "Proyectores",
+   "d": 48,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
+   "m": 1347,
+   "op": 339.99,
+   "p": 176.69,
+   "s": "busqueda",
+   "t": "2026-12-18T14:01:54.630728+00:00",
+   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W",
+   "v": []
+  },
   "B0H1QGSTRV": {
    "c": "Droguería",
    "d": 45,
@@ -5724,6 +5726,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0HKHH1DT9",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71hsQL2-ruL._AC_UL320_.jpg",
+   "n": 59,
+   "op": 129.99,
+   "p": 69.99,
+   "r": 4.9,
+   "t": "2026-12-18T14:01:17.607603+00:00",
+   "title": "Mini Proyector Compatible con 4K WiFi Bluetooth y Aplicaciones Integradas"
+  },
+  {
    "a": "B07QN9NPKN",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5746,18 +5760,6 @@
    "r": 4.2,
    "t": "2026-12-18T12:31:06.979495+00:00",
    "title": "Energy Sistem Urban Box 2 Ocean"
-  },
-  {
-   "a": "B0DFQ4H1BD",
-   "c": "Accesorios de móvil",
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71Yq1Pb+HSL._AC_UL320_.jpg",
-   "n": 1900,
-   "op": 29.99,
-   "p": 18.99,
-   "r": 4.5,
-   "t": "2026-12-18T11:01:10.757788+00:00",
-   "title": "Lamicall 15W Cargador Inalámbrico Coche para MagSafe - [Carga Súper Rápida]"
   }
  ],
  "store_skip": {
@@ -5787,6 +5789,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 14
+  "n": 15
  }
 }
