@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T11:57:07.749313+00:00",
+ "next_at": "2026-12-18T12:26:30.525282+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -1124,17 +1124,6 @@
    "s": "ofertas",
    "t": "2026-12-11T21:31:48.590500+00:00",
    "title": "Amazon Basics Rectangular Organizador de cartas apilable de oficina, bandeja de escritorio, paquete de 2, Tamaño carta, negro",
-   "v": []
-  },
-  "B07KDB3NNQ": {
-   "c": "Gatos",
-   "d": 19,
-   "e": "🐱",
-   "m": 900,
-   "p": 45.99,
-   "s": "busqueda",
-   "t": "2026-12-04T11:31:26.549317+00:00",
-   "title": "Advance Cat Adult Sensitive, Pienso para Gatos Adultos con Sensibilidades Digestivas con Salmón, 10kg",
    "v": []
   },
   "B07KN16F7V": {
@@ -5465,6 +5454,21 @@
    "u": "https://www.awin1.com/pclick.php?p=39147029473&a=3134713&m=77138",
    "v": []
   },
+  "pp:45154019882": {
+   "auto": true,
+   "c": "",
+   "d": 40,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/elegoo_mercury_plus_v3_0_1_l_sf.webp",
+   "m": 1343,
+   "op": 200.0,
+   "p": 119.95,
+   "st": "POWERPLANET",
+   "t": "2026-12-18T12:01:13.062153+00:00",
+   "title": "ELEGOO Mercury Plus V3.0 Volumen de 214 x 135 x 180 mm - Máquina de lavado y secado",
+   "u": "https://www.awin1.com/pclick.php?p=45154019882&a=3134713&m=77138",
+   "v": []
+  },
   "pp:45185399949": {
    "auto": true,
    "c": "",
@@ -5607,10 +5611,6 @@
    "t": "2026-12-17T16:01:10.151129+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00KVGRZ6A": {
-   "t": "2026-12-17T11:31:08.968131+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B014VWIUXQ": {
    "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5735,7 +5735,6 @@
   "ae:1005013164594279": "2026-12-18T09:02:23.564088+00:00",
   "pp:41405667926": "2026-12-18T07:31:01.056022+00:00",
   "pp:45948306726": "2026-12-18T07:31:01.056022+00:00",
-  "pp:45956991412": "2026-12-17T12:01:10.674654+00:00",
   "pp:45956991755": "2026-12-17T17:01:12.051229+00:00",
   "pp:46146892178": "2026-12-17T17:01:12.051229+00:00",
   "pp:46239687461": "2026-12-17T14:01:09.935789+00:00",
@@ -5747,8 +5746,7 @@
   "pp:46599140263": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599140269": "2026-12-17T21:01:14.026417+00:00",
   "pp:46599140338": "2026-12-18T09:02:23.564088+00:00",
-  "pp:46599140343": "2026-12-17T12:01:10.674654+00:00",
-  "pp:46599141529": "2026-12-17T12:01:10.674654+00:00",
+  "pp:46599140343": "2026-12-18T12:01:13.062153+00:00",
   "pp:46599142380": "2026-12-18T09:02:23.564088+00:00",
   "pp:46599144473": "2026-12-17T18:01:10.245315+00:00"
  },
@@ -5760,6 +5758,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 10
+  "n": 11
  }
 }
