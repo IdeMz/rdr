@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
   "Cámaras de seguridad": "2026-12-18T07:01:31.894248+00:00",
   "Decoración navideña": "2026-12-17T11:01:17.987980+00:00",
-  "Deportes de equipo": "2026-12-16T11:31:01.681148+00:00",
+  "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
   "Droguería": "2026-12-16T15:02:04.721755+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T07:58:59.881914+00:00",
+ "next_at": "2026-12-18T08:28:43.090037+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -604,6 +604,19 @@
    "s": "ofertas",
    "t": "2026-12-11T13:01:56.484880+00:00",
    "title": "2.7M / 9FT Guirnalda Navidad,Guirnaldas Navideñas con Luces,y 220 Puntas de Ramas, con 30 LED Luces,para Escaleras,Chimenea,Puerta, Interior/Exterior Decoracion Navidad",
+   "v": []
+  },
+  "B015MSX7QS": {
+   "c": "Deportes de equipo",
+   "d": 32,
+   "e": "⚽",
+   "img": "https://m.media-amazon.com/images/I/81h1O87ZExL._AC_UL320_.jpg",
+   "m": 1334,
+   "op": 49.9,
+   "p": 33.82,
+   "s": "busqueda",
+   "t": "2026-12-18T08:02:04.898680+00:00",
+   "title": "SKLZ Control Baloncesto Pesado, Unisex, Negro-Negro",
    "v": []
   },
   "B016AFQPYI": {
@@ -3809,17 +3822,6 @@
    "title": "Martillo perforador rotativo inalámbrico de 21 V, juego de destornilladores inalámbricos sin escobillas con 2 baterías de 2000 mAh, portabrocas de 3/8 pulgadas, par de torsión 21+3",
    "v": []
   },
-  "B0F8NY642L": {
-   "c": "Fotografía",
-   "d": 42,
-   "e": "📷",
-   "m": 892,
-   "p": 23.12,
-   "s": "ofertas",
-   "t": "2026-12-04T07:31:38.005619+00:00",
-   "title": "Gofunly Camara Fotos Infantil Instantanea con Papel de Foto & Tarjeta",
-   "v": []
-  },
   "B0F9F9T5ZV": {
    "c": "Ciclismo",
    "d": 42,
@@ -5502,19 +5504,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46239687439&a=3134713&m=77138",
    "v": []
   },
-  "pp:46239687762": {
-   "auto": true,
-   "c": "",
-   "d": 50,
-   "e": "",
-   "m": 893,
-   "p": 54.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-04T08:01:10.607695+00:00",
-   "title": "Jabra Evolve2 30 Mono USB-C Diadema con micrófono Auriculares",
-   "u": "https://www.awin1.com/pclick.php?p=46239687762&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46256205588": {
    "auto": true,
    "c": "",
@@ -5586,12 +5575,28 @@
    "t": "2026-12-17T11:31:08.968131+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B014VWIUXQ": {
+   "t": "2026-12-18T08:01:13.985756+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B019QHS3MO": {
+   "t": "2026-12-18T08:01:13.985756+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07C6WQL1N": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07P5K7DQP": {
    "t": "2026-12-17T17:01:12.051229+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B091MNPRVS": {
+   "t": "2026-12-18T08:01:13.985756+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09KS3F6C2": {
+   "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09PV7LM3T": {
@@ -5609,6 +5614,10 @@
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
+  },
+  "B0DN2H161S": {
+   "t": "2026-12-18T08:01:13.985756+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
@@ -5674,6 +5683,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 2
+  "n": 3
  }
 }
