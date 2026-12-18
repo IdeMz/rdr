@@ -3435,6 +3435,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5055387668966": {
+   "a": "B0FSRYRSC2",
+   "t": "2026-12-18T06:35:30.550402+00:00",
+   "title": "Optoma Photon Life PK31 - DLP-Projektor - RGB LED (E3PB011E111)",
+   "v": 3,
+   "via": "ean"
+  },
   "5055387669734": {
    "a": "B0HN7P41N9",
    "t": "2026-11-14T10:30:50.359175+00:00",
@@ -3670,6 +3677,13 @@
    "a": "B0BZLR766G",
    "t": "2026-11-20T23:35:25.778791+00:00",
    "title": "Denver Radio Solar de Emergencia con Manivela, Radio Portátil Recargable",
+   "v": 3,
+   "via": "ean"
+  },
+  "5706751079436": {
+   "a": "B0DX1FBXK1",
+   "t": "2026-12-18T06:35:30.550402+00:00",
+   "title": "Denver VPL-130 Tocadiscos Retro Retro, 3 velocidades, Altavoces Integrados, Salida de Audio, Parada automática",
    "v": 3,
    "via": "ean"
   },
@@ -8021,27 +8035,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45948306656": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Cherry Teclado Gaming xtrfy mx3.0",
-   "asin": "B0H2329KPX",
-   "disponible": true,
-   "ean": "4025112120152",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Cherry XTRFY MX 3.1 RGB Cherry MX2A Red Español Teclado gaming mecánico",
-   "pista": "926326 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 37,
-   "pp_median": 161.15,
-   "pp_price": 101.95,
-   "t": "2026-12-04T06:20:41.803148+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45948306726": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -8055,10 +8048,10 @@
    "lista": "candidates",
    "motivo": "27 % por debajo del habitual en Amazon (54.89)",
    "name": "Endgame Gear XM2 8k v2 30000 DPI 51,5g 6 botones Ratón gaming",
-   "pp_drop": 30,
-   "pp_median": 56.95,
+   "pp_drop": 29,
+   "pp_median": 55.95,
    "pp_price": 39.95,
-   "t": "2026-12-16T05:50:25.146869+00:00",
+   "t": "2026-12-18T06:35:30.550402+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8241,6 +8234,26 @@
    "t": "2026-12-10T12:01:19.367156+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45956991494": {
+   "ahorro_vs_amazon": 9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 455.24,
+   "amz_title": "Optoma Photon Life PK31 - DLP-Projektor - RGB LED (E3PB011E111)",
+   "asin": "B0FSRYRSC2",
+   "disponible": true,
+   "ean": "5055387668966",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 9 % por debajo del habitual en Amazon (455.24)",
+   "name": "Optoma Photon Life PK31 4K UHD 900 Lúmenes ISO RGB LED DLP corrección trapezoidal automática altavoz 5W Proyector",
+   "pp_drop": 18,
+   "pp_median": 500.95,
+   "pp_price": 412.95,
+   "t": "2026-12-18T06:35:30.550402+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
   },
   "45956991511": {
    "ean": "6959422615924",
@@ -10398,6 +10411,26 @@
    "t": "2026-12-11T04:35:24.568012+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46599138954": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": 49.95,
+   "amz_median": null,
+   "amz_price": 46.77,
+   "amz_title": "Denver VPL-130 Tocadiscos Retro Retro, 3 velocidades, Altavoces Integrados, Salida de Audio, Parada automática",
+   "asin": "B0DX1FBXK1",
+   "disponible": true,
+   "ean": "5706751079436",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "24 % por debajo del habitual en Amazon (49.95)",
+   "name": "Tocadiscos Denver USB Grabación a PC Beige VPL-130",
+   "pp_drop": 30,
+   "pp_median": 54.52,
+   "pp_price": 37.95,
+   "t": "2026-12-18T06:35:30.550402+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599139090": {
    "ahorro_vs_amazon": null,
@@ -12836,14 +12869,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T06:20:28.123248+00:00",
+ "night_at": "2026-12-18T06:35:30.550402+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
-  "dudoso": 0,
+  "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 12,
+  "oferta_real": 13,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T06:20:28.123248+00:00"
+ "updated": "2026-12-18T06:35:30.550402+00:00"
 }
