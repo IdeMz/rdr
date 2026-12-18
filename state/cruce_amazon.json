@@ -7743,26 +7743,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "43341545411": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 849.0,
-   "amz_title": "Huawei Reloj Inteligente Watch Ultimate 2, GPS, Caja de Metal líquido a Base de circonio, Reloj de Buceo de 150 Metros, comunicación subacuática basada en Sonar",
-   "asin": "B0FK9KK3H4",
-   "disponible": true,
-   "ean": "6942103169236",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 1000.95 en PowerPlanet, pero en Amazon suele estar a 849.00",
-   "name": "Huawei Watch Ultimate 2 Azul/Blanco 1,5 pulgadas AMOLED GPS NFC 5 días 20ATM IP69",
-   "pp_drop": 22,
-   "pp_median": 1000.95,
-   "pp_price": 778.95,
-   "t": "2026-12-04T18:01:09.774593+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "44002890341": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -13393,5 +13373,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T17:45:49.972753+00:00"
+ "updated": "2026-12-18T18:15:47.068527+00:00"
 }

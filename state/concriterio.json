@@ -24,7 +24,7 @@
   "Componentes PC": "2026-12-18T15:01:19.322079+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
-  "Cuidado del coche": "2026-12-16T11:01:12.534574+00:00",
+  "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-18T07:01:31.894248+00:00",
   "Decoración navideña": "2026-12-17T11:01:17.987980+00:00",
   "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T18:12:21.973009+00:00",
+ "next_at": "2026-12-18T18:43:50.685583+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -259,19 +259,6 @@
    "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
    "v": []
   },
-  "B002YXGACI": {
-   "c": "Bricolaje",
-   "d": 42,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/71Negq50i3L._AC_UL320_.jpg",
-   "m": 912,
-   "op": 22.0,
-   "p": 12.7,
-   "s": "ofertas",
-   "t": "2026-12-04T18:02:20.189491+00:00",
-   "title": "Tayg Maleta para herramienta eléctrica n. 42, Verde, Transparente, Amarillo, 385 x 330 x 130 mm",
-   "v": []
-  },
   "B0039UT5OK": {
    "c": "Relojes",
    "d": 29,
@@ -400,6 +387,19 @@
    "s": "ambas",
    "t": "2026-12-18T13:31:39.605359+00:00",
    "title": "Amazon Basics Funda para portátiles de hasta 14-Pulgadas, Color Negro",
+   "v": []
+  },
+  "B00D147I84": {
+   "c": "Cuidado del coche",
+   "d": 25,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/51xaTtp7CfL._AC_UY218_.jpg",
+   "m": 1356,
+   "op": 23.94,
+   "p": 17.87,
+   "s": "ofertas",
+   "t": "2026-12-18T18:17:34.657429+00:00",
+   "title": "Valeo Silencio 2x Limpiaparabrisas VF423 - Delanteras - 650 mm / 600 mm",
    "v": []
   },
   "B00FH1WE6K": {
@@ -5696,10 +5696,6 @@
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
   },
-  "B0F7RM7JNY": {
-   "t": "2026-12-17T18:01:10.245315+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FL2RXZWS": {
    "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5794,6 +5790,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 23
+  "n": 24
  }
 }
