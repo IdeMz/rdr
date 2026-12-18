@@ -2297,6 +2297,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4260752334341": {
+   "a": "B0H75X4YZY",
+   "t": "2026-12-18T08:58:18.797821+00:00",
+   "title": "Sennheiser ACCENTUM Clip Wireless Auriculares, batería de 36 Horas, Sonido Abierto, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "4262533460331": {
    "a": "B0DCGF1RBF",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -10035,6 +10042,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46247662345": {
+   "ahorro_vs_amazon": -1,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 139.0,
+   "amz_title": "Sennheiser ACCENTUM Clip Wireless Auriculares, batería de 36 Horas, Sonido Abierto, Negro",
+   "asin": "B0H75X4YZY",
+   "disponible": true,
+   "ean": "4260752334341",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 139.00 frente a 139.90",
+   "name": "Sennheiser Accentum Clip Open-Ear Negro TWS Bluetooth 6.0 36h IP54 Multipunto Auriculares inalámbricos",
+   "pp_drop": 20,
+   "pp_median": 173.95,
+   "pp_price": 139.9,
+   "t": "2026-12-18T08:58:18.797821+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46247662349": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11718,10 +11745,10 @@
    "lista": "candidates",
    "motivo": "Amazon 699.00 frente a 699.00",
    "name": "Impresora 3D Flashforge Creator 5 Pro Gris 4 Cabezales FDM 300mm/s",
-   "pp_drop": 16,
-   "pp_median": 829.0,
+   "pp_drop": 15,
+   "pp_median": 819.0,
    "pp_price": 699.0,
-   "t": "2026-12-15T06:05:26.344697+00:00",
+   "t": "2026-12-18T08:58:18.797821+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13111,12 +13138,12 @@
  },
  "night_at": "2026-12-18T06:50:27.407682+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 23,
   "oferta_real": 14,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-18T08:31:14.880364+00:00"
+ "updated": "2026-12-18T08:58:18.797821+00:00"
 }
