@@ -4380,6 +4380,36 @@
    "v": 3,
    "via": "ean"
   },
+  "6941413251495": {
+   "a": "",
+   "t": "2026-12-18T05:10:41.837431+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
+  "6941413251501": {
+   "a": "",
+   "t": "2026-12-18T05:10:41.837431+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Mediana, M 71 cm, Ampliable 85 L, TSA, Coffee Journey",
+     "Maleta Grande, L 81 cm, Ampliable 104 L, TSA, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
   "6941487277506": {
    "a": "B0BZZL4NZK",
    "t": "2026-11-28T11:30:56.628055+00:00",
@@ -7597,7 +7627,7 @@
    "pp_drop": 25,
    "pp_median": 199.0,
    "pp_price": 149.89,
-   "t": "2026-12-16T05:10:09.345791+00:00",
+   "t": "2026-12-18T05:10:41.837431+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12561,6 +12591,50 @@
     ]
    }
   },
+  "46951850806": {
+   "ean": "6941413251495",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Maleta de cabina NINETYGO Coffee Journey Latte de Caramelo Policarbonato Spinner",
+   "pp_drop": 27,
+   "pp_median": 149.99,
+   "pp_price": 109.0,
+   "t": "2026-12-18T05:10:41.837431+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
+  "46951850807": {
+   "ean": "6941413251501",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Maleta NINETYGO Coffee Journey Collection Chocolate Oscuro Americano",
+   "pp_drop": 27,
+   "pp_median": 149.0,
+   "pp_price": 109.0,
+   "t": "2026-12-18T05:10:41.837431+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Mediana, M 71 cm, Ampliable 85 L, TSA, Coffee Journey",
+     "Maleta Grande, L 81 cm, Ampliable 104 L, TSA, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
   "46951852165": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12688,14 +12762,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T04:50:45.383875+00:00",
+ "night_at": "2026-12-18T05:10:41.837431+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 16,
+  "no_esta": 18,
   "oferta_real": 11,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T04:50:45.383875+00:00"
+ "updated": "2026-12-18T05:10:41.837431+00:00"
 }
