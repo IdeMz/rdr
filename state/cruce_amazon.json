@@ -5923,6 +5923,19 @@
     ]
    }
   },
+  "7630997900156": {
+   "a": "",
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "7630997902846": {
    "a": "",
    "t": "2026-11-18T01:20:27.102268+00:00",
@@ -6125,6 +6138,26 @@
    "title": "WP RWA-06604 Armario Mural 6U",
    "v": 3,
    "via": "ean"
+  },
+  "8033779082412": {
+   "a": "",
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Cámara 50MP, Batería 6000 mAh (Verde)",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater"
+    ],
+    "nombre": [
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "RENO13 F 5G/Snapdragon 6 G1/256GB/8GB/6,67\"/50MP/5.800MAH/45W Purple"
+    ]
+   }
   },
   "8052742553896": {
    "a": "B0BLM5V3KQ",
@@ -11834,6 +11867,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143438": {
+   "ean": "7630997900156",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SoFlow SO2 Air Max 17,4Ah 500W 80km 20km/h 120kg IP65 plegable Patinete eléctrico",
+   "pp_drop": 15,
+   "pp_median": 621.95,
+   "pp_price": 527.95,
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "46599143481": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -13132,6 +13185,33 @@
     ]
    }
   },
+  "46986289105": {
+   "ean": "8033779082412",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "OPPO Reno14F 5G 8GB/256GB Verde 6,57 pulgadas AMOLED 50MP 6000mAh 45W NFC",
+   "pp_drop": 17,
+   "pp_median": 359.99,
+   "pp_price": 299.0,
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Cámara 50MP, Batería 6000 mAh (Verde)",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater"
+    ],
+    "nombre": [
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
+     "RENO13 F 5G/Snapdragon 6 G1/256GB/8GB/6,67\"/50MP/5.800MAH/45W Purple"
+    ]
+   }
+  },
   "46986289334": {
    "ean": "0622356271622",
    "lista": "candidates",
@@ -13242,10 +13322,10 @@
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 1,
-  "no_esta": 25,
+  "no_esta": 27,
   "oferta_real": 14,
   "pvpr_inflado": 5,
   "sin_precio": 10
  },
- "updated": "2026-12-18T10:01:15.738649+00:00"
+ "updated": "2026-12-18T10:31:02.238680+00:00"
 }

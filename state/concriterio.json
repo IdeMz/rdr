@@ -66,7 +66,7 @@
   "Perros": "2026-12-17T15:31:03.653746+00:00",
   "Portátiles": "2026-12-15T15:01:19.155414+00:00",
   "Proyectores": "2026-12-13T08:01:11.154904+00:00",
-  "Pádel y raqueta": "2026-12-16T08:30:59.546212+00:00",
+  "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-17T13:01:14.476810+00:00",
   "Robots de cocina": "2026-12-17T17:31:01.023186+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T10:27:23.252300+00:00",
+ "next_at": "2026-12-18T10:59:49.096368+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -2412,17 +2412,6 @@
    "title": "Cecotec Cafetera de Goteo Programable Coffee 66 Smart Plus. 950W, Capacidad 12 Cafés, Tecnología ExtemAroma y Función AutoClean, Acabados en Acero Inox, Pantalla LCD, 1,5 L",
    "v": []
   },
-  "B0BPSSH4DZ": {
-   "c": "Camping y montaña",
-   "d": 35,
-   "e": "🏕️",
-   "m": 897,
-   "p": 16.24,
-   "s": "ofertas",
-   "t": "2026-12-04T10:01:49.726953+00:00",
-   "title": "DARKBEAM Linterna Frontal LED Recargable, Brillante Linterna, paquete de 2",
-   "v": []
-  },
   "B0BR3M8XHK": {
    "c": "Accesorios de portátil",
    "d": 34,
@@ -2901,6 +2890,19 @@
    "s": "ambas",
    "t": "2026-12-10T10:31:23.674088+00:00",
    "title": "Soundcore P30i de Anker Auriculares con Cancelación de Ruido, 45h",
+   "v": []
+  },
+  "B0CRZ7D7FH": {
+   "c": "Pádel y raqueta",
+   "d": 16,
+   "e": "🎾",
+   "img": "https://m.media-amazon.com/images/I/61jLZw1f9cL._AC_UL320_.jpg",
+   "m": 1340,
+   "op": 19.9,
+   "p": 16.8,
+   "s": "ambas",
+   "t": "2026-12-18T10:31:40.117294+00:00",
+   "title": "Team Butterfly - Raqueta de ping pong profesional para principiantes y avanzados con autorización ITTF para competiciones",
    "v": []
   },
   "B0CS3FD17C": {
@@ -5403,19 +5405,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3kwqYNB",
    "v": []
   },
-  "ae:1005013064620610": {
-   "auto": true,
-   "c": "",
-   "d": 11,
-   "e": "",
-   "m": 898,
-   "p": 42.67,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-04T10:30:59.523026+00:00",
-   "title": "Cargador USB C GaN de 800W, estación de carga rápida multipuerto de 100W PD3.0 PPS QC3.0 para iPhone 15 16, Samsung, Macbook Pro, ordenadores portátiles y table",
-   "u": "https://s.click.aliexpress.com/e/_c3IH2xYV",
-   "v": []
-  },
   "ae:1005013107884505": {
    "auto": true,
    "c": "",
@@ -5639,6 +5628,14 @@
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CJ4WLZRM": {
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CQYYK51P": {
+   "t": "2026-12-18T10:31:02.238680+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5653,6 +5650,10 @@
   },
   "B0F7RM7JNY": {
    "t": "2026-12-17T18:01:10.245315+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FL2RXZWS": {
+   "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GK6Q2WC4": {
@@ -5697,18 +5698,6 @@
    "r": 4.4,
    "t": "2026-12-18T08:31:14.880364+00:00",
    "title": "Utopia Towels - Toallas Lavabo - (30 x 30 cm) (24 Paquetes, Blanco)"
-  },
-  {
-   "a": "B00NBR70DO",
-   "c": "Auriculares",
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/51udwldPBbL._AC_UL320_.jpg",
-   "n": 79900,
-   "op": 15.0,
-   "p": 9.2,
-   "r": 4.5,
-   "t": "2026-12-18T07:31:01.056022+00:00",
-   "title": "Sony MDR-ZX110 - Auriculares cerrados, negro"
   }
  ],
  "store_skip": {
@@ -5740,6 +5729,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 7
+  "n": 8
  }
 }
