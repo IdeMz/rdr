@@ -7190,26 +7190,6 @@
     ]
    }
   },
-  "38383446133": {
-   "ahorro_vs_amazon": 14,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 234.99,
-   "amz_title": "Samsung L310 Galaxy Watch7, 44mm, Green",
-   "asin": "B0D4B3616C",
-   "disponible": true,
-   "ean": "8806095660981",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (234.99)",
-   "name": "Samsung Galaxy Watch7 L310 BT 44 mm Verde 1,5 pulgadas AMOLED GPS 5ATM",
-   "pp_drop": 33,
-   "pp_median": 302.95,
-   "pp_price": 202.95,
-   "t": "2026-12-03T23:50:37.865737+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "38559662465": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -7825,11 +7805,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2140704 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2011577 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 39,
    "pp_median": 699.95,
    "pp_price": 425.94,
-   "t": "2026-12-17T18:01:10.245315+00:00",
+   "t": "2026-12-18T00:05:22.671295+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8034,26 +8014,6 @@
    "t": "2026-12-17T11:01:17.987980+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "45956990878": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 85.9,
-   "amz_title": "Logitech G G512 Teclado Gaming Mecánico, QWERTY ES",
-   "asin": "B07W7M8CLV",
-   "disponible": true,
-   "ean": "5099206086081",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (85.90)",
-   "name": "Logitech G G512 Carbon RGB USB Negro mecánico Teclado gaming",
-   "pp_drop": 40,
-   "pp_median": 124.94,
-   "pp_price": 74.95,
-   "t": "2026-12-03T23:50:37.865737+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "45956990939": {
    "ahorro_vs_amazon": -2,
@@ -9560,11 +9520,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1490865 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1542136 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.99,
    "pp_price": 195.0,
-   "t": "2026-12-17T18:01:10.245315+00:00",
+   "t": "2026-12-18T00:05:22.671295+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10770,22 +10730,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599140263": {
-   "ahorro_vs_amazon": 11,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 445.5,
+   "amz_price": 443.5,
    "amz_title": "Monitor ViewSonic 27\" 4K Ultra HD 60 Hz",
    "asin": "B08HDQBMJN",
    "disponible": true,
    "ean": "0766907008555",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (445.50)",
+   "motivo": "10 % por debajo del habitual en Amazon (443.50)",
    "name": "Monitor ViewSonic 27 pulgadas 4K IPS 75Hz 5 ms Negro VG2756-4K",
    "pp_drop": 23,
    "pp_median": 513.95,
    "pp_price": 397.94,
-   "t": "2026-12-15T23:50:33.135486+00:00",
+   "t": "2026-12-18T00:05:22.671295+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12673,7 +12633,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-17T23:36:34.973002+00:00",
+ "night_at": "2026-12-18T00:05:22.671295+00:00",
  "resumen": {
   "amazon_mas_barato": 27,
   "dudoso": 1,
@@ -12682,5 +12642,5 @@
   "pvpr_inflado": 9,
   "sin_precio": 6
  },
- "updated": "2026-12-17T23:36:34.973002+00:00"
+ "updated": "2026-12-18T00:05:22.671295+00:00"
 }
