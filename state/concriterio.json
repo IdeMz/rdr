@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-17T18:31:07.895629+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
-  "Iluminación": "2026-12-16T15:31:01.211861+00:00",
+  "Iluminación": "2026-12-18T17:15:52.297652+00:00",
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-16T20:45:48.759193+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T17:15:17.343077+00:00",
+ "next_at": "2026-12-18T17:41:52.205700+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -400,6 +400,19 @@
    "s": "ambas",
    "t": "2026-12-18T13:31:39.605359+00:00",
    "title": "Amazon Basics Funda para portátiles de hasta 14-Pulgadas, Color Negro",
+   "v": []
+  },
+  "B00FH1WE6K": {
+   "c": "Iluminación",
+   "d": 28,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/51vU+sE9ncL._AC_UL320_.jpg",
+   "m": 1354,
+   "op": 78.36,
+   "p": 56.75,
+   "s": "busqueda",
+   "t": "2026-12-18T17:16:43.547422+00:00",
+   "title": "Brilliant 92940/75 Vessa - Lámpara de pie (bombilla E27, máx. 60 W), color cromado y blanco",
    "v": []
   },
   "B00GSLVV7G": {
@@ -1532,19 +1545,6 @@
    "s": "ambas",
    "t": "2026-12-12T09:31:24.405434+00:00",
    "title": "BRA Dupla Premiere | Sartén Doble para Tortilla de Patatas 26 cm",
-   "v": []
-  },
-  "B0853SGR52": {
-   "c": "Herramientas",
-   "d": 26,
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/815DJoZ2ZTL._AC_UL320_.jpg",
-   "m": 910,
-   "op": 69.95,
-   "p": 51.59,
-   "s": "busqueda",
-   "t": "2026-12-04T17:01:39.250697+00:00",
-   "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo",
    "v": []
   },
   "B087MJ6B9J": {
@@ -5644,10 +5644,6 @@
    "t": "2026-12-18T13:01:31.888834+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07P5K7DQP": {
-   "t": "2026-12-17T17:01:12.051229+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B091MNPRVS": {
    "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5663,10 +5659,6 @@
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
-  },
-  "B0BBW2CT32": {
-   "t": "2026-12-17T17:01:12.051229+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CD2KG7ZL": {
    "t": "2026-12-18T15:01:19.322079+00:00",
@@ -5744,6 +5736,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0F1CS4VC2",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/71DOim+JEHL._AC_UL320_.jpg",
+   "n": 877,
+   "op": 189.99,
+   "p": 132.99,
+   "r": 4.6,
+   "t": "2026-12-18T17:15:52.297652+00:00",
+   "title": "Govee Lampara de Pie de Tres Zonas Independientes RGBIC,Compatible Matter"
+  },
+  {
    "a": "B0DQD2K994",
    "c": "Bolsos y carteras",
    "e": "👜",
@@ -5766,33 +5770,16 @@
    "r": 4.4,
    "t": "2026-12-18T15:31:20.380803+00:00",
    "title": "Calefactor Bajo Consumo, 2000W PTC Calefactor, 4 Modos, Temporizador 12H"
-  },
-  {
-   "a": "B0HKHH1DT9",
-   "c": "Proyectores",
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/71hsQL2-ruL._AC_UL320_.jpg",
-   "n": 59,
-   "op": 129.99,
-   "p": 69.99,
-   "r": 4.9,
-   "t": "2026-12-18T14:01:17.607603+00:00",
-   "title": "Mini Proyector Compatible con 4K WiFi Bluetooth y Aplicaciones Integradas"
   }
  ],
  "store_skip": {
   "ae:1005013164594279": "2026-12-18T09:02:23.564088+00:00",
   "pp:41405667926": "2026-12-18T07:31:01.056022+00:00",
   "pp:45948306726": "2026-12-18T07:31:01.056022+00:00",
-  "pp:45956991755": "2026-12-17T17:01:12.051229+00:00",
-  "pp:46146892178": "2026-12-17T17:01:12.051229+00:00",
-  "pp:46239687461": "2026-12-17T14:01:09.935789+00:00",
+  "pp:45956991755": "2026-12-18T17:15:52.297652+00:00",
   "pp:46599138954": "2026-12-18T07:31:01.056022+00:00",
   "pp:46599139250": "2026-12-17T18:01:10.245315+00:00",
-  "pp:46599139580": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599139820": "2026-12-18T09:02:23.564088+00:00",
-  "pp:46599140033": "2026-12-17T17:01:12.051229+00:00",
-  "pp:46599140263": "2026-12-17T14:01:09.935789+00:00",
   "pp:46599140269": "2026-12-17T21:01:14.026417+00:00",
   "pp:46599140338": "2026-12-18T09:02:23.564088+00:00",
   "pp:46599140343": "2026-12-18T12:01:13.062153+00:00",
@@ -5807,6 +5794,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 21
+  "n": 22
  }
 }
