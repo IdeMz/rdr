@@ -64,7 +64,7 @@
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-17T15:31:03.653746+00:00",
-  "Portátiles": "2026-12-15T15:01:19.155414+00:00",
+  "Portátiles": "2026-12-18T16:45:56.063023+00:00",
   "Proyectores": "2026-12-18T14:01:17.607603+00:00",
   "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
@@ -74,7 +74,7 @@
   "Ropa deportiva": "2026-12-14T08:01:12.632878+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
-  "Smartwatch": "2026-12-14T17:45:45.787154+00:00",
+  "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
   "Suplementos": "2026-12-17T17:01:12.051229+00:00",
   "Tablets": "2026-12-16T18:05:38.404049+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T16:42:38.875852+00:00",
+ "next_at": "2026-12-18T17:15:17.343077+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1885,6 +1885,19 @@
    "title": "SPORTMAN - Go For It 250 ml, Colonia Hombre, Perfume Formato Spray, Eau de Toilette Natural y Masculina, Aroma Cítrico, Fragancia Fresca, Deportiva y de Larga Duración",
    "v": []
   },
+  "B0953X73TP": {
+   "c": "Smartwatch",
+   "d": 26,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/51-D8JBR8+L._AC_UL320_.jpg",
+   "m": 1353,
+   "op": 169.99,
+   "p": 124.99,
+   "s": "busqueda",
+   "t": "2026-12-18T16:46:47.389484+00:00",
+   "title": "Garmin Forerunner 55, Reloj inteligente para running con GPS, Planes de entrenamiento, Notificaciones y seguimiento del bienestar, Color Negro",
+   "v": []
+  },
   "B095JQBK6G": {
    "c": "Muebles",
    "d": 34,
@@ -2403,19 +2416,6 @@
    "s": "ofertas",
    "t": "2026-12-06T19:17:51.601245+00:00",
    "title": "Calcetines Ciclismo Lana Merino, Transpirables y Térmicos, 2 Pack, Negro",
-   "v": []
-  },
-  "B0BKQQDQZH": {
-   "c": "Robots de cocina",
-   "d": 52,
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71Zc6FgbEvL._AC_UL320_.jpg",
-   "m": 909,
-   "op": 66.0,
-   "p": 31.99,
-   "s": "busqueda",
-   "t": "2026-12-04T16:31:52.832205+00:00",
-   "title": "JATA JEBT1500 - Batidora de vaso de 1,5 litros. 2 velocidades + turbo. Cuerpo de acero inoxidable. Cuchilla dentada de acero inoxidable. Apta para picar hielo. Pies antideslizantes. 1500 W",
    "v": []
   },
   "B0BM9HR6NX": {
@@ -5672,6 +5672,10 @@
    "t": "2026-12-18T15:01:19.322079+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CG6NBJ61": {
+   "t": "2026-12-18T16:45:56.063023+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CJ4WLZRM": {
    "t": "2026-12-18T10:31:02.238680+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5803,6 +5807,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 20
+  "n": 21
  }
 }
