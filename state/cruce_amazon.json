@@ -1752,6 +1752,19 @@
    "v": 3,
    "via": "ean"
   },
+  "2067830000028": {
+   "a": "",
+   "t": "2026-12-18T04:05:30.226320+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reloj Inteligente Hombre, 1,47\" HD pulsera de actividad, Llamadas Bluetooth, Sueño, IP68, Smartwatch"
+    ]
+   }
+  },
   "3045380026261": {
    "a": "B0DH8HYC7P",
    "t": "2026-11-17T14:01:04.582833+00:00",
@@ -7830,7 +7843,7 @@
    "pp_drop": 36,
    "pp_median": 939.0,
    "pp_price": 599.95,
-   "t": "2026-12-16T04:05:26.698346+00:00",
+   "t": "2026-12-18T04:05:30.226320+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -8326,6 +8339,26 @@
    "t": "2026-12-14T01:35:23.435394+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45992962811": {
+   "ean": "2067830000028",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "T35 Negro 1,4 pulgadas IP67 Smartwatch para niños - Reloj inteligente",
+   "pp_drop": 50,
+   "pp_median": 99.0,
+   "pp_price": 49.99,
+   "t": "2026-12-18T04:05:30.226320+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reloj Inteligente Hombre, 1,47\" HD pulsera de actividad, Llamadas Bluetooth, Sueño, IP68, Smartwatch"
+    ]
+   }
   },
   "46009647765": {
    "ahorro_vs_amazon": -116,
@@ -9297,22 +9330,22 @@
    "veredicto": "sin_precio"
   },
   "46239685093": {
-   "ahorro_vs_amazon": 28,
+   "ahorro_vs_amazon": 33,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 58.39,
+   "amz_price": 58.03,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "28 % por debajo del habitual en Amazon (58.39)",
+   "motivo": "33 % por debajo del habitual en Amazon (58.03)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
-   "pp_drop": 51,
+   "pp_drop": 55,
    "pp_median": 85.95,
-   "pp_price": 41.95,
-   "t": "2026-12-17T04:05:28.144340+00:00",
+   "pp_price": 38.95,
+   "t": "2026-12-18T04:05:30.226320+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12534,14 +12567,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T03:05:41.553148+00:00",
+ "night_at": "2026-12-18T04:05:30.226320+00:00",
  "resumen": {
-  "amazon_mas_barato": 26,
-  "dudoso": 1,
-  "no_esta": 18,
-  "oferta_real": 29,
-  "pvpr_inflado": 8,
+  "amazon_mas_barato": 16,
+  "dudoso": 0,
+  "no_esta": 13,
+  "oferta_real": 11,
+  "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T03:05:41.553148+00:00"
+ "updated": "2026-12-18T04:05:30.226320+00:00"
 }
