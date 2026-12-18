@@ -639,6 +639,19 @@
    "v": 3,
    "via": "ean"
   },
+  "0622356271622": {
+   "a": "",
+   "t": "2026-12-18T04:35:22.657269+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Shark HAIR_DRYER"
+    ],
+    "nombre": [
+     "Filter Cover - Accessory - Only for ZCY995"
+    ]
+   }
+  },
   "0622356272551": {
    "a": "",
    "t": "2026-11-17T03:20:26.617762+00:00",
@@ -6560,6 +6573,25 @@
    "v": 3,
    "via": "ean"
   },
+  "8719706022934": {
+   "a": "",
+   "t": "2026-12-18T04:35:22.657269+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT"
+    ],
+    "modelo": [
+     "Seagate 8TB SkyHawk AI Internal Surveillance Drive | SATA (ST8000VEZ01)",
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT",
+     "Skyhawk AI - Disco Duro HDD, 8 TB, 7200 RPM, 3,5 Pulgadas, SATA"
+    ],
+    "nombre": [
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT",
+     "Skyhawk AI - Disco Duro HDD, 8 TB, 7200 RPM, 3,5 Pulgadas, SATA"
+    ]
+   }
+  },
   "8719706428095": {
    "a": "",
    "t": "2026-11-18T11:01:05.531917+00:00",
@@ -8181,11 +8213,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1489952 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 35,
+   "pista": "1765768 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 38,
    "pp_median": 133.95,
-   "pp_price": 86.95,
-   "t": "2026-12-15T22:05:23.931950+00:00",
+   "pp_price": 82.95,
+   "t": "2026-12-18T04:35:22.657269+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10977,6 +11009,32 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599141419": {
+   "ean": "8719706022934",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Seagate SkyHawk AI ST8000VE001 8TB 3,5 pulgadas 7200rpm Disco duro",
+   "pp_drop": 29,
+   "pp_median": 395.95,
+   "pp_price": 281.95,
+   "t": "2026-12-18T04:35:22.657269+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT"
+    ],
+    "modelo": [
+     "Seagate 8TB SkyHawk AI Internal Surveillance Drive | SATA (ST8000VEZ01)",
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT",
+     "Skyhawk AI - Disco Duro HDD, 8 TB, 7200 RPM, 3,5 Pulgadas, SATA"
+    ],
+    "nombre": [
+     "Skyhawk AI 8TB 3.5IN 6GB/S SATAINT",
+     "Skyhawk AI - Disco Duro HDD, 8 TB, 7200 RPM, 3,5 Pulgadas, SATA"
+    ]
+   }
+  },
   "46599141427": {
    "ahorro_vs_amazon": 22,
    "amz_low30": null,
@@ -12524,6 +12582,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46986289334": {
+   "ean": "0622356271622",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Shark SpeedStyle con 3 accesorios 1700W aire frío Secador de pelo - para cabello liso y ondulado",
+   "pp_drop": 32,
+   "pp_median": 186.95,
+   "pp_price": 127.95,
+   "t": "2026-12-18T04:35:22.657269+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Shark HAIR_DRYER"
+    ],
+    "nombre": [
+     "Filter Cover - Accessory - Only for ZCY995"
+    ]
+   }
+  },
   "46986289395": {
    "ean": "6977076729149",
    "lista": "candidates",
@@ -12610,14 +12688,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T04:20:29.941894+00:00",
+ "night_at": "2026-12-18T04:35:22.657269+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 14,
+  "no_esta": 16,
   "oferta_real": 11,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T04:20:29.941894+00:00"
+ "updated": "2026-12-18T04:35:22.657269+00:00"
 }
