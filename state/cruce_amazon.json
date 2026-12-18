@@ -5219,6 +5219,24 @@
     ]
    }
   },
+  "6977076729149": {
+   "a": "",
+   "t": "2026-12-18T04:20:29.941894+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "CREATE/FRYER AIR/Freidora de aire sin aceite 1,5L terracota/Cesta antiadherente, selector de tempera",
+     "JATA JEFR1222 - Freidora de Aire 2 L sin Aceite 200ºC, Air Fryer Compacta, Termostato Regulable, Tem",
+     "Adler AD 6310 Hot Air Fryer 3L 2200 W Grease-Free Fryer"
+    ]
+   }
+  },
   "6977132450390": {
    "a": "",
    "t": "2026-11-26T23:05:25.339056+00:00",
@@ -7466,7 +7484,7 @@
    "pp_drop": 37,
    "pp_median": 1508.95,
    "pp_price": 951.96,
-   "t": "2026-12-16T04:20:26.537377+00:00",
+   "t": "2026-12-18T04:20:29.941894+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
@@ -10925,7 +10943,7 @@
    "pp_drop": 27,
    "pp_median": 2117.95,
    "pp_price": 1545.94,
-   "t": "2026-12-16T04:20:26.537377+00:00",
+   "t": "2026-12-18T04:20:29.941894+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12506,6 +12524,31 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46986289395": {
+   "ean": "6977076729149",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Freidora de aire Deerma Air Fryer KZ03 3L 1200W Ventana de visión",
+   "pp_drop": 43,
+   "pp_median": 109.0,
+   "pp_price": 61.95,
+   "t": "2026-12-18T04:20:29.941894+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "CREATE/FRYER AIR/Freidora de aire sin aceite 1,5L terracota/Cesta antiadherente, selector de tempera",
+     "JATA JEFR1222 - Freidora de Aire 2 L sin Aceite 200ºC, Air Fryer Compacta, Termostato Regulable, Tem",
+     "Adler AD 6310 Hot Air Fryer 3L 2200 W Grease-Free Fryer"
+    ]
+   }
+  },
   "47007155079": {
    "ahorro_vs_amazon": -11,
    "amz_low30": null,
@@ -12567,14 +12610,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T04:05:30.226320+00:00",
+ "night_at": "2026-12-18T04:20:29.941894+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 13,
+  "no_esta": 14,
   "oferta_real": 11,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T04:05:30.226320+00:00"
+ "updated": "2026-12-18T04:20:29.941894+00:00"
 }
