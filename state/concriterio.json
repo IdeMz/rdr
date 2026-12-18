@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-17T17:01:12.051229+00:00",
   "Tablets": "2026-12-16T18:05:38.404049+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
-  "Textil hogar": "2026-12-15T21:15:46.835814+00:00",
+  "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
   "Videojuegos": "2026-12-16T17:35:36.837484+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
   "eReaders": "2026-12-17T16:01:10.151129+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T08:28:43.090037+00:00",
+ "next_at": "2026-12-18T08:56:38.250033+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -617,6 +617,19 @@
    "s": "busqueda",
    "t": "2026-12-18T08:02:04.898680+00:00",
    "title": "SKLZ Control Baloncesto Pesado, Unisex, Negro-Negro",
+   "v": []
+  },
+  "B015QBT0YE": {
+   "c": "Textil hogar",
+   "d": 34,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/91k5NmkxfbL._AC_UL320_.jpg",
+   "m": 1335,
+   "op": 28.49,
+   "p": 18.94,
+   "s": "ofertas",
+   "t": "2026-12-18T08:31:52.229821+00:00",
+   "title": "Amazon Basics Toalla para Playa, Piscina, Gimnasio y Spa, 100% Algodón Rayas Cabana, 76 x 152 cm, Azul Marino, Pack de 2",
    "v": []
   },
   "B016AFQPYI": {
@@ -5607,10 +5620,6 @@
    "t": "2026-12-17T17:01:12.051229+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CN3VDG4T": {
-   "t": "2026-12-17T08:30:59.303833+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5642,6 +5651,18 @@
  },
  "renew_day": "2026-12-18",
  "reserve": [
+  {
+   "a": "B0D2TFJDRW",
+   "c": "Textil hogar",
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/71OOUgPp-aL._AC_UL320_.jpg",
+   "n": 20600,
+   "op": 27.99,
+   "p": 19.27,
+   "r": 4.4,
+   "t": "2026-12-18T08:31:14.880364+00:00",
+   "title": "Utopia Towels - Toallas Lavabo - (30 x 30 cm) (24 Paquetes, Blanco)"
+  },
   {
    "a": "B00NBR70DO",
    "c": "Auriculares",
@@ -5683,6 +5704,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 3
+  "n": 4
  }
 }

@@ -4462,6 +4462,36 @@
    "v": 3,
    "via": "ean"
   },
+  "6941413248051": {
+   "a": "",
+   "t": "2026-12-18T08:31:14.880364+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
+  "6941413248068": {
+   "a": "",
+   "t": "2026-12-18T08:31:14.880364+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta de Viaje Cabina, Equipaje de Mano, ABS, 55 x 36 x 20 cm",
+     "Maleta Cabina, S 55 cm, Carcasa rígida, Ampliable, TSA, Rhine MAX",
+     "Maleta Cabina, S 55 cm, Carcasa rígida, Ampliable, TSA, Rhine MAX"
+    ]
+   }
+  },
   "6941413251495": {
    "a": "",
    "t": "2026-12-18T05:10:41.837431+00:00",
@@ -7502,27 +7532,6 @@
    "t": "2026-12-18T05:50:47.543332+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "41955007624": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Ecouteurs sans fil Shokz OpenFit 2 à conduction aérienne Noir",
-   "asin": "B0FCD9YRC2",
-   "disponible": true,
-   "ean": "0810160666967",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Shokz OpenFit 2 Negro Bluetooth 5.4 48h IP55 Auriculares inalámbricos",
-   "pista": "1105758 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 40,
-   "pp_median": 221.95,
-   "pp_price": 133.95,
-   "t": "2026-12-04T08:30:56.491555+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "42093624140": {
    "ean": "6978602500027",
@@ -12929,6 +12938,28 @@
     ]
    }
   },
+  "46951850810": {
+   "ean": "6941413248051",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Maleta de cabina NINETYGO Rhine 38L Negro Policarbonato Spinner",
+   "pp_drop": 25,
+   "pp_median": 79.99,
+   "pp_price": 59.99,
+   "t": "2026-12-18T08:31:14.880364+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey",
+     "Maleta Cabina, S 57 cm 38 L, PC Carcasa rígida, Coffee Journey"
+    ]
+   }
+  },
   "46951852165": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12949,6 +12980,28 @@
    "t": "2026-12-09T10:01:20.497106+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46971186278": {
+   "ean": "6941413248068",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Maleta de cabina NINETYGO Rhine 2.0 20\" gris con candado TSA",
+   "pp_drop": 25,
+   "pp_median": 79.99,
+   "pp_price": 59.99,
+   "t": "2026-12-18T08:31:14.880364+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Maleta de Viaje Cabina, Equipaje de Mano, ABS, 55 x 36 x 20 cm",
+     "Maleta Cabina, S 55 cm, Carcasa rígida, Ampliable, TSA, Rhine MAX",
+     "Maleta Cabina, S 55 cm, Carcasa rígida, Ampliable, TSA, Rhine MAX"
+    ]
+   }
   },
   "46986289334": {
    "ean": "0622356271622",
@@ -13060,10 +13113,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 21,
+  "no_esta": 23,
   "oferta_real": 14,
   "pvpr_inflado": 5,
   "sin_precio": 9
  },
- "updated": "2026-12-18T08:01:13.985756+00:00"
+ "updated": "2026-12-18T08:31:14.880364+00:00"
 }
