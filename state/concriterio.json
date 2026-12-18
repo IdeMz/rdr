@@ -1,6 +1,6 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-11T13:31:03.815063+00:00",
+  "Accesorios de coche": "2026-12-18T14:30:58.972366+00:00",
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
   "Afeitado y depilación": "2026-12-17T08:59:25.088081+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T14:30:01.805046+00:00",
+ "next_at": "2026-12-18T14:57:08.132352+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -4316,17 +4316,6 @@
    "title": "iRobot Roomba Mini Robot Aspirador y Friegasuelos con Base AutoEmpty (hasta 90 días), Navegación LiDAR, Aspiración 7000Pa, Diseño Compacto para Espacios Reducidos, App, Mopas perfumadas, Blanco",
    "v": []
   },
-  "B0GGLXL1TC": {
-   "c": "Ciclismo",
-   "d": 23,
-   "e": "🚴",
-   "m": 904,
-   "p": 15.47,
-   "s": "ofertas",
-   "t": "2026-12-04T14:02:06.274184+00:00",
-   "title": "2026 New 1200LM Luz Bicicleta de Gran Angular, 3+5 Modos & Impermeable IP65",
-   "v": []
-  },
   "B0GGRHTZQ5": {
    "c": "Monitores",
    "d": 25,
@@ -5068,6 +5057,19 @@
    "title": "VASAGLE Marco de Cama Individual, 90 x 190 cm, 4 Cajones, Metal, LED",
    "v": []
   },
+  "B0HQ65DGH1": {
+   "c": "Accesorios de coche",
+   "d": 43,
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/61jpm3nSEsL._AC_UY218_.jpg",
+   "m": 1348,
+   "op": 59.99,
+   "p": 33.99,
+   "s": "ofertas",
+   "t": "2026-12-18T14:31:31.961168+00:00",
+   "title": "Aspirador de Mano, 32000Pa Aspirador Coche sin Cable Motor sin Escobillas",
+   "v": []
+  },
   "ae:1005005310387519": {
    "auto": true,
    "c": "",
@@ -5789,6 +5791,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 15
+  "n": 16
  }
 }

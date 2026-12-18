@@ -2503,6 +2503,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711081757764": {
+   "a": "B0BNTLRPFD",
+   "t": "2026-12-18T14:30:58.972366+00:00",
+   "title": "ASUS ROG Gladius III Wireless AimPoint - Ratón Gaming Inalámbrico - Blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "4711081875369": {
    "a": "B0BRB3TWKC",
    "t": "2026-11-28T13:01:13.368766+00:00",
@@ -7979,6 +7986,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45368123334": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 100.99,
+   "amz_title": "ASUS ROG Gladius III Wireless AimPoint - Ratón Gaming Inalámbrico - Blanco",
+   "asin": "B0BNTLRPFD",
+   "disponible": true,
+   "ean": "4711081757764",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 8 % por debajo del habitual en Amazon (100.99)",
+   "name": "ASUS ROG Gladius III Wireless AimPoint 36000 DPI 6 botones Bluetooth + 2.4GHz RGB 79 g Ratón gaming inalámbrico",
+   "pp_drop": 20,
+   "pp_median": 115.95,
+   "pp_price": 92.95,
+   "t": "2026-12-18T14:30:58.972366+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
+  },
   "45403202130": {
    "ean": "6972436988266",
    "lista": "candidates",
@@ -13382,11 +13409,11 @@
  "night_at": "2026-12-18T06:50:27.407682+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
-  "dudoso": 1,
+  "dudoso": 2,
   "no_esta": 27,
   "oferta_real": 15,
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-18T14:01:17.607603+00:00"
+ "updated": "2026-12-18T14:30:58.972366+00:00"
 }
