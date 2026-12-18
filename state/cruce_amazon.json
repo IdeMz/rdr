@@ -3089,6 +3089,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4719692017734": {
+   "a": "B07YV61K16",
+   "t": "2026-12-18T05:50:47.543332+00:00",
+   "title": "G.skill Aegis F4-3200c16D-16gis 16 Gb (2 X 8 Gb) Ddr4-3200 Cl16 Schwarz, Rot",
+   "v": 3,
+   "via": "modelo"
+  },
   "4719692019981": {
    "a": "B08176M1KG",
    "t": "2026-11-20T23:35:25.778791+00:00",
@@ -7364,6 +7371,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "41405667926": {
+   "ahorro_vs_amazon": 32,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 442.95,
+   "amz_title": "Montre connectée Huawei Watch 5 42 mm Bluetooth Beige avec bracelet en fluoroélastomère Beige",
+   "asin": "B0F1G8QQLM",
+   "disponible": true,
+   "ean": "6942103154287",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "32 % por debajo del habitual en Amazon (442.95)",
+   "name": "Huawei Watch 5 42 mm Beige 1,38 pulgadas AMOLED GPS NFC 3 días +100 deportes 5ATM",
+   "pp_drop": 20,
+   "pp_median": 372.95,
+   "pp_price": 299.9,
+   "t": "2026-12-18T05:50:47.543332+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "41955007624": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -7808,11 +7835,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1334838 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1310514 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-17T22:50:41.894955+00:00",
+   "t": "2026-12-18T05:50:47.543332+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -8318,6 +8345,26 @@
    "t": "2026-12-12T06:05:26.403408+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "45956991832": {
+   "ahorro_vs_amazon": -32,
+   "amz_low30": null,
+   "amz_median": 141.95,
+   "amz_price": 135.96,
+   "amz_title": "G.skill Aegis F4-3200c16D-16gis 16 Gb (2 X 8 Gb) Ddr4-3200 Cl16 Schwarz, Rot",
+   "asin": "B07YV61K16",
+   "disponible": true,
+   "ean": "4719692017734",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 135.96 frente a 186.95",
+   "name": "G.Skill Aegis F4-2400C17D-16GIS DDR4 16GB CL17 DIMM Memoria RAM",
+   "pp_drop": 23,
+   "pp_median": 241.95,
+   "pp_price": 186.95,
+   "t": "2026-12-18T05:50:47.543332+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45956991964": {
    "ahorro_vs_amazon": 13,
@@ -12762,14 +12809,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T05:35:20.778329+00:00",
+ "night_at": "2026-12-18T05:50:47.543332+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 0,
   "no_esta": 18,
-  "oferta_real": 11,
+  "oferta_real": 12,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T05:35:20.778329+00:00"
+ "updated": "2026-12-18T05:50:47.543332+00:00"
 }
