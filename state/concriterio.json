@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-17T19:01:35.893300+00:00",
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
-  "Mochilas y maletas": "2026-12-16T14:01:15.416023+00:00",
+  "Mochilas y maletas": "2026-12-18T13:01:31.888834+00:00",
   "Monitores": "2026-12-17T12:31:23.784414+00:00",
   "Muebles": "2026-12-18T08:58:18.797821+00:00",
   "Móviles": "2026-12-16T14:58:16.039466+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T12:59:11.929973+00:00",
+ "next_at": "2026-12-18T13:30:22.745847+00:00",
  "offer": null,
  "posted": {
   "9790781261": {
@@ -244,6 +244,19 @@
    "s": "ofertas",
    "t": "2026-12-13T13:36:12.823432+00:00",
    "title": "Crew Single Billetera",
+   "v": []
+  },
+  "B001LA57ZQ": {
+   "c": "Mochilas y maletas",
+   "d": 36,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/51Vn0IIx-3L._AC_UL320_.jpg",
+   "m": 1345,
+   "op": 89.0,
+   "p": 56.87,
+   "s": "ofertas",
+   "t": "2026-12-18T13:02:27.177541+00:00",
+   "title": "Wenger Carbon Mochila para portátil, portátil de hasta 17 pulgadas, organizador de artículos, 30 l, mujer hombre, oficina viajes universidad, negro, 600637",
    "v": []
   },
   "B002VA464S": {
@@ -5621,6 +5634,10 @@
    "t": "2026-12-18T08:01:13.985756+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B075Y72PHZ": {
+   "t": "2026-12-18T13:01:31.888834+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07C6WQL1N": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5631,6 +5648,10 @@
   },
   "B091MNPRVS": {
    "t": "2026-12-18T08:01:13.985756+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B092343CZ9": {
+   "t": "2026-12-18T13:01:31.888834+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09KS3F6C2": {
@@ -5697,6 +5718,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B07QN9NPKN",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/817+hYEwjWL._AC_UL320_.jpg",
+   "n": 9000,
+   "op": 37.99,
+   "p": 26.99,
+   "r": 4.7,
+   "t": "2026-12-18T13:01:31.888834+00:00",
+   "title": "MATEIN Mochila Portatil 17 Pulgadas Grande, Mochilas Escolares, Gris"
+  },
+  {
    "a": "B07TFGZ33M",
    "c": "Altavoces",
    "e": "🔊",
@@ -5748,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 12
+  "n": 13
  }
 }
