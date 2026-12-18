@@ -2545,6 +2545,13 @@
    "title": "AOPEN QH12a Proyector LED portátil HD 1280x720, 135 lúmenes, Entrada de Gama, Blanco",
    "via": "ean"
   },
+  "4711121888717": {
+   "a": "B0CS4GGQ59",
+   "t": "2026-12-18T06:20:28.123248+00:00",
+   "title": "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo de Respuesta 1ms VRB, AMD FreeSync, 2xHDMI 2.0/1xDP 1.4) Moni",
+   "v": 3,
+   "via": "ean"
+  },
   "4711121925191": {
    "a": "B0F1YXSVYF",
    "t": "2026-12-11T18:01:06.116732+00:00",
@@ -9798,7 +9805,7 @@
    "pp_drop": 28,
    "pp_median": 68.99,
    "pp_price": 49.95,
-   "t": "2026-12-16T05:50:25.146869+00:00",
+   "t": "2026-12-18T06:20:28.123248+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10812,7 +10819,7 @@
   },
   "46599140242": {
    "ahorro_vs_amazon": -6,
-   "amz_low30": 99.99,
+   "amz_low30": null,
    "amz_median": 108.99,
    "amz_price": 99.9,
    "amz_title": "Lenovo Legion R27s - Monitor Gaming FHD 27\" (IPS, Tasa de Refresco 144 Hz, Tiempo de Respuesta 1 ms, 16:9, HDMI 2.1 - DP 1.2, VESA Media Sync, Montaje VESA 100 ",
@@ -10826,7 +10833,7 @@
    "pp_drop": 23,
    "pp_median": 149.0,
    "pp_price": 115.0,
-   "t": "2026-12-15T05:50:32.819031+00:00",
+   "t": "2026-12-18T06:20:28.123248+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10929,6 +10936,26 @@
    "t": "2026-12-11T20:01:09.064699+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599140719": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 230.0,
+   "amz_title": "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo de Respuesta 1ms VRB, AMD FreeSync, 2xHDMI 2.0/1xDP 1.4) Moni",
+   "asin": "B0CS4GGQ59",
+   "disponible": true,
+   "ean": "4711121888717",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 230.00 frente a 237.95",
+   "name": "Monitor Acer Nitro S3 31,5 pulgadas 180Hz Curvo WQHD VA Negro XZ320QU",
+   "pp_drop": 20,
+   "pp_median": 295.99,
+   "pp_price": 237.95,
+   "t": "2026-12-18T06:20:28.123248+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599140748": {
    "ahorro_vs_amazon": 22,
@@ -12809,14 +12836,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-18T06:05:37.652305+00:00",
+ "night_at": "2026-12-18T06:20:28.123248+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 0,
   "no_esta": 18,
   "oferta_real": 12,
   "pvpr_inflado": 5,
   "sin_precio": 7
  },
- "updated": "2026-12-18T06:05:37.652305+00:00"
+ "updated": "2026-12-18T06:20:28.123248+00:00"
 }
