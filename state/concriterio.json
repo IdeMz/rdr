@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-16T20:45:48.759193+00:00",
-  "Juegos de mesa": "2026-12-17T10:01:13.898347+00:00",
+  "Juegos de mesa": "2026-12-18T20:13:02.523076+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
   "Lego": "2026-12-15T08:06:55.411385+00:00",
   "Limpieza del hogar": "2026-12-17T19:01:35.893300+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T20:13:00.000469+00:00",
+ "next_at": "2026-12-18T20:42:13.621546+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -335,6 +335,19 @@
    "s": "busqueda",
    "t": "2026-12-06T08:31:29.787368+00:00",
    "title": "Vileda Ultramax, mopa con Cubo Escurridor",
+   "v": []
+  },
+  "B005VPR688": {
+   "c": "Juegos de mesa",
+   "d": 40,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/81-v7r5xZyL._AC_UL320_.jpg",
+   "m": 1360,
+   "op": 14.99,
+   "p": 8.99,
+   "s": "busqueda",
+   "t": "2026-12-18T20:13:36.779060+00:00",
+   "title": "Educa - Puzzle 1000 Piezas Mapamundi | Puzzle 14 Años",
    "v": []
   },
   "B008MWBY6W": {
@@ -2468,19 +2481,6 @@
    "s": "ofertas",
    "t": "2026-12-10T18:03:13.654644+00:00",
    "title": "Grenade Barra de Proteína - OREO, 12 x 60 g",
-   "v": []
-  },
-  "B0BT4VRZGV": {
-   "c": "Gaming",
-   "d": 50,
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/71jvxQ6NoqL._AC_UL320_.jpg",
-   "m": 917,
-   "op": 79.99,
-   "p": 39.99,
-   "s": "busqueda",
-   "t": "2026-12-04T20:13:01.112414+00:00",
-   "title": "Razer Basilisk V3 X HyperSpeed - Mouse da gioco Wireless personalizzabile (Forma ergonomica con 9 controlli personalizzabili, HyperSpeed Wireless, Bluetooth, Sensore Ottico avanzato 5G 18K) Nero",
    "v": []
   },
   "B0BVFMWMVP": {
@@ -5723,6 +5723,18 @@
  "renew_day": "2026-12-18",
  "reserve": [
   {
+   "a": "B0F7HV3JPT",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/91YXqisMVcL._AC_UL320_.jpg",
+   "n": 878,
+   "op": 22.99,
+   "p": 16.66,
+   "r": 4.5,
+   "t": "2026-12-18T20:13:02.523076+00:00",
+   "title": "Rompecabezas 1000 Piezas para Adultos - Puzzles Adultos"
+  },
+  {
    "a": "B0BMXHBZQ6",
    "c": "Ropa de abrigo",
    "e": "🧥",
@@ -5769,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 27
+  "n": 28
  }
 }
