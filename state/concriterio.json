@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
   "Suplementos": "2026-12-17T17:01:12.051229+00:00",
-  "Tablets": "2026-12-16T18:05:38.404049+00:00",
+  "Tablets": "2026-12-18T19:46:12.005055+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
   "Videojuegos": "2026-12-16T17:35:36.837484+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T19:45:30.268938+00:00",
+ "next_at": "2026-12-18T20:13:00.000469+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1349,19 +1349,6 @@
    "s": "ambas",
    "t": "2026-12-18T11:01:43.728716+00:00",
    "title": "UGREEN Soporte Móvil Coche Gravedad con Gancho para Ventilación",
-   "v": []
-  },
-  "B07VGS3QVB": {
-   "c": "Cuidado del cabello",
-   "d": 30,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71pyHhtGDQL._AC_UL320_.jpg",
-   "m": 916,
-   "op": 49.99,
-   "p": 34.9,
-   "s": "busqueda",
-   "t": "2026-12-04T19:41:12.323177+00:00",
-   "title": "Philips Secador de Pelo, motor AC, cuidado iónico, boquilla 9 mm y 6 velocidades, temperatura ThermoProtect, 2200 W, BHD274/00, negro",
    "v": []
   },
   "B07W5JKFQC": {
@@ -4550,6 +4537,19 @@
    "title": "Ariel Pods PODEROSO Detergente lavadora capsulas, Frescor Alpino, Pack 2x14",
    "v": []
   },
+  "B0H286S6M3": {
+   "c": "Tablets",
+   "d": 10,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/81W9DPd+GhL._AC_UY218_.jpg",
+   "m": 1359,
+   "op": 153.77,
+   "p": 137.74,
+   "s": "ofertas",
+   "t": "2026-12-18T19:46:38.795697+00:00",
+   "title": "TABWEE Tablet Android 16 con Teclado, 24 GB RAM+ 256 GB ROM (4 TB TF)",
+   "v": []
+  },
   "B0H28J8BYM": {
    "c": "Higiene personal",
    "d": 50,
@@ -5769,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2026-12-18",
-  "n": 26
+  "n": 27
  }
 }
