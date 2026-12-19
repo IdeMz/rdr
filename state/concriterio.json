@@ -69,7 +69,7 @@
   "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
-  "Robots de cocina": "2026-12-17T17:31:01.023186+00:00",
+  "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
   "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
   "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T19:03:57.387225+00:00",
+ "next_at": "2026-12-19T19:35:32.341337+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1080,6 +1080,19 @@
    "s": "ofertas",
    "t": "2026-12-14T18:46:34.771679+00:00",
    "title": "AKASO Brave 4 Cámara Deportiva 4K 20MP Cámara de Acción para Motociclismo",
+   "v": []
+  },
+  "B07BGVD8CG": {
+   "c": "Robots de cocina",
+   "d": 42,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/71pzef7ueuL._AC_UY218_.jpg",
+   "m": 1390,
+   "op": 83.99,
+   "p": 49.0,
+   "s": "ofertas",
+   "t": "2026-12-19T19:07:22.960063+00:00",
+   "title": "Kult X - Picadora Eléctrica, Multifuncion de picar, trocear y mezclar, Cuchillas Desmontables de acero inoxidable, Capacidad 1 l, 2 velocidades, Cristal resistente, 320 W, panel control LED",
    "v": []
   },
   "B07BMP1FVZ": {
@@ -5600,10 +5613,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
@@ -5699,18 +5709,6 @@
    "r": 4.4,
    "t": "2026-12-19T16:50:49.736246+00:00",
    "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
-  },
-  {
-   "a": "B09GVQLPTY",
-   "c": "Seguridad del hogar",
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/61l8-ogy66L._AC_UL320_.jpg",
-   "n": 2700,
-   "op": 119.99,
-   "p": 101.99,
-   "r": 4.2,
-   "t": "2026-12-19T15:20:46.661772+00:00",
-   "title": "AGSHOME Alarmas para Casa con Sirena 120dB, App sin cuotas mensuales"
   }
  ],
  "store_skip": {
@@ -5733,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 22
+  "n": 23
  }
 }
