@@ -47,7 +47,7 @@
   "Jardín": "2026-12-16T20:45:48.759193+00:00",
   "Juegos de mesa": "2026-12-18T20:13:02.523076+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
-  "Lego": "2026-12-15T08:06:55.411385+00:00",
+  "Lego": "2026-12-19T07:01:10.263056+00:00",
   "Limpieza del hogar": "2026-12-17T19:01:35.893300+00:00",
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-18T22:11:09.229046+00:00",
+ "next_at": "2026-12-19T07:30:22.679668+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3381,6 +3381,19 @@
    "title": "medicube Collagen Jelly Cream",
    "v": []
   },
+  "B0DHSF27HD": {
+   "c": "Lego",
+   "d": 27,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81itIw3IkoL._AC_UL320_.jpg",
+   "m": 1367,
+   "op": 13.62,
+   "p": 9.99,
+   "s": "busqueda",
+   "t": "2026-12-19T07:01:45.455761+00:00",
+   "title": "LEGO City Pack de Coches de Carreras: Pizza vs. Camión de Bomberos de Juguete, Autos Locos de Carreras con Minifigura de Chef y Bombera, Regalo para Niños y Niñas de 5 Años o Más 60458",
+   "v": []
+  },
   "B0DHSFHMJH": {
    "c": "Lego",
    "d": 20,
@@ -5220,21 +5233,6 @@
    "u": "https://s.click.aliexpress.com/e/_c423KyP3",
    "v": []
   },
-  "ae:1005008406118875": {
-   "auto": true,
-   "c": "",
-   "d": 44,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf0c658646f13408bb4221823e80e981fd.jpg",
-   "m": 923,
-   "op": 52.4,
-   "p": 29.39,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-05T07:01:09.840488+00:00",
-   "title": "Cargador USB C GaN de 330W, cargador de escritorio de 10 puertos tipo C 100W PD3.0 PPS QC3.0, carga rápida para MacBook Tablet Samsung iPhone 15 16",
-   "u": "https://s.click.aliexpress.com/e/_c3ZiRS7n",
-   "v": []
-  },
   "ae:1005008660202641": {
    "auto": true,
    "c": "",
@@ -5745,43 +5743,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-18",
+ "renew_day": "2026-12-19",
  "reserve": [
   {
-   "a": "B0DMN4FHQG",
-   "c": "Oficina",
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/71vc32QiTcL._AC_UL320_.jpg",
-   "n": 5700,
-   "op": 54.99,
-   "p": 46.74,
-   "r": 4.6,
-   "t": "2026-12-18T20:45:51.812257+00:00",
-   "title": "VASAGLE Escritorio con 2 Estantes, Estructura de Acero"
-  },
-  {
-   "a": "B00JWJ7HG0",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/71xw+LJ-ctL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 149.0,
-   "p": 89.03,
-   "r": 4.5,
-   "t": "2026-12-18T20:16:50.621977+00:00",
-   "title": "Anita Lille Watch for Women"
-  },
-  {
-   "a": "B0BMXHBZQ6",
-   "c": "Ropa de abrigo",
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/711scxosorL._AC_UL320_.jpg",
-   "n": 538,
-   "op": 23.99,
-   "p": 19.83,
-   "r": 4.2,
-   "t": "2026-12-18T19:15:55.587470+00:00",
-   "title": "Guantes de piel de primera calidad para motocicleta, guantes de pantalla táctil, guantes de carreras para hombre, guantes de equitación ATV"
+   "a": "B00EBIGSBW",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/812PwTR7yRL._AC_UL320_.jpg",
+   "n": 931,
+   "op": 39.99,
+   "p": 29.9,
+   "r": 4.8,
+   "t": "2026-12-19T07:01:10.263056+00:00",
+   "title": "LEGO City Hormigonera 60478"
   }
  ],
  "store_skip": {
@@ -5805,7 +5779,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-18",
-  "n": 31
+  "day": "2026-12-19",
+  "n": 1
  }
 }
