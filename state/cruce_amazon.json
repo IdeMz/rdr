@@ -3272,6 +3272,21 @@
     ]
    }
   },
+  "4823114015403": {
+   "a": "",
+   "t": "2026-12-19T06:35:21.896829+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma",
+     "Ajx - Kit de Alarma antirrobo inalámbrico, Color Blanco",
+     "Teclado inalámbrico Adicional | Dispositvo de Seguridad para Usar Pin, Establecer Modo Hogar, Armar "
+    ]
+   }
+  },
   "4823114015823": {
    "a": "",
    "t": "2026-12-19T06:05:33.644881+00:00",
@@ -3284,6 +3299,21 @@
      "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
      "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
      "AJAX Unidad de Hub 2 Plus Blanca para Alarma"
+    ]
+   }
+  },
+  "4823114030949": {
+   "a": "",
+   "t": "2026-12-19T06:35:21.896829+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Válvula antihielo DN25, para Montaje en línea con desagüe Libre",
+     "De Agua | Válvula Anti Pérdida",
+     "DOJA Barcelona Válvula de seguridad para caldera con rosca | 1 unidad | 1/2\" | 3 bar | válvula de se"
     ]
    }
   },
@@ -9217,7 +9247,7 @@
    "pp_drop": 24,
    "pp_median": 131.95,
    "pp_price": 99.99,
-   "t": "2026-12-17T06:20:30.392678+00:00",
+   "t": "2026-12-19T06:35:21.896829+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12335,6 +12365,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142747": {
+   "ean": "4823114015403",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Teclado de alarma Ajax KeyPad Plus Negro Inalámbrico RF",
+   "pp_drop": 23,
+   "pp_median": 153.98,
+   "pp_price": 118.96,
+   "t": "2026-12-19T06:35:21.896829+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma",
+     "Ajx - Kit de Alarma antirrobo inalámbrico, Color Blanco",
+     "Teclado inalámbrico Adicional | Dispositvo de Seguridad para Usar Pin, Establecer Modo Hogar, Armar "
+    ]
+   }
+  },
   "46599142767": {
    "ean": "4823114044113",
    "lista": "candidates",
@@ -12420,6 +12472,28 @@
      "Ajax AJ-MOTIONCAM-W",
      "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
      "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+    ]
+   }
+  },
+  "46599142825": {
+   "ean": "4823114030949",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Válvula de corte de agua Ajax WaterStop Blanco",
+   "pp_drop": 20,
+   "pp_median": 266.95,
+   "pp_price": 213.95,
+   "t": "2026-12-19T06:35:21.896829+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Válvula antihielo DN25, para Montaje en línea con desagüe Libre",
+     "De Agua | Válvula Anti Pérdida",
+     "DOJA Barcelona Válvula de seguridad para caldera con rosca | 1 unidad | 1/2\" | 3 bar | válvula de se"
     ]
    }
   },
@@ -13915,14 +13989,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T06:20:27.300988+00:00",
+ "night_at": "2026-12-19T06:35:21.896829+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 24,
+  "no_esta": 26,
   "oferta_real": 10,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T06:20:27.300988+00:00"
+ "updated": "2026-12-19T06:35:21.896829+00:00"
 }
