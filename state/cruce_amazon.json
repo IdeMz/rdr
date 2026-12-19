@@ -7323,6 +7323,26 @@
     ]
    }
   },
+  "8720389056666": {
+   "a": "",
+   "t": "2026-12-19T14:47:25.783957+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "PHILIPS GRILL DA TAVOLO CON AFFUMIC AZIONE E INFUSORE ELETTRICO"
+    ],
+    "modelo": [
+     "Philips Tostadora de pan 2 Ranuras Extraanchas, 7 Intensidades, Gris",
+     "Philips Grill Eléctrico 3000, Temperatura Ajustable, 5 Niveles, 2400 W",
+     "Philips HD2639/90 - Tostadora (730 W, ranura extra grande, accesorio para sandwich), color negro y p"
+    ],
+    "nombre": [
+     "Philips Grill Eléctrico 5000, Amplia Superficie, Temp. Ajustable, 2200W",
+     "Philips Grill Eléctrico 5000, Temperatura Ajustable, 5 Niveles, 2400 W",
+     "Philips Grill Eléctrico 3000, Temperatura Ajustable, 5 Niveles, 2400 W"
+    ]
+   }
+  },
   "8720389072215": {
    "a": "B0GTMQ4L22",
    "t": "2026-11-25T11:31:00.165429+00:00",
@@ -8020,11 +8040,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Krups NESCAFÉ DOLCE GUSTO KP1A31 Semi-automática 0,8 L Blanco 1600W 15 bares vaporizador de leche Cafetera de cápsulas",
-   "pista": "1631188 bytes; 40 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2423157 bytes; 40 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 26,
    "pp_median": 69.9,
    "pp_price": 51.9,
-   "t": "2026-12-19T08:31:00.706972+00:00",
+   "t": "2026-12-19T14:47:25.783957+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9874,6 +9894,33 @@
    "t": "2026-12-10T00:35:25.263388+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46186036325": {
+   "ean": "8720389056666",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Parrilla eléctrica Philips Serie 5000 2400W 1250cm² 2 Zonas Negro HD6212/90",
+   "pp_drop": 17,
+   "pp_median": 147.95,
+   "pp_price": 122.95,
+   "t": "2026-12-19T14:47:25.783957+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "PHILIPS GRILL DA TAVOLO CON AFFUMIC AZIONE E INFUSORE ELETTRICO"
+    ],
+    "modelo": [
+     "Philips Tostadora de pan 2 Ranuras Extraanchas, 7 Intensidades, Gris",
+     "Philips Grill Eléctrico 3000, Temperatura Ajustable, 5 Niveles, 2400 W",
+     "Philips HD2639/90 - Tostadora (730 W, ranura extra grande, accesorio para sandwich), color negro y p"
+    ],
+    "nombre": [
+     "Philips Grill Eléctrico 5000, Amplia Superficie, Temp. Ajustable, 2200W",
+     "Philips Grill Eléctrico 5000, Temperatura Ajustable, 5 Niveles, 2400 W",
+     "Philips Grill Eléctrico 3000, Temperatura Ajustable, 5 Niveles, 2400 W"
+    ]
+   }
   },
   "46186036335": {
    "ahorro_vs_amazon": -4,
@@ -14569,10 +14616,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 35,
+  "no_esta": 36,
   "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T13:35:39.461766+00:00"
+ "updated": "2026-12-19T14:47:25.783957+00:00"
 }

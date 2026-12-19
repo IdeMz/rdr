@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-18T07:01:31.894248+00:00",
-  "Decoración navideña": "2026-12-17T11:01:17.987980+00:00",
+  "Decoración navideña": "2026-12-19T14:47:25.783957+00:00",
   "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T14:45:42.250458+00:00",
+ "next_at": "2026-12-19T15:13:28.079614+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -3944,6 +3944,19 @@
    "title": "Cortina de Luces Navidad Exterior，10m 400 LED Cascada Luces de IP44 Impermeable con 8 Modos,Cortina Led Función de Memoria, Temporizador, Decoración para Navidad, Fiesta, Boda",
    "v": []
   },
+  "B0FFLX6PLH": {
+   "c": "Decoración navideña",
+   "d": 50,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/81T6JuYbF5L._AC_UL320_.jpg",
+   "m": 1381,
+   "op": 19.99,
+   "p": 9.99,
+   "s": "busqueda",
+   "t": "2026-12-19T14:49:03.946821+00:00",
+   "title": "Luces Arbol Navidad, 400 LED Impermeables 2Mx16 Hilos, 8 Modos con Temporizador, Luces Navidad Árbol para Decoración Navideña de Interior y Exterior, Blanco Cálido",
+   "v": []
+  },
   "B0FFMYSWGN": {
    "c": "Fotografía",
    "d": 32,
@@ -5602,10 +5615,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
@@ -5701,18 +5711,6 @@
    "r": 4.5,
    "t": "2026-12-19T13:35:39.461766+00:00",
    "title": "Chuckit! 52068 Ultra Squeaker Ball, 1 Pelota para Perros Compatible con el Lanzador, M"
-  },
-  {
-   "a": "B00XA1QNAM",
-   "c": "Café y cápsulas",
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71XCIsqMWvL._AC_UL320_.jpg",
-   "n": 3000,
-   "op": 16.95,
-   "p": 13.37,
-   "r": 4.3,
-   "t": "2026-12-19T11:01:24.066490+00:00",
-   "title": "Bonka cafe en grano tostado natural para hostelería, 1 paquete de 1 kg"
   }
  ],
  "store_skip": {
@@ -5734,6 +5732,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 14
+  "n": 15
  }
 }
