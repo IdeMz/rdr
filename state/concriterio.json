@@ -34,7 +34,7 @@
   "Drones": "2026-12-17T08:01:10.288594+00:00",
   "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
   "Fotografía": "2026-12-18T10:01:15.738649+00:00",
-  "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
+  "Freidoras de aire": "2026-12-19T17:20:53.117489+00:00",
   "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
   "Gaming": "2026-12-18T15:46:06.174051+00:00",
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T17:20:37.318690+00:00",
+ "next_at": "2026-12-19T17:46:39.584236+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -2461,19 +2461,6 @@
    "title": "SKYSPER 20L Mochila Pequeña de Senderismo Trekking para Hombres Mujeres",
    "v": []
   },
-  "B0BGM5PV28": {
-   "c": "Iluminación",
-   "d": 24,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71NpzxNhyOL._AC_UL320_.jpg",
-   "m": 943,
-   "op": 14.99,
-   "p": 11.37,
-   "s": "ofertas",
-   "t": "2026-12-05T17:01:40.249569+00:00",
-   "title": "B.K.Licht - Tira LED USB de 3 m con mando a distancia, multicolor RGB, regulable, tirar, listón, decoración de habitaciones, videojuegos, cinta de luz, 300 x 0,2 x 1 cm, color blanco, interior",
-   "v": []
-  },
   "B0BGYLHF9N": {
    "c": "Pádel y raqueta",
    "d": 20,
@@ -4827,6 +4814,19 @@
    "title": "POCO F9 Pro, Smartphone 12+256, Verde, batería de 6330mAh, carga de 100 W",
    "v": []
   },
+  "B0H7K2NZJ5": {
+   "c": "Freidoras de aire",
+   "d": 21,
+   "e": "🍟",
+   "img": "https://m.media-amazon.com/images/I/71uU67Gt4yL._AC_UL320_.jpg",
+   "m": 1387,
+   "op": 189.99,
+   "p": 149.99,
+   "s": "ambas",
+   "t": "2026-12-19T17:21:28.200949+00:00",
+   "title": "Bosch, Air Fryer Serie 4 Doble Cesta 10l, negro, MAFD490B0",
+   "v": []
+  },
   "B0H87PQQ73": {
    "c": "Fitness en casa",
    "d": 44,
@@ -5739,13 +5739,14 @@
  "store_skip": {
   "pp:41405667926": "2026-12-19T10:01:08.202611+00:00",
   "pp:45243451599": "2026-12-19T08:01:10.073188+00:00",
-  "pp:45956991755": "2026-12-18T17:15:52.297652+00:00",
+  "pp:45956991755": "2026-12-19T17:20:53.117489+00:00",
   "pp:45992963507": "2026-12-19T13:35:39.461766+00:00",
   "pp:46239685093": "2026-12-19T08:01:10.073188+00:00",
   "pp:46599138954": "2026-12-19T10:01:08.202611+00:00",
   "pp:46599140338": "2026-12-19T13:35:39.461766+00:00",
   "pp:46599142001": "2026-12-19T08:01:10.073188+00:00",
-  "pp:46599143127": "2026-12-19T10:01:08.202611+00:00"
+  "pp:46599143127": "2026-12-19T10:01:08.202611+00:00",
+  "pp:46599143206": "2026-12-19T17:20:53.117489+00:00"
  },
  "summary_day": "2026-12-18",
  "tg_offset": 511048305,
@@ -5755,6 +5756,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 19
+  "n": 20
  }
 }
