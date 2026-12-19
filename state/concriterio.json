@@ -28,7 +28,7 @@
   "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
   "Decoración navideña": "2026-12-19T14:47:25.783957+00:00",
   "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
-  "Despensa": "2026-12-13T17:50:41.435542+00:00",
+  "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
   "Droguería": "2026-12-19T09:01:37.278155+00:00",
   "Drones": "2026-12-17T08:01:10.288594+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T20:05:50.238502+00:00",
+ "next_at": "2026-12-19T20:39:33.924859+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2708,6 +2708,19 @@
    "title": "Wancle Picadora Eléctrica 350W, Picadora de Carne Multifuncional 600ML, Fácil de Limpiar, Silenciosa, Ideal para Cocinar en Casa (Negro)",
    "v": []
   },
+  "B0CB8GWMPM": {
+   "c": "Despensa",
+   "d": 40,
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/71wBfkCSXJL._AC_UL320_.jpg",
+   "m": 1391,
+   "op": 4.49,
+   "p": 2.69,
+   "s": "ofertas",
+   "t": "2026-12-19T20:12:07.969372+00:00",
+   "title": "Nestlé Turrón Chocolate Leche Almendrado 230g",
+   "v": []
+  },
   "B0CBMVQQSK": {
    "c": "Cámaras de seguridad",
    "d": 17,
@@ -4502,19 +4515,6 @@
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
    "v": []
   },
-  "B0GXDF9V5V": {
-   "c": "Proyectores",
-   "d": 40,
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/61h32A6O7qL._AC_UY218_.jpg",
-   "m": 950,
-   "op": 89.99,
-   "p": 54.14,
-   "s": "ofertas",
-   "t": "2026-12-05T20:08:25.856347+00:00",
-   "title": "Proyector Portátil 4K, Mini Proyector HD 1080p Exterior Cine Jardin",
-   "v": []
-  },
   "B0H17ZSKRY": {
    "c": "Droguería",
    "d": 40,
@@ -5587,11 +5587,7 @@
    "v": []
   }
  },
- "problem": {
-  "alerted_at": "2026-12-19T19:55:50.238502+00:00",
-  "fails": 3,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
@@ -5661,6 +5657,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B06X3V21XT",
+   "c": "Despensa",
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/71LpWCHOTML._AC_UL320_.jpg",
+   "n": 5100,
+   "op": 10.99,
+   "p": 9.34,
+   "r": 4.2,
+   "t": "2026-12-19T20:10:46.688034+00:00",
+   "title": "PUR Gum, Chocolate y menta, Chicle con xilitol, 165 unidades (3x55)"
+  },
+  {
    "a": "B0C8J5BH7B",
    "c": "Fotografía",
    "e": "📷",
@@ -5671,18 +5679,6 @@
    "r": 4.4,
    "t": "2026-12-19T18:20:46.640573+00:00",
    "title": "Nikon Objetivo NIKKOR Z 180-600MM F/5.6-6.3 VR"
-  },
-  {
-   "a": "B0CPY1CYD8",
-   "c": "Streaming y TV",
-   "e": "📡",
-   "img": "https://m.media-amazon.com/images/I/71SD4H6cjcL._AC_UY218_.jpg",
-   "n": 230,
-   "op": 79.99,
-   "p": 55.99,
-   "r": 4.4,
-   "t": "2026-12-19T16:50:49.736246+00:00",
-   "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
   }
  ],
  "store_skip": {
@@ -5705,6 +5701,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 23
+  "n": 24
  }
 }
