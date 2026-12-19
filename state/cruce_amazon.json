@@ -3377,6 +3377,21 @@
     ]
    }
   },
+  "4823114050664": {
+   "a": "",
+   "t": "2026-12-19T09:01:37.278155+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "EZVIZ C6N G1 4K(2-Pack) Cámara Vigilancia WiFi Interior 360°",
+     "SANNCE 4K Cámaras Vigilancia Exterior PoE, 8MP Cámaras Bala",
+     "Reolink Camara Seguridad Interior 4K WiFi 6 Zoom óptico 3X, E1 Zoom"
+    ]
+   }
+  },
   "4823114055690": {
    "a": "B0H5SV8X4J",
    "t": "2026-12-03T19:45:41.137733+00:00",
@@ -3396,6 +3411,21 @@
      "Ajax AJ-Button-W - Botón de Emergencia inalámbrico Blanco para Sistema de Alarma Ajax",
      "Rilevatore Volumetrico Con Sensore A Microonde Wireless Ajax MotionProtect Plus",
      "Detector WRL MOTIONCAM/Black 10308 AJAX"
+    ]
+   }
+  },
+  "4823114066955": {
+   "a": "",
+   "t": "2026-12-19T09:01:37.278155+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Tapo C210 - Cámara de Vigilancia WiFi Interior 360º, 2K 3MP, Detección IA",
+     "Tapo C200C - Cámara de Vigilancia WiFi Interior 360º, 1080p, Detección IA",
+     "GNCC 2PCS Camara Vigilancia WiFi Exterior Solar con Bateria Sin Cables"
     ]
    }
   },
@@ -11997,6 +12027,28 @@
     ]
    }
   },
+  "46599141247": {
+   "ean": "4823114050664",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cámara de Vigilancia Ajax BulletCam PoE 4K Interior IP65 Negro",
+   "pp_drop": 18,
+   "pp_median": 220.95,
+   "pp_price": 180.96,
+   "t": "2026-12-19T09:01:37.278155+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "EZVIZ C6N G1 4K(2-Pack) Cámara Vigilancia WiFi Interior 360°",
+     "SANNCE 4K Cámaras Vigilancia Exterior PoE, 8MP Cámaras Bala",
+     "Reolink Camara Seguridad Interior 4K WiFi 6 Zoom óptico 3X, E1 Zoom"
+    ]
+   }
+  },
   "46599141251": {
    "ean": "4823114047817",
    "lista": "candidates",
@@ -12016,6 +12068,28 @@
      "76024 Domecam Mini (8 Mp/4 Mm) - Cámara De Vigilancia Blanca Con Análisis De Video Jetsparrow",
      "Generico Cámara domecam mini IP POE cableada 8 megapíxeles 2,8 mm AI IR 30M para videovigilancia - B",
      "Ajax TurretCam 5MP 2.8mm 64923.197.WH1"
+    ]
+   }
+  },
+  "46599141252": {
+   "ean": "4823114066955",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cámara de Vigilancia Ajax IndoorCam WiFi 2688x1520 Interior Negro",
+   "pp_drop": 18,
+   "pp_median": 233.95,
+   "pp_price": 192.95,
+   "t": "2026-12-19T09:01:37.278155+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Tapo C210 - Cámara de Vigilancia WiFi Interior 360º, 2K 3MP, Detección IA",
+     "Tapo C200C - Cámara de Vigilancia WiFi Interior 360º, 1080p, Detección IA",
+     "GNCC 2PCS Camara Vigilancia WiFi Exterior Solar con Bateria Sin Cables"
     ]
    }
   },
@@ -14158,10 +14232,10 @@
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 29,
+  "no_esta": 31,
   "oferta_real": 12,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T08:31:00.706972+00:00"
+ "updated": "2026-12-19T09:01:37.278155+00:00"
 }
