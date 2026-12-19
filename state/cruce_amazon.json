@@ -3242,6 +3242,21 @@
     ]
    }
   },
+  "4823114015250": {
+   "a": "",
+   "t": "2026-12-19T08:31:00.706972+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Sensor de Apertura inalámbrico DoorProtect - Negro - Ajax (Marketplace)",
+     "AJAX KIT-6W Alarma para el hogar, Blanco",
+     "AJAX Detector de Apertura inalámbrico DoorProtect - Blanco - AJAX"
+    ]
+   }
+  },
   "4823114015298": {
    "a": "",
    "t": "2026-12-19T05:35:19.981122+00:00",
@@ -7866,11 +7881,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Krups NESCAFÉ DOLCE GUSTO KP1A31 Semi-automática 0,8 L Blanco 1600W 15 bares vaporizador de leche Cafetera de cápsulas",
-   "pista": "1393300 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1631188 bytes; 40 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 26,
    "pp_median": 69.9,
    "pp_price": 51.9,
-   "t": "2026-12-19T02:20:30.787641+00:00",
+   "t": "2026-12-19T08:31:00.706972+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12409,6 +12424,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142734": {
+   "ean": "4823114015250",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Transmisor smart home Ajax MultiTransmitter Blanco Inalámbrico",
+   "pp_drop": 20,
+   "pp_median": 185.99,
+   "pp_price": 148.95,
+   "t": "2026-12-19T08:31:00.706972+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Sensor de Apertura inalámbrico DoorProtect - Negro - Ajax (Marketplace)",
+     "AJAX KIT-6W Alarma para el hogar, Blanco",
+     "AJAX Detector de Apertura inalámbrico DoorProtect - Blanco - AJAX"
+    ]
+   }
+  },
   "46599142747": {
    "ean": "4823114015403",
    "lista": "candidates",
@@ -14121,10 +14158,10 @@
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 28,
+  "no_esta": 29,
   "oferta_real": 12,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T08:01:10.073188+00:00"
+ "updated": "2026-12-19T08:31:00.706972+00:00"
 }
