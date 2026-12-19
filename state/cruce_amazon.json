@@ -370,6 +370,13 @@
     ]
    }
   },
+  "0196388689996": {
+   "a": "B0HFNN1CR7",
+   "t": "2026-12-19T16:20:51.807144+00:00",
+   "title": "Microsoft Surface Pro for Business 12th Edition - Tablet - Intel Core Ultra 7 366H / 2GHz - Win11Pro - Intel Graphics - 16GB RAM - 1TB SSD - 13\" OLED Touch 2880",
+   "v": 3,
+   "via": "ean"
+  },
   "0196388769568": {
    "a": "B0GWFBB2QM",
    "t": "2026-11-19T12:35:30.987217+00:00",
@@ -13149,6 +13156,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143206": {
+   "ahorro_vs_amazon": 17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 3588.02,
+   "amz_title": "Microsoft Surface Pro for Business 12th Edition - Tablet - Intel Core Ultra 7 366H / 2GHz - Win11Pro - Intel Graphics - 16GB RAM - 1TB SSD - 13\" OLED Touch 2880",
+   "asin": "B0HFNN1CR7",
+   "disponible": true,
+   "ean": "0196388689996",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "17 % por debajo del habitual en Amazon (3588.02)",
+   "name": "Microsoft Surface Pro 12 16GB/1TB 13 pulgadas OLED 120Hz Intel Core Ultra 7 366H WiFi 7",
+   "pp_drop": 10,
+   "pp_median": 3310.95,
+   "pp_price": 2993.95,
+   "t": "2026-12-19T16:20:51.807144+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143346": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -14734,9 +14761,9 @@
   "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 15,
+  "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T15:50:44.136723+00:00"
+ "updated": "2026-12-19T16:20:51.807144+00:00"
 }

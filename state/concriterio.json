@@ -35,7 +35,7 @@
   "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
   "Fotografía": "2026-12-18T10:01:15.738649+00:00",
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
-  "Gafas de sol": "2026-12-17T18:01:10.245315+00:00",
+  "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
   "Gaming": "2026-12-18T15:46:06.174051+00:00",
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T16:16:43.957922+00:00",
+ "next_at": "2026-12-19T16:49:50.151730+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1575,6 +1575,19 @@
    "s": "ofertas",
    "t": "2026-12-16T11:02:12.774278+00:00",
    "title": "Champú y cera para coche Turtle Wax Hybrid Solutions Ceramic, limpiador y abrillantador 2 en 1 con revestimiento cerámico, aroma afrutado, pH equilibrado, elimina la suciedad y deja brillo",
+   "v": []
+  },
+  "B084DB643R": {
+   "c": "Gafas de sol",
+   "d": 25,
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/51O3xr5GO4L._AC_UL320_.jpg",
+   "m": 1385,
+   "op": 29.17,
+   "p": 21.88,
+   "s": "ofertas",
+   "t": "2026-12-19T16:21:24.719166+00:00",
+   "title": "Pld 4089/F/S Sunglasses Mujer (Pack de 1)",
    "v": []
   },
   "B084ZLV279": {
@@ -4619,19 +4632,6 @@
    "title": "TABWEE Tablet Android 16 con Teclado, 24 GB RAM+ 256 GB ROM (4 TB TF)",
    "v": []
   },
-  "B0H28J8BYM": {
-   "c": "Higiene personal",
-   "d": 50,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/71QDdOE7GVL._AC_UL320_.jpg",
-   "m": 941,
-   "op": 39.99,
-   "p": 19.89,
-   "s": "ofertas",
-   "t": "2026-12-05T16:01:47.192418+00:00",
-   "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
-   "v": []
-  },
   "B0H29D4R26": {
    "c": "Barras de sonido",
    "d": 44,
@@ -5680,6 +5680,10 @@
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
   },
+  "B0F7RPZ876": {
+   "t": "2026-12-19T16:20:51.807144+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
@@ -5743,6 +5747,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 17
+  "n": 18
  }
 }
