@@ -3213,6 +3213,21 @@
    "v": 3,
    "via": "modelo"
   },
+  "4823114015199": {
+   "a": "",
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "Ajx - Kit de Alarma antirrobo inalámbrico, Color Blanco"
+    ]
+   }
+  },
   "4823114015342": {
    "a": "",
    "t": "2026-12-10T13:01:15.155475+00:00",
@@ -3250,6 +3265,21 @@
    "v": 3,
    "via": "nombre"
   },
+  "4823114068713": {
+   "a": "",
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C",
+     "Ajax AJ-MOTIONCAM-W"
+    ]
+   }
+  },
   "4823114073267": {
    "a": "",
    "t": "2026-11-20T11:01:13.526266+00:00",
@@ -3267,6 +3297,13 @@
      "CENTRAL INCENDIOS CONVENCIONAL 2 ZONAS COFEM"
     ]
    }
+  },
+  "4823114076619": {
+   "a": "B0CTC6NYBH",
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "title": "ZOSI 16CH 4K Grabador NVR PoE, Funciona Solo con ZOSI Cámara IP PoE de 2MP/3MP/4MP/5MP/8MP 4K, Disco Duro de 4TB para Grabación 24/7",
+   "v": 3,
+   "via": "nombre"
   },
   "4894461807454": {
    "a": "B0FPM1PJ58",
@@ -11608,6 +11645,26 @@
     ]
    }
   },
+  "46599141140": {
+   "ahorro_vs_amazon": 23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 399.99,
+   "amz_title": "ZOSI 16CH 4K Grabador NVR PoE, Funciona Solo con ZOSI Cámara IP PoE de 2MP/3MP/4MP/5MP/8MP 4K, Disco Duro de 4TB para Grabación 24/7",
+   "asin": "B0CTC6NYBH",
+   "disponible": true,
+   "ean": "4823114076619",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "23 % por debajo del habitual en Amazon (399.99)",
+   "name": "Grabador de vídeo Ajax Systems NVR HAC 16ch 4K Negro",
+   "pp_drop": 25,
+   "pp_median": 414.95,
+   "pp_price": 309.95,
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599141331": {
    "ahorro_vs_amazon": -178,
    "amz_low30": null,
@@ -11909,6 +11966,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142606": {
+   "ean": "4823114015199",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Central de Alarma Ajax Hub 2 Negro Inalámbrica y Cableada Hasta 100 Dispositivos",
+   "pp_drop": 32,
+   "pp_median": 315.96,
+   "pp_price": 215.95,
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "Ajx - Kit de Alarma antirrobo inalámbrico, Color Blanco"
+    ]
+   }
+  },
   "46599142614": {
    "ahorro_vs_amazon": 11,
    "amz_low30": null,
@@ -11968,6 +12047,28 @@
      "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
      "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
      "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+    ]
+   }
+  },
+  "46599142789": {
+   "ean": "4823114068713",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Detector de movimiento Ajax Systems MotionCam Indoor (PhOD) Blanco PIR",
+   "pp_drop": 37,
+   "pp_median": 223.95,
+   "pp_price": 141.95,
+   "t": "2026-12-19T04:20:31.358166+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C",
+     "Ajax AJ-MOTIONCAM-W"
     ]
    }
   },
@@ -13465,14 +13566,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T04:05:29.045028+00:00",
+ "night_at": "2026-12-19T04:20:31.358166+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
-  "no_esta": 16,
-  "oferta_real": 7,
+  "no_esta": 18,
+  "oferta_real": 8,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2026-12-19T04:05:29.045028+00:00"
+ "updated": "2026-12-19T04:20:31.358166+00:00"
 }
