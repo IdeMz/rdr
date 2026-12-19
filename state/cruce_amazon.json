@@ -3234,6 +3234,21 @@
    "v": 3,
    "via": "modelo"
   },
+  "4823114015144": {
+   "a": "",
+   "t": "2026-12-19T10:01:08.202611+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma"
+    ]
+   }
+  },
   "4823114015199": {
    "a": "",
    "t": "2026-12-19T04:20:31.358166+00:00",
@@ -4035,6 +4050,13 @@
    "a": "B0FPXDT6R3",
    "t": "2026-11-21T23:50:35.131094+00:00",
    "title": "LEGO Friends Casa Familiar de Liann 42687",
+   "v": 3,
+   "via": "ean"
+  },
+  "5702018061848": {
+   "a": "B0FPXFW392",
+   "t": "2026-12-19T10:01:08.202611+00:00",
+   "title": "LEGO Botanicals Ramas de Magnolia 11510",
    "v": 3,
    "via": "ean"
   },
@@ -9129,6 +9151,26 @@
     ]
    }
   },
+  "45992963507": {
+   "ahorro_vs_amazon": 23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 37.49,
+   "amz_title": "LEGO Botanicals Ramas de Magnolia 11510",
+   "asin": "B0FPXFW392",
+   "disponible": true,
+   "ean": "5702018061848",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "23 % por debajo del habitual en Amazon (37.49)",
+   "name": "Set LEGO Botanicals Magnolia Branches 11510 435 piezas 18+ años",
+   "pp_drop": 26,
+   "pp_median": 38.95,
+   "pp_price": 28.96,
+   "t": "2026-12-19T10:01:08.202611+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46009647765": {
    "ahorro_vs_amazon": -116,
    "amz_low30": null,
@@ -12552,6 +12594,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142730": {
+   "ean": "4823114015144",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Central de Alarma Ajax Hub 2 Plus Jeweller Blanco WiFi Hasta 200 dispositivos",
+   "pp_drop": 15,
+   "pp_median": 428.95,
+   "pp_price": 365.95,
+   "t": "2026-12-19T10:01:08.202611+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma"
+    ]
+   }
+  },
   "46599142734": {
    "ean": "4823114015250",
    "lista": "candidates",
@@ -14286,10 +14350,10 @@
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
-  "no_esta": 31,
-  "oferta_real": 12,
+  "no_esta": 32,
+  "oferta_real": 13,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T09:31:02.022693+00:00"
+ "updated": "2026-12-19T10:01:08.202611+00:00"
 }

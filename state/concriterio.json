@@ -18,7 +18,7 @@
   "Café y cápsulas": "2026-12-17T09:03:06.984868+00:00",
   "Camping y montaña": "2026-12-18T09:02:23.564088+00:00",
   "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
-  "Ciclismo": "2026-12-16T17:05:55.645833+00:00",
+  "Ciclismo": "2026-12-19T10:01:08.202611+00:00",
   "Climatización": "2026-12-18T15:31:20.380803+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
   "Componentes PC": "2026-12-18T15:01:19.322079+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T09:58:43.938589+00:00",
+ "next_at": "2026-12-19T10:26:12.228204+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1154,6 +1154,19 @@
    "s": "ambas",
    "t": "2026-12-11T09:31:29.787197+00:00",
    "title": "Topfinel Cortinas Salon 2 Piezas Blanco 140x225cm Moderna Visillos Bohemia con Ojales De Barra para Vetanas Grandes Dormitorios Y Comedor",
+   "v": []
+  },
+  "B07KQR9VXG": {
+   "c": "Ciclismo",
+   "d": 27,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/71Qa99mgPPL._AC_UL320_.jpg",
+   "m": 1373,
+   "op": 10.99,
+   "p": 8.06,
+   "s": "ofertas",
+   "t": "2026-12-19T10:01:37.772163+00:00",
+   "title": "Guantes Gimnasio, para Hombre y Mujer, los Mejores Guantes Gym para Levantamiento de Pesas, Ciclismo, Gimnasio, Entrenamiento, Transpirable y Ajustado",
    "v": []
   },
   "B07L8VZ9S8": {
@@ -5031,19 +5044,6 @@
    "title": "Proyector 4K【SO Inteligente 2027 | 1080P Nativo |800 ANSI】Proyector Portátil Control de Voz y App,Calibración Visual IA,Auto Focus/Keystone,soporte135°,ExteriorWiFi 6 BT bidireccional 5.4,Zoom 60-100%",
    "v": []
   },
-  "B0HJZD66VX": {
-   "c": "Altavoces",
-   "d": 27,
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/81eqmUGt4kL._AC_UY218_.jpg",
-   "m": 928,
-   "op": 129.99,
-   "p": 94.99,
-   "s": "ofertas",
-   "t": "2026-12-05T09:31:25.723433+00:00",
-   "title": "Altavoz Bluetooth Potente Portátil Mejores(200W pico),BASS BOOST",
-   "v": []
-  },
   "B0HKND4PZG": {
    "c": "Jardín",
    "d": 29,
@@ -5776,15 +5776,14 @@
   }
  ],
  "store_skip": {
-  "ae:1005013164594279": "2026-12-18T09:02:23.564088+00:00",
+  "pp:41405667926": "2026-12-19T10:01:08.202611+00:00",
   "pp:45243451599": "2026-12-19T08:01:10.073188+00:00",
   "pp:45956991755": "2026-12-18T17:15:52.297652+00:00",
   "pp:46239685093": "2026-12-19T08:01:10.073188+00:00",
-  "pp:46599139820": "2026-12-18T09:02:23.564088+00:00",
-  "pp:46599140338": "2026-12-18T09:02:23.564088+00:00",
+  "pp:46599138954": "2026-12-19T10:01:08.202611+00:00",
   "pp:46599140343": "2026-12-18T12:01:13.062153+00:00",
   "pp:46599142001": "2026-12-19T08:01:10.073188+00:00",
-  "pp:46599142380": "2026-12-18T09:02:23.564088+00:00"
+  "pp:46599143127": "2026-12-19T10:01:08.202611+00:00"
  },
  "summary_day": "2026-12-18",
  "tg_offset": 511048305,
@@ -5794,6 +5793,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 6
+  "n": 7
  }
 }
