@@ -3302,6 +3302,21 @@
     ]
    }
   },
+  "4823114030710": {
+   "a": "",
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "ELRO FS1805 | Juego de 2 Detectores de Humo | Kit de Montaje Magnético | Batería de 5 Años | Cumple ",
+     "X-Sense Detector de Humo, Alarma de Incendio con Batería de 10 Años para el Hogar, Indicador LED y B",
+     "ELRO FS1805 | Juego de 6 Detectores de Humo | Kit de Montaje Magnético | Batería de 5 Años | Cumple "
+    ]
+   }
+  },
   "4823114030949": {
    "a": "",
    "t": "2026-12-19T06:35:21.896829+00:00",
@@ -3429,6 +3444,21 @@
      "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
      "Kit de Inicio de Seguridad de alarma/blanco/20288 AJAX",
      "CENTRAL INCENDIOS CONVENCIONAL 2 ZONAS COFEM"
+    ]
+   }
+  },
+  "4823114074325": {
+   "a": "",
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior",
+     "Detector de cortina inalámbrico de doble haz para exterior/interior, sensor Pet Immune hasta 20 kg, ",
+     "Ajax AJ-MOTIONCAM-W"
     ]
    }
   },
@@ -12489,6 +12519,28 @@
     ]
    }
   },
+  "46599142804": {
+   "ean": "4823114074325",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Detector de movimiento Ajax Systems Curtain Outdoor Mini Jeweller Blanco 130273",
+   "pp_drop": 23,
+   "pp_median": 130.95,
+   "pp_price": 100.95,
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior",
+     "Detector de cortina inalámbrico de doble haz para exterior/interior, sensor Pet Immune hasta 20 kg, ",
+     "Ajax AJ-MOTIONCAM-W"
+    ]
+   }
+  },
   "46599142825": {
    "ean": "4823114030949",
    "lista": "candidates",
@@ -12651,6 +12703,28 @@
    "t": "2026-12-10T00:20:32.141647+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599143756": {
+   "ean": "4823114030710",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Detector de incendios Ajax FireProtect 2 RB Blanco Humo, Calor y CO Sirena integrada",
+   "pp_drop": 22,
+   "pp_median": 153.95,
+   "pp_price": 119.95,
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "ELRO FS1805 | Juego de 2 Detectores de Humo | Kit de Montaje Magnético | Batería de 5 Años | Cumple ",
+     "X-Sense Detector de Humo, Alarma de Incendio con Batería de 10 Años para el Hogar, Indicador LED y B",
+     "ELRO FS1805 | Juego de 6 Detectores de Humo | Kit de Montaje Magnético | Batería de 5 Años | Cumple "
+    ]
+   }
   },
   "46599143952": {
    "ahorro_vs_amazon": 20,
@@ -14047,10 +14121,10 @@
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 26,
+  "no_esta": 28,
   "oferta_real": 12,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T07:31:10.254867+00:00"
+ "updated": "2026-12-19T08:01:10.073188+00:00"
 }

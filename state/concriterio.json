@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2026-12-19T07:31:10.254867+00:00",
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
-  "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
+  "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
   "Barras de sonido": "2026-12-18T17:45:49.972753+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T08:00:43.211734+00:00",
+ "next_at": "2026-12-19T08:30:56.365945+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1128,19 +1128,6 @@
    "s": "ofertas",
    "t": "2026-12-12T15:48:08.525506+00:00",
    "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
-   "v": []
-  },
-  "B07HZ3MB19": {
-   "c": "Tablets",
-   "d": 21,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/61xLeRm-iRL._AC_UL320_.jpg",
-   "m": 924,
-   "op": 98.89,
-   "p": 77.89,
-   "s": "busqueda",
-   "t": "2026-12-05T07:31:22.084223+00:00",
-   "title": "Apple iPad 9.7 (5.ª Generación) 32GB Wi-Fi - Plata (Reacondicionado)",
    "v": []
   },
   "B07K96BMXB": {
@@ -4927,6 +4914,19 @@
    "title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
    "v": []
   },
+  "B0HCW8ZZGZ": {
+   "c": "Aspiradoras",
+   "d": 46,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/71jHI4rQqsL._AC_UL320_.jpg",
+   "m": 1369,
+   "op": 139.99,
+   "p": 74.99,
+   "s": "ambas",
+   "t": "2026-12-19T08:01:50.690330+00:00",
+   "title": "MONSGA Aspiradora Sin Cable, 50 000 Pa / 50 Min, Luz LED Verde",
+   "v": []
+  },
   "B0HCZT6663": {
    "c": "Fotografía",
    "d": 37,
@@ -5711,6 +5711,10 @@
    "t": "2026-12-18T15:46:06.174051+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D7Q7HYBL": {
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DGJDQP2N": {
    "t": "2026-12-18T18:45:49.019755+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5759,6 +5763,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B08P7LFY92",
+   "c": "Aspiradoras",
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/51tXGvTH37L._AC_UY218_.jpg",
+   "n": 684,
+   "op": 295.0,
+   "p": 164.99,
+   "r": 4.4,
+   "t": "2026-12-19T08:01:10.073188+00:00",
+   "title": "Bosch - Aspirador sin cable, Unlimited Serie 6, Azul, BBS611MAT"
+  },
+  {
    "a": "B092DHMW1C",
    "c": "Afeitado y depilación",
    "e": "🪒",
@@ -5785,17 +5801,14 @@
  ],
  "store_skip": {
   "ae:1005013164594279": "2026-12-18T09:02:23.564088+00:00",
-  "pp:41405667926": "2026-12-18T07:31:01.056022+00:00",
-  "pp:45948306726": "2026-12-18T07:31:01.056022+00:00",
+  "pp:45243451599": "2026-12-19T08:01:10.073188+00:00",
   "pp:45956991755": "2026-12-18T17:15:52.297652+00:00",
-  "pp:46599138954": "2026-12-18T07:31:01.056022+00:00",
-  "pp:46599139250": "2026-12-17T18:01:10.245315+00:00",
+  "pp:46239685093": "2026-12-19T08:01:10.073188+00:00",
   "pp:46599139820": "2026-12-18T09:02:23.564088+00:00",
-  "pp:46599140269": "2026-12-17T21:01:14.026417+00:00",
   "pp:46599140338": "2026-12-18T09:02:23.564088+00:00",
   "pp:46599140343": "2026-12-18T12:01:13.062153+00:00",
-  "pp:46599142380": "2026-12-18T09:02:23.564088+00:00",
-  "pp:46599144473": "2026-12-17T18:01:10.245315+00:00"
+  "pp:46599142001": "2026-12-19T08:01:10.073188+00:00",
+  "pp:46599142380": "2026-12-18T09:02:23.564088+00:00"
  },
  "summary_day": "2026-12-18",
  "tg_offset": 511048305,
@@ -5805,6 +5818,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 2
+  "n": 3
  }
 }
