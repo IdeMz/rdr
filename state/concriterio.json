@@ -40,7 +40,7 @@
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-19T13:01:31.106907+00:00",
-  "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
+  "Higiene personal": "2026-12-19T17:50:50.500192+00:00",
   "Iluminación": "2026-12-18T17:15:52.297652+00:00",
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-18T13:01:31.888834+00:00",
   "Monitores": "2026-12-19T09:31:02.022693+00:00",
-  "Muebles": "2026-12-18T08:58:18.797821+00:00",
+  "Muebles": "2026-12-19T17:50:50.500192+00:00",
   "Móviles": "2026-12-18T18:45:49.019755+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
   "Oficina": "2026-12-18T20:45:51.812257+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T17:46:39.584236+00:00",
+ "next_at": "2026-12-19T18:18:56.278741+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1733,19 +1733,6 @@
    "title": "Old Spice Tomorrowland Gel de Ducha y Champú 3 en 1 para Hombre, 4x400ml",
    "v": []
   },
-  "B08FDH8JDB": {
-   "c": "Juguetes",
-   "d": 36,
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/71MAh5RQd6L._AC_UL320_.jpg",
-   "m": 944,
-   "op": 26.99,
-   "p": 17.14,
-   "s": "ofertas",
-   "t": "2026-12-05T17:32:02.599652+00:00",
-   "title": "m zimoon Aviones de Juguete Transporte con 4 Coches y 1 Helicóptero",
-   "v": []
-  },
   "B08FHXNT8X": {
    "c": "Videojuegos",
    "d": 46,
@@ -2693,6 +2680,19 @@
    "s": "ambas",
    "t": "2026-12-12T10:01:31.451701+00:00",
    "title": "Oral-B Centro de Salud Bucal + Cepillo de Dientes Eléctrico Pro 1, Blanco",
+   "v": []
+  },
+  "B0C8Z8K343": {
+   "c": "Higiene personal",
+   "d": 37,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71FBbwJkyGL._AC_UL320_.jpg",
+   "m": 1388,
+   "op": 22.8,
+   "p": 14.26,
+   "s": "ofertas",
+   "t": "2026-12-19T17:51:33.688407+00:00",
+   "title": "Sanex Cuidado Experto Kids Gel de Ducha, Pack 6 Uds x 475ml, Gel Para Niños, Hipoalergénico, 12H de Hidratación, Dermatológicamente Testado, Aprobado por Pediatras",
    "v": []
   },
   "B0C9873PMZ": {
@@ -5656,6 +5656,10 @@
    "t": "2026-12-18T21:15:47.558659+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C49KB6C6": {
+   "t": "2026-12-19T17:50:50.500192+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CGXTWT1M": {
    "t": "2026-12-18T19:15:55.587470+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5756,6 +5760,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 20
+  "n": 21
  }
 }
