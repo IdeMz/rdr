@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
   "Afeitado y depilación": "2026-12-19T07:31:10.254867+00:00",
-  "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
+  "Almacenamiento": "2026-12-19T12:31:07.226010+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T12:25:47.446802+00:00",
+ "next_at": "2026-12-19T13:00:41.477505+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -3034,6 +3034,19 @@
    "title": "Diveblues Turbo Ventilador Portátil de Mano, Enfriamiento de Alta Velocidad 10m/s, 5 Velocidades, Batería Recargable, Hasta 12 Horas, Mini Ventilador para Viajes, Oficina, Exterior, Negro",
    "v": []
   },
+  "B0CYT2KL98": {
+   "c": "Almacenamiento",
+   "d": 27,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51IK3JxkaQL._AC_UY218_.jpg",
+   "m": 1377,
+   "op": 14.99,
+   "p": 10.99,
+   "s": "ofertas",
+   "t": "2026-12-19T12:32:57.049482+00:00",
+   "title": "2 Pack Tarjeta De Memoria 8GB con Adaptador SD, Tarjeta De Memoria De Alta Velocidad, UHS-I C10 A1, Tarjeta TF para Tablet/Móvil/Fotocámara/Audio del Coche/Consola De Juegos (TF162 8GB)",
+   "v": []
+  },
   "B0CZ13LN2G": {
    "c": "Maquillaje",
    "d": 15,
@@ -5615,10 +5628,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00XVN7MKO": {
    "t": "2026-12-18T13:31:05.862962+00:00",
@@ -5758,6 +5768,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 10
+  "n": 11
  }
 }
