@@ -6191,6 +6191,26 @@
     ]
    }
   },
+  "6978830020052": {
+   "a": "",
+   "t": "2026-12-19T15:50:44.136723+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "roborock Q10 S5+ Robot Aspirador y Fregasuelo 2 en 1 10000 Pa, Negro",
+     "roborock Saros 10R Robot Aspirador 22000Pa Succión con mopa, Cuerpo Ultrafino de 7,98 cm, Obstáculo ",
+     "roborock Qrevo Curv 2 Pro Robot Aspirador y Fregasuelos, 25000 Pa"
+    ],
+    "nombre": [
+     "ECOVACS Goat O600 RTK Robot Cortacésped sin Cable Perimetral, 600 m²",
+     "DREAME A1 Pro Robot Cortacésped sin Cables Perimetrales, LiDAR 3D de 360°",
+     "Segway Navimow i205 AWD Robot Cortacésped sin Cable Perimetral, Tracción Integral para Pendientes de"
+    ]
+   }
+  },
   "6979181920640": {
    "a": "B0GD78Z9JT",
    "t": "2026-12-18T11:31:04.553914+00:00",
@@ -12997,6 +13017,26 @@
     ]
    }
   },
+  "46599142814": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": 37.9,
+   "amz_price": 35.0,
+   "amz_title": "Sensor de Apertura inalámbrico DoorProtect - Negro - Ajax (Marketplace)",
+   "asin": "B08B3MLCKY",
+   "disponible": true,
+   "ean": "4823114014949",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 35.00 frente a 38.95",
+   "name": "Sensor de puerta y ventana Ajax DoorProtect Negro Inalámbrico",
+   "pp_drop": 22,
+   "pp_median": 49.95,
+   "pp_price": 38.95,
+   "t": "2026-12-19T15:50:44.136723+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599142825": {
    "ean": "4823114030949",
    "lista": "candidates",
@@ -13038,6 +13078,33 @@
      "Leaks Protect Negro - Sensor antiinundación - Leaksprotect 38254.08.BL1",
      "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de ",
      "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de "
+    ]
+   }
+  },
+  "46599143042": {
+   "ean": "6978830020052",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Robot cortacésped Roborock RockNeo Q105 RTK + AI Vision 100min",
+   "pp_drop": 12,
+   "pp_median": 903.95,
+   "pp_price": 798.95,
+   "t": "2026-12-19T15:50:44.136723+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "roborock Q10 S5+ Robot Aspirador y Fregasuelo 2 en 1 10000 Pa, Negro",
+     "roborock Saros 10R Robot Aspirador 22000Pa Succión con mopa, Cuerpo Ultrafino de 7,98 cm, Obstáculo ",
+     "roborock Qrevo Curv 2 Pro Robot Aspirador y Fregasuelos, 25000 Pa"
+    ],
+    "nombre": [
+     "ECOVACS Goat O600 RTK Robot Cortacésped sin Cable Perimetral, 600 m²",
+     "DREAME A1 Pro Robot Cortacésped sin Cables Perimetrales, LiDAR 3D de 360°",
+     "Segway Navimow i205 AWD Robot Cortacésped sin Cable Perimetral, Tracción Integral para Pendientes de"
     ]
    }
   },
@@ -14664,12 +14731,12 @@
  },
  "night_at": "2026-12-19T06:50:42.991489+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
-  "no_esta": 37,
+  "no_esta": 38,
   "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T15:20:46.661772+00:00"
+ "updated": "2026-12-19T15:50:44.136723+00:00"
 }

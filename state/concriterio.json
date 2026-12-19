@@ -13,7 +13,7 @@
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
-  "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
+  "Bricolaje": "2026-12-19T15:50:44.136723+00:00",
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
   "Camping y montaña": "2026-12-18T09:02:23.564088+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T15:49:24.590992+00:00",
+ "next_at": "2026-12-19T16:16:43.957922+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1251,19 +1251,6 @@
    "title": "RCB Hoverboard 6.5\" Overboard Hover Borad con LED Luces/Bluetooth Regalo para Adultos y Niños Monopatín Hoverboards, Regalo para niños",
    "v": []
   },
-  "B07M69276N": {
-   "c": "Redes y wifi",
-   "d": 54,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/71kCLhfhsML._AC_UL320_.jpg",
-   "m": 940,
-   "op": 29.9,
-   "p": 13.9,
-   "s": "busqueda",
-   "t": "2026-12-05T15:32:33.402707+00:00",
-   "title": "TP-Link Archer T3U - Adaptador WiFi USB, AC1300, 867 Mbps, USB 3.0, para PC",
-   "v": []
-  },
   "B07MM4V7NR": {
    "c": "Periféricos",
    "d": 44,
@@ -2173,6 +2160,19 @@
    "s": "ambas",
    "t": "2026-12-13T11:36:06.499627+00:00",
    "title": "TECLAST P50T Tablet 11\" con 10 Accesorios Android16, 90Hz 128GB+5TB 8000mAh",
+   "v": []
+  },
+  "B09GS9RPLS": {
+   "c": "Bricolaje",
+   "d": 36,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/5102UpFb1sL._AC_UL320_.jpg",
+   "m": 1384,
+   "op": 147.41,
+   "p": 94.34,
+   "s": "ofertas",
+   "t": "2026-12-19T15:52:18.697217+00:00",
+   "title": "Amig - Escalera Plegable - 8 Peldaños para Uso Doméstico - Carga Máxima 150 kg - Peldaños 28x8 cm - Plataforma 25x25x28 cm - Aluminio",
    "v": []
   },
   "B09K7NSGKX": {
@@ -5664,14 +5664,6 @@
    "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CSDXCL71": {
-   "t": "2026-12-18T15:46:06.174051+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CX92KVCG": {
-   "t": "2026-12-18T15:46:06.174051+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D7Q7HYBL": {
    "t": "2026-12-19T08:01:10.073188+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5688,21 +5680,9 @@
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
   },
-  "B0FXXH88KW": {
-   "t": "2026-12-18T15:46:06.174051+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
-  },
-  "B0GYKJNXF9": {
-   "t": "2026-12-18T15:31:20.380803+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0HNMZHTV4": {
-   "t": "2026-12-12T15:45:46.472520+00:00",
-   "why": "alta hace 29 dias"
   }
  },
  "renew_day": "2026-12-19",
@@ -5763,6 +5743,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 16
+  "n": 17
  }
 }
