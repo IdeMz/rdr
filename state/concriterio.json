@@ -87,11 +87,11 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T19:45:37.041780+00:00",
+ "next_at": "2026-12-19T19:55:46.123181+00:00",
  "offer": {
-  "a": "8883707265",
-  "m": 1626,
-  "t": "2026-12-19T12:15:47.446802+00:00"
+  "a": "B0C8J5BH7B",
+  "m": 1641,
+  "t": "2026-12-19T19:45:46.123181+00:00"
  },
  "posted": {
   "B0001IOZ98": {
@@ -2785,19 +2785,6 @@
    "s": "busqueda",
    "t": "2026-12-12T13:01:50.233571+00:00",
    "title": "PocketBook VERSE MIST GREY (GRIS)",
-   "v": []
-  },
-  "B0CGZ3DY44": {
-   "c": "Oficina",
-   "d": 34,
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/61HkzCXiQ9L._AC_UL320_.jpg",
-   "m": 949,
-   "op": 99.99,
-   "p": 66.49,
-   "s": "ofertas",
-   "t": "2026-12-05T19:36:11.116898+00:00",
-   "title": "Silla de Oficina Ergonómica con Soporte Lumbar Ajustable, Reposabrazos y 125° Respaldo Inclinable, Silla Giratoria de Malla Respirable con Ruedas Omnidireccionales Silenciosas, Oficina y Hogar, Negro",
    "v": []
   },
   "B0CHLYB4Z3": {
@@ -5601,7 +5588,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
