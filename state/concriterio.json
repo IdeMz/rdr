@@ -15,7 +15,7 @@
   "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
   "Bricolaje": "2026-12-11T15:01:14.233673+00:00",
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
-  "Café y cápsulas": "2026-12-17T09:03:06.984868+00:00",
+  "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
   "Camping y montaña": "2026-12-18T09:02:23.564088+00:00",
   "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
   "Ciclismo": "2026-12-19T10:01:08.202611+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T10:58:33.152641+00:00",
+ "next_at": "2026-12-19T11:30:53.013823+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -413,6 +413,19 @@
    "s": "ofertas",
    "t": "2026-12-18T18:17:34.657429+00:00",
    "title": "Valeo Silencio 2x Limpiaparabrisas VF423 - Delanteras - 650 mm / 600 mm",
+   "v": []
+  },
+  "B00FGK5FPY": {
+   "c": "Café y cápsulas",
+   "d": 20,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/61DdKsRPGQL._AC_UL320_.jpg",
+   "m": 1375,
+   "op": 19.9,
+   "p": 15.98,
+   "s": "ofertas",
+   "t": "2026-12-19T11:03:34.801369+00:00",
+   "title": "Pellini N.82 Vivace Café en Grano para Espresso, 1 kg",
    "v": []
   },
   "B00FH1WE6K": {
@@ -1245,19 +1258,6 @@
    "s": "ambas",
    "t": "2026-12-18T21:46:14.174107+00:00",
    "title": "Hollow Knight",
-   "v": []
-  },
-  "B07PGKT35J": {
-   "c": "Pequeño electrodoméstico",
-   "d": 21,
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/81vBxeZek+L._AC_UL320_.jpg",
-   "m": 930,
-   "op": 69.45,
-   "p": 54.87,
-   "s": "busqueda",
-   "t": "2026-12-05T10:31:28.563679+00:00",
-   "title": "Severin Hervidor de Cristal, 1,0 L/0,75 L, Filtro Antical, 2.200 W",
    "v": []
   },
   "B07QFZTLG2": {
@@ -5679,14 +5679,6 @@
    "t": "2026-12-18T19:15:55.587470+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CJ4WLZRM": {
-   "t": "2026-12-18T10:31:02.238680+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CQYYK51P": {
-   "t": "2026-12-18T10:31:02.238680+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CSDXCL71": {
    "t": "2026-12-18T15:46:06.174051+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5710,10 +5702,6 @@
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
-  },
-  "B0FL2RXZWS": {
-   "t": "2026-12-18T10:31:02.238680+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FXXH88KW": {
    "t": "2026-12-18T15:46:06.174051+00:00",
@@ -5739,6 +5727,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B00XA1QNAM",
+   "c": "Café y cápsulas",
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71XCIsqMWvL._AC_UL320_.jpg",
+   "n": 3000,
+   "op": 16.95,
+   "p": 13.37,
+   "r": 4.3,
+   "t": "2026-12-19T11:01:24.066490+00:00",
+   "title": "Bonka cafe en grano tostado natural para hostelería, 1 paquete de 1 kg"
+  },
+  {
    "a": "B006WZDGBC",
    "c": "Gatos",
    "e": "🐱",
@@ -5749,30 +5749,6 @@
    "r": 4.6,
    "t": "2026-12-19T10:30:58.574443+00:00",
    "title": "Schesir pienso Gato 1.5 kg Mantenimiento Pollo"
-  },
-  {
-   "a": "B08P7LFY92",
-   "c": "Aspiradoras",
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/51tXGvTH37L._AC_UY218_.jpg",
-   "n": 684,
-   "op": 295.0,
-   "p": 164.99,
-   "r": 4.4,
-   "t": "2026-12-19T08:01:10.073188+00:00",
-   "title": "Bosch - Aspirador sin cable, Unlimited Serie 6, Azul, BBS611MAT"
-  },
-  {
-   "a": "B092DHMW1C",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/815whLDB8AL._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 13.6,
-   "p": 10.0,
-   "r": 4.7,
-   "t": "2026-12-19T07:31:10.254867+00:00",
-   "title": "Wilkinson Sword Hydro 5 Skin Protection Advanced - 4 Recambios de Cuchillas de Afeitar de 5 Hojas con Banda Lubricante Enriquecida con Mentol"
   }
  ],
  "store_skip": {
@@ -5793,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 8
+  "n": 9
  }
 }

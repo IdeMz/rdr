@@ -2001,6 +2001,13 @@
     ]
    }
   },
+  "4008146024405": {
+   "a": "B001QB4I8C",
+   "t": "2026-12-19T11:01:24.066490+00:00",
+   "title": "Severin Parrilla Eléctrica, Grill de Contacto, Sandwichera, 800W",
+   "v": 3,
+   "via": "ean"
+  },
   "4008146046551": {
    "a": "B0F9TRBWPD",
    "t": "2026-11-16T10:45:46.172773+00:00",
@@ -3306,6 +3313,21 @@
      "Ajax AJ-MOTIONCAM-W",
      "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
      "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+    ]
+   }
+  },
+  "4823114015373": {
+   "a": "",
+   "t": "2026-12-19T11:01:24.066490+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Leaks Protect Negro - Sensor antiinundación - Leaksprotect 38254.08.BL1",
+     "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de ",
+     "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de "
     ]
    }
   },
@@ -9702,6 +9724,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46186025332": {
+   "ahorro_vs_amazon": -1,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 27.62,
+   "amz_title": "Severin Parrilla Eléctrica, Grill de Contacto, Sandwichera, 800W",
+   "asin": "B001QB4I8C",
+   "disponible": true,
+   "ean": "4008146024405",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 27.62 frente a 27.95",
+   "name": "Severin 800W KG 2394 Grill de contacto",
+   "pp_drop": 26,
+   "pp_median": 37.95,
+   "pp_price": 27.95,
+   "t": "2026-12-19T11:01:24.066490+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46186033844": {
    "ean": "8720254405223",
    "lista": "candidates",
@@ -12836,6 +12878,28 @@
     ]
    }
   },
+  "46599142826": {
+   "ean": "4823114015373",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Detector de agua Ajax LeaksProtect Blanco Inalámbrico",
+   "pp_drop": 22,
+   "pp_median": 63.95,
+   "pp_price": 49.95,
+   "t": "2026-12-19T11:01:24.066490+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Leaks Protect Negro - Sensor antiinundación - Leaksprotect 38254.08.BL1",
+     "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de ",
+     "SwitchBot WiFi Sensor de Agua, Detector Inteligente de Fugas de Agua, 100dB Alertas Ajustables y de "
+    ]
+   }
+  },
   "46599143084": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -14412,12 +14476,12 @@
  },
  "night_at": "2026-12-19T06:50:42.991489+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 33,
+  "no_esta": 34,
   "oferta_real": 13,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T10:30:58.574443+00:00"
+ "updated": "2026-12-19T11:01:24.066490+00:00"
 }
