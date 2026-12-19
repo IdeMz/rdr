@@ -33,7 +33,7 @@
   "Droguería": "2026-12-19T09:01:37.278155+00:00",
   "Drones": "2026-12-17T08:01:10.288594+00:00",
   "Fitness en casa": "2026-12-16T14:31:03.782615+00:00",
-  "Fotografía": "2026-12-18T10:01:15.738649+00:00",
+  "Fotografía": "2026-12-19T18:20:46.640573+00:00",
   "Freidoras de aire": "2026-12-19T17:20:53.117489+00:00",
   "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
   "Gaming": "2026-12-18T15:46:06.174051+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T18:18:56.278741+00:00",
+ "next_at": "2026-12-19T18:45:48.848188+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -822,19 +822,6 @@
    "title": "De'Longhi TRNS 0808M - Radiador de aceite, 800 w, termostato de seguridad, función Eco, controles digitales, blanco",
    "v": []
   },
-  "B01MFDF226": {
-   "c": "Gatos",
-   "d": 46,
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/71uE8d3m-QL._AC_UL320_.jpg",
-   "m": 946,
-   "op": 36.89,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-12-05T18:07:12.638807+00:00",
-   "title": "Purina Gourmet Perle Delicias en Salsa, Comida Húmeda para Gato con Pollo y Buey, 60 sobres de 85g",
-   "v": []
-  },
   "B01MYDNDXZ": {
    "c": "Pequeño electrodoméstico",
    "d": 43,
@@ -1457,6 +1444,19 @@
    "s": "ofertas",
    "t": "2026-12-07T13:01:52.866730+00:00",
    "title": "Amazon Basics Juego de herramientas para el hogar, 65 Unidad, Negro",
+   "v": []
+  },
+  "B07X56BRZV": {
+   "c": "Fotografía",
+   "d": 24,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/71Rp9n-suwL._AC_UL320_.jpg",
+   "m": 1389,
+   "op": 298.99,
+   "p": 226.69,
+   "s": "ofertas",
+   "t": "2026-12-19T18:21:24.562862+00:00",
+   "title": "Samyang AF 18MM F2.8 FE SONY E - Objetivo de gran angular para cámaras réflex Sony Alpha (montura tipo E), con formato completo y sensor APS-C, color negro",
    "v": []
   },
   "B07YFR5FJF": {
@@ -4424,19 +4424,6 @@
    "title": "70mai Cámara de Salpicadero M310 Plus 4K, Mini Cámara de Salpicadero 2160P, Cámara de Coche 4K para Monitor de Aparcamiento, Visión Nocturna, WDR, Time-Lapse, Gran Angular, Sensor G",
    "v": []
   },
-  "B0GKPVQ86Z": {
-   "c": "Televisores",
-   "d": 11,
-   "e": "📺",
-   "img": "https://m.media-amazon.com/images/I/71Azrp121pL._AC_UL320_.jpg",
-   "m": 945,
-   "op": 576.98,
-   "p": 515.0,
-   "s": "busqueda",
-   "t": "2026-12-05T18:04:24.796573+00:00",
-   "title": "Hisense 55U7SE - MiniLED 55 Pulgadas Smart TV 4K, Quantum Dot Color, 144 Hz",
-   "v": []
-  },
   "B0GMS2G4GQ": {
    "c": "Gaming",
    "d": 38,
@@ -5704,6 +5691,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B0C8J5BH7B",
+   "c": "Fotografía",
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/81qAyO5xgsL._AC_UL320_.jpg",
+   "n": 127,
+   "op": 1999.0,
+   "p": 1552.0,
+   "r": 4.4,
+   "t": "2026-12-19T18:20:46.640573+00:00",
+   "title": "Nikon Objetivo NIKKOR Z 180-600MM F/5.6-6.3 VR"
+  },
+  {
    "a": "B0CPY1CYD8",
    "c": "Streaming y TV",
    "e": "📡",
@@ -5726,18 +5725,6 @@
    "r": 4.2,
    "t": "2026-12-19T15:20:46.661772+00:00",
    "title": "AGSHOME Alarmas para Casa con Sirena 120dB, App sin cuotas mensuales"
-  },
-  {
-   "a": "B007EARF3O",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/71kTMhJFjiL._AC_UL320_.jpg",
-   "n": 5500,
-   "op": 19.99,
-   "p": 14.24,
-   "r": 4.6,
-   "t": "2026-12-19T14:51:17.199893+00:00",
-   "title": "Optimum Nutrition Opti-Men, Multivitamínico de Alta Potencia para Hombres"
   }
  ],
  "store_skip": {
@@ -5760,6 +5747,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 21
+  "n": 22
  }
 }
