@@ -36,7 +36,7 @@
   "Fotografía": "2026-12-19T18:20:46.640573+00:00",
   "Freidoras de aire": "2026-12-19T17:20:53.117489+00:00",
   "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
-  "Gaming": "2026-12-18T15:46:06.174051+00:00",
+  "Gaming": "2026-12-19T21:10:43.669829+00:00",
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-19T13:01:31.106907+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T21:10:25.640284+00:00",
+ "next_at": "2026-12-19T21:37:40.446618+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4061,6 +4061,19 @@
    "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4",
    "v": []
   },
+  "B0FKGVK6KK": {
+   "c": "Gaming",
+   "d": 30,
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/71Js3hjffrL._AC_UL320_.jpg",
+   "m": 1393,
+   "op": 79.99,
+   "p": 55.99,
+   "s": "ofertas",
+   "t": "2026-12-19T21:11:16.129709+00:00",
+   "title": "Xbox Mando inalámbrico Ice Breaker Special Edition Series X|S, One, PC y dispositivos habilitados para la nube",
+   "v": []
+  },
   "B0FLY11LF1": {
    "c": "Cámaras de seguridad",
    "d": 33,
@@ -4825,19 +4838,6 @@
    "s": "ofertas",
    "t": "2026-12-06T18:02:22.883164+00:00",
    "title": "Ginour 100Nm Taladro Percutor a Bateria sin escobillas, 21V Atornillador",
-   "v": []
-  },
-  "B0H9LDHYBT": {
-   "c": "Accesorios de coche",
-   "d": 28,
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/71awP+x2SRL._AC_UL320_.jpg",
-   "m": 952,
-   "op": 99.99,
-   "p": 72.19,
-   "s": "ambas",
-   "t": "2026-12-05T21:06:10.579364+00:00",
-   "title": "Arrancador de Baterías de Coche 9000A con Compresor de Aire, 160 PSI Inflador Ruedas Coche,12V Jump Starter Portátil (Todo Gasolina o 12L Diésel), Ricarica rapida da 65W, LED 1000LM,Pantalla LCD",
    "v": []
   },
   "B0H9LMXD4M": {
@@ -5657,6 +5657,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B0DCFG91SV",
+   "c": "Gaming",
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/715P8Yfac6L._AC_UL320_.jpg",
+   "n": 972,
+   "op": 59.99,
+   "p": 45.99,
+   "r": 4.4,
+   "t": "2026-12-19T21:10:43.669829+00:00",
+   "title": "EasySMX X20 Elite Mando PC Inalambrico con Hall Gatillo Conmutable 2 en 1- Hall Joystick Desmontable- Mando para PC con Botones Mecánicos- RGB Luz- 1000mAh Batería para PC/Switch/Móvil- Blanco"
+  },
+  {
    "a": "B06X3V21XT",
    "c": "Despensa",
    "e": "🥫",
@@ -5701,6 +5713,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 25
+  "n": 26
  }
 }
