@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T18:45:48.848188+00:00",
+ "next_at": "2026-12-19T19:00:45.529003+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -4048,19 +4048,6 @@
    "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4",
    "v": []
   },
-  "B0FKMWNS4J": {
-   "c": "Ciclismo",
-   "d": 10,
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/618AzPPibBL._AC_UL320_.jpg",
-   "m": 947,
-   "op": 79.99,
-   "p": 71.99,
-   "s": "ofertas",
-   "t": "2026-12-05T18:36:49.162834+00:00",
-   "title": "T'nB Vizion - Casco de bicicleta y patinete eléctrico para hombre y mujer, LED conectados, detección de frenado automático, intermitentes remotos, visera antirrayos UV, batería recargable",
-   "v": []
-  },
   "B0FLY11LF1": {
    "c": "Cámaras de seguridad",
    "d": 33,
@@ -5613,7 +5600,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
@@ -5661,10 +5651,6 @@
   },
   "B0D7Q7HYBL": {
    "t": "2026-12-19T08:01:10.073188+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DGJDQP2N": {
-   "t": "2026-12-18T18:45:49.019755+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGKSS989": {
