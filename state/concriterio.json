@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-15T14:01:12.578364+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-18T13:01:31.888834+00:00",
-  "Monitores": "2026-12-17T12:31:23.784414+00:00",
+  "Monitores": "2026-12-19T09:31:02.022693+00:00",
   "Muebles": "2026-12-18T08:58:18.797821+00:00",
   "Móviles": "2026-12-18T18:45:49.019755+00:00",
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T09:27:33.789413+00:00",
+ "next_at": "2026-12-19T09:58:43.938589+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4459,6 +4459,19 @@
    "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
    "v": []
   },
+  "B0GTR33L2Y": {
+   "c": "Monitores",
+   "d": 30,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71NL2ats3XL._AC_UL320_.jpg",
+   "m": 1372,
+   "op": 329.0,
+   "p": 229.0,
+   "s": "busqueda",
+   "t": "2026-12-19T09:31:28.587212+00:00",
+   "title": "Xiaomi Monitor Gaming Curvo 2K 34 Pulgadas,180Hz,1ms GTG,1500R,C34WQDA-RGGL",
+   "v": []
+  },
   "B0GTVGR19L": {
    "c": "Patinetes",
    "d": 29,
@@ -4548,19 +4561,6 @@
    "s": "busqueda",
    "t": "2026-12-18T14:01:54.630728+00:00",
    "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W",
-   "v": []
-  },
-  "B0H1QGSTRV": {
-   "c": "Droguería",
-   "d": 45,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/81x2j7ayi8L._AC_UL320_.jpg",
-   "m": 927,
-   "op": 59.72,
-   "p": 32.99,
-   "s": "ofertas",
-   "t": "2026-12-05T09:01:50.621842+00:00",
-   "title": "Ariel PODS Todo En 1, Detergente Líquido En Cápsulas 35 Lavados, Brisa Limpia (Paquete de 4)",
    "v": []
   },
   "B0H1WHXF4K": {
@@ -5794,6 +5794,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 5
+  "n": 6
  }
 }

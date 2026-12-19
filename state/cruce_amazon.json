@@ -3152,6 +3152,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4718017625500": {
+   "a": "B08L15Y26R",
+   "t": "2026-12-19T09:31:02.022693+00:00",
+   "title": "ASUS TUF Gaming K1 - Teclado Gaming mecánico",
+   "v": 3,
+   "via": "ean"
+  },
   "4718017749435": {
    "a": "B089HG351D",
    "t": "2026-11-16T11:55:31.043068+00:00",
@@ -7242,6 +7249,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8720689036788": {
+   "a": "B0DHZQB3SL",
+   "t": "2026-12-19T09:31:02.022693+00:00",
+   "title": "Philips Sonicare C1 ProResults, cabezales de cepillo dental de repuesto originales, blanco, paquete de 8, HX6018/87",
+   "v": 3,
+   "via": "ean"
+  },
   "8720689044011": {
    "a": "B0H3C1DRDZ",
    "t": "2026-11-18T02:35:23.555406+00:00",
@@ -8266,6 +8280,26 @@
    "t": "2026-12-19T04:35:24.683855+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45283480474": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": 42.99,
+   "amz_median": 47.99,
+   "amz_price": 42.99,
+   "amz_title": "ASUS TUF Gaming K1 - Teclado Gaming mecánico",
+   "asin": "B08L15Y26R",
+   "disponible": true,
+   "ean": "4718017625500",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 42.99 frente a 49.95",
+   "name": "ASUS TUF K1 RGB EN/ES USB Negro de membrana español Teclado gaming",
+   "pp_drop": 23,
+   "pp_median": 64.95,
+   "pp_price": 49.95,
+   "t": "2026-12-19T09:31:02.022693+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45368123297": {
    "ahorro_vs_amazon": -126,
@@ -12285,6 +12319,26 @@
     ]
    }
   },
+  "46599141772": {
+   "ahorro_vs_amazon": -25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 24.74,
+   "amz_title": "Philips Sonicare C1 ProResults, cabezales de cepillo dental de repuesto originales, blanco, paquete de 8, HX6018/87",
+   "asin": "B0DHZQB3SL",
+   "disponible": true,
+   "ean": "8720689036788",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 24.74 frente a 30.95",
+   "name": "Cabezal cepillo dental eléctrico Philips Sonicare C1 ProResults Blanco HX6018/87",
+   "pp_drop": 26,
+   "pp_median": 41.95,
+   "pp_price": 30.95,
+   "t": "2026-12-19T09:31:02.022693+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599142001": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -14230,12 +14284,12 @@
  },
  "night_at": "2026-12-19T06:50:42.991489+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 31,
   "oferta_real": 12,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T09:01:37.278155+00:00"
+ "updated": "2026-12-19T09:31:02.022693+00:00"
 }
