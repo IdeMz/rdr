@@ -2595,6 +2595,26 @@
    "v": 3,
    "via": "modelo"
   },
+  "4711121979149": {
+   "a": "",
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C"
+    ],
+    "modelo": [
+     "Acer AL15-54P IC Ultra 7 16G 512G 15.6\" W11H",
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
+     "Acer AL15-48P Ryzen 7 5825U 8GB 512GB 15.6\""
+    ],
+    "nombre": [
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
+     "Samsung Odyssey Neo Monitor - Gaming G9 con x 32:9 FreeSync Pro 240 Hz 1 ms G-Sync de",
+     "TCL 57r94 Monitor 57\" miniled 8k 120hz 1ms curv"
+    ]
+   }
+  },
   "4711148598682": {
    "a": "",
    "t": "2026-12-02T12:01:08.136673+00:00",
@@ -3208,6 +3228,21 @@
     ]
    }
   },
+  "4823114044113": {
+   "a": "",
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
+     "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
+     "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+    ]
+   }
+  },
   "4823114055690": {
    "a": "B0H5SV8X4J",
    "t": "2026-12-03T19:45:41.137733+00:00",
@@ -3420,6 +3455,21 @@
    "title": "Kenwood - Accesorio Picadora de Carne para Robots de Cocina Chef Plateado",
    "v": 3,
    "via": "ean"
+  },
+  "5021290102842": {
+   "a": "",
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Final Fantasy VII Rebirth"
+    ],
+    "nombre": [
+     "Final Fantasy VII Rebirth: Material Ultimania",
+     "Final Fantasy VII Rebirth",
+     "Final Fantasy VII Rebirth Poster Collection: Collection of 32 Premium-quality Removable Posters"
+    ]
+   }
   },
   "5025155098943": {
    "a": "B0CJF5TYRL",
@@ -9472,6 +9522,28 @@
     ]
    }
   },
+  "46217685541": {
+   "ean": "5021290102842",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Videojuego Square Enix Final Fantasy VII Rebirth Nintendo Switch 2",
+   "pp_drop": 52,
+   "pp_median": 65.99,
+   "pp_price": 31.94,
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Final Fantasy VII Rebirth"
+    ],
+    "nombre": [
+     "Final Fantasy VII Rebirth: Material Ultimania",
+     "Final Fantasy VII Rebirth",
+     "Final Fantasy VII Rebirth Poster Collection: Collection of 32 Premium-quality Removable Posters"
+    ]
+   }
+  },
   "46239681324": {
    "ean": "6978099570053",
    "lista": "candidates",
@@ -11331,6 +11403,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140677": {
+   "ean": "4711121979149",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Monitor Acer Predator Z57 57 pulgadas Mini LED Curvo 7680x2160 VA Negro UM.NZ7EE.001",
+   "pp_drop": 26,
+   "pp_median": 3336.19,
+   "pp_price": 2479.96,
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C"
+    ],
+    "modelo": [
+     "Acer AL15-54P IC Ultra 7 16G 512G 15.6\" W11H",
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
+     "Acer AL15-48P Ryzen 7 5825U 8GB 512GB 15.6\""
+    ],
+    "nombre": [
+     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
+     "Samsung Odyssey Neo Monitor - Gaming G9 con x 32:9 FreeSync Pro 240 Hz 1 ms G-Sync de",
+     "TCL 57r94 Monitor 57\" miniled 8k 120hz 1ms curv"
+    ]
+   }
+  },
   "46599140719": {
    "ahorro_vs_amazon": -3,
    "amz_low30": null,
@@ -11849,6 +11948,28 @@
    "t": "2026-12-12T01:50:30.359268+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599142767": {
+   "ean": "4823114044113",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Grabador de vídeo en red Ajax NVR DC (16-ch) Blanco",
+   "pp_drop": 35,
+   "pp_median": 375.95,
+   "pp_price": 245.94,
+   "t": "2026-12-19T04:05:29.045028+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
+     "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
+     "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+    ]
+   }
   },
   "46599142791": {
    "ean": "4823114015342",
@@ -13344,14 +13465,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T03:50:27.930287+00:00",
+ "night_at": "2026-12-19T04:05:29.045028+00:00",
  "resumen": {
-  "amazon_mas_barato": 22,
-  "dudoso": 2,
-  "no_esta": 27,
-  "oferta_real": 15,
-  "pvpr_inflado": 4,
-  "sin_precio": 10
+  "amazon_mas_barato": 12,
+  "dudoso": 1,
+  "no_esta": 16,
+  "oferta_real": 7,
+  "pvpr_inflado": 1,
+  "sin_precio": 4
  },
- "updated": "2026-12-19T03:50:27.930287+00:00"
+ "updated": "2026-12-19T04:05:29.045028+00:00"
 }
