@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-19T15:50:44.136723+00:00",
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
-  "Camping y montaña": "2026-12-18T09:02:23.564088+00:00",
+  "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
   "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
   "Ciclismo": "2026-12-19T10:01:08.202611+00:00",
   "Climatización": "2026-12-18T15:31:20.380803+00:00",
@@ -66,7 +66,7 @@
   "Perros": "2026-12-19T13:35:39.461766+00:00",
   "Portátiles": "2026-12-18T16:45:56.063023+00:00",
   "Proyectores": "2026-12-18T14:01:17.607603+00:00",
-  "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
+  "Pádel y raqueta": "2026-12-19T21:40:47.551556+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T21:37:40.446618+00:00",
+ "next_at": "2026-12-19T22:09:40.327680+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1746,6 +1746,19 @@
    "title": "Paladone Luz de Iconos Xbox - Lámpara Decorativa, Modo Dinámico, Accesorio de Escritorio, Producto Oficial",
    "v": []
   },
+  "B08G4R7SG5": {
+   "c": "Camping y montaña",
+   "d": 27,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/51+6noviQ4L._AC_UL320_.jpg",
+   "m": 1394,
+   "op": 209.0,
+   "p": 152.15,
+   "s": "ofertas",
+   "t": "2026-12-19T21:41:35.603654+00:00",
+   "title": "CAMPROS CP Tienda de Campaña 6-8 Personas, Tienda Familiar Grande 427 x 274 x 183 cm, 2 Habitaciones con Separador, Altura Cómoda, Montaje Rápido en 5 Minutos, Ventilada, Camping Familiar",
+   "v": []
+  },
   "B08G548Z1W": {
    "c": "Decoración navideña",
    "d": 29,
@@ -3110,19 +3123,6 @@
    "s": "ofertas",
    "t": "2026-12-19T12:32:57.049482+00:00",
    "title": "2 Pack Tarjeta De Memoria 8GB con Adaptador SD, Tarjeta De Memoria De Alta Velocidad, UHS-I C10 A1, Tarjeta TF para Tablet/Móvil/Fotocámara/Audio del Coche/Consola De Juegos (TF162 8GB)",
-   "v": []
-  },
-  "B0CZ13LN2G": {
-   "c": "Maquillaje",
-   "d": 15,
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/6129d9F49rL._AC_UL320_.jpg",
-   "m": 953,
-   "op": 13.99,
-   "p": 11.9,
-   "s": "busqueda",
-   "t": "2026-12-05T21:36:26.602151+00:00",
-   "title": "KIKO Milano Jelly Stylo - Tono 508 Rosy Mauve",
    "v": []
   },
   "B0CZ7GFP9C": {
@@ -5597,14 +5597,6 @@
    "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0874V8THD": {
-   "t": "2026-12-18T21:15:47.558659+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B09168B8ZZ": {
-   "t": "2026-12-18T21:15:47.558659+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09BZWZS6S": {
    "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5612,10 +5604,6 @@
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
-  },
-  "B0B6P7L3Q5": {
-   "t": "2026-12-18T21:15:47.558659+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0C49KB6C6": {
    "t": "2026-12-19T17:50:50.500192+00:00",
@@ -5637,12 +5625,20 @@
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
   },
+  "B0DSJXHPV8": {
+   "t": "2026-12-19T21:40:47.551556+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
   },
   "B0F7RPZ876": {
    "t": "2026-12-19T16:20:51.807144+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FSDRLRZC": {
+   "t": "2026-12-19T21:40:47.551556+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FX9SFX21": {
@@ -5679,18 +5675,6 @@
    "r": 4.2,
    "t": "2026-12-19T20:10:46.688034+00:00",
    "title": "PUR Gum, Chocolate y menta, Chicle con xilitol, 165 unidades (3x55)"
-  },
-  {
-   "a": "B0C8J5BH7B",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/81qAyO5xgsL._AC_UL320_.jpg",
-   "n": 127,
-   "op": 1999.0,
-   "p": 1552.0,
-   "r": 4.4,
-   "t": "2026-12-19T18:20:46.640573+00:00",
-   "title": "Nikon Objetivo NIKKOR Z 180-600MM F/5.6-6.3 VR"
   }
  ],
  "store_skip": {
@@ -5713,6 +5697,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 26
+  "n": 27
  }
 }
