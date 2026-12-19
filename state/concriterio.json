@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
   "Oficina": "2026-12-18T20:45:51.812257+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
-  "Papelería y manualidades": "2026-12-13T16:50:42.355489+00:00",
+  "Papelería y manualidades": "2026-12-19T11:31:00.774837+00:00",
   "Patinetes": "2026-12-17T19:41:45.597270+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T11:30:53.013823+00:00",
+ "next_at": "2026-12-19T11:58:37.749223+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -530,6 +530,19 @@
    "s": "busqueda",
    "t": "2026-12-06T09:31:28.136882+00:00",
    "title": "ZWILLING Quadro Juego de ollas de 5 piezas, inducción, acero inoxidable",
+   "v": []
+  },
+  "B00QSR9URI": {
+   "c": "Papelería y manualidades",
+   "d": 30,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/71yF0u1B+tL._AC_UL320_.jpg",
+   "m": 1376,
+   "op": 14.24,
+   "p": 9.97,
+   "s": "ofertas",
+   "t": "2026-12-19T11:31:37.785201+00:00",
+   "title": "Amazon Basics Cuaderno legal de rayas anchas de 21.6 x 29.8cm, 50 Unidad, Paquete de 12, Letras, Blanco",
    "v": []
   },
   "B00SB0N878": {
@@ -2807,19 +2820,6 @@
    "s": "ofertas",
    "t": "2026-12-13T07:29:52.369495+00:00",
    "title": "Speedway Stainless Steel Men's Quartz Watch - 42mm",
-   "v": []
-  },
-  "B0CKTCC1L8": {
-   "c": "Camping y montaña",
-   "d": 34,
-   "e": "🏕️",
-   "img": "https://m.media-amazon.com/images/I/71moCOMG6rL._AC_UL320_.jpg",
-   "m": 931,
-   "op": 32.99,
-   "p": 21.65,
-   "s": "ofertas",
-   "t": "2026-12-05T11:01:32.892456+00:00",
-   "title": "Sogdeco LED Rechargeable Headlamp, 90000 Lumens 10 Light Modes, 7800mAh Sensor Head Torch, IPX7 Waterproof Flashlight with Warning Light for Camping Fishing Outdoor",
    "v": []
   },
   "B0CKXT51LV": {
@@ -5727,6 +5727,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "8883707265",
+   "c": "Papelería y manualidades",
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/81+Nqt2GTQL._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 29.0,
+   "p": 19.09,
+   "r": 4.6,
+   "t": "2026-12-19T11:31:00.774837+00:00",
+   "title": "Moleskine Cuaderno Clásico con Hojas Lisas, Tapa Blanda y Cierre Elástico, Color Negro, Tamaño Extra Grande 19 x 25 cm, 192 Hojas"
+  },
+  {
    "a": "B00XA1QNAM",
    "c": "Café y cápsulas",
    "e": "🫘",
@@ -5769,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 9
+  "n": 10
  }
 }

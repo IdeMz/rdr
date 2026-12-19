@@ -6477,6 +6477,21 @@
     ]
    }
   },
+  "8006530021791": {
+   "a": "",
+   "t": "2026-12-19T11:31:00.774837+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Oral-B iO 6 Cepillos de Dientes Eléctricos Negros, Pack de 2",
+     "Oral-B iO 9 Cepillos de Dientes Eléctricos, Negro y Rosa, Pack de 2",
+     "Oral-B iO 5N Cepillos de Dientes Eléctricos, Negro y Blanco, Pack de 2"
+    ]
+   }
+  },
   "8007403119683": {
    "a": "B08LVXG2V1",
    "t": "2026-11-16T23:50:25.846029+00:00",
@@ -6887,6 +6902,13 @@
    "title": "Salicru - SAI Interactivo Salicru 662AF000005 900W Rojo",
    "v": 3,
    "via": "ean"
+  },
+  "8436584875000": {
+   "a": "B0DFZ2GTSL",
+   "t": "2026-12-19T11:31:00.774837+00:00",
+   "title": "Salicru SPS 900 Node – Sistema de Alimentación Ininterrumpida (SAI/UPS) Off-Line de 900VA en Formato Rack",
+   "v": 3,
+   "via": "modelo"
   },
   "8436584875093": {
    "a": "",
@@ -9499,6 +9521,26 @@
      "(sin resultados)"
     ]
    }
+  },
+  "46146892168": {
+   "ahorro_vs_amazon": 61,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 181.95,
+   "amz_title": "Salicru SPS 900 Node – Sistema de Alimentación Ininterrumpida (SAI/UPS) Off-Line de 900VA en Formato Rack",
+   "asin": "B0DFZ2GTSL",
+   "disponible": true,
+   "ean": "8436584875000",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "61 % por debajo del habitual en Amazon (181.95)",
+   "name": "Salicru SPS 900 One Línea Interactiva 900VA 480W Negro 2 tomas SAI",
+   "pp_drop": 20,
+   "pp_median": 88.95,
+   "pp_price": 70.95,
+   "t": "2026-12-19T11:31:00.774837+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46146892178": {
    "ahorro_vs_amazon": 10,
@@ -13793,6 +13835,28 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46693747589": {
+   "ean": "8006530021791",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cepillo Eléctrico Oral-B iO Series 6 Duo IA 5 Modos Blanco/Rosa",
+   "pp_drop": 16,
+   "pp_median": 231.94,
+   "pp_price": 194.96,
+   "t": "2026-12-19T11:31:00.774837+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Oral-B iO 6 Cepillos de Dientes Eléctricos Negros, Pack de 2",
+     "Oral-B iO 9 Cepillos de Dientes Eléctricos, Negro y Rosa, Pack de 2",
+     "Oral-B iO 5N Cepillos de Dientes Eléctricos, Negro y Blanco, Pack de 2"
+    ]
+   }
+  },
   "46693748041": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -14478,10 +14542,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 34,
-  "oferta_real": 13,
+  "no_esta": 35,
+  "oferta_real": 14,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T11:01:24.066490+00:00"
+ "updated": "2026-12-19T11:31:00.774837+00:00"
 }
