@@ -87,8 +87,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T12:11:09.866978+00:00",
- "offer": null,
+ "next_at": "2026-12-19T12:25:47.446802+00:00",
+ "offer": {
+  "a": "8883707265",
+  "m": 1626,
+  "t": "2026-12-19T12:15:47.446802+00:00"
+ },
  "posted": {
   "B0001IOZ98": {
    "c": "Jardín",
@@ -4628,19 +4632,6 @@
    "title": "Bose SoundLink Flex (2.ª Gen.), Altavoz portátil inalámbrico con Bluetooth pequeño y Potente para Fiestas al Aire Libre, 12 h de autonomía, IP67, Malva Rosado - Edición Limitada",
    "v": []
   },
-  "B0H2CYWPTN": {
-   "c": "Barras de sonido",
-   "d": 13,
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/61yVdUxl4OL._AC_UY218_.jpg",
-   "m": 933,
-   "op": 49.99,
-   "p": 43.69,
-   "s": "ofertas",
-   "t": "2026-12-05T12:02:10.684299+00:00",
-   "title": "Saiyin Barra de Sonido para TV, Diseño Ultracompacto",
-   "v": []
-  },
   "B0H2TT3QZR": {
    "c": "",
    "d": 60,
@@ -5625,7 +5616,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
