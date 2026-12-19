@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
-  "Cámaras de seguridad": "2026-12-18T07:01:31.894248+00:00",
+  "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
   "Decoración navideña": "2026-12-19T14:47:25.783957+00:00",
   "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
   "Despensa": "2026-12-13T17:50:41.435542+00:00",
@@ -75,7 +75,7 @@
   "Salud": "2026-12-17T09:31:03.530365+00:00",
   "Seguridad del hogar": "2026-12-19T15:20:46.661772+00:00",
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
-  "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
+  "Streaming y TV": "2026-12-19T16:50:49.736246+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
   "Tablets": "2026-12-18T19:46:12.005055+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T16:49:50.151730+00:00",
+ "next_at": "2026-12-19T17:20:37.318690+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -2097,6 +2097,19 @@
    "title": "RK ROYAL KLUDGE S98ES Teclado mecánico inalámbrico Pantalla, Español",
    "v": []
   },
+  "B09BHXF7ZQ": {
+   "c": "Streaming y TV",
+   "d": 32,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/41TbhSNZZzL._AC_UY218_.jpg",
+   "m": 1386,
+   "op": 16.99,
+   "p": 11.5,
+   "s": "ofertas",
+   "t": "2026-12-19T16:51:52.157948+00:00",
+   "title": "elago Soporte de Pared para Mando Apple TV Siri Remote 4.ª/3.ª/2.ª/1.ª Gen.",
+   "v": []
+  },
   "B09BN1ZTVN": {
    "c": "Relojes",
    "d": 31,
@@ -3305,19 +3318,6 @@
    "s": "ofertas",
    "t": "2026-12-15T15:01:48.922688+00:00",
    "title": "Portátil 14 Pulgadas 8GB RAM 256GB SSD Ordenador portatil Core i3 Silver-B",
-   "v": []
-  },
-  "B0D8QQ2LY5": {
-   "c": "Robots de cocina",
-   "d": 35,
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71SpHctDs7L._AC_UL320_.jpg",
-   "m": 942,
-   "op": 279.99,
-   "p": 183.2,
-   "s": "busqueda",
-   "t": "2026-12-05T16:31:26.764495+00:00",
-   "title": "Ninja Detect Power Pro, Batidora y Procesador de Alimentos, Negro",
    "v": []
   },
   "B0D8TYZS8W": {
@@ -5644,6 +5644,10 @@
    "t": "2026-12-18T21:15:47.558659+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09BZWZS6S": {
+   "t": "2026-12-19T16:50:49.736246+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5652,16 +5656,16 @@
    "t": "2026-12-18T21:15:47.558659+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CG6NBJ61": {
-   "t": "2026-12-18T16:45:56.063023+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CGXTWT1M": {
    "t": "2026-12-18T19:15:55.587470+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CPQ4SL1Z": {
    "t": "2026-12-19T13:01:31.106907+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0D546B4LL": {
+   "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D7Q7HYBL": {
@@ -5684,6 +5688,10 @@
    "t": "2026-12-19T16:20:51.807144+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FX9SFX21": {
+   "t": "2026-12-19T16:50:49.736246+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
@@ -5691,6 +5699,18 @@
  },
  "renew_day": "2026-12-19",
  "reserve": [
+  {
+   "a": "B0CPY1CYD8",
+   "c": "Streaming y TV",
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/71SD4H6cjcL._AC_UY218_.jpg",
+   "n": 230,
+   "op": 79.99,
+   "p": 55.99,
+   "r": 4.4,
+   "t": "2026-12-19T16:50:49.736246+00:00",
+   "title": "UGREEN 8K 60Hz Switch HDMI 2.1 5 Entradas 1 Salida 4K 240Hz HDCP 2.3"
+  },
   {
    "a": "B09GVQLPTY",
    "c": "Seguridad del hogar",
@@ -5714,18 +5734,6 @@
    "r": 4.6,
    "t": "2026-12-19T14:51:17.199893+00:00",
    "title": "Optimum Nutrition Opti-Men, Multivitamínico de Alta Potencia para Hombres"
-  },
-  {
-   "a": "B00UNLOWK0",
-   "c": "Perros",
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/61vHf0MFv7L._AC_UL320_.jpg",
-   "n": 51000,
-   "op": 6.29,
-   "p": 5.35,
-   "r": 4.5,
-   "t": "2026-12-19T13:35:39.461766+00:00",
-   "title": "Chuckit! 52068 Ultra Squeaker Ball, 1 Pelota para Perros Compatible con el Lanzador, M"
   }
  ],
  "store_skip": {
@@ -5747,6 +5755,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 18
+  "n": 19
  }
 }
