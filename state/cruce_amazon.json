@@ -3302,6 +3302,21 @@
     ]
    }
   },
+  "4823114047817": {
+   "a": "",
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "76024 Domecam Mini (8 Mp/4 Mm) - Cámara De Vigilancia Blanca Con Análisis De Video Jetsparrow",
+     "Generico Cámara domecam mini IP POE cableada 8 megapíxeles 2,8 mm AI IR 30M para videovigilancia - B",
+     "Ajax TurretCam 5MP 2.8mm 64923.197.WH1"
+    ]
+   }
+  },
   "4823114055690": {
    "a": "B0H5SV8X4J",
    "t": "2026-12-03T19:45:41.137733+00:00",
@@ -3336,6 +3351,21 @@
      "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
      "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C",
      "Ajax AJ-MOTIONCAM-W"
+    ]
+   }
+  },
+  "4823114072895": {
+   "a": "",
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reolink 5MP PoE Camara Vigilancia Exterior, Grabación de Audio, RLC-520A",
+     "Reolink 5MP PoE Camara Vigilancia, Grabación de Audio, RLC-520A Negro",
+     "Dahua DH-IPC-HFW1431TCP-A-0280B-S6-QH - Cámara IP Bullet 4MP Lite Series de Exterior -Alimentación 1"
     ]
    }
   },
@@ -6593,6 +6623,13 @@
      "Dell Precision 5540 I7-9850H 2.7GHZ 512GB 16GB 15\" 1920 x 1080 NVIDIA T2000 - QWERTY Español (Reacon"
     ]
    }
+  },
+  "8434388459938": {
+   "a": "B0HGXFNR8L",
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "title": "Neakasa M9 Arenero Gatos Autolimpiable XXXL Abierto, Filtro Antiolores 1 L",
+   "v": 3,
+   "via": "nombre"
   },
   "8435256897562": {
    "a": "B08TX6QJ7V",
@@ -11827,6 +11864,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599141152": {
+   "ean": "4823114072895",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cámara de Vigilancia Ajax Systems PoE Exterior IP65 Visión Nocturna Negro 126252.217.BL1",
+   "pp_drop": 22,
+   "pp_median": 189.95,
+   "pp_price": 148.95,
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reolink 5MP PoE Camara Vigilancia Exterior, Grabación de Audio, RLC-520A",
+     "Reolink 5MP PoE Camara Vigilancia, Grabación de Audio, RLC-520A Negro",
+     "Dahua DH-IPC-HFW1431TCP-A-0280B-S6-QH - Cámara IP Bullet 4MP Lite Series de Exterior -Alimentación 1"
+    ]
+   }
+  },
   "46599141181": {
    "ean": "4823114073144",
    "lista": "candidates",
@@ -11846,6 +11905,28 @@
      "MotionCam Outdoor 36660 Ajax",
      "Ajax TurretCam 5MP 2.8mm 64923.197.WH1",
      "Tapo C51A - Cámara de Vigilancia WiFi Exterior 360º, 2K 3MP, Detección IA"
+    ]
+   }
+  },
+  "46599141251": {
+   "ean": "4823114047817",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cámara de Vigilancia Ajax DomeCam Mini 2880x1620 Interior Visión Nocturna Blanco",
+   "pp_drop": 23,
+   "pp_median": 169.94,
+   "pp_price": 130.95,
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "76024 Domecam Mini (8 Mp/4 Mm) - Cámara De Vigilancia Blanca Con Análisis De Video Jetsparrow",
+     "Generico Cámara domecam mini IP POE cableada 8 megapíxeles 2,8 mm AI IR 30M para videovigilancia - B",
+     "Ajax TurretCam 5MP 2.8mm 64923.197.WH1"
     ]
    }
   },
@@ -13659,6 +13740,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46971186157": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": 409.99,
+   "amz_price": 389.99,
+   "amz_title": "Neakasa M9 Arenero Gatos Autolimpiable XXXL Abierto, Filtro Antiolores 1 L",
+   "asin": "B0HGXFNR8L",
+   "disponible": true,
+   "ean": "8434388459938",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (409.99)",
+   "name": "Arenero autolimpiable Neakasa M9 6L",
+   "pp_drop": 20,
+   "pp_median": 459.99,
+   "pp_price": 369.0,
+   "t": "2026-12-19T06:20:27.300988+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46971186278": {
    "ean": "6941413248068",
    "lista": "candidates",
@@ -13814,14 +13915,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T06:05:33.644881+00:00",
+ "night_at": "2026-12-19T06:20:27.300988+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 22,
-  "oferta_real": 9,
+  "no_esta": 24,
+  "oferta_real": 10,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T06:05:33.644881+00:00"
+ "updated": "2026-12-19T06:20:27.300988+00:00"
 }
