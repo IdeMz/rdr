@@ -2975,6 +2975,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711474905260": {
+   "a": "B0GNMRTKC6",
+   "t": "2026-12-19T04:35:24.683855+00:00",
+   "title": "Acer ProDesigner PE160WUT smiuux - PE Series - OLED-Monitor - 40.6 cm (16\")",
+   "v": 3,
+   "via": "ean"
+  },
   "4711474915184": {
    "a": "B0GSVXF9DT",
    "t": "2026-12-11T20:01:09.064699+00:00",
@@ -3115,6 +3122,13 @@
    "a": "B09VM9DRFC",
    "t": "2026-12-03T01:20:34.107419+00:00",
    "title": "Ddr5 32gb Pc 6400 Cl32 G.skill Kit (2x16gb) 32-Tz5s (f5-6400j3239g16gx2-Tz5s)",
+   "v": 3,
+   "via": "ean"
+  },
+  "4713294236746": {
+   "a": "B0F2J1QT92",
+   "t": "2026-12-19T04:35:24.683855+00:00",
+   "title": "G.skill Trident Z5 Royal Neo Ddr5 32 Gb Ram 6000 Mt/s Cl28 Dimm Gold",
    "v": 3,
    "via": "ean"
   },
@@ -8011,6 +8025,26 @@
     ]
    }
   },
+  "45243451599": {
+   "ahorro_vs_amazon": 21,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2448.52,
+   "amz_title": "G.skill Trident Z5 Royal Neo Ddr5 32 Gb Ram 6000 Mt/s Cl28 Dimm Gold",
+   "asin": "B0F2J1QT92",
+   "disponible": true,
+   "ean": "4713294236746",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "21 % por debajo del habitual en Amazon (2448.52)",
+   "name": "G.Skill Trident Z5 Royal Neo DDR5 32GB 2x16GB 6000MHz CL28 DIMM RGB Memoria RAM",
+   "pp_drop": 18,
+   "pp_median": 2358.96,
+   "pp_price": 1929.95,
+   "t": "2026-12-19T04:35:24.683855+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45368123297": {
    "ahorro_vs_amazon": -126,
    "amz_low30": null,
@@ -8699,7 +8733,7 @@
    "veredicto": "sin_precio"
   },
   "45956991832": {
-   "ahorro_vs_amazon": -32,
+   "ahorro_vs_amazon": -25,
    "amz_low30": null,
    "amz_median": 141.95,
    "amz_price": 135.96,
@@ -8709,12 +8743,12 @@
    "ean": "4719692017734",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 135.96 frente a 186.95",
+   "motivo": "Amazon 135.96 frente a 176.95",
    "name": "G.Skill Aegis F4-2400C17D-16GIS DDR4 16GB CL17 DIMM Memoria RAM",
-   "pp_drop": 23,
+   "pp_drop": 27,
    "pp_median": 241.95,
-   "pp_price": 186.95,
-   "t": "2026-12-18T05:50:47.543332+00:00",
+   "pp_price": 176.95,
+   "t": "2026-12-19T04:35:24.683855+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -11527,6 +11561,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140782": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 326.99,
+   "amz_title": "Acer ProDesigner PE160WUT smiuux - PE Series - OLED-Monitor - 40.6 cm (16\")",
+   "asin": "B0GNMRTKC6",
+   "disponible": true,
+   "ean": "4711474905260",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 390.95 en PowerPlanet, pero en Amazon suele estar a 326.99",
+   "name": "Monitor Portátil Acer ProDesigner PE 16 pulgadas 2880x1800 OLED Plata PE160WUT",
+   "pp_drop": 23,
+   "pp_median": 390.95,
+   "pp_price": 299.95,
+   "t": "2026-12-19T04:35:24.683855+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599140845": {
    "ean": "0195949598302",
    "lista": "candidates",
@@ -13566,14 +13620,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T04:20:31.358166+00:00",
+ "night_at": "2026-12-19T04:35:24.683855+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 18,
-  "oferta_real": 8,
-  "pvpr_inflado": 1,
+  "oferta_real": 9,
+  "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-19T04:20:31.358166+00:00"
+ "updated": "2026-12-19T04:35:24.683855+00:00"
 }
