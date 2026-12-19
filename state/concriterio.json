@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T11:58:37.749223+00:00",
+ "next_at": "2026-12-19T12:11:09.866978+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -244,19 +244,6 @@
    "s": "ofertas",
    "t": "2026-12-16T08:01:49.717288+00:00",
    "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
-   "v": []
-  },
-  "B0039UT5OK": {
-   "c": "Relojes",
-   "d": 29,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61OfYLWEjcL._AC_UL320_.jpg",
-   "m": 932,
-   "op": 59.9,
-   "p": 42.4,
-   "s": "busqueda",
-   "t": "2026-12-05T11:32:44.951026+00:00",
-   "title": "Reloj Casio para Hombre",
    "v": []
   },
   "B003OJ8RAE": {
@@ -5637,7 +5624,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00XVN7MKO": {
    "t": "2026-12-18T13:31:05.862962+00:00",
@@ -5705,10 +5695,6 @@
   },
   "B0FXXH88KW": {
    "t": "2026-12-18T15:46:06.174051+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GFG86MCK": {
-   "t": "2026-12-18T11:31:04.553914+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GK6Q2WC4": {
