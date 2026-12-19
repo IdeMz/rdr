@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-18T14:30:58.972366+00:00",
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
-  "Afeitado y depilación": "2026-12-17T08:59:25.088081+00:00",
+  "Afeitado y depilación": "2026-12-19T07:31:10.254867+00:00",
   "Almacenamiento": "2026-12-16T13:31:10.257437+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
   "Aspiradoras": "2026-12-16T18:35:41.250449+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T07:30:22.679668+00:00",
+ "next_at": "2026-12-19T08:00:43.211734+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1662,6 +1662,19 @@
    "s": "busqueda",
    "t": "2026-12-10T10:02:13.410301+00:00",
    "title": "VASAGLE Mesa de Consola para Pasillo, Entrada, Delgada, Montaje Fácil",
+   "v": []
+  },
+  "B08F7FFRSP": {
+   "c": "Afeitado y depilación",
+   "d": 41,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/71pC-KV8kqL._AC_UL320_.jpg",
+   "m": 1368,
+   "op": 14.49,
+   "p": 8.55,
+   "s": "ambas",
+   "t": "2026-12-19T07:31:42.891346+00:00",
+   "title": "Gillette Blue3 Smooth Maquinillas de Afeitar Desechables Hombre, Pack de 16",
    "v": []
   },
   "B08F7QSVMK": {
@@ -5746,6 +5759,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B092DHMW1C",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/815whLDB8AL._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 13.6,
+   "p": 10.0,
+   "r": 4.7,
+   "t": "2026-12-19T07:31:10.254867+00:00",
+   "title": "Wilkinson Sword Hydro 5 Skin Protection Advanced - 4 Recambios de Cuchillas de Afeitar de 5 Hojas con Banda Lubricante Enriquecida con Mentol"
+  },
+  {
    "a": "B00EBIGSBW",
    "c": "Lego",
    "e": "🧱",
@@ -5780,6 +5805,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 1
+  "n": 2
  }
 }

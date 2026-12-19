@@ -5550,6 +5550,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6975532170535": {
+   "a": "B0D792BYPJ",
+   "t": "2026-12-19T07:31:10.254867+00:00",
+   "title": "Neakasa Taburete de Pedal para Gatos Con Función de Filtro, Rampa de Arena Fácil de Limpiar, Atrapador M1 Con Parte Superior Abierta, Autolimpiante",
+   "v": 3,
+   "via": "nombre"
+  },
   "6975532171228": {
    "a": "",
    "t": "2026-12-16T05:50:25.146869+00:00",
@@ -8362,11 +8369,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1335199 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1318283 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-19T01:20:28.438712+00:00",
+   "t": "2026-12-19T07:31:10.254867+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13841,6 +13848,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46971186153": {
+   "ahorro_vs_amazon": 26,
+   "amz_low30": 39.99,
+   "amz_median": 47.49,
+   "amz_price": 39.99,
+   "amz_title": "Neakasa Taburete de Pedal para Gatos Con Función de Filtro, Rampa de Arena Fácil de Limpiar, Atrapador M1 Con Parte Superior Abierta, Autolimpiante",
+   "asin": "B0D792BYPJ",
+   "disponible": true,
+   "ean": "6975532170535",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "26 % por debajo del habitual en Amazon (47.49)",
+   "name": "Rampa para Arenero Neakasa Taburete de Pedal para M1 Gatos Gris Claro",
+   "pp_drop": 30,
+   "pp_median": 49.99,
+   "pp_price": 34.99,
+   "t": "2026-12-19T07:31:10.254867+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46971186157": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -14021,9 +14048,9 @@
   "amazon_mas_barato": 14,
   "dudoso": 1,
   "no_esta": 26,
-  "oferta_real": 11,
+  "oferta_real": 12,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T07:01:10.263056+00:00"
+ "updated": "2026-12-19T07:31:10.254867+00:00"
 }
