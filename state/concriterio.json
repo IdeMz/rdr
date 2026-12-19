@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T14:33:00.098410+00:00",
+ "next_at": "2026-12-19T14:45:42.250458+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -3866,19 +3866,6 @@
    "title": "Princess Freidora de Aire Slim, 8 L, 2000 W, Ventana de Visualización",
    "v": []
   },
-  "B0F8HPL2L3": {
-   "c": "Cafeteras",
-   "d": 10,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/71-iWjM1XvL._AC_UL320_.jpg",
-   "m": 938,
-   "op": 99.9,
-   "p": 89.9,
-   "s": "ambas",
-   "t": "2026-12-05T14:31:27.143640+00:00",
-   "title": "Cecotec Cafetera Express para Espresso y Cappuccino y Café Frío Cafelizzia ColdBrew Essential. 20 Bares, Sistema ColdBrew, Pantalla Táctil, Vaporizador, Calientatazas, Depósito Agua 1,5L Extraible",
-   "v": []
-  },
   "B0F8HWGNV7": {
    "c": "Herramientas",
    "d": 23,
@@ -5615,7 +5602,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
