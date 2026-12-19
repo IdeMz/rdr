@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-10T12:31:12.432252+00:00",
   "Gafas de sol": "2026-12-17T18:01:10.245315+00:00",
   "Gaming": "2026-12-18T15:46:06.174051+00:00",
-  "Gatos": "2026-12-17T11:31:08.968131+00:00",
+  "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-17T18:31:07.895629+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T10:26:12.228204+00:00",
+ "next_at": "2026-12-19T10:58:33.152641+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -348,6 +348,19 @@
    "s": "busqueda",
    "t": "2026-12-18T20:13:36.779060+00:00",
    "title": "Educa - Puzzle 1000 Piezas Mapamundi | Puzzle 14 Años",
+   "v": []
+  },
+  "B006WZDGW6": {
+   "c": "Gatos",
+   "d": 30,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/61NMpRq8p8L._AC_UL320_.jpg",
+   "m": 1374,
+   "op": 14.99,
+   "p": 10.48,
+   "s": "ofertas",
+   "t": "2026-12-19T10:31:47.751761+00:00",
+   "title": "Schesir Cat Adult Maintenance, Pienso Seco para Gatos Adultos (1,5 kg)",
    "v": []
   },
   "B008MWBY6W": {
@@ -4511,19 +4524,6 @@
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
    "v": []
   },
-  "B0GX1G31S7": {
-   "c": "Fotografía",
-   "d": 47,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/61t+SAfKbgL._AC_UL320_.jpg",
-   "m": 929,
-   "op": 36.99,
-   "p": 19.71,
-   "s": "ambas",
-   "t": "2026-12-05T10:01:38.799677+00:00",
-   "title": "ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable",
-   "v": []
-  },
   "B0GXDF9V5V": {
    "c": "Proyectores",
    "d": 40,
@@ -5739,6 +5739,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B006WZDGBC",
+   "c": "Gatos",
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/619YS62a5aL._AC_UL320_.jpg",
+   "n": 219,
+   "op": 14.99,
+   "p": 11.38,
+   "r": 4.6,
+   "t": "2026-12-19T10:30:58.574443+00:00",
+   "title": "Schesir pienso Gato 1.5 kg Mantenimiento Pollo"
+  },
+  {
    "a": "B08P7LFY92",
    "c": "Aspiradoras",
    "e": "🧹",
@@ -5761,18 +5773,6 @@
    "r": 4.7,
    "t": "2026-12-19T07:31:10.254867+00:00",
    "title": "Wilkinson Sword Hydro 5 Skin Protection Advanced - 4 Recambios de Cuchillas de Afeitar de 5 Hojas con Banda Lubricante Enriquecida con Mentol"
-  },
-  {
-   "a": "B00EBIGSBW",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/812PwTR7yRL._AC_UL320_.jpg",
-   "n": 931,
-   "op": 39.99,
-   "p": 29.9,
-   "r": 4.8,
-   "t": "2026-12-19T07:01:10.263056+00:00",
-   "title": "LEGO City Hormigonera 60478"
   }
  ],
  "store_skip": {
@@ -5793,6 +5793,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 7
+  "n": 8
  }
 }

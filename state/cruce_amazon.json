@@ -5252,6 +5252,21 @@
     ]
    }
   },
+  "6970492718919": {
+   "a": "",
+   "t": "2026-12-19T10:30:58.574443+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "WalkingPad X218 - Cinta de Correr Plegable (1-18 km/h, 51 cm x 140 cm, para el hogar y la Oficina, C",
+     "WalkingPad Z1 Cinta de Correr Plegable Walking Pad 121×40cm para Casa, Cinta de Andar 1-6 KM/H con M",
+     "WalkingPad Cinta de Correr Plegable, Cinta Caminar Passadeira con Manija para Oficina en el Hogar, P"
+    ]
+   }
+  },
   "6971085310497": {
    "a": "B08H8HW1H7",
    "t": "2026-12-03T14:45:40.252770+00:00",
@@ -5559,6 +5574,13 @@
      "OnePlus Pad Go 2 Wi-Fi,12,1 Pulgadas, 128 GB de Almacenamiento 8 GB de Memoria, Batería 10050 mAh, P"
     ]
    }
+  },
+  "6974662353900": {
+   "a": "B0HCZYHKLG",
+   "t": "2026-12-19T10:30:58.574443+00:00",
+   "title": "Anycubic Kobra 3 Max V2 Impresora 3D, 420 × 420 × 500 mm Gran Tamaño",
+   "v": 3,
+   "via": "nombre"
   },
   "6974958250739": {
    "a": "B0FF1X7VGL",
@@ -10225,6 +10247,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46239685492": {
+   "ean": "6970492718919",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "KingSmith WalkingPad Z3 Hybrid+ Negro 10km/h 110kg pantalla LED Cinta de correr plegable",
+   "pp_drop": 14,
+   "pp_median": 594.0,
+   "pp_price": 509.0,
+   "t": "2026-12-19T10:30:58.574443+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "WalkingPad X218 - Cinta de Correr Plegable (1-18 km/h, 51 cm x 140 cm, para el hogar y la Oficina, C",
+     "WalkingPad Z1 Cinta de Correr Plegable Walking Pad 121×40cm para Casa, Cinta de Andar 1-6 KM/H con M",
+     "WalkingPad Cinta de Correr Plegable, Cinta Caminar Passadeira con Manija para Oficina en el Hogar, P"
+    ]
+   }
+  },
   "46239686416": {
    "ean": "6975377554965",
    "lista": "candidates",
@@ -12893,6 +12937,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599143485": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": 429.0,
+   "amz_median": 479.0,
+   "amz_price": 429.0,
+   "amz_title": "Anycubic Kobra 3 Max V2 Impresora 3D, 420 × 420 × 500 mm Gran Tamaño",
+   "asin": "B0HCZYHKLG",
+   "disponible": true,
+   "ean": "6974662353900",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 429.00 frente a 499.00",
+   "name": "Anycubic Kobra 3 Max v2",
+   "pp_drop": 14,
+   "pp_median": 579.95,
+   "pp_price": 499.0,
+   "t": "2026-12-19T10:30:58.574443+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599143623": {
    "ahorro_vs_amazon": 9,
    "amz_low30": null,
@@ -14348,12 +14412,12 @@
  },
  "night_at": "2026-12-19T06:50:42.991489+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
-  "no_esta": 32,
+  "no_esta": 33,
   "oferta_real": 13,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T10:01:08.202611+00:00"
+ "updated": "2026-12-19T10:30:58.574443+00:00"
 }
