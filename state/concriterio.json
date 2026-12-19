@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
-  "Suplementos": "2026-12-17T17:01:12.051229+00:00",
+  "Suplementos": "2026-12-19T14:51:17.199893+00:00",
   "Tablets": "2026-12-18T19:46:12.005055+00:00",
   "Televisores": "2026-12-15T16:01:19.227669+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T15:13:28.079614+00:00",
+ "next_at": "2026-12-19T15:17:31.278146+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -846,6 +846,19 @@
    "s": "busqueda",
    "t": "2026-12-15T07:01:51.037500+00:00",
    "title": "Russell Hobbs 20415-70 Hervidor Classic, Filtro extraíble y lavable, Color Crema, 1.7 l",
+   "v": []
+  },
+  "B01MYEY0LH": {
+   "c": "Suplementos",
+   "d": 30,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61YYeb+aAxL._AC_UL320_.jpg",
+   "m": 1382,
+   "op": 19.9,
+   "p": 13.93,
+   "s": "ofertas",
+   "t": "2026-12-19T14:53:03.410601+00:00",
+   "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades",
    "v": []
   },
   "B01N4RN5YZ": {
@@ -5700,6 +5713,18 @@
  },
  "renew_day": "2026-12-19",
  "reserve": [
+  {
+   "a": "B007EARF3O",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71kTMhJFjiL._AC_UL320_.jpg",
+   "n": 5500,
+   "op": 19.99,
+   "p": 14.24,
+   "r": 4.6,
+   "t": "2026-12-19T14:51:17.199893+00:00",
+   "title": "Optimum Nutrition Opti-Men, Multivitamínico de Alta Potencia para Hombres"
+  },
   {
    "a": "B00UNLOWK0",
    "c": "Perros",
