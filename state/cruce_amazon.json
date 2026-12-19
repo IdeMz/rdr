@@ -801,6 +801,13 @@
     ]
    }
   },
+  "0622356354950": {
+   "a": "B0G931B3RP",
+   "t": "2026-12-19T13:35:39.461766+00:00",
+   "title": "Ninja, Freidora de Aire, 6,2L, Cajón Familiar, Antiadherente, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0622356376938": {
    "a": "",
    "t": "2026-11-18T03:20:27.361932+00:00",
@@ -8566,13 +8573,33 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1318283 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1303208 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-19T07:31:10.254867+00:00",
+   "t": "2026-12-19T13:35:39.461766+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "45423057239": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 92.3,
+   "amz_title": "Ninja, Freidora de Aire, 6,2L, Cajón Familiar, Antiadherente, Negro",
+   "asin": "B0G931B3RP",
+   "disponible": true,
+   "ean": "0622356354950",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (92.30)",
+   "name": "Ninja AF170EU 6,2L 2000W 4 en 1 Freidora de aire",
+   "pp_drop": 19,
+   "pp_median": 92.99,
+   "pp_price": 74.95,
+   "t": "2026-12-19T13:35:39.461766+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45454760641": {
    "ean": "8806097942566",
@@ -14543,9 +14570,9 @@
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 35,
-  "oferta_real": 14,
+  "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T13:01:31.106907+00:00"
+ "updated": "2026-12-19T13:35:39.461766+00:00"
 }

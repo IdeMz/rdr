@@ -63,7 +63,7 @@
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
-  "Perros": "2026-12-17T15:31:03.653746+00:00",
+  "Perros": "2026-12-19T13:35:39.461766+00:00",
   "Portátiles": "2026-12-18T16:45:56.063023+00:00",
   "Proyectores": "2026-12-18T14:01:17.607603+00:00",
   "Pádel y raqueta": "2026-12-18T10:31:02.238680+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T13:31:27.380074+00:00",
+ "next_at": "2026-12-19T14:01:34.927031+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -2370,6 +2370,19 @@
    "title": "Tapo L930-10 -Tiras LED Adhesivas Wi-Fi, 2x5M, RGBW Multicolor 1000 lúmenes",
    "v": []
   },
+  "B0BFR6WDZG": {
+   "c": "Perros",
+   "d": 39,
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/91Ix-ewhY4L._AC_UL320_.jpg",
+   "m": 1379,
+   "op": 23.89,
+   "p": 14.48,
+   "s": "ofertas",
+   "t": "2026-12-19T13:37:24.775171+00:00",
+   "title": "Amazon Basics Juguete para Perro, dispensador de Comida, masticable, Juego de 2, tamaño Grande, Azul, Naranja",
+   "v": []
+  },
   "B0BG463JTZ": {
    "c": "Organización del hogar",
    "d": 41,
@@ -3606,19 +3619,6 @@
    "title": "Amazon Echo Show 8 (última generación): pantalla HD de 8,7\" con audio espacial (gris grafito), con Acceso Anticipado a Alexa+",
    "v": []
   },
-  "B0DWDWK591": {
-   "c": "Lego",
-   "d": 38,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81R5l3NU06L._AC_UL320_.jpg",
-   "m": 936,
-   "op": 39.99,
-   "p": 24.99,
-   "s": "ambas",
-   "t": "2026-12-05T13:31:23.912035+00:00",
-   "title": "LEGO Star Wars Pack de Combate: Soldados Clon del 327 Cuerpo Estelar 75431",
-   "v": []
-  },
   "B0DWFMD52T": {
    "c": "Almacenamiento",
    "d": 28,
@@ -4331,19 +4331,6 @@
    "s": "ofertas",
    "t": "2026-12-12T19:49:00.110584+00:00",
    "title": "MOVA LiDAX Ultra 1200 Robot cortacésped, sin RTK",
-   "v": []
-  },
-  "B0GD546SF3": {
-   "c": "Salud",
-   "d": 38,
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/716bCBGh8SL._AC_UL320_.jpg",
-   "m": 935,
-   "op": 109.99,
-   "p": 68.57,
-   "s": "ambas",
-   "t": "2026-12-05T13:02:48.459116+00:00",
-   "title": "Posture Báscula de Baño Inteligente de Impedancia 8 Electrodos, Pantalla a Color, 28 Parámetros de Composición Corporal con Masa Muscular y Grasa Corporal, Plataforma Amplia, App Bluetooth, 180 kg",
    "v": []
   },
   "B0GF2B1GYG": {
@@ -5634,14 +5621,6 @@
    "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00XVN7MKO": {
-   "t": "2026-12-18T13:31:05.862962+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B075Y72PHZ": {
-   "t": "2026-12-18T13:01:31.888834+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0787JNJ5J": {
    "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5652,10 +5631,6 @@
   },
   "B09168B8ZZ": {
    "t": "2026-12-18T21:15:47.558659+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B092343CZ9": {
-   "t": "2026-12-18T13:01:31.888834+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09PV7LM3T": {
@@ -5726,16 +5701,16 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
-   "a": "8883707265",
-   "c": "Papelería y manualidades",
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/81+Nqt2GTQL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 29.0,
-   "p": 19.09,
-   "r": 4.6,
-   "t": "2026-12-19T11:31:00.774837+00:00",
-   "title": "Moleskine Cuaderno Clásico con Hojas Lisas, Tapa Blanda y Cierre Elástico, Color Negro, Tamaño Extra Grande 19 x 25 cm, 192 Hojas"
+   "a": "B00UNLOWK0",
+   "c": "Perros",
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/61vHf0MFv7L._AC_UL320_.jpg",
+   "n": 51000,
+   "op": 6.29,
+   "p": 5.35,
+   "r": 4.5,
+   "t": "2026-12-19T13:35:39.461766+00:00",
+   "title": "Chuckit! 52068 Ultra Squeaker Ball, 1 Pelota para Perros Compatible con el Lanzador, M"
   },
   {
    "a": "B00XA1QNAM",
@@ -5748,27 +5723,16 @@
    "r": 4.3,
    "t": "2026-12-19T11:01:24.066490+00:00",
    "title": "Bonka cafe en grano tostado natural para hostelería, 1 paquete de 1 kg"
-  },
-  {
-   "a": "B006WZDGBC",
-   "c": "Gatos",
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/619YS62a5aL._AC_UL320_.jpg",
-   "n": 219,
-   "op": 14.99,
-   "p": 11.38,
-   "r": 4.6,
-   "t": "2026-12-19T10:30:58.574443+00:00",
-   "title": "Schesir pienso Gato 1.5 kg Mantenimiento Pollo"
   }
  ],
  "store_skip": {
   "pp:41405667926": "2026-12-19T10:01:08.202611+00:00",
   "pp:45243451599": "2026-12-19T08:01:10.073188+00:00",
   "pp:45956991755": "2026-12-18T17:15:52.297652+00:00",
+  "pp:45992963507": "2026-12-19T13:35:39.461766+00:00",
   "pp:46239685093": "2026-12-19T08:01:10.073188+00:00",
   "pp:46599138954": "2026-12-19T10:01:08.202611+00:00",
-  "pp:46599140343": "2026-12-18T12:01:13.062153+00:00",
+  "pp:46599140338": "2026-12-19T13:35:39.461766+00:00",
   "pp:46599142001": "2026-12-19T08:01:10.073188+00:00",
   "pp:46599143127": "2026-12-19T10:01:08.202611+00:00"
  },
@@ -5780,6 +5744,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 12
+  "n": 13
  }
 }
