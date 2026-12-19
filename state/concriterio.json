@@ -39,7 +39,7 @@
   "Gaming": "2026-12-18T15:46:06.174051+00:00",
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
-  "Herramientas": "2026-12-17T18:31:07.895629+00:00",
+  "Herramientas": "2026-12-19T13:01:31.106907+00:00",
   "Higiene personal": "2026-12-16T09:31:01.573032+00:00",
   "Iluminación": "2026-12-18T17:15:52.297652+00:00",
   "Impresoras": "2026-12-16T16:01:16.293253+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T13:00:41.477505+00:00",
+ "next_at": "2026-12-19T13:31:27.380074+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -261,6 +261,19 @@
    "s": "ofertas",
    "t": "2026-12-11T12:32:07.775865+00:00",
    "title": "PADDED PAK'R Mochila, 24 L - Sunday Grey (Gris)",
+   "v": []
+  },
+  "B004VRO3DI": {
+   "c": "Herramientas",
+   "d": 25,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/710KOsrGAyL._AC_UL320_.jpg",
+   "m": 1378,
+   "op": 27.86,
+   "p": 20.89,
+   "s": "ofertas",
+   "t": "2026-12-19T13:02:14.636154+00:00",
+   "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
    "v": []
   },
   "B0057DVWYI": {
@@ -2277,19 +2290,6 @@
    "s": "ambas",
    "t": "2026-12-14T13:51:26.284427+00:00",
    "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
-   "v": []
-  },
-  "B0B18V9KNR": {
-   "c": "Café y cápsulas",
-   "d": 34,
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/81jdP58QyIL._AC_UL320_.jpg",
-   "m": 934,
-   "op": 24.95,
-   "p": 16.36,
-   "s": "ofertas",
-   "t": "2026-12-05T12:32:05.868843+00:00",
-   "title": "Teabloom Tés florecientes - 12 tés en un hermoso recipiente de regalo",
    "v": []
   },
   "B0B2VQ462Z": {
@@ -5630,12 +5630,20 @@
  },
  "problem": {},
  "rejected": {
+  "B00S6OMGY0": {
+   "t": "2026-12-19T13:01:31.106907+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00XVN7MKO": {
    "t": "2026-12-18T13:31:05.862962+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B075Y72PHZ": {
    "t": "2026-12-18T13:01:31.888834+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0787JNJ5J": {
+   "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0874V8THD": {
@@ -5668,6 +5676,10 @@
   },
   "B0CGXTWT1M": {
    "t": "2026-12-18T19:15:55.587470+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CPQ4SL1Z": {
+   "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CSDXCL71": {
@@ -5768,6 +5780,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 11
+  "n": 12
  }
 }
