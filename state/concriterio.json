@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T19:35:32.341337+00:00",
+ "next_at": "2026-12-19T19:45:37.041780+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1510,19 +1510,6 @@
    "s": "ambas",
    "t": "2026-12-17T08:31:48.208972+00:00",
    "title": "Hombre Impermeables Lana Chaquetas Impermeables Esquí Cálidos Invierno Abrigos Térmicos Exteriores Abrigos con Capucha Desmontable",
-   "v": []
-  },
-  "B07Z5JD3T4": {
-   "c": "Domótica",
-   "d": 47,
-   "e": "💡",
-   "img": "https://m.media-amazon.com/images/I/71aEoXvgIwL._AC_UL320_.jpg",
-   "m": 948,
-   "op": 14.99,
-   "p": 7.99,
-   "s": "ambas",
-   "t": "2026-12-05T19:06:16.659458+00:00",
-   "title": "Tapo P100 - Enchufe Inteligente WiFi, Programa Horarios, Control App/Voz",
    "v": []
   },
   "B07ZPTZ2GH": {
@@ -5613,7 +5600,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00S6OMGY0": {
    "t": "2026-12-19T13:01:31.106907+00:00",
@@ -5645,10 +5635,6 @@
   },
   "B0C49KB6C6": {
    "t": "2026-12-19T17:50:50.500192+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CGXTWT1M": {
-   "t": "2026-12-18T19:15:55.587470+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CPQ4SL1Z": {
