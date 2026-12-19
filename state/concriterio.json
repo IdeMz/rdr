@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
   "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
   "Salud": "2026-12-17T09:31:03.530365+00:00",
-  "Seguridad del hogar": "2026-12-15T10:05:39.722103+00:00",
+  "Seguridad del hogar": "2026-12-19T15:20:46.661772+00:00",
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-16T12:31:03.366818+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T15:17:31.278146+00:00",
+ "next_at": "2026-12-19T15:49:24.590992+00:00",
  "offer": {
   "a": "8883707265",
   "m": 1626,
@@ -1835,6 +1835,19 @@
    "s": "ofertas",
    "t": "2026-12-15T11:31:30.094986+00:00",
    "title": "Sistema Heat and Eat microondas juego | 4 recipientes rectangulares con tapas para alimentos (2 de 1,25 l + 2 de 525 ml) | Clips de cierre y sistemas de ventilación del vapor | Sin BPA",
+   "v": []
+  },
+  "B08L5TWL9D": {
+   "c": "Seguridad del hogar",
+   "d": 36,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/51Ywbn43sdL._AC_UL320_.jpg",
+   "m": 1383,
+   "op": 249.99,
+   "p": 159.99,
+   "s": "ambas",
+   "t": "2026-12-19T15:22:14.398907+00:00",
+   "title": "Ring Alarm Kit S | Alarma para el hogar, Vigilancia asistida opcional, Sin permanencia, Compatible con Alexa",
    "v": []
   },
   "B08RYXNN6T": {
@@ -5552,21 +5565,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46093615960&a=3134713&m=77138",
    "v": []
   },
-  "pp:46239687439": {
-   "auto": true,
-   "c": "",
-   "d": 46,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/115214/sony-auriculares-wh-ch530-rosa-principal_l.webp",
-   "m": 939,
-   "op": 85.74,
-   "p": 45.96,
-   "st": "POWERPLANET",
-   "t": "2026-12-05T15:01:16.990055+00:00",
-   "title": "Sony WH-CH530 Rosa Diadema Bluetooth 6.0 55h Multipunto Auriculares inalámbricos",
-   "u": "https://www.awin1.com/pclick.php?p=46239687439&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46256205588": {
    "auto": true,
    "c": "",
@@ -5654,10 +5652,6 @@
    "t": "2026-12-18T21:15:47.558659+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CD2KG7ZL": {
-   "t": "2026-12-18T15:01:19.322079+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CG6NBJ61": {
    "t": "2026-12-18T16:45:56.063023+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5714,6 +5708,18 @@
  "renew_day": "2026-12-19",
  "reserve": [
   {
+   "a": "B09GVQLPTY",
+   "c": "Seguridad del hogar",
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/61l8-ogy66L._AC_UL320_.jpg",
+   "n": 2700,
+   "op": 119.99,
+   "p": 101.99,
+   "r": 4.2,
+   "t": "2026-12-19T15:20:46.661772+00:00",
+   "title": "AGSHOME Alarmas para Casa con Sirena 120dB, App sin cuotas mensuales"
+  },
+  {
    "a": "B007EARF3O",
    "c": "Suplementos",
    "e": "💊",
@@ -5757,6 +5763,6 @@
  },
  "x_copy": {
   "day": "2026-12-19",
-  "n": 15
+  "n": 16
  }
 }

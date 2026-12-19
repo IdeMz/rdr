@@ -3248,6 +3248,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "4823114014949": {
+   "a": "B08B3MLCKY",
+   "t": "2026-12-19T15:20:46.661772+00:00",
+   "title": "Sensor de Apertura inalámbrico DoorProtect - Negro - Ajax (Marketplace)",
+   "v": 3,
+   "via": "nombre"
+  },
   "4823114015144": {
    "a": "",
    "t": "2026-12-19T10:01:08.202611+00:00",
@@ -6351,6 +6358,24 @@
      "Enerpower Cargador CC 12 V-24 V Li-Ion a 54,6 V (48 V Li-Ion) 1,5 A para SoFlow SO4 PRO 2ND GEN, SoF",
      "Cargador 54,6V 2A para E-Scooter con 6 Conectores – Adaptador Universal 48V para Baterías de Litio, ",
      "Puerto de carga con cubierta antipolvo para Kugoo M4 repuesto scooter eléctrico accesorios patinetes"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
+  "7640169725425": {
+   "a": "",
+   "t": "2026-12-19T15:20:46.661772+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Cable de Alimentación Scooter Eléctrico, 48V 20A Línea Conexión Pantalla para Scooter 10 Pulgadas, f",
+     "Puerto de carga con cubierta antipolvo para Kugoo M4 repuesto scooter eléctrico accesorios patinetes",
+     "Cargador 54,6V 2A para E-Scooter con 6 Conectores – Adaptador Universal 48V para Baterías de Litio, "
     ],
     "nombre": [
      "(sin resultados)"
@@ -13077,6 +13102,31 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143436": {
+   "ean": "7640169725425",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SoFlow SO ONE Pro 500W 65km 22km/h 10 pulgadas Negro 120kg 480Wh plegable Patinete eléctrico",
+   "pp_drop": 12,
+   "pp_median": 942.95,
+   "pp_price": 832.95,
+   "t": "2026-12-19T15:20:46.661772+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Cable de Alimentación Scooter Eléctrico, 48V 20A Línea Conexión Pantalla para Scooter 10 Pulgadas, f",
+     "Puerto de carga con cubierta antipolvo para Kugoo M4 repuesto scooter eléctrico accesorios patinetes",
+     "Cargador 54,6V 2A para E-Scooter con 6 Conectores – Adaptador Universal 48V para Baterías de Litio, "
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "46599143438": {
    "ean": "7630997900156",
    "lista": "candidates",
@@ -14616,10 +14666,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 36,
+  "no_esta": 37,
   "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T14:51:17.199893+00:00"
+ "updated": "2026-12-19T15:20:46.661772+00:00"
 }
