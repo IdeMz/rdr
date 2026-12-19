@@ -3272,6 +3272,21 @@
     ]
    }
   },
+  "4823114015823": {
+   "a": "",
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma"
+    ]
+   }
+  },
   "4823114044113": {
    "a": "",
    "t": "2026-12-19T04:05:29.045028+00:00",
@@ -3293,6 +3308,21 @@
    "title": "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
    "v": 3,
    "via": "nombre"
+  },
+  "4823114060861": {
+   "a": "",
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax AJ-Button-W - Botón de Emergencia inalámbrico Blanco para Sistema de Alarma Ajax",
+     "Rilevatore Volumetrico Con Sensore A Microonde Wireless Ajax MotionProtect Plus",
+     "Detector WRL MOTIONCAM/Black 10308 AJAX"
+    ]
+   }
   },
   "4823114068713": {
    "a": "",
@@ -6123,6 +6153,13 @@
    "t": "2026-11-14T05:35:19.499764+00:00",
    "title": "Oral-B Pro Series 1 Cepillo de Dientes Eléctrico con Mango Recargable y Cabezal, Diseñado por Braun, Regalos Originales para Mujer y Hombre - Negro",
    "via": "nombre"
+  },
+  "8003705114111": {
+   "a": "B01MDMBH2K",
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "title": "Ariete 2953, Party Time Máquina de palomitas XL, 310 W, 2.4 l, cesta antiadherente con pala mezcladora, Inoxidable/Plastico, Rojo",
+   "v": 3,
+   "via": "ean"
   },
   "8003705114883": {
    "a": "B01MYLJ4WM",
@@ -11748,6 +11785,28 @@
     ]
    }
   },
+  "46599141137": {
+   "ean": "4823114015823",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Extensor de señal Ajax ReX 2 Negro",
+   "pp_drop": 24,
+   "pp_median": 199.99,
+   "pp_price": 152.94,
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
+     "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
+     "AJAX Unidad de Hub 2 Plus Blanca para Alarma"
+    ]
+   }
+  },
   "46599141140": {
    "ahorro_vs_amazon": 23,
    "amz_low30": null,
@@ -11982,6 +12041,26 @@
     ]
    }
   },
+  "46599142001": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 115.0,
+   "amz_title": "Ariete 2953, Party Time Máquina de palomitas XL, 310 W, 2.4 l, cesta antiadherente con pala mezcladora, Inoxidable/Plastico, Rojo",
+   "asin": "B01MDMBH2K",
+   "disponible": true,
+   "ean": "8003705114111",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (115.00)",
+   "name": "Ariete Pop Corn XL Party Time 2953 2,4L 310W Rojo/Blanco Máquina de palomitas",
+   "pp_drop": 28,
+   "pp_median": 130.95,
+   "pp_price": 93.94,
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599142076": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12110,6 +12189,28 @@
      "Ajax Hub 2 Plus Central de Alarma Profesional 4G Doble SIM Blanca, Modelo AJ-HUB2PLUS-W",
      "AJAX Hub 2 (4G) Jeweller Central de Alarma con conectividad Ethernet, SIM y LTE, Color Blanco",
      "Ajx - Kit de Alarma antirrobo inalámbrico, Color Blanco"
+    ]
+   }
+  },
+  "46599142610": {
+   "ean": "4823114060861",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Módulo de voz Ajax SpeakerPhone Jeweller Negro 87531",
+   "pp_drop": 25,
+   "pp_median": 154.99,
+   "pp_price": 115.95,
+   "t": "2026-12-19T06:05:33.644881+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajax AJ-Button-W - Botón de Emergencia inalámbrico Blanco para Sistema de Alarma Ajax",
+     "Rilevatore Volumetrico Con Sensore A Microonde Wireless Ajax MotionProtect Plus",
+     "Detector WRL MOTIONCAM/Black 10308 AJAX"
     ]
    }
   },
@@ -13713,14 +13814,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-19T05:50:31.974927+00:00",
+ "night_at": "2026-12-19T06:05:33.644881+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
-  "no_esta": 20,
-  "oferta_real": 8,
+  "no_esta": 22,
+  "oferta_real": 9,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-19T05:50:31.974927+00:00"
+ "updated": "2026-12-19T06:05:33.644881+00:00"
 }
