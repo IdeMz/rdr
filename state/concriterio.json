@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-20T09:01:22.372093+00:00",
   "Componentes PC": "2026-12-18T15:01:19.322079+00:00",
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
-  "Cuidado del cabello": "2026-12-15T17:01:25.571862+00:00",
+  "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
   "Decoración navideña": "2026-12-19T14:47:25.783957+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T13:28:45.148030+00:00",
+ "next_at": "2026-12-20T13:57:14.294664+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2722,6 +2722,19 @@
    "title": "Hisense HS2100 - Barra de Sonido 2.1, 240W, Dolby Audio, DTS Virtual X, Bluetooth 5.3, HDMI ARC/Optical/AUX/USB, 6 Modos de Sonido, Modo TV, EzPlay",
    "v": []
   },
+  "B0CCYQDKK4": {
+   "c": "Cuidado del cabello",
+   "d": 41,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/714fKhH5f3L._AC_UL320_.jpg",
+   "m": 1413,
+   "op": 269.0,
+   "p": 158.02,
+   "s": "ambas",
+   "t": "2026-12-20T13:31:36.728755+00:00",
+   "title": "ghd Max - Plancha de Pelo Profesional - Placas más anchas (42mm)",
+   "v": []
+  },
   "B0CFW274ZS": {
    "c": "Lego",
    "d": 37,
@@ -4217,19 +4230,6 @@
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
    "v": []
   },
-  "B0FWCJYML5": {
-   "c": "Monitores",
-   "d": 24,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71bwuRTTK8L._AC_UL320_.jpg",
-   "m": 968,
-   "op": 219.0,
-   "p": 166.0,
-   "s": "busqueda",
-   "t": "2026-12-06T13:01:39.240286+00:00",
-   "title": "LG Ultragear 27G610A-B Monitor Gaming 27\" QHD (2560x1440), IPS, 200Hz, 1ms",
-   "v": []
-  },
   "B0FX4PK1DW": {
    "c": "Colchones y almohadas",
    "d": 22,
@@ -5615,14 +5615,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00S6OMGY0": {
-   "t": "2026-12-19T13:01:31.106907+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0787JNJ5J": {
-   "t": "2026-12-19T13:01:31.106907+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09BZWZS6S": {
    "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5637,10 +5629,6 @@
   },
   "B0C4FYH4YM": {
    "t": "2026-12-20T08:31:00.507996+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CPQ4SL1Z": {
-   "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D546B4LL": {
@@ -5683,6 +5671,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0GFMN8NQW",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/716ciVWqQEL._AC_UL320_.jpg",
+   "n": 85,
+   "op": 39.99,
+   "p": 32.29,
+   "r": 4.5,
+   "t": "2026-12-20T13:31:00.702592+00:00",
+   "title": "Planchas del Pelo Ceramic Crimp 3 in 1, Cerámica Anti-Estática"
+  },
+  {
    "a": "B0FQWJ9K15",
    "c": "Tablets",
    "e": "📲",
@@ -5705,18 +5705,6 @@
    "r": 4.5,
    "t": "2026-12-20T11:03:28.360496+00:00",
    "title": "Rimmel London, Lasting Finish, Base de maquillaje, 200 - Soft Beige, 30ml"
-  },
-  {
-   "a": "B0HDYR5V4T",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/81jjwp3MpTL._AC_UL320_.jpg",
-   "n": 363,
-   "op": 259.0,
-   "p": 199.99,
-   "r": 4.4,
-   "t": "2026-12-20T10:31:00.098016+00:00",
-   "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes"
   }
  ],
  "store_skip": {
@@ -5741,6 +5729,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 13
+  "n": 14
  }
 }
