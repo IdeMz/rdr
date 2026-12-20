@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
   "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
   "Jardín": "2026-12-19T08:31:00.706972+00:00",
-  "Juegos de mesa": "2026-12-18T20:13:02.523076+00:00",
+  "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
   "Lego": "2026-12-19T07:01:10.263056+00:00",
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T17:31:57.355548+00:00",
+ "next_at": "2026-12-20T18:04:16.532290+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -599,6 +599,19 @@
    "s": "ambas",
    "t": "2026-12-15T21:16:23.965800+00:00",
    "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
+   "v": []
+  },
+  "B010TQY7A8": {
+   "c": "Juegos de mesa",
+   "d": 32,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/61F4dvzaPxL._AC_UL320_.jpg",
+   "m": null,
+   "op": 19.99,
+   "p": 13.53,
+   "s": "ofertas",
+   "t": "2026-12-20T17:36:05.060851+00:00",
+   "title": "Exploding Kittens Original Edition: 2-5 Players - Ages 7+ Family Card Game",
    "v": []
   },
   "B014QRMO2O": {
@@ -4905,19 +4918,6 @@
    "title": "Drones con Camara 1080P Adultos, Dron para Adultos/Niños 1080P Quadcopter RC Drones Plegable, Aterriza con Un Clic, 3D Flip. Regalos para Niñas/Niños",
    "v": []
   },
-  "B0H9MRMDY8": {
-   "c": "Barras de sonido",
-   "d": 33,
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/81uKgBJvMyL._AC_UY218_.jpg",
-   "m": 976,
-   "op": 29.99,
-   "p": 19.99,
-   "s": "ofertas",
-   "t": "2026-12-06T17:06:20.095597+00:00",
-   "title": "GXTrust Ezaro Altavoces PC 2.0 con Iluminación RGB y Mando con Cable",
-   "v": []
-  },
   "B0H9SLT9WH": {
    "c": "Ropa de abrigo",
    "d": 30,
@@ -5686,6 +5686,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0F979GZ8B",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/91+Q71JTVVL._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 14.49,
+   "p": 9.65,
+   "r": 4.7,
+   "t": "2026-12-20T17:35:33.978710+00:00",
+   "title": "Mattel Games UNO Liars Caja de lata, 7+, 2-6 jugadores"
+  },
+  {
    "a": "B0CCYFP62W",
    "c": "Altavoces",
    "e": "🔊",
@@ -5708,18 +5720,6 @@
    "r": 4.6,
    "t": "2026-12-20T15:01:13.334280+00:00",
    "title": "Philips i9000 Prestige, Afeitadora Eléctrica Hombre, Máquina de Afeitar Barba en Seco y Húmedo, Tecnología SkinIQ, Base de Carga, Recargable, Estuche de Viaje, Centro de limpieza, XP9205/30"
-  },
-  {
-   "a": "B00VIM9VQ8",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/81yiu65c3YL._AC_UL320_.jpg",
-   "n": 12000,
-   "op": 60.59,
-   "p": 42.41,
-   "r": 4.4,
-   "t": "2026-12-20T14:31:00.724680+00:00",
-   "title": "Maletín para portátil con Ruedas de rápido Movimiento y Bolsillo Delantero accesible, Compatible con portátiles de hasta 15.6 Pulgadas (39.6cm), Negro"
   }
  ],
  "store_skip": {
@@ -5744,6 +5744,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 21
+  "n": 22
  }
 }
