@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
-  "Barras de sonido": "2026-12-18T17:45:49.972753+00:00",
+  "Barras de sonido": "2026-12-20T12:31:05.168339+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T12:30:49.773903+00:00",
+ "next_at": "2026-12-20T13:00:17.717568+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2682,19 +2682,6 @@
    "title": "Sanex Cuidado Experto Kids Gel de Ducha, Pack 6 Uds x 475ml, Gel Para Niños, Hipoalergénico, 12H de Hidratación, Dermatológicamente Testado, Aprobado por Pediatras",
    "v": []
   },
-  "B0C9873PMZ": {
-   "c": "Componentes PC",
-   "d": 14,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71YOsVp0DhL._AC_UY218_.jpg",
-   "m": 966,
-   "op": 23.99,
-   "p": 20.57,
-   "s": "ofertas",
-   "t": "2026-12-06T12:01:47.301163+00:00",
-   "title": "Wancle Picadora Eléctrica 350W, Picadora de Carne Multifuncional 600ML, Fácil de Limpiar, Silenciosa, Ideal para Cocinar en Casa (Negro)",
-   "v": []
-  },
   "B0CB8GWMPM": {
    "c": "Despensa",
    "d": 40,
@@ -3253,6 +3240,19 @@
    "s": "ambas",
    "t": "2026-12-12T20:17:16.448617+00:00",
    "title": "Dreamzie - Edredón Cama 150 y 135 - Acolchado Ligero 220x240cm - 300 gsm",
+   "v": []
+  },
+  "B0D4MLPD9H": {
+   "c": "Barras de sonido",
+   "d": 42,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/612t2jTD7XL._AC_UL320_.jpg",
+   "m": 1411,
+   "op": 299.0,
+   "p": 174.0,
+   "s": "busqueda",
+   "t": "2026-12-20T12:33:03.034701+00:00",
+   "title": "LG S40TR - Barra de Sonido, Bluetooth, 400W, 4.1 Canales con subwoofer",
    "v": []
   },
   "B0D6VVP41K": {
@@ -5739,6 +5739,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 11
+  "n": 12
  }
 }
