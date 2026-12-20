@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
-  "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
+  "Ropa de abrigo": "2026-12-20T10:59:37.144902+00:00",
   "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
   "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-19T15:20:46.661772+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T10:57:04.132624+00:00",
+ "next_at": "2026-12-20T11:27:55.121460+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2865,6 +2865,19 @@
    "title": "Hombre Runfalcon 5 Zapatillas de Correr",
    "v": []
   },
+  "B0CN3VDG4T": {
+   "c": "Ropa de abrigo",
+   "d": 40,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/61OdC3v2iQL._AC_UL320_.jpg",
+   "m": 1407,
+   "op": 150.0,
+   "p": 90.29,
+   "s": "busqueda",
+   "t": "2026-12-20T11:00:14.374983+00:00",
+   "title": "Powder Lite II Hooded Jacket, Chaqueta Acolchada Con Capucha para Hombre",
+   "v": []
+  },
   "B0CN3XNLB1": {
    "c": "Ropa deportiva",
    "d": 39,
@@ -3526,19 +3539,6 @@
    "s": "busqueda",
    "t": "2026-12-09T10:31:29.775828+00:00",
    "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
-   "v": []
-  },
-  "B0DQLD6NT4": {
-   "c": "Patinetes",
-   "d": 10,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/61Eha2THKJL._AC_UL320_.jpg",
-   "m": 963,
-   "op": 49.0,
-   "p": 44.0,
-   "s": "ambas",
-   "t": "2026-12-06T10:31:33.785529+00:00",
-   "title": "Kinderkraft Patinete Solis a Partir de 5 años, Patinete para niños de hasta 100 kg, Patinete, Freno de Acero",
    "v": []
   },
   "B0DR8QQSWK": {
@@ -5666,6 +5666,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B085YVVBQ1",
+   "c": "Ropa de abrigo",
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/81K4yC1UMRL._AC_UL320_.jpg",
+   "n": 7200,
+   "op": 21.55,
+   "p": 16.05,
+   "r": 4.2,
+   "t": "2026-12-20T10:59:37.144902+00:00",
+   "title": "Chaqueta Tipo Camisa de Forro Polar de Manga Larga para Invierno Hombre"
+  },
+  {
    "a": "B0HDYR5V4T",
    "c": "Cafeteras",
    "e": "☕",
@@ -5710,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 8
+  "n": 9
  }
 }
