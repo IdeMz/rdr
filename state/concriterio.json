@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-18T14:30:58.972366+00:00",
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
-  "Afeitado y depilación": "2026-12-19T07:31:10.254867+00:00",
+  "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
   "Almacenamiento": "2026-12-19T12:31:07.226010+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
@@ -55,7 +55,7 @@
   "Monitores": "2026-12-19T09:31:02.022693+00:00",
   "Muebles": "2026-12-19T17:50:50.500192+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
-  "Nutrición deportiva": "2026-12-16T07:01:15.043126+00:00",
+  "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-18T20:45:51.812257+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-19T11:31:00.774837+00:00",
@@ -64,7 +64,7 @@
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-19T13:35:39.461766+00:00",
-  "Portátiles": "2026-12-18T16:45:56.063023+00:00",
+  "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
   "Pádel y raqueta": "2026-12-19T21:40:47.551556+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T14:59:32.302196+00:00",
+ "next_at": "2026-12-20T15:29:29.747129+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3086,19 +3086,6 @@
    "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
    "v": []
   },
-  "B0CX91BJWG": {
-   "c": "Almacenamiento",
-   "d": 10,
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/61gpTOVH-QL._AC_UY218_.jpg",
-   "m": 971,
-   "op": 71.99,
-   "p": 64.97,
-   "s": "ofertas",
-   "t": "2026-12-06T14:46:35.355196+00:00",
-   "title": "Fikwot FX815 SSD Interno 512GB Serie 2.5 SATA III, 6GB/s, hasta 560MB/s",
-   "v": []
-  },
   "B0CXJBY3FP": {
    "c": "Climatización",
    "d": 32,
@@ -3552,6 +3539,19 @@
    "s": "busqueda",
    "t": "2026-12-09T10:31:29.775828+00:00",
    "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
+   "v": []
+  },
+  "B0DQWQJ1MY": {
+   "c": "Afeitado y depilación",
+   "d": 50,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81hwEmN3e7L._AC_UL320_.jpg",
+   "m": 1416,
+   "op": 79.99,
+   "p": 39.99,
+   "s": "ambas",
+   "t": "2026-12-20T15:02:24.139386+00:00",
+   "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro",
    "v": []
   },
   "B0DR8QQSWK": {
@@ -5615,6 +5615,14 @@
  },
  "problem": {},
  "rejected": {
+  "B00GY1ZRA2": {
+   "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B086DVDWXT": {
+   "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09BZWZS6S": {
    "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5631,6 +5639,10 @@
    "t": "2026-12-20T08:31:00.507996+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CLDC7XHF": {
+   "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D546B4LL": {
    "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5642,6 +5654,10 @@
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
+  },
+  "B0DNMM4JTX": {
+   "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DSJXHPV8": {
    "t": "2026-12-19T21:40:47.551556+00:00",
@@ -5671,6 +5687,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0DT6NDW4L",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/71ubb8eK+QL._AC_UL320_.jpg",
+   "n": 658,
+   "op": 399.99,
+   "p": 199.99,
+   "r": 4.6,
+   "t": "2026-12-20T15:01:13.334280+00:00",
+   "title": "Philips i9000 Prestige, Afeitadora Eléctrica Hombre, Máquina de Afeitar Barba en Seco y Húmedo, Tecnología SkinIQ, Base de Carga, Recargable, Estuche de Viaje, Centro de limpieza, XP9205/30"
+  },
+  {
    "a": "B00VIM9VQ8",
    "c": "Mochilas y maletas",
    "e": "🎒",
@@ -5693,18 +5721,6 @@
    "r": 4.5,
    "t": "2026-12-20T13:31:00.702592+00:00",
    "title": "Planchas del Pelo Ceramic Crimp 3 in 1, Cerámica Anti-Estática"
-  },
-  {
-   "a": "B0FQWJ9K15",
-   "c": "Tablets",
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/61wUOzjPk+L._AC_UL320_.jpg",
-   "n": 135,
-   "op": 539.0,
-   "p": 439.0,
-   "r": 4.6,
-   "t": "2026-12-20T12:01:12.899810+00:00",
-   "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)"
   }
  ],
  "store_skip": {
@@ -5729,6 +5745,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 16
+  "n": 17
  }
 }
