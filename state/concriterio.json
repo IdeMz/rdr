@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-19T17:50:50.500192+00:00",
   "Iluminación": "2026-12-18T17:15:52.297652+00:00",
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
-  "Instrumentos musicales": "2026-12-16T08:01:09.454039+00:00",
+  "Instrumentos musicales": "2026-12-20T19:59:27.760691+00:00",
   "Jardín": "2026-12-19T08:31:00.706972+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T19:58:38.214295+00:00",
+ "next_at": "2026-12-20T20:28:07.796862+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4048,19 +4048,6 @@
    "title": "Luces Arbol Navidad, 400 LED Impermeables 2Mx16 Hilos, 8 Modos con Temporizador, Luces Navidad Árbol para Decoración Navideña de Interior y Exterior, Blanco Cálido",
    "v": []
   },
-  "B0FFMYSWGN": {
-   "c": "Fotografía",
-   "d": 32,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/716O+X4kgjL._AC_UY218_.jpg",
-   "m": 981,
-   "op": 49.99,
-   "p": 34.19,
-   "s": "ofertas",
-   "t": "2026-12-06T19:46:22.037168+00:00",
-   "title": "ARNSSIEN Camara Fotos Infantil Instantanea,Pantalla 2,4\", 7 Rollos de Papel",
-   "v": []
-  },
   "B0FFNDHNHB": {
    "c": "Monitores",
    "d": 28,
@@ -4280,6 +4267,19 @@
    "p": 9.9,
    "t": "2026-12-14T17:15:45.355928+00:00",
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
+   "v": []
+  },
+  "B0FTFL84J6": {
+   "c": "Instrumentos musicales",
+   "d": 34,
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/61ZbjPrCjnL._AC_UL320_.jpg",
+   "m": 1426,
+   "op": 1005.51,
+   "p": 658.9,
+   "s": "ofertas",
+   "t": "2026-12-20T19:59:56.297556+00:00",
+   "title": "YAMAHA ARIUS YDP-105 Piano Digital, Blanco",
    "v": []
   },
   "B0FX4PK1DW": {
@@ -5739,6 +5739,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 26
+  "n": 27
  }
 }
