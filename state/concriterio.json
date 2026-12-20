@@ -61,7 +61,7 @@
   "Papelería y manualidades": "2026-12-19T11:31:00.774837+00:00",
   "Patinetes": "2026-12-20T15:31:02.822673+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
-  "Perfumes": "2026-12-13T08:31:04.984689+00:00",
+  "Perfumes": "2026-12-20T16:01:11.886706+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-19T13:35:39.461766+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T15:56:25.535843+00:00",
+ "next_at": "2026-12-20T16:27:59.237298+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -144,6 +144,19 @@
    "s": "ofertas",
    "t": "2026-12-07T16:36:05.053358+00:00",
    "title": "REXEL IB410086 - Calculadora de sobremesa IBICO 212 X color blanco/azul",
+   "v": []
+  },
+  "B000CCZ7ZE": {
+   "c": "Perfumes",
+   "d": 34,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/61zcnCruijL._AC_UL320_.jpg",
+   "m": 1418,
+   "op": 89.0,
+   "p": 58.46,
+   "s": "ofertas",
+   "t": "2026-12-20T16:01:38.585525+00:00",
+   "title": "Polo Blue Edt Vapo 200 Ml",
    "v": []
   },
   "B000EI8596": {
@@ -976,19 +989,6 @@
    "s": "ambas",
    "t": "2026-12-09T12:31:38.318960+00:00",
    "title": "Multivitaminas y Minerales - 450 Comprimidos (Paquete XL) - Todas las Vitaminas A,B,C,D3,E, Calcio, Zinc, Selenio – Multivitaminico Activo Completo para Hombre y Mujer, Perfecto para compartir",
-   "v": []
-  },
-  "B075Y6SRMG": {
-   "c": "Mochilas y maletas",
-   "d": 34,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/71uMciapNnL._AC_UL320_.jpg",
-   "m": 972,
-   "op": 19.99,
-   "p": 13.18,
-   "s": "busqueda",
-   "t": "2026-12-06T15:31:27.388135+00:00",
-   "title": "Mochila Lenovo casual para equipos portátiles de 39,6 cm (15,6\") B210 (Color Gris)",
    "v": []
   },
   "B0771KH8FL": {
@@ -5758,6 +5758,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 18
+  "n": 19
  }
 }
