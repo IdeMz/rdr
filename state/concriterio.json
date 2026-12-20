@@ -5,7 +5,7 @@
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
   "Almacenamiento": "2026-12-19T12:31:07.226010+00:00",
-  "Altavoces": "2026-12-18T12:31:06.979495+00:00",
+  "Altavoces": "2026-12-20T17:05:54.435841+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-20T14:01:12.091786+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T17:03:30.985134+00:00",
+ "next_at": "2026-12-20T17:31:57.355548+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4424,6 +4424,19 @@
    "title": "iRobot Roomba Mini Robot Aspirador y Friegasuelos con Base AutoEmpty (hasta 90 días), Navegación LiDAR, Aspiración 7000Pa, Diseño Compacto para Espacios Reducidos, App, Mopas perfumadas, Blanco",
    "v": []
   },
+  "B0GFYDJ6R7": {
+   "c": "Altavoces",
+   "d": 51,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/61UmBEIw7bL._AC_UL320_.jpg",
+   "m": 1421,
+   "op": 214.99,
+   "p": 104.99,
+   "s": "ambas",
+   "t": "2026-12-20T17:06:25.548540+00:00",
+   "title": "Amazon Echo Time (nuevo), Blanco | Despertador inteligente personalizable, Alarmas inteligentes, Controlador de hogar digital, Con acceso anticipado a Alexa+",
+   "v": []
+  },
   "B0GGRHTZQ5": {
    "c": "Monitores",
    "d": 25,
@@ -5035,19 +5048,6 @@
    "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
    "v": []
   },
-  "B0HJ4RNMMV": {
-   "c": "Altavoces",
-   "d": 24,
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/811H4-CdXEL._AC_UL320_.jpg",
-   "m": 975,
-   "op": 24.99,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-12-06T16:36:06.353391+00:00",
-   "title": "Altavoz Bluetooth Ducha con 7 Luces RGB, Sonido Estéreo, Impermeable IP7",
-   "v": []
-  },
   "B0HJGZQDH7": {
    "c": "Tablets",
    "d": 52,
@@ -5634,10 +5634,6 @@
    "t": "2026-12-20T15:01:13.334280+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09BZWZS6S": {
-   "t": "2026-12-19T16:50:49.736246+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5652,10 +5648,6 @@
   },
   "B0CLDC7XHF": {
    "t": "2026-12-20T15:01:13.334280+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0D546B4LL": {
-   "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGJDQP2N": {
@@ -5682,10 +5674,6 @@
    "t": "2026-12-19T21:40:47.551556+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0FX9SFX21": {
-   "t": "2026-12-19T16:50:49.736246+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
@@ -5697,6 +5685,18 @@
  },
  "renew_day": "2026-12-20",
  "reserve": [
+  {
+   "a": "B0CCYFP62W",
+   "c": "Altavoces",
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/71r5EgruzPL._AC_UL320_.jpg",
+   "n": 5600,
+   "op": 36.99,
+   "p": 31.99,
+   "r": 4.5,
+   "t": "2026-12-20T17:05:54.435841+00:00",
+   "title": "Sony Altavoz Bluetooth SRS-XB100, Ligero, Compacto, Altavoz Resistente al Agua y al Polvo IP67, hasta 16 h de batería, Correa Adaptable, Negro"
+  },
   {
    "a": "B0DT6NDW4L",
    "c": "Afeitado y depilación",
@@ -5744,6 +5744,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 20
+  "n": 21
  }
 }
