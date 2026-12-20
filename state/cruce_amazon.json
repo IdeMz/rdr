@@ -189,6 +189,26 @@
    "v": 3,
    "via": "nombre"
   },
+  "0195348154444": {
+   "a": "",
+   "t": "2026-12-20T04:20:28.403682+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Essential FHD Webcam"
+    ],
+    "modelo": [
+     "Lenovo Essential FHD Webcam",
+     "Lenovo Digital Pen 2 - Boligrafo Digital con 4096 Niveles de Sensibilidad de Presión, Color Gris",
+     "Lenovo 300 ratón inalámbrico Compacto"
+    ],
+    "nombre": [
+     "Lenovo 310 Cámara Web Full HD, Cámara para Ordenador con resolución nítida, micrófono estéreo Integr",
+     "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
+     "Lenovo 4XC1Q44952 cámara Web 2 MP 1920 x 1080 Pixeles USB 2.0 Negro"
+    ]
+   }
+  },
   "0195892018278": {
    "a": "B09S2B2QX2",
    "t": "2026-11-22T19:30:51.638631+00:00",
@@ -10425,22 +10445,22 @@
    "veredicto": "oferta_real"
   },
   "46239685093": {
-   "ahorro_vs_amazon": 33,
+   "ahorro_vs_amazon": 32,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 58.03,
+   "amz_price": 57.21,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "33 % por debajo del habitual en Amazon (58.03)",
+   "lista": "candidates",
+   "motivo": "32 % por debajo del habitual en Amazon (57.21)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
-   "pp_drop": 55,
-   "pp_median": 85.95,
+   "pp_drop": 39,
+   "pp_median": 63.95,
    "pp_price": 38.95,
-   "t": "2026-12-18T04:05:30.226320+00:00",
+   "t": "2026-12-20T04:20:28.403682+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11529,6 +11549,33 @@
     ]
    }
   },
+  "46599139459": {
+   "ean": "0195348154444",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Webcam Lenovo Essential FHD Full HD Negro 4XC1B34802",
+   "pp_drop": 31,
+   "pp_median": 70.95,
+   "pp_price": 48.94,
+   "t": "2026-12-20T04:20:28.403682+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Essential FHD Webcam"
+    ],
+    "modelo": [
+     "Lenovo Essential FHD Webcam",
+     "Lenovo Digital Pen 2 - Boligrafo Digital con 4096 Niveles de Sensibilidad de Presión, Color Gris",
+     "Lenovo 300 ratón inalámbrico Compacto"
+    ],
+    "nombre": [
+     "Lenovo 310 Cámara Web Full HD, Cámara para Ordenador con resolución nítida, micrófono estéreo Integr",
+     "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
+     "Lenovo 4XC1Q44952 cámara Web 2 MP 1920 x 1080 Pixeles USB 2.0 Negro"
+    ]
+   }
+  },
   "46599139460": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -12077,6 +12124,26 @@
    "pp_median": 295.99,
    "pp_price": 237.95,
    "t": "2026-12-18T06:20:28.123248+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46599140739": {
+   "ahorro_vs_amazon": -10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 130.49,
+   "amz_title": "Acer Vero CB3 CB243YEbemipruzxv - UM.QB3EE.E01",
+   "asin": "B0CYNYJ3NR",
+   "disponible": true,
+   "ean": "4711121760365",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 130.49 frente a 143.95",
+   "name": "Monitor Acer CB243Y E 23,8 pulgadas Full HD IPS 1 ms HDR10 Negro",
+   "pp_drop": 23,
+   "pp_median": 185.95,
+   "pp_price": 143.95,
+   "t": "2026-12-20T04:20:28.403682+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14743,14 +14810,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-20T04:05:48.336801+00:00",
+ "night_at": "2026-12-20T04:20:28.403682+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
-  "no_esta": 34,
+  "no_esta": 35,
   "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-20T04:05:48.336801+00:00"
+ "updated": "2026-12-20T04:20:28.403682+00:00"
 }
