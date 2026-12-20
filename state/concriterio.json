@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-18T20:45:51.812257+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
-  "Papelería y manualidades": "2026-12-19T11:31:00.774837+00:00",
+  "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-20T15:31:02.822673+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-20T16:01:11.886706+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T18:34:25.701976+00:00",
+ "next_at": "2026-12-20T19:00:54.483768+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1301,6 +1301,19 @@
    "s": "ambas",
    "t": "2026-12-16T09:31:31.755854+00:00",
    "title": "Old Spice Deep Sea Desodorante en Barra para Hombre Sin Aluminio, 6x50ml",
+   "v": []
+  },
+  "B07RSWWMLG": {
+   "c": "Papelería y manualidades",
+   "d": 45,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/71zY5Gu-YqL._AC_UL320_.jpg",
+   "m": 1423,
+   "op": 10.99,
+   "p": 5.99,
+   "s": "ambas",
+   "t": "2026-12-20T18:36:32.042145+00:00",
+   "title": "Desire Deluxe Rotuladores de Pintura Acrílica para Piedras, Cerámica, Vidrio, Madera - Marcadores a Base de Agua No Tóxicos - Excelente Material de Arte para Artistas (Doble Punta Multicolor, 12)",
    "v": []
   },
   "B07SJTPNMK": {
@@ -3762,19 +3775,6 @@
    "title": "TCL 65Q6C 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV, Google TV",
    "v": []
   },
-  "B0DZ6XM6LW": {
-   "c": "Cafeteras",
-   "d": 10,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/61fOaquuNWL._AC_UL320_.jpg",
-   "m": 978,
-   "op": 129.99,
-   "p": 117.32,
-   "s": "ofertas",
-   "t": "2026-12-06T18:32:51.029998+00:00",
-   "title": "4 en 1 Máquina de Café en Cápsulas 19BAR para Lavazza MIO/Nespresso Original/Dolce Gusto cápsulas y Café Molido, Máquinas Automáticas de Café Espresso en Cápsulas Pequeñas, 1L, 1450 W (BLACK-ES)",
-   "v": []
-  },
   "B0DZCJCKHV": {
    "c": "Domótica",
    "d": 37,
@@ -5740,6 +5740,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 23
+  "n": 24
  }
 }
