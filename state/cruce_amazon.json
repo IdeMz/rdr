@@ -8426,22 +8426,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45154019882": {
-   "ahorro_vs_amazon": 26,
+   "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 161.66,
+   "amz_price": 151.56,
    "amz_title": "Elegoo Mercury Plus 3.0 Wash & Cure Station 2-IN-1 Waschen Aush?rten ResiN-3D-Drucker Gro?es Volumen",
    "asin": "B0FQ5CB2D6",
    "disponible": true,
    "ean": "6932704902325",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "26 % por debajo del habitual en Amazon (161.66)",
+   "motivo": "21 % por debajo del habitual en Amazon (151.56)",
    "name": "ELEGOO Mercury Plus V3.0 Volumen de 214 x 135 x 180 mm - Máquina de lavado y secado",
    "pp_drop": 19,
    "pp_median": 149.0,
    "pp_price": 119.95,
-   "t": "2026-12-18T11:31:04.553914+00:00",
+   "t": "2026-12-20T12:01:12.899810+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -8609,22 +8609,22 @@
    }
   },
   "45403202659": {
-   "ahorro_vs_amazon": -25,
+   "ahorro_vs_amazon": -26,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 416.84,
+   "amz_price": 413.95,
    "amz_title": "dreame L50 Ultra Ae Robot Aspirado, Autolimpia 100 °C, Succión de 28.000 Pa",
    "asin": "B0GD78Z9JT",
    "disponible": true,
    "ean": "6979181920640",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 416.84 frente a 519.90",
+   "motivo": "Amazon 413.95 frente a 519.90",
    "name": "Dreame L50 Ultra AE 28000Pa friegasuelos autovaciado autolimpieza 5200mAh Robot aspirador",
    "pp_drop": 15,
    "pp_median": 608.94,
    "pp_price": 519.9,
-   "t": "2026-12-18T11:31:04.553914+00:00",
+   "t": "2026-12-20T12:01:12.899810+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14895,5 +14895,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-20T11:31:00.578780+00:00"
+ "updated": "2026-12-20T12:01:12.899810+00:00"
 }

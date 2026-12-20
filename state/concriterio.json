@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-19T16:50:49.736246+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
-  "Tablets": "2026-12-18T19:46:12.005055+00:00",
+  "Tablets": "2026-12-20T12:01:12.899810+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
   "Videojuegos": "2026-12-18T21:45:47.990806+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T12:00:21.671786+00:00",
+ "next_at": "2026-12-20T12:30:49.773903+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4074,19 +4074,6 @@
    "title": "Xbox Mando inalámbrico Ice Breaker Special Edition Series X|S, One, PC y dispositivos habilitados para la nube",
    "v": []
   },
-  "B0FLY11LF1": {
-   "c": "Cámaras de seguridad",
-   "d": 33,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/61m7o2oOhKL._AC_UY218_.jpg",
-   "m": 965,
-   "op": 17.99,
-   "p": 11.99,
-   "s": "ofertas",
-   "t": "2026-12-06T11:31:45.249103+00:00",
-   "title": "WOLFANG Camara Vigilancia WiFi Interior 1080P, Lente Fijo,2.4G WiFi",
-   "v": []
-  },
   "B0FM3XM3BW": {
    "c": "Seguridad del hogar",
    "d": 39,
@@ -5035,6 +5022,19 @@
    "title": "Altavoz Bluetooth Ducha con 7 Luces RGB, Sonido Estéreo, Impermeable IP7",
    "v": []
   },
+  "B0HJGZQDH7": {
+   "c": "Tablets",
+   "d": 52,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71nl+Az2wXL._AC_UY218_.jpg",
+   "m": 1410,
+   "op": 229.99,
+   "p": 109.99,
+   "s": "ofertas",
+   "t": "2026-12-20T12:04:01.161035+00:00",
+   "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Allwinner A537, Widevine L1",
+   "v": []
+  },
   "B0HJPNLC2Y": {
    "c": "Proyectores",
    "d": 47,
@@ -5683,6 +5683,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0FQWJ9K15",
+   "c": "Tablets",
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/61wUOzjPk+L._AC_UL320_.jpg",
+   "n": 135,
+   "op": 539.0,
+   "p": 439.0,
+   "r": 4.6,
+   "t": "2026-12-20T12:01:12.899810+00:00",
+   "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)"
+  },
+  {
    "a": "B0C7N36SRY",
    "c": "Maquillaje",
    "e": "💄",
@@ -5727,6 +5739,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 10
+  "n": 11
  }
 }
