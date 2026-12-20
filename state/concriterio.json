@@ -59,7 +59,7 @@
   "Oficina": "2026-12-18T20:45:51.812257+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-19T11:31:00.774837+00:00",
-  "Patinetes": "2026-12-17T19:41:45.597270+00:00",
+  "Patinetes": "2026-12-20T15:31:02.822673+00:00",
   "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
   "Perfumes": "2026-12-13T08:31:04.984689+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T15:29:29.747129+00:00",
+ "next_at": "2026-12-20T15:56:25.535843+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3008,6 +3008,19 @@
    "title": "Soundcore P30i de Anker Auriculares con Cancelación de Ruido, 45h",
    "v": []
   },
+  "B0CRV1X4X1": {
+   "c": "Patinetes",
+   "d": 10,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/716dW95rZbL._AC_UL320_.jpg",
+   "m": 1417,
+   "op": 209.99,
+   "p": 189.52,
+   "s": "ambas",
+   "t": "2026-12-20T15:31:27.937457+00:00",
+   "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED",
+   "v": []
+  },
   "B0CRZ7D7FH": {
    "c": "Pádel y raqueta",
    "d": 16,
@@ -5745,6 +5758,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 17
+  "n": 18
  }
 }
