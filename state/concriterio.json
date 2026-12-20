@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T07:58:44.191723+00:00",
+ "next_at": "2026-12-20T08:28:30.077910+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -183,19 +183,6 @@
    "s": "ofertas",
    "t": "2026-12-09T07:01:52.091141+00:00",
    "title": "Pro Diver Stainless Steel Men's Automatic Watch - 40mm",
-   "v": []
-  },
-  "B000MQ7E38": {
-   "c": "Bricolaje",
-   "d": 39,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/61IVAwszaCL._AC_UL320_.jpg",
-   "m": 957,
-   "op": 16.49,
-   "p": 9.99,
-   "s": "busqueda",
-   "t": "2026-12-06T07:31:39.636307+00:00",
-   "title": "Brennenstuhl Eco-Line regleta de enchufes con 8 Tomas (regleta eléctrica con protección de Contacto Aumentada, Interruptor y Cable de 3m) Negro",
    "v": []
   },
   "B000MQHDKM": {
@@ -5074,6 +5061,21 @@
    "title": "Aspirador de Mano, 32000Pa Aspirador Coche sin Cable Motor sin Escobillas",
    "v": []
   },
+  "ae:1005005143576670": {
+   "auto": true,
+   "c": "",
+   "d": 14,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcd4d99d726c4a108e32f1cddd9ea7941.jpg",
+   "m": 1401,
+   "op": 36.22,
+   "p": 31.15,
+   "st": "ALIEXPRESS",
+   "t": "2026-12-20T08:01:10.742606+00:00",
+   "title": "Cortadora de césped eléctrica inalámbrica YOFIDRA, recortadora de césped para jardín, cortadora de 100-135 cm de longitud, herramienta eléctrica para batería Ma",
+   "u": "https://s.click.aliexpress.com/e/_c3My8pbP",
+   "v": []
+  },
   "ae:1005005310387519": {
    "auto": true,
    "c": "",
@@ -5630,10 +5632,6 @@
    "t": "2026-12-19T16:50:49.736246+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D7Q7HYBL": {
-   "t": "2026-12-19T08:01:10.073188+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
@@ -5692,13 +5690,13 @@
  ],
  "store_skip": {
   "pp:41405667926": "2026-12-19T10:01:08.202611+00:00",
-  "pp:45243451599": "2026-12-19T08:01:10.073188+00:00",
+  "pp:45243451599": "2026-12-20T08:01:10.742606+00:00",
   "pp:45956991755": "2026-12-19T17:20:53.117489+00:00",
   "pp:45992963507": "2026-12-19T13:35:39.461766+00:00",
-  "pp:46239685093": "2026-12-19T08:01:10.073188+00:00",
+  "pp:46239685052": "2026-12-20T08:01:10.742606+00:00",
+  "pp:46239685093": "2026-12-20T08:01:10.742606+00:00",
   "pp:46599138954": "2026-12-19T10:01:08.202611+00:00",
   "pp:46599140338": "2026-12-19T13:35:39.461766+00:00",
-  "pp:46599142001": "2026-12-19T08:01:10.073188+00:00",
   "pp:46599143127": "2026-12-19T10:01:08.202611+00:00",
   "pp:46599143206": "2026-12-19T17:20:53.117489+00:00"
  },
@@ -5710,6 +5708,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 2
+  "n": 3
  }
 }
