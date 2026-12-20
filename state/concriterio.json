@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-20T15:31:02.822673+00:00",
-  "Pequeño electrodoméstico": "2026-12-15T07:01:15.684514+00:00",
+  "Pequeño electrodoméstico": "2026-12-20T21:35:35.289469+00:00",
   "Perfumes": "2026-12-20T16:01:11.886706+00:00",
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-19T13:35:39.461766+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T21:35:18.360051+00:00",
+ "next_at": "2026-12-20T22:01:39.640173+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2552,6 +2552,19 @@
    "title": "Cecotec Cafetera de Goteo Programable Coffee 66 Smart Plus. 950W, Capacidad 12 Cafés, Tecnología ExtemAroma y Función AutoClean, Acabados en Acero Inox, Pantalla LCD, 1,5 L",
    "v": []
   },
+  "B0BPZSG1CX": {
+   "c": "Pequeño electrodoméstico",
+   "d": 22,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61Mic5xUUbL._AC_UL320_.jpg",
+   "m": 1430,
+   "op": 108.68,
+   "p": 84.9,
+   "s": "ambas",
+   "t": "2026-12-20T21:36:05.581126+00:00",
+   "title": "Cecotec Horno de sobremesa Bake&Toast 4600 Black Gyro, 46 L, 2000 W, 12 funciones combinables de calor, Incluye rustidor giratorio, bandeja recogemigas.",
+   "v": []
+  },
   "B0BR3M8XHK": {
    "c": "Accesorios de portátil",
    "d": 34,
@@ -3669,19 +3682,6 @@
    "s": "ambas",
    "t": "2026-12-08T10:01:35.427145+00:00",
    "title": "BOTSLAB Dash Cam Delantera y Trasera, Kit de Cableado, 64 GB",
-   "v": []
-  },
-  "B0DT4KC68Y": {
-   "c": "Droguería",
-   "d": 28,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/71TvhMofLQL._AC_UL320_.jpg",
-   "m": 984,
-   "op": 24.99,
-   "p": 17.99,
-   "s": "ofertas",
-   "t": "2026-12-06T21:16:14.380574+00:00",
-   "title": "Lenor Perlas de Perfume para la Ropa, Unstoppables Fresh 735g",
    "v": []
   },
   "B0DTK1P8MF": {
@@ -5705,18 +5705,6 @@
    "r": 4.4,
    "t": "2026-12-20T21:05:40.433728+00:00",
    "title": "HP CHP855 - Paquete de 250 folios (A4, 100 g/m²), color blanco"
-  },
-  {
-   "a": "B0F7RBVLV1",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/91o+uYr7fdL._AC_UL320_.jpg",
-   "n": 112,
-   "op": 29.99,
-   "p": 16.99,
-   "r": 4.4,
-   "t": "2026-12-20T18:05:50.267417+00:00",
-   "title": "Sillbird Solar Robot, 12 en 1 Stem Juguete Regalo para Niños 8-12 Años"
   }
  ],
  "store_skip": {
@@ -5740,6 +5728,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 29
+  "n": 30
  }
 }
