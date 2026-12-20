@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
   "Maquillaje": "2026-12-20T11:03:28.360496+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
-  "Mochilas y maletas": "2026-12-18T13:01:31.888834+00:00",
+  "Mochilas y maletas": "2026-12-20T14:31:00.724680+00:00",
   "Monitores": "2026-12-19T09:31:02.022693+00:00",
   "Muebles": "2026-12-19T17:50:50.500192+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T14:26:33.750812+00:00",
+ "next_at": "2026-12-20T14:59:32.302196+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -469,19 +469,6 @@
    "s": "ofertas",
    "t": "2026-12-09T17:02:15.464062+00:00",
    "title": "Genie 840 B - Calculadora de con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado y azul",
-   "v": []
-  },
-  "B00IOEEOCE": {
-   "c": "Perfumes",
-   "d": 19,
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/51HKQRi7E8L._AC_UL320_.jpg",
-   "m": 970,
-   "op": 27.65,
-   "p": 22.52,
-   "s": "ofertas",
-   "t": "2026-12-06T14:01:42.286206+00:00",
-   "title": "Diesel Only The Brave Eau De Toilette de hombre en Vaporizador",
    "v": []
   },
   "B00J0CRUVQ": {
@@ -1978,6 +1965,19 @@
    "s": "busqueda",
    "t": "2026-12-18T16:46:47.389484+00:00",
    "title": "Garmin Forerunner 55, Reloj inteligente para running con GPS, Planes de entrenamiento, Notificaciones y seguimiento del bienestar, Color Negro",
+   "v": []
+  },
+  "B095J4CSPC": {
+   "c": "Mochilas y maletas",
+   "d": 48,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71bzPlEoosL._AC_UL320_.jpg",
+   "m": 1415,
+   "op": 99.99,
+   "p": 51.99,
+   "s": "ofertas",
+   "t": "2026-12-20T14:31:32.391059+00:00",
+   "title": "Avengers Team, Equipaje Para Niños, Marino, 38x55x20 Cms",
    "v": []
   },
   "B095JQBK6G": {
@@ -5671,6 +5671,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B00VIM9VQ8",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/81yiu65c3YL._AC_UL320_.jpg",
+   "n": 12000,
+   "op": 60.59,
+   "p": 42.41,
+   "r": 4.4,
+   "t": "2026-12-20T14:31:00.724680+00:00",
+   "title": "Maletín para portátil con Ruedas de rápido Movimiento y Bolsillo Delantero accesible, Compatible con portátiles de hasta 15.6 Pulgadas (39.6cm), Negro"
+  },
+  {
    "a": "B0GFMN8NQW",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5693,29 +5705,17 @@
    "r": 4.6,
    "t": "2026-12-20T12:01:12.899810+00:00",
    "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)"
-  },
-  {
-   "a": "B0C7N36SRY",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/61QXUzCyONL._AC_UL320_.jpg",
-   "n": 6600,
-   "op": 6.8,
-   "p": 4.52,
-   "r": 4.5,
-   "t": "2026-12-20T11:03:28.360496+00:00",
-   "title": "Rimmel London, Lasting Finish, Base de maquillaje, 200 - Soft Beige, 30ml"
   }
  ],
  "store_skip": {
   "pp:41405667926": "2026-12-20T11:31:00.578780+00:00",
   "pp:45243451599": "2026-12-20T08:01:10.742606+00:00",
   "pp:45956991755": "2026-12-19T17:20:53.117489+00:00",
-  "pp:45992963507": "2026-12-19T13:35:39.461766+00:00",
+  "pp:45992963507": "2026-12-20T14:31:00.724680+00:00",
   "pp:46239685052": "2026-12-20T08:01:10.742606+00:00",
   "pp:46239685093": "2026-12-20T08:01:10.742606+00:00",
   "pp:46599138954": "2026-12-20T11:31:00.578780+00:00",
-  "pp:46599140338": "2026-12-19T13:35:39.461766+00:00",
+  "pp:46599140338": "2026-12-20T14:31:00.724680+00:00",
   "pp:46599142001": "2026-12-20T11:31:00.578780+00:00",
   "pp:46599143127": "2026-12-20T13:01:13.498581+00:00",
   "pp:46599143206": "2026-12-19T17:20:53.117489+00:00",
@@ -5729,6 +5729,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 15
+  "n": 16
  }
 }
