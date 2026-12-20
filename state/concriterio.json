@@ -14,7 +14,7 @@
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
   "Bricolaje": "2026-12-19T15:50:44.136723+00:00",
-  "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
+  "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
   "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
   "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T10:28:57.108587+00:00",
+ "next_at": "2026-12-20T10:57:04.132624+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -417,6 +417,19 @@
    "s": "busqueda",
    "t": "2026-12-18T17:16:43.547422+00:00",
    "title": "Brilliant 92940/75 Vessa - Lámpara de pie (bombilla E27, máx. 60 W), color cromado y blanco",
+   "v": []
+  },
+  "B00GH52TPQ": {
+   "c": "Cafeteras",
+   "d": 18,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/61Bnxx8HWgL._AC_UL320_.jpg",
+   "m": 1406,
+   "op": 79.0,
+   "p": 65.0,
+   "s": "busqueda",
+   "t": "2026-12-20T10:31:39.664352+00:00",
+   "title": "Nespresso Krups Inissia XN1005 - Cafetera monodosis de cápsulas Nespresso, 19 bares, apagado automático, color rojo",
    "v": []
   },
   "B00GSLVV7G": {
@@ -2368,19 +2381,6 @@
    "s": "ofertas",
    "t": "2026-12-16T10:01:37.272645+00:00",
    "title": "HOTO Juego de Destornillador Eléctrico 3.6V Inalámbrico, 4 N.m de Par",
-   "v": []
-  },
-  "B0BBR56P9D": {
-   "c": "Decoración navideña",
-   "d": 44,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/71qYB2K7pDL._AC_UL320_.jpg",
-   "m": 962,
-   "op": 35.99,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-12-06T10:01:34.501893+00:00",
-   "title": "Guirnaldas Luces Exterior 50M, 500 LED Cadena de Luces, Luces Exterior con 8 Modos, Impermeables Luces LED Exterior, Decoración para Navidad, Fiesta, Boda, Patio, Jardín, Festival, etc",
    "v": []
   },
   "B0BD58BZ6F": {
@@ -5666,6 +5666,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0HDYR5V4T",
+   "c": "Cafeteras",
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/81jjwp3MpTL._AC_UL320_.jpg",
+   "n": 363,
+   "op": 259.0,
+   "p": 199.99,
+   "r": 4.4,
+   "t": "2026-12-20T10:31:00.098016+00:00",
+   "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes"
+  },
+  {
    "a": "B0DZ745RCW",
    "c": "Cargadores y baterías",
    "e": "🔌",
@@ -5676,30 +5688,6 @@
    "r": 4.8,
    "t": "2026-12-20T08:31:00.507996+00:00",
    "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
-  },
-  {
-   "a": "B0CHY8WJCQ",
-   "c": "Salud",
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/61072cjwOML._AC_UL320_.jpg",
-   "n": 808,
-   "op": 25.99,
-   "p": 21.84,
-   "r": 4.3,
-   "t": "2026-12-20T07:30:59.764714+00:00",
-   "title": "HealthTree JKS50A Pulsioximetro Pediatrico para Niños, Oximetro Dedo con PI"
-  },
-  {
-   "a": "B0HKHH1DT9",
-   "c": "Proyectores",
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/71hsQL2-ruL._AC_UL320_.jpg",
-   "n": 66,
-   "op": 129.99,
-   "p": 69.99,
-   "r": 4.9,
-   "t": "2026-12-20T07:01:12.039309+00:00",
-   "title": "Mini Proyector Compatible con 4K WiFi Bluetooth y Aplicaciones Integradas"
   }
  ],
  "store_skip": {
@@ -5722,6 +5710,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 7
+  "n": 8
  }
 }
