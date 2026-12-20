@@ -1157,6 +1157,13 @@
    "title": "SHOKZ Openfit Air Auriculares Open-Ear Bluetooth Rosas",
    "via": "ean"
   },
+  "0810123673285": {
+   "a": "B0DF3B3NGL",
+   "t": "2026-12-20T04:50:30.645502+00:00",
+   "title": "COSORI Twinfry Chef Edition Freidora de Aire WiFi 10L Dual Basket + Tenacilla de Silicona",
+   "v": 3,
+   "via": "ean"
+  },
   "0810145320235": {
    "a": "",
    "t": "2026-12-12T00:50:34.183545+00:00",
@@ -7736,6 +7743,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8886419354574": {
+   "a": "B0CHWG1LDL",
+   "t": "2026-12-20T04:50:30.645502+00:00",
+   "title": "Razer Fujin - Silla gaming con malla transpirable duradera (Tecnología de inclinación sincronizada con 130 grados de reclinación, Apoyo lumbar regulable en altu",
+   "v": 3,
+   "via": "ean"
+  },
   "8886419354796": {
    "a": "B0FZVDRNK2",
    "t": "2026-11-27T16:35:45.254038+00:00",
@@ -8434,6 +8448,27 @@
      "Blackview Smartwatch, Llamadas Bluetooth, Pantalla AMOLED de 1.43 Pulgadas, SpO2/Pulsómetro/Monitor "
     ]
    }
+  },
+  "45243451548": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "COSORI Twinfry Chef Edition Freidora de Aire WiFi 10L Dual Basket + Tenacilla de Silicona",
+   "asin": "B0DF3B3NGL",
+   "disponible": true,
+   "ean": "0810123673285",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Cosori Dual Blaze TwinFry Chef Edition 2800W 10 L Negro 9 programas WiFi Freidora de aire",
+   "pista": "1606753 bytes; 20 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 19,
+   "pp_median": 196.95,
+   "pp_price": 159.95,
+   "t": "2026-12-20T04:50:30.645502+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "45243451599": {
    "ahorro_vs_amazon": 21,
@@ -9853,7 +9888,7 @@
    "veredicto": "amazon_mas_barato"
   },
   "46186025332": {
-   "ahorro_vs_amazon": -1,
+   "ahorro_vs_amazon": 6,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 27.62,
@@ -9863,14 +9898,14 @@
    "ean": "4008146024405",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 27.62 frente a 27.95",
+   "motivo": "antes 37.95 en PowerPlanet, pero en Amazon suele estar a 27.62",
    "name": "Severin 800W KG 2394 Grill de contacto",
-   "pp_drop": 26,
+   "pp_drop": 32,
    "pp_median": 37.95,
-   "pp_price": 27.95,
-   "t": "2026-12-19T11:01:24.066490+00:00",
+   "pp_price": 25.95,
+   "t": "2026-12-20T04:50:30.645502+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "46186033844": {
    "ean": "8720254405223",
@@ -14325,6 +14360,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46853995972": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 699.99,
+   "amz_title": "Razer Fujin - Silla gaming con malla transpirable duradera (Tecnología de inclinación sincronizada con 130 grados de reclinación, Apoyo lumbar regulable en altu",
+   "asin": "B0CHWG1LDL",
+   "disponible": true,
+   "ean": "8886419354574",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (699.99)",
+   "name": "Silla Gaming Razer Fujin Negro Malla Reposabrazos 3D 136kg",
+   "pp_drop": 17,
+   "pp_median": 676.95,
+   "pp_price": 559.95,
+   "t": "2026-12-20T04:50:30.645502+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46853995973": {
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
@@ -14810,14 +14865,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-20T04:35:33.586361+00:00",
+ "night_at": "2026-12-20T04:50:30.645502+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 35,
-  "oferta_real": 16,
-  "pvpr_inflado": 2,
-  "sin_precio": 5
+  "oferta_real": 17,
+  "pvpr_inflado": 3,
+  "sin_precio": 6
  },
- "updated": "2026-12-20T04:35:33.586361+00:00"
+ "updated": "2026-12-20T04:50:30.645502+00:00"
 }
