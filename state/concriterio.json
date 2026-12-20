@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-19T12:31:07.226010+00:00",
   "Altavoces": "2026-12-18T12:31:06.979495+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
-  "Audio y hi-fi": "2026-12-18T11:31:04.553914+00:00",
+  "Audio y hi-fi": "2026-12-20T14:01:12.091786+00:00",
   "Auriculares": "2026-12-18T07:31:01.056022+00:00",
   "Barras de sonido": "2026-12-20T12:31:05.168339+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T13:57:14.294664+00:00",
+ "next_at": "2026-12-20T14:26:33.750812+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4113,6 +4113,19 @@
    "title": "Smartwares Detector de Humo, Sensor de 10 Años, Pila Reemplazable de 5 Años",
    "v": []
   },
+  "B0FM8LZ89W": {
+   "c": "Audio y hi-fi",
+   "d": 27,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/71B9Cs4CtmL._AC_UL320_.jpg",
+   "m": 1414,
+   "op": 129.99,
+   "p": 94.9,
+   "s": "busqueda",
+   "t": "2026-12-20T14:01:40.561611+00:00",
+   "title": "JBL Tuner 3, Radio Portátil Dab/Dab+/FM Bluetooth, Negro",
+   "v": []
+  },
   "B0FMSHV4RD": {
    "c": "Tablets",
    "d": 32,
@@ -4241,19 +4254,6 @@
    "s": "ofertas",
    "t": "2026-12-20T09:01:49.766379+00:00",
    "title": "Bedsure Edredon Cama 150/180 Nordico - Relleno Nordico 240x260, Blanco",
-   "v": []
-  },
-  "B0FXM8PW9Y": {
-   "c": "Higiene personal",
-   "d": 27,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/71BeSOUeKnL._AC_UL320_.jpg",
-   "m": 969,
-   "op": 27.99,
-   "p": 20.57,
-   "s": "ofertas",
-   "t": "2026-12-06T13:31:33.486699+00:00",
-   "title": "Mornwell Irrigador Dental Inalámbrico, 3 Modos 6 Boquillas IPX7 300ml Verde",
    "v": []
   },
   "B0FYYGGYPZ": {
@@ -5729,6 +5729,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 14
+  "n": 15
  }
 }
