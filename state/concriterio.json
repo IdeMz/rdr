@@ -65,7 +65,7 @@
   "Periféricos": "2026-12-17T21:31:15.654540+00:00",
   "Perros": "2026-12-19T13:35:39.461766+00:00",
   "Portátiles": "2026-12-18T16:45:56.063023+00:00",
-  "Proyectores": "2026-12-18T14:01:17.607603+00:00",
+  "Proyectores": "2026-12-20T07:01:12.039309+00:00",
   "Pádel y raqueta": "2026-12-19T21:40:47.551556+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-19T22:09:40.327680+00:00",
+ "next_at": "2026-12-20T07:27:46.643115+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4541,6 +4541,19 @@
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
    "v": []
   },
+  "B0GXJRXBBG": {
+   "c": "Proyectores",
+   "d": 43,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71kz5m-tV7L._AC_UL320_.jpg",
+   "m": 1399,
+   "op": 499.99,
+   "p": 286.68,
+   "s": "ambas",
+   "t": "2026-12-20T07:01:44.989006+00:00",
+   "title": "Proyector 4K【Alto Brillo 3500ANSI/VIDAA SO más rápido/50W Dolby Audio】Proyector Netflix Incluido TV en Directo, FHD1080P, HDR10, Auto Focus/Keystone, Control por Voz, BT5.4, para Exterior/Cine en Casa",
+   "v": []
+  },
   "B0H17ZSKRY": {
    "c": "Droguería",
    "d": 40,
@@ -5650,31 +5663,19 @@
    "why": "descartada a mano"
   }
  },
- "renew_day": "2026-12-19",
+ "renew_day": "2026-12-20",
  "reserve": [
   {
-   "a": "B0DCFG91SV",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/715P8Yfac6L._AC_UL320_.jpg",
-   "n": 972,
-   "op": 59.99,
-   "p": 45.99,
-   "r": 4.4,
-   "t": "2026-12-19T21:10:43.669829+00:00",
-   "title": "EasySMX X20 Elite Mando PC Inalambrico con Hall Gatillo Conmutable 2 en 1- Hall Joystick Desmontable- Mando para PC con Botones Mecánicos- RGB Luz- 1000mAh Batería para PC/Switch/Móvil- Blanco"
-  },
-  {
-   "a": "B06X3V21XT",
-   "c": "Despensa",
-   "e": "🥫",
-   "img": "https://m.media-amazon.com/images/I/71LpWCHOTML._AC_UL320_.jpg",
-   "n": 5100,
-   "op": 10.99,
-   "p": 9.34,
-   "r": 4.2,
-   "t": "2026-12-19T20:10:46.688034+00:00",
-   "title": "PUR Gum, Chocolate y menta, Chicle con xilitol, 165 unidades (3x55)"
+   "a": "B0HKHH1DT9",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71hsQL2-ruL._AC_UL320_.jpg",
+   "n": 66,
+   "op": 129.99,
+   "p": 69.99,
+   "r": 4.9,
+   "t": "2026-12-20T07:01:12.039309+00:00",
+   "title": "Mini Proyector Compatible con 4K WiFi Bluetooth y Aplicaciones Integradas"
   }
  ],
  "store_skip": {
@@ -5696,7 +5697,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-19",
-  "n": 27
+  "day": "2026-12-20",
+  "n": 1
  }
 }

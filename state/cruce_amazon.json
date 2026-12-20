@@ -11695,7 +11695,7 @@
    "pp_drop": 27,
    "pp_median": 65.29,
    "pp_price": 47.95,
-   "t": "2026-12-18T06:50:27.407682+00:00",
+   "t": "2026-12-20T07:01:12.039309+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12044,22 +12044,22 @@
    "veredicto": "oferta_real"
   },
   "46599140338": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 15,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 130.07,
+   "amz_price": 137.87,
    "amz_title": "Dahua Technology Monitor QHD de 23,8 Pulgadas 2560 x 1440 LM24-C301B, relación 16:9, Contraste 1200:1, Tiempo de Respuesta 5 ms, frecuencia de actualización 100",
    "asin": "B0GWDT895J",
    "disponible": true,
    "ean": "6939554921513",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (130.07)",
+   "motivo": "15 % por debajo del habitual en Amazon (137.87)",
    "name": "Monitor Dahua Technology 23,8 pulgadas QHD IPS 100Hz 5ms Negro LM24-C301B",
    "pp_drop": 22,
    "pp_median": 149.96,
    "pp_price": 116.95,
-   "t": "2026-12-18T06:50:27.407682+00:00",
+   "t": "2026-12-20T07:01:12.039309+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14916,5 +14916,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-20T06:50:52.749114+00:00"
+ "updated": "2026-12-20T07:01:12.039309+00:00"
 }
