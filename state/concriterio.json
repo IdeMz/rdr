@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
-  "Decoración navideña": "2026-12-19T14:47:25.783957+00:00",
+  "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
   "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T20:32:17.271152+00:00",
+ "next_at": "2026-12-20T21:04:49.033165+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -664,6 +664,19 @@
    "s": "ofertas",
    "t": "2026-12-18T08:31:52.229821+00:00",
    "title": "Amazon Basics Toalla para Playa, Piscina, Gimnasio y Spa, 100% Algodón Rayas Cabana, 76 x 152 cm, Azul Marino, Pack de 2",
+   "v": []
+  },
+  "B016UIXWD2": {
+   "c": "Decoración navideña",
+   "d": 42,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/91mXvzqxfwL._AC_UL320_.jpg",
+   "m": 1428,
+   "op": 119.99,
+   "p": 69.99,
+   "s": "ambas",
+   "t": "2026-12-20T20:36:02.279055+00:00",
+   "title": "Yorbay 180cm Árbol de Navidad Artificial: 930 Puntas Decorado con Piñas",
    "v": []
   },
   "B017DSP0G0": {
@@ -3268,19 +3281,6 @@
    "title": "Oasser Compresor Aire Portatil Pequeño 150PSI 4000mAh",
    "v": []
   },
-  "B0D412FWZH": {
-   "c": "Videojuegos",
-   "d": 16,
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/61DJU+529XL._AC_UL320_.jpg",
-   "m": 982,
-   "op": 29.72,
-   "p": 24.99,
-   "s": "ofertas",
-   "t": "2026-12-06T20:16:25.086451+00:00",
-   "title": "Turtle Beach Recon 70 Wired Mando multiplataforma para PC, PS5, XBOX",
-   "v": []
-  },
   "B0D4MJM4MB": {
    "c": "Colchones y almohadas",
    "d": 26,
@@ -5705,30 +5705,6 @@
    "r": 4.4,
    "t": "2026-12-20T18:05:50.267417+00:00",
    "title": "Sillbird Solar Robot, 12 en 1 Stem Juguete Regalo para Niños 8-12 Años"
-  },
-  {
-   "a": "B0F979GZ8B",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/91+Q71JTVVL._AC_UL320_.jpg",
-   "n": 1400,
-   "op": 14.49,
-   "p": 9.65,
-   "r": 4.7,
-   "t": "2026-12-20T17:35:33.978710+00:00",
-   "title": "Mattel Games UNO Liars Caja de lata, 7+, 2-6 jugadores"
-  },
-  {
-   "a": "B0CCYFP62W",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/71r5EgruzPL._AC_UL320_.jpg",
-   "n": 5600,
-   "op": 36.99,
-   "p": 31.99,
-   "r": 4.5,
-   "t": "2026-12-20T17:05:54.435841+00:00",
-   "title": "Sony Altavoz Bluetooth SRS-XB100, Ligero, Compacto, Altavoz Resistente al Agua y al Polvo IP67, hasta 16 h de batería, Correa Adaptable, Negro"
   }
  ],
  "store_skip": {
@@ -5752,6 +5728,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 27
+  "n": 28
  }
 }
