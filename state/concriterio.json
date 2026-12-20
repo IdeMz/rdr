@@ -80,14 +80,14 @@
   "Tablets": "2026-12-20T12:01:12.899810+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
-  "Videojuegos": "2026-12-18T21:45:47.990806+00:00",
+  "Videojuegos": "2026-12-20T13:01:13.498581+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
   "eReaders": "2026-12-17T16:01:10.151129+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T13:00:17.717568+00:00",
+ "next_at": "2026-12-20T13:28:45.148030+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3827,6 +3827,19 @@
    "title": "Bebeconfort Ever i-Safe, Alzador Coche Niño, 76–150 cm, Full Black",
    "v": []
   },
+  "B0F49DHSHJ": {
+   "c": "Videojuegos",
+   "d": 26,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UL320_.jpg",
+   "m": 1412,
+   "op": 24.91,
+   "p": 18.32,
+   "s": "ofertas",
+   "t": "2026-12-20T13:02:10.549279+00:00",
+   "title": "Orzly Funda para Nintendo Switch 2 2026 Consola con Acolchado de Pantalla",
+   "v": []
+  },
   "B0F4JQVQ84": {
    "c": "Grandes electrodomésticos",
    "d": 26,
@@ -4215,19 +4228,6 @@
    "s": "busqueda",
    "t": "2026-12-06T13:01:39.240286+00:00",
    "title": "LG Ultragear 27G610A-B Monitor Gaming 27\" QHD (2560x1440), IPS, 200Hz, 1ms",
-   "v": []
-  },
-  "B0FWK64DB8": {
-   "c": "Nutrición deportiva",
-   "d": 20,
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/717f4IMSmRL._AC_UL320_.jpg",
-   "m": 967,
-   "op": 18.99,
-   "p": 15.19,
-   "s": "ambas",
-   "t": "2026-12-06T12:31:47.700702+00:00",
-   "title": "Gominolas de Creatina Monohidratada 4500 mg – Con Taurina, Magnesio y Vitamina C – Sin Azúcar y Veganas – Mejora la Fuerza, Energía, Recuperación y Rendimiento Muscular - 90 Gummies",
    "v": []
   },
   "B0FX4PK1DW": {
@@ -5729,7 +5729,9 @@
   "pp:46599138954": "2026-12-20T11:31:00.578780+00:00",
   "pp:46599140338": "2026-12-19T13:35:39.461766+00:00",
   "pp:46599142001": "2026-12-20T11:31:00.578780+00:00",
-  "pp:46599143206": "2026-12-19T17:20:53.117489+00:00"
+  "pp:46599143127": "2026-12-20T13:01:13.498581+00:00",
+  "pp:46599143206": "2026-12-19T17:20:53.117489+00:00",
+  "pp:46853995972": "2026-12-20T13:01:13.498581+00:00"
  },
  "summary_day": "2026-12-19",
  "tg_offset": 511048309,
@@ -5739,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 12
+  "n": 13
  }
 }
