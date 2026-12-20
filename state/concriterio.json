@@ -47,7 +47,7 @@
   "Jardín": "2026-12-19T08:31:00.706972+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
-  "Lego": "2026-12-19T07:01:10.263056+00:00",
+  "Lego": "2026-12-20T18:05:50.267417+00:00",
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
   "Maquillaje": "2026-12-20T11:03:28.360496+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T18:04:16.532290+00:00",
+ "next_at": "2026-12-20T18:34:25.701976+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4191,6 +4191,19 @@
    "title": "UBPET C31 Arenero Gatos Autolimpiable, Arenero Autolimpiable Abierto con Control por App, Desodorizador, Diseño de Doble Peine, Gran Capacidad, Arenero Automatico para Múltiples Gatos",
    "v": []
   },
+  "B0FPVT4VG6": {
+   "c": "Lego",
+   "d": 32,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71tZYM2jqWL._AC_UL320_.jpg",
+   "m": 1422,
+   "op": 27.99,
+   "p": 18.99,
+   "s": "busqueda",
+   "t": "2026-12-20T18:06:22.617513+00:00",
+   "title": "LEGO Speed Champions Coche Hiperdeportivo Bugatti Vision GT 77253",
+   "v": []
+  },
   "B0FPX9YMYV": {
    "c": "Domótica",
    "d": 24,
@@ -4890,19 +4903,6 @@
    "s": "ambas",
    "t": "2026-12-10T19:31:18.516097+00:00",
    "title": "2026 Mejorar Burever Bicicleta Estática con Pantalla LCD Táctil, Objetivos Personalizables, Bici Estática con Soporte para Mancuernas y Portavasos, Volante 15 KG, MAX 170KG",
-   "v": []
-  },
-  "B0H87W5VX2": {
-   "c": "Herramientas",
-   "d": 40,
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/71wLi7SbH7L._AC_UL320_.jpg",
-   "m": 977,
-   "op": 99.99,
-   "p": 59.84,
-   "s": "ofertas",
-   "t": "2026-12-06T18:02:22.883164+00:00",
-   "title": "Ginour 100Nm Taladro Percutor a Bateria sin escobillas, 21V Atornillador",
    "v": []
   },
   "B0H9LMXD4M": {
@@ -5638,10 +5638,6 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
-  "B0C49KB6C6": {
-   "t": "2026-12-19T17:50:50.500192+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0C4FYH4YM": {
    "t": "2026-12-20T08:31:00.507996+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5686,6 +5682,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0F7RBVLV1",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/91o+uYr7fdL._AC_UL320_.jpg",
+   "n": 112,
+   "op": 29.99,
+   "p": 16.99,
+   "r": 4.4,
+   "t": "2026-12-20T18:05:50.267417+00:00",
+   "title": "Sillbird Solar Robot, 12 en 1 Stem Juguete Regalo para Niños 8-12 Años"
+  },
+  {
    "a": "B0F979GZ8B",
    "c": "Juegos de mesa",
    "e": "🎲",
@@ -5708,18 +5716,6 @@
    "r": 4.5,
    "t": "2026-12-20T17:05:54.435841+00:00",
    "title": "Sony Altavoz Bluetooth SRS-XB100, Ligero, Compacto, Altavoz Resistente al Agua y al Polvo IP67, hasta 16 h de batería, Correa Adaptable, Negro"
-  },
-  {
-   "a": "B0DT6NDW4L",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/71ubb8eK+QL._AC_UL320_.jpg",
-   "n": 658,
-   "op": 399.99,
-   "p": 199.99,
-   "r": 4.6,
-   "t": "2026-12-20T15:01:13.334280+00:00",
-   "title": "Philips i9000 Prestige, Afeitadora Eléctrica Hombre, Máquina de Afeitar Barba en Seco y Húmedo, Tecnología SkinIQ, Base de Carga, Recargable, Estuche de Viaje, Centro de limpieza, XP9205/30"
   }
  ],
  "store_skip": {
@@ -5744,6 +5740,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 22
+  "n": 23
  }
 }
