@@ -56,7 +56,7 @@
   "Muebles": "2026-12-19T17:50:50.500192+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
-  "Oficina": "2026-12-18T20:45:51.812257+00:00",
+  "Oficina": "2026-12-20T21:05:40.433728+00:00",
   "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-20T15:31:02.822673+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T21:04:49.033165+00:00",
+ "next_at": "2026-12-20T21:35:18.360051+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -209,6 +209,19 @@
    "s": "ofertas",
    "t": "2026-12-13T16:51:29.810667+00:00",
    "title": "STABILO - lápiz de color, acuarela y cera - woody 3 in 1",
+   "v": []
+  },
+  "B000OZEY3A": {
+   "c": "Oficina",
+   "d": 29,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61dhENJ--dL._AC_UL320_.jpg",
+   "m": 1429,
+   "op": 12.59,
+   "p": 8.99,
+   "s": "busqueda",
+   "t": "2026-12-20T21:06:12.871895+00:00",
+   "title": "Double A 3613630000042 - Pack de 500 hojas papel folio, 80 gr",
    "v": []
   },
   "B000V12E2U": {
@@ -2095,19 +2108,6 @@
    "s": "ofertas",
    "t": "2026-12-08T08:31:47.034322+00:00",
    "title": "TYMO RING Cepillo Alisador Pelo, PTC 25s de Calentamiento Rápido, Revesimiento Ceramico, 5 Temperatura Regulable, 130-210 °C, Protección Antiquemaduras, Apagar Automáticamente, Rosado, 180cm",
-   "v": []
-  },
-  "B098TJ8YCW": {
-   "c": "Robots de cocina",
-   "d": 15,
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/81riFz1WIlL._AC_UL320_.jpg",
-   "m": 983,
-   "op": 43.09,
-   "p": 36.5,
-   "s": "busqueda",
-   "t": "2026-12-06T20:46:06.938769+00:00",
-   "title": "Kenwood Easy Chop, Picadora con Recipiente de 0,5L, 2 Velocidades, Cuatro Cuchillas, Anillo Antideslizante para Mayor Estabilidad, 500W, Apta para Lavavajillas, Blanca CHP61.100WH",
    "v": []
   },
   "B09B2R276Z": {
@@ -5695,6 +5695,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B00HO96PPO",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71PH1gP42VL._AC_UL320_.jpg",
+   "n": 3900,
+   "op": 14.99,
+   "p": 10.49,
+   "r": 4.4,
+   "t": "2026-12-20T21:05:40.433728+00:00",
+   "title": "HP CHP855 - Paquete de 250 folios (A4, 100 g/m²), color blanco"
+  },
+  {
    "a": "B0F7RBVLV1",
    "c": "Lego",
    "e": "🧱",
@@ -5728,6 +5740,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 28
+  "n": 29
  }
 }
