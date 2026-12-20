@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-19T16:50:49.736246+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
   "Tablets": "2026-12-18T19:46:12.005055+00:00",
-  "Televisores": "2026-12-15T16:01:19.227669+00:00",
+  "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
   "Videojuegos": "2026-12-18T21:45:47.990806+00:00",
   "Zapatillas": "2026-12-15T13:31:04.092384+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T10:00:01.120990+00:00",
+ "next_at": "2026-12-20T10:28:57.108587+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -495,19 +495,6 @@
    "s": "ofertas",
    "t": "2026-12-09T11:01:55.178190+00:00",
    "title": "ORGAINIC Proteína de Suero de Leche - Aroma Natural - Con Aminoácidos Esenciales, No Esenciales y BCAA para Ganar y Aumentar Masa Muscular - Procesado en Frío, Sin GMO - Bolsa 1000g, Cacao",
-   "v": []
-  },
-  "B00NFDPXRO": {
-   "c": "Menaje de cocina",
-   "d": 45,
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/511ZlB8AzcL._AC_UL320_.jpg",
-   "m": 961,
-   "op": 299.0,
-   "p": 164.99,
-   "s": "busqueda",
-   "t": "2026-12-06T09:31:28.136882+00:00",
-   "title": "ZWILLING Quadro Juego de ollas de 5 piezas, inducción, acero inoxidable",
    "v": []
   },
   "B00QSR9URI": {
@@ -3775,6 +3762,19 @@
    "title": "Healthtree JKS50B Pulsioxímetro de Dedo, Oximetro dedo con PI",
    "v": []
   },
+  "B0F227Q92B": {
+   "c": "Televisores",
+   "d": 19,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71UgTKuqOrL._AC_UL320_.jpg",
+   "m": 1405,
+   "op": 289.0,
+   "p": 235.0,
+   "s": "busqueda",
+   "t": "2026-12-20T10:01:40.159620+00:00",
+   "title": "LG 32LR60006LA - TV 32\" FHD (80 cm), Smart TV webOS 23, Procesador α5 AI Gen6, HDR10/HLG, Dolby Digital Plus, AI Sound, Google Assistant, Apple AirPlay, ThinQ, HDMI, USB, Bluetooth, Wi-Fi",
+   "v": []
+  },
   "B0F32LHPQV": {
    "c": "Droguería",
    "d": 37,
@@ -5722,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 6
+  "n": 7
  }
 }
