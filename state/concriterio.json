@@ -72,7 +72,7 @@
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
   "Ropa de abrigo": "2026-12-18T19:15:55.587470+00:00",
   "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
-  "Salud": "2026-12-17T09:31:03.530365+00:00",
+  "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-19T15:20:46.661772+00:00",
   "Smartwatch": "2026-12-18T16:45:56.063023+00:00",
   "Streaming y TV": "2026-12-19T16:50:49.736246+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T07:27:46.643115+00:00",
+ "next_at": "2026-12-20T07:58:44.191723+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1850,6 +1850,19 @@
    "title": "Ring Alarm Kit S | Alarma para el hogar, Vigilancia asistida opcional, Sin permanencia, Compatible con Alexa",
    "v": []
   },
+  "B08L8H6ZZ6": {
+   "c": "Salud",
+   "d": 17,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/512xt9F0WRL._AC_UL320_.jpg",
+   "m": 1400,
+   "op": 39.84,
+   "p": 32.97,
+   "s": "busqueda",
+   "t": "2026-12-20T07:31:32.110688+00:00",
+   "title": "Beurer PO 35 Pulsioxímetro, medición de la saturación de oxígeno (SpO2) y de la frecuencia cardíaca (pulso), uso indoloro, pantalla a color de fácil lectura, visualización de la frecuencia cardíaca",
+   "v": []
+  },
   "B08RYXNN6T": {
    "c": "Jardín",
    "d": 10,
@@ -3539,19 +3552,6 @@
    "s": "busqueda",
    "t": "2026-12-09T10:31:29.775828+00:00",
    "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
-   "v": []
-  },
-  "B0DQ9KDKT2": {
-   "c": "Smartwatch",
-   "d": 31,
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/61DZ9mOKb2L._AC_UL320_.jpg",
-   "m": 956,
-   "op": 89.99,
-   "p": 62.39,
-   "s": "busqueda",
-   "t": "2026-12-06T07:02:07.684466+00:00",
-   "title": "Garmin HRM-200, Monitor de frecuencia Cardiaca, Resistente al Agua, Correa Lavable a máquina, Correa Ajustable para garantizar un Ajuste Ideal, hasta 1 año de batería, Talla M-XL",
    "v": []
   },
   "B0DQLD6NT4": {
@@ -5666,6 +5666,18 @@
  "renew_day": "2026-12-20",
  "reserve": [
   {
+   "a": "B0CHY8WJCQ",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/61072cjwOML._AC_UL320_.jpg",
+   "n": 808,
+   "op": 25.99,
+   "p": 21.84,
+   "r": 4.3,
+   "t": "2026-12-20T07:30:59.764714+00:00",
+   "title": "HealthTree JKS50A Pulsioximetro Pediatrico para Niños, Oximetro Dedo con PI"
+  },
+  {
    "a": "B0HKHH1DT9",
    "c": "Proyectores",
    "e": "📽️",
@@ -5698,6 +5710,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 1
+  "n": 2
  }
 }
