@@ -769,24 +769,11 @@
    "via": "ean"
   },
   "0622356320559": {
-   "a": "",
-   "t": "2026-11-14T14:40:41.311125+00:00",
-   "v": 2,
-   "vistos": {
-    "ean": [
-     "Ninja Artisan Horno con Función Air Fry y Pizza de Exterior, Gris"
-    ],
-    "modelo": [
-     "Ninja Woodfire, Horno Eléctrico Multifunción de Exterior, 8 en 1",
-     "Ninja CREAMi Scoop & Swirl, Heladera con 2 Tarrinas de 480 ml, Plata",
-     "Ninja CREAMi Deluxe, Heladera Multifunción con 2 Tarrinas, Plateado"
-    ],
-    "nombre": [
-     "Ninja Artisan Horno con Función Air Fry y Pizza de Exterior, Gris",
-     "Ninja Woodfire, Horno Eléctrico Multifunción de Exterior, 8 en 1",
-     "VEVOR Horno de Pizza Comercial Eléctrico de Encimera de Doble Piso, Acero Inoxidable con Piedra y Ma"
-    ]
-   }
+   "a": "B0DYFB6NVL",
+   "t": "2026-12-20T04:05:48.336801+00:00",
+   "title": "Ninja Artisan Horno con Función Air Fry y Pizza de Exterior, Gris",
+   "v": 3,
+   "via": "ean"
   },
   "0622356353182": {
    "a": "",
@@ -8780,7 +8767,7 @@
    "pp_drop": 36,
    "pp_median": 939.0,
    "pp_price": 599.95,
-   "t": "2026-12-18T04:05:30.226320+00:00",
+   "t": "2026-12-20T04:05:48.336801+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9284,7 +9271,7 @@
    "pp_drop": 50,
    "pp_median": 99.0,
    "pp_price": 49.99,
-   "t": "2026-12-18T04:05:30.226320+00:00",
+   "t": "2026-12-20T04:05:48.336801+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10416,6 +10403,26 @@
    "t": "2026-12-19T05:50:31.974927+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46239685052": {
+   "ahorro_vs_amazon": 21,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 326.0,
+   "amz_title": "Ninja Artisan Horno con Función Air Fry y Pizza de Exterior, Gris",
+   "asin": "B0DYFB6NVL",
+   "disponible": true,
+   "ean": "0622356320559",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "21 % por debajo del habitual en Amazon (326.00)",
+   "name": "Horno para pizza Ninja Artisan 1760W Acero Inoxidable MO201EU",
+   "pp_drop": 26,
+   "pp_median": 344.95,
+   "pp_price": 256.96,
+   "t": "2026-12-20T04:05:48.336801+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46239685093": {
    "ahorro_vs_amazon": 33,
@@ -14736,14 +14743,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-20T03:20:28.395388+00:00",
+ "night_at": "2026-12-20T04:05:48.336801+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
-  "no_esta": 38,
+  "no_esta": 34,
   "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-20T03:20:28.395388+00:00"
+ "updated": "2026-12-20T04:05:48.336801+00:00"
 }
