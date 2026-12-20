@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-17T07:31:04.205159+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
   "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
-  "Cargadores y baterías": "2026-12-16T12:01:12.907176+00:00",
+  "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
   "Ciclismo": "2026-12-19T10:01:08.202611+00:00",
   "Climatización": "2026-12-18T15:31:20.380803+00:00",
   "Colchones y almohadas": "2026-12-14T19:15:48.954176+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-20T08:28:30.077910+00:00",
+ "next_at": "2026-12-20T08:57:20.277259+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3567,6 +3567,19 @@
    "title": "JUPPLIES Estanteria Baño sobre Inodoro (47×26×153 cm) – Mueble Baño Auxiliar de 3 Niveles de Metal con Patas Regulables y Soporte Antivuelco, Organizador para Toallas, Lavadora o WC - Blanco",
    "v": []
   },
+  "B0DRN763VK": {
+   "c": "Cargadores y baterías",
+   "d": 17,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/51HwktpdOjL._AC_UL320_.jpg",
+   "m": 1402,
+   "op": 12.49,
+   "p": 10.33,
+   "s": "busqueda",
+   "t": "2026-12-20T08:31:40.171752+00:00",
+   "title": "Cargador USB C de 20 W, 2 Paquetes de Enchufe USB C, Cargador rápido con 2 x 2 m, Cable USBC, Cargador USB rápido para iPhone17 16 15 Plus Pro MAX Samsung Galaxy iPad Huawei Xiaomi, Toma USBC",
+   "v": []
+  },
   "B0DS2B3P2B": {
    "c": "Fotografía",
    "d": 22,
@@ -5151,21 +5164,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3dLAqWD",
    "v": []
   },
-  "ae:1005007476806400": {
-   "auto": true,
-   "c": "",
-   "d": 24,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sd10a1b0a58b8430492b3b68b11bf03ffP.jpg",
-   "m": 958,
-   "op": 51.57,
-   "p": 39.19,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-06T08:01:12.424909+00:00",
-   "title": "Cámara para salpicadero de coche, 4K, con WiFi, visión nocturna, sensor G, grabación en bucle, modo de estacionamiento 24 horas, DVR para coche, cámara trasera ",
-   "u": "https://s.click.aliexpress.com/e/_c3bgqaqz",
-   "v": []
-  },
   "ae:1005007540104034": {
    "auto": true,
    "c": "",
@@ -5624,6 +5622,10 @@
    "t": "2026-12-19T17:50:50.500192+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C4FYH4YM": {
+   "t": "2026-12-20T08:31:00.507996+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CPQ4SL1Z": {
    "t": "2026-12-19T13:01:31.106907+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5663,6 +5665,18 @@
  },
  "renew_day": "2026-12-20",
  "reserve": [
+  {
+   "a": "B0DZ745RCW",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/313H9jLAH8L._AC_UL320_.jpg",
+   "n": 7400,
+   "op": 19.0,
+   "p": 16.99,
+   "r": 4.8,
+   "t": "2026-12-20T08:31:00.507996+00:00",
+   "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
+  },
   {
    "a": "B0CHY8WJCQ",
    "c": "Salud",
@@ -5708,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-20",
-  "n": 3
+  "n": 4
  }
 }
