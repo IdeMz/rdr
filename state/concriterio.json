@@ -46,7 +46,7 @@
   "Instrumentos musicales": "2026-12-20T19:59:27.760691+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
-  "Juguetes": "2026-12-17T21:01:14.026417+00:00",
+  "Juguetes": "2026-12-21T17:01:18.503056+00:00",
   "Lego": "2026-12-20T18:05:50.267417+00:00",
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
   "Maquillaje": "2026-12-20T11:03:28.360496+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T16:57:52.341104+00:00",
+ "next_at": "2026-12-21T17:27:13.462336+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -131,19 +131,6 @@
    "s": "ofertas",
    "t": "2026-12-11T18:32:37.571357+00:00",
    "title": "Pro Diver - Scuba 0073 Men's Quartz Watch - 48 mm",
-   "v": []
-  },
-  "B0009FHQO4": {
-   "c": "Oficina",
-   "d": 42,
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/617AJ1n+wtL._AC_UY218_.jpg",
-   "m": 1007,
-   "op": 30.56,
-   "p": 17.86,
-   "s": "ofertas",
-   "t": "2026-12-07T16:36:05.053358+00:00",
-   "title": "REXEL IB410086 - Calculadora de sobremesa IBICO 212 X color blanco/azul",
    "v": []
   },
   "B000CCZ7ZE": {
@@ -4359,6 +4346,19 @@
    "title": "CeraVe, Fluido Protector Invisible Hidratante SPF50, UVB + UVA, 50 ml",
    "v": []
   },
+  "B0G3X79XFL": {
+   "c": "Juguetes",
+   "d": 42,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81fPvwLux9L._AC_UL320_.jpg",
+   "m": 1454,
+   "op": 54.99,
+   "p": 31.99,
+   "s": "ofertas",
+   "t": "2026-12-21T17:01:59.270292+00:00",
+   "title": "Monster High x Wednesday Addams Muñeca en vestido negro",
+   "v": []
+  },
   "B0G4W7Q1F3": {
    "c": "Oficina",
    "d": 25,
@@ -5616,6 +5616,10 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
+  "B0B29N9D96": {
+   "t": "2026-12-21T17:01:18.503056+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BT4W9JYX": {
    "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5643,14 +5647,22 @@
   "B0F2B272RP": {
    "t": "2026-12-21T14:01:11.353294+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GK6Q2WC4": {
-   "t": "2026-12-14T16:35:37.729834+00:00",
-   "why": "descartada a mano"
   }
  },
  "renew_day": "2026-12-21",
  "reserve": [
+  {
+   "a": "B0DMWBSC31",
+   "c": "Juguetes",
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71SHka0A2ZL._AC_UL320_.jpg",
+   "n": 166,
+   "op": 24.99,
+   "p": 11.66,
+   "r": 4.8,
+   "t": "2026-12-21T17:01:18.503056+00:00",
+   "title": "Mattel, Juguete, JFG16"
+  },
   {
    "a": "B0C43BD4KZ",
    "c": "Drones",
@@ -5698,6 +5710,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 20
+  "n": 21
  }
 }
