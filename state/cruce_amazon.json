@@ -8804,11 +8804,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1425161 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1275962 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-21T16:31:24.877607+00:00",
+   "t": "2026-12-21T22:35:26.276678+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10587,11 +10587,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1838776 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1713648 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-21T16:31:24.877607+00:00",
+   "t": "2026-12-21T22:35:26.276678+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14791,28 +14791,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46951850342": {
-   "ean": "6953175761631",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Reproductor MP3 FiiO Snowsky Echo Nano Hi-Res Titanio",
-   "pp_drop": 45,
-   "pp_median": 119.0,
-   "pp_price": 64.95,
-   "t": "2026-12-07T22:05:31.039726+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Reproductor de música FiiO SNOWSKY Echo Nano Retro HiFi (Negro)",
-     "FiiO - Reproductor de música SNOWSKY Echo, nano retro, HiFi (azul cielo)",
-     "SnowSky/FiiO Echo, Mini reproductor de MP3 HiFi Bluetooth, reproducción de 15 horas, control de volu"
-    ]
-   }
-  },
   "46951850806": {
    "ean": "6941413251495",
    "lista": "candidates",
@@ -15095,7 +15073,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T06:50:30.898071+00:00",
+ "night_at": "2026-12-21T22:35:26.276678+00:00",
  "resumen": {
   "amazon_mas_barato": 15,
   "dudoso": 1,
@@ -15104,5 +15082,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-21T21:45:47.083055+00:00"
+ "updated": "2026-12-21T22:35:26.276678+00:00"
 }
