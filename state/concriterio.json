@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
   "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
-  "Deportes de equipo": "2026-12-18T08:01:13.985756+00:00",
+  "Deportes de equipo": "2026-12-21T15:31:07.451038+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
   "Droguería": "2026-12-20T20:03:15.243449+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T15:30:27.695747+00:00",
+ "next_at": "2026-12-21T15:57:46.456957+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -950,6 +950,19 @@
    "s": "ofertas",
    "t": "2026-12-07T19:08:44.604067+00:00",
    "title": "Arcos Juego de 6 Cuchillos Mondadores Acero Inoxidable 100 mm",
+   "v": []
+  },
+  "B073JZ5F8V": {
+   "c": "Deportes de equipo",
+   "d": 21,
+   "e": "⚽",
+   "img": "https://m.media-amazon.com/images/I/71mxKZJYBkL._AC_UL320_.jpg",
+   "m": 1451,
+   "op": 36.9,
+   "p": 29.04,
+   "s": "ambas",
+   "t": "2026-12-21T15:31:37.484807+00:00",
+   "title": "Chicco Canasta de Baloncesto Electrónica para Niños con Efectos de Luz y Sonido, Altura Ajustable, Pelota Incluida – Juguete Basket 123 Interactivo para Niños de 18 Meses a 5 Años",
    "v": []
   },
   "B073V1SPHP": {
@@ -3123,19 +3136,6 @@
    "s": "busqueda",
    "t": "2026-12-17T16:02:57.298373+00:00",
    "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
-   "v": []
-  },
-  "B0CXJBY3FP": {
-   "c": "Climatización",
-   "d": 32,
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/61QamH6yj0L._AC_UL320_.jpg",
-   "m": 1004,
-   "op": 24.99,
-   "p": 16.99,
-   "s": "busqueda",
-   "t": "2026-12-07T15:06:18.240685+00:00",
-   "title": "Diveblues Turbo Ventilador Portátil de Mano, Enfriamiento de Alta Velocidad 10m/s, 5 Velocidades, Batería Recargable, Hasta 12 Horas, Mini Ventilador para Viajes, Oficina, Exterior, Negro",
    "v": []
   },
   "B0CYT2KL98": {
@@ -5695,11 +5695,13 @@
  "store_skip": {
   "pp:41405667926": "2026-12-21T14:31:10.192922+00:00",
   "pp:45243451599": "2026-12-21T08:30:59.394489+00:00",
+  "pp:45956990661": "2026-12-21T15:31:07.451038+00:00",
   "pp:45956991755": "2026-12-20T19:01:35.347843+00:00",
   "pp:45956992104": "2026-12-21T07:31:03.121493+00:00",
   "pp:46239685052": "2026-12-21T08:30:59.394489+00:00",
   "pp:46239685093": "2026-12-21T08:30:59.394489+00:00",
   "pp:46599139571": "2026-12-21T07:31:03.121493+00:00",
+  "pp:46599140338": "2026-12-21T15:31:07.451038+00:00",
   "pp:46599140782": "2026-12-21T07:31:03.121493+00:00",
   "pp:46599142001": "2026-12-21T14:31:10.192922+00:00",
   "pp:46599143127": "2026-12-21T14:31:10.192922+00:00"
@@ -5712,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 17
+  "n": 18
  }
 }
