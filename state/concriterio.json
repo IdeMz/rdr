@@ -29,7 +29,7 @@
   "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
   "Deportes de equipo": "2026-12-21T15:31:07.451038+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
-  "Domótica": "2026-12-17T13:31:01.191197+00:00",
+  "Domótica": "2026-12-21T20:45:52.238302+00:00",
   "Droguería": "2026-12-20T20:03:15.243449+00:00",
   "Drones": "2026-12-21T15:01:13.683169+00:00",
   "Fitness en casa": "2026-12-21T11:31:07.413495+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T20:44:52.860067+00:00",
+ "next_at": "2026-12-21T21:14:10.652767+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1681,19 +1681,6 @@
    "title": "Gillette Blue3 Smooth Maquinillas de Afeitar Desechables Hombre, Pack de 16",
    "v": []
   },
-  "B08F7QSVMK": {
-   "c": "Higiene personal",
-   "d": 28,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/718hJTZeLzL._AC_UL320_.jpg",
-   "m": 1015,
-   "op": 12.55,
-   "p": 8.99,
-   "s": "ofertas",
-   "t": "2026-12-07T20:21:27.257727+00:00",
-   "title": "Old Spice Tomorrowland Gel de Ducha y Champú 3 en 1 para Hombre, 4x400ml",
-   "v": []
-  },
   "B08FHXNT8X": {
    "c": "Videojuegos",
    "d": 46,
@@ -1731,6 +1718,19 @@
    "s": "ofertas",
    "t": "2026-12-15T18:47:52.862846+00:00",
    "title": "Kinamy Arbol LED Decorativo, Lámpara de Mesita de Decoración con 108 Luces, Alambre de Cobre Ajustable, Decoración del Hogar, Navidad, Crea un Ambiente Romántico y Cálido",
+   "v": []
+  },
+  "B08GDC99PX": {
+   "c": "Domótica",
+   "d": 47,
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/61qtiTeGXxL._AC_UL320_.jpg",
+   "m": 1461,
+   "op": 17.99,
+   "p": 9.49,
+   "s": "ambas",
+   "t": "2026-12-21T20:46:16.748016+00:00",
+   "title": "Tapo L530E - Bombilla Inteligente WiFi, RGB Multicolor, 800lm, 8.3W, E27",
    "v": []
   },
   "B08GMD6ZGK": {
@@ -5715,6 +5715,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 27
+  "n": 28
  }
 }
