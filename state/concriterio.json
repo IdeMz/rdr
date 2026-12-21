@@ -67,7 +67,7 @@
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
   "Pádel y raqueta": "2026-12-21T12:01:18.508798+00:00",
-  "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
+  "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
   "Ropa de abrigo": "2026-12-20T10:59:37.144902+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T20:14:27.024190+00:00",
+ "next_at": "2026-12-21T20:44:52.860067+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1303,6 +1303,19 @@
    "title": "XA Pro 3d Zapatillas de Trail Running para Hombre",
    "v": []
   },
+  "B07RK6CVS3": {
+   "c": "Redes y wifi",
+   "d": 37,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61ja5OndCmL._AC_UL320_.jpg",
+   "m": 1460,
+   "op": 11.99,
+   "p": 7.59,
+   "s": "busqueda",
+   "t": "2026-12-21T20:16:35.556210+00:00",
+   "title": "Mercusys MS105G - Switch 5G, 5 Puertos, Plug and Play, sin Ventilador, RJ45",
+   "v": []
+  },
   "B07RLFCDZS": {
    "c": "Higiene personal",
    "d": 39,
@@ -1913,19 +1926,6 @@
    "s": "ofertas",
    "t": "2026-12-09T16:31:27.931529+00:00",
    "title": "Upgrade4cars Funda Volante Coche Rojo Negro Universal Poli-Piel 37-38 cm",
-   "v": []
-  },
-  "B094JRQCJF": {
-   "c": "Perfumes",
-   "d": 35,
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/51rHXAtsqGL._AC_UL320_.jpg",
-   "m": 1013,
-   "op": 15.95,
-   "p": 10.4,
-   "s": "ofertas",
-   "t": "2026-12-07T19:48:00.308186+00:00",
-   "title": "SPORTMAN - Go For It 250 ml, Colonia Hombre, Perfume Formato Spray, Eau de Toilette Natural y Masculina, Aroma Cítrico, Fragancia Fresca, Deportiva y de Larga Duración",
    "v": []
   },
   "B0953X73TP": {
@@ -2785,19 +2785,6 @@
    "s": "ambas",
    "t": "2026-12-10T07:01:42.170971+00:00",
    "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE",
-   "v": []
-  },
-  "B0CGMCLRVV": {
-   "c": "Mochilas y maletas",
-   "d": 49,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/810zlZY04fL._AC_UL320_.jpg",
-   "m": 1014,
-   "op": 220.0,
-   "p": 111.99,
-   "s": "ofertas",
-   "t": "2026-12-07T19:53:47.599273+00:00",
-   "title": "Litebeam Maleta trolley de cabina, 77 cm | Hiedra, maleta blanda ampliable, 103/111 L, 2.8 kg, con candado TSA",
    "v": []
   },
   "B0CGVWV9Z2": {
@@ -5669,6 +5656,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0FG3GVDY7",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61Td7hk40bL._AC_UY218_.jpg",
+   "n": 342,
+   "op": 34.9,
+   "p": 26.08,
+   "r": 4.6,
+   "t": "2026-12-21T20:15:53.662502+00:00",
+   "title": "Cudy 5-Puerto Gigabit PoE+ Unmanaged Switch, 4 PoE+ & 1 Uplink, 36W, GS105P"
+  },
+  {
    "a": "B09DX2MYPW",
    "c": "Organización del hogar",
    "e": "🗃️",
@@ -5691,18 +5690,6 @@
    "r": 4.5,
    "t": "2026-12-21T18:01:15.063328+00:00",
    "title": "KIEHL'S Retinol Skin-Renewing Daily Micro-Dose Treatment, suero reafirmante antiedad para una piel uniforme y juvenil, suaviza las arrugas y refina la textura de la piel"
-  },
-  {
-   "a": "B0DMWBSC31",
-   "c": "Juguetes",
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/71SHka0A2ZL._AC_UL320_.jpg",
-   "n": 166,
-   "op": 24.99,
-   "p": 11.66,
-   "r": 4.8,
-   "t": "2026-12-21T17:01:18.503056+00:00",
-   "title": "Mattel, Juguete, JFG16"
   }
  ],
  "store_skip": {
@@ -5728,6 +5715,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 26
+  "n": 27
  }
 }
