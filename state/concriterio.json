@@ -15,7 +15,7 @@
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
-  "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
+  "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
   "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
   "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T21:14:10.652767+00:00",
+ "next_at": "2026-12-21T21:45:15.349232+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -664,6 +664,19 @@
    "s": "ofertas",
    "t": "2026-12-18T08:31:52.229821+00:00",
    "title": "Amazon Basics Toalla para Playa, Piscina, Gimnasio y Spa, 100% Algodón Rayas Cabana, 76 x 152 cm, Azul Marino, Pack de 2",
+   "v": []
+  },
+  "B016IJ0YY8": {
+   "c": "Café y cápsulas",
+   "d": 36,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/81ZM5q+dmQL._AC_UL320_.jpg",
+   "m": 1462,
+   "op": 17.99,
+   "p": 11.49,
+   "s": "ofertas",
+   "t": "2026-12-21T21:16:26.578423+00:00",
+   "title": "VAHDAM Caja de Té Chai – 10 Masala Chai a Granel, Regalo de Té Navidad",
    "v": []
   },
   "B016UIXWD2": {
@@ -4593,19 +4606,6 @@
    "title": "Xiaomi Monitor Gaming Curvo 2K 34 Pulgadas,180Hz,1ms GTG,1500R,C34WQDA-RGGL",
    "v": []
   },
-  "B0GTVGR19L": {
-   "c": "Patinetes",
-   "d": 29,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/61AmC9kdx6L._AC_UL320_.jpg",
-   "m": 1016,
-   "op": 79.99,
-   "p": 56.99,
-   "s": "ambas",
-   "t": "2026-12-07T20:51:11.445586+00:00",
-   "title": "WAYPLUS Patinete urbano para niños, jóvenes y adultos a partir de 6 años",
-   "v": []
-  },
   "B0GVKDWMTF": {
    "c": "Cámaras de seguridad",
    "d": 27,
@@ -5656,6 +5656,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0C7N1F4Y1",
+   "c": "Café y cápsulas",
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/61xlP0Z9ceL._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 9.99,
+   "p": 6.98,
+   "r": 4.3,
+   "t": "2026-12-21T21:15:52.409313+00:00",
+   "title": "HANDPICK Set de Té e Infusiones – 8 Sabores, 40 Bolsitas, Té para Navidad"
+  },
+  {
    "a": "B0FG3GVDY7",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5678,18 +5690,6 @@
    "r": 4.5,
    "t": "2026-12-21T18:31:10.794356+00:00",
    "title": "Unidad de almacenaje AWTATOS, estantería de malla de 12 cubos, negro"
-  },
-  {
-   "a": "B09J1RCWQ2",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61qfcSjTOtL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 60.0,
-   "p": 29.71,
-   "r": 4.5,
-   "t": "2026-12-21T18:01:15.063328+00:00",
-   "title": "KIEHL'S Retinol Skin-Renewing Daily Micro-Dose Treatment, suero reafirmante antiedad para una piel uniforme y juvenil, suaviza las arrugas y refina la textura de la piel"
   }
  ],
  "store_skip": {
@@ -5715,6 +5715,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 28
+  "n": 29
  }
 }
