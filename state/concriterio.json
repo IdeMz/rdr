@@ -82,12 +82,12 @@
   "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
   "Videojuegos": "2026-12-20T13:01:13.498581+00:00",
   "Zapatillas": "2026-12-20T19:01:35.347843+00:00",
-  "eReaders": "2026-12-17T16:01:10.151129+00:00"
+  "eReaders": "2026-12-21T11:01:16.085320+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T10:57:51.972731+00:00",
+ "next_at": "2026-12-21T11:29:31.310616+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -534,19 +534,6 @@
    "s": "ambas",
    "t": "2026-12-12T09:01:51.103390+00:00",
    "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
-   "v": []
-  },
-  "B00U2QZVSI": {
-   "c": "Limpieza del hogar",
-   "d": 29,
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71jdo5o4ElL._AC_UL320_.jpg",
-   "m": 995,
-   "op": 2.7,
-   "p": 1.92,
-   "s": "busqueda",
-   "t": "2026-12-07T10:31:41.796322+00:00",
-   "title": "Luminia - Producto de Limpia Cristales - 750 ml",
    "v": []
   },
   "B00VP2SSFG": {
@@ -2785,6 +2772,19 @@
    "s": "ambas",
    "t": "2026-12-20T13:31:36.728755+00:00",
    "title": "ghd Max - Plancha de Pelo Profesional - Placas más anchas (42mm)",
+   "v": []
+  },
+  "B0CFPWLGF2": {
+   "c": "eReaders",
+   "d": 31,
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/51WsaPjqQTL._AC_UL320_.jpg",
+   "m": 1442,
+   "op": 224.99,
+   "p": 154.99,
+   "s": "ambas",
+   "t": "2026-12-21T11:01:49.476655+00:00",
+   "title": "Amazon Kindle Paperwhite (modelo de 2024), 16 GB, Negro | Pantalla de 7\" sin reflejos, Semanas de autonomía, Sin publicidad",
    "v": []
   },
   "B0CFW274ZS": {
@@ -5665,6 +5665,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0CZXYV8GT",
+   "c": "eReaders",
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/61DMtK4OPLL._AC_UL320_.jpg",
+   "n": 3300,
+   "op": 169.0,
+   "p": 149.0,
+   "r": 4.7,
+   "t": "2026-12-21T11:01:16.085320+00:00",
+   "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
+  },
+  {
    "a": "B0GK8TCN64",
    "c": "Jardín",
    "e": "🌱",
@@ -5687,18 +5699,6 @@
    "r": 4.5,
    "t": "2026-12-21T08:30:59.394489+00:00",
    "title": "Apexcam M80air 4K60FPS Cámara Deportiva con Bolsa Organizadora y EIS"
-  },
-  {
-   "a": "B0C9Z76RZN",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/81yeOafx-4L._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 46.99,
-   "p": 34.29,
-   "r": 4.6,
-   "t": "2026-12-21T08:01:11.677799+00:00",
-   "title": "Lampara de Pie Regulable con Control Remoto y Botones Táctiles, 18W Súper Brillanbe LED Lampara de Lectura Ajuste Lineal de Temperatura de Color y Brillo, Para Sala de Estar Dormitorio Oficina"
   }
  ],
  "store_skip": {
@@ -5725,6 +5725,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 8
+  "n": 9
  }
 }
