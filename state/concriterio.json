@@ -31,7 +31,7 @@
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-17T13:31:01.191197+00:00",
   "Droguería": "2026-12-20T20:03:15.243449+00:00",
-  "Drones": "2026-12-17T08:01:10.288594+00:00",
+  "Drones": "2026-12-21T15:01:13.683169+00:00",
   "Fitness en casa": "2026-12-21T11:31:07.413495+00:00",
   "Fotografía": "2026-12-21T08:30:59.394489+00:00",
   "Freidoras de aire": "2026-12-19T17:20:53.117489+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T14:59:56.687717+00:00",
+ "next_at": "2026-12-21T15:30:27.695747+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4165,6 +4165,19 @@
    "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
    "v": []
   },
+  "B0FPFJ8XHF": {
+   "c": "Drones",
+   "d": 18,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/81ObFMN0CTL._AC_UL320_.jpg",
+   "m": 1450,
+   "op": 49.99,
+   "p": 40.99,
+   "s": "ofertas",
+   "t": "2026-12-21T15:02:02.107461+00:00",
+   "title": "STARTRC Funda Rígida para dji Mini 5 Pro/Lito X1, Estuche Impermeable",
+   "v": []
+  },
   "B0FPVT4VG6": {
    "c": "Lego",
    "d": 32,
@@ -4760,19 +4773,6 @@
    "s": "ambas",
    "t": "2026-12-17T19:42:15.309437+00:00",
    "title": "RCB Hoverboard 8.5\" Todo Terreno, Función de App Control, Estándar de la UE- Bluetooth Integrado con Potente Motor, Monopatín Eléctrico Auto-Equilibrio, Regalo para Adolescentes y Adultos",
-   "v": []
-  },
-  "B0H448LDSH": {
-   "c": "Televisores",
-   "d": 24,
-   "e": "📺",
-   "img": "https://m.media-amazon.com/images/I/61yqtybTagL._AC_UY218_.jpg",
-   "m": 1003,
-   "op": 329.0,
-   "p": 249.0,
-   "s": "ofertas",
-   "t": "2026-12-07T14:33:29.525527+00:00",
-   "title": "XIAOMI TV 43 Pulgadas 2026, 4K UHD Smart TV Fire OS8 HDR10 L43MB-FAVEU",
    "v": []
   },
   "B0H4H1SZ8K": {
@@ -5600,20 +5600,16 @@
    "t": "2026-12-21T07:01:14.422537+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00GY1ZRA2": {
-   "t": "2026-12-20T15:01:13.334280+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B079H7JVL3": {
    "t": "2026-12-21T07:31:03.121493+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08563RK1Z": {
-   "t": "2026-12-21T07:01:14.422537+00:00",
+  "B07FTPX71F": {
+   "t": "2026-12-21T15:01:13.683169+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B086DVDWXT": {
-   "t": "2026-12-20T15:01:13.334280+00:00",
+  "B08563RK1Z": {
+   "t": "2026-12-21T07:01:14.422537+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09PV7LM3T": {
@@ -5622,10 +5618,6 @@
   },
   "B0BT4W9JYX": {
    "t": "2026-12-21T12:01:18.508798+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CLDC7XHF": {
-   "t": "2026-12-20T15:01:13.334280+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CNWH1K6H": {
@@ -5640,17 +5632,9 @@
    "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DNMM4JTX": {
-   "t": "2026-12-20T15:01:13.334280+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DNTTDKKB": {
    "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DTTNGTP7": {
-   "t": "2026-12-14T14:45:46.039229+00:00",
-   "why": "descartada a mano"
   },
   "B0DX2M3JYY": {
    "t": "2026-12-21T12:01:18.508798+00:00",
@@ -5671,6 +5655,18 @@
  },
  "renew_day": "2026-12-21",
  "reserve": [
+  {
+   "a": "B0C43BD4KZ",
+   "c": "Drones",
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/81KNZFCS7RL._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 48.99,
+   "p": 42.0,
+   "r": 4.2,
+   "t": "2026-12-21T15:01:13.683169+00:00",
+   "title": "Mini Drone para Niños con Camara 1080P, Drone Quadcopter con Luces, RC Helicopteros con Vuelo Automático,Modo sin Cabeza,3D Flip y 3 Baterías,Quadcopter Regalo para Niños y Principiantes"
+  },
   {
    "a": "B0CQMZNTMR",
    "c": "Muebles",
@@ -5716,6 +5712,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 16
+  "n": 17
  }
 }

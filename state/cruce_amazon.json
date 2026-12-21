@@ -8814,24 +8814,25 @@
    "veredicto": "sin_precio"
   },
   "45423057239": {
-   "ahorro_vs_amazon": 19,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 92.3,
+   "amz_price": null,
    "amz_title": "Ninja, Freidora de Aire, 6,2L, Cajón Familiar, Antiadherente, Negro",
    "asin": "B0G931B3RP",
    "disponible": true,
    "ean": "0622356354950",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (92.30)",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja AF170EU 6,2L 2000W 4 en 1 Freidora de aire",
+   "pista": "2228332 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 92.99,
    "pp_price": 74.95,
-   "t": "2026-12-19T13:35:39.461766+00:00",
+   "t": "2026-12-21T15:01:13.683169+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "sin_precio"
   },
   "45454760641": {
    "ean": "8806097942566",
@@ -10154,7 +10155,7 @@
    "pp_drop": 17,
    "pp_median": 147.95,
    "pp_price": 122.95,
-   "t": "2026-12-19T14:51:17.199893+00:00",
+   "t": "2026-12-21T15:01:13.683169+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15100,9 +15101,9 @@
   "amazon_mas_barato": 15,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 19,
+  "oferta_real": 18,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-21T14:31:10.192922+00:00"
+ "updated": "2026-12-21T15:01:13.683169+00:00"
 }
