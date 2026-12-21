@@ -12551,7 +12551,7 @@
    "pp_drop": 24,
    "pp_median": 199.99,
    "pp_price": 152.94,
-   "t": "2026-12-19T06:05:33.644881+00:00",
+   "t": "2026-12-21T06:20:30.314700+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12888,22 +12888,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46599142001": {
-   "ahorro_vs_amazon": 18,
+   "ahorro_vs_amazon": 16,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 115.0,
+   "amz_price": 112.27,
    "amz_title": "Ariete 2953, Party Time Máquina de palomitas XL, 310 W, 2.4 l, cesta antiadherente con pala mezcladora, Inoxidable/Plastico, Rojo",
    "asin": "B01MDMBH2K",
    "disponible": true,
    "ean": "8003705114111",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (115.00)",
+   "motivo": "16 % por debajo del habitual en Amazon (112.27)",
    "name": "Ariete Pop Corn XL Party Time 2953 2,4L 310W Rojo/Blanco Máquina de palomitas",
    "pp_drop": 28,
    "pp_median": 130.95,
    "pp_price": 93.94,
-   "t": "2026-12-19T06:05:33.644881+00:00",
+   "t": "2026-12-21T06:20:30.314700+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13114,7 +13114,7 @@
    "pp_drop": 25,
    "pp_median": 154.99,
    "pp_price": 115.95,
-   "t": "2026-12-19T06:05:33.644881+00:00",
+   "t": "2026-12-21T06:20:30.314700+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15096,7 +15096,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T05:50:26.500628+00:00",
+ "night_at": "2026-12-21T06:20:30.314700+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 1,
@@ -15105,5 +15105,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-21T05:50:26.500628+00:00"
+ "updated": "2026-12-21T06:20:30.314700+00:00"
 }
