@@ -87,20 +87,6 @@
  "manual": {},
  "manual_queue": [
   {
-   "a": "B0G6CZ9MFT",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/51FU7cRHe4L._AC_SL1500_.jpg",
-   "m": 1716,
-   "n": 163,
-   "op": 26.59,
-   "p": 15.98,
-   "q": "2026-12-21T08:52:31.538784+00:00",
-   "r": 4.6,
-   "t": "2026-12-21T08:50:50.241827+00:00",
-   "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB"
-  },
-  {
    "a": "B07MM4V7NR",
    "c": "",
    "e": "",
@@ -116,7 +102,7 @@
   }
  ],
  "manual_todo": [],
- "next_at": "2026-12-21T09:27:37.938854+00:00",
+ "next_at": "2026-12-21T09:58:15.524934+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1981,19 +1967,6 @@
    "s": "ofertas",
    "t": "2026-12-11T07:31:33.327670+00:00",
    "title": "Oreunik Mochila Militar 45L Impermeable Táctica Mochila Molle Mochilas Gran Paquete de Asalto para Senderismo al aire libre, Camping, Senderismo, etc. (Negro)",
-   "v": []
-  },
-  "B08ZK3SLN8": {
-   "c": "Redes y wifi",
-   "d": 45,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/31DJulWWMbL._AC_UY218_.jpg",
-   "m": 992,
-   "op": 329.99,
-   "p": 179.99,
-   "s": "ofertas",
-   "t": "2026-12-07T09:01:51.620300+00:00",
-   "title": "Router wifi de malla eero 6+ de Amazon | Con Ethernet de 1 Gb/s, 420 m2 de cobertura y capacidad para conectar más de 75 dispositivos | pack de 3, modelo de 2022",
    "v": []
   },
   "B08ZXNWRVJ": {
@@ -4414,6 +4387,19 @@
    "title": "Aspiradora sin Cable 55KPa/650W/70Min(ECO), Aspiradora Escoba Vertical Potente con Cepillo para Colchón, Manguera 1M, Cepillo Anti-Enredo con Luz, Modo Automático, Carga Pared, Coche/Suelos/Alfombras",
    "v": []
   },
+  "B0G6CZ9MFT": {
+   "c": "",
+   "d": 40,
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/51FU7cRHe4L._AC_SL1500_.jpg",
+   "m": 1438,
+   "manual": true,
+   "op": 26.59,
+   "p": 15.98,
+   "t": "2026-12-21T09:30:08.669476+00:00",
+   "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB",
+   "v": []
+  },
   "B0G6ZX2MLQ": {
    "c": "Perros",
    "d": 28,
@@ -5755,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 5
+  "n": 6
  }
 }
