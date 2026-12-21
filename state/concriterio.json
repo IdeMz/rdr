@@ -57,7 +57,7 @@
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-20T21:05:40.433728+00:00",
-  "Organización del hogar": "2026-12-17T16:35:37.648797+00:00",
+  "Organización del hogar": "2026-12-21T18:31:10.794356+00:00",
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-20T15:31:02.822673+00:00",
   "Pequeño electrodoméstico": "2026-12-20T21:35:35.289469+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T18:26:58.388011+00:00",
+ "next_at": "2026-12-21T19:00:34.229397+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1223,19 +1223,6 @@
    "s": "ofertas",
    "t": "2026-12-19T10:01:37.772163+00:00",
    "title": "Guantes Gimnasio, para Hombre y Mujer, los Mejores Guantes Gym para Levantamiento de Pesas, Ciclismo, Gimnasio, Entrenamiento, Transpirable y Ajustado",
-   "v": []
-  },
-  "B07L8VZ9S8": {
-   "c": "Colchones y almohadas",
-   "d": 30,
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/71YQVdAHTxL._AC_UL320_.jpg",
-   "m": 1010,
-   "op": 59.93,
-   "p": 41.95,
-   "s": "ofertas",
-   "t": "2026-12-07T18:06:13.262305+00:00",
-   "title": "Amazon Basics Colchón de Espuma viscoelástica Topper con memoria con Funda removible y lavable, 80 x 190 cm, 4 cm, Blanco",
    "v": []
   },
   "B07M63LBWP": {
@@ -4113,6 +4100,19 @@
    "title": "HUANUO Escritorio Elevable Eléctrico 80x48cm, 4 Memorias, Oficina",
    "v": []
   },
+  "B0FKG8G3X9": {
+   "c": "Organización del hogar",
+   "d": 40,
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/61W3K9kUsmL._AC_UL320_.jpg",
+   "m": 1457,
+   "op": 55.99,
+   "p": 33.49,
+   "s": "ofertas",
+   "t": "2026-12-21T18:32:02.083520+00:00",
+   "title": "IBUYKE Librería Giratoria de 4 Niveles,Estanteria Madera,Marrón TBC004H",
+   "v": []
+  },
   "B0FKGVK6KK": {
    "c": "Gaming",
    "d": 30,
@@ -5665,6 +5665,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B09DX2MYPW",
+   "c": "Organización del hogar",
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/81M0kKp1Z3L._AC_UL320_.jpg",
+   "n": 3000,
+   "op": 40.99,
+   "p": 31.99,
+   "r": 4.5,
+   "t": "2026-12-21T18:31:10.794356+00:00",
+   "title": "Unidad de almacenaje AWTATOS, estantería de malla de 12 cubos, negro"
+  },
+  {
    "a": "B09J1RCWQ2",
    "c": "Cuidado de la piel",
    "e": "🧴",
@@ -5711,6 +5723,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 23
+  "n": 24
  }
 }
