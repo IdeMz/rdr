@@ -75,7 +75,7 @@
   "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-21T07:01:14.422537+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
-  "Streaming y TV": "2026-12-19T16:50:49.736246+00:00",
+  "Streaming y TV": "2026-12-21T16:31:24.877607+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
   "Tablets": "2026-12-20T12:01:12.899810+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T16:29:16.360550+00:00",
+ "next_at": "2026-12-21T16:57:52.341104+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -549,19 +549,6 @@
    "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
    "v": []
   },
-  "B00VP2SSFG": {
-   "c": "Maquillaje",
-   "d": 32,
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/61gzI9jzA9L._AC_UL320_.jpg",
-   "m": 1006,
-   "op": 9.9,
-   "p": 6.75,
-   "s": "busqueda",
-   "t": "2026-12-07T16:07:00.213389+00:00",
-   "title": "Maybelline New York Lash Sensational Máscara de Pestañas Volumen, Negro",
-   "v": []
-  },
   "B00WN2BY7G": {
    "c": "Cuidado del cabello",
    "d": 37,
@@ -586,6 +573,19 @@
    "s": "ofertas",
    "t": "2026-12-14T10:16:35.707425+00:00",
    "title": "Naty Toallitas para Recién Nacidos y Bebés, 98% Agua, 168 uds (3 pqtes)",
+   "v": []
+  },
+  "B00XUARRLW": {
+   "c": "Streaming y TV",
+   "d": 29,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/61ZcQ7adImL._AC_UL320_.jpg",
+   "m": 1453,
+   "op": 19.99,
+   "p": 14.16,
+   "s": "ambas",
+   "t": "2026-12-21T16:31:50.555147+00:00",
+   "title": "suptek Soporte de Pared para TV y Monitor, Brazo Articulado de 15 a 32 Pulgadas y hasta 13 kg, Giro e Inclinación, VESA 75x75/100x100 mm - MA2720",
    "v": []
   },
   "B00XVN7T70": {
@@ -5647,10 +5647,6 @@
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
    "why": "descartada a mano"
-  },
-  "B0HJ5RJQCD": {
-   "t": "2026-12-20T16:05:00.366302+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-21",
@@ -5678,18 +5674,6 @@
    "r": 4.4,
    "t": "2026-12-21T14:31:10.192922+00:00",
    "title": "eSituro Escritorio con Estanterías, 6 Estantes, 120x63x111 cm, Blanco"
-  },
-  {
-   "a": "B0CF25VZ2F",
-   "c": "Bricolaje",
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/61y5YsCxlrL._AC_UL320_.jpg",
-   "n": 6300,
-   "op": 75.99,
-   "p": 65.15,
-   "r": 4.8,
-   "t": "2026-12-21T13:31:21.891012+00:00",
-   "title": "BONTEC Escaleras Plegables de 4 Escalones, Capacidad de 150KG con Pedales Antideslizantes Anchos, Taburete de Mano de Acero, Manubrio de Esponja, Uso en Interiores y Exteriores, Negro"
   }
  ],
  "store_skip": {
@@ -5714,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 19
+  "n": 20
  }
 }
