@@ -8,7 +8,7 @@
   "Altavoces": "2026-12-20T17:05:54.435841+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-20T14:01:12.091786+00:00",
-  "Auriculares": "2026-12-18T07:31:01.056022+00:00",
+  "Auriculares": "2026-12-21T12:01:18.508798+00:00",
   "Barras de sonido": "2026-12-20T12:31:05.168339+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
@@ -66,7 +66,7 @@
   "Perros": "2026-12-19T13:35:39.461766+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
-  "Pádel y raqueta": "2026-12-19T21:40:47.551556+00:00",
+  "Pádel y raqueta": "2026-12-21T12:01:18.508798+00:00",
   "Redes y wifi": "2026-12-16T14:58:16.039466+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T11:57:05.751184+00:00",
+ "next_at": "2026-12-21T12:27:48.949283+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4996,6 +4996,19 @@
    "title": "Cámara Digital 4K 64 MP, Cámara Compacta con Autofoco y Zoom 16x Negro",
    "v": []
   },
+  "B0HDCKNKJK": {
+   "c": "Auriculares",
+   "d": 40,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/41WW7cDZ5iL._AC_UY218_.jpg",
+   "m": 1444,
+   "op": 49.99,
+   "p": 29.99,
+   "s": "ofertas",
+   "t": "2026-12-21T12:02:20.450748+00:00",
+   "title": "Baseus Bass BC2 Auriculares Abiertos, Auriculares de Clip",
+   "v": []
+  },
   "B0HDRZZGVJ": {
    "c": "Drones",
    "d": 53,
@@ -5085,19 +5098,6 @@
    "s": "ambas",
    "t": "2026-12-08T13:41:15.011291+00:00",
    "title": "Proyector 4K【SO Inteligente 2027 | 1080P Nativo |800 ANSI】Proyector Portátil Control de Voz y App,Calibración Visual IA,Auto Focus/Keystone,soporte135°,ExteriorWiFi 6 BT bidireccional 5.4,Zoom 60-100%",
-   "v": []
-  },
-  "B0HMZNWPWW": {
-   "c": "Accesorios de móvil",
-   "d": 37,
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71tLZ-8I-+L._AC_UL320_.jpg",
-   "m": 997,
-   "op": 19.99,
-   "p": 12.63,
-   "s": "ofertas",
-   "t": "2026-12-07T11:31:23.581127+00:00",
-   "title": "MoKo 3 Piezas Protector Pantalla para 7\" Kindle Paperwhite & Colorsoft 2026",
    "v": []
   },
   "B0HNV8L14W": {
@@ -5633,21 +5633,41 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
+  "B0BT4W9JYX": {
+   "t": "2026-12-21T12:01:18.508798+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CLDC7XHF": {
    "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CNWH1K6H": {
+   "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGKSS989": {
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
   },
+  "B0DHL7WWMQ": {
+   "t": "2026-12-21T12:01:18.508798+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DNMM4JTX": {
    "t": "2026-12-20T15:01:13.334280+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DNTTDKKB": {
+   "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DTTNGTP7": {
    "t": "2026-12-14T14:45:46.039229+00:00",
    "why": "descartada a mano"
+  },
+  "B0DX2M3JYY": {
+   "t": "2026-12-21T12:01:18.508798+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GK6Q2WC4": {
    "t": "2026-12-14T16:35:37.729834+00:00",
@@ -5721,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 10
+  "n": 11
  }
 }
