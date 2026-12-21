@@ -84,21 +84,7 @@
   "Zapatillas": "2026-12-20T19:01:35.347843+00:00",
   "eReaders": "2026-12-17T16:01:10.151129+00:00"
  },
- "manual": {
-  "B07MM4V7NR": {
-   "a": "B07MM4V7NR",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71y7HsMxOaL._AC_SL1500_.jpg",
-   "m": 1719,
-   "n": 10731,
-   "op": 99.99,
-   "p": 56.0,
-   "r": 4.6,
-   "t": "2026-12-21T08:52:48.300307+00:00",
-   "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p"
-  }
- },
+ "manual": {},
  "manual_queue": [
   {
    "a": "B0FMSHV4RD",
@@ -127,6 +113,20 @@
    "r": 4.6,
    "t": "2026-12-21T08:50:50.241827+00:00",
    "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB"
+  },
+  {
+   "a": "B07MM4V7NR",
+   "c": "",
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/71y7HsMxOaL._AC_SL1500_.jpg",
+   "m": 1719,
+   "n": 10731,
+   "op": 99.99,
+   "p": 56.0,
+   "q": "2026-12-21T08:56:51.635909+00:00",
+   "r": 4.6,
+   "t": "2026-12-21T08:52:48.300307+00:00",
+   "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p"
   }
  ],
  "manual_todo": [],
@@ -5779,7 +5779,7 @@
   "pp:46853995972": "2026-12-20T13:01:13.498581+00:00"
  },
  "summary_day": "2026-12-20",
- "tg_offset": 511048340,
+ "tg_offset": 511048341,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
