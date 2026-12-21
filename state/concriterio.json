@@ -13,7 +13,7 @@
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
-  "Bricolaje": "2026-12-19T15:50:44.136723+00:00",
+  "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
   "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T13:30:47.157593+00:00",
+ "next_at": "2026-12-21T13:58:08.909400+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -521,6 +521,19 @@
    "s": "ofertas",
    "t": "2026-12-19T11:31:37.785201+00:00",
    "title": "Amazon Basics Cuaderno legal de rayas anchas de 21.6 x 29.8cm, 50 Unidad, Paquete de 12, Letras, Blanco",
+   "v": []
+  },
+  "B00QTJ9D4A": {
+   "c": "Bricolaje",
+   "d": 17,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/61VLnz-i7nL._AC_UL320_.jpg",
+   "m": 1447,
+   "op": 56.24,
+   "p": 46.94,
+   "s": "busqueda",
+   "t": "2026-12-21T13:31:56.557611+00:00",
+   "title": "Home Vida Escalera de 4 peldaños, acero resistente, plegable, portátil con alfombrilla antideslizante",
    "v": []
   },
   "B00SB0N878": {
@@ -1457,19 +1470,6 @@
    "s": "ambas",
    "t": "2026-12-10T11:31:30.756940+00:00",
    "title": "BaByliss Plancha de Pelo Super Smooth - Tecnología iónica anti frizz, Alfombrilla térmica, Placas de cerámica para peinados ultrasuaves, Calentamiento rápido, 6 ajustes de 140°C a 235°C, ST393E",
-   "v": []
-  },
-  "B07WC1846W": {
-   "c": "Bricolaje",
-   "d": 30,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/61yK0gLG3kL._AC_UL320_.jpg",
-   "m": 1000,
-   "op": 53.84,
-   "p": 37.69,
-   "s": "ofertas",
-   "t": "2026-12-07T13:01:52.866730+00:00",
-   "title": "Amazon Basics Juego de herramientas para el hogar, 65 Unidad, Negro",
    "v": []
   },
   "B07X56BRZV": {
@@ -5681,6 +5681,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0CF25VZ2F",
+   "c": "Bricolaje",
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/61y5YsCxlrL._AC_UL320_.jpg",
+   "n": 6300,
+   "op": 75.99,
+   "p": 65.15,
+   "r": 4.8,
+   "t": "2026-12-21T13:31:21.891012+00:00",
+   "title": "BONTEC Escaleras Plegables de 4 Escalones, Capacidad de 150KG con Pedales Antideslizantes Anchos, Taburete de Mano de Acero, Manubrio de Esponja, Uso en Interiores y Exteriores, Negro"
+  },
+  {
    "a": "B0BYFRBG53",
    "c": "Fitness en casa",
    "e": "🏋️",
@@ -5703,18 +5715,6 @@
    "r": 4.7,
    "t": "2026-12-21T11:01:16.085320+00:00",
    "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
-  },
-  {
-   "a": "B0GK8TCN64",
-   "c": "Jardín",
-   "e": "🌱",
-   "img": "https://m.media-amazon.com/images/I/81346H7x7TL._AC_UY218_.jpg",
-   "n": 1000,
-   "op": 59.99,
-   "p": 47.49,
-   "r": 4.3,
-   "t": "2026-12-21T10:31:03.515064+00:00",
-   "title": "Leebein Cepillo Eléctrico para Barbacoa, 2026 Cepillo Electrico Limpieza Hogar 3 Velocidades & Ángulo Ajustable con 3 Cabezas, 150 Min de Autonomía, Resistente al Agua y Altas Temperaturas"
   }
  ],
  "store_skip": {
@@ -5741,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 13
+  "n": 14
  }
 }
