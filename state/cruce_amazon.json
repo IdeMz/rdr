@@ -4378,6 +4378,13 @@
     ]
    }
   },
+  "5903796012491": {
+   "a": "B0BZJYVB17",
+   "t": "2026-12-21T04:35:29.972058+00:00",
+   "title": "Biurko gamingowe Huzaro Hero 1.6 White",
+   "v": 3,
+   "via": "ean"
+  },
   "5904238486054": {
    "a": "",
    "t": "2026-12-03T13:01:13.764563+00:00",
@@ -8557,19 +8564,19 @@
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2448.52,
+   "amz_price": 2448.62,
    "amz_title": "G.skill Trident Z5 Royal Neo Ddr5 32 Gb Ram 6000 Mt/s Cl28 Dimm Gold",
    "asin": "B0F2J1QT92",
    "disponible": true,
    "ean": "4713294236746",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (2448.52)",
+   "motivo": "21 % por debajo del habitual en Amazon (2448.62)",
    "name": "G.Skill Trident Z5 Royal Neo DDR5 32GB 2x16GB 6000MHz CL28 DIMM RGB Memoria RAM",
    "pp_drop": 18,
    "pp_median": 2358.96,
    "pp_price": 1929.95,
-   "t": "2026-12-19T04:35:24.683855+00:00",
+   "t": "2026-12-21T04:35:29.972058+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9316,7 +9323,7 @@
    "pp_drop": 27,
    "pp_median": 241.95,
    "pp_price": 176.95,
-   "t": "2026-12-19T04:35:24.683855+00:00",
+   "t": "2026-12-21T04:35:29.972058+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9339,6 +9346,26 @@
    "t": "2026-12-17T04:50:24.403049+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "45956992104": {
+   "ahorro_vs_amazon": 51,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 108.94,
+   "amz_title": "Biurko gamingowe Huzaro Hero 1.6 White",
+   "asin": "B0BZJYVB17",
+   "disponible": true,
+   "ean": "5903796012491",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "51 % por debajo del habitual en Amazon (108.94)",
+   "name": "Huzaro Hero 1.6 MDF Carbon Flex 120x60cm Blanco Mesa gaming",
+   "pp_drop": 34,
+   "pp_median": 79.94,
+   "pp_price": 52.95,
+   "t": "2026-12-21T04:35:29.972058+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45992962773": {
    "ahorro_vs_amazon": 17,
@@ -14940,14 +14967,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T04:20:34.702791+00:00",
+ "night_at": "2026-12-21T04:35:29.972058+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 15,
+  "oferta_real": 16,
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-21T04:20:34.702791+00:00"
+ "updated": "2026-12-21T04:35:29.972058+00:00"
 }
