@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-19T13:01:31.106907+00:00",
   "Higiene personal": "2026-12-19T17:50:50.500192+00:00",
-  "Iluminación": "2026-12-18T17:15:52.297652+00:00",
+  "Iluminación": "2026-12-21T08:01:11.677799+00:00",
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
   "Instrumentos musicales": "2026-12-20T19:59:27.760691+00:00",
   "Jardín": "2026-12-19T08:31:00.706972+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T07:56:45.952742+00:00",
+ "next_at": "2026-12-21T08:29:19.345164+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4022,6 +4022,19 @@
    "title": "Govee Christmas Sparkle String Lights 30M, Control por Aplicación con Alexa",
    "v": []
   },
+  "B0FDKRQ6GL": {
+   "c": "Iluminación",
+   "d": 32,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/61VcGdH+etL._AC_UL320_.jpg",
+   "m": 1435,
+   "op": 31.99,
+   "p": 21.84,
+   "s": "ambas",
+   "t": "2026-12-21T08:01:46.230748+00:00",
+   "title": "2 Unidades Lámparas de Mesa de Metal para Interior y Exterior",
+   "v": []
+  },
   "B0FDQT2KFR": {
    "c": "Droguería",
    "d": 48,
@@ -5231,21 +5244,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3NV0WTJ",
    "v": []
   },
-  "ae:1005008077458765": {
-   "auto": true,
-   "c": "",
-   "d": 24,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S4c914b08731948e5aa1d7d6df7480e4bW.jpg",
-   "m": 990,
-   "op": 51.3,
-   "p": 38.99,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-07T08:01:07.250375+00:00",
-   "title": "MOC Lord Rings película The Fell Beast Torre mágica con luces Led Castillo de fortaleza mágica ensamblar colección ladrillos modelo juguetes regalo",
-   "u": "https://s.click.aliexpress.com/e/_c3iWlHxP",
-   "v": []
-  },
   "ae:1005008660202641": {
    "auto": true,
    "c": "",
@@ -5682,7 +5680,20 @@
   }
  },
  "renew_day": "2026-12-21",
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0C9Z76RZN",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/81yeOafx-4L._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 46.99,
+   "p": 34.29,
+   "r": 4.6,
+   "t": "2026-12-21T08:01:11.677799+00:00",
+   "title": "Lampara de Pie Regulable con Control Remoto y Botones Táctiles, 18W Súper Brillanbe LED Lampara de Lectura Ajuste Lineal de Temperatura de Color y Brillo, Para Sala de Estar Dormitorio Oficina"
+  }
+ ],
  "store_skip": {
   "pp:41405667926": "2026-12-20T11:31:00.578780+00:00",
   "pp:45243451599": "2026-12-20T08:01:10.742606+00:00",
@@ -5707,6 +5718,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 2
+  "n": 3
  }
 }
