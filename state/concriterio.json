@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
   "Tablets": "2026-12-20T12:01:12.899810+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
-  "Textil hogar": "2026-12-18T08:31:14.880364+00:00",
+  "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-20T13:01:13.498581+00:00",
   "Zapatillas": "2026-12-20T19:01:35.347843+00:00",
   "eReaders": "2026-12-21T11:01:16.085320+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T12:27:48.949283+00:00",
+ "next_at": "2026-12-21T12:57:49.736166+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -872,6 +872,19 @@
    "s": "ofertas",
    "t": "2026-12-15T09:06:12.420175+00:00",
    "title": "ELEGOO Placa controladora Mega 2560 R3 Compatible con Arduino (versión Negra)",
+   "v": []
+  },
+  "B06Y5KVZXR": {
+   "c": "Textil hogar",
+   "d": 32,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/91zQw0Fmf3L._AC_UL320_.jpg",
+   "m": 1445,
+   "op": 11.6,
+   "p": 7.9,
+   "s": "ofertas",
+   "t": "2026-12-21T12:31:30.262895+00:00",
+   "title": "Gabel Uomo - Juego de Toallas, Color Azul eléctrico, 100 x 60 cm",
    "v": []
   },
   "B071CK7FKF": {
@@ -3996,19 +4009,6 @@
    "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-N1650SI, Negro",
    "v": []
   },
-  "B0FBWBVF71": {
-   "c": "Decoración navideña",
-   "d": 47,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/81LD53u6MoL._AC_UL320_.jpg",
-   "m": 998,
-   "op": 169.99,
-   "p": 89.99,
-   "s": "busqueda",
-   "t": "2026-12-07T12:01:46.632135+00:00",
-   "title": "Govee Christmas Sparkle String Lights 30M, Control por Aplicación con Alexa",
-   "v": []
-  },
   "B0FDKRQ6GL": {
    "c": "Iluminación",
    "d": 32,
@@ -5741,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 11
+  "n": 12
  }
 }
