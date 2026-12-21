@@ -20,7 +20,7 @@
   "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
   "Climatización": "2026-12-20T19:31:09.028165+00:00",
-  "Colchones y almohadas": "2026-12-20T09:01:22.372093+00:00",
+  "Colchones y almohadas": "2026-12-21T21:45:47.083055+00:00",
   "Componentes PC": "2026-12-20T16:35:40.752274+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
   "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T21:45:15.349232+00:00",
+ "next_at": "2026-12-21T22:14:36.696818+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1991,6 +1991,19 @@
    "s": "busqueda",
    "t": "2026-12-12T08:01:39.897602+00:00",
    "title": "Pulsioxímetro de Dedo FARMAQO con App Bluetooth iOS Android – Medidor de Oxígeno en Sangre SpO2 y Pulso, Índice de Perfusión, Pantalla OLED, Oxímetro Profesional Certificado CE con Alarma y Funda",
+   "v": []
+  },
+  "B095VBGJPP": {
+   "c": "Colchones y almohadas",
+   "d": 26,
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/71Smh6me7CL._AC_UL320_.jpg",
+   "m": 1463,
+   "op": 34.9,
+   "p": 25.77,
+   "s": "ofertas",
+   "t": "2026-12-21T21:46:18.902133+00:00",
+   "title": "Linenspa Edredón nórdico de microfibra – relleno nórdico 4 estaciones – ultra suave – Edredon Cama 90 (155 x 220 cm), Blanco",
    "v": []
   },
   "B097JSTC99": {
@@ -5458,21 +5471,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45154019882&a=3134713&m=77138",
    "v": []
   },
-  "pp:45185399949": {
-   "auto": true,
-   "c": "",
-   "d": 55,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/marshall_emberton_ii_altavoz_bluetooth_negro_01_l_sf.webp",
-   "m": 1017,
-   "op": 249.65,
-   "p": 112.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-07T21:20:44.722179+00:00",
-   "title": "Marshall Emberton II Negro 20W IP67 Altavoz Bluetooth 5.1",
-   "u": "https://www.awin1.com/pclick.php?p=45185399949&a=3134713&m=77138",
-   "v": []
-  },
   "pp:45423057239": {
    "auto": true,
    "c": "",
@@ -5656,6 +5654,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0DFH2DQZP",
+   "c": "Colchones y almohadas",
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/61mNIW3NwfL._AC_UL320_.jpg",
+   "n": 145,
+   "op": 189.9,
+   "p": 142.4,
+   "r": 4.2,
+   "t": "2026-12-21T21:45:47.083055+00:00",
+   "title": "DWR Edredón de plumón 220x240 cm, 90% plumón y 10% Plumas, Todo el año"
+  },
+  {
    "a": "B0C7N1F4Y1",
    "c": "Café y cápsulas",
    "e": "🫘",
@@ -5678,18 +5688,6 @@
    "r": 4.6,
    "t": "2026-12-21T20:15:53.662502+00:00",
    "title": "Cudy 5-Puerto Gigabit PoE+ Unmanaged Switch, 4 PoE+ & 1 Uplink, 36W, GS105P"
-  },
-  {
-   "a": "B09DX2MYPW",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/81M0kKp1Z3L._AC_UL320_.jpg",
-   "n": 3000,
-   "op": 40.99,
-   "p": 31.99,
-   "r": 4.5,
-   "t": "2026-12-21T18:31:10.794356+00:00",
-   "title": "Unidad de almacenaje AWTATOS, estantería de malla de 12 cubos, negro"
   }
  ],
  "store_skip": {
@@ -5715,6 +5713,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 29
+  "n": 30
  }
 }
