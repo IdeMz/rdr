@@ -13330,7 +13330,7 @@
    "pp_drop": 23,
    "pp_median": 130.95,
    "pp_price": 100.95,
-   "t": "2026-12-19T08:01:10.073188+00:00",
+   "t": "2026-12-21T08:30:59.394489+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14902,22 +14902,22 @@
    "veredicto": "sin_precio"
   },
   "46971186153": {
-   "ahorro_vs_amazon": 26,
-   "amz_low30": 39.99,
-   "amz_median": 47.49,
-   "amz_price": 39.99,
+   "ahorro_vs_amazon": 50,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.99,
    "amz_title": "Neakasa Taburete de Pedal para Gatos Con Función de Filtro, Rampa de Arena Fácil de Limpiar, Atrapador M1 Con Parte Superior Abierta, Autolimpiante",
    "asin": "B0D792BYPJ",
    "disponible": true,
    "ean": "6975532170535",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "26 % por debajo del habitual en Amazon (47.49)",
+   "motivo": "50 % por debajo del habitual en Amazon (69.99)",
    "name": "Rampa para Arenero Neakasa Taburete de Pedal para M1 Gatos Gris Claro",
    "pp_drop": 30,
    "pp_median": 49.99,
    "pp_price": 34.99,
-   "t": "2026-12-19T07:31:10.254867+00:00",
+   "t": "2026-12-21T08:30:59.394489+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15105,5 +15105,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-21T08:01:11.677799+00:00"
+ "updated": "2026-12-21T08:30:59.394489+00:00"
 }
