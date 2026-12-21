@@ -9177,11 +9177,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1827587 bytes; 23 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1827890 bytes; 21 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 38,
    "pp_median": 133.95,
    "pp_price": 82.95,
-   "t": "2026-12-20T19:31:09.028165+00:00",
+   "t": "2026-12-21T01:35:24.797649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10701,11 +10701,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1439759 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1455304 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.95,
    "pp_price": 195.0,
-   "t": "2026-12-20T19:31:09.028165+00:00",
+   "t": "2026-12-21T01:35:24.797649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12505,26 +12505,6 @@
      "GNCC 2PCS Camara Vigilancia WiFi Exterior Solar con Bateria Sin Cables"
     ]
    }
-  },
-  "46599141331": {
-   "ahorro_vs_amazon": -178,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 129.99,
-   "amz_title": "Anker eufy HomeBase 3, S380 Memoria expandibl, Para cámara de vigilancia",
-   "asin": "B0BJ6PGFPM",
-   "disponible": true,
-   "ean": "0194644243814",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 129.99 frente a 361.99",
-   "name": "Cámara de Vigilancia Eufy SoloCam E42 + HomeBase S380 WiFi 4K Exterior IP65 Blanco",
-   "pp_drop": 42,
-   "pp_median": 619.0,
-   "pp_price": 361.99,
-   "t": "2026-12-07T01:20:33.780083+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599141419": {
    "ean": "8719706022934",
@@ -14886,7 +14866,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-20T23:24:32.265276+00:00",
+ "night_at": "2026-12-21T01:35:24.797649+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
@@ -14895,5 +14875,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-20T23:24:32.265276+00:00"
+ "updated": "2026-12-21T01:35:24.797649+00:00"
 }
