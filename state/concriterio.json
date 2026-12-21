@@ -87,20 +87,6 @@
  "manual": {},
  "manual_queue": [
   {
-   "a": "B0FMSHV4RD",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71nUkfFG-zL._AC_SL1500_.jpg",
-   "m": 1708,
-   "n": 260,
-   "op": 559.99,
-   "p": 379.0,
-   "q": "2026-12-21T08:48:42.171375+00:00",
-   "r": 4.3,
-   "t": "2026-12-21T08:48:05.469030+00:00",
-   "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito"
-  },
-  {
    "a": "B0G6CZ9MFT",
    "c": "",
    "e": "",
@@ -130,7 +116,7 @@
   }
  ],
  "manual_todo": [],
- "next_at": "2026-12-21T08:57:17.217316+00:00",
+ "next_at": "2026-12-21T09:27:37.938854+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3558,19 +3544,6 @@
    "title": "Canon PIXMA TS3751i Impresora Multifunción Inalámbrica Print App",
    "v": []
   },
-  "B0DGPSZVW3": {
-   "c": "Cuidado de la piel",
-   "d": 41,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61ersIlU1nL._AC_UL320_.jpg",
-   "m": 991,
-   "op": 16.74,
-   "p": 9.9,
-   "s": "ofertas",
-   "t": "2026-12-07T08:31:40.714981+00:00",
-   "title": "medicube Collagen Jelly Cream",
-   "v": []
-  },
   "B0DHSF27HD": {
    "c": "Lego",
    "d": 27,
@@ -4222,16 +4195,16 @@
    "v": []
   },
   "B0FMSHV4RD": {
-   "c": "Tablets",
+   "c": "",
    "d": 32,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/61DwsUBrRcL._AC_UL320_.jpg",
-   "m": 1009,
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/71nUkfFG-zL._AC_SL1500_.jpg",
+   "m": 1437,
+   "manual": true,
    "op": 559.99,
-   "p": 379.99,
-   "s": "ofertas",
-   "t": "2026-12-07T17:36:06.703698+00:00",
-   "title": "Nueva Amazon Alexa Tablet 12 Pro, 8 GB de RAM, 128 GB, pantalla Nanomatte 2.8K de 12″, batería para todo el día, con Google Play, diseñada para Alexa+, Grafito",
+   "p": 379.0,
+   "t": "2026-12-21T09:01:15.482866+00:00",
+   "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
    "v": []
   },
   "B0FPVT4VG6": {
@@ -5702,10 +5675,6 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
-  "B0C4FYH4YM": {
-   "t": "2026-12-20T08:31:00.507996+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CLDC7XHF": {
    "t": "2026-12-20T15:01:13.334280+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5786,6 +5755,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 4
+  "n": 5
  }
 }
