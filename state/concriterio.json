@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-20T11:03:28.360496+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-20T14:31:00.724680+00:00",
-  "Monitores": "2026-12-19T09:31:02.022693+00:00",
+  "Monitores": "2026-12-21T17:31:06.398251+00:00",
   "Muebles": "2026-12-21T14:31:10.192922+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T17:27:13.462336+00:00",
+ "next_at": "2026-12-21T17:56:15.687284+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1431,19 +1431,6 @@
    "s": "ambas",
    "t": "2026-12-11T17:01:45.250873+00:00",
    "title": "Logitech G G203 LIGHTSYNC Ratón Gaming Negro, 6 Botones Programables",
-   "v": []
-  },
-  "B07W7KMK4W": {
-   "c": "Gaming",
-   "d": 43,
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/61Rqvrdp61L._AC_UY218_.jpg",
-   "m": 1008,
-   "op": 69.99,
-   "p": 39.99,
-   "s": "ofertas",
-   "t": "2026-12-07T17:06:45.122596+00:00",
-   "title": "Logitech G G413 TKL SE Teclado Mecánico Gaming",
    "v": []
   },
   "B07W864798": {
@@ -3762,6 +3749,19 @@
    "title": "SwitchBot Lock Ultra, Cerradura Inteligente WiFi con Teclado De Pantalla Táctil, Huella Dactilar, Cerradura Electrónica con Batería Recargable, Compatible con Cilindro Europeo, Matter/Alexa/Google",
    "v": []
   },
+  "B0DZXQDXK4": {
+   "c": "Monitores",
+   "d": 36,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/711hMyUWDeL._AC_UL320_.jpg",
+   "m": 1455,
+   "op": 149.0,
+   "p": 94.9,
+   "s": "busqueda",
+   "t": "2026-12-21T17:31:40.004616+00:00",
+   "title": "LG 27U421A-B Monitor Curvo 27\" Full HD (1920x1080), VA, 100Hz",
+   "v": []
+  },
   "B0F1YWFNBT": {
    "c": "Monitores",
    "d": 23,
@@ -5710,6 +5710,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 21
+  "n": 22
  }
 }
