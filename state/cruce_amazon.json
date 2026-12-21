@@ -12593,7 +12593,7 @@
    "pp_drop": 22,
    "pp_median": 189.95,
    "pp_price": 148.95,
-   "t": "2026-12-19T06:20:27.300988+00:00",
+   "t": "2026-12-21T06:35:27.742966+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12659,7 +12659,7 @@
    "pp_drop": 23,
    "pp_median": 169.94,
    "pp_price": 130.95,
-   "t": "2026-12-19T06:20:27.300988+00:00",
+   "t": "2026-12-21T06:35:27.742966+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14922,22 +14922,22 @@
    "veredicto": "oferta_real"
   },
   "46971186157": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 23,
    "amz_low30": null,
-   "amz_median": 409.99,
-   "amz_price": 389.99,
+   "amz_median": null,
+   "amz_price": 479.99,
    "amz_title": "Neakasa M9 Arenero Gatos Autolimpiable XXXL Abierto, Filtro Antiolores 1 L",
    "asin": "B0HGXFNR8L",
    "disponible": true,
    "ean": "8434388459938",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (409.99)",
+   "motivo": "23 % por debajo del habitual en Amazon (479.99)",
    "name": "Arenero autolimpiable Neakasa M9 6L",
    "pp_drop": 20,
    "pp_median": 459.99,
    "pp_price": 369.0,
-   "t": "2026-12-19T06:20:27.300988+00:00",
+   "t": "2026-12-21T06:35:27.742966+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15096,7 +15096,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T06:20:30.314700+00:00",
+ "night_at": "2026-12-21T06:35:27.742966+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 1,
@@ -15105,5 +15105,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-21T06:20:30.314700+00:00"
+ "updated": "2026-12-21T06:35:27.742966+00:00"
 }
