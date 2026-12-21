@@ -22,7 +22,7 @@
   "Climatización": "2026-12-20T19:31:09.028165+00:00",
   "Colchones y almohadas": "2026-12-20T09:01:22.372093+00:00",
   "Componentes PC": "2026-12-20T16:35:40.752274+00:00",
-  "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
+  "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
   "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-21T16:01:16.860990+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T17:56:15.687284+00:00",
+ "next_at": "2026-12-21T18:26:58.388011+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2628,6 +2628,19 @@
    "s": "busqueda",
    "t": "2026-12-17T07:01:58.723251+00:00",
    "title": "B760 Gaming Plus WiFi",
+   "v": []
+  },
+  "B0BZS7CRQ8": {
+   "c": "Cuidado de la piel",
+   "d": 54,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61lh+qF38uL._AC_UL320_.jpg",
+   "m": 1456,
+   "op": 64.9,
+   "p": 29.9,
+   "s": "ofertas",
+   "t": "2026-12-21T18:01:46.975566+00:00",
+   "title": "FOREO SUPERCHARGED SERUM 2.0 - Serum Acido Hialuronico- Colágeno Ácido Hialurónico y Vitamina E - Gel Conductor Radiofrecuencia Facial - Escualano - Vegano - Todas las pieles - 30 ml",
    "v": []
   },
   "B0C2Q2GFY3": {
@@ -5652,6 +5665,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B09J1RCWQ2",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61qfcSjTOtL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 60.0,
+   "p": 29.71,
+   "r": 4.5,
+   "t": "2026-12-21T18:01:15.063328+00:00",
+   "title": "KIEHL'S Retinol Skin-Renewing Daily Micro-Dose Treatment, suero reafirmante antiedad para una piel uniforme y juvenil, suaviza las arrugas y refina la textura de la piel"
+  },
+  {
    "a": "B0DMWBSC31",
    "c": "Juguetes",
    "e": "🧸",
@@ -5662,30 +5687,6 @@
    "r": 4.8,
    "t": "2026-12-21T17:01:18.503056+00:00",
    "title": "Mattel, Juguete, JFG16"
-  },
-  {
-   "a": "B0C43BD4KZ",
-   "c": "Drones",
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/81KNZFCS7RL._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 48.99,
-   "p": 42.0,
-   "r": 4.2,
-   "t": "2026-12-21T15:01:13.683169+00:00",
-   "title": "Mini Drone para Niños con Camara 1080P, Drone Quadcopter con Luces, RC Helicopteros con Vuelo Automático,Modo sin Cabeza,3D Flip y 3 Baterías,Quadcopter Regalo para Niños y Principiantes"
-  },
-  {
-   "a": "B0CQMZNTMR",
-   "c": "Muebles",
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/61q4N5eXcrL._AC_UL320_.jpg",
-   "n": 223,
-   "op": 84.99,
-   "p": 66.99,
-   "r": 4.4,
-   "t": "2026-12-21T14:31:10.192922+00:00",
-   "title": "eSituro Escritorio con Estanterías, 6 Estantes, 120x63x111 cm, Blanco"
   }
  ],
  "store_skip": {
@@ -5710,6 +5711,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 22
+  "n": 23
  }
 }
