@@ -2896,6 +2896,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711387724163": {
+   "a": "B0DGQ7NHT2",
+   "t": "2026-12-21T05:50:26.500628+00:00",
+   "title": "Carte mere - ASUS - STRIX X870E-E GAMING WIFI",
+   "v": 3,
+   "via": "ean"
+  },
   "4711387740170": {
    "a": "B0DSW1V861",
    "t": "2026-12-04T03:20:34.912391+00:00",
@@ -3225,6 +3232,13 @@
    "a": "B0F36GXKC7",
    "t": "2026-12-17T05:10:31.374604+00:00",
    "title": "G.skill Flare X5 F5-6000j2836g32gx2-Fx5 Memoria 64 Gb 2 X 32 Gb Ddr5 6000 Mt/s 288-Pin Dimm (g.skill Ddr5 64gb Pc 6000 Cl28 [2x32gb] 64-Gx2-Fx5 Flare",
+   "v": 3,
+   "via": "ean"
+  },
+  "4713436144175": {
+   "a": "B09BDC38H8",
+   "t": "2026-12-21T05:50:26.500628+00:00",
+   "title": "Memoria RAM Silicon Power SP032GBSFU320X02 32 GB DDR4",
    "v": 3,
    "via": "ean"
   },
@@ -9070,6 +9084,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956990661": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 435.99,
+   "amz_title": "Carte mere - ASUS - STRIX X870E-E GAMING WIFI",
+   "asin": "B0DGQ7NHT2",
+   "disponible": true,
+   "ean": "4711387724163",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (435.99)",
+   "name": "ASUS ROG STRIX X870E-E GAMING WiFi Zócalo AM5 ATX 5 ranuras M.2 Placa base",
+   "pp_drop": 14,
+   "pp_median": 456.94,
+   "pp_price": 393.95,
+   "t": "2026-12-21T05:50:26.500628+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956990939": {
    "ahorro_vs_amazon": -2,
    "amz_low30": 163.55,
@@ -13029,6 +13063,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599142503": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Memoria RAM Silicon Power SP032GBSFU320X02 32 GB DDR4",
+   "asin": "B09BDC38H8",
+   "disponible": true,
+   "ean": "4713436144175",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Memoria RAM Silicon Power SO-DIMM 32GB DDR4 1x32GB 3200MHz Negro SP032GBSFU320X02",
+   "pista": "1033337 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 16,
+   "pp_median": 262.95,
+   "pp_price": 220.95,
+   "t": "2026-12-21T05:50:26.500628+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599142606": {
    "ean": "4823114015199",
    "lista": "candidates",
@@ -15041,14 +15096,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T05:35:27.781142+00:00",
+ "night_at": "2026-12-21T05:50:26.500628+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 19,
+  "oferta_real": 20,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-21T05:35:27.781142+00:00"
+ "updated": "2026-12-21T05:50:26.500628+00:00"
 }
