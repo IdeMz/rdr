@@ -2108,6 +2108,13 @@
     ]
    }
   },
+  "4020628601706": {
+   "a": "B0C7RJ4SC7",
+   "t": "2026-12-21T05:10:49.322462+00:00",
+   "title": "Payday 3 Day One Edition - PS5",
+   "v": 3,
+   "via": "ean"
+  },
   "4025112120152": {
    "a": "B0H2329KPX",
    "t": "2026-12-04T00:05:28.344401+00:00",
@@ -9277,19 +9284,19 @@
    "ahorro_vs_amazon": 15,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2158.55,
+   "amz_price": 2158.77,
    "amz_title": "G.skill Flare X5 F5-6000j2836g32gx2-Fx5 Memoria 64 Gb 2 X 32 Gb Ddr5 6000 Mt/s 288-Pin Dimm (g.skill Ddr5 64gb Pc 6000 Cl28 [2x32gb] 64-Gx2-Fx5 Flare",
    "asin": "B0F36GXKC7",
    "disponible": true,
    "ean": "4713294237934",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (2158.55)",
+   "motivo": "15 % por debajo del habitual en Amazon (2158.77)",
    "name": "G.Skill Flare X5 DDR5-6000 CL28 2x32GB AMD EXPO DIMM Memoria RAM",
    "pp_drop": 18,
    "pp_median": 2225.95,
    "pp_price": 1834.95,
-   "t": "2026-12-19T05:10:38.989700+00:00",
+   "t": "2026-12-21T05:10:49.322462+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13002,6 +13009,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142385": {
+   "ahorro_vs_amazon": -183,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 11.99,
+   "amz_title": "Payday 3 Day One Edition - PS5",
+   "asin": "B0C7RJ4SC7",
+   "disponible": true,
+   "ean": "4020628601706",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 11.99 frente a 33.95",
+   "name": "Videojuego Prime Matter Payday 3 Day One Edition PS5 (edición italiana)",
+   "pp_drop": 28,
+   "pp_median": 46.95,
+   "pp_price": 33.95,
+   "t": "2026-12-21T05:10:49.322462+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599142606": {
    "ean": "4823114015199",
    "lista": "candidates",
@@ -14354,24 +14381,24 @@
    "veredicto": "pvpr_inflado"
   },
   "46772243427": {
-   "ahorro_vs_amazon": -62,
+   "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.0,
+   "amz_price": 194.73,
    "amz_title": "Mova S10 Robot Aspirador y Fregasuelos, 7000Pa Succión",
    "asin": "B0D3RDDP93",
    "disponible": true,
    "ean": "6976233674148",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 99.00 frente a 159.90",
+   "motivo": "18 % por debajo del habitual en Amazon (194.73)",
    "name": "Dreame Mova S10 Blanco",
    "pp_drop": 27,
    "pp_median": 219.95,
    "pp_price": 159.9,
-   "t": "2026-12-19T05:10:38.989700+00:00",
+   "t": "2026-12-21T05:10:49.322462+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46772243521": {
    "ahorro_vs_amazon": -49,
@@ -15014,14 +15041,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T04:50:28.272289+00:00",
+ "night_at": "2026-12-21T05:10:49.322462+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 18,
+  "oferta_real": 19,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-21T04:50:28.272289+00:00"
+ "updated": "2026-12-21T05:10:49.322462+00:00"
 }
