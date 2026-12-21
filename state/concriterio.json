@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-20T14:31:00.724680+00:00",
   "Monitores": "2026-12-19T09:31:02.022693+00:00",
-  "Muebles": "2026-12-19T17:50:50.500192+00:00",
+  "Muebles": "2026-12-21T14:31:10.192922+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-20T21:05:40.433728+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T14:29:12.012228+00:00",
+ "next_at": "2026-12-21T14:59:56.687717+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3086,19 +3086,6 @@
    "title": "TP-Link TL-MR110 - Router 4G LTE SIM, WiFi 4 300 Mbps, 2 Puertos Ethernet",
    "v": []
   },
-  "B0CSJMF6F6": {
-   "c": "Afeitado y depilación",
-   "d": 34,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81V6LTzkw3L._AC_UL320_.jpg",
-   "m": 1002,
-   "op": 19.99,
-   "p": 13.13,
-   "s": "ofertas",
-   "t": "2026-12-07T14:01:39.651248+00:00",
-   "title": "VG VOGCREST Recortador facial de cejas: 2 en 1, recargable, depilación facial y afeitadora de cejas, afeitadora facial sin dolor para cara, labios y cuerpo, con luz LED integrada (Rosa)",
-   "v": []
-  },
   "B0CVGZBYBQ": {
    "c": "Barras de sonido",
    "d": 40,
@@ -4113,6 +4100,19 @@
    "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4",
    "v": []
   },
+  "B0FJRNW4C1": {
+   "c": "Muebles",
+   "d": 37,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/61rbfyDZBdL._AC_UL320_.jpg",
+   "m": 1449,
+   "op": 135.99,
+   "p": 85.49,
+   "s": "ofertas",
+   "t": "2026-12-21T14:31:46.885708+00:00",
+   "title": "HUANUO Escritorio Elevable Eléctrico 80x48cm, 4 Memorias, Oficina",
+   "v": []
+  },
   "B0FKGVK6KK": {
    "c": "Gaming",
    "d": 30,
@@ -4877,19 +4877,6 @@
    "s": "busqueda",
    "t": "2026-12-10T13:01:50.771648+00:00",
    "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado",
-   "v": []
-  },
-  "B0H6MCJG9F": {
-   "c": "Smartwatch",
-   "d": 28,
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/81FNoVvYpsL._AC_UY218_.jpg",
-   "m": null,
-   "op": 58.2,
-   "p": 41.75,
-   "s": "ofertas",
-   "t": "2026-12-07T14:29:45.198439+00:00",
-   "title": "FOSMET Nuevo Reloj Inteligente Hombre con ECG/HRV/BMI, Android iOS Negro",
    "v": []
   },
   "B0H6XHDKSH": {
@@ -5685,6 +5672,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0CQMZNTMR",
+   "c": "Muebles",
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/61q4N5eXcrL._AC_UL320_.jpg",
+   "n": 223,
+   "op": 84.99,
+   "p": 66.99,
+   "r": 4.4,
+   "t": "2026-12-21T14:31:10.192922+00:00",
+   "title": "eSituro Escritorio con Estanterías, 6 Estantes, 120x63x111 cm, Blanco"
+  },
+  {
    "a": "B0CF25VZ2F",
    "c": "Bricolaje",
    "e": "🪛",
@@ -5695,47 +5694,19 @@
    "r": 4.8,
    "t": "2026-12-21T13:31:21.891012+00:00",
    "title": "BONTEC Escaleras Plegables de 4 Escalones, Capacidad de 150KG con Pedales Antideslizantes Anchos, Taburete de Mano de Acero, Manubrio de Esponja, Uso en Interiores y Exteriores, Negro"
-  },
-  {
-   "a": "B0BYFRBG53",
-   "c": "Fitness en casa",
-   "e": "🏋️",
-   "img": "https://m.media-amazon.com/images/I/81m27kVMs4L._AC_UL320_.jpg",
-   "n": 6700,
-   "op": 48.69,
-   "p": 34.83,
-   "r": 4.7,
-   "t": "2026-12-21T11:31:07.413495+00:00",
-   "title": "Athlyt - Par de Mancuernas de Neopreno"
-  },
-  {
-   "a": "B0CZXYV8GT",
-   "c": "eReaders",
-   "e": "📖",
-   "img": "https://m.media-amazon.com/images/I/61DMtK4OPLL._AC_UL320_.jpg",
-   "n": 3300,
-   "op": 169.0,
-   "p": 149.0,
-   "r": 4.7,
-   "t": "2026-12-21T11:01:16.085320+00:00",
-   "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
   }
  ],
  "store_skip": {
-  "pp:41405667926": "2026-12-20T11:31:00.578780+00:00",
+  "pp:41405667926": "2026-12-21T14:31:10.192922+00:00",
   "pp:45243451599": "2026-12-21T08:30:59.394489+00:00",
   "pp:45956991755": "2026-12-20T19:01:35.347843+00:00",
   "pp:45956992104": "2026-12-21T07:31:03.121493+00:00",
-  "pp:45992963507": "2026-12-20T14:31:00.724680+00:00",
   "pp:46239685052": "2026-12-21T08:30:59.394489+00:00",
   "pp:46239685093": "2026-12-21T08:30:59.394489+00:00",
-  "pp:46599138954": "2026-12-20T11:31:00.578780+00:00",
   "pp:46599139571": "2026-12-21T07:31:03.121493+00:00",
-  "pp:46599140338": "2026-12-20T14:31:00.724680+00:00",
   "pp:46599140782": "2026-12-21T07:31:03.121493+00:00",
-  "pp:46599142001": "2026-12-20T11:31:00.578780+00:00",
-  "pp:46599143127": "2026-12-20T13:01:13.498581+00:00",
-  "pp:46853995972": "2026-12-20T13:01:13.498581+00:00"
+  "pp:46599142001": "2026-12-21T14:31:10.192922+00:00",
+  "pp:46599143127": "2026-12-21T14:31:10.192922+00:00"
  },
  "summary_day": "2026-12-20",
  "tg_offset": 511048341,
@@ -5745,6 +5716,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 15
+  "n": 16
  }
 }

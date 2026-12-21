@@ -9267,25 +9267,24 @@
    }
   },
   "45956991620": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -38,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 60.17,
    "amz_title": "Braun TwinCook 3 - Freidora de Aire 2 Cestas 8L, 8 Programas",
    "asin": "B0F2VVZYT6",
    "disponible": true,
    "ean": "8021098005601",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 60.17 frente a 82.95",
    "name": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "pista": "1951431 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 38,
    "pp_median": 133.95,
    "pp_price": 82.95,
-   "t": "2026-12-21T08:01:11.677799+00:00",
+   "t": "2026-12-21T14:31:10.192922+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "45956991641": {
    "ean": "622356282956",
@@ -10843,11 +10842,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1556325 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1565880 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.95,
    "pp_price": 195.0,
-   "t": "2026-12-21T08:01:11.677799+00:00",
+   "t": "2026-12-21T14:31:10.192922+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15098,12 +15097,12 @@
  },
  "night_at": "2026-12-21T06:50:30.898071+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 15,
   "dudoso": 1,
   "no_esta": 38,
   "oferta_real": 19,
   "pvpr_inflado": 2,
-  "sin_precio": 7
+  "sin_precio": 6
  },
- "updated": "2026-12-21T14:01:11.353294+00:00"
+ "updated": "2026-12-21T14:31:10.192922+00:00"
 }
