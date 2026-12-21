@@ -85,24 +85,9 @@
   "eReaders": "2026-12-17T16:01:10.151129+00:00"
  },
  "manual": {},
- "manual_queue": [
-  {
-   "a": "B07MM4V7NR",
-   "c": "",
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71y7HsMxOaL._AC_SL1500_.jpg",
-   "m": 1719,
-   "n": 10731,
-   "op": 99.99,
-   "p": 56.0,
-   "q": "2026-12-21T08:56:51.635909+00:00",
-   "r": 4.6,
-   "t": "2026-12-21T08:52:48.300307+00:00",
-   "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p"
-  }
- ],
+ "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T10:00:37.645163+00:00",
+ "next_at": "2026-12-21T10:28:03.692944+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1280,15 +1265,15 @@
    "v": []
   },
   "B07MM4V7NR": {
-   "c": "Periféricos",
+   "c": "",
    "d": 44,
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/71y7HsMxOaL._AC_UL320_.jpg",
-   "m": 1257,
+   "e": "",
+   "img": "https://m.media-amazon.com/images/I/71y7HsMxOaL._AC_SL1500_.jpg",
+   "m": 1440,
+   "manual": true,
    "op": 99.99,
    "p": 56.0,
-   "s": "ambas",
-   "t": "2026-12-15T16:31:29.748628+00:00",
+   "t": "2026-12-21T10:01:16.201346+00:00",
    "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p",
    "v": []
   },
@@ -5728,6 +5713,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 6
+  "n": 7
  }
 }
