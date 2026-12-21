@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-15T11:01:15.178991+00:00",
   "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
-  "Cámaras de seguridad": "2026-12-19T16:50:49.736246+00:00",
+  "Cámaras de seguridad": "2026-12-21T16:01:16.860990+00:00",
   "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
   "Deportes de equipo": "2026-12-21T15:31:07.451038+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T15:57:46.456957+00:00",
+ "next_at": "2026-12-21T16:29:16.360550+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2539,6 +2539,19 @@
    "title": "Cecotec Horno de sobremesa Bake&Toast 4600 Black Gyro, 46 L, 2000 W, 12 funciones combinables de calor, Incluye rustidor giratorio, bandeja recogemigas.",
    "v": []
   },
+  "B0BQJVKVQR": {
+   "c": "Cámaras de seguridad",
+   "d": 37,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/71wgoGwxAEL._AC_UL320_.jpg",
+   "m": 1452,
+   "op": 59.99,
+   "p": 37.99,
+   "s": "ambas",
+   "t": "2026-12-21T16:01:44.021839+00:00",
+   "title": "Tapo C500 - Cámara de Vigilancia WiFi Exterior 360º, 1080p, Detección IA",
+   "v": []
+  },
   "B0BR3M8XHK": {
    "c": "Accesorios de portátil",
    "d": 34,
@@ -3383,19 +3396,6 @@
    "s": "busqueda",
    "t": "2026-12-10T15:01:54.460884+00:00",
    "title": "CORSAIR RM1000x Fuente de Alimentación ATX – Negro",
-   "v": []
-  },
-  "B0D9MDV5L5": {
-   "c": "Cámaras de seguridad",
-   "d": 34,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/717yv8iGBvL._AC_UL320_.jpg",
-   "m": 1005,
-   "op": 28.99,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-12-07T15:36:10.499150+00:00",
-   "title": "Tapo C200C - Cámara de Vigilancia WiFi Interior 360º, 1080p, Detección IA",
    "v": []
   },
   "B0DB1753RZ": {
@@ -5714,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 18
+  "n": 19
  }
 }
