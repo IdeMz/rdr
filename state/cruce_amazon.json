@@ -1124,6 +1124,26 @@
    "v": 3,
    "via": "ean"
   },
+  "0766907030839": {
+   "a": "",
+   "t": "2026-12-21T04:05:30.298218+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "ViewSonic VS2725-2K Monitor 27 pulgadas 2K QHD, 100Hz, 1ms MPRT, VA, Altavoces duales, Sin marco, HD",
+     "ViewSonic VS3225-2K Monitor 32 Pulgadas 2K QHD (2560p x 1440p), Panel IPS, 75 Hz, 4 ms GTG, HDR10, H",
+     "ViewSonic VX3276-2K-MHD-2 Monitor IPS QHD de 32 pulgadas con 103% de sRGB, 2x HDMI, DisplayPort, Min"
+    ],
+    "nombre": [
+     "ViewSonic VX2779A-HD-PRO Monitor Gaming 27 Pulgadas 240Hz Full HD 1920p x 1080p, 1ms MPRT, IPS, AMD ",
+     "ViewSonic XG27G1 Monitor Gaming 180 Hz, 27 Pulgadas, 1 ms MPRT, Compatible con G-Sync, Panel IPS, HD",
+     "ASUS TUF Gaming VG279Q5R - Monitor de 27\", Full HD (1920 x 1080), 200 Hz, Fast IPS, ELMB, 0,3 ms GTG"
+    ]
+   }
+  },
   "0766907033052": {
    "a": "B0F8MHRHLP",
    "t": "2026-11-14T11:40:39.802795+00:00",
@@ -4973,6 +4993,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6941812737958": {
+   "a": "B0DMWWY2NH",
+   "t": "2026-12-21T04:05:30.298218+00:00",
+   "title": "Xiaomi Magnetic Power Bank 5000mAh GL, Carga Magnética Rápida de 7.5 W máx, Atracción magnética 10N, 1 Puerto de Salida, Construido con Seguridad, Seguro para L",
+   "v": 3,
+   "via": "ean"
+  },
   "6941948707597": {
    "a": "B0FNRFGSKY",
    "t": "2026-12-12T01:20:40.186199+00:00",
@@ -8156,6 +8183,26 @@
      "Desodorante CATLINK C70 Especializado para Areneros - Compatible con Todas Las Arenas autolimpiables"
     ]
    }
+  },
+  "40914082811": {
+   "ahorro_vs_amazon": -66,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 18.08,
+   "amz_title": "Xiaomi Magnetic Power Bank 5000mAh GL, Carga Magnética Rápida de 7.5 W máx, Atracción magnética 10N, 1 Puerto de Salida, Construido con Seguridad, Seguro para L",
+   "asin": "B0DMWWY2NH",
+   "disponible": true,
+   "ean": "6941812737958",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 18.08 frente a 29.95",
+   "name": "Xiaomi Magnetic 5000mAh 20W MagSafe Power Bank",
+   "pp_drop": 40,
+   "pp_median": 49.95,
+   "pp_price": 29.95,
+   "t": "2026-12-21T04:05:30.298218+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "41405667926": {
    "ahorro_vs_amazon": 19,
@@ -12022,6 +12069,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140329": {
+   "ean": "0766907030839",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Monitor gaming ViewSonic 27 pulgadas 520Hz Full HD IPS Negro XG2737",
+   "pp_drop": 58,
+   "pp_median": 721.95,
+   "pp_price": 304.94,
+   "t": "2026-12-21T04:05:30.298218+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "ViewSonic VS2725-2K Monitor 27 pulgadas 2K QHD, 100Hz, 1ms MPRT, VA, Altavoces duales, Sin marco, HD",
+     "ViewSonic VS3225-2K Monitor 32 Pulgadas 2K QHD (2560p x 1440p), Panel IPS, 75 Hz, 4 ms GTG, HDR10, H",
+     "ViewSonic VX3276-2K-MHD-2 Monitor IPS QHD de 32 pulgadas con 103% de sRGB, 2x HDMI, DisplayPort, Min"
+    ],
+    "nombre": [
+     "ViewSonic VX2779A-HD-PRO Monitor Gaming 27 Pulgadas 240Hz Full HD 1920p x 1080p, 1ms MPRT, IPS, AMD ",
+     "ViewSonic XG27G1 Monitor Gaming 180 Hz, 27 Pulgadas, 1 ms MPRT, Compatible con G-Sync, Panel IPS, HD",
+     "ASUS TUF Gaming VG279Q5R - Monitor de 27\", Full HD (1920 x 1080), 200 Hz, Fast IPS, ELMB, 0,3 ms GTG"
+    ]
+   }
+  },
   "46599140338": {
    "ahorro_vs_amazon": 15,
    "amz_low30": null,
@@ -13012,7 +13086,7 @@
    "pp_drop": 35,
    "pp_median": 375.95,
    "pp_price": 245.94,
-   "t": "2026-12-19T04:05:29.045028+00:00",
+   "t": "2026-12-21T04:05:30.298218+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14866,14 +14940,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T03:50:24.662665+00:00",
+ "night_at": "2026-12-21T04:05:30.298218+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 12,
   "dudoso": 1,
-  "no_esta": 37,
-  "oferta_real": 17,
+  "no_esta": 38,
+  "oferta_real": 15,
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-21T03:50:24.662665+00:00"
+ "updated": "2026-12-21T04:05:30.298218+00:00"
 }
