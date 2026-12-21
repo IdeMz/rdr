@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-18T11:01:10.757788+00:00",
   "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
-  "Almacenamiento": "2026-12-19T12:31:07.226010+00:00",
+  "Almacenamiento": "2026-12-21T07:31:03.121493+00:00",
   "Altavoces": "2026-12-20T17:05:54.435841+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-20T14:01:12.091786+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T07:31:00.673615+00:00",
+ "next_at": "2026-12-21T07:56:45.952742+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3385,19 +3385,6 @@
    "title": "Portátil 14 Pulgadas 8GB RAM 256GB SSD Ordenador portatil Core i3 Silver-B",
    "v": []
   },
-  "B0D8TYZS8W": {
-   "c": "Lego",
-   "d": 35,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71JGL+d0lnL._AC_UL320_.jpg",
-   "m": 988,
-   "op": 39.99,
-   "p": 25.89,
-   "s": "ofertas",
-   "t": "2026-12-07T07:01:46.953231+00:00",
-   "title": "Asmodee Monkey Palace: Un Juego de Mesa de Lego, Juego Divertido",
-   "v": []
-  },
   "B0D9B67WJS": {
    "c": "Menaje de cocina",
    "d": 42,
@@ -4671,6 +4658,19 @@
    "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W",
    "v": []
   },
+  "B0H1R68J1P": {
+   "c": "Almacenamiento",
+   "d": 10,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51LT5-FwB0L._AC_UL320_.jpg",
+   "m": 1434,
+   "op": 109.99,
+   "p": 99.27,
+   "s": "ambas",
+   "t": "2026-12-21T07:31:37.046408+00:00",
+   "title": "Lexar ES3 512 GB SSD Externo, USB 3.2 Gen 2, hasta 1050 MB/s en Lectura",
+   "v": []
+  },
   "B0H1WHXF4K": {
    "c": "Droguería",
    "d": 31,
@@ -5351,21 +5351,6 @@
    "u": "https://s.click.aliexpress.com/e/_c33kDu33",
    "v": []
   },
-  "ae:1005012594332389": {
-   "auto": true,
-   "c": "",
-   "d": 29,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/A8977f3edefdd4b1abdd9837e346bf1a5v.jpg",
-   "m": 989,
-   "op": 500.28,
-   "p": 355.2,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-07T07:30:52.809298+00:00",
-   "title": "POCO X8 Pro MAX 5G NFC Smartphone 6.83\" Procesador Dimensity 9500S Batería de 8500 mAh Cámara de 50MP con Sensor Light Fusion 600 y OIS",
-   "u": "https://s.click.aliexpress.com/e/_c3PdM6R7",
-   "v": []
-  },
   "ae:1005012640549793": {
    "auto": true,
    "c": "",
@@ -5647,6 +5632,10 @@
    "t": "2026-12-20T15:01:13.334280+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B079H7JVL3": {
+   "t": "2026-12-21T07:31:03.121493+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B08563RK1Z": {
    "t": "2026-12-21T07:01:14.422537+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5698,11 +5687,14 @@
   "pp:41405667926": "2026-12-20T11:31:00.578780+00:00",
   "pp:45243451599": "2026-12-20T08:01:10.742606+00:00",
   "pp:45956991755": "2026-12-20T19:01:35.347843+00:00",
+  "pp:45956992104": "2026-12-21T07:31:03.121493+00:00",
   "pp:45992963507": "2026-12-20T14:31:00.724680+00:00",
   "pp:46239685052": "2026-12-20T08:01:10.742606+00:00",
   "pp:46239685093": "2026-12-20T08:01:10.742606+00:00",
   "pp:46599138954": "2026-12-20T11:31:00.578780+00:00",
+  "pp:46599139571": "2026-12-21T07:31:03.121493+00:00",
   "pp:46599140338": "2026-12-20T14:31:00.724680+00:00",
+  "pp:46599140782": "2026-12-21T07:31:03.121493+00:00",
   "pp:46599142001": "2026-12-20T11:31:00.578780+00:00",
   "pp:46599143127": "2026-12-20T13:01:13.498581+00:00",
   "pp:46853995972": "2026-12-20T13:01:13.498581+00:00"
@@ -5715,6 +5707,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 1
+  "n": 2
  }
 }
