@@ -44,7 +44,7 @@
   "Iluminación": "2026-12-21T08:01:11.677799+00:00",
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
   "Instrumentos musicales": "2026-12-20T19:59:27.760691+00:00",
-  "Jardín": "2026-12-19T08:31:00.706972+00:00",
+  "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-17T21:01:14.026417+00:00",
   "Lego": "2026-12-20T18:05:50.267417+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T10:28:03.692944+00:00",
+ "next_at": "2026-12-21T10:57:51.972731+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -770,19 +770,6 @@
    "title": "Amazon Basics Sabana Bajera Ajustable, 180 x 200 x 30 cm, de Poliéster Microfibra, Blanco",
    "v": []
   },
-  "B01KHILJ5O": {
-   "c": "Iluminación",
-   "d": 52,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71hRy8K+LgL._AC_UL320_.jpg",
-   "m": 994,
-   "op": 21.99,
-   "p": 10.59,
-   "s": "ambas",
-   "t": "2026-12-07T10:01:32.773795+00:00",
-   "title": "Philips Classic Foco LED PAR16 GU10 2700K 355lm 4.6W/50W Blanco, Pack de 6",
-   "v": []
-  },
   "B01LTC3PZE": {
    "c": "Cuidado del coche",
    "d": 24,
@@ -1002,6 +989,19 @@
    "s": "ofertas",
    "t": "2026-12-11T15:02:01.960388+00:00",
    "title": "Amazon Basics Juego de llaves (201 unidades)",
+   "v": []
+  },
+  "B075DKMRPS": {
+   "c": "Jardín",
+   "d": 31,
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/61jlFUC3EAL._AC_UY218_.jpg",
+   "m": 1441,
+   "op": 204.51,
+   "p": 141.44,
+   "s": "ofertas",
+   "t": "2026-12-21T10:31:46.450061+00:00",
+   "title": "Imex El Zorro - Cajón Barbacoa con Parrilla Inoxidable | 71x41x35 cm | Diseño Robusto y Compacto para Parrilladas al Aire Libre",
    "v": []
   },
   "B075JHQX38": {
@@ -5665,6 +5665,18 @@
  "renew_day": "2026-12-21",
  "reserve": [
   {
+   "a": "B0GK8TCN64",
+   "c": "Jardín",
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/81346H7x7TL._AC_UY218_.jpg",
+   "n": 1000,
+   "op": 59.99,
+   "p": 47.49,
+   "r": 4.3,
+   "t": "2026-12-21T10:31:03.515064+00:00",
+   "title": "Leebein Cepillo Eléctrico para Barbacoa, 2026 Cepillo Electrico Limpieza Hogar 3 Velocidades & Ángulo Ajustable con 3 Cabezas, 150 Min de Autonomía, Resistente al Agua y Altas Temperaturas"
+  },
+  {
    "a": "B0CT4KCYNG",
    "c": "Fotografía",
    "e": "📷",
@@ -5713,6 +5725,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 7
+  "n": 8
  }
 }
