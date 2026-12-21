@@ -12,7 +12,7 @@
   "Barras de sonido": "2026-12-20T12:31:05.168339+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
   "Bebé": "2026-12-18T09:31:07.206707+00:00",
-  "Bolsos y carteras": "2026-12-18T16:15:49.591402+00:00",
+  "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-19T15:50:44.136723+00:00",
   "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
   "Café y cápsulas": "2026-12-19T11:01:24.066490+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-21T12:57:49.736166+00:00",
+ "next_at": "2026-12-21T13:30:47.157593+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2162,19 +2162,6 @@
    "title": "Segafredo Zanetti 100 Cápsulas de Aluminio Compatibles con Nespresso Café Intenso Sabor Completo y Persistente (10 Cajas de 10 Cápsulas) - Adecuadas para Máquinas Nespresso Original",
    "v": []
   },
-  "B09CDH3WKQ": {
-   "c": "Juguetes",
-   "d": 24,
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/71xpXnK4GML._AC_UL320_.jpg",
-   "m": 999,
-   "op": 49.95,
-   "p": 37.86,
-   "s": "ofertas",
-   "t": "2026-12-07T12:31:54.542326+00:00",
-   "title": "ROKR Puzzle 3D Madera Maquetas de Madera para Construir,Luminous Globe",
-   "v": []
-  },
   "B09D7QJP1M": {
    "c": "Cuidado de la piel",
    "d": 28,
@@ -3305,6 +3292,19 @@
    "s": "ambas",
    "t": "2026-12-20T16:05:33.473928+00:00",
    "title": "Oasser Compresor Aire Portatil Pequeño 150PSI 4000mAh",
+   "v": []
+  },
+  "B0D3PYHDDG": {
+   "c": "Bolsos y carteras",
+   "d": 37,
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/71WfwufZ-mL._AC_UL320_.jpg",
+   "m": 1446,
+   "op": 36.99,
+   "p": 23.14,
+   "s": "ambas",
+   "t": "2026-12-21T13:01:41.137343+00:00",
+   "title": "Carteras para Hombre - Tarjetero Ultrafino Hombre con RFID & Monedas",
    "v": []
   },
   "B0D4MJM4MB": {
@@ -5741,6 +5741,6 @@
  },
  "x_copy": {
   "day": "2026-12-21",
-  "n": 12
+  "n": 13
  }
 }

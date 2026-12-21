@@ -9517,24 +9517,24 @@
    }
   },
   "45992963507": {
-   "ahorro_vs_amazon": 23,
-   "amz_low30": null,
+   "ahorro_vs_amazon": 22,
+   "amz_low30": 36.99,
    "amz_median": null,
-   "amz_price": 37.49,
+   "amz_price": 29.0,
    "amz_title": "LEGO Botanicals Ramas de Magnolia 11510",
    "asin": "B0FPXFW392",
    "disponible": true,
    "ean": "5702018061848",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (37.49)",
+   "motivo": "Amazon 29.00 frente a 28.96",
    "name": "Set LEGO Botanicals Magnolia Branches 11510 435 piezas 18+ años",
    "pp_drop": 26,
    "pp_median": 38.95,
    "pp_price": 28.96,
-   "t": "2026-12-19T10:01:08.202611+00:00",
+   "t": "2026-12-21T13:01:13.773856+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46009647765": {
    "ahorro_vs_amazon": -116,
@@ -10664,7 +10664,7 @@
    "pp_drop": 14,
    "pp_median": 594.0,
    "pp_price": 509.0,
-   "t": "2026-12-19T10:30:58.574443+00:00",
+   "t": "2026-12-21T13:01:13.773856+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15098,12 +15098,12 @@
  },
  "night_at": "2026-12-21T06:50:30.898071+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 1,
   "no_esta": 38,
-  "oferta_real": 20,
+  "oferta_real": 19,
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-21T12:31:02.672008+00:00"
+ "updated": "2026-12-21T13:01:13.773856+00:00"
 }
