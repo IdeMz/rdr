@@ -49,7 +49,7 @@
   "Juguetes": "2026-12-21T17:01:18.503056+00:00",
   "Lego": "2026-12-20T18:05:50.267417+00:00",
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
-  "Maquillaje": "2026-12-20T11:03:28.360496+00:00",
+  "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-20T14:31:00.724680+00:00",
   "Monitores": "2026-12-21T17:31:06.398251+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T08:30:05.802436+00:00",
+ "next_at": "2026-12-22T08:56:39.353639+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -534,6 +534,19 @@
    "s": "ambas",
    "t": "2026-12-12T09:01:51.103390+00:00",
    "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
+   "v": []
+  },
+  "B00T0C9XRK": {
+   "c": "Maquillaje",
+   "d": 29,
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/71OGtQqqBJL._AC_UL320_.jpg",
+   "m": 1470,
+   "op": 4.19,
+   "p": 2.98,
+   "s": "busqueda",
+   "t": "2026-12-22T08:31:41.984556+00:00",
+   "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
    "v": []
   },
   "B00WN2BY7G": {
@@ -5650,6 +5663,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0C78G8ZPR",
+   "c": "Maquillaje",
+   "e": "💄",
+   "img": "https://m.media-amazon.com/images/I/615+9hGuxvL._AC_UL320_.jpg",
+   "n": 8600,
+   "op": 4.19,
+   "p": 2.68,
+   "r": 4.4,
+   "t": "2026-12-22T08:31:08.015421+00:00",
+   "title": "essence MÁSCARA WITHOUT LIMITS EXTREME LENGTHENING & VOLUME, de larga duración, dar volumen, Ultranegro, alargar (13ml)"
+  },
+  {
    "a": "B0H4LM9JGQ",
    "c": "Accesorios de portátil",
    "e": "🖲️",
@@ -5697,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 3
+  "n": 4
  }
 }
