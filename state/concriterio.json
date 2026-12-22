@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
-  "Mochilas y maletas": "2026-12-20T14:31:00.724680+00:00",
+  "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
   "Monitores": "2026-12-21T17:31:06.398251+00:00",
   "Muebles": "2026-12-21T14:31:10.192922+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T17:58:29.602374+00:00",
+ "next_at": "2026-12-22T18:26:40.914325+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4490,19 +4490,6 @@
    "title": "MOVA LiDAX Ultra 1200 Robot cortacésped, sin RTK",
    "v": []
   },
-  "B0GF2B1GYG": {
-   "c": "Aspiradoras",
-   "d": 50,
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/61LI13PugvL._AC_UY218_.jpg",
-   "m": 1042,
-   "op": 199.99,
-   "p": 99.99,
-   "s": "ofertas",
-   "t": "2026-12-08T17:41:46.680081+00:00",
-   "title": "Lefant M210 Pro Robot Aspirador, Succión de 2200 Pa,120 Min Autonomía",
-   "v": []
-  },
   "B0GFPJXKN7": {
    "c": "Aspiradoras",
    "d": 50,
@@ -4878,6 +4865,19 @@
    "s": "ambas",
    "t": "2026-12-09T14:01:33.756031+00:00",
    "title": "Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas, Negro",
+   "v": []
+  },
+  "B0H6G3PZPP": {
+   "c": "Mochilas y maletas",
+   "d": 49,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71eZf3LVPtL._AC_UL320_.jpg",
+   "m": 1489,
+   "op": 59.99,
+   "p": 30.49,
+   "s": "ambas",
+   "t": "2026-12-22T18:02:05.823370+00:00",
+   "title": "Maleta Cabina,PC 56x37x23cm,39L S Maletas con Candado TSA",
    "v": []
   },
   "B0H6HBDP94": {
@@ -5612,6 +5612,10 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B009SIVCNE": {
+   "t": "2026-12-22T18:01:24.671464+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00NI44TM0": {
    "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5692,6 +5696,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0GJDNFVL4",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/61WyLzmUX8L._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 69.99,
+   "p": 45.12,
+   "r": 4.4,
+   "t": "2026-12-22T18:01:24.671464+00:00",
+   "title": "Mochila al Vacio con Bomba Equipaje de Mano 40x30x20 Ryanair Mujer"
+  },
+  {
    "a": "B013U7ONRA",
    "c": "Climatización",
    "e": "🌬️",
@@ -5702,18 +5718,6 @@
    "r": 4.2,
    "t": "2026-12-22T16:01:23.218825+00:00",
    "title": "DeLonghi HSX 2320 - Calefactor (Radiador / ventilador, Interior, Color blanco, 2000 W, 60 m³)"
-  },
-  {
-   "a": "B0BVR7BD59",
-   "c": "Droguería",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/81fXzmxKYnL._AC_UL320_.jpg",
-   "n": 8400,
-   "op": 21.89,
-   "p": 14.99,
-   "r": 4.8,
-   "t": "2026-12-22T15:01:18.311080+00:00",
-   "title": "Finish Ultimate Plus Infinity Shine Pastillas lavavajillas - 73 cápsulas"
   }
  ],
  "store_skip": {
@@ -5732,6 +5736,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 22
+  "n": 23
  }
 }
