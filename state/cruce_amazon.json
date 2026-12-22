@@ -9505,22 +9505,22 @@
    "veredicto": "oferta_real"
   },
   "45956991494": {
-   "ahorro_vs_amazon": 7,
+   "ahorro_vs_amazon": 9,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 444.33,
+   "amz_price": 455.24,
    "amz_title": "Optoma Photon Life PK31 - DLP-Projektor - RGB LED (E3PB011E111)",
    "asin": "B0FSRYRSC2",
    "disponible": true,
    "ean": "5055387668966",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "solo 7 % por debajo del habitual en Amazon (444.33)",
+   "motivo": "solo 9 % por debajo del habitual en Amazon (455.24)",
    "name": "Optoma Photon Life PK31 4K UHD 900 Lúmenes ISO RGB LED DLP corrección trapezoidal automática altavoz 5W Proyector",
-   "pp_drop": 18,
-   "pp_median": 500.95,
+   "pp_drop": 17,
+   "pp_median": 498.96,
    "pp_price": 412.95,
-   "t": "2026-12-20T06:50:52.749114+00:00",
+   "t": "2026-12-22T09:01:14.325444+00:00",
    "v": 3,
    "veredicto": "dudoso"
   },
@@ -11140,11 +11140,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "1467547 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1465145 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.95,
    "pp_price": 195.0,
-   "t": "2026-12-22T02:50:29.313646+00:00",
+   "t": "2026-12-22T09:01:14.325444+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15502,5 +15502,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T08:31:08.015421+00:00"
+ "updated": "2026-12-22T09:01:14.325444+00:00"
 }

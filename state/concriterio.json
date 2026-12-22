@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-21T16:31:24.877607+00:00",
   "Suplementos": "2026-12-19T14:51:17.199893+00:00",
-  "Tablets": "2026-12-20T12:01:12.899810+00:00",
+  "Tablets": "2026-12-22T09:01:14.325444+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-20T13:01:13.498581+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T08:56:39.353639+00:00",
+ "next_at": "2026-12-22T09:30:42.833311+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2045,19 +2045,6 @@
    "title": "Gourmet Revelations Mousse con Salsa Pollo comida húmeda gato 24x57 g",
    "v": []
   },
-  "B098QTS954": {
-   "c": "Cuidado del cabello",
-   "d": 17,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/61gDRVKFI2L._AC_UL320_.jpg",
-   "m": 1024,
-   "op": 59.99,
-   "p": 49.99,
-   "s": "ofertas",
-   "t": "2026-12-08T08:31:47.034322+00:00",
-   "title": "TYMO RING Cepillo Alisador Pelo, PTC 25s de Calentamiento Rápido, Revesimiento Ceramico, 5 Temperatura Regulable, 130-210 °C, Protección Antiquemaduras, Apagar Automáticamente, Rosado, 180cm",
-   "v": []
-  },
   "B09B2R276Z": {
    "c": "Altavoces",
    "d": 46,
@@ -3944,6 +3931,19 @@
    "title": "CMF by Nothing Buds Pro 2 Auriculares inalámbricos con Sonido HiFi, 50 dB Cancelación Activa de Ruido híbrida, 6 micrófonos HD y Efecto Audio Espacial, 2025 - Gris Oscuro",
    "v": []
   },
+  "B0F5FKXFDH": {
+   "c": "Tablets",
+   "d": 40,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/61qPPtlC+nL._AC_UY218_.jpg",
+   "m": 1471,
+   "op": 329.99,
+   "p": 199.0,
+   "s": "ofertas",
+   "t": "2026-12-22T09:01:46.901189+00:00",
+   "title": "Amazon Alexa Tablet 11 (novedad), 8 GB de RAM, 64 GB, Grafito | Pantalla 2,5K de 11″, Batería para todo el día, Con Google Play, Diseñada para Alexa+",
+   "v": []
+  },
   "B0F62ZD56P": {
    "c": "Jardín",
    "d": 13,
@@ -5722,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 4
+  "n": 5
  }
 }
