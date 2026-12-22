@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-20T10:59:37.144902+00:00",
   "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
   "Salud": "2026-12-20T07:30:59.764714+00:00",
-  "Seguridad del hogar": "2026-12-21T07:01:14.422537+00:00",
+  "Seguridad del hogar": "2026-12-22T21:31:26.288854+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-21T16:31:24.877607+00:00",
   "Suplementos": "2026-12-22T20:31:27.276173+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T21:29:33.309546+00:00",
+ "next_at": "2026-12-22T22:00:38.043550+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -887,19 +887,6 @@
    "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad",
    "v": []
   },
-  "B06XCBPFRN": {
-   "c": "Bricolaje",
-   "d": 25,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/61JV15ghF5L._AC_UL320_.jpg",
-   "m": 1048,
-   "op": 45.95,
-   "p": 34.59,
-   "s": "busqueda",
-   "t": "2026-12-08T21:01:41.005871+00:00",
-   "title": "STANLEY Caja herramientas rodante Essential, pestillos metal, STST1-80151",
-   "v": []
-  },
   "B06Y3HWBVS": {
    "c": "Iluminación",
    "d": 34,
@@ -1093,6 +1080,19 @@
    "s": "ambas",
    "t": "2026-12-16T14:31:39.479845+00:00",
    "title": "SONGMICS 2 mancuernas hexagonales con revestimiento de neopreno para entrenamiento de fuerza, fitness y hogar",
+   "v": []
+  },
+  "B078HGD5SN": {
+   "c": "Seguridad del hogar",
+   "d": 23,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/81cXghgLf9L._AC_UL320_.jpg",
+   "m": 1496,
+   "op": 17.8,
+   "p": 13.74,
+   "s": "ambas",
+   "t": "2026-12-22T21:32:02.039770+00:00",
+   "title": "Amazon Basics Caja de seguridad en forma de libro - Cerradura con llave - Grande, Negro",
    "v": []
   },
   "B078SYM7X5": {
@@ -5621,6 +5621,10 @@
  },
  "problem": {},
  "rejected": {
+  "B000K09Z4W": {
+   "t": "2026-12-22T21:31:26.288854+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B005LG2JN4": {
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5721,6 +5725,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0HMZPLJQM",
+   "c": "Seguridad del hogar",
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/71vtGA3D2wL._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 259.0,
+   "p": 201.76,
+   "r": 4.4,
+   "t": "2026-12-22T21:31:26.288854+00:00",
+   "title": "WASJOYE 103L Grand Caja Fuerte Ignífuga de Gabinet con 2 Cajón-70*40*37cm"
+  },
+  {
    "a": "B0GMRDZ2HP",
    "c": "Muebles",
    "e": "🪑",
@@ -5743,18 +5759,6 @@
    "r": 4.3,
    "t": "2026-12-22T19:31:31.465490+00:00",
    "title": "Fuente de Agua para Gatos y Perros, 2.2L Bebedero Automático con Indicador LED, Bomba Ultra Silenciosa, Sistema de Triple Filtración, Dispensador de Agua Sin BPA, Negro"
-  },
-  {
-   "a": "B013SJZU3Q",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/51P1Zz7N7qL._AC_UL320_.jpg",
-   "n": 99,
-   "op": 221.48,
-   "p": 139.6,
-   "r": 4.6,
-   "t": "2026-12-22T18:31:11.409258+00:00",
-   "title": "Manfrotto 290 Xtra - Kit trípode de 3 secciones y rótula 2Way fluída (aluminio)"
   }
  ],
  "store_skip": {
@@ -5773,6 +5777,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 29
+  "n": 30
  }
 }
