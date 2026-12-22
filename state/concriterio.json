@@ -14,7 +14,7 @@
   "Bebé": "2026-12-22T07:31:05.353554+00:00",
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
-  "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
+  "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
   "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
   "Camping y montaña": "2026-12-22T10:31:28.808657+00:00",
   "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T12:26:23.216862+00:00",
+ "next_at": "2026-12-22T12:59:27.629059+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3814,19 +3814,6 @@
    "title": "AOC 24B31H Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, (1920x1080 HDMI 1x 1.4) Negro",
    "v": []
   },
-  "B0F1ZXKZ17": {
-   "c": "Salud",
-   "d": 14,
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/71Aq1TTs86L._AC_UL320_.jpg",
-   "m": 1031,
-   "op": 15.99,
-   "p": 13.71,
-   "s": "ofertas",
-   "t": "2026-12-08T12:02:17.054819+00:00",
-   "title": "Healthtree JKS50B Pulsioxímetro de Dedo, Oximetro dedo con PI",
-   "v": []
-  },
   "B0F227Q92B": {
    "c": "Televisores",
    "d": 19,
@@ -4111,6 +4098,19 @@
    "s": "busqueda",
    "t": "2026-12-17T12:31:57.057849+00:00",
    "title": "Lenovo Monitor Gaming Legion 27U‑10 27\" 4K UHD (160Hz, IPS, 0.5ms, HDR10, G‑Sync Compatible, FreeSync Premium, HDMI 2.1, ergonómico) – Negro Azabache",
+   "v": []
+  },
+  "B0FHPS5LXC": {
+   "c": "Cafeteras",
+   "d": 27,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/51RGhp75uhL._AC_UL320_.jpg",
+   "m": 1478,
+   "op": 149.99,
+   "p": 109.98,
+   "s": "ofertas",
+   "t": "2026-12-22T12:31:41.908629+00:00",
+   "title": "CERA+ PCM03S Cafetera Espresso Portátil Autocalentable,13500mAh,20BAR,USB-C",
    "v": []
   },
   "B0FJ8JD13T": {
@@ -5624,6 +5624,10 @@
    "t": "2026-12-22T09:31:08.523123+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B08HSJY2JT": {
+   "t": "2026-12-22T12:31:07.667671+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5723,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 11
+  "n": 12
  }
 }
