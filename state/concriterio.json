@@ -11,7 +11,7 @@
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
   "Barras de sonido": "2026-12-20T12:31:05.168339+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
-  "Bebé": "2026-12-18T09:31:07.206707+00:00",
+  "Bebé": "2026-12-22T07:31:05.353554+00:00",
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T07:26:37.147620+00:00",
+ "next_at": "2026-12-22T07:57:55.788397+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1158,6 +1158,19 @@
    "s": "ofertas",
    "t": "2026-12-12T14:46:17.983745+00:00",
    "title": "Razer Goliathus Extended Chroma - Alfombrilla Suave para Juegos con iluminación RGB (Soporte para Cables, Superficie de Tela, Borde Cosido, optimizado para Todos los Ratones) Negro",
+   "v": []
+  },
+  "B07FMM2W12": {
+   "c": "Bebé",
+   "d": 40,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/71YQZfxeMuL._AC_UL320_.jpg",
+   "m": 1467,
+   "op": 74.99,
+   "p": 44.99,
+   "s": "ambas",
+   "t": "2026-12-22T07:31:47.829199+00:00",
+   "title": "Philips Avent, vigilabebés con Audio DECT, Audio bidireccional, sin interferencias, Rango de 330 m, 24 Horas de duración de la batería, Modo ecológico Inteligente, luz Nocturna, SCD503/26",
    "v": []
   },
   "B07GPWY8S6": {
@@ -5579,10 +5592,6 @@
  },
  "problem": {},
  "rejected": {
-  "B079H7JVL3": {
-   "t": "2026-12-21T07:31:03.121493+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07FTPX71F": {
    "t": "2026-12-21T15:01:13.683169+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5626,6 +5635,10 @@
   "B0FLQDCR7X": {
    "t": "2026-12-21T19:45:48.276940+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0HDPL91VR": {
+   "t": "2026-12-22T07:31:05.353554+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-22",
@@ -5659,13 +5672,13 @@
   "pp:46599143127": "2026-12-21T14:31:10.192922+00:00"
  },
  "summary_day": "2026-12-21",
- "tg_offset": 511048342,
+ "tg_offset": 511048345,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 1
+  "n": 2
  }
 }

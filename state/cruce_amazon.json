@@ -1951,6 +1951,13 @@
     ]
    }
   },
+  "3221614006418": {
+   "a": "B08C7XVSYS",
+   "t": "2026-12-22T07:31:05.353554+00:00",
+   "title": "Rowenta RO2957 Swift Power Cyclonic, Aspiradora de Remolque sin Bolsa, Teconología ciclónica, Animal Kit, Radio de 7.6 m, Filtrado hasta 99.98%",
+   "v": 3,
+   "via": "ean"
+  },
   "3307216257646": {
    "a": "B0BDLZS5NC",
    "t": "2026-12-01T00:20:31.415312+00:00",
@@ -12577,7 +12584,7 @@
    "pp_drop": 20,
    "pp_median": 295.99,
    "pp_price": 237.95,
-   "t": "2026-12-20T06:20:28.874038+00:00",
+   "t": "2026-12-22T07:31:05.353554+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13122,6 +13129,27 @@
    "t": "2026-12-19T09:31:02.022693+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46599141976": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Rowenta RO2957 Swift Power Cyclonic, Aspiradora de Remolque sin Bolsa, Teconología ciclónica, Animal Kit, Radio de 7.6 m, Filtrado hasta 99.98%",
+   "asin": "B08C7XVSYS",
+   "disponible": true,
+   "ean": "3221614006418",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
+   "pista": "1350789 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 23,
+   "pp_median": 150.95,
+   "pp_price": 115.95,
+   "t": "2026-12-22T07:31:05.353554+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46599142001": {
    "ahorro_vs_amazon": 16,
@@ -15445,7 +15473,7 @@
   "no_esta": 36,
   "oferta_real": 22,
   "pvpr_inflado": 1,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-22T07:01:18.662701+00:00"
+ "updated": "2026-12-22T07:31:05.353554+00:00"
 }
