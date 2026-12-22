@@ -4300,6 +4300,21 @@
    "title": "LEGO Editions Trofeo Oficial de la Copa Mundial de la FIFA 43020",
    "via": "ean"
   },
+  "5702018329702": {
+   "a": "",
+   "t": "2026-12-22T10:31:28.808657+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO City Camión de Exposición de F1 con Coche de Carreras Audi F1 60493",
+     "LEGO City Coches de F1 Williams Racing y Haas F1 60464",
+     "LEGO City Parada en Boxes de F1, Equipo de Mecánicos y Coche Ferrari 60443"
+    ]
+   }
+  },
   "5702018345344": {
    "a": "B0HJ5TTK12",
    "t": "2026-12-22T07:59:55.923312+00:00",
@@ -8403,7 +8418,7 @@
    "pp_drop": 16,
    "pp_median": 549.0,
    "pp_price": 459.0,
-   "t": "2026-12-20T10:31:00.098016+00:00",
+   "t": "2026-12-22T10:31:28.808657+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15470,6 +15485,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47131747360": {
+   "ean": "5702018329702",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Juego de construcción LEGO City 60521 Coche de Carreras vs. Lancha de Carreras",
+   "pp_drop": 29,
+   "pp_median": 37.95,
+   "pp_price": 26.95,
+   "t": "2026-12-22T10:31:28.808657+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO City Camión de Exposición de F1 con Coche de Carreras Audi F1 60493",
+     "LEGO City Coches de F1 Williams Racing y Haas F1 60464",
+     "LEGO City Parada en Boxes de F1, Equipo de Mecánicos y Coche Ferrari 60443"
+    ]
+   }
+  },
   "47131747363": {
    "ean": "5702018345399",
    "lista": "candidates",
@@ -15497,10 +15534,10 @@
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
-  "no_esta": 36,
+  "no_esta": 37,
   "oferta_real": 23,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T10:01:17.067587+00:00"
+ "updated": "2026-12-22T10:31:28.808657+00:00"
 }

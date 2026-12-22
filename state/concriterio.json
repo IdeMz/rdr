@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-20T10:31:00.098016+00:00",
   "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
-  "Camping y montaña": "2026-12-19T21:40:47.551556+00:00",
+  "Camping y montaña": "2026-12-22T10:31:28.808657+00:00",
   "Cargadores y baterías": "2026-12-20T08:31:00.507996+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
   "Climatización": "2026-12-20T19:31:09.028165+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T10:29:13.659815+00:00",
+ "next_at": "2026-12-22T11:01:08.894121+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -248,6 +248,19 @@
    "s": "ofertas",
    "t": "2026-12-16T08:01:49.717288+00:00",
    "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
+   "v": []
+  },
+  "B0030BG9QA": {
+   "c": "Camping y montaña",
+   "d": 18,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/71KhjXJV7FL._AC_UL320_.jpg",
+   "m": 1474,
+   "op": 167.2,
+   "p": 137.5,
+   "s": "ambas",
+   "t": "2026-12-22T10:31:59.755727+00:00",
+   "title": "Coleman 4-Personen Zelt Coastline Deluxe Tienda de campaña de túnes de 4 plazas para Camping o Festivales",
    "v": []
   },
   "B003OJ8RAE": {
@@ -3658,19 +3671,6 @@
    "title": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
    "v": []
   },
-  "B0DSZRL2W9": {
-   "c": "Accesorios de coche",
-   "d": 34,
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/71AyjOamMVL._AC_UL320_.jpg",
-   "m": 1027,
-   "op": 189.99,
-   "p": 126.34,
-   "s": "ambas",
-   "t": "2026-12-08T10:01:35.427145+00:00",
-   "title": "BOTSLAB Dash Cam Delantera y Trasera, Kit de Cableado, 64 GB",
-   "v": []
-  },
   "B0DTK1P8MF": {
    "c": "Fitness en casa",
    "d": 36,
@@ -4371,18 +4371,6 @@
    "s": "busqueda",
    "t": "2026-12-11T16:01:45.034122+00:00",
    "title": "Samsung Galaxy Tab A11+ 128GB, Tableta con IA, Pantalla de 11\" con 90 Hz, 6GB de Memoria, Altavoces Cuádruples Dolby, Garantía del Fabricante 3 Años + 1 Año Extra, Gris (Versión Española)",
-   "v": []
-  },
-  "B0G1MFSYJ1": {
-   "c": "",
-   "d": 0,
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/515erOgjRZL._AC_SL1500_.jpg",
-   "m": 1028,
-   "manual": true,
-   "p": 15.83,
-   "t": "2026-12-08T10:30:53.113782+00:00",
-   "title": "MantoLite LED 60,5 cm Lámpara de baño de pared IP44 360° Lámpara de pared moderna para interiores 12W 3CCT Negro mate",
    "v": []
   },
   "B0G1NHVHPF": {
@@ -5675,6 +5663,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B01CR02WPG",
+   "c": "Camping y montaña",
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/81h4ty9arYL._AC_UL320_.jpg",
+   "n": 69,
+   "op": 204.79,
+   "p": 170.49,
+   "r": 4.2,
+   "t": "2026-12-22T10:31:28.808657+00:00",
+   "title": "Camp 2 Seater Tent Minima 2 SL Blue"
+  },
+  {
    "a": "B0C78G8ZPR",
    "c": "Maquillaje",
    "e": "💄",
@@ -5697,18 +5697,6 @@
    "r": 4.3,
    "t": "2026-12-22T07:59:55.923312+00:00",
    "title": "Hub USB 3.0,USB Hub 7 en 1 USB C HUB,HUB Incluye 1*USB 3.0 5Gbps, 4 *USB 2.0, 2 * USB-C,Adaptador USB,regleta USB Compatible para MacBook,iMac,iPad,Surface, XPS, PC, Windows, Linux, portátiles, etc."
-  },
-  {
-   "a": "B0B82XWPCG",
-   "c": "Accesorios de móvil",
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/71EqhTXuKuL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 44.9,
-   "p": 25.0,
-   "r": 4.6,
-   "t": "2026-12-22T07:01:18.662701+00:00",
-   "title": "Kipling TALLY Bolsa de teléfono"
   }
  ],
  "store_skip": {
@@ -5734,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 7
+  "n": 8
  }
 }
