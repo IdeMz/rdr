@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-21T07:01:14.422537+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-21T16:31:24.877607+00:00",
-  "Suplementos": "2026-12-19T14:51:17.199893+00:00",
+  "Suplementos": "2026-12-22T20:31:27.276173+00:00",
   "Tablets": "2026-12-22T09:01:14.325444+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T20:30:23.921109+00:00",
+ "next_at": "2026-12-22T20:58:20.145940+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1902,6 +1902,19 @@
    "title": "Beurer PO 35 Pulsioxímetro, medición de la saturación de oxígeno (SpO2) y de la frecuencia cardíaca (pulso), uso indoloro, pantalla a color de fácil lectura, visualización de la frecuencia cardíaca",
    "v": []
   },
+  "B08PFWQ6NB": {
+   "c": "Suplementos",
+   "d": 35,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/517WOiwHxpL._AC_UL320_.jpg",
+   "m": 1494,
+   "op": 14.4,
+   "p": 9.36,
+   "s": "ofertas",
+   "t": "2026-12-22T20:32:00.036709+00:00",
+   "title": "VITALDIN Gominolas de Biotina + Colágeno - Sin Gluten - 60uds",
+   "v": []
+  },
   "B08RYXNN6T": {
    "c": "Jardín",
    "d": 10,
@@ -2303,19 +2316,6 @@
    "s": "ambas",
    "t": "2026-12-18T15:02:35.468859+00:00",
    "title": "ASUS ROG Strix 1200W Platinum - Fuente de Alimentación",
-   "v": []
-  },
-  "B09X3FTL7F": {
-   "c": "Redes y wifi",
-   "d": 47,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/71DyyPvz9wL._AC_UY218_.jpg",
-   "m": 1046,
-   "op": 39.9,
-   "p": 21.11,
-   "s": "ofertas",
-   "t": "2026-12-08T20:01:50.333000+00:00",
-   "title": "TP-Link Archer TX20U Plus - Adaptador WiFi 6 USB, AX1800 Doble Banda",
    "v": []
   },
   "B09YHQRDNR": {
@@ -5649,6 +5649,10 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B081NV241R": {
+   "t": "2026-12-22T20:31:27.276173+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0874V8THD": {
    "t": "2026-12-22T09:31:08.523123+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5769,6 +5773,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 27
+  "n": 28
  }
 }
