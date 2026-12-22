@@ -39,7 +39,7 @@
   "Gaming": "2026-12-19T21:10:43.669829+00:00",
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
-  "Herramientas": "2026-12-19T13:01:31.106907+00:00",
+  "Herramientas": "2026-12-22T17:01:25.518750+00:00",
   "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
   "Iluminación": "2026-12-21T08:01:11.677799+00:00",
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T16:57:49.888179+00:00",
+ "next_at": "2026-12-22T17:26:30.269321+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2513,6 +2513,19 @@
    "title": "Cecotec Cafetera de Goteo Programable Coffee 66 Smart Plus. 950W, Capacidad 12 Cafés, Tecnología ExtemAroma y Función AutoClean, Acabados en Acero Inox, Pantalla LCD, 1,5 L",
    "v": []
   },
+  "B0BNW2DQRQ": {
+   "c": "Herramientas",
+   "d": 10,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/613R68DUdkL._AC_UL320_.jpg",
+   "m": 1487,
+   "op": 59.96,
+   "p": 53.95,
+   "s": "busqueda",
+   "t": "2026-12-22T17:02:09.623188+00:00",
+   "title": "WORX WX718 Amoladora con Cable 900 W, 125 mm, 12.000 rpm, con Maletín",
+   "v": []
+  },
   "B0BPZSG1CX": {
    "c": "Pequeño electrodoméstico",
    "d": 22,
@@ -3929,19 +3942,6 @@
    "s": "ofertas",
    "t": "2026-12-22T09:01:46.901189+00:00",
    "title": "Amazon Alexa Tablet 11 (novedad), 8 GB de RAM, 64 GB, Grafito | Pantalla 2,5K de 11″, Batería para todo el día, Con Google Play, Diseñada para Alexa+",
-   "v": []
-  },
-  "B0F62ZD56P": {
-   "c": "Jardín",
-   "d": 13,
-   "e": "🌱",
-   "img": "https://m.media-amazon.com/images/I/81pXpqx2whL._AC_UL320_.jpg",
-   "m": 1040,
-   "op": 479.9,
-   "p": 419.87,
-   "s": "ofertas",
-   "t": "2026-12-08T16:41:10.347381+00:00",
-   "title": "tectake® Silla de Jardín Elegante de Madera Acacia, Respaldo de Cuerda, Sillas Jardin Exterior, Cojines Desmontables, Muebles Terraza Exterior, Silla con Reposabrazos Cómoda - Set de 6 Arena",
    "v": []
   },
   "B0F6MVFDRZ": {
@@ -5612,8 +5612,16 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00S6OMGY0": {
+   "t": "2026-12-22T17:01:25.518750+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01MUH04HJ": {
    "t": "2026-12-22T13:31:05.328220+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0787JNJ5J": {
+   "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07RM4B5LJ": {
@@ -5636,16 +5644,16 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
-  "B0B29N9D96": {
-   "t": "2026-12-21T17:01:18.503056+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BLNDNBG1": {
    "t": "2026-12-22T07:59:55.923312+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CPFT191B": {
    "t": "2026-12-22T13:01:19.457908+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CPQ4SL1Z": {
+   "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DGKSS989": {
@@ -5724,6 +5732,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 20
+  "n": 21
  }
 }
