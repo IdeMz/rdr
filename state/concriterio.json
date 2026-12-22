@@ -35,7 +35,7 @@
   "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
   "Fotografía": "2026-12-22T18:31:11.409258+00:00",
   "Freidoras de aire": "2026-12-22T13:01:19.457908+00:00",
-  "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
+  "Gafas de sol": "2026-12-22T20:01:20.345144+00:00",
   "Gaming": "2026-12-22T19:01:24.419775+00:00",
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T19:58:04.317555+00:00",
+ "next_at": "2026-12-22T20:30:23.921109+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3983,6 +3983,19 @@
    "title": "Princess Freidora de Aire Slim, 8 L, 2000 W, Ventana de Visualización",
    "v": []
   },
+  "B0F7RM7JNY": {
+   "c": "Gafas de sol",
+   "d": 40,
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/51qeHoU71AL._AC_UL320_.jpg",
+   "m": 1493,
+   "op": 20.0,
+   "p": 12.0,
+   "s": "busqueda",
+   "t": "2026-12-22T20:01:48.825373+00:00",
+   "title": "Spicoli Sunglasses Gafas Unisex adulto (Pack de 1)",
+   "v": []
+  },
   "B0F8HWGNV7": {
    "c": "Herramientas",
    "d": 23,
@@ -4046,19 +4059,6 @@
    "s": "ambas",
    "t": "2026-12-19T09:02:05.083519+00:00",
    "title": "Lenor Aire Fresco Suavizante Ropa Brisa Limpia, Pack 8x50 Lavados (400)",
-   "v": []
-  },
-  "B0FFLP5QRJ": {
-   "c": "Decoración navideña",
-   "d": 42,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/813pJe7KkPL._AC_UL320_.jpg",
-   "m": 1045,
-   "op": 25.99,
-   "p": 15.19,
-   "s": "ofertas",
-   "t": "2026-12-08T19:31:45.828154+00:00",
-   "title": "Cortina de Luces Navidad Exterior，10m 400 LED Cascada Luces de IP44 Impermeable con 8 Modos,Cortina Led Función de Memoria, Temporizador, Decoración para Navidad, Fiesta, Boda",
    "v": []
   },
   "B0FFLX6PLH": {
@@ -5685,20 +5685,12 @@
    "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DGKSS989": {
-   "t": "2026-12-15T19:50:45.292601+00:00",
-   "why": "descartada a mano"
-  },
   "B0F8GTH7G7": {
    "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FL7QLH89": {
    "t": "2026-12-22T19:01:24.419775+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FLQDCR7X": {
-   "t": "2026-12-21T19:45:48.276940+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FP1YT84W": {
@@ -5777,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 26
+  "n": 27
  }
 }
