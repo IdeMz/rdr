@@ -1519,6 +1519,13 @@
     ]
    }
   },
+  "0840493624327": {
+   "a": "B0HJ2JD3G7",
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "title": "Motorola Moto Watch Ultra 2/32GB LTE Black",
+   "v": 3,
+   "via": "ean"
+  },
   "0843367134168": {
    "a": "B0DJC6KPJJ",
    "t": "2026-11-27T01:50:42.494749+00:00",
@@ -3538,6 +3545,21 @@
     ]
    }
   },
+  "4823114040214": {
+   "a": "",
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "X-Sense Detector de Monóxido de Carbono, Alarma de CO con Batería Reemplazable y Pantalla Digital, A",
+     "Smartwares Detector de CO, Sensor de 10 Años, Pilas Sustituibles de 5 Años",
+     "FireAngel 2 Detectores de Monóxido de Carbono con Sensor de 10 Años de Duración y Pilas AA – Alarma "
+    ]
+   }
+  },
   "4823114044113": {
    "a": "",
    "t": "2026-12-19T04:05:29.045028+00:00",
@@ -4241,6 +4263,21 @@
    "t": "2026-11-15T00:50:26.258760+00:00",
    "title": "LEGO Editions Trofeo Oficial de la Copa Mundial de la FIFA 43020",
    "via": "ean"
+  },
+  "5702018345399": {
+   "a": "",
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO City Asalto al Tren de Policía 60508",
+     "LEGO City Tren de Vapor Clásico 60511",
+     "LEGO City Tren de Pasajeros de Alta Velocidad 60337"
+    ]
+   }
   },
   "5706751067112": {
    "a": "B0BZLR766G",
@@ -10439,6 +10476,26 @@
     ]
    }
   },
+  "46239681317": {
+   "ahorro_vs_amazon": 14,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 399.31,
+   "amz_title": "Motorola Moto Watch Ultra 2/32GB LTE Black",
+   "asin": "B0HJ2JD3G7",
+   "disponible": true,
+   "ean": "0840493624327",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "14 % por debajo del habitual en Amazon (399.31)",
+   "name": "Motorola Moto Watch Ultra Acero 46 mm 4G OLED NFC 5ATM",
+   "pp_drop": 20,
+   "pp_median": 429.95,
+   "pp_price": 342.95,
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239681324": {
    "ean": "6978099570053",
    "lista": "candidates",
@@ -13753,6 +13810,28 @@
     ]
    }
   },
+  "46599143757": {
+   "ean": "4823114040214",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Detector de Monóxido de Carbono Ajax FireProtect 2 RB (CO) Blanco Sirena",
+   "pp_drop": 26,
+   "pp_median": 143.95,
+   "pp_price": 106.95,
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "X-Sense Detector de Monóxido de Carbono, Alarma de CO con Batería Reemplazable y Pantalla Digital, A",
+     "Smartwares Detector de CO, Sensor de 10 Años, Pilas Sustituibles de 5 Años",
+     "FireAngel 2 Detectores de Monóxido de Carbono con Sensor de 10 Años de Duración y Pilas AA – Alarma "
+    ]
+   }
+  },
   "46599143952": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -15182,16 +15261,38 @@
    "t": "2026-12-17T05:50:29.547001+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "47131747363": {
+   "ean": "5702018345399",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Juego de construcción LEGO City 60536 Tren Eléctrico de Alta Velocidad 1205 Piezas +7 años",
+   "pp_drop": 24,
+   "pp_median": 204.95,
+   "pp_price": 154.95,
+   "t": "2026-12-22T05:50:28.155292+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO City Asalto al Tren de Policía 60508",
+     "LEGO City Tren de Vapor Clásico 60511",
+     "LEGO City Tren de Pasajeros de Alta Velocidad 60337"
+    ]
+   }
   }
  },
- "night_at": "2026-12-22T05:35:26.664602+00:00",
+ "night_at": "2026-12-22T05:50:28.155292+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 1,
-  "no_esta": 32,
-  "oferta_real": 19,
+  "no_esta": 34,
+  "oferta_real": 20,
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-22T05:35:26.664602+00:00"
+ "updated": "2026-12-22T05:50:28.155292+00:00"
 }
