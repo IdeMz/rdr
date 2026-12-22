@@ -9078,11 +9078,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1313094 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1318970 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-22T05:10:18.380571+00:00",
+   "t": "2026-12-22T11:31:02.257559+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15405,26 +15405,6 @@
     ]
    }
   },
-  "47007155079": {
-   "ahorro_vs_amazon": -11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 549.79,
-   "amz_title": "Acer Predator X27UF3bmiipruzx 27' OLED-Gaming-Monitor mit 480Hz Bildwiederholfrequenz",
-   "asin": "B0BF9BJR5M",
-   "disponible": true,
-   "ean": "4711474136749",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 549.79 frente a 608.94",
-   "name": "Monitor gaming Acer 27 pulgadas OLED WQHD 0,03 ms Negro UM.GXXEE.303",
-   "pp_drop": 39,
-   "pp_median": 999.94,
-   "pp_price": 608.94,
-   "t": "2026-12-08T11:30:52.648697+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "47007155992": {
    "ahorro_vs_amazon": -16,
    "amz_low30": null,
@@ -15539,5 +15519,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T11:01:17.998160+00:00"
+ "updated": "2026-12-22T11:31:02.257559+00:00"
 }

@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-21T21:45:47.083055+00:00",
   "Componentes PC": "2026-12-20T16:35:40.752274+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
-  "Cuidado del cabello": "2026-12-20T13:31:00.702592+00:00",
+  "Cuidado del cabello": "2026-12-22T11:31:02.257559+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-21T16:01:16.860990+00:00",
   "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T11:30:59.574135+00:00",
+ "next_at": "2026-12-22T11:56:21.785638+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1525,6 +1525,19 @@
    "title": "Hombre Impermeables Lana Chaquetas Impermeables Esquí Cálidos Invierno Abrigos Térmicos Exteriores Abrigos con Capucha Desmontable",
    "v": []
   },
+  "B07ZHNJN7Z": {
+   "c": "Cuidado del cabello",
+   "d": 45,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71SCwq9civL._AC_UL320_.jpg",
+   "m": 1476,
+   "op": 49.9,
+   "p": 27.5,
+   "s": "ambas",
+   "t": "2026-12-22T11:31:49.395228+00:00",
+   "title": "Secador de Pelo BaByliss Retráctil – Secador potente de 2000 W, Cable retráctil para mayor comodidad, Tecnología iónica antiencrespamiento, 3 ajustes de temperatura y 2 velocidades, Negro, D373E",
+   "v": []
+  },
   "B07ZPTZ2GH": {
    "c": "Ciclismo",
    "d": 30,
@@ -2798,19 +2811,6 @@
    "s": "ambas",
    "t": "2026-12-21T11:01:49.476655+00:00",
    "title": "Amazon Kindle Paperwhite (modelo de 2024), 16 GB, Negro | Pantalla de 7\" sin reflejos, Semanas de autonomía, Sin publicidad",
-   "v": []
-  },
-  "B0CFW274ZS": {
-   "c": "Lego",
-   "d": 37,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81GjUvIYkYL._AC_UL320_.jpg",
-   "m": 1029,
-   "op": 79.99,
-   "p": 50.2,
-   "s": "ofertas",
-   "t": "2026-12-08T11:01:47.762532+00:00",
-   "title": "LEGO Icons McLaren MP4/4 y Ayrton Senna 10330",
    "v": []
   },
   "B0CFYJSQ62": {
@@ -5676,6 +5676,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B08R57HZ4Z",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71skkMNcooL._AC_UL320_.jpg",
+   "n": 9900,
+   "op": 29.99,
+   "p": 19.99,
+   "r": 4.5,
+   "t": "2026-12-22T11:31:02.257559+00:00",
+   "title": "Secador con ThermoProtect Series 3000 de Philips (modelo BHD350/10)"
+  },
+  {
    "a": "B01CR02WPG",
    "c": "Camping y montaña",
    "e": "🏕️",
@@ -5723,6 +5735,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 9
+  "n": 10
  }
 }
