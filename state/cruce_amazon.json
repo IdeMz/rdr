@@ -102,6 +102,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "0194644279554": {
+   "a": "B0F5G9WH2M",
+   "t": "2026-12-22T04:35:25.208145+00:00",
+   "title": "eufy Security Módulo WiFi, Adaptador de Doble Banda Exclusivo para Sistemas de Seguridad NVR PoE, Compatible con hasta 16 cámaras WiFi con batería y 32 sensores",
+   "v": 3,
+   "via": "ean"
+  },
   "0194644279967": {
    "a": "",
    "t": "2026-11-25T11:01:10.670462+00:00",
@@ -10687,27 +10694,27 @@
    "pp_drop": 26,
    "pp_median": 344.95,
    "pp_price": 256.96,
-   "t": "2026-12-20T04:05:48.336801+00:00",
+   "t": "2026-12-22T04:35:25.208145+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
   "46239685093": {
-   "ahorro_vs_amazon": 32,
+   "ahorro_vs_amazon": 36,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 57.21,
+   "amz_price": 60.54,
    "amz_title": "Ariete 4633 Freidora de aire caliente, 1400 W, capacidad 4 l, 9 programas, función batida y barbacoa, temperatura hasta 200 °C, negro",
    "asin": "B0CP3SCVL9",
    "disponible": true,
    "ean": "8003705122697",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "32 % por debajo del habitual en Amazon (57.21)",
+   "motivo": "36 % por debajo del habitual en Amazon (60.54)",
    "name": "Ariete 4L 1400W 9 programas Negro 4633/00 pantalla táctil Freidora de aire",
    "pp_drop": 39,
    "pp_median": 63.95,
    "pp_price": 38.95,
-   "t": "2026-12-20T04:20:28.403682+00:00",
+   "t": "2026-12-22T04:35:25.208145+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14403,6 +14410,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46693747540": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.0,
+   "amz_title": "eufy Security Módulo WiFi, Adaptador de Doble Banda Exclusivo para Sistemas de Seguridad NVR PoE, Compatible con hasta 16 cámaras WiFi con batería y 32 sensores",
+   "asin": "B0F5G9WH2M",
+   "disponible": true,
+   "ean": "0194644279554",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (69.00)",
+   "name": "Módulo WiFi Eufy Negro Doble Banda T87093W0",
+   "pp_drop": 35,
+   "pp_median": 92.99,
+   "pp_price": 59.99,
+   "t": "2026-12-22T04:35:25.208145+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46693747589": {
    "ean": "8006530021791",
    "lista": "candidates",
@@ -15084,14 +15111,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-22T04:20:30.349918+00:00",
+ "night_at": "2026-12-22T04:35:25.208145+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 31,
-  "oferta_real": 16,
+  "oferta_real": 17,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2026-12-22T04:20:30.349918+00:00"
+ "updated": "2026-12-22T04:35:25.208145+00:00"
 }
