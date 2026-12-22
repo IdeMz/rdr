@@ -3515,6 +3515,13 @@
     ]
    }
   },
+  "4823114015786": {
+   "a": "B07NF67YC2",
+   "t": "2026-12-22T06:20:30.206715+00:00",
+   "title": "Mando a Distancia SpaceControl para Sistema de Seguridad, Color Negro Ajax",
+   "v": 3,
+   "via": "nombre"
+  },
   "4823114015823": {
    "a": "",
    "t": "2026-12-19T06:05:33.644881+00:00",
@@ -8135,6 +8142,19 @@
     ]
    }
   },
+  "9120124825493": {
+   "a": "",
+   "t": "2026-12-22T06:20:30.206715+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Beafon Fitness Tracker Fit20F Podómetro Deporte Mode 100 + Calorías Consumo de Presión Arterial Frec"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "9120134280183": {
    "a": "B0DS4141DJ",
    "t": "2026-12-03T01:20:34.107419+00:00",
@@ -8636,6 +8656,26 @@
    "t": "2026-12-18T01:05:28.232594+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "44798925662": {
+   "ean": "9120124825493",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Beafon Fit 20F Dorado LCD GPS 25 días IP68 Pulsera de actividad",
+   "pp_drop": 33,
+   "pp_median": 47.95,
+   "pp_price": 31.94,
+   "t": "2026-12-22T06:20:30.206715+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Beafon Fitness Tracker Fit20F Podómetro Deporte Mode 100 + Calorías Consumo de Presión Arterial Frec"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
   },
   "44863297596": {
    "ahorro_vs_amazon": 17,
@@ -12503,7 +12543,7 @@
    "pp_drop": 23,
    "pp_median": 185.95,
    "pp_price": 143.95,
-   "t": "2026-12-20T04:20:28.403682+00:00",
+   "t": "2026-12-22T06:20:30.206715+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13375,6 +13415,26 @@
      "AJAX Detector de Apertura inalámbrico DoorProtect - Blanco - AJAX"
     ]
    }
+  },
+  "46599142736": {
+   "ahorro_vs_amazon": 8,
+   "amz_low30": null,
+   "amz_median": 34.77,
+   "amz_price": 30.0,
+   "amz_title": "Mando a Distancia SpaceControl para Sistema de Seguridad, Color Negro Ajax",
+   "asin": "B07NF67YC2",
+   "disponible": true,
+   "ean": "4823114015786",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 30.00 frente a 31.94",
+   "name": "Mando a distancia de alarma Ajax SpaceControl Jeweller Negro",
+   "pp_drop": 33,
+   "pp_median": 47.95,
+   "pp_price": 31.94,
+   "t": "2026-12-22T06:20:30.206715+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599142747": {
    "ean": "4823114015403",
@@ -15324,14 +15384,14 @@
    }
   }
  },
- "night_at": "2026-12-22T06:05:43.736223+00:00",
+ "night_at": "2026-12-22T06:20:30.206715+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 1,
-  "no_esta": 35,
+  "no_esta": 36,
   "oferta_real": 20,
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-22T06:05:43.736223+00:00"
+ "updated": "2026-12-22T06:20:30.206715+00:00"
 }
