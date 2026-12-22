@@ -9045,26 +9045,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45410578654": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": 59.99,
-   "amz_price": 55.0,
-   "amz_title": "ASUS RT-AX52 Pro (AX3000) - Router Extensible WiFi 6 de Doble Banda, Instant Guard, programación de Control Parental, VPN integrada, Compatible con AiMesh",
-   "asin": "B0F54HFLCR",
-   "disponible": true,
-   "ean": "4711387891971",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 55.00 frente a 55.99",
-   "name": "ASUS RT-AX52 Pro AX3000 WiFi 6 compatible con AiMesh 4 puertos Gigabit 4 antenas Router de doble banda",
-   "pp_drop": 38,
-   "pp_median": 89.99,
-   "pp_price": 55.99,
-   "t": "2026-12-08T16:10:44.558001+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "45418557923": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15519,5 +15499,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T16:01:23.218825+00:00"
+ "updated": "2026-12-22T16:31:08.417403+00:00"
 }

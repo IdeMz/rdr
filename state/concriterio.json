@@ -5,7 +5,7 @@
   "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
   "Almacenamiento": "2026-12-21T07:31:03.121493+00:00",
-  "Altavoces": "2026-12-20T17:05:54.435841+00:00",
+  "Altavoces": "2026-12-22T16:31:08.417403+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-22T14:31:08.203491+00:00",
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T16:26:49.802056+00:00",
+ "next_at": "2026-12-22T16:57:49.888179+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2266,19 +2266,6 @@
    "title": "INIU Cable USB C a USB C 100W, 2m Cable USB C PD QC Carga Rapida Cargador",
    "v": []
   },
-  "B09PHNR8KJ": {
-   "c": "Accesorios de móvil",
-   "d": 30,
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/61G6TKQuhuL._AC_UL320_.jpg",
-   "m": 1039,
-   "op": 19.99,
-   "p": 13.99,
-   "s": "ambas",
-   "t": "2026-12-08T16:11:10.576053+00:00",
-   "title": "UGREEN Soporte Móvil Coche Magsafe Suporte Telemovel Carro Magnético",
-   "v": []
-  },
   "B09PRG6MJX": {
    "c": "Redes y wifi",
    "d": 25,
@@ -2342,6 +2329,19 @@
    "s": "ambas",
    "t": "2026-12-14T13:51:26.284427+00:00",
    "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
+   "v": []
+  },
+  "B09ZQF5GZW": {
+   "c": "Altavoces",
+   "d": 36,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/818PH+QIfdL._AC_UL320_.jpg",
+   "m": 1486,
+   "op": 39.99,
+   "p": 25.72,
+   "s": "ambas",
+   "t": "2026-12-22T16:31:35.508275+00:00",
+   "title": "RIENOK Altavoz Bluetooth 30W Portátil Potente Impermeable IPX7 Negro",
    "v": []
   },
   "B0B2VQ462Z": {
@@ -5724,6 +5724,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 19
+  "n": 20
  }
 }
