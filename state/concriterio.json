@@ -19,7 +19,7 @@
   "Camping y montaña": "2026-12-22T10:31:28.808657+00:00",
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
-  "Climatización": "2026-12-20T19:31:09.028165+00:00",
+  "Climatización": "2026-12-22T16:01:23.218825+00:00",
   "Colchones y almohadas": "2026-12-21T21:45:47.083055+00:00",
   "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T15:59:01.825478+00:00",
+ "next_at": "2026-12-22T16:26:49.802056+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3502,19 +3502,6 @@
    "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h",
    "v": []
   },
-  "B0DF84JPCW": {
-   "c": "Monitores",
-   "d": 24,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/715vvskPjGL._AC_UL320_.jpg",
-   "m": 1038,
-   "op": 199.99,
-   "p": 152.1,
-   "s": "ambas",
-   "t": "2026-12-08T15:41:20.343037+00:00",
-   "title": "Lenovo L27h-4A - Monitor QHD 27\" (IPS, 4 Lados Ultrafinos, HDMI - DP - USB-C, 16:9, Tasa de Refresco 100 Hz, Tiempo Respuesta 1ms, Montaje VESA 100 mm, Ajuste Inclinación/Altura/Pivote/Giro) - Gris",
-   "v": []
-  },
   "B0DFZR8R74": {
    "c": "Impresoras",
    "d": 10,
@@ -4919,6 +4906,19 @@
    "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado",
    "v": []
   },
+  "B0H6X11X86": {
+   "c": "Climatización",
+   "d": 42,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/71pQJKnObyL._AC_UY218_.jpg",
+   "m": 1485,
+   "op": 89.99,
+   "p": 52.24,
+   "s": "ofertas",
+   "t": "2026-12-22T16:01:53.648585+00:00",
+   "title": "Calefactor Cerámico PTC 2000 W de Bajo Consumo, Calefactor Eléctrico Silencioso con 3 Modos, Mando a Distancia, Temporizador 12H, Modo ECO y Oscilación 70°, para Dormitorio, Oficina, Baño y Hogar",
+   "v": []
+  },
   "B0H6XHDKSH": {
    "c": "Móviles",
    "d": 37,
@@ -5672,6 +5672,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B013U7ONRA",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/51vZiLoPwoL._AC_UY218_.jpg",
+   "n": 726,
+   "op": 78.4,
+   "p": 54.0,
+   "r": 4.2,
+   "t": "2026-12-22T16:01:23.218825+00:00",
+   "title": "DeLonghi HSX 2320 - Calefactor (Radiador / ventilador, Interior, Color blanco, 2000 W, 60 m³)"
+  },
+  {
    "a": "B0BVR7BD59",
    "c": "Droguería",
    "e": "🧴",
@@ -5694,18 +5706,6 @@
    "r": 4.4,
    "t": "2026-12-22T14:31:08.203491+00:00",
    "title": "Philips Sonicare Power Flosser 3000 Cordless Irrigador oral, HX3826/33, Negro"
-  },
-  {
-   "a": "B008BPI2HE",
-   "c": "Instrumentos musicales",
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/719xj-F1OwL._AC_UL320_.jpg",
-   "n": 5900,
-   "op": 27.0,
-   "p": 22.95,
-   "r": 4.7,
-   "t": "2026-12-22T12:01:21.242743+00:00",
-   "title": "D'Addario Cejilla NS Tri-Action para Guitarra, Plata"
   }
  ],
  "store_skip": {
@@ -5724,6 +5724,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 18
+  "n": 19
  }
 }
