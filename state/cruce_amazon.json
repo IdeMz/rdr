@@ -11370,33 +11370,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599138621": {
-   "ean": "6975069309002",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Alfombrilla para arenero Petkit Purobot Ultra Impermeable Oxford 300D",
-   "pp_drop": 50,
-   "pp_median": 59.99,
-   "pp_price": 29.95,
-   "t": "2026-12-08T00:35:26.682196+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "PETKIT Pura MAX 2 Arenero Gatos Autolimpiable, Inodoro para Gato, Arenero Autolimpiable para Gatos, ",
-     "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5",
-     "PETKIT PUROBOT MAX Pro 2 Arenero Gatos Autolimpiable, Entrada Mayor, Cámara AI, Arenero Autolimpiabl"
-    ],
-    "nombre": [
-     "PETKIT Forro de Inodoro para Gatos, para PUROBOT Ultra Arenero Gatos Autolimpiable, Alto Rendimiento",
-     "Alfombrilla de arena para gatos de repuesto para bandeja de gato automática – Repelente al agua, ant",
-     "NewKe Paquete de 2 almohadillas de arena para gatos PETKIT PURAMAX 2 caja"
-    ]
-   }
-  },
   "46599138700": {
    "ean": "5904238486689",
    "lista": "to_verify",
@@ -13033,11 +13006,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Memoria RAM Silicon Power SO-DIMM 32GB DDR4 1x32GB 3200MHz Negro SP032GBSFU320X02",
-   "pista": "1106604 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1109878 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 16,
    "pp_median": 262.95,
    "pp_price": 220.95,
-   "t": "2026-12-21T19:45:48.276940+00:00",
+   "t": "2026-12-22T01:50:33.145327+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14729,26 +14702,6 @@
     ]
    }
   },
-  "46951850341": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 99.99,
-   "amz_title": "FIIO SNOWSKY Beatbox Boombox - Reproductor de CD Todo en uno, Altavoz Bluetooth estéreo de Alta fidelidad con LDAC, extracción de CD USB, Radio FM, Entrada AUX,",
-   "asin": "B0H6WGSQ4G",
-   "disponible": true,
-   "ean": "6953175721284",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 149.99 en PowerPlanet, pero en Amazon suele estar a 99.99",
-   "name": "Reproductor de CD FiiO Snowsky Beat-Box Bluetooth LDAC Portátil Negro",
-   "pp_drop": 38,
-   "pp_median": 149.99,
-   "pp_price": 92.95,
-   "t": "2026-12-08T00:35:26.682196+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46951850806": {
    "ean": "6941413251495",
    "lista": "candidates",
@@ -15031,7 +14984,7 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-21T23:05:24.116723+00:00",
+ "night_at": "2026-12-22T01:50:33.145327+00:00",
  "resumen": {
   "amazon_mas_barato": 15,
   "dudoso": 1,
@@ -15040,5 +14993,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-21T23:05:24.116723+00:00"
+ "updated": "2026-12-22T01:50:33.145327+00:00"
 }
