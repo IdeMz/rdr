@@ -81,13 +81,13 @@
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-22T10:01:17.067587+00:00",
-  "Zapatillas": "2026-12-20T19:01:35.347843+00:00",
+  "Zapatillas": "2026-12-22T13:31:05.328220+00:00",
   "eReaders": "2026-12-21T11:01:16.085320+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T13:28:42.748988+00:00",
+ "next_at": "2026-12-22T13:59:52.396234+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2930,6 +2930,19 @@
    "title": "Insta360 Ace Pro - Cámara de acción diseñada con Leica",
    "v": []
   },
+  "B0CKS1BPWJ": {
+   "c": "Zapatillas",
+   "d": 37,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/61B29xSy40L._AC_UL320_.jpg",
+   "m": 1480,
+   "op": 40.0,
+   "p": 25.16,
+   "s": "ofertas",
+   "t": "2026-12-22T13:31:37.311048+00:00",
+   "title": "Unisex Kids' Zapatilla Advantage Base 2.0 (Niños)",
+   "v": []
+  },
   "B0CKXT51LV": {
    "c": "Zapatillas",
    "d": 40,
@@ -5380,21 +5393,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3ishsiz",
    "v": []
   },
-  "ae:1005012918190908": {
-   "auto": true,
-   "c": "",
-   "d": 33,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf39b83350fd9432ba13c2091e420e8060.jpg",
-   "m": 1033,
-   "op": 94.21,
-   "p": 63.12,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-08T13:15:41.443793+00:00",
-   "title": "Teléfonos móviles K-Touch A17 Pro Max, teléfono celular de 7,3 pulgadas con desbloqueo facial, smartphone Android 15, económico, cámara de 16+48MP, batería de 7",
-   "u": "https://s.click.aliexpress.com/e/_c4WQ3pXr",
-   "v": []
-  },
   "ae:1005013031385837": {
    "auto": true,
    "c": "",
@@ -5612,6 +5610,10 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01MUH04HJ": {
+   "t": "2026-12-22T13:31:05.328220+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07FTPX71F": {
    "t": "2026-12-21T15:01:13.683169+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5731,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 13
+  "n": 14
  }
 }
