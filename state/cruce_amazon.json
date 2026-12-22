@@ -1877,6 +1877,13 @@
     ]
    }
   },
+  "3045380020757": {
+   "a": "B09DL7KV24",
+   "t": "2026-12-22T06:50:33.417993+00:00",
+   "title": "Tefal Airfryer EY5058 Easy Fry & Grill XL Precision (EY505815)",
+   "v": 3,
+   "via": "ean"
+  },
   "3045380026261": {
    "a": "B0DH8HYC7P",
    "t": "2026-11-17T14:01:04.582833+00:00",
@@ -5804,6 +5811,13 @@
    "title": "SHARGE ICEMAG 3 Qi2.2 25W Power Bank MagSafe 10000mAh con Refrigeración Activa",
    "via": "nombre"
   },
+  "6973626300257": {
+   "a": "B0CT612GNM",
+   "t": "2026-12-22T06:50:33.417993+00:00",
+   "title": "IMIKI SF1 Reloj Inteligente con Correa magnética, Pantalla AMOLED de 2,01 Pulgadas, conectividad Bluetooth, duración de la batería 15 días, medición de oxígeno ",
+   "v": 3,
+   "via": "ean"
+  },
   "6973888262621": {
    "a": "B0DGSMWXL2",
    "t": "2026-12-12T01:20:40.186199+00:00",
@@ -8413,19 +8427,19 @@
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 371.69,
+   "amz_price": 368.91,
    "amz_title": "Montre connectée Huawei Watch 5 42 mm Bluetooth Beige avec bracelet en fluoroélastomère Beige",
    "asin": "B0F1G8QQLM",
    "disponible": true,
    "ean": "6942103154287",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (371.69)",
+   "motivo": "19 % por debajo del habitual en Amazon (368.91)",
    "name": "Huawei Watch 5 42 mm Beige 1,38 pulgadas AMOLED GPS NFC 3 días +100 deportes 5ATM",
    "pp_drop": 20,
    "pp_median": 372.95,
    "pp_price": 299.9,
-   "t": "2026-12-20T06:05:27.013037+00:00",
+   "t": "2026-12-22T06:50:33.417993+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9538,6 +9552,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45956991636": {
+   "ahorro_vs_amazon": 21,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 90.99,
+   "amz_title": "Tefal Airfryer EY5058 Easy Fry & Grill XL Precision (EY505815)",
+   "asin": "B09DL7KV24",
+   "disponible": true,
+   "ean": "3045380020757",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "21 % por debajo del habitual en Amazon (90.99)",
+   "name": "Tefal Easy Fry & Grill EY5058 4.2 litros 1550 W Negro pantalla táctil Freidora de aire caliente",
+   "pp_drop": 26,
+   "pp_median": 96.95,
+   "pp_price": 71.95,
+   "t": "2026-12-22T06:50:33.417993+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956991641": {
    "ean": "622356282956",
    "lista": "candidates",
@@ -9970,6 +10004,26 @@
      "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power "
     ]
    }
+  },
+  "46082385635": {
+   "ahorro_vs_amazon": 37,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.81,
+   "amz_title": "IMIKI SF1 Reloj Inteligente con Correa magnética, Pantalla AMOLED de 2,01 Pulgadas, conectividad Bluetooth, duración de la batería 15 días, medición de oxígeno ",
+   "asin": "B0CT612GNM",
+   "disponible": true,
+   "ean": "6973626300257",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "37 % por debajo del habitual en Amazon (50.81)",
+   "name": "Imiki SF1 Negro 2,01 pulgadas AMOLED Llamadas Bluetooth 5 días IP68 Smartwatch",
+   "pp_drop": 32,
+   "pp_median": 46.95,
+   "pp_price": 31.94,
+   "t": "2026-12-22T06:50:33.417993+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46082385763": {
    "ahorro_vs_amazon": null,
@@ -15384,14 +15438,14 @@
    }
   }
  },
- "night_at": "2026-12-22T06:35:49.206675+00:00",
+ "night_at": "2026-12-22T06:50:33.417993+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 36,
-  "oferta_real": 20,
+  "oferta_real": 22,
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-22T06:35:49.206675+00:00"
+ "updated": "2026-12-22T06:50:33.417993+00:00"
 }
