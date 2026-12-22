@@ -1171,6 +1171,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0810038858739": {
+   "a": "B0B6WRRCM3",
+   "t": "2026-12-22T04:50:32.713760+00:00",
+   "title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
+   "v": 3,
+   "via": "ean"
+  },
   "0810056140830": {
    "a": "B0CY21PP3D",
    "t": "2026-11-18T18:01:04.377917+00:00",
@@ -8490,6 +8497,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "44787548808": {
+   "ahorro_vs_amazon": 12,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 192.25,
+   "amz_title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
+   "asin": "B0B6WRRCM3",
+   "disponible": true,
+   "ean": "0810038858739",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "12 % por debajo del habitual en Amazon (192.25)",
+   "name": "Fitbit Versa 4 Rosa AMOLED GPS NFC 6 días +40 deportes 5ATM Smartwatch",
+   "pp_drop": 25,
+   "pp_median": 227.95,
+   "pp_price": 169.94,
+   "t": "2026-12-22T04:50:32.713760+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "44787551166": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9538,27 +9565,6 @@
    "t": "2026-12-21T04:50:28.272289+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "45992962778": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": 374.49,
-   "amz_price": null,
-   "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Panta",
-   "asin": "B0FQFLQJB1",
-   "disponible": true,
-   "ean": "195950463330",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Apple Watch Series 11 GPS 46mm Gris Espacial NFC 38h Llamadas Bluetooth",
-   "pista": "2245555 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 24,
-   "pp_median": 524.95,
-   "pp_price": 396.95,
-   "t": "2026-12-08T04:35:27.954842+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "45992962794": {
    "ahorro_vs_amazon": 2,
@@ -10650,11 +10656,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1713648 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1830439 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-21T22:35:26.276678+00:00",
+   "t": "2026-12-22T04:50:32.713760+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15033,7 +15039,7 @@
    "pp_drop": 43,
    "pp_median": 109.0,
    "pp_price": 61.95,
-   "t": "2026-12-20T04:35:33.586361+00:00",
+   "t": "2026-12-22T04:50:32.713760+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15111,14 +15117,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-22T04:35:25.208145+00:00",
+ "night_at": "2026-12-22T04:50:32.713760+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 31,
-  "oferta_real": 17,
+  "oferta_real": 18,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2026-12-22T04:35:25.208145+00:00"
+ "updated": "2026-12-22T04:50:32.713760+00:00"
 }
