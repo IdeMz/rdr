@@ -1632,6 +1632,21 @@
    "v": 3,
    "via": "ean"
   },
+  "1230000160018": {
+   "a": "",
+   "t": "2026-12-22T04:20:30.349918+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "140W Cable USB-C a Magnético para Mac Book Pro/Air, USB-C A Mag Safe 3 2M",
+     "VITURE Cable USB-C con conector magnético 120 cm",
+     "140W USB C to Mag Safe 3 Cable para Mac Book Pro/Air Cable USBC a Magnético"
+    ]
+   }
+  },
   "1230000160872": {
    "a": "",
    "t": "2026-11-18T02:05:20.803491+00:00",
@@ -8901,6 +8916,28 @@
     ]
    }
   },
+  "45463833397": {
+   "ean": "1230000160018",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Cable Viture USB-C to Magnetic Connector Cable 120cm 20W",
+   "pp_drop": 42,
+   "pp_median": 59.96,
+   "pp_price": 34.94,
+   "t": "2026-12-22T04:20:30.349918+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "140W Cable USB-C a Magnético para Mac Book Pro/Air, USB-C A Mag Safe 3 2M",
+     "VITURE Cable USB-C con conector magnético 120 cm",
+     "140W USB C to Mag Safe 3 Cable para Mac Book Pro/Air Cable USBC a Magnético"
+    ]
+   }
+  },
   "45524178218": {
    "ean": "6978602500676",
    "lista": "candidates",
@@ -8966,24 +9003,24 @@
    "veredicto": "sin_precio"
   },
   "45781051500": {
-   "ahorro_vs_amazon": -25,
-   "amz_low30": 407.0,
-   "amz_median": 479.0,
-   "amz_price": 407.0,
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 744.0,
    "amz_title": "dreame Aqua10 Roller, Robot Aspirador con Mopa AquaRoll, Succión 30.000 Pa",
    "asin": "B0FN847V6W",
    "disponible": true,
    "ean": "6978515254666",
    "encontrado_por": "modelo",
    "lista": "candidates",
-   "motivo": "Amazon 407.00 frente a 599.95",
+   "motivo": "19 % por debajo del habitual en Amazon (744.00)",
    "name": "Dreame Aqua10 Ultra Roller 30000Pa LiDAR friegasuelos autovaciado autolimpieza 175 min 6400mAh Robot aspirador",
    "pp_drop": 36,
    "pp_median": 939.0,
    "pp_price": 599.95,
-   "t": "2026-12-20T04:05:48.336801+00:00",
+   "t": "2026-12-22T04:20:30.349918+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "45912508631": {
    "ahorro_vs_amazon": 20,
@@ -9544,7 +9581,7 @@
    "pp_drop": 50,
    "pp_median": 99.0,
    "pp_price": 49.99,
-   "t": "2026-12-20T04:05:48.336801+00:00",
+   "t": "2026-12-22T04:20:30.349918+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15047,14 +15084,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-22T04:05:26.449816+00:00",
+ "night_at": "2026-12-22T04:20:30.349918+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 12,
   "dudoso": 1,
-  "no_esta": 30,
-  "oferta_real": 15,
+  "no_esta": 31,
+  "oferta_real": 16,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2026-12-22T04:05:26.449816+00:00"
+ "updated": "2026-12-22T04:20:30.349918+00:00"
 }
