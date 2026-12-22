@@ -3449,6 +3449,21 @@
     ]
    }
   },
+  "4823114015762": {
+   "a": "",
+   "t": "2026-12-22T04:05:26.449816+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Kit 2 - Alarma para casa AJAX StarterKit Plus",
+     "AJAX KIT-6W Alarma para el hogar, Blanco",
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C"
+    ]
+   }
+  },
   "4823114015823": {
    "a": "",
    "t": "2026-12-19T06:05:33.644881+00:00",
@@ -5932,6 +5947,13 @@
     ]
    }
   },
+  "6976972040143": {
+   "a": "B0GCD98HP5",
+   "t": "2026-12-22T04:05:26.449816+00:00",
+   "title": "fairikabe Adaptador HDMI a USB-C Hembra 4K@60Hz — Convertidor de Fuente HDMI a Monitor USB-C y Gafas AR — Compatible con Viture, Xreal, RayNeo, Rokid; para PS5,",
+   "v": 3,
+   "via": "nombre"
+  },
   "6977076729149": {
    "a": "",
    "t": "2026-12-18T04:20:29.941894+00:00",
@@ -8386,6 +8408,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "43803281789": {
+   "ahorro_vs_amazon": -93,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 33.59,
+   "amz_title": "fairikabe Adaptador HDMI a USB-C Hembra 4K@60Hz — Convertidor de Fuente HDMI a Monitor USB-C y Gafas AR — Compatible con Viture, Xreal, RayNeo, Rokid; para PS5,",
+   "asin": "B0GCD98HP5",
+   "disponible": true,
+   "ean": "6976972040143",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 33.59 frente a 64.95",
+   "name": "Adaptador HDMI a USB-C para cargar las gafas AR RayNeo",
+   "pp_drop": 36,
+   "pp_median": 100.95,
+   "pp_price": 64.95,
+   "t": "2026-12-22T04:05:26.449816+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "44002890341": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -8568,7 +8610,7 @@
    }
   },
   "45243451548": {
-   "ahorro_vs_amazon": 43,
+   "ahorro_vs_amazon": 54,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 282.99,
@@ -8578,12 +8620,12 @@
    "ean": "0810123673285",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "43 % por debajo del habitual en Amazon (282.99)",
+   "motivo": "54 % por debajo del habitual en Amazon (282.99)",
    "name": "Cosori Dual Blaze TwinFry Chef Edition 2800W 10 L Negro 9 programas WiFi Freidora de aire",
-   "pp_drop": 19,
+   "pp_drop": 34,
    "pp_median": 196.95,
-   "pp_price": 159.95,
-   "t": "2026-12-21T18:31:10.794356+00:00",
+   "pp_price": 130.95,
+   "t": "2026-12-22T04:05:26.449816+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13097,6 +13139,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599142721": {
+   "ean": "4823114015762",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Kit de alarma Ajax StarterKit Negro Sensores de movimiento y apertura",
+   "pp_drop": 29,
+   "pp_median": 361.95,
+   "pp_price": 257.95,
+   "t": "2026-12-22T04:05:26.449816+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Kit 2 - Alarma para casa AJAX StarterKit Plus",
+     "AJAX KIT-6W Alarma para el hogar, Blanco",
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C"
+    ]
+   }
+  },
   "46599142730": {
    "ean": "4823114015144",
    "lista": "candidates",
@@ -14983,14 +15047,14 @@
    "veredicto": "pvpr_inflado"
   }
  },
- "night_at": "2026-12-22T03:20:35.814931+00:00",
+ "night_at": "2026-12-22T04:05:26.449816+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 13,
   "dudoso": 1,
-  "no_esta": 38,
-  "oferta_real": 19,
-  "pvpr_inflado": 3,
-  "sin_precio": 5
+  "no_esta": 30,
+  "oferta_real": 15,
+  "pvpr_inflado": 1,
+  "sin_precio": 4
  },
- "updated": "2026-12-22T03:20:35.814931+00:00"
+ "updated": "2026-12-22T04:05:26.449816+00:00"
 }
