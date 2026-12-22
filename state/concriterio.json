@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-21T07:31:03.121493+00:00",
   "Altavoces": "2026-12-20T17:05:54.435841+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
-  "Audio y hi-fi": "2026-12-20T14:01:12.091786+00:00",
+  "Audio y hi-fi": "2026-12-22T14:31:08.203491+00:00",
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
   "Barras de sonido": "2026-12-22T11:01:17.998160+00:00",
   "Baño": "2026-12-17T20:31:17.726617+00:00",
@@ -40,7 +40,7 @@
   "Gatos": "2026-12-19T10:30:58.574443+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-19T13:01:31.106907+00:00",
-  "Higiene personal": "2026-12-19T17:50:50.500192+00:00",
+  "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
   "Iluminación": "2026-12-21T08:01:11.677799+00:00",
   "Impresoras": "2026-12-19T20:40:47.512784+00:00",
   "Instrumentos musicales": "2026-12-22T12:01:21.242743+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T14:27:53.929647+00:00",
+ "next_at": "2026-12-22T14:56:21.202370+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1965,19 +1965,6 @@
    "s": "ofertas",
    "t": "2026-12-22T09:31:47.956696+00:00",
    "title": "Camiseta Deportiva Manga Corta Hombre , 7XS -2XL - Ligera y Transpirable, Ideal para Todo Tipo de Deporte - Academy IV",
-   "v": []
-  },
-  "B08ZXNWRVJ": {
-   "c": "Pequeño electrodoméstico",
-   "d": 43,
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/71EespxBoZL._AC_UL320_.jpg",
-   "m": 1035,
-   "op": 69.99,
-   "p": 39.99,
-   "s": "ambas",
-   "t": "2026-12-08T14:11:20.793428+00:00",
-   "title": "Mellerware Hotty Parrilla Eléctrica Sandwichera Grill 2200W, Apertura 180º",
    "v": []
   },
   "B092R5MCB3": {
@@ -4789,6 +4776,19 @@
    "title": "TABWEE Tablet Android 16 con Teclado, 24 GB RAM+ 256 GB ROM (4 TB TF)",
    "v": []
   },
+  "B0H28J8BYM": {
+   "c": "Higiene personal",
+   "d": 50,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71QDdOE7GVL._AC_UL320_.jpg",
+   "m": 1482,
+   "op": 39.99,
+   "p": 19.89,
+   "s": "ambas",
+   "t": "2026-12-22T14:32:04.463316+00:00",
+   "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
+   "v": []
+  },
   "B0H29D4R26": {
    "c": "Barras de sonido",
    "d": 44,
@@ -5626,6 +5626,10 @@
    "t": "2026-12-22T09:31:08.523123+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B08H4R221Z": {
+   "t": "2026-12-22T14:31:08.203491+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B08HSJY2JT": {
    "t": "2026-12-22T12:31:07.667671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5670,6 +5674,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0CDB2TS8M",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/812ZgHbdSiL._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 99.99,
+   "p": 69.99,
+   "r": 4.4,
+   "t": "2026-12-22T14:31:08.203491+00:00",
+   "title": "Philips Sonicare Power Flosser 3000 Cordless Irrigador oral, HX3826/33, Negro"
+  },
+  {
    "a": "B008BPI2HE",
    "c": "Instrumentos musicales",
    "e": "🎸",
@@ -5680,18 +5696,6 @@
    "r": 4.7,
    "t": "2026-12-22T12:01:21.242743+00:00",
    "title": "D'Addario Cejilla NS Tri-Action para Guitarra, Plata"
-  },
-  {
-   "a": "B08R57HZ4Z",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71skkMNcooL._AC_UL320_.jpg",
-   "n": 9900,
-   "op": 29.99,
-   "p": 19.99,
-   "r": 4.5,
-   "t": "2026-12-22T11:31:02.257559+00:00",
-   "title": "Secador con ThermoProtect Series 3000 de Philips (modelo BHD350/10)"
   }
  ],
  "store_skip": {
@@ -5714,6 +5718,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 15
+  "n": 16
  }
 }
