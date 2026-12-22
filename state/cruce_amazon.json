@@ -3485,6 +3485,21 @@
     ]
    }
   },
+  "4823114015649": {
+   "a": "",
+   "t": "2026-12-22T06:05:43.736223+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajx STREETSIREN Sirena de Exterior 115 dB Blanco",
+     "Ajax Sirena de interior Home Siren",
+     "AJAX KIT-6W Alarma para el hogar, Blanco"
+    ]
+   }
+  },
   "4823114015762": {
    "a": "",
    "t": "2026-12-22T04:05:26.449816+00:00",
@@ -6804,14 +6819,15 @@
   },
   "8021735229193": {
    "a": "",
-   "t": "2026-12-12T15:45:46.472520+00:00",
+   "t": "2026-12-22T06:05:43.736223+00:00",
    "v": 3,
    "vistos": {
     "ean": [
      "(sin resultados)"
     ],
     "nombre": [
-     "LOTUS Reloj Connected"
+     "LOTUS Reloj Inteligente Hombre Mujer - Smartwatch Caucho Rosa",
+     "LOTUS Reloj Inteligente Hombre - Smartwatch Caucho Negro"
     ]
    }
   },
@@ -9735,10 +9751,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Celly Lotus 500 Collection 2,01 pulgadas Llamadas Bluetooth 4 días IP67 Smartwatch",
-   "pp_drop": 29,
-   "pp_median": 69.99,
-   "pp_price": 49.95,
-   "t": "2026-12-14T16:45:44.640704+00:00",
+   "pp_drop": 31,
+   "pp_median": 57.95,
+   "pp_price": 39.95,
+   "t": "2026-12-22T06:05:43.736223+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9746,7 +9762,8 @@
      "(sin resultados)"
     ],
     "nombre": [
-     "LOTUS Reloj Connected"
+     "LOTUS Reloj Inteligente Hombre Mujer - Smartwatch Caucho Rosa",
+     "LOTUS Reloj Inteligente Hombre - Smartwatch Caucho Negro"
     ]
    }
   },
@@ -11979,10 +11996,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Darkflash Cristal Templado ATX 360mm Radiador Negro DS900WD Midi Tower 4 ventiladores Caja PC",
-   "pp_drop": 27,
+   "pp_drop": 30,
    "pp_median": 65.29,
-   "pp_price": 47.95,
-   "t": "2026-12-20T07:01:12.039309+00:00",
+   "pp_price": 45.96,
+   "t": "2026-12-22T06:05:43.736223+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13400,6 +13417,28 @@
      "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
      "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
      "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+    ]
+   }
+  },
+  "46599142770": {
+   "ean": "4823114015649",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Sirena de alarma Ajax Systems StreetSiren DoubleDeck Negro",
+   "pp_drop": 24,
+   "pp_median": 154.99,
+   "pp_price": 117.95,
+   "t": "2026-12-22T06:05:43.736223+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Ajx STREETSIREN Sirena de Exterior 115 dB Blanco",
+     "Ajax Sirena de interior Home Siren",
+     "AJAX KIT-6W Alarma para el hogar, Blanco"
     ]
    }
   },
@@ -15285,14 +15324,14 @@
    }
   }
  },
- "night_at": "2026-12-22T05:50:28.155292+00:00",
+ "night_at": "2026-12-22T06:05:43.736223+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 1,
-  "no_esta": 34,
+  "no_esta": 35,
   "oferta_real": 20,
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-22T05:50:28.155292+00:00"
+ "updated": "2026-12-22T06:05:43.736223+00:00"
 }
