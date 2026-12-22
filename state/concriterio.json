@@ -32,7 +32,7 @@
   "Domótica": "2026-12-21T20:45:52.238302+00:00",
   "Droguería": "2026-12-22T15:01:18.311080+00:00",
   "Drones": "2026-12-21T15:01:13.683169+00:00",
-  "Fitness en casa": "2026-12-21T11:31:07.413495+00:00",
+  "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
   "Fotografía": "2026-12-21T08:30:59.394489+00:00",
   "Freidoras de aire": "2026-12-22T13:01:19.457908+00:00",
   "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T17:26:30.269321+00:00",
+ "next_at": "2026-12-22T17:58:29.602374+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2643,6 +2643,19 @@
    "title": "Gigabyte NVIDIA GeForce RTX 3060 WINDFORCE OC V2 Targeta gráfica - 12GB GDDR6, 192-bit, PCI-E 4.0, 1792MHz Core Clock, 2x DP 1.4, 2 x HDMI 2.1, NVIDIA Ampere - GV-N3060WF2OC-12GD",
    "v": []
   },
+  "B0BYFRBG53": {
+   "c": "Fitness en casa",
+   "d": 28,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/81m27kVMs4L._AC_UL320_.jpg",
+   "m": 1488,
+   "op": 48.5,
+   "p": 34.75,
+   "s": "busqueda",
+   "t": "2026-12-22T17:31:55.380012+00:00",
+   "title": "Athlyt - Par de Mancuernas de Neopreno",
+   "v": []
+  },
   "B0BZ949HW8": {
    "c": "Droguería",
    "d": 44,
@@ -4568,19 +4581,6 @@
    "title": "Turtle Beach Rematch Mando inalámbrico: Mario & Luigi, Nintendo Switch 2",
    "v": []
   },
-  "B0GN8XSD2D": {
-   "c": "Cámaras de seguridad",
-   "d": 39,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/71Z04wsEm4L._AC_UL320_.jpg",
-   "m": 1041,
-   "op": 99.0,
-   "p": 59.99,
-   "s": "ambas",
-   "t": "2026-12-08T17:11:13.560088+00:00",
-   "title": "Anker eufy C37 cámara vigilancia WiFi Exterior Solar 2K, Cobertura de 360°",
-   "v": []
-  },
   "B0GPRPFCNW": {
    "c": "Robots de cocina",
    "d": 23,
@@ -5612,6 +5612,10 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00NI44TM0": {
+   "t": "2026-12-22T17:31:12.327958+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00S6OMGY0": {
    "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5660,8 +5664,16 @@
    "t": "2026-12-15T19:50:45.292601+00:00",
    "why": "descartada a mano"
   },
+  "B0F8GTH7G7": {
+   "t": "2026-12-22T17:31:12.327958+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FLQDCR7X": {
    "t": "2026-12-21T19:45:48.276940+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FSZ5GP8H": {
+   "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GSW8D7HP": {
@@ -5702,18 +5714,6 @@
    "r": 4.8,
    "t": "2026-12-22T15:01:18.311080+00:00",
    "title": "Finish Ultimate Plus Infinity Shine Pastillas lavavajillas - 73 cápsulas"
-  },
-  {
-   "a": "B0CDB2TS8M",
-   "c": "Higiene personal",
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/812ZgHbdSiL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 99.99,
-   "p": 69.99,
-   "r": 4.4,
-   "t": "2026-12-22T14:31:08.203491+00:00",
-   "title": "Philips Sonicare Power Flosser 3000 Cordless Irrigador oral, HX3826/33, Negro"
   }
  ],
  "store_skip": {
@@ -5732,6 +5732,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 21
+  "n": 22
  }
 }
