@@ -4300,6 +4300,13 @@
    "title": "LEGO Editions Trofeo Oficial de la Copa Mundial de la FIFA 43020",
    "via": "ean"
   },
+  "5702018345344": {
+   "a": "B0HJ5TTK12",
+   "t": "2026-12-22T07:59:55.923312+00:00",
+   "title": "LEGO Harry Potter Sala Común de Gryffindor 76482",
+   "v": 3,
+   "via": "ean"
+  },
   "5702018345399": {
    "a": "",
    "t": "2026-12-22T05:50:28.155292+00:00",
@@ -12455,22 +12462,22 @@
    }
   },
   "46599140338": {
-   "ahorro_vs_amazon": 15,
+   "ahorro_vs_amazon": 17,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 137.87,
+   "amz_price": 140.63,
    "amz_title": "Dahua Technology Monitor QHD de 23,8 Pulgadas 2560 x 1440 LM24-C301B, relación 16:9, Contraste 1200:1, Tiempo de Respuesta 5 ms, frecuencia de actualización 100",
    "asin": "B0GWDT895J",
    "disponible": true,
    "ean": "6939554921513",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (137.87)",
+   "motivo": "17 % por debajo del habitual en Amazon (140.63)",
    "name": "Monitor Dahua Technology 23,8 pulgadas QHD IPS 100Hz 5ms Negro LM24-C301B",
    "pp_drop": 22,
    "pp_median": 149.96,
    "pp_price": 116.95,
-   "t": "2026-12-20T07:01:12.039309+00:00",
+   "t": "2026-12-22T07:59:55.923312+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15443,6 +15450,26 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "47131747345": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 89.99,
+   "amz_title": "LEGO Harry Potter Sala Común de Gryffindor 76482",
+   "asin": "B0HJ5TTK12",
+   "disponible": true,
+   "ean": "5702018345344",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (89.99)",
+   "name": "Juego de construcción LEGO Harry Potter Sala Común de Gryffindor 76482 738 Piezas +9 años",
+   "pp_drop": 24,
+   "pp_median": 102.95,
+   "pp_price": 77.95,
+   "t": "2026-12-22T07:59:55.923312+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "47131747363": {
    "ean": "5702018345399",
    "lista": "candidates",
@@ -15471,9 +15498,9 @@
   "amazon_mas_barato": 12,
   "dudoso": 1,
   "no_esta": 36,
-  "oferta_real": 22,
+  "oferta_real": 23,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T07:31:05.353554+00:00"
+ "updated": "2026-12-22T07:59:55.923312+00:00"
 }

@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-20T16:05:00.366302+00:00",
   "Accesorios de móvil": "2026-12-22T07:01:18.662701+00:00",
-  "Accesorios de portátil": "2026-12-18T13:31:05.862962+00:00",
+  "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
   "Almacenamiento": "2026-12-21T07:31:03.121493+00:00",
   "Altavoces": "2026-12-20T17:05:54.435841+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T07:57:55.788397+00:00",
+ "next_at": "2026-12-22T08:29:17.241958+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1629,19 +1629,6 @@
    "title": "Camiseta Train All Day Essentials Solid Cat Hombre",
    "v": []
   },
-  "B08CBJ8W9W": {
-   "c": "Cafeteras",
-   "d": 37,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/61651R8ucjL._AC_UL320_.jpg",
-   "m": 1022,
-   "op": 669.99,
-   "p": 419.0,
-   "s": "ofertas",
-   "t": "2026-12-08T07:31:42.100384+00:00",
-   "title": "Philips Serie 5400 Cafetera Superautomática - Sistema de Leche LatteGo, 12 Variedades de Café, Pantalla Intuitiva, 4 Perfiles de Usuario, Cromado (EP5447/90)",
-   "v": []
-  },
   "B08CBJCQ39": {
    "c": "Cafeteras",
    "d": 38,
@@ -2941,6 +2928,19 @@
    "s": "busqueda",
    "t": "2026-12-15T13:31:32.982969+00:00",
    "title": "Hombre Runfalcon 5 Zapatillas de Correr",
+   "v": []
+  },
+  "B0CMC73ZX9": {
+   "c": "Accesorios de portátil",
+   "d": 29,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61ngk5vC+LL._AC_UL320_.jpg",
+   "m": 1468,
+   "op": 29.99,
+   "p": 21.37,
+   "s": "ofertas",
+   "t": "2026-12-22T08:00:36.349142+00:00",
+   "title": "ORICO Concentrador USB 3.0 de aluminio con conector de alimentación de 5 V, 5 Gbps, 4 puertos USB distribuidor con 3 tipos A 3.0 y 1 tipo C 3.0, cable de 100 cm (C a A/C), para monitores, escritorios",
    "v": []
   },
   "B0CN3VDG4T": {
@@ -5604,6 +5604,10 @@
    "t": "2026-12-21T17:01:18.503056+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BLNDNBG1": {
+   "t": "2026-12-22T07:59:55.923312+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BT4W9JYX": {
    "t": "2026-12-21T12:01:18.508798+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5644,6 +5648,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0H4LM9JGQ",
+   "c": "Accesorios de portátil",
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61RZAeW5J3L._AC_UL320_.jpg",
+   "n": 129,
+   "op": 10.99,
+   "p": 7.68,
+   "r": 4.3,
+   "t": "2026-12-22T07:59:55.923312+00:00",
+   "title": "Hub USB 3.0,USB Hub 7 en 1 USB C HUB,HUB Incluye 1*USB 3.0 5Gbps, 4 *USB 2.0, 2 * USB-C,Adaptador USB,regleta USB Compatible para MacBook,iMac,iPad,Surface, XPS, PC, Windows, Linux, portátiles, etc."
+  },
+  {
    "a": "B0B82XWPCG",
    "c": "Accesorios de móvil",
    "e": "🤳",
@@ -5679,6 +5695,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 2
+  "n": 3
  }
 }
