@@ -71,7 +71,7 @@
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
   "Ropa de abrigo": "2026-12-20T10:59:37.144902+00:00",
-  "Ropa deportiva": "2026-12-18T21:15:47.558659+00:00",
+  "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
   "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-21T07:01:14.422537+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T09:30:42.833311+00:00",
+ "next_at": "2026-12-22T10:00:19.149228+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1902,6 +1902,19 @@
    "title": "Oreunik Mochila Militar 45L Impermeable Táctica Mochila Molle Mochilas Gran Paquete de Asalto para Senderismo al aire libre, Camping, Senderismo, etc. (Negro)",
    "v": []
   },
+  "B08Y1SG29P": {
+   "c": "Ropa deportiva",
+   "d": 40,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/61ZhR6BiEvL._AC_UL320_.jpg",
+   "m": 1472,
+   "op": 12.49,
+   "p": 7.5,
+   "s": "ofertas",
+   "t": "2026-12-22T09:31:47.956696+00:00",
+   "title": "Camiseta Deportiva Manga Corta Hombre , 7XS -2XL - Ligera y Transpirable, Ideal para Todo Tipo de Deporte - Academy IV",
+   "v": []
+  },
   "B08ZXNWRVJ": {
    "c": "Pequeño electrodoméstico",
    "d": 43,
@@ -3552,19 +3565,6 @@
    "s": "ambas",
    "t": "2026-12-11T11:31:32.444157+00:00",
    "title": "UGREEN USB WiFi 6 AX900 Adaptador WiFi USB para PC Doble Banda 5GHz 2.4GHz",
-   "v": []
-  },
-  "B0DMZZ9ZLZ": {
-   "c": "Impresoras",
-   "d": 10,
-   "e": "🖨️",
-   "img": "https://m.media-amazon.com/images/I/715vcPM2PaL._AC_UY218_.jpg",
-   "m": 1025,
-   "op": 16.99,
-   "p": 15.33,
-   "s": "ofertas",
-   "t": "2026-12-08T09:01:40.347567+00:00",
-   "title": "Compatibles con Tinta Epson 603XL Cartuchos de Tinta para XP-2100",
    "v": []
   },
   "B0DP37GC6V": {
@@ -5611,6 +5611,10 @@
    "t": "2026-12-21T15:01:13.683169+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0874V8THD": {
+   "t": "2026-12-22T09:31:08.523123+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5722,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 5
+  "n": 6
  }
 }
