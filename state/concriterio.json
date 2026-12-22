@@ -33,7 +33,7 @@
   "Droguería": "2026-12-22T15:01:18.311080+00:00",
   "Drones": "2026-12-21T15:01:13.683169+00:00",
   "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
-  "Fotografía": "2026-12-21T08:30:59.394489+00:00",
+  "Fotografía": "2026-12-22T18:31:11.409258+00:00",
   "Freidoras de aire": "2026-12-22T13:01:19.457908+00:00",
   "Gafas de sol": "2026-12-19T16:20:51.807144+00:00",
   "Gaming": "2026-12-19T21:10:43.669829+00:00",
@@ -42,7 +42,7 @@
   "Herramientas": "2026-12-22T17:01:25.518750+00:00",
   "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
   "Iluminación": "2026-12-21T08:01:11.677799+00:00",
-  "Impresoras": "2026-12-19T20:40:47.512784+00:00",
+  "Impresoras": "2026-12-22T18:31:11.409258+00:00",
   "Instrumentos musicales": "2026-12-22T12:01:21.242743+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T18:26:40.914325+00:00",
+ "next_at": "2026-12-22T18:56:11.586952+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4633,6 +4633,19 @@
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
    "v": []
   },
+  "B0GX1G31S7": {
+   "c": "Fotografía",
+   "d": 47,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61t+SAfKbgL._AC_UL320_.jpg",
+   "m": 1490,
+   "op": 36.99,
+   "p": 19.71,
+   "s": "ambas",
+   "t": "2026-12-22T18:31:57.543613+00:00",
+   "title": "ANXRE 180cm Magnético Palo Selfie Trípode para Móvil con Remoto Recargable",
+   "v": []
+  },
   "B0GXJRXBBG": {
    "c": "Proyectores",
    "d": 43,
@@ -5656,6 +5669,10 @@
    "t": "2026-12-22T07:59:55.923312+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CJC6V76D": {
+   "t": "2026-12-22T18:31:11.409258+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CPFT191B": {
    "t": "2026-12-22T13:01:19.457908+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5695,6 +5712,18 @@
  },
  "renew_day": "2026-12-22",
  "reserve": [
+  {
+   "a": "B013SJZU3Q",
+   "c": "Fotografía",
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/51P1Zz7N7qL._AC_UL320_.jpg",
+   "n": 99,
+   "op": 221.48,
+   "p": 139.6,
+   "r": 4.6,
+   "t": "2026-12-22T18:31:11.409258+00:00",
+   "title": "Manfrotto 290 Xtra - Kit trípode de 3 secciones y rótula 2Way fluída (aluminio)"
+  },
   {
    "a": "B0GJDNFVL4",
    "c": "Mochilas y maletas",
@@ -5736,6 +5765,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 23
+  "n": 24
  }
 }
