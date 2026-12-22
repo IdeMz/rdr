@@ -10900,11 +10900,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1830439 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1824043 bytes; 24 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-22T04:50:32.713760+00:00",
+   "t": "2026-12-22T11:01:17.998160+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11408,22 +11408,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "46247662345": {
-   "ahorro_vs_amazon": -1,
+   "ahorro_vs_amazon": 0,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 139.0,
+   "amz_price": 139.9,
    "amz_title": "Sennheiser ACCENTUM Clip Wireless Auriculares, batería de 36 Horas, Sonido Abierto, Negro",
    "asin": "B0H75X4YZY",
    "disponible": true,
    "ean": "4260752334341",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 139.00 frente a 139.90",
+   "motivo": "Amazon 139.90 frente a 139.90",
    "name": "Sennheiser Accentum Clip Open-Ear Negro TWS Bluetooth 6.0 36h IP54 Multipunto Auriculares inalámbricos",
    "pp_drop": 19,
    "pp_median": 171.95,
    "pp_price": 139.9,
-   "t": "2026-12-20T10:31:00.098016+00:00",
+   "t": "2026-12-22T11:01:17.998160+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15539,5 +15539,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-22T10:31:28.808657+00:00"
+ "updated": "2026-12-22T11:01:17.998160+00:00"
 }
