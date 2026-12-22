@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T15:29:05.675604+00:00",
+ "next_at": "2026-12-22T15:59:01.825478+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3710,19 +3710,6 @@
    "title": "PROIRON Esterilla Yoga,Grosor 10/15mm,Ideal para Ejercicio,183x66/61cm",
    "v": []
   },
-  "B0DTQF1MQT": {
-   "c": "Domótica",
-   "d": 50,
-   "e": "💡",
-   "img": "https://m.media-amazon.com/images/I/51GogcbvNjL._AC_UL320_.jpg",
-   "m": 1037,
-   "op": 219.99,
-   "p": 109.99,
-   "s": "ambas",
-   "t": "2026-12-08T15:11:17.159755+00:00",
-   "title": "Amazon Echo Show 8 (última generación): pantalla HD de 8,7\" con audio espacial (gris grafito), con Acceso Anticipado a Alexa+",
-   "v": []
-  },
   "B0DWFMD52T": {
    "c": "Almacenamiento",
    "d": 28,
@@ -5453,6 +5440,21 @@
    "u": "https://www.awin1.com/pclick.php?p=39147029473&a=3134713&m=77138",
    "v": []
   },
+  "pp:44787548808": {
+   "auto": true,
+   "c": "",
+   "d": 40,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/fitbit_versa_4_rosa_000_l_sf.webp",
+   "m": 1484,
+   "op": 276.05,
+   "p": 166.96,
+   "st": "POWERPLANET",
+   "t": "2026-12-22T15:31:12.089945+00:00",
+   "title": "Fitbit Versa 4 Rosa AMOLED GPS NFC 6 días +40 deportes 5ATM Smartwatch",
+   "u": "https://www.awin1.com/pclick.php?p=44787548808&a=3134713&m=77138",
+   "v": []
+  },
   "pp:45154019882": {
    "auto": true,
    "c": "",
@@ -5707,16 +5709,12 @@
   }
  ],
  "store_skip": {
-  "pp:41405667926": "2026-12-21T14:31:10.192922+00:00",
   "pp:45243451548": "2026-12-21T19:01:12.854399+00:00",
   "pp:45243451599": "2026-12-22T14:01:25.593206+00:00",
-  "pp:45956990661": "2026-12-21T15:31:07.451038+00:00",
   "pp:45956991755": "2026-12-21T19:15:54.689231+00:00",
+  "pp:45956992104": "2026-12-22T15:31:12.089945+00:00",
   "pp:46239685052": "2026-12-22T14:01:25.593206+00:00",
-  "pp:46239685093": "2026-12-22T14:01:25.593206+00:00",
-  "pp:46599140338": "2026-12-21T15:31:07.451038+00:00",
-  "pp:46599142001": "2026-12-21T14:31:10.192922+00:00",
-  "pp:46599143127": "2026-12-21T14:31:10.192922+00:00"
+  "pp:46239685093": "2026-12-22T14:01:25.593206+00:00"
  },
  "summary_day": "2026-12-21",
  "tg_offset": 511048345,
@@ -5726,6 +5724,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 17
+  "n": 18
  }
 }
