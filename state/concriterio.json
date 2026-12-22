@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
   "Monitores": "2026-12-21T17:31:06.398251+00:00",
-  "Muebles": "2026-12-21T14:31:10.192922+00:00",
+  "Muebles": "2026-12-22T21:01:34.244443+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-20T21:05:40.433728+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T20:58:20.145940+00:00",
+ "next_at": "2026-12-22T21:29:33.309546+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2316,6 +2316,19 @@
    "s": "ambas",
    "t": "2026-12-18T15:02:35.468859+00:00",
    "title": "ASUS ROG Strix 1200W Platinum - Fuente de Alimentación",
+   "v": []
+  },
+  "B09XJV3QFH": {
+   "c": "Muebles",
+   "d": 19,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/61OcTXMOw2L._AC_UL320_.jpg",
+   "m": 1495,
+   "op": 39.99,
+   "p": 32.29,
+   "s": "ofertas",
+   "t": "2026-12-22T21:02:05.015418+00:00",
+   "title": "HOOBRO Mesa Auxiliar Plegable en Forma de C, Mesa de Café de Estilo Industrial con Estante de Almacenamiento para Salón, Dormitorio, Marrón Vintage EBF29SF01",
    "v": []
   },
   "B09YHQRDNR": {
@@ -4724,19 +4737,6 @@
    "title": "Lexar ES3 512 GB SSD Externo, USB 3.2 Gen 2, hasta 1050 MB/s en Lectura",
    "v": []
   },
-  "B0H1WHXF4K": {
-   "c": "Droguería",
-   "d": 31,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/81c0cC+IpRL._AC_UL320_.jpg",
-   "m": 1047,
-   "op": 15.98,
-   "p": 10.99,
-   "s": "ofertas",
-   "t": "2026-12-08T20:31:42.766106+00:00",
-   "title": "Ariel Pods PODEROSO Detergente lavadora capsulas, Frescor Alpino, Pack 2x14",
-   "v": []
-  },
   "B0H286S6M3": {
    "c": "Tablets",
    "d": 10,
@@ -5721,6 +5721,18 @@
  "renew_day": "2026-12-22",
  "reserve": [
   {
+   "a": "B0GMRDZ2HP",
+   "c": "Muebles",
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/61i80dhmXaL._AC_UL320_.jpg",
+   "n": 248,
+   "op": 49.0,
+   "p": 39.59,
+   "r": 4.4,
+   "t": "2026-12-22T21:01:34.244443+00:00",
+   "title": "Versa Set Mesas de Centro Niko Blancas, Estilo Moderno, 40x48x48 cm, Metal y Madera, Blanca"
+  },
+  {
    "a": "B0GXTF5MWS",
    "c": "Gatos",
    "e": "🐱",
@@ -5743,18 +5755,6 @@
    "r": 4.6,
    "t": "2026-12-22T18:31:11.409258+00:00",
    "title": "Manfrotto 290 Xtra - Kit trípode de 3 secciones y rótula 2Way fluída (aluminio)"
-  },
-  {
-   "a": "B0GJDNFVL4",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/61WyLzmUX8L._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 69.99,
-   "p": 45.12,
-   "r": 4.4,
-   "t": "2026-12-22T18:01:24.671464+00:00",
-   "title": "Mochila al Vacio con Bomba Equipaje de Mano 40x30x20 Ryanair Mujer"
   }
  ],
  "store_skip": {
@@ -5773,6 +5773,6 @@
  },
  "x_copy": {
   "day": "2026-12-22",
-  "n": 28
+  "n": 29
  }
 }
