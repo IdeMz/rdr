@@ -3712,6 +3712,13 @@
     ]
    }
   },
+  "4823114061639": {
+   "a": "B0DTZ13SCK",
+   "t": "2026-12-23T12:31:10.166404+00:00",
+   "title": "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior",
+   "v": 3,
+   "via": "nombre"
+  },
   "4823114066955": {
    "a": "",
    "t": "2026-12-19T09:01:37.278155+00:00",
@@ -11592,26 +11599,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46239687452": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 109.0,
-   "amz_title": "HyperX Cloud III S, Auriculares Gaming inalámbricos, Para PC, PS5, Xbox",
-   "asin": "B0F6NYQTJP",
-   "disponible": true,
-   "ean": "0198415435569",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "10 % por debajo del habitual en Amazon (109.00)",
-   "name": "HyperX Cloud III S Negro/Rojo Diadema Bluetooth 5.3 Auriculares gaming inalámbricos",
-   "pp_drop": 70,
-   "pp_median": 327.95,
-   "pp_price": 97.95,
-   "t": "2026-12-09T12:30:52.587406+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46239687461": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -13201,33 +13188,6 @@
     ]
    }
   },
-  "46599140858": {
-   "ean": "0199896824279",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ordenador sobremesa HP Pro Tower 400 G9 16GB/512GB Negro Intel Core i7-14700 SSD NVIDIA RTX A400",
-   "pp_drop": 55,
-   "pp_median": 1324.95,
-   "pp_price": 591.94,
-   "t": "2026-12-09T12:30:52.587406+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "HP Z2 MINI G1I CU7 265K RTX A400 - Workstation - Core Ultra 7 (A40LSET#ABD)",
-     "HP Z2 Mini G1i A40LRET Core Ultra 7 265 RTX A400 - Workstation - Core Ultra 7 (A40LRET#ABD)",
-     "HP ELITEDESK 8 SFF G1I U7-265 - 32G 512G W11P RTX A400 4G W6E 3Y - Versione Tedesca"
-    ],
-    "nombre": [
-     "HP ProDesk 400 G4 Mini Tower Ordenador de sobremesa, procesador Intel Core i5-7500T, 8 GB de RAM, SS",
-     "HP Pro Tower 400 G9 i5-14500 16GB DDR5 512GB SSD Windows 11 Pro Negro (9H7M8ET#AKD)",
-     "HP Pro 400 G9 Mini PC Intel Core i7-14700T 16GB 512GB Windows 11 Pro"
-    ]
-   }
-  },
   "46599141107": {
    "ean": "8806099226404",
    "lista": "candidates",
@@ -13388,10 +13348,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Cámara de Vigilancia Ajax BulletCam PoE 4K Interior IP65 Negro",
-   "pp_drop": 18,
+   "pp_drop": 21,
    "pp_median": 220.95,
-   "pp_price": 180.96,
-   "t": "2026-12-21T12:01:18.508798+00:00",
+   "pp_price": 173.95,
+   "t": "2026-12-23T12:31:10.166404+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14116,6 +14076,26 @@
      "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior"
     ]
    }
+  },
+  "46599142785": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 169.9,
+   "amz_title": "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior",
+   "asin": "B0DTZ13SCK",
+   "disponible": true,
+   "ean": "4823114061639",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (169.90)",
+   "name": "Detector de Movimiento Ajax Curtain Outdoor Jeweller Blanco Dual PIR + Microondas",
+   "pp_drop": 22,
+   "pp_median": 180.96,
+   "pp_price": 141.95,
+   "t": "2026-12-23T12:31:10.166404+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599142789": {
    "ean": "4823114068713",
@@ -16087,9 +16067,9 @@
   "amazon_mas_barato": 10,
   "dudoso": 1,
   "no_esta": 32,
-  "oferta_real": 29,
+  "oferta_real": 30,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T12:01:17.698018+00:00"
+ "updated": "2026-12-23T12:31:10.166404+00:00"
 }

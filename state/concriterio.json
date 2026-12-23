@@ -10,7 +10,7 @@
   "Audio y hi-fi": "2026-12-22T14:31:08.203491+00:00",
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
   "Barras de sonido": "2026-12-22T11:01:17.998160+00:00",
-  "Baño": "2026-12-17T20:31:17.726617+00:00",
+  "Baño": "2026-12-23T12:31:10.166404+00:00",
   "Bebé": "2026-12-22T07:31:05.353554+00:00",
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T12:26:35.777830+00:00",
+ "next_at": "2026-12-23T12:58:15.377702+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -2539,6 +2539,19 @@
    "title": "Arnés Táctico para Perros Medianos y Grandes, Antitirones, Reflectante, Uso Profesional, M, Negro",
    "v": []
   },
+  "B0BJV1PY2N": {
+   "c": "Baño",
+   "d": 33,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/51jnSxbL-LL._AC_UL320_.jpg",
+   "m": 1511,
+   "op": 13.98,
+   "p": 9.42,
+   "s": "ofertas",
+   "t": "2026-12-23T12:31:55.579883+00:00",
+   "title": "LYLIN Perchero de Pared, Perchas de Acero Inoxidable Montaje en Pared, Ganchos de Perchero para Dormitorio Baño y Cocina (9 Gancho, 1Pcs, Negro Mate)",
+   "v": []
+  },
   "B0BM9HR6NX": {
    "c": "Muebles",
    "d": 27,
@@ -4855,19 +4868,6 @@
    "title": "ODK Escritorio Esquinero con 4 Cajones de Tela, 140x45cm, Blanco",
    "v": []
   },
-  "B0H5KDLK7M": {
-   "c": "Smartwatch",
-   "d": 19,
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/61jx59P9t4L._AC_UL320_.jpg",
-   "m": 1062,
-   "op": 69.99,
-   "p": 56.9,
-   "s": "ambas",
-   "t": "2026-12-09T12:02:17.583836+00:00",
-   "title": "Xiaomi Redmi Watch 6 Lite, hasta 18 días de autonomía, Negro",
-   "v": []
-  },
   "B0H62PJHDM": {
    "c": "Móviles",
    "d": 29,
@@ -5624,10 +5624,6 @@
    "t": "2026-12-22T21:31:26.288854+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B005LG2JN4": {
-   "t": "2026-12-22T12:01:21.242743+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B009SIVCNE": {
    "t": "2026-12-22T18:01:24.671464+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5656,20 +5652,12 @@
    "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B07RM4B5LJ": {
-   "t": "2026-12-22T12:01:21.242743+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B081NV241R": {
    "t": "2026-12-22T20:31:27.276173+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B08H4R221Z": {
    "t": "2026-12-22T14:31:08.203491+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B08HSJY2JT": {
-   "t": "2026-12-22T12:31:07.667671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B08LYSBQP4": {
@@ -5793,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 11
+  "n": 12
  }
 }
