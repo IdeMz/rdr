@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-22T11:31:02.257559+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
   "Cámaras de seguridad": "2026-12-23T08:35:42.174298+00:00",
-  "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
+  "Decoración navideña": "2026-12-23T11:31:07.057020+00:00",
   "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-21T20:45:52.238302+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T11:31:01.395411+00:00",
+ "next_at": "2026-12-23T11:56:11.715844+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3672,6 +3672,19 @@
    "title": "MSI mag 274F, 27\", FHD, 1920x1080 - Monitor Gaming, Rapid IPS, 200Hz, 0.5ms, HDR Ready, Eye Care, HDMI 2.0b, DP 1.2a, Sin Marcos, Ajustable en inclinación, Soporte Vesa, Negro",
    "v": []
   },
+  "B0DMWL2XDY": {
+   "c": "Decoración navideña",
+   "d": 52,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/81FliMiI0HL._AC_UL320_.jpg",
+   "m": 1509,
+   "op": 24.99,
+   "p": 11.99,
+   "s": "busqueda",
+   "t": "2026-12-23T11:31:36.814947+00:00",
+   "title": "Furby Minis, Calendario de Adviento",
+   "v": []
+  },
   "B0DPJ96Y4W": {
    "c": "Componentes PC",
    "d": 10,
@@ -5727,6 +5740,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B0H7JFDPS1",
+   "c": "Decoración navideña",
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71m+CIV1THL._AC_UL320_.jpg",
+   "n": 491,
+   "op": 22.99,
+   "p": 19.99,
+   "r": 4.5,
+   "t": "2026-12-23T11:31:07.057020+00:00",
+   "title": "Calendario Adviento Maquillaje 2026, 24 Sorpresas de Belleza para Mujer"
+  },
+  {
    "a": "B0CKSRD564",
    "c": "Ropa de abrigo",
    "e": "🧥",
@@ -5737,18 +5762,6 @@
    "r": 4.5,
    "t": "2026-12-23T10:35:42.112671+00:00",
    "title": "Crew Hooded Waterproof Windproof Breathable Rain Coat Jacket Chaqueta impermeable con capucha, resistente al viento, transpirable Hombre (Pack de 1)"
-  },
-  {
-   "a": "B0HDS79YYL",
-   "c": "Drones",
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/71F3ckLqBvL._AC_UL320_.jpg",
-   "n": 61,
-   "op": 199.99,
-   "p": 139.99,
-   "r": 4.6,
-   "t": "2026-12-23T08:05:44.764714+00:00",
-   "title": "Drone GPS con Camara para Adulto Principiante,Pantalla 4.5\" LCD HD,Tarjeta SD de 32GB Drone Profesional Drone Follow Me con Seguimiento Automatico,Vuelo Circular Posicionamiento Óptico,3 Velocidades"
   }
  ],
  "store_skip": {
@@ -5768,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 9
+  "n": 10
  }
 }
