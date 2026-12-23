@@ -57,7 +57,7 @@
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-20T21:05:40.433728+00:00",
-  "Organización del hogar": "2026-12-21T18:31:10.794356+00:00",
+  "Organización del hogar": "2026-12-23T17:15:53.845591+00:00",
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
   "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T17:11:44.938274+00:00",
+ "next_at": "2026-12-23T17:41:23.545647+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -467,19 +467,6 @@
    "title": "Tristar Sandwichera Grill, 2 Sándwiches, Placas Antiadherentes, 750 W",
    "v": []
   },
-  "B00IKHYFJC": {
-   "c": "Oficina",
-   "d": 26,
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/61U7w1XcNEL._AC_UY218_.jpg",
-   "m": 1073,
-   "op": 9.99,
-   "p": 7.4,
-   "s": "ofertas",
-   "t": "2026-12-09T17:02:15.464062+00:00",
-   "title": "Genie 840 B - Calculadora de con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado y azul",
-   "v": []
-  },
   "B00J0CRUVQ": {
    "c": "Gafas de sol",
    "d": 25,
@@ -829,6 +816,19 @@
    "s": "busqueda",
    "t": "2026-12-20T19:02:03.800717+00:00",
    "title": "Mujer Graceful Get Connected Trainers",
+   "v": []
+  },
+  "B01M66MBWZ": {
+   "c": "Organización del hogar",
+   "d": 15,
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/81u2KlP2oOL._AC_UL320_.jpg",
+   "m": 1520,
+   "op": 17.99,
+   "p": 15.29,
+   "s": "busqueda",
+   "t": "2026-12-23T17:16:53.465229+00:00",
+   "title": "Amazon Basics Perchas de Terciopelo para Trajes - Paquete de 50, Marfil",
    "v": []
   },
   "B01MYDNDXZ": {
@@ -5610,6 +5610,14 @@
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B078RKYRWS": {
+   "t": "2026-12-23T17:15:53.845591+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B07QK5JFJN": {
+   "t": "2026-12-23T17:15:53.845591+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
@@ -5682,6 +5690,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B07WJX8WM7",
+   "c": "Organización del hogar",
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/41ifixuWNEL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 15.99,
+   "p": 12.79,
+   "r": 4.6,
+   "t": "2026-12-23T17:15:53.845591+00:00",
+   "title": "Perchero de Pared Aluminio Percha Plegable para Ahorrar Espacio Negro"
+  },
+  {
    "a": "B07NPJGGLG",
    "c": "Perfumes",
    "e": "🌸",
@@ -5692,18 +5712,6 @@
    "r": 4.5,
    "t": "2026-12-23T16:45:54.369695+00:00",
    "title": "O Boticário | Floratta Blue | Eau de Toilette Mujer | Floral Musk | 75 ml"
-  },
-  {
-   "a": "B0FG2KGK7T",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/71PlXNKVe4L._AC_UL320_.jpg",
-   "n": 864,
-   "op": 49.99,
-   "p": 45.12,
-   "r": 4.4,
-   "t": "2026-12-23T14:15:52.876759+00:00",
-   "title": "MAXGROOM 7D Afeitadora Cabeza Hombre PRO, Dorado, 140 Min, Impermeable"
   }
  ],
  "store_skip": {
@@ -5723,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 19
+  "n": 20
  }
 }
