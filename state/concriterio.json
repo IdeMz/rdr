@@ -11,7 +11,7 @@
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
   "Barras de sonido": "2026-12-22T11:01:17.998160+00:00",
   "Baño": "2026-12-23T12:31:10.166404+00:00",
-  "Bebé": "2026-12-22T07:31:05.353554+00:00",
+  "Bebé": "2026-12-23T21:15:56.246911+00:00",
   "Bolsos y carteras": "2026-12-21T13:01:13.773856+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T21:13:17.260591+00:00",
+ "next_at": "2026-12-23T21:43:19.677844+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1571,6 +1571,19 @@
    "s": "ofertas",
    "t": "2026-12-22T15:01:49.873354+00:00",
    "title": "Reckitt Finish Power Gel 0% Detergente Gel Lavavajilla con Certificado Ecológico, 2 unidades - 120 Dosis",
+   "v": []
+  },
+  "B082N3CB8G": {
+   "c": "Bebé",
+   "d": 28,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/81V+faKIDiL._AC_UL320_.jpg",
+   "m": 1528,
+   "op": 33.49,
+   "p": 23.99,
+   "s": "ambas",
+   "t": "2026-12-23T21:16:30.175926+00:00",
+   "title": "Dodot Toallitas Bebé Sensitive, 840 Toallitas (15 Packs x 56 uds) (El empaque puede variar)",
    "v": []
   },
   "B0833KHBWB": {
@@ -5660,6 +5673,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B0DD7L2JJW",
+   "c": "Bebé",
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/81hPeH03ooL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 22.99,
+   "p": 18.91,
+   "r": 4.3,
+   "t": "2026-12-23T21:15:56.246911+00:00",
+   "title": "WaterWipes Sensitive+ Hydrating Boost Wipes, 6 Paquetes"
+  },
+  {
    "a": "B08S41S9R5",
    "c": "Oficina",
    "e": "🖊️",
@@ -5701,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 26
+  "n": 27
  }
 }
