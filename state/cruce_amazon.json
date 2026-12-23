@@ -8552,22 +8552,22 @@
    }
   },
   "40914082811": {
-   "ahorro_vs_amazon": -66,
+   "ahorro_vs_amazon": -72,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 18.08,
+   "amz_price": 17.4,
    "amz_title": "Xiaomi Magnetic Power Bank 5000mAh GL, Carga Magnética Rápida de 7.5 W máx, Atracción magnética 10N, 1 Puerto de Salida, Construido con Seguridad, Seguro para L",
    "asin": "B0DMWWY2NH",
    "disponible": true,
    "ean": "6941812737958",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 18.08 frente a 29.95",
+   "motivo": "Amazon 17.40 frente a 29.95",
    "name": "Xiaomi Magnetic 5000mAh 20W MagSafe Power Bank",
    "pp_drop": 40,
    "pp_median": 49.95,
    "pp_price": 29.95,
-   "t": "2026-12-21T04:05:30.298218+00:00",
+   "t": "2026-12-23T06:20:29.604964+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -8981,22 +8981,22 @@
    "veredicto": "oferta_real"
   },
   "45243451599": {
-   "ahorro_vs_amazon": 21,
+   "ahorro_vs_amazon": 14,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2448.62,
+   "amz_price": 2238.99,
    "amz_title": "G.skill Trident Z5 Royal Neo Ddr5 32 Gb Ram 6000 Mt/s Cl28 Dimm Gold",
    "asin": "B0F2J1QT92",
    "disponible": true,
    "ean": "4713294236746",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (2448.62)",
+   "motivo": "14 % por debajo del habitual en Amazon (2238.99)",
    "name": "G.Skill Trident Z5 Royal Neo DDR5 32GB 2x16GB 6000MHz CL28 DIMM RGB Memoria RAM",
    "pp_drop": 18,
    "pp_median": 2358.96,
    "pp_price": 1929.95,
-   "t": "2026-12-21T04:35:29.972058+00:00",
+   "t": "2026-12-23T06:20:29.604964+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15119,19 +15119,19 @@
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 194.73,
+   "amz_price": 193.95,
    "amz_title": "Mova S10 Robot Aspirador y Fregasuelos, 7000Pa Succión",
    "asin": "B0D3RDDP93",
    "disponible": true,
    "ean": "6976233674148",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (194.73)",
+   "motivo": "18 % por debajo del habitual en Amazon (193.95)",
    "name": "Dreame Mova S10 Blanco",
    "pp_drop": 27,
    "pp_median": 219.95,
    "pp_price": 159.9,
-   "t": "2026-12-21T05:10:49.322462+00:00",
+   "t": "2026-12-23T06:20:29.604964+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15820,7 +15820,7 @@
    }
   }
  },
- "night_at": "2026-12-23T06:05:26.855366+00:00",
+ "night_at": "2026-12-23T06:20:29.604964+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
@@ -15829,5 +15829,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T06:05:26.855366+00:00"
+ "updated": "2026-12-23T06:20:29.604964+00:00"
 }
