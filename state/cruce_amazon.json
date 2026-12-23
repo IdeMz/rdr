@@ -3250,6 +3250,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711721056738": {
+   "a": "B0BTCM9HD9",
+   "t": "2026-12-23T05:09:52.936881+00:00",
+   "title": "Acer Predator X34F1b 34\" 86cm 3440x1440 360Hz Black (UM.CXXEE.105)",
+   "v": 3,
+   "via": "ean"
+  },
   "4712702629156": {
    "a": "B00D4AVS6I",
    "t": "2026-12-17T06:05:19.795591+00:00",
@@ -3463,7 +3470,7 @@
   },
   "4823114015342": {
    "a": "",
-   "t": "2026-12-10T13:01:15.155475+00:00",
+   "t": "2026-12-23T05:09:52.936881+00:00",
    "v": 3,
    "vistos": {
     "ean": [
@@ -3472,7 +3479,7 @@
     "nombre": [
      "Ajax AJ-MOTIONCAM-W",
      "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
-     "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C"
     ]
    }
   },
@@ -12763,6 +12770,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140759": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 876.99,
+   "amz_title": "Acer Predator X34F1b 34\" 86cm 3440x1440 360Hz Black (UM.CXXEE.105)",
+   "asin": "B0BTCM9HD9",
+   "disponible": true,
+   "ean": "4711721056738",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 876.99 frente a 921.95",
+   "name": "Monitor gaming Acer Predator X34 F1 X 34 pulgadas Curvo UltraWide QHD Negro",
+   "pp_drop": 25,
+   "pp_median": 1225.95,
+   "pp_price": 921.95,
+   "t": "2026-12-23T05:09:52.936881+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599140762": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -12944,7 +12971,7 @@
    }
   },
   "46599141140": {
-   "ahorro_vs_amazon": 23,
+   "ahorro_vs_amazon": 27,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 399.99,
@@ -12954,12 +12981,12 @@
    "ean": "4823114076619",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (399.99)",
+   "motivo": "27 % por debajo del habitual en Amazon (399.99)",
    "name": "Grabador de vídeo Ajax Systems NVR HAC 16ch 4K Negro",
-   "pp_drop": 25,
+   "pp_drop": 29,
    "pp_median": 414.95,
-   "pp_price": 309.95,
-   "t": "2026-12-21T04:20:34.702791+00:00",
+   "pp_price": 292.95,
+   "t": "2026-12-23T05:09:52.936881+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13768,10 +13795,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Sensor de movimiento Ajax MotionCam Outdoor Blanco Inalámbrico",
-   "pp_drop": 33,
-   "pp_median": 380.94,
-   "pp_price": 254.95,
-   "t": "2026-12-16T14:01:15.416023+00:00",
+   "pp_drop": 32,
+   "pp_median": 273.94,
+   "pp_price": 185.95,
+   "t": "2026-12-23T05:09:52.936881+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13781,7 +13808,7 @@
     "nombre": [
      "Ajax AJ-MOTIONCAM-W",
      "39290 Motioncam Detector Pir con función Foto a petición, cámara integrada, Interior, Pet Immune, Co",
-     "MotionProtect Outdoor Jeweller – Sensor de Movimiento inalámbrico de Exterior Blanco – 38197.33.WH1"
+     "38190 Motioncam Detector Pir Con Cámara Integrada, Interior, Inmune A Mascotas, Alcance Hasta 12M, C"
     ]
    }
   },
@@ -15665,14 +15692,14 @@
    }
   }
  },
- "night_at": "2026-12-23T04:50:30.798022+00:00",
+ "night_at": "2026-12-23T05:09:52.936881+00:00",
  "resumen": {
-  "amazon_mas_barato": 6,
+  "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 28,
   "oferta_real": 23,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T04:50:30.798022+00:00"
+ "updated": "2026-12-23T05:09:52.936881+00:00"
 }
