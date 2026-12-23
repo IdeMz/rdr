@@ -4683,6 +4683,21 @@
     ]
    }
   },
+  "5904238487402": {
+   "a": "",
+   "t": "2026-12-23T14:45:54.825927+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Garett Reloj Inteligente para niños y niñas - 1,78 ″ - AMOLED Face Unlock - GPS Geo Valla Videollama",
+     "Robin K1 + SIM Preactivada · Sin Juegos, Ni Redes Sociales · Smartwatch niños con GPS y Llamadas + C",
+     "garett Smartwatch Niños Niñas Niños - 1,83″ - 4G LTE Face Unlock - GPS GEO Valla Videollamada SOS - "
+    ]
+   }
+  },
   "5905156103511": {
    "a": "",
    "t": "2026-12-01T17:45:42.125049+00:00",
@@ -10360,6 +10375,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46022725647": {
+   "ean": "5904238487402",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Garett Kids Vibe AI 4G Negro 1,78 pulgadas AMOLED GPS Llamadas 1,5 días IP67 Smartwatch",
+   "pp_drop": 23,
+   "pp_median": 140.95,
+   "pp_price": 108.95,
+   "t": "2026-12-23T14:45:54.825927+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Garett Reloj Inteligente para niños y niñas - 1,78 ″ - AMOLED Face Unlock - GPS Geo Valla Videollama",
+     "Robin K1 + SIM Preactivada · Sin Juegos, Ni Redes Sociales · Smartwatch niños con GPS y Llamadas + C",
+     "garett Smartwatch Niños Niñas Niños - 1,83″ - 4G LTE Face Unlock - GPS GEO Valla Videollamada SOS - "
+    ]
+   }
+  },
   "46034946288": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -14144,7 +14181,7 @@
    "pp_drop": 20,
    "pp_median": 266.95,
    "pp_price": 213.95,
-   "t": "2026-12-21T06:50:30.898071+00:00",
+   "t": "2026-12-23T14:45:54.825927+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15939,10 +15976,10 @@
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 1,
-  "no_esta": 32,
+  "no_esta": 33,
   "oferta_real": 30,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T14:15:52.876759+00:00"
+ "updated": "2026-12-23T14:45:54.825927+00:00"
 }
