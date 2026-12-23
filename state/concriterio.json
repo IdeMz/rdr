@@ -47,7 +47,7 @@
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-23T07:01:21.155295+00:00",
-  "Lego": "2026-12-20T18:05:50.267417+00:00",
+  "Lego": "2026-12-23T17:45:54.855481+00:00",
   "Limpieza del hogar": "2026-12-23T07:37:10.830518+00:00",
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T17:41:23.545647+00:00",
+ "next_at": "2026-12-23T18:13:07.855166+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -985,19 +985,6 @@
    "s": "ofertas",
    "t": "2026-12-21T10:31:46.450061+00:00",
    "title": "Imex El Zorro - Cajón Barbacoa con Parrilla Inoxidable | 71x41x35 cm | Diseño Robusto y Compacto para Parrilladas al Aire Libre",
-   "v": []
-  },
-  "B075JHQX38": {
-   "c": "Textil hogar",
-   "d": 39,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/71ToFJ-9jAL._AC_UL320_.jpg",
-   "m": 1074,
-   "op": 23.99,
-   "p": 14.59,
-   "s": "ambas",
-   "t": "2026-12-09T17:33:46.227124+00:00",
-   "title": "Utopia Bedding Juego de Sabanas 4 Piezas, 150x200cm, Blanco",
    "v": []
   },
   "B0771KH8FL": {
@@ -4929,6 +4916,19 @@
    "title": "Bosch, Air Fryer Serie 4 Doble Cesta 10l, negro, MAFD490B0",
    "v": []
   },
+  "B0H7S12G3L": {
+   "c": "Lego",
+   "d": 50,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/61Fyf-FJUHL._AC_UL320_.jpg",
+   "m": 1521,
+   "op": 24.99,
+   "p": 12.5,
+   "s": "ofertas",
+   "t": "2026-12-23T17:46:33.345391+00:00",
+   "title": "ROBOTIME Estación de radar de espacio aéreo, rompecabezas mecánico 3D con",
+   "v": []
+  },
   "B0H87PQQ73": {
    "c": "Fitness en casa",
    "d": 44,
@@ -5598,10 +5598,6 @@
    "t": "2026-12-22T18:01:24.671464+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00NI44TM0": {
-   "t": "2026-12-22T17:31:12.327958+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B014VWIUXQ": {
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5658,6 +5654,10 @@
    "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DHSD9VPK": {
+   "t": "2026-12-23T17:45:54.855481+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DN2H161S": {
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5670,10 +5670,6 @@
    "t": "2026-12-23T07:01:21.155295+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F8GTH7G7": {
-   "t": "2026-12-22T17:31:12.327958+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0FL7QLH89": {
    "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5681,14 +5677,22 @@
   "B0FP1YT84W": {
    "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FSZ5GP8H": {
-   "t": "2026-12-22T17:31:12.327958+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-23",
  "reserve": [
+  {
+   "a": "B0CFVZ74KT",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71UaQT9284L._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 219.99,
+   "p": 145.99,
+   "r": 4.8,
+   "t": "2026-12-23T17:45:54.855481+00:00",
+   "title": "LEGO Technic Mercedes-AMG F1 W14 E Performance 42171"
+  },
   {
    "a": "B07WJX8WM7",
    "c": "Organización del hogar",
