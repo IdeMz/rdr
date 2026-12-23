@@ -50,7 +50,7 @@
   "Lego": "2026-12-23T17:45:54.855481+00:00",
   "Limpieza del hogar": "2026-12-23T07:37:10.830518+00:00",
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
-  "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
+  "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
   "Monitores": "2026-12-23T09:35:44.166564+00:00",
   "Muebles": "2026-12-22T21:01:34.244443+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T20:15:10.978673+00:00",
+ "next_at": "2026-12-23T20:44:44.461385+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1937,19 +1937,6 @@
    "title": "BaByliss Plancha Straight And Curl Brilliance – Alisa y Ondula, Placas de titanio, Tecnología iónica, Calentamiento Rápido en 15 s, Diseño curvo, Peinado fácil, 5 temperaturas hasta 235°C, ST482E",
    "v": []
   },
-  "B08WPRCV9Z": {
-   "c": "Salud",
-   "d": 23,
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/516s4LmphFL._AC_UL320_.jpg",
-   "m": 1078,
-   "op": 29.99,
-   "p": 22.99,
-   "s": "busqueda",
-   "t": "2026-12-09T19:48:29.598472+00:00",
-   "title": "Braun YK-81CEU - Pulsioxímetro Braun 1 (Saturación de Oxígeno, Niveles de Oxígeno en Sangre, Dispositivo Médico Certificado Clínicamente Preciso) Yk-81Ceu",
-   "v": []
-  },
   "B08X6DCJT2": {
    "c": "Cámaras de seguridad",
    "d": 28,
@@ -2559,6 +2546,19 @@
    "s": "busqueda",
    "t": "2026-12-22T17:02:09.623188+00:00",
    "title": "WORX WX718 Amoladora con Cable 900 W, 125 mm, 12.000 rpm, con Maletín",
+   "v": []
+  },
+  "B0BPBCYJLJ": {
+   "c": "Menaje de cocina",
+   "d": 25,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/81d7XkDOj3L._AC_UL320_.jpg",
+   "m": 1526,
+   "op": 79.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-23T20:16:37.688837+00:00",
+   "title": "Juego de Sartenes Antiadherente 10 piezas con Mango Desmontable Negro",
    "v": []
   },
   "B0BPZSG1CX": {
@@ -5699,18 +5699,6 @@
    "r": 4.8,
    "t": "2026-12-23T17:45:54.855481+00:00",
    "title": "LEGO Technic Mercedes-AMG F1 W14 E Performance 42171"
-  },
-  {
-   "a": "B07WJX8WM7",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/41ifixuWNEL._AC_UL320_.jpg",
-   "n": 2100,
-   "op": 15.99,
-   "p": 12.79,
-   "r": 4.6,
-   "t": "2026-12-23T17:15:53.845591+00:00",
-   "title": "Perchero de Pared Aluminio Percha Plegable para Ahorrar Espacio Negro"
   }
  ],
  "store_skip": {
@@ -5730,6 +5718,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 24
+  "n": 25
  }
 }
