@@ -2088,6 +2088,13 @@
    "v": 3,
    "via": "ean"
   },
+  "3700546706516": {
+   "a": "B084HS3HRD",
+   "t": "2026-12-23T05:50:39.057877+00:00",
+   "title": "Withings Sleep Analyzer - Dispositivo de control del sueño, clínicamente probado, que se coloca bajo el colchón, detecta la apnea del sueño y analiza los ciclos",
+   "v": 3,
+   "via": "ean"
+  },
   "3700546710278": {
    "a": "",
    "t": "2026-12-03T15:15:44.086356+00:00",
@@ -8396,10 +8403,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "BSL ABSL432 4GB/32GB Android 10 4K WiFi Bluetooth 5.0 H616 TV Box",
-   "pp_drop": 30,
+   "pp_drop": 36,
    "pp_median": 82.95,
-   "pp_price": 57.95,
-   "t": "2026-12-22T05:10:18.380571+00:00",
+   "pp_price": 52.95,
+   "t": "2026-12-23T05:50:39.057877+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9025,6 +9032,26 @@
    "t": "2026-12-18T14:30:58.972366+00:00",
    "v": 3,
    "veredicto": "dudoso"
+  },
+  "45368123686": {
+   "ahorro_vs_amazon": 28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 149.95,
+   "amz_title": "Withings Sleep Analyzer - Dispositivo de control del sueño, clínicamente probado, que se coloca bajo el colchón, detecta la apnea del sueño y analiza los ciclos",
+   "asin": "B084HS3HRD",
+   "disponible": true,
+   "ean": "3700546706516",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "28 % por debajo del habitual en Amazon (149.95)",
+   "name": "Withings Sleep Analyzer WiFi Bluetooth Monitor de sueño",
+   "pp_drop": 34,
+   "pp_median": 162.99,
+   "pp_price": 107.99,
+   "t": "2026-12-23T05:50:39.057877+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45403202130": {
    "ean": "6972436988266",
@@ -13024,10 +13051,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Cámara de Vigilancia Ajax Systems Baseline BulletCam HLVF PoE Exterior IP67 Blanco",
-   "pp_drop": 23,
+   "pp_drop": 27,
    "pp_median": 362.99,
-   "pp_price": 280.95,
-   "t": "2026-12-21T05:35:27.781142+00:00",
+   "pp_price": 265.95,
+   "t": "2026-12-23T05:50:39.057877+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15719,14 +15746,14 @@
    }
   }
  },
- "night_at": "2026-12-23T05:35:34.090806+00:00",
+ "night_at": "2026-12-23T05:50:39.057877+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 28,
-  "oferta_real": 24,
+  "oferta_real": 25,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T05:35:34.090806+00:00"
+ "updated": "2026-12-23T05:50:39.057877+00:00"
 }
