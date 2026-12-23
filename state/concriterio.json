@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T16:20:30.668856+00:00",
+ "next_at": "2026-12-23T16:30:56.722385+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -5531,21 +5531,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46256205588&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599141130": {
-   "auto": true,
-   "c": "",
-   "d": 47,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/118815/lg-gram-16gb-16-pulgadas-principal_l.webp",
-   "m": 1071,
-   "op": 1094.45,
-   "p": 581.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-09T16:01:11.916709+00:00",
-   "title": "Portátil LG Gram 16GB/512GB 16 pulgadas AMD Ryzen AI 5 430 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX55BN",
-   "u": "https://www.awin1.com/pclick.php?p=46599141130&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599143346": {
    "auto": true,
    "c": "",
@@ -5607,7 +5592,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000K09Z4W": {
    "t": "2026-12-22T21:31:26.288854+00:00",
