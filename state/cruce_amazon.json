@@ -4887,6 +4887,21 @@
    "v": 3,
    "via": "nombre"
   },
+  "6928819513686": {
+   "a": "",
+   "t": "2026-12-23T06:50:26.989068+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Makeblock Codey Rocky Stem Educational Robot",
+     "Libro \"Robótica Educativa con Codey Rocky\"",
+     "Makeblock mBot2 Robot programable Compatible con Scratch y Python, codificación para niños, Soporte "
+    ]
+   }
+  },
   "6930444801205": {
    "a": "B0BXLZNTQ3",
    "t": "2026-11-27T22:05:29.728384+00:00",
@@ -11115,11 +11130,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1825104 bytes; 23 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1843365 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-22T23:05:28.734862+00:00",
+   "t": "2026-12-23T06:50:26.989068+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13844,10 +13859,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Sirena de alarma Ajax Systems StreetSiren DoubleDeck Negro",
-   "pp_drop": 24,
+   "pp_drop": 28,
    "pp_median": 154.99,
-   "pp_price": 117.95,
-   "t": "2026-12-22T06:05:43.736223+00:00",
+   "pp_price": 111.95,
+   "t": "2026-12-23T06:50:26.989068+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15782,6 +15797,28 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "47098313940": {
+   "ean": "6928819513686",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Robot educativo Makeblock Codey Rocky Education Version Desde 6 años",
+   "pp_drop": 26,
+   "pp_median": 209.0,
+   "pp_price": 154.95,
+   "t": "2026-12-23T06:50:26.989068+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Makeblock Codey Rocky Stem Educational Robot",
+     "Libro \"Robótica Educativa con Codey Rocky\"",
+     "Makeblock mBot2 Robot programable Compatible con Scratch y Python, codificación para niños, Soporte "
+    ]
+   }
+  },
   "47131747345": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -15847,14 +15884,14 @@
    }
   }
  },
- "night_at": "2026-12-23T06:35:27.691758+00:00",
+ "night_at": "2026-12-23T06:50:26.989068+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 29,
+  "no_esta": 30,
   "oferta_real": 27,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T06:35:27.691758+00:00"
+ "updated": "2026-12-23T06:50:26.989068+00:00"
 }
