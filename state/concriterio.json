@@ -46,7 +46,7 @@
   "Instrumentos musicales": "2026-12-22T12:01:21.242743+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
-  "Juguetes": "2026-12-21T17:01:18.503056+00:00",
+  "Juguetes": "2026-12-23T07:01:21.155295+00:00",
   "Lego": "2026-12-20T18:05:50.267417+00:00",
   "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-22T22:00:38.043550+00:00",
+ "next_at": "2026-12-23T07:29:52.180817+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -274,6 +274,19 @@
    "s": "ambas",
    "t": "2026-12-22T10:31:59.755727+00:00",
    "title": "Coleman 4-Personen Zelt Coastline Deluxe Tienda de campaña de túnes de 4 plazas para Camping o Festivales",
+   "v": []
+  },
+  "B003FW0YZG": {
+   "c": "Juguetes",
+   "d": 51,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81d2bD8lNqL._AC_UL320_.jpg",
+   "m": 1499,
+   "op": 119.99,
+   "p": 58.99,
+   "s": "ofertas",
+   "t": "2026-12-23T07:01:56.861907+00:00",
+   "title": "Hot Wheels Pack de 50 vehículos a escala 1:64 (modelos surtidos)",
    "v": []
   },
   "B003OJ8RAE": {
@@ -3723,19 +3736,6 @@
    "title": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
    "v": []
   },
-  "B0DTK1P8MF": {
-   "c": "Fitness en casa",
-   "d": 36,
-   "e": "🏋️",
-   "img": "https://m.media-amazon.com/images/I/71BLPa4LFrL._AC_UL320_.jpg",
-   "m": 1049,
-   "op": 39.0,
-   "p": 25.02,
-   "s": "ofertas",
-   "t": "2026-12-08T21:31:32.885854+00:00",
-   "title": "PROIRON Esterilla Yoga,Grosor 10/15mm,Ideal para Ejercicio,183x66/61cm",
-   "v": []
-  },
   "B0DWFMD52T": {
    "c": "Almacenamiento",
    "d": 28,
@@ -5693,6 +5693,10 @@
    "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DQLCDVVD": {
+   "t": "2026-12-23T07:01:21.155295+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F8GTH7G7": {
    "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5722,43 +5726,19 @@
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "renew_day": "2026-12-22",
+ "renew_day": "2026-12-23",
  "reserve": [
   {
-   "a": "B0HMZPLJQM",
-   "c": "Seguridad del hogar",
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/71vtGA3D2wL._AC_UL320_.jpg",
-   "n": 1400,
-   "op": 259.0,
-   "p": 201.76,
-   "r": 4.4,
-   "t": "2026-12-22T21:31:26.288854+00:00",
-   "title": "WASJOYE 103L Grand Caja Fuerte Ignífuga de Gabinet con 2 Cajón-70*40*37cm"
-  },
-  {
-   "a": "B0GMRDZ2HP",
-   "c": "Muebles",
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/61i80dhmXaL._AC_UL320_.jpg",
-   "n": 248,
-   "op": 49.0,
-   "p": 39.59,
-   "r": 4.4,
-   "t": "2026-12-22T21:01:34.244443+00:00",
-   "title": "Versa Set Mesas de Centro Niko Blancas, Estilo Moderno, 40x48x48 cm, Metal y Madera, Blanca"
-  },
-  {
-   "a": "B0GXTF5MWS",
-   "c": "Gatos",
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/61RFAfI4b3L._AC_UL320_.jpg",
-   "n": 303,
-   "op": 22.99,
-   "p": 16.19,
-   "r": 4.3,
-   "t": "2026-12-22T19:31:31.465490+00:00",
-   "title": "Fuente de Agua para Gatos y Perros, 2.2L Bebedero Automático con Indicador LED, Bomba Ultra Silenciosa, Sistema de Triple Filtración, Dispensador de Agua Sin BPA, Negro"
+   "a": "B0FR9B3Q5R",
+   "c": "Juguetes",
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/813PKl0T56L._AC_UL320_.jpg",
+   "n": 601,
+   "op": 69.99,
+   "p": 38.95,
+   "r": 4.6,
+   "t": "2026-12-23T07:01:21.155295+00:00",
+   "title": "Yoshi Super Mario Yoshi Interactivo Sale del Huevo con Luces +4 Años"
   }
  ],
  "store_skip": {
@@ -5776,7 +5756,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-22",
-  "n": 30
+  "day": "2026-12-23",
+  "n": 1
  }
 }
