@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-22T07:01:18.662701+00:00",
   "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
-  "Almacenamiento": "2026-12-21T07:31:03.121493+00:00",
+  "Almacenamiento": "2026-12-23T10:05:42.349019+00:00",
   "Altavoces": "2026-12-22T16:31:08.417403+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
   "Audio y hi-fi": "2026-12-22T14:31:08.203491+00:00",
@@ -75,7 +75,7 @@
   "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-22T21:31:26.288854+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
-  "Streaming y TV": "2026-12-21T16:31:24.877607+00:00",
+  "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-22T20:31:27.276173+00:00",
   "Tablets": "2026-12-22T09:01:14.325444+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T10:01:45.900875+00:00",
+ "next_at": "2026-12-23T10:31:53.351431+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1889,6 +1889,19 @@
    "title": "Sistema Heat and Eat microondas juego | 4 recipientes rectangulares con tapas para alimentos (2 de 1,25 l + 2 de 525 ml) | Clips de cierre y sistemas de ventilación del vapor | Sin BPA",
    "v": []
   },
+  "B08KSTX3R4": {
+   "c": "Almacenamiento",
+   "d": 10,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/715UTW4-JtL._AC_UL320_.jpg",
+   "m": 1506,
+   "op": 14.99,
+   "p": 13.49,
+   "s": "busqueda",
+   "t": "2026-12-23T10:06:22.965744+00:00",
+   "title": "Patriot Memory Tarjeta de Memoria Flash MicroSD de la Serie LX de 64GB - PSF64GMDC10",
+   "v": []
+  },
   "B08L5TWL9D": {
    "c": "Seguridad del hogar",
    "d": 36,
@@ -2186,19 +2199,6 @@
    "s": "ofertas",
    "t": "2026-12-14T20:16:46.798601+00:00",
    "title": "Reloj Analógico de Cuarzo Multifunción para Mujer con Correa de Acero Inoxidable",
-   "v": []
-  },
-  "B09C1ZY9RB": {
-   "c": "Café y cápsulas",
-   "d": 23,
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71ZJteBz+3L._AC_UL320_.jpg",
-   "m": 1058,
-   "op": 27.95,
-   "p": 21.45,
-   "s": "ambas",
-   "t": "2026-12-09T10:01:48.469512+00:00",
-   "title": "Segafredo Zanetti 100 Cápsulas de Aluminio Compatibles con Nespresso Café Intenso Sabor Completo y Persistente (10 Cajas de 10 Cápsulas) - Adecuadas para Máquinas Nespresso Original",
    "v": []
   },
   "B09FL1QBTM": {
@@ -5726,14 +5726,6 @@
   "B0FSZ5GP8H": {
    "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GSW8D7HP": {
-   "t": "2026-12-22T10:01:17.067587+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0H7KH6117": {
-   "t": "2026-12-22T10:01:17.067587+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-23",
@@ -5761,18 +5753,6 @@
    "r": 4.4,
    "t": "2026-12-23T07:37:10.830518+00:00",
    "title": "Airlab 3X Paños de Limpieza Magico, Bayetas Microfibra para Cristales"
-  },
-  {
-   "a": "B0FR9B3Q5R",
-   "c": "Juguetes",
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/813PKl0T56L._AC_UL320_.jpg",
-   "n": 601,
-   "op": 69.99,
-   "p": 38.95,
-   "r": 4.6,
-   "t": "2026-12-23T07:01:21.155295+00:00",
-   "title": "Yoshi Super Mario Yoshi Interactivo Sale del Huevo con Luces +4 Años"
   }
  ],
  "store_skip": {
@@ -5792,6 +5772,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 6
+  "n": 7
  }
 }
