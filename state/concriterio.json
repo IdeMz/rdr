@@ -1,6 +1,6 @@
 {
  "cats": {
-  "Accesorios de coche": "2026-12-20T16:05:00.366302+00:00",
+  "Accesorios de coche": "2026-12-23T12:01:17.698018+00:00",
   "Accesorios de móvil": "2026-12-22T07:01:18.662701+00:00",
   "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
   "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T11:56:11.715844+00:00",
+ "next_at": "2026-12-23T12:26:35.777830+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3893,6 +3893,19 @@
    "title": "LG 32LR60006LA - TV 32\" FHD (80 cm), Smart TV webOS 23, Procesador α5 AI Gen6, HDR10/HLG, Dolby Digital Plus, AI Sound, Google Assistant, Apple AirPlay, ThinQ, HDMI, USB, Bluetooth, Wi-Fi",
    "v": []
   },
+  "B0F2MX4FJQ": {
+   "c": "Accesorios de coche",
+   "d": 43,
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/71l70X7s+lL._AC_UL320_.jpg",
+   "m": 1510,
+   "op": 49.99,
+   "p": 28.48,
+   "s": "ambas",
+   "t": "2026-12-23T12:01:50.300505+00:00",
+   "title": "WOLFANG Cámara de Coche 2.5K FHD, Dashcam de Doble Lente para Coches",
+   "v": []
+  },
   "B0F32LHPQV": {
    "c": "Droguería",
    "d": 37,
@@ -4073,19 +4086,6 @@
    "s": "ambas",
    "t": "2026-12-15T08:03:48.914204+00:00",
    "title": "2026 Versión Toputure Bicicleta Estatica con Pulsómetro y APP, Bici Estatica Profesional Ultra Silenciosa y Estable, Asiento Cómodo, Soporte para Tableta y Portabotellas, Volante 15 KG, MAX 160KG",
-   "v": []
-  },
-  "B0F9X5JCM2": {
-   "c": "Afeitado y depilación",
-   "d": 53,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81ElqWkHxZL._AC_UL320_.jpg",
-   "m": 1061,
-   "op": 149.99,
-   "p": 69.99,
-   "s": "ambas",
-   "t": "2026-12-09T11:31:28.324427+00:00",
-   "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-N1650SI, Negro",
    "v": []
   },
   "B0FDKRQ6GL": {
@@ -5740,6 +5740,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B0FQJY8LJ6",
+   "c": "Accesorios de coche",
+   "e": "🚗",
+   "img": "https://m.media-amazon.com/images/I/71ZjBalksEL._AC_UL320_.jpg",
+   "n": 684,
+   "op": 149.99,
+   "p": 119.99,
+   "r": 4.5,
+   "t": "2026-12-23T12:01:17.698018+00:00",
+   "title": "70mai Cámara de salpicadero de 3 canales 4K T800E, cámara delantera"
+  },
+  {
    "a": "B0H7JFDPS1",
    "c": "Decoración navideña",
    "e": "🎄",
@@ -5781,6 +5793,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 10
+  "n": 11
  }
 }
