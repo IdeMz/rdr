@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-22T20:31:27.276173+00:00",
-  "Tablets": "2026-12-22T09:01:14.325444+00:00",
+  "Tablets": "2026-12-23T15:50:56.458038+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-22T10:01:17.067587+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T15:46:14.504429+00:00",
+ "next_at": "2026-12-23T16:20:30.668856+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -911,19 +911,6 @@
    "s": "ofertas",
    "t": "2026-12-21T12:31:30.262895+00:00",
    "title": "Gabel Uomo - Juego de Toallas, Color Azul eléctrico, 100 x 60 cm",
-   "v": []
-  },
-  "B071CK7FKF": {
-   "c": "Mochilas y maletas",
-   "d": 44,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/71dnP+ERclL._AC_UL320_.jpg",
-   "m": 1070,
-   "op": 165.0,
-   "p": 92.99,
-   "s": "ofertas",
-   "t": "2026-12-09T15:32:44.525728+00:00",
-   "title": "Soundbox Maleta Trolley de Cabina, 55 cm",
    "v": []
   },
   "B071NFGZH4": {
@@ -5115,6 +5102,19 @@
    "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Allwinner A537, Widevine L1",
    "v": []
   },
+  "B0HL93W991": {
+   "c": "Tablets",
+   "d": 50,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71-Ad760fhL._AC_UY218_.jpg",
+   "m": 1518,
+   "op": 199.99,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-23T15:53:05.459027+00:00",
+   "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM, Ampliable 2 TB ROM , Widevine L1, WiFi 5GHz, Batería 6000 mAh, con Teclado, Ratón y Funda para Estudio, Trabajo y Entretenimiento - Rojo intenso",
+   "v": []
+  },
   "B0HNV8L14W": {
    "c": "Colchones y almohadas",
    "d": 26,
@@ -5750,6 +5750,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 17
+  "n": 18
  }
 }
