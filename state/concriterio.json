@@ -56,7 +56,7 @@
   "Muebles": "2026-12-22T21:01:34.244443+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
-  "Oficina": "2026-12-20T21:05:40.433728+00:00",
+  "Oficina": "2026-12-23T20:47:05.435172+00:00",
   "Organización del hogar": "2026-12-23T17:15:53.845591+00:00",
   "Papelería y manualidades": "2026-12-23T19:15:49.973225+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T20:44:44.461385+00:00",
+ "next_at": "2026-12-23T21:13:17.260591+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -881,19 +881,6 @@
    "s": "ofertas",
    "t": "2026-12-23T19:47:23.879762+00:00",
    "title": "Hombre Targhee III Impermeable Zapatos para senderismo",
-   "v": []
-  },
-  "B06Y3HWBVS": {
-   "c": "Iluminación",
-   "d": 34,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/81lndAxLW5L._AC_UL320_.jpg",
-   "m": 1080,
-   "op": 18.04,
-   "p": 11.94,
-   "s": "ambas",
-   "t": "2026-12-09T20:46:20.547165+00:00",
-   "title": "Amazon Basics Bombilla LED E27 Edison, de 7 W (equivalente a 60 W), filamento transparente, no regulable, paquete de 6, CRI80",
    "v": []
   },
   "B06Y3TZP84": {
@@ -3095,19 +3082,6 @@
    "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
    "v": []
   },
-  "B0CQ53RVTW": {
-   "c": "Altavoces",
-   "d": 38,
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/71UFhbO8+sL._AC_UL320_.jpg",
-   "m": 1079,
-   "op": 129.99,
-   "p": 79.99,
-   "s": "ambas",
-   "t": "2026-12-09T20:16:30.392577+00:00",
-   "title": "Soundcore Boom 2 Altavoz Bluetooth Potente 80 W, 24 h, IPX7",
-   "v": []
-  },
   "B0CQG718QX": {
    "c": "Deportes de equipo",
    "d": 34,
@@ -3445,6 +3419,19 @@
    "s": "ofertas",
    "t": "2026-12-12T21:12:53.069699+00:00",
    "title": "ELEGOO 3pcs Placa Nano pre-soldada con Cable USB, Placas Base Compatible con Arduino",
+   "v": []
+  },
+  "B0D8K66SJ3": {
+   "c": "Oficina",
+   "d": 24,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/81mh2BXBpiL._AC_UL320_.jpg",
+   "m": 1527,
+   "op": 179.99,
+   "p": 137.16,
+   "s": "busqueda",
+   "t": "2026-12-23T20:47:37.841319+00:00",
+   "title": "Silla Ergonómica de Oficina con Soporte Lumbar y Reposabrazos Abatibles",
    "v": []
   },
   "B0D8KBN958": {
@@ -5629,10 +5616,6 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
-  "B081NV241R": {
-   "t": "2026-12-22T20:31:27.276173+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08LYSBQP4": {
    "t": "2026-12-23T10:35:42.112671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5677,6 +5660,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B08S41S9R5",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61f81tjEh3L._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 119.99,
+   "p": 99.99,
+   "r": 4.4,
+   "t": "2026-12-23T20:47:05.435172+00:00",
+   "title": "BASETBL Silla de Oficina 150 kg de Cuero PU con Altura Ajustable, Negro"
+  },
+  {
    "a": "B07Z3CD6FQ",
    "c": "Zapatillas",
    "e": "👟",
@@ -5687,18 +5682,6 @@
    "r": 4.4,
    "t": "2026-12-23T19:45:55.256427+00:00",
    "title": "Barefoot Hombre Mujer Zapatillas Minimalistas para Zero Drop Soles y Wide Tox Box,Gr.35-48 EU"
-  },
-  {
-   "a": "B0CFVZ74KT",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71UaQT9284L._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 219.99,
-   "p": 145.99,
-   "r": 4.8,
-   "t": "2026-12-23T17:45:54.855481+00:00",
-   "title": "LEGO Technic Mercedes-AMG F1 W14 E Performance 42171"
   }
  ],
  "store_skip": {
@@ -5718,6 +5701,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 25
+  "n": 26
  }
 }
