@@ -9034,26 +9034,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "44885204989": {
-   "ahorro_vs_amazon": -11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 81.4,
-   "amz_title": "JBL Tune 770NC Auriculares híbridos de cancelación de Ruido inalámbricos supraaurales con aplicación, Controlador multipunto de 40 mm (Negro)",
-   "asin": "B0C844QDC8",
-   "disponible": true,
-   "ean": "1200130004599",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 81.40 frente a 89.99",
-   "name": "JBL Live 770NC Blanco Diadema ANC Bluetooth 5.3 65h Multipunto Auriculares inalámbricos",
-   "pp_drop": 46,
-   "pp_median": 165.95,
-   "pp_price": 89.99,
-   "t": "2026-12-09T18:01:04.772052+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "44937364537": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -13520,11 +13500,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1392858 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1311859 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-23T12:01:17.698018+00:00",
+   "t": "2026-12-23T18:15:51.864551+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15878,5 +15858,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 8
  },
- "updated": "2026-12-23T17:45:54.855481+00:00"
+ "updated": "2026-12-23T18:15:51.864551+00:00"
 }

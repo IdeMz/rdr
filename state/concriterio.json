@@ -80,14 +80,14 @@
   "Tablets": "2026-12-23T15:50:56.458038+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
-  "Videojuegos": "2026-12-22T10:01:17.067587+00:00",
+  "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-22T13:31:05.328220+00:00",
   "eReaders": "2026-12-21T11:01:16.085320+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T18:13:07.855166+00:00",
+ "next_at": "2026-12-23T18:42:19.931289+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3512,6 +3512,19 @@
    "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h",
    "v": []
   },
+  "B0DFD3S5LM": {
+   "c": "Videojuegos",
+   "d": 38,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71c8OaXidfL._AC_UL320_.jpg",
+   "m": 1522,
+   "op": 39.99,
+   "p": 24.9,
+   "s": "busqueda",
+   "t": "2026-12-23T18:16:22.741168+00:00",
+   "title": "MySims: Colección Sofá y Mantita Switch / Switch 2 | Videojuegos | Castellano",
+   "v": []
+  },
   "B0DFZR8R74": {
    "c": "Impresoras",
    "d": 10,
@@ -4524,19 +4537,6 @@
    "s": "ambas",
    "t": "2026-12-20T17:06:25.548540+00:00",
    "title": "Amazon Echo Time (nuevo), Blanco | Despertador inteligente personalizable, Alarmas inteligentes, Controlador de hogar digital, Con acceso anticipado a Alexa+",
-   "v": []
-  },
-  "B0GGRHTZQ5": {
-   "c": "Monitores",
-   "d": 25,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/81+yHR4quiL._AC_UL320_.jpg",
-   "m": 1075,
-   "op": 135.0,
-   "p": 101.25,
-   "s": "ambas",
-   "t": "2026-12-09T18:01:59.529686+00:00",
-   "title": "DELL 27 Monitor Gaming - SE2726HG, Full HD (1920x1080), 240Hz, Fast IPS",
    "v": []
   },
   "B0GJ6VM6TR": {
@@ -5594,10 +5594,6 @@
    "t": "2026-12-22T21:31:26.288854+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B009SIVCNE": {
-   "t": "2026-12-22T18:01:24.671464+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B014VWIUXQ": {
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5735,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 20
+  "n": 21
  }
 }
