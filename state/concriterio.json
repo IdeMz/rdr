@@ -61,7 +61,7 @@
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
   "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
-  "Perfumes": "2026-12-20T16:01:11.886706+00:00",
+  "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-23T09:05:44.006767+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T16:41:08.920133+00:00",
+ "next_at": "2026-12-23T17:11:44.938274+00:00",
  "offer": {
   "a": "B07QNZTFLM",
   "m": 1810,
@@ -1991,19 +1991,6 @@
    "s": "busqueda",
    "t": "2026-12-15T12:01:48.998066+00:00",
    "title": "Razer DeathAdder Essential - Ratón Gaming con sensor óptico, 6400 DPI (5 botones programables, interruptores mecánicos, agarres laterales de goma), Negro",
-   "v": []
-  },
-  "B093H8RJVY": {
-   "c": "Accesorios de coche",
-   "d": 31,
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/81J4xdm5vzL._AC_UL320_.jpg",
-   "m": 1072,
-   "op": 20.95,
-   "p": 14.5,
-   "s": "ofertas",
-   "t": "2026-12-09T16:31:27.931529+00:00",
-   "title": "Upgrade4cars Funda Volante Coche Rojo Negro Universal Poli-Piel 37-38 cm",
    "v": []
   },
   "B0953X73TP": {
@@ -4257,6 +4244,19 @@
    "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
    "v": []
   },
+  "B0FP93YKVN": {
+   "c": "Perfumes",
+   "d": 29,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/419Imk++p4L._AC_UL320_.jpg",
+   "m": 1519,
+   "op": 21.99,
+   "p": 15.67,
+   "s": "ofertas",
+   "t": "2026-12-23T16:46:32.145637+00:00",
+   "title": "O Boticário | Nativa SPA | Uva Merlot | Bruma Corporal | Colonia | 200ml",
+   "v": []
+  },
   "B0FPFJ8XHF": {
    "c": "Drones",
    "d": 18,
@@ -5592,10 +5592,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000K09Z4W": {
    "t": "2026-12-22T21:31:26.288854+00:00",
@@ -5697,6 +5694,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B07NPJGGLG",
+   "c": "Perfumes",
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/71Lhb-4iqLL._AC_UL320_.jpg",
+   "n": 542,
+   "op": 36.99,
+   "p": 28.11,
+   "r": 4.5,
+   "t": "2026-12-23T16:45:54.369695+00:00",
+   "title": "O Boticário | Floratta Blue | Eau de Toilette Mujer | Floral Musk | 75 ml"
+  },
+  {
    "a": "B07QNZTFLM",
    "c": "Periféricos",
    "e": "⌨️",
@@ -5738,6 +5747,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 18
+  "n": 19
  }
 }

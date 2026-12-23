@@ -10520,26 +10520,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46093615974": {
-   "ean": "3307216292623",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Assassin's Creed Shadows Edición Estándar PS5",
-   "pp_drop": 54,
-   "pp_median": 62.94,
-   "pp_price": 28.96,
-   "t": "2026-12-09T16:30:54.025713+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "46146891207": {
    "ean": "5055387669666",
    "lista": "candidates",
@@ -15942,5 +15922,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 8
  },
- "updated": "2026-12-23T15:50:56.458038+00:00"
+ "updated": "2026-12-23T16:45:54.369695+00:00"
 }
