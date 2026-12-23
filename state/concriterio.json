@@ -62,7 +62,7 @@
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
   "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
   "Perfumes": "2026-12-20T16:01:11.886706+00:00",
-  "Periféricos": "2026-12-21T19:15:54.689231+00:00",
+  "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-23T09:05:44.006767+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T15:13:28.805975+00:00",
+ "next_at": "2026-12-23T15:39:49.093283+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -716,6 +716,19 @@
    "s": "busqueda",
    "t": "2026-12-15T12:36:02.916509+00:00",
    "title": "HSN Evovits Multivitamínico Vitaminas y Minerales - 120 Cápsulas Vegetales",
+   "v": []
+  },
+  "B0182Z19JU": {
+   "c": "Periféricos",
+   "d": 38,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/71tIA7Z3y0L._AC_UL320_.jpg",
+   "m": 1516,
+   "op": 12.99,
+   "p": 7.99,
+   "s": "busqueda",
+   "t": "2026-12-23T15:14:23.168255+00:00",
+   "title": "TECKNET Alfombrilla Ratón con Reposamuñecas, Viscoelástica Tacto Agradable",
    "v": []
   },
   "B01C8XGXW0": {
@@ -2394,19 +2407,6 @@
    "s": "ambas",
    "t": "2026-12-21T19:46:24.605267+00:00",
    "title": "CXWXC Rodillo Bicicleta para Bicicleta de 26 a 29 Pulgadas Rodillo Bicicleta Carretera Plegable Rodillo Bicicleta Montaña 150 kg Cargables Rodillos para Bicicletas 6 Velocidades",
-   "v": []
-  },
-  "B0B8X5H53X": {
-   "c": "Impresoras",
-   "d": 26,
-   "e": "🖨️",
-   "img": "https://m.media-amazon.com/images/I/71JK-ShcdDL._AC_UL320_.jpg",
-   "m": 1069,
-   "op": 109.99,
-   "p": 81.0,
-   "s": "busqueda",
-   "t": "2026-12-09T15:04:23.762492+00:00",
-   "title": "Epson Impresora de inyección de Tinta multifunción Workforce WF-2930DWF A4 con conectividad inalámbrica y 3 Meses Gratis de suscripción de Tinta ReadyPrint*",
    "v": []
   },
   "B0B94523BB": {
@@ -5694,6 +5694,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B07QNZTFLM",
+   "c": "Periféricos",
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/915-+hgLmnL._AC_UY218_.jpg",
+   "n": 2700,
+   "op": 14.99,
+   "p": 9.99,
+   "r": 4.5,
+   "t": "2026-12-23T15:13:47.785422+00:00",
+   "title": "Corsair MM350 Champion Series Alfombrilla Premium – Mediana, Negro"
+  },
+  {
    "a": "B0FG2KGK7T",
    "c": "Afeitado y depilación",
    "e": "🪒",
@@ -5704,18 +5716,6 @@
    "r": 4.4,
    "t": "2026-12-23T14:15:52.876759+00:00",
    "title": "MAXGROOM 7D Afeitadora Cabeza Hombre PRO, Dorado, 140 Min, Impermeable"
-  },
-  {
-   "a": "B0FQJY8LJ6",
-   "c": "Accesorios de coche",
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/71ZjBalksEL._AC_UL320_.jpg",
-   "n": 684,
-   "op": 149.99,
-   "p": 119.99,
-   "r": 4.5,
-   "t": "2026-12-23T12:01:17.698018+00:00",
-   "title": "70mai Cámara de salpicadero de 3 canales 4K T800E, cámara delantera"
   }
  ],
  "store_skip": {
@@ -5735,6 +5735,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 16
+  "n": 17
  }
 }

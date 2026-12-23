@@ -9640,26 +9640,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45948306649": {
-   "ahorro_vs_amazon": 21,
-   "amz_low30": null,
-   "amz_median": 57.24,
-   "amz_price": 49.03,
-   "amz_title": "Corsair K55 CORE Teclado para juegos con membrana RGB, interruptores silenciosos y receptivos - Resistencia a derrames - RGB de 10 zonas - teclas multimedia - C",
-   "asin": "B0CNY34TS1",
-   "disponible": true,
-   "ean": "840006681410",
-   "encontrado_por": "nombre",
-   "lista": "to_verify",
-   "motivo": "21 % por debajo del habitual en Amazon (57.24)",
-   "name": "Corsair K55 Core RGB 10 zonas Portugués Teclado gaming",
-   "pp_drop": 55,
-   "pp_median": 100.95,
-   "pp_price": 44.95,
-   "t": "2026-12-09T15:01:11.049517+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45948306726": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -11603,11 +11583,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser HD 550 Abiertos Cable Jack 3,5 mm 150Ω Driver 38mm Negro Diadema Auriculares",
-   "pista": "2376898 bytes; 38 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1504719 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 279.95,
    "pp_price": 195.0,
-   "t": "2026-12-23T09:05:44.006767+00:00",
+   "t": "2026-12-23T15:13:47.785422+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14266,22 +14246,22 @@
    "veredicto": "sin_precio"
   },
   "46599143127": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1494.58,
+   "amz_price": 1395.0,
    "amz_title": "Samsung Galaxy Tab S12+ 12,6\" 12GB/512GB 5G Gris (Moonstone Grey) X846",
    "asin": "B0HM3WWG5Q",
    "disponible": true,
    "ean": "8806099400149",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (1494.58)",
+   "motivo": "10 % por debajo del habitual en Amazon (1395.00)",
    "name": "Samsung Galaxy Tab S12+ 12GB/512GB Gris S Pen incluido 5G 12,6 pulgadas Dynamic AMOLED 2X",
    "pp_drop": 15,
    "pp_median": 1469.0,
    "pp_price": 1249.0,
-   "t": "2026-12-21T07:01:14.422537+00:00",
+   "t": "2026-12-23T15:13:47.785422+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14878,26 +14858,6 @@
    "t": "2026-12-15T00:20:36.306654+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599144914": {
-   "ahorro_vs_amazon": 28,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.99,
-   "amz_title": "Skullcandy Icon ANC Wireless On-Ear Bluetooth Headphones, Active Noise Cancelling, Up to 60 Hours Battery, Sweat Water Resistant, Foldable and Durable, Micropho",
-   "asin": "B0DK622V14",
-   "disponible": true,
-   "ean": "0810145320365",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "28 % por debajo del habitual en Amazon (49.99)",
-   "name": "Auriculares de diadema Skullcandy Icon Cancelación de Ruido Bluetooth 5.3 50h ANC Negro",
-   "pp_drop": 64,
-   "pp_median": 98.95,
-   "pp_price": 35.95,
-   "t": "2026-12-09T15:01:11.049517+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46599144915": {
    "ean": "0810145320235",
@@ -15981,5 +15941,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T14:45:54.825927+00:00"
+ "updated": "2026-12-23T15:13:47.785422+00:00"
 }
