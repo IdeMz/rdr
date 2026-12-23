@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
   "Oficina": "2026-12-20T21:05:40.433728+00:00",
   "Organización del hogar": "2026-12-23T17:15:53.845591+00:00",
-  "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
+  "Papelería y manualidades": "2026-12-23T19:15:49.973225+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
   "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T19:13:22.621528+00:00",
+ "next_at": "2026-12-23T19:42:11.420251+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1636,6 +1636,19 @@
    "s": "ofertas",
    "t": "2026-12-17T15:31:42.132689+00:00",
    "title": "MjAMjAM - comida húmeda premium para perros - pura carne disfrute - delicioso puro caballo, paquete de 6 (6 x 800 g), sin cereales con carne extra",
+   "v": []
+  },
+  "B088R5S5TG": {
+   "c": "Papelería y manualidades",
+   "d": 19,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/71+7PU8VyEL._AC_UL320_.jpg",
+   "m": 1524,
+   "op": 15.97,
+   "p": 12.89,
+   "s": "ofertas",
+   "t": "2026-12-23T19:18:33.220343+00:00",
+   "title": "Cuaderno de piel sintética, páginas en blanco, recargable, vintage, cuaderno de viaje para niñas, niños, mujeres y hombres, 23,3 × 16 cm, color marrón",
    "v": []
   },
   "B089NGC4ZZ": {
@@ -5152,21 +5165,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3My8pbP",
    "v": []
   },
-  "ae:1005005310387519": {
-   "auto": true,
-   "c": "",
-   "d": 17,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb82352304ee24f359c1fc758b166682de.jpg",
-   "m": 1077,
-   "op": 44.08,
-   "p": 36.59,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-09T19:01:05.964942+00:00",
-   "title": "Pistola de Lavado a Presión YOFIDRA 200Bar 6 en 1, Pistola de Agua Eléctrica para Lavado de Autos, Herramienta de Limpieza de Jardín para Baterías Makita de 21V",
-   "u": "https://s.click.aliexpress.com/e/_c3GdhtPn",
-   "v": []
-  },
   "ae:1005006861963087": {
    "auto": true,
    "c": "",
@@ -5590,6 +5588,10 @@
  },
  "problem": {},
  "rejected": {
+  "8883707206": {
+   "t": "2026-12-23T19:15:49.973225+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B000K09Z4W": {
    "t": "2026-12-22T21:31:26.288854+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5642,10 +5644,6 @@
    "t": "2026-12-23T14:15:52.876759+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D6NLHV8N": {
-   "t": "2026-12-22T19:01:24.419775+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DHSD9VPK": {
    "t": "2026-12-23T17:45:54.855481+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5660,14 +5658,6 @@
   },
   "B0DQLCDVVD": {
    "t": "2026-12-23T07:01:21.155295+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FL7QLH89": {
-   "t": "2026-12-22T19:01:24.419775+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FP1YT84W": {
-   "t": "2026-12-22T19:01:24.419775+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
@@ -5727,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 22
+  "n": 23
  }
 }
