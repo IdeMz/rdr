@@ -63,7 +63,7 @@
   "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
   "Perfumes": "2026-12-20T16:01:11.886706+00:00",
   "Periféricos": "2026-12-21T19:15:54.689231+00:00",
-  "Perros": "2026-12-19T13:35:39.461766+00:00",
+  "Perros": "2026-12-23T09:05:44.006767+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
   "Pádel y raqueta": "2026-12-21T12:01:18.508798+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T09:02:12.638135+00:00",
+ "next_at": "2026-12-23T09:34:51.858534+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3827,6 +3827,19 @@
    "title": "SwitchBot Lock Ultra, Cerradura Inteligente WiFi con Teclado De Pantalla Táctil, Huella Dactilar, Cerradura Electrónica con Batería Recargable, Compatible con Cilindro Europeo, Matter/Alexa/Google",
    "v": []
   },
+  "B0DZD4TBF3": {
+   "c": "Perros",
+   "d": 28,
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/615Ro4sYD1L._AC_UL320_.jpg",
+   "m": 1504,
+   "op": 14.99,
+   "p": 10.75,
+   "s": "ambas",
+   "t": "2026-12-23T09:06:13.382445+00:00",
+   "title": "Ultima Pienso para Perros Pequeños Senior con Pollo - 2,5kg",
+   "v": []
+  },
   "B0DZXQDXK4": {
    "c": "Monitores",
    "d": 36,
@@ -4319,19 +4332,6 @@
    "s": "ambas",
    "t": "2026-12-18T11:31:39.383103+00:00",
    "title": "Energy Sistem Woodspin",
-   "v": []
-  },
-  "B0FRMC8FLH": {
-   "c": "Tablets",
-   "d": 39,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/71YXzdQcf7L._AC_UL320_.jpg",
-   "m": 1056,
-   "op": 164.99,
-   "p": 99.99,
-   "s": "busqueda",
-   "t": "2026-12-09T09:01:41.177247+00:00",
-   "title": "Tablet 10 Pulgadas Android 15 con Gemini AI, 30 GB RAM + Ampliable 2 TB ROM, Octa-Core, Widevine L1, 1280x800 HD, WiFi 5GHz, BT 5.0, Cámara 8 MP + 5 MP, 6000 mAh, con Teclado, Ratón y Funda – Negro",
    "v": []
   },
   "B0FRN6T4GH": {
@@ -5796,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 4
+  "n": 5
  }
 }
