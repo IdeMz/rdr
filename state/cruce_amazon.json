@@ -6558,6 +6558,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6979287180047": {
+   "a": "B0GN3XWVJC",
+   "t": "2026-12-23T06:35:27.691758+00:00",
+   "title": "MOVA Handler V10 aspirador para todo tipo de piscinas, 4200L/h de succión, cabezal transparente, 60min de autonomía, barra telescópica de 1,8m y red skimmer, do",
+   "v": 3,
+   "via": "ean"
+  },
   "6979287180115": {
    "a": "",
    "t": "2026-12-23T04:05:26.389896+00:00",
@@ -9808,22 +9815,22 @@
    }
   },
   "45956991755": {
-   "ahorro_vs_amazon": 15,
+   "ahorro_vs_amazon": 16,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2158.77,
+   "amz_price": 2172.84,
    "amz_title": "G.skill Flare X5 F5-6000j2836g32gx2-Fx5 Memoria 64 Gb 2 X 32 Gb Ddr5 6000 Mt/s 288-Pin Dimm (g.skill Ddr5 64gb Pc 6000 Cl28 [2x32gb] 64-Gx2-Fx5 Flare",
    "asin": "B0F36GXKC7",
    "disponible": true,
    "ean": "4713294237934",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (2158.77)",
+   "motivo": "16 % por debajo del habitual en Amazon (2172.84)",
    "name": "G.Skill Flare X5 DDR5-6000 CL28 2x32GB AMD EXPO DIMM Memoria RAM",
    "pp_drop": 18,
    "pp_median": 2225.95,
    "pp_price": 1834.95,
-   "t": "2026-12-21T05:10:49.322462+00:00",
+   "t": "2026-12-23T06:35:27.691758+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9904,7 +9911,7 @@
    "pp_drop": 34,
    "pp_median": 79.94,
    "pp_price": 52.95,
-   "t": "2026-12-21T04:35:29.972058+00:00",
+   "t": "2026-12-23T06:35:27.691758+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15272,6 +15279,26 @@
     ]
    }
   },
+  "46853995878": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 179.0,
+   "amz_title": "MOVA Handler V10 aspirador para todo tipo de piscinas, 4200L/h de succión, cabezal transparente, 60min de autonomía, barra telescópica de 1,8m y red skimmer, do",
+   "asin": "B0GN3XWVJC",
+   "disponible": true,
+   "ean": "6979287180047",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (179.00)",
+   "name": "Limpiafondos de piscina MOVA Handler V10 Negro Sin Cable 4200l/h 60min",
+   "pp_drop": 27,
+   "pp_median": 190.95,
+   "pp_price": 139.9,
+   "t": "2026-12-23T06:35:27.691758+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46853995879": {
    "ahorro_vs_amazon": 32,
    "amz_low30": null,
@@ -15820,14 +15847,14 @@
    }
   }
  },
- "night_at": "2026-12-23T06:20:29.604964+00:00",
+ "night_at": "2026-12-23T06:35:27.691758+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 29,
-  "oferta_real": 26,
+  "oferta_real": 27,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T06:20:29.604964+00:00"
+ "updated": "2026-12-23T06:35:27.691758+00:00"
 }
