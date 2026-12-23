@@ -6517,6 +6517,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6979287180009": {
+   "a": "B0GLPTSGTD",
+   "t": "2026-12-23T05:35:34.090806+00:00",
+   "title": "Robot Limpiador de Piscinas MOVA Diver A10, 22.700 l/h de Succión, 240 Min. de Funcionamiento, Limpieza de Bordes y Planificación de Rutas con IA, Doble Limpiez",
+   "v": 3,
+   "via": "ean"
+  },
   "6979287180115": {
    "a": "",
    "t": "2026-12-23T04:05:26.389896+00:00",
@@ -8678,7 +8685,7 @@
    "veredicto": "oferta_real"
   },
   "43803281789": {
-   "ahorro_vs_amazon": -93,
+   "ahorro_vs_amazon": -84,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 33.59,
@@ -8688,12 +8695,12 @@
    "ean": "6976972040143",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 33.59 frente a 64.95",
+   "motivo": "Amazon 33.59 frente a 61.95",
    "name": "Adaptador HDMI a USB-C para cargar las gafas AR RayNeo",
-   "pp_drop": 36,
+   "pp_drop": 39,
    "pp_median": 100.95,
-   "pp_price": 64.95,
-   "t": "2026-12-22T04:05:26.449816+00:00",
+   "pp_price": 61.95,
+   "t": "2026-12-23T05:35:34.090806+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14007,22 +14014,22 @@
    "veredicto": "oferta_real"
   },
   "46599143346": {
-   "ahorro_vs_amazon": 29,
+   "ahorro_vs_amazon": 30,
    "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 54.55,
+   "amz_median": 49.99,
+   "amz_price": 48.31,
    "amz_title": "Ariete 155 Tostador 2 ranuras vintage, 810 W, Metal, Verde",
    "asin": "B01MYLJ4WM",
    "disponible": true,
    "ean": "8003705114883",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "29 % por debajo del habitual en Amazon (54.55)",
+   "motivo": "30 % por debajo del habitual en Amazon (49.99)",
    "name": "Ariete Vintage 155 810W 2 Ranuras Verde Tostadora",
-   "pp_drop": 43,
-   "pp_median": 67.95,
-   "pp_price": 38.95,
-   "t": "2026-12-15T04:20:32.765129+00:00",
+   "pp_drop": 46,
+   "pp_median": 64.95,
+   "pp_price": 34.99,
+   "t": "2026-12-23T05:35:34.090806+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15164,6 +15171,26 @@
     ]
    }
   },
+  "46853995879": {
+   "ahorro_vs_amazon": 32,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 680.99,
+   "amz_title": "Robot Limpiador de Piscinas MOVA Diver A10, 22.700 l/h de Succión, 240 Min. de Funcionamiento, Limpieza de Bordes y Planificación de Rutas con IA, Doble Limpiez",
+   "asin": "B0GLPTSGTD",
+   "disponible": true,
+   "ean": "6979287180009",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "32 % por debajo del habitual en Amazon (680.99)",
+   "name": "Robot Limpiafondos MOVA Diver A10 Negro Sin Cable 22700l/h 210min",
+   "pp_drop": 26,
+   "pp_median": 621.95,
+   "pp_price": 459.9,
+   "t": "2026-12-23T05:35:34.090806+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46853995971": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15692,14 +15719,14 @@
    }
   }
  },
- "night_at": "2026-12-23T05:09:52.936881+00:00",
+ "night_at": "2026-12-23T05:35:34.090806+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
   "no_esta": 28,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T05:09:52.936881+00:00"
+ "updated": "2026-12-23T05:35:34.090806+00:00"
 }
