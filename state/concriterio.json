@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
-  "Monitores": "2026-12-21T17:31:06.398251+00:00",
+  "Monitores": "2026-12-23T09:35:44.166564+00:00",
   "Muebles": "2026-12-22T21:01:34.244443+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
   "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T09:34:51.858534+00:00",
+ "next_at": "2026-12-23T10:01:45.900875+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3658,6 +3658,19 @@
    "title": "UGREEN USB WiFi 6 AX900 Adaptador WiFi USB para PC Doble Banda 5GHz 2.4GHz",
    "v": []
   },
+  "B0DMSJ9L5T": {
+   "c": "Monitores",
+   "d": 26,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71YRE9lVGmL._AC_UY218_.jpg",
+   "m": 1505,
+   "op": 160.03,
+   "p": 119.0,
+   "s": "ofertas",
+   "t": "2026-12-23T09:36:11.118051+00:00",
+   "title": "MSI mag 274F, 27\", FHD, 1920x1080 - Monitor Gaming, Rapid IPS, 200Hz, 0.5ms, HDR Ready, Eye Care, HDMI 2.0b, DP 1.2a, Sin Marcos, Ajustable en inclinación, Soporte Vesa, Negro",
+   "v": []
+  },
   "B0DP37GC6V": {
    "c": "Patinetes",
    "d": 22,
@@ -4802,19 +4815,6 @@
    "title": "Bose SoundLink Flex (2.ª Gen.), Altavoz portátil inalámbrico con Bluetooth pequeño y Potente para Fiestas al Aire Libre, 12 h de autonomía, IP67, Malva Rosado - Edición Limitada",
    "v": []
   },
-  "B0H2TT3QZR": {
-   "c": "",
-   "d": 60,
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/71fc+N9aAeL._AC_SL1500_.jpg",
-   "m": 1057,
-   "manual": true,
-   "op": 49.99,
-   "p": 19.99,
-   "t": "2026-12-09T09:31:00.000955+00:00",
-   "title": "Fitpolo Reloj Inteligente Hombre con Llamadas, Whatsapp Notificaciones, 1.85\" Smartwatch Hombre 110 Modos Deportes 3 ATM SpO2/Pulsómetro/Monitor de Sueño Pulsera para iPhone Android",
-   "v": []
-  },
   "B0H33GM5KB": {
    "c": "Patinetes",
    "d": 19,
@@ -5663,10 +5663,6 @@
    "t": "2026-12-22T20:31:27.276173+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0874V8THD": {
-   "t": "2026-12-22T09:31:08.523123+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08H4R221Z": {
    "t": "2026-12-22T14:31:08.203491+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5796,6 +5792,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 5
+  "n": 6
  }
 }
