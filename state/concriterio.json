@@ -20,7 +20,7 @@
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
   "Climatización": "2026-12-22T16:01:23.218825+00:00",
-  "Colchones y almohadas": "2026-12-21T21:45:47.083055+00:00",
+  "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
   "Cuidado del cabello": "2026-12-22T11:31:02.257559+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T13:11:23.891735+00:00",
+ "next_at": "2026-12-23T13:42:07.855318+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1655,6 +1655,19 @@
    "title": "BRA Dupla Premiere | Sartén Doble para Tortilla de Patatas 26 cm",
    "v": []
   },
+  "B0851CG5MW": {
+   "c": "Colchones y almohadas",
+   "d": 14,
+   "e": "🛏️",
+   "img": "https://m.media-amazon.com/images/I/81PVh7mYMAL._AC_UL320_.jpg",
+   "m": 1512,
+   "op": 44.99,
+   "p": 38.47,
+   "s": "ofertas",
+   "t": "2026-12-23T13:16:34.974049+00:00",
+   "title": "Todocama - Almohada viscoelástica, núcleo Compacto. Doble Funda con Cremallera. Tejido Aloe Vera Plus. Termorregulable adaptabilidad al Cuello. (Pack de 2 Unidades - 75 cm)",
+   "v": []
+  },
   "B087MJ6B9J": {
    "c": "Perros",
    "d": 15,
@@ -1822,19 +1835,6 @@
    "s": "ofertas",
    "t": "2026-12-13T15:36:36.775307+00:00",
    "title": "Asmodee 7 Wonders, Juego de Civilizaciones Ganador de Varios Premios",
-   "v": []
-  },
-  "B08GPKTN2B": {
-   "c": "Lego",
-   "d": 31,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71l9F3-hZRL._AC_UL320_.jpg",
-   "m": 1065,
-   "op": 34.99,
-   "p": 24.22,
-   "s": "ofertas",
-   "t": "2026-12-09T13:03:52.878568+00:00",
-   "title": "LEGO DUPLO Disney Tren de Cumpleaños de Mickey y Minnie 10941",
    "v": []
   },
   "B08GWVZSXS": {
@@ -5590,10 +5590,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000K09Z4W": {
    "t": "2026-12-22T21:31:26.288854+00:00",
@@ -5752,6 +5749,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 12
+  "n": 13
  }
 }
