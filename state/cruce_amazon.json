@@ -2701,6 +2701,13 @@
     ]
    }
   },
+  "4711121443725": {
+   "a": "B08NDQ8BC6",
+   "t": "2026-12-23T06:05:26.855366+00:00",
+   "title": "Acer H6815BD videoproyector Proyector para Escritorio 4000 lúmenes ANSI DLP 2160p (3840x2160) 3D Blanco",
+   "v": 3,
+   "via": "modelo"
+  },
   "4711121527333": {
    "a": "B07NFK9XST",
    "t": "2026-11-13T16:35:32.960175+00:00",
@@ -4090,6 +4097,26 @@
    "title": "Optoma Photon Life PK31 - DLP-Projektor - RGB LED (E3PB011E111)",
    "v": 3,
    "via": "ean"
+  },
+  "5055387669666": {
+   "a": "",
+   "t": "2026-12-23T06:05:26.855366+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Optoma Photon Beam PK52-4K - Proyector láser de Cine en casa con HDR, PureEngine Ultra, sin lámpara ",
+     "Optoma UZ38X 4K (UHD) DLP - Proyector de vídeo",
+     "Proyector Optoma Blanco"
+    ],
+    "nombre": [
+     "Optoma Photon Go Proiettore a raggio Standard 650 ANSI Lumen DLP 1080p (1920x1080) Nero",
+     "Thomson Sirius PG55B Proyector Láser RGB Inteligente, Tiro Ultra Corto, Full HD 1080p, Google TV, 60",
+     "Proyector Optoma Full HD 1920 x 1080 px"
+    ]
+   }
   },
   "5055387669734": {
    "a": "B0HN7P41N9",
@@ -9631,6 +9658,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956991470": {
+   "ahorro_vs_amazon": 10,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 723.99,
+   "amz_title": "Acer H6815BD videoproyector Proyector para Escritorio 4000 lúmenes ANSI DLP 2160p (3840x2160) 3D Blanco",
+   "asin": "B08NDQ8BC6",
+   "disponible": true,
+   "ean": "4711121443725",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "10 % por debajo del habitual en Amazon (723.99)",
+   "name": "Acer H6815BD 4K 3840x2160 4000 Lúmenes ANSI DLP altavoz 10W 26dB Proyector",
+   "pp_drop": 22,
+   "pp_median": 832.95,
+   "pp_price": 649.95,
+   "t": "2026-12-23T06:05:26.855366+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956991476": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -9817,7 +9864,7 @@
    "pp_drop": 27,
    "pp_median": 241.95,
    "pp_price": 176.95,
-   "t": "2026-12-21T04:35:29.972058+00:00",
+   "t": "2026-12-23T06:05:26.855366+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10266,6 +10313,33 @@
     ],
     "nombre": [
      "(sin resultados)"
+    ]
+   }
+  },
+  "46146891207": {
+   "ean": "5055387669666",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Optoma Láser Tiro Corto Full HD 1080p 5300 lúmenes ISO Blanco ZH521ST 29dB altavoz 15W Proyector",
+   "pp_drop": 19,
+   "pp_median": 2157.95,
+   "pp_price": 1744.95,
+   "t": "2026-12-23T06:05:26.855366+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Optoma Photon Beam PK52-4K - Proyector láser de Cine en casa con HDR, PureEngine Ultra, sin lámpara ",
+     "Optoma UZ38X 4K (UHD) DLP - Proyector de vídeo",
+     "Proyector Optoma Blanco"
+    ],
+    "nombre": [
+     "Optoma Photon Go Proiettore a raggio Standard 650 ANSI Lumen DLP 1080p (1920x1080) Nero",
+     "Thomson Sirius PG55B Proyector Láser RGB Inteligente, Tiro Ultra Corto, Full HD 1080p, Google TV, 60",
+     "Proyector Optoma Full HD 1920 x 1080 px"
     ]
    }
   },
@@ -15746,14 +15820,14 @@
    }
   }
  },
- "night_at": "2026-12-23T05:50:39.057877+00:00",
+ "night_at": "2026-12-23T06:05:26.855366+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 28,
-  "oferta_real": 25,
+  "no_esta": 29,
+  "oferta_real": 26,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T05:50:39.057877+00:00"
+ "updated": "2026-12-23T06:05:26.855366+00:00"
 }
