@@ -81,13 +81,13 @@
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
-  "Zapatillas": "2026-12-22T13:31:05.328220+00:00",
+  "Zapatillas": "2026-12-23T19:45:55.256427+00:00",
   "eReaders": "2026-12-21T11:01:16.085320+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T19:42:11.420251+00:00",
+ "next_at": "2026-12-23T20:15:10.978673+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -868,6 +868,19 @@
    "s": "busqueda",
    "t": "2026-12-10T16:31:22.956552+00:00",
    "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad",
+   "v": []
+  },
+  "B01N5QG0TE": {
+   "c": "Zapatillas",
+   "d": 37,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/51qPM+VWEaL._AC_UL320_.jpg",
+   "m": 1525,
+   "op": 104.91,
+   "p": 66.2,
+   "s": "ofertas",
+   "t": "2026-12-23T19:47:23.879762+00:00",
+   "title": "Hombre Targhee III Impermeable Zapatos para senderismo",
    "v": []
   },
   "B06Y3HWBVS": {
@@ -5664,6 +5677,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B07Z3CD6FQ",
+   "c": "Zapatillas",
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/71VxItzNDZL._AC_UL320_.jpg",
+   "n": 6500,
+   "op": 42.99,
+   "p": 29.23,
+   "r": 4.4,
+   "t": "2026-12-23T19:45:55.256427+00:00",
+   "title": "Barefoot Hombre Mujer Zapatillas Minimalistas para Zero Drop Soles y Wide Tox Box,Gr.35-48 EU"
+  },
+  {
    "a": "B0CFVZ74KT",
    "c": "Lego",
    "e": "🧱",
@@ -5686,18 +5711,6 @@
    "r": 4.6,
    "t": "2026-12-23T17:15:53.845591+00:00",
    "title": "Perchero de Pared Aluminio Percha Plegable para Ahorrar Espacio Negro"
-  },
-  {
-   "a": "B07NPJGGLG",
-   "c": "Perfumes",
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/71Lhb-4iqLL._AC_UL320_.jpg",
-   "n": 542,
-   "op": 36.99,
-   "p": 28.11,
-   "r": 4.5,
-   "t": "2026-12-23T16:45:54.369695+00:00",
-   "title": "O Boticário | Floratta Blue | Eau de Toilette Mujer | Floral Musk | 75 ml"
   }
  ],
  "store_skip": {
@@ -5717,6 +5730,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 23
+  "n": 24
  }
 }
