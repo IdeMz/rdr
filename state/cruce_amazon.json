@@ -945,6 +945,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0718037884639": {
+   "a": "B0GR1XDMBM",
+   "t": "2026-12-23T04:05:26.389896+00:00",
+   "title": "WD Blue SA510 WDS500G3B0A SSD 500GB 2.5\" SATA3",
+   "v": 3,
+   "via": "ean"
+  },
   "0718037884660": {
    "a": "B0CFLSHNL3",
    "t": "2026-11-28T13:30:53.661281+00:00",
@@ -4545,6 +4552,13 @@
     ]
    }
   },
+  "5903796012484": {
+   "a": "B0BZJXZBB6",
+   "t": "2026-12-23T04:05:26.389896+00:00",
+   "title": "Biurko gamingowe Huzaro Hero 1.6 Black",
+   "v": 3,
+   "via": "ean"
+  },
   "5903796012491": {
    "a": "B0BZJYVB17",
    "t": "2026-12-21T04:35:29.972058+00:00",
@@ -6495,6 +6509,21 @@
    "title": "dreame L50 Ultra Ae Robot Aspirado, Autolimpia 100 °C, Succión de 28.000 Pa",
    "v": 3,
    "via": "ean"
+  },
+  "6979287180115": {
+   "a": "",
+   "t": "2026-12-23T04:05:26.389896+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "(Nuevo 2026) Gosvor LiteVac G1 Robot Limpiafondos Piscina,Paredes,Línea y Plataformas,7kg,200min Aut",
+     "S1PRO (2026 Upgrade) Robot Limpiafondos Piscina, 120 Min de Limpieza",
+     "Beatbot Sora 10 Robot Piscina limpiafondos y Paredes, línea flotación"
+    ]
+   }
   },
   "714346345793": {
    "a": "B0DBRG2QFG",
@@ -9218,6 +9247,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45886914209": {
+   "ahorro_vs_amazon": 53,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 103.88,
+   "amz_title": "Biurko gamingowe Huzaro Hero 1.6 Black",
+   "asin": "B0BZJXZBB6",
+   "disponible": true,
+   "ean": "5903796012484",
+   "encontrado_por": "ean",
+   "lista": "to_verify",
+   "motivo": "53 % por debajo del habitual en Amazon (103.88)",
+   "name": "Huzaro Hero 1.6 MDF Carbon Flex 120x60cm Negro Mesa gaming",
+   "pp_drop": 56,
+   "pp_median": 110.11,
+   "pp_price": 48.99,
+   "t": "2026-12-23T04:05:26.389896+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45912508631": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -9475,6 +9524,26 @@
    "pp_median": 969.95,
    "pp_price": 743.94,
    "t": "2026-12-10T17:01:15.930208+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "45956991428": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 144.63,
+   "amz_title": "WD Blue SA510 WDS500G3B0A SSD 500GB 2.5\" SATA3",
+   "asin": "B0GR1XDMBM",
+   "disponible": true,
+   "ean": "0718037884639",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (144.63)",
+   "name": "WD Blue SA510 500GB SATA III 2,5 pulgadas 560MB/s SSD",
+   "pp_drop": 44,
+   "pp_median": 200.94,
+   "pp_price": 112.95,
+   "t": "2026-12-23T04:05:26.389896+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14941,6 +15010,28 @@
     ]
    }
   },
+  "46853995877": {
+   "ean": "6979287180115",
+   "lista": "to_verify",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Robot limpiafondos MOVA X10 Negro Depósito 5L",
+   "pp_drop": 54,
+   "pp_median": 2193.95,
+   "pp_price": 999.0,
+   "t": "2026-12-23T04:05:26.389896+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "(Nuevo 2026) Gosvor LiteVac G1 Robot Limpiafondos Piscina,Paredes,Línea y Plataformas,7kg,200min Aut",
+     "S1PRO (2026 Upgrade) Robot Limpiafondos Piscina, 120 Min de Limpieza",
+     "Beatbot Sora 10 Robot Piscina limpiafondos y Paredes, línea flotación"
+    ]
+   }
+  },
   "46853995971": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15469,14 +15560,14 @@
    }
   }
  },
- "night_at": "2026-12-23T03:05:22.692243+00:00",
+ "night_at": "2026-12-23T04:05:26.389896+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
-  "dudoso": 1,
-  "no_esta": 37,
-  "oferta_real": 23,
-  "pvpr_inflado": 1,
-  "sin_precio": 5
+  "amazon_mas_barato": 7,
+  "dudoso": 0,
+  "no_esta": 27,
+  "oferta_real": 20,
+  "pvpr_inflado": 0,
+  "sin_precio": 6
  },
- "updated": "2026-12-23T03:05:22.692243+00:00"
+ "updated": "2026-12-23T04:05:26.389896+00:00"
 }
