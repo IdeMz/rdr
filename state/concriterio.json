@@ -25,9 +25,9 @@
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
   "Cuidado del cabello": "2026-12-22T11:31:02.257559+00:00",
   "Cuidado del coche": "2026-12-18T18:15:47.068527+00:00",
-  "Cámaras de seguridad": "2026-12-21T16:01:16.860990+00:00",
+  "Cámaras de seguridad": "2026-12-23T08:35:42.174298+00:00",
   "Decoración navideña": "2026-12-20T20:35:37.000482+00:00",
-  "Deportes de equipo": "2026-12-21T15:31:07.451038+00:00",
+  "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
   "Despensa": "2026-12-19T20:10:46.688034+00:00",
   "Domótica": "2026-12-21T20:45:52.238302+00:00",
   "Droguería": "2026-12-22T15:01:18.311080+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T08:33:42.864865+00:00",
+ "next_at": "2026-12-23T09:02:12.638135+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -3411,6 +3411,19 @@
    "title": "LG S40TR - Barra de Sonido, Bluetooth, 400W, 4.1 Canales con subwoofer",
    "v": []
   },
+  "B0D544WSFP": {
+   "c": "Cámaras de seguridad",
+   "d": 31,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/81Cs+nZEREL._AC_UL320_.jpg",
+   "m": 1503,
+   "op": 79.99,
+   "p": 54.99,
+   "s": "ambas",
+   "t": "2026-12-23T08:36:53.594784+00:00",
+   "title": "Tapo C410 KIT - Cámara Exterior WiFi 2,4 GHz, Panel Solar, 2K 3MP",
+   "v": []
+  },
   "B0D669NGW7": {
    "c": "Videojuegos",
    "d": 31,
@@ -5363,21 +5376,6 @@
    "u": "https://s.click.aliexpress.com/e/_c2QiBJzJ",
    "v": []
   },
-  "ae:1005012650049661": {
-   "auto": true,
-   "c": "",
-   "d": 16,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sfba53359018e42c89b637bffe4fa1e27H.jpg",
-   "m": 1055,
-   "op": 95.33,
-   "p": 80.08,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-09T08:30:52.792068+00:00",
-   "title": "Teléfonos Móviles K-Touch A17 Pro Max 5G, Smartphone Dual SIM, Android 15, Pantalla de 7.3 Pulgadas, 16+48MP, 22GB+2TB, 7800mAh, Versión Global",
-   "u": "https://s.click.aliexpress.com/e/_c3WfW8hB",
-   "v": []
-  },
   "ae:1005012714887452": {
    "auto": true,
    "c": "",
@@ -5641,6 +5639,14 @@
    "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B014VWIUXQ": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B019QHS3MO": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01MUH04HJ": {
    "t": "2026-12-22T13:31:05.328220+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5669,6 +5675,18 @@
    "t": "2026-12-22T12:31:07.667671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B091MNPRVS": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09JCCY4TX": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09KS3F6C2": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09PV7LM3T": {
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
@@ -5687,6 +5705,10 @@
   },
   "B0D6NLHV8N": {
    "t": "2026-12-22T19:01:24.419775+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DN2H161S": {
+   "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DQLCDVVD": {
@@ -5758,12 +5780,13 @@
   }
  ],
  "store_skip": {
-  "pp:45243451548": "2026-12-21T19:01:12.854399+00:00",
   "pp:45243451599": "2026-12-22T14:01:25.593206+00:00",
-  "pp:45956991755": "2026-12-21T19:15:54.689231+00:00",
+  "pp:45956991428": "2026-12-23T08:35:42.174298+00:00",
   "pp:45956992104": "2026-12-22T15:31:12.089945+00:00",
+  "pp:46186024135": "2026-12-23T08:35:42.174298+00:00",
   "pp:46239685052": "2026-12-22T14:01:25.593206+00:00",
-  "pp:46239685093": "2026-12-22T14:01:25.593206+00:00"
+  "pp:46239685093": "2026-12-22T14:01:25.593206+00:00",
+  "pp:46599139580": "2026-12-23T08:35:42.174298+00:00"
  },
  "summary_day": "2026-12-22",
  "tg_offset": 511048345,
@@ -5773,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 3
+  "n": 4
  }
 }
