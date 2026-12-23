@@ -7064,6 +7064,13 @@
    "title": "SaveFamily Slim 4G | Reloj Inteligente Niño/a con Localizador GPS",
    "via": "ean"
   },
+  "8431775035522": {
+   "a": "B0DXKH91X1",
+   "t": "2026-12-23T04:20:28.538813+00:00",
+   "title": "Nilox NXM24REGWEB01W 23.8\" LED IPS FullHD 75Hz Altavoces Altura Ajustable Webcam",
+   "v": 3,
+   "via": "ean"
+  },
   "8431775136595": {
    "a": "B0GTW8VRGC",
    "t": "2026-12-02T21:15:40.179233+00:00",
@@ -7118,6 +7125,21 @@
     ],
     "nombre": [
      "Acer H6816ATV - Proyector de TV DLP Android (4K UHD (3840 x 2160 píxeles) 4000 lúmenes ANSI, Contras"
+    ]
+   }
+  },
+  "8434388371995": {
+   "a": "",
+   "t": "2026-12-23T04:20:28.538813+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reloj Inteligente para Niños, Pulsera Actividad Infantil 3-15 Años Regalo",
+     "4G Reloj Inteligente Niño con GPS/5 Modos Deportivos/Modo Escuela, Azul",
+     "Reloj Inteligente Niños Smartwatch con Deportivo: 1.47\" TFT Pantalla Táctil Smart Watch Niña Imperme"
     ]
    }
   },
@@ -8437,6 +8459,27 @@
    "t": "2026-12-23T02:35:45.484160+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "40470441031": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Nilox NXM24REGWEB01W 23.8\" LED IPS FullHD 75Hz Altavoces Altura Ajustable Webcam",
+   "asin": "B0DXKH91X1",
+   "disponible": true,
+   "ean": "8431775035522",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Nilox NXM24REGWEB01W Blanco 24 pulgadas Full HD IPS 5ms Monitor",
+   "pista": "1694410 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 45,
+   "pp_median": 154.95,
+   "pp_price": 85.95,
+   "t": "2026-12-23T04:20:28.538813+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "40652600046": {
    "ean": "6972884751696",
@@ -9854,6 +9897,28 @@
     ],
     "nombre": [
      "Reloj Inteligente Hombre, 1,47\" HD pulsera de actividad, Llamadas Bluetooth, Sueño, IP68, Smartwatch"
+    ]
+   }
+  },
+  "45992962812": {
+   "ean": "8434388371995",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "T32 Negro 1,4 pulgadas IP67 Smartwatch para niños - Reloj inteligente",
+   "pp_drop": 50,
+   "pp_median": 99.99,
+   "pp_price": 49.99,
+   "t": "2026-12-23T04:20:28.538813+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reloj Inteligente para Niños, Pulsera Actividad Infantil 3-15 Años Regalo",
+     "4G Reloj Inteligente Niño con GPS/5 Modos Deportivos/Modo Escuela, Azul",
+     "Reloj Inteligente Niños Smartwatch con Deportivo: 1.47\" TFT Pantalla Táctil Smart Watch Niña Imperme"
     ]
    }
   },
@@ -13595,10 +13660,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Grabador de vídeo en red Ajax NVR DC (16-ch) Blanco",
-   "pp_drop": 35,
+   "pp_drop": 38,
    "pp_median": 375.95,
-   "pp_price": 245.94,
-   "t": "2026-12-21T04:05:30.298218+00:00",
+   "pp_price": 231.94,
+   "t": "2026-12-23T04:20:28.538813+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15560,14 +15625,14 @@
    }
   }
  },
- "night_at": "2026-12-23T04:05:26.389896+00:00",
+ "night_at": "2026-12-23T04:20:28.538813+00:00",
  "resumen": {
   "amazon_mas_barato": 7,
   "dudoso": 0,
-  "no_esta": 27,
+  "no_esta": 28,
   "oferta_real": 20,
   "pvpr_inflado": 0,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-23T04:05:26.389896+00:00"
+ "updated": "2026-12-23T04:20:28.538813+00:00"
 }
