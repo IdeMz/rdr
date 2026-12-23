@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-21T18:31:10.794356+00:00",
   "Papelería y manualidades": "2026-12-20T18:35:42.072625+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
-  "Pequeño electrodoméstico": "2026-12-20T21:35:35.289469+00:00",
+  "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
   "Perfumes": "2026-12-20T16:01:11.886706+00:00",
   "Periféricos": "2026-12-21T19:15:54.689231+00:00",
   "Perros": "2026-12-19T13:35:39.461766+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T07:29:52.180817+00:00",
+ "next_at": "2026-12-23T07:58:57.157578+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -105,19 +105,6 @@
    "s": "busqueda",
    "t": "2026-12-16T20:46:27.253857+00:00",
    "title": "Blumat - Mecanismo para riego automático (3 unidades) [Importado de Alemania]",
-   "v": []
-  },
-  "B000273HTW": {
-   "c": "Perfumes",
-   "d": 25,
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/71JagLVUTmL._AC_UL320_.jpg",
-   "m": 1053,
-   "op": 31.95,
-   "p": 24.09,
-   "s": "ambas",
-   "t": "2026-12-09T07:31:30.522370+00:00",
-   "title": "Tommy Hilfiger Tommy 100 ml, Eau de Toilette para Hombre",
    "v": []
   },
   "B00075U5IA": {
@@ -170,19 +157,6 @@
    "s": "busqueda",
    "t": "2026-12-16T14:58:51.274125+00:00",
    "title": "TP-Link TL-SG1005D - Switch Ethernet Gigabit de 5 Puertos, Plug & Play, Carcasa de Plástico, Silencioso, Sobremesa",
-   "v": []
-  },
-  "B000JQFX1G": {
-   "c": "Relojes",
-   "d": 38,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/7181qF69--L._AC_UL320_.jpg",
-   "m": 1052,
-   "op": 129.0,
-   "p": 79.99,
-   "s": "ofertas",
-   "t": "2026-12-09T07:01:52.091141+00:00",
-   "title": "Pro Diver Stainless Steel Men's Automatic Watch - 40mm",
    "v": []
   },
   "B000MQHDKM": {
@@ -2329,6 +2303,19 @@
    "s": "ambas",
    "t": "2026-12-18T15:02:35.468859+00:00",
    "title": "ASUS ROG Strix 1200W Platinum - Fuente de Alimentación",
+   "v": []
+  },
+  "B09TLK4YNR": {
+   "c": "Pequeño electrodoméstico",
+   "d": 41,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61kKf4vXPlL._AC_UL320_.jpg",
+   "m": 1500,
+   "op": 49.9,
+   "p": 29.49,
+   "s": "ambas",
+   "t": "2026-12-23T07:33:56.480831+00:00",
+   "title": "Taurus Amazing - Sandwichera Eléctrica, 700W, Grill, Placas Antiadherentes",
    "v": []
   },
   "B09XJV3QFH": {
@@ -5720,14 +5707,22 @@
   "B0H7KH6117": {
    "t": "2026-12-22T10:01:17.067587+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0HDPL91VR": {
-   "t": "2026-12-22T07:31:05.353554+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-23",
  "reserve": [
+  {
+   "a": "B005OJ7NQ6",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/81d7RGSVj6L._AC_UL320_.jpg",
+   "n": 3100,
+   "op": 77.99,
+   "p": 59.9,
+   "r": 4.4,
+   "t": "2026-12-23T07:33:21.185371+00:00",
+   "title": "Breville Sandwich/Panini Press & Toastie Maker | 4-Slice | Stainless Steel [VST026X]"
+  },
   {
    "a": "B0FR9B3Q5R",
    "c": "Juguetes",
@@ -5757,6 +5752,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 1
+  "n": 2
  }
 }

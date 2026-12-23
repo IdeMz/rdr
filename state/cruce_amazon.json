@@ -1171,6 +1171,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0766907904710": {
+   "a": "B071G5H5Q1",
+   "t": "2026-12-23T07:33:21.185371+00:00",
+   "title": "ViewSonic PA503S Proyector, 4000 ANSI Lumen, SVGA 800x600, Contraste 22.000:1, Imagen hasta 300\", HDMI, Corrección Trapezoidal Vertical +/-40°, Altavoz 2W",
+   "v": 3,
+   "via": "ean"
+  },
   "0810038858715": {
    "a": "B0B6WR2NNZ",
    "t": "2026-11-20T10:30:53.027422+00:00",
@@ -7661,6 +7668,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8715946718156": {
+   "a": "B0C5BY9S5M",
+   "t": "2026-12-23T07:33:21.185371+00:00",
+   "title": "Proyector Epson EB-810E Full HD 5000 LM 1920 x 1080 px",
+   "v": 3,
+   "via": "ean"
+  },
   "8715946725949": {
    "a": "B0CVQQLLQT",
    "t": "2026-11-15T00:20:27.121298+00:00",
@@ -9102,6 +9116,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45403202110": {
+   "ahorro_vs_amazon": 5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 4308.99,
+   "amz_title": "Proyector Epson EB-810E Full HD 5000 LM 1920 x 1080 px",
+   "asin": "B0C5BY9S5M",
+   "disponible": true,
+   "ean": "8715946718156",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 5 % por debajo del habitual en Amazon (4308.99)",
+   "name": "Epson EB-810E Láser 3LCD Tiro Ultracorto 0,16:1 1080p Full HD 5000 lúmenes ANSI WiFi 5 hasta 160 pulgadas 35dB Proyector",
+   "pp_drop": 15,
+   "pp_median": 4775.95,
+   "pp_price": 4073.95,
+   "t": "2026-12-23T07:33:21.185371+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
+  },
   "45403202130": {
    "ean": "6972436988266",
    "lista": "candidates",
@@ -9679,6 +9713,26 @@
    "t": "2026-12-23T04:05:26.389896+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45956991445": {
+   "ahorro_vs_amazon": -44,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 260.0,
+   "amz_title": "ViewSonic PA503S Proyector, 4000 ANSI Lumen, SVGA 800x600, Contraste 22.000:1, Imagen hasta 300\", HDMI, Corrección Trapezoidal Vertical +/-40°, Altavoz 2W",
+   "asin": "B071G5H5Q1",
+   "disponible": true,
+   "ean": "0766907904710",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 260.00 frente a 374.95",
+   "name": "Viewsonic PA503S HD Gris 3600 lúmenes ANSI DLP Proyector",
+   "pp_drop": 21,
+   "pp_median": 474.95,
+   "pp_price": 374.95,
+   "t": "2026-12-23T07:33:21.185371+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45956991470": {
    "ahorro_vs_amazon": 10,
@@ -15886,12 +15940,12 @@
  },
  "night_at": "2026-12-23T06:50:26.989068+00:00",
  "resumen": {
-  "amazon_mas_barato": 7,
-  "dudoso": 0,
+  "amazon_mas_barato": 8,
+  "dudoso": 1,
   "no_esta": 30,
   "oferta_real": 27,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T07:01:21.155295+00:00"
+ "updated": "2026-12-23T07:33:21.185371+00:00"
 }
