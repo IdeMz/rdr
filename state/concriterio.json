@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-23T07:01:21.155295+00:00",
   "Lego": "2026-12-20T18:05:50.267417+00:00",
-  "Limpieza del hogar": "2026-12-20T09:31:02.687024+00:00",
+  "Limpieza del hogar": "2026-12-23T07:37:10.830518+00:00",
   "Maquillaje": "2026-12-22T08:31:08.015421+00:00",
   "Menaje de cocina": "2026-12-17T10:31:02.531405+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T07:58:57.157578+00:00",
+ "next_at": "2026-12-23T08:04:42.465707+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -560,6 +560,19 @@
    "s": "busqueda",
    "t": "2026-12-22T08:31:41.984556+00:00",
    "title": "ESSENCE Lash Princess Efecto pestañas postizas máscara de pestañas, negro",
+   "v": []
+  },
+  "B00U2QZVSI": {
+   "c": "Limpieza del hogar",
+   "d": 29,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71jdo5o4ElL._AC_UL320_.jpg",
+   "m": 1501,
+   "op": 2.7,
+   "p": 1.92,
+   "s": "busqueda",
+   "t": "2026-12-23T07:37:43.013069+00:00",
+   "title": "Luminia - Producto de Limpia Cristales - 750 ml",
    "v": []
   },
   "B00WN2BY7G": {
@@ -5712,16 +5725,16 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
-   "a": "B005OJ7NQ6",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/81d7RGSVj6L._AC_UL320_.jpg",
-   "n": 3100,
-   "op": 77.99,
-   "p": 59.9,
+   "a": "B0BY49NNBW",
+   "c": "Limpieza del hogar",
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/819w3oqqQ6L._AC_UL320_.jpg",
+   "n": 4800,
+   "op": 13.99,
+   "p": 10.82,
    "r": 4.4,
-   "t": "2026-12-23T07:33:21.185371+00:00",
-   "title": "Breville Sandwich/Panini Press & Toastie Maker | 4-Slice | Stainless Steel [VST026X]"
+   "t": "2026-12-23T07:37:10.830518+00:00",
+   "title": "Airlab 3X Paños de Limpieza Magico, Bayetas Microfibra para Cristales"
   },
   {
    "a": "B0FR9B3Q5R",
