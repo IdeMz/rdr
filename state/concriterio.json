@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T12:58:15.377702+00:00",
+ "next_at": "2026-12-23T13:11:23.891735+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1028,19 +1028,6 @@
    "s": "ambas",
    "t": "2026-12-09T17:33:46.227124+00:00",
    "title": "Utopia Bedding Juego de Sabanas 4 Piezas, 150x200cm, Blanco",
-   "v": []
-  },
-  "B075RCPZ3P": {
-   "c": "Suplementos",
-   "d": 40,
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61wnl9PAmqL._AC_UL320_.jpg",
-   "m": 1063,
-   "op": 19.99,
-   "p": 11.99,
-   "s": "ambas",
-   "t": "2026-12-09T12:31:38.318960+00:00",
-   "title": "Multivitaminas y Minerales - 450 Comprimidos (Paquete XL) - Todas las Vitaminas A,B,C,D3,E, Calcio, Zinc, Selenio – Multivitaminico Activo Completo para Hombre y Mujer, Perfecto para compartir",
    "v": []
   },
   "B0771KH8FL": {
@@ -5497,21 +5484,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45423057239&a=3134713&m=77138",
    "v": []
   },
-  "pp:45956991620": {
-   "auto": true,
-   "c": "",
-   "d": 48,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/109546/braun-freidora-de-aire-twincook-3-td-3030i-bk-2x4-l-negro-principal_l.webp",
-   "m": 1064,
-   "op": 166.34,
-   "p": 86.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-09T12:59:17.788795+00:00",
-   "title": "Braun TwinCook 3 TD 3030I Doble Cesta 2x4L 8L 2850W 8 Programas pantalla táctil Freidora de aire",
-   "u": "https://www.awin1.com/pclick.php?p=45956991620&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46009647901": {
    "auto": true,
    "c": "",
@@ -5618,7 +5590,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000K09Z4W": {
    "t": "2026-12-22T21:31:26.288854+00:00",
@@ -5682,10 +5657,6 @@
   },
   "B0CJC6V76D": {
    "t": "2026-12-22T18:31:11.409258+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CPFT191B": {
-   "t": "2026-12-22T13:01:19.457908+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CPQ4SL1Z": {
