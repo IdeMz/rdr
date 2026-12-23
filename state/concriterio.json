@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-23T12:01:17.698018+00:00",
   "Accesorios de móvil": "2026-12-22T07:01:18.662701+00:00",
   "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
-  "Afeitado y depilación": "2026-12-20T15:01:13.334280+00:00",
+  "Afeitado y depilación": "2026-12-23T14:15:52.876759+00:00",
   "Almacenamiento": "2026-12-23T10:05:42.349019+00:00",
   "Altavoces": "2026-12-22T16:31:08.417403+00:00",
   "Aspiradoras": "2026-12-19T08:01:10.073188+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T14:13:05.797995+00:00",
+ "next_at": "2026-12-23T14:43:09.796881+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -4244,6 +4244,19 @@
    "title": "JBL Tuner 3, Radio Portátil Dab/Dab+/FM Bluetooth, Negro",
    "v": []
   },
+  "B0FM8N7CP3": {
+   "c": "Afeitado y depilación",
+   "d": 17,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/716wabUCyNL._AC_UL320_.jpg",
+   "m": 1514,
+   "op": 48.38,
+   "p": 39.99,
+   "s": "ofertas",
+   "t": "2026-12-23T14:16:33.200342+00:00",
+   "title": "Gillette Venus Pro Smooth Sensitive Cuchillas de Afeitar Mujer, Pack de 10",
+   "v": []
+  },
   "B0FMSHV4RD": {
    "c": "",
    "d": 32,
@@ -4853,19 +4866,6 @@
    "s": "busqueda",
    "t": "2026-12-20T11:32:32.552386+00:00",
    "title": "Google Pixel 11 Pro XL – Smartphone Android Libre - Gris Niebla, 256GB",
-   "v": []
-  },
-  "B0H637BSQR": {
-   "c": "Periféricos",
-   "d": 40,
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/71EdnrSo6nL._AC_UL320_.jpg",
-   "m": 1067,
-   "op": 9.99,
-   "p": 5.99,
-   "s": "ambas",
-   "t": "2026-12-09T14:01:33.756031+00:00",
-   "title": "Trust Yeddi Alfombrilla Ratón Ergonómica con Reposamuñecas, Negro",
    "v": []
   },
   "B0H6G3PZPP": {
@@ -5650,6 +5650,10 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
+  "B0BWDYY9Y7": {
+   "t": "2026-12-23T14:15:52.876759+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CJC6V76D": {
    "t": "2026-12-22T18:31:11.409258+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5694,6 +5698,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B0FG2KGK7T",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/71PlXNKVe4L._AC_UL320_.jpg",
+   "n": 864,
+   "op": 49.99,
+   "p": 45.12,
+   "r": 4.4,
+   "t": "2026-12-23T14:15:52.876759+00:00",
+   "title": "MAXGROOM 7D Afeitadora Cabeza Hombre PRO, Dorado, 140 Min, Impermeable"
+  },
+  {
    "a": "B0FQJY8LJ6",
    "c": "Accesorios de coche",
    "e": "🚗",
@@ -5716,18 +5732,6 @@
    "r": 4.5,
    "t": "2026-12-23T11:31:07.057020+00:00",
    "title": "Calendario Adviento Maquillaje 2026, 24 Sorpresas de Belleza para Mujer"
-  },
-  {
-   "a": "B0CKSRD564",
-   "c": "Ropa de abrigo",
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/716vETvyq0L._AC_UL320_.jpg",
-   "n": 788,
-   "op": 185.0,
-   "p": 134.95,
-   "r": 4.5,
-   "t": "2026-12-23T10:35:42.112671+00:00",
-   "title": "Crew Hooded Waterproof Windproof Breathable Rain Coat Jacket Chaqueta impermeable con capucha, resistente al viento, transpirable Hombre (Pack de 1)"
   }
  ],
  "store_skip": {
@@ -5747,6 +5751,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 14
+  "n": 15
  }
 }
