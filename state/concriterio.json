@@ -88,11 +88,7 @@
  "manual_queue": [],
  "manual_todo": [],
  "next_at": "2026-12-23T17:11:44.938274+00:00",
- "offer": {
-  "a": "B07QNZTFLM",
-  "m": 1810,
-  "t": "2026-12-23T16:31:08.920133+00:00"
- },
+ "offer": null,
  "posted": {
   "B0001IOZ98": {
    "c": "Jardín",
@@ -5606,10 +5602,6 @@
    "t": "2026-12-22T17:31:12.327958+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00S6OMGY0": {
-   "t": "2026-12-22T17:01:25.518750+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B014VWIUXQ": {
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5618,9 +5610,9 @@
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0787JNJ5J": {
-   "t": "2026-12-22T17:01:25.518750+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
+  "B07QNZTFLM": {
+   "t": "2026-12-23T17:08:39.187611+00:00",
+   "why": "descartada a mano"
   },
   "B081NV241R": {
    "t": "2026-12-22T20:31:27.276173+00:00",
@@ -5652,10 +5644,6 @@
   },
   "B0CJC6V76D": {
    "t": "2026-12-22T18:31:11.409258+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CPQ4SL1Z": {
-   "t": "2026-12-22T17:01:25.518750+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D6NLHV8N": {
@@ -5706,18 +5694,6 @@
    "title": "O Boticário | Floratta Blue | Eau de Toilette Mujer | Floral Musk | 75 ml"
   },
   {
-   "a": "B07QNZTFLM",
-   "c": "Periféricos",
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/915-+hgLmnL._AC_UY218_.jpg",
-   "n": 2700,
-   "op": 14.99,
-   "p": 9.99,
-   "r": 4.5,
-   "t": "2026-12-23T15:13:47.785422+00:00",
-   "title": "Corsair MM350 Champion Series Alfombrilla Premium – Mediana, Negro"
-  },
-  {
    "a": "B0FG2KGK7T",
    "c": "Afeitado y depilación",
    "e": "🪒",
@@ -5740,7 +5716,7 @@
   "pp:46599143210": "2026-12-23T14:45:54.825927+00:00"
  },
  "summary_day": "2026-12-22",
- "tg_offset": 511048345,
+ "tg_offset": 511048346,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
