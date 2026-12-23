@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-19T19:05:38.749924+00:00",
-  "Ropa de abrigo": "2026-12-20T10:59:37.144902+00:00",
+  "Ropa de abrigo": "2026-12-23T10:35:42.112671+00:00",
   "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
   "Salud": "2026-12-20T07:30:59.764714+00:00",
   "Seguridad del hogar": "2026-12-22T21:31:26.288854+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T10:31:53.351431+00:00",
+ "next_at": "2026-12-23T11:01:33.060483+00:00",
  "offer": {
   "a": "B0C8J5BH7B",
   "m": 1641,
@@ -1562,6 +1562,19 @@
    "s": "busqueda",
    "t": "2026-12-22T13:02:00.490106+00:00",
    "title": "Cargador Portatil Intenso Power Bank XS5000, Batería Externa (5000mAh, para Smartphones, Tabletas y más), Negro",
+   "v": []
+  },
+  "B07Z8Y4PLQ": {
+   "c": "Ropa de abrigo",
+   "d": 35,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/61ZeXM+xZJL._AC_UL320_.jpg",
+   "m": 1507,
+   "op": 81.98,
+   "p": 53.29,
+   "s": "ofertas",
+   "t": "2026-12-23T10:36:19.589710+00:00",
+   "title": "Chaqueta militar de algodón tipo cargo, combate británico, táctica, bombardero polar, invierno, para invierno, informal",
    "v": []
   },
   "B07ZHNJN7Z": {
@@ -3671,19 +3684,6 @@
    "title": "MSI mag 274F, 27\", FHD, 1920x1080 - Monitor Gaming, Rapid IPS, 200Hz, 0.5ms, HDR Ready, Eye Care, HDMI 2.0b, DP 1.2a, Sin Marcos, Ajustable en inclinación, Soporte Vesa, Negro",
    "v": []
   },
-  "B0DP37GC6V": {
-   "c": "Patinetes",
-   "d": 22,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/51VjttwfnSL._AC_UL320_.jpg",
-   "m": 1059,
-   "op": 50.99,
-   "p": 39.9,
-   "s": "busqueda",
-   "t": "2026-12-09T10:31:29.775828+00:00",
-   "title": "HyperMotion Patinete para Niños a Partir de 7 Años y Adolescentes – Ruedas Grandes de 200 mm",
-   "v": []
-  },
   "B0DPJ96Y4W": {
    "c": "Componentes PC",
    "d": 10,
@@ -5671,6 +5671,10 @@
    "t": "2026-12-22T12:31:07.667671+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B08LYSBQP4": {
+   "t": "2026-12-23T10:35:42.112671+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B091MNPRVS": {
    "t": "2026-12-23T08:35:42.174298+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5731,6 +5735,18 @@
  "renew_day": "2026-12-23",
  "reserve": [
   {
+   "a": "B0CKSRD564",
+   "c": "Ropa de abrigo",
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/716vETvyq0L._AC_UL320_.jpg",
+   "n": 788,
+   "op": 185.0,
+   "p": 134.95,
+   "r": 4.5,
+   "t": "2026-12-23T10:35:42.112671+00:00",
+   "title": "Crew Hooded Waterproof Windproof Breathable Rain Coat Jacket Chaqueta impermeable con capucha, resistente al viento, transpirable Hombre (Pack de 1)"
+  },
+  {
    "a": "B0HDS79YYL",
    "c": "Drones",
    "e": "🚁",
@@ -5772,6 +5788,6 @@
  },
  "x_copy": {
   "day": "2026-12-23",
-  "n": 7
+  "n": 8
  }
 }
