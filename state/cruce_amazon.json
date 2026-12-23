@@ -10431,24 +10431,24 @@
    "veredicto": "oferta_real"
   },
   "46186024135": {
-   "ahorro_vs_amazon": -17,
+   "ahorro_vs_amazon": 13,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2634.03,
+   "amz_price": 2628.99,
    "amz_title": "Benq LU930 videoproyector 5000 lúmenes ANSI DLP WUXGA (1920x1200) Proyector para Escritorio Blanco",
    "asin": "B084GW7XJY",
    "disponible": true,
    "ean": "4718755080647",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 2634.03 frente a 3077.95",
+   "motivo": "13 % por debajo del habitual en Amazon (2628.99)",
    "name": "BenQ Láser WUXGA 1920x1200 5000 lúmenes ANSI DLP Blanco LU930 altavoz 10W 37dB Proyector",
-   "pp_drop": 23,
-   "pp_median": 3973.95,
-   "pp_price": 3077.95,
-   "t": "2026-12-09T23:20:36.585719+00:00",
+   "pp_drop": 25,
+   "pp_median": 3077.95,
+   "pp_price": 2298.95,
+   "t": "2026-12-23T04:35:27.394275+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "oferta_real"
   },
   "46186025332": {
    "ahorro_vs_amazon": 6,
@@ -12188,22 +12188,22 @@
    "veredicto": "oferta_real"
   },
   "46599139580": {
-   "ahorro_vs_amazon": 25,
+   "ahorro_vs_amazon": 38,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 5354.85,
+   "amz_price": 5987.44,
    "amz_title": "AMD Epyc 9555P - Procesador 3,2 Ghz 256 Mb L3, W129019983 (256 Mb L3)",
    "asin": "B0GLFCL68L",
    "disponible": true,
    "ean": "8592978583910",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "25 % por debajo del habitual en Amazon (5354.85)",
+   "motivo": "38 % por debajo del habitual en Amazon (5987.44)",
    "name": "AMD EPYC 9555P 64 Núcleos Socket SP5 Tray",
-   "pp_drop": 18,
-   "pp_median": 4884.95,
-   "pp_price": 4008.95,
-   "t": "2026-12-17T04:35:18.733771+00:00",
+   "pp_drop": 23,
+   "pp_median": 4848.95,
+   "pp_price": 3738.95,
+   "t": "2026-12-23T04:35:27.394275+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13939,6 +13939,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143210": {
+   "ahorro_vs_amazon": 28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 2287.47,
+   "amz_title": "Microsoft Surface Pro 13\" (12. Edition) Touch Platin Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65068 (EP2-65068)",
+   "asin": "B0GWFBB2QM",
+   "disponible": true,
+   "ean": "0196388769568",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "28 % por debajo del habitual en Amazon (2287.47)",
+   "name": "Microsoft Surface Pro 13 12ª Edición Copilot+ 16GB/1TB 13 pulgadas Platino OLED 120Hz Snapdragon X2 Elite",
+   "pp_drop": 25,
+   "pp_median": 2194.95,
+   "pp_price": 1649.96,
+   "t": "2026-12-23T04:35:27.394275+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599143346": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -15625,14 +15645,14 @@
    }
   }
  },
- "night_at": "2026-12-23T04:20:28.538813+00:00",
+ "night_at": "2026-12-23T04:35:27.394275+00:00",
  "resumen": {
-  "amazon_mas_barato": 7,
+  "amazon_mas_barato": 6,
   "dudoso": 0,
   "no_esta": 28,
-  "oferta_real": 20,
+  "oferta_real": 22,
   "pvpr_inflado": 0,
   "sin_precio": 7
  },
- "updated": "2026-12-23T04:20:28.538813+00:00"
+ "updated": "2026-12-23T04:35:27.394275+00:00"
 }
