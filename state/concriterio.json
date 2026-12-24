@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
   "Monitores": "2026-12-23T09:35:44.166564+00:00",
-  "Muebles": "2026-12-22T21:01:34.244443+00:00",
+  "Muebles": "2026-12-24T20:31:26.338363+00:00",
   "Móviles": "2026-12-24T10:05:43.508278+00:00",
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
   "Oficina": "2026-12-23T20:47:05.435172+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T20:31:02.975569+00:00",
+ "next_at": "2026-12-24T21:01:00.468844+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4656,6 +4656,19 @@
    "title": "Xiaomi Monitor Gaming Curvo 2K 34 Pulgadas,180Hz,1ms GTG,1500R,C34WQDA-RGGL",
    "v": []
   },
+  "B0GVJFFL9F": {
+   "c": "Muebles",
+   "d": 31,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/81q6KYl18zL._AC_UL320_.jpg",
+   "m": 1559,
+   "op": 299.99,
+   "p": 207.57,
+   "s": "ambas",
+   "t": "2026-12-24T20:31:54.326942+00:00",
+   "title": "Vipbear 160cm Sofá Cama 2 Plazas con Espuma & Muelles para Salón,Gris",
+   "v": []
+  },
   "B0GVKDWMTF": {
    "c": "Cámaras de seguridad",
    "d": 27,
@@ -5553,21 +5566,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46599143346&a=3134713&m=77138",
    "v": []
   },
-  "pp:46599144258": {
-   "auto": true,
-   "c": "",
-   "d": 51,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/117077/logitech-auriculares-zone-wired-2-rosa-principal_l.webp",
-   "m": 1110,
-   "op": 201.95,
-   "p": 99.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-10T20:05:34.698411+00:00",
-   "title": "Auriculares Logitech Zone Wired 2 Diadema USB-C / USB-A Rosa",
-   "u": "https://www.awin1.com/pclick.php?p=46599144258&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46693747540": {
    "auto": true,
    "c": "",
@@ -5643,28 +5641,19 @@
    "r": 4.6,
    "t": "2026-12-24T17:51:01.569314+00:00",
    "title": "Philips Hue OmniGlow Tira de Luces Inteligentes MicroLEDs, 10m, 4500lm"
-  },
-  {
-   "a": "B0853SGR52",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/815DJoZ2ZTL._AC_UL320_.jpg",
-   "n": 2100,
-   "op": 69.95,
-   "p": 50.99,
-   "r": 4.6,
-   "t": "2026-12-24T17:21:06.774815+00:00",
-   "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo"
   }
  ],
  "store_skip": {
   "pp:45243451548": "2026-12-24T19:31:07.686724+00:00",
+  "pp:45243451599": "2026-12-24T20:31:26.338363+00:00",
   "pp:46082385631": "2026-12-24T07:35:42.464476+00:00",
   "pp:46186024135": "2026-12-24T18:31:07.253122+00:00",
   "pp:46239685052": "2026-12-24T07:35:42.464476+00:00",
   "pp:46256205805": "2026-12-24T18:31:07.253122+00:00",
   "pp:46599143210": "2026-12-24T18:31:07.253122+00:00",
-  "pp:46853995879": "2026-12-24T07:35:42.464476+00:00"
+  "pp:46853995878": "2026-12-24T20:31:26.338363+00:00",
+  "pp:46853995879": "2026-12-24T07:35:42.464476+00:00",
+  "pp:47141846394": "2026-12-24T20:31:26.338363+00:00"
  },
  "summary_day": "2026-12-23",
  "tg_offset": 511048346,
@@ -5674,6 +5663,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 25
+  "n": 26
  }
 }
