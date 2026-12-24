@@ -55,7 +55,7 @@
   "Monitores": "2026-12-23T09:35:44.166564+00:00",
   "Muebles": "2026-12-22T21:01:34.244443+00:00",
   "Móviles": "2026-12-20T11:31:00.578780+00:00",
-  "Nutrición deportiva": "2026-12-20T15:01:13.334280+00:00",
+  "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
   "Oficina": "2026-12-23T20:47:05.435172+00:00",
   "Organización del hogar": "2026-12-23T17:15:53.845591+00:00",
   "Papelería y manualidades": "2026-12-23T19:15:49.973225+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T09:35:27.942542+00:00",
+ "next_at": "2026-12-24T10:04:35.941900+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -894,6 +894,19 @@
    "s": "ofertas",
    "t": "2026-12-23T19:47:23.879762+00:00",
    "title": "Hombre Targhee III Impermeable Zapatos para senderismo",
+   "v": []
+  },
+  "B06X3X8M8L": {
+   "c": "Nutrición deportiva",
+   "d": 26,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71igdDNpthL._AC_UL320_.jpg",
+   "m": 1538,
+   "op": 32.99,
+   "p": 24.4,
+   "s": "ambas",
+   "t": "2026-12-24T09:36:12.798886+00:00",
+   "title": "Optimum Nutrition Gold Standard BCAA en Polvo, Sabor Melocotón y Maracuyá, 266g, 28 Servicios",
    "v": []
   },
   "B06Y3TZP84": {
@@ -2559,19 +2572,6 @@
    "s": "ofertas",
    "t": "2026-12-15T20:46:09.601087+00:00",
    "title": "VASAGLE Mesa de Centro Redonda, Juego de 2 Mesas Auxiliares, Marco de Acero",
-   "v": []
-  },
-  "B0BN8FKY44": {
-   "c": "Higiene personal",
-   "d": 39,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/7123esU6OdL._AC_UL320_.jpg",
-   "m": 1089,
-   "op": 3.05,
-   "p": 1.85,
-   "s": "ambas",
-   "t": "2026-12-10T09:31:29.705150+00:00",
-   "title": "ADIDAS | BodyCare Relaunch Active Start | Gel de ducha | 400 ML",
    "v": []
   },
   "B0BNJN4W2G": {
@@ -5700,6 +5700,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 5
+  "n": 6
  }
 }
