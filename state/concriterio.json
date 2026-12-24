@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
-  "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
+  "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
   "Climatización": "2026-12-24T12:05:39.057121+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T14:15:12.672556+00:00",
+ "next_at": "2026-12-24T14:41:11.503836+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -322,19 +322,6 @@
    "s": "ofertas",
    "t": "2026-12-14T11:21:16.294425+00:00",
    "title": "ESN Creatina Monohidrato Ultrapura, 500 g, 142 porciones",
-   "v": []
-  },
-  "B005I5M2F8": {
-   "c": "Juguetes",
-   "d": 41,
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/71IC1KLr+uL._AC_UL320_.jpg",
-   "m": 1097,
-   "op": 11.99,
-   "p": 7.09,
-   "s": "ambas",
-   "t": "2026-12-10T14:01:39.716540+00:00",
-   "title": "Mattel Games Juego de Cartas UNO, 7+ años, 2-10 Jugadores",
    "v": []
   },
   "B005LU5G44": {
@@ -4708,6 +4695,19 @@
    "title": "Proyector 4K【Alto Brillo 3500ANSI/VIDAA SO más rápido/50W Dolby Audio】Proyector Netflix Incluido TV en Directo, FHD1080P, HDR10, Auto Focus/Keystone, Control por Voz, BT5.4, para Exterior/Cine en Casa",
    "v": []
   },
+  "B0GXY35KWV": {
+   "c": "Cargadores y baterías",
+   "d": 27,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/71-MoxUpfKL._AC_UL320_.jpg",
+   "m": 1546,
+   "op": 12.99,
+   "p": 9.49,
+   "s": "ofertas",
+   "t": "2026-12-24T14:16:23.591812+00:00",
+   "title": "RAVIAD 20W Cargador USB C Carga Rapida 2Pack Cargador Tipo C y 2M Cable",
+   "v": []
+  },
   "B0GYKJNXF9": {
    "c": "Climatización",
    "d": 46,
@@ -5643,6 +5643,18 @@
  "renew_day": "2026-12-24",
  "reserve": [
   {
+   "a": "B0DZ745RCW",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/313H9jLAH8L._AC_UL320_.jpg",
+   "n": 7500,
+   "op": 19.0,
+   "p": 16.99,
+   "r": 4.8,
+   "t": "2026-12-24T14:15:47.483926+00:00",
+   "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
+  },
+  {
    "a": "B0948WWVMX",
    "c": "Gafas de sol",
    "e": "🕶️",
@@ -5665,18 +5677,6 @@
    "r": 4.8,
    "t": "2026-12-24T11:36:02.660999+00:00",
    "title": "H&S Classic Champú Anticaspa, Todo Tipo de Pelo y Cuero Cabelludo, 2x1L"
-  },
-  {
-   "a": "B09KY59CFP",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/711YNjNegBL._AC_UL320_.jpg",
-   "n": 55,
-   "op": 17.99,
-   "p": 14.35,
-   "r": 4.3,
-   "t": "2026-12-24T11:05:43.504475+00:00",
-   "title": "Calcio + Magnesio | Vitaminas D3 y K2 | 90 Cápsulas Veganas"
   }
  ],
  "store_skip": {
@@ -5698,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 13
+  "n": 14
  }
 }
