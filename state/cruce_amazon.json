@@ -8471,11 +8471,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "JBL Tune 720BT Azul Diadema Bluetooth 5.3 76h Multipunto Auriculares inalámbricos",
-   "pista": "2247159 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2247181 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 31,
    "pp_median": 79.99,
    "pp_price": 54.99,
-   "t": "2026-12-23T20:16:11.661553+00:00",
+   "t": "2026-12-24T02:20:30.175021+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9310,11 +9310,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Dreame X50 Ultra Complete Blanco 20000Pa friegasuelos autolimpieza 260 min 6400mAh compatible con Alexa Robot aspirador",
-   "pista": "1286468 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1307989 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 19,
    "pp_median": 859.0,
    "pp_price": 699.0,
-   "t": "2026-12-23T20:16:11.661553+00:00",
+   "t": "2026-12-24T02:20:30.175021+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10147,26 +10147,6 @@
    "pp_median": 38.95,
    "pp_price": 28.96,
    "t": "2026-12-21T13:01:13.773856+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46009647765": {
-   "ahorro_vs_amazon": -116,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 24.0,
-   "amz_title": "Smartwatch para Niños Celly Rosa 1,44\"",
-   "asin": "B0BLHMXDPM",
-   "disponible": true,
-   "ean": "8021735196280",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 24.00 frente a 51.95",
-   "name": "Celly Kidswatch Rosa 1,44 pulgadas GPS 4 días IP67 Smartwatch",
-   "pp_drop": 42,
-   "pp_median": 89.99,
-   "pp_price": 51.95,
-   "t": "2026-12-10T01:50:34.063337+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14018,28 +13998,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599144291": {
-   "ean": "17817860444",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Bose QuietComfort Earbuds Rosa TWS ANC Bluetooth 5.3 31h IPX4 Multipunto Auriculares inalámbricos",
-   "pp_drop": 33,
-   "pp_median": 218.99,
-   "pp_price": 145.95,
-   "t": "2026-12-10T01:50:34.063337+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de Ruido Activa y",
-     "Bose QuietComfort Earbuds True Wireless, Auriculares con Bluetooth con cancelación de ruido Activa y",
-     "Bose QuietComfort Headphones, Auriculares inalámbricos con cancelación de ruido, Auriculares de diad"
-    ]
-   }
-  },
   "46599144432": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -15235,7 +15193,7 @@
    }
   }
  },
- "night_at": "2026-12-24T01:50:29.385649+00:00",
+ "night_at": "2026-12-24T02:20:30.175021+00:00",
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 1,
@@ -15244,5 +15202,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 8
  },
- "updated": "2026-12-24T01:50:29.385649+00:00"
+ "updated": "2026-12-24T02:20:30.175021+00:00"
 }
