@@ -9191,26 +9191,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45185399949": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 134.97,
-   "amz_title": "Marshall Emberton II Altavoces Bluetooth portátiles, inalámbricos, Emparejables, IP67 Resistentes al Polvo y al Agua, más de 30 Horas de Tiempo de reproducción ",
-   "asin": "B09XXW54QG",
-   "disponible": true,
-   "ean": "7340055391368",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (134.97)",
-   "name": "Marshall Emberton II Negro 20W IP67 Altavoz Bluetooth 5.1",
-   "pp_drop": 33,
-   "pp_median": 169.0,
-   "pp_price": 112.95,
-   "t": "2026-12-10T16:30:54.831585+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45235458355": {
    "ean": "0840493615165",
    "lista": "candidates",
@@ -10238,11 +10218,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Aluminio Gris Espacial con Correa Deportiva M/L",
-   "pista": "1931969 bytes; 14 a-price; caja de precio; disponibilidad: No disponible.",
+   "pista": "1941397 bytes; 15 a-price; caja de precio; disponibilidad: No disponible.",
    "pp_drop": 29,
    "pp_median": 442.94,
    "pp_price": 313.95,
-   "t": "2026-12-24T10:35:39.610320+00:00",
+   "t": "2026-12-24T16:50:48.510308+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15364,5 +15344,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2026-12-24T16:20:50.913794+00:00"
+ "updated": "2026-12-24T16:50:48.510308+00:00"
 }

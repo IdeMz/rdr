@@ -22,7 +22,7 @@
   "Climatización": "2026-12-24T12:05:39.057121+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
-  "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
+  "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
   "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
   "Cámaras de seguridad": "2026-12-23T08:35:42.174298+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T16:46:54.559223+00:00",
+ "next_at": "2026-12-24T17:18:08.124473+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -881,19 +881,6 @@
    "s": "ofertas",
    "t": "2026-12-19T14:53:03.410601+00:00",
    "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades",
-   "v": []
-  },
-  "B01N4RN5YZ": {
-   "c": "Limpieza del hogar",
-   "d": 25,
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71UXXAOkk2L._AC_UL320_.jpg",
-   "m": 1102,
-   "op": 1.33,
-   "p": 1.0,
-   "s": "busqueda",
-   "t": "2026-12-10T16:31:22.956552+00:00",
-   "title": "Bayeco - Bayeta cristales y baños - Solución perfecta para espejos, cristales y limpieza del baño - Bayeta microfibra con gran capacidad de absorción - No deja marcas y pelusas - 1 unidad",
    "v": []
   },
   "B01N5QG0TE": {
@@ -3863,6 +3850,19 @@
    "title": "LG 32LR60006LA - TV 32\" FHD (80 cm), Smart TV webOS 23, Procesador α5 AI Gen6, HDR10/HLG, Dolby Digital Plus, AI Sound, Google Assistant, Apple AirPlay, ThinQ, HDMI, USB, Bluetooth, Wi-Fi",
    "v": []
   },
+  "B0F2HKDC1Y": {
+   "c": "Cuidado de la piel",
+   "d": 40,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/51DEwMSk3UL._AC_UL320_.jpg",
+   "m": 1552,
+   "op": 34.36,
+   "p": 20.53,
+   "s": "busqueda",
+   "t": "2026-12-24T16:51:42.316046+00:00",
+   "title": "Cantabria Labs - Heliocare 360° Acnimat SPF 50+ - Crema Facial - Piel Grasa o con tendencia acnéica y mixta - Protección Solar Antiimperfecciones - Matificante +12h",
+   "v": []
+  },
   "B0F2MX4FJQ": {
    "c": "Accesorios de coche",
    "d": 43,
@@ -5616,6 +5616,10 @@
    "t": "2026-12-23T19:15:49.973225+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00KYOVRLS": {
+   "t": "2026-12-24T16:50:48.510308+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B078RKYRWS": {
    "t": "2026-12-23T17:15:53.845591+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5630,6 +5634,10 @@
   },
   "B085S6LY3V": {
    "t": "2026-12-24T11:05:43.504475+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09SLGZDXH": {
+   "t": "2026-12-24T16:50:48.510308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CB6TQ7YG": {
@@ -5647,6 +5655,18 @@
  },
  "renew_day": "2026-12-24",
  "reserve": [
+  {
+   "a": "B09DGPRM22",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/51Rk6BDZDsL._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 17.46,
+   "p": 14.53,
+   "r": 4.7,
+   "t": "2026-12-24T16:50:48.510308+00:00",
+   "title": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50 PA++++ (50 ml)"
+  },
   {
    "a": "B0CZXYV8GT",
    "c": "eReaders",
@@ -5670,18 +5690,6 @@
    "r": 4.8,
    "t": "2026-12-24T14:15:47.483926+00:00",
    "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
-  },
-  {
-   "a": "B0948WWVMX",
-   "c": "Gafas de sol",
-   "e": "🕶️",
-   "img": "https://m.media-amazon.com/images/I/51CVU1GlDHL._AC_UL320_.jpg",
-   "n": 266,
-   "op": 48.0,
-   "p": 40.64,
-   "r": 4.4,
-   "t": "2026-12-24T13:45:48.878125+00:00",
-   "title": "GF6145"
   }
  ],
  "store_skip": {
@@ -5703,6 +5711,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 18
+  "n": 19
  }
 }
