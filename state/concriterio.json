@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
   "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
-  "Camping y montaña": "2026-12-22T10:31:28.808657+00:00",
+  "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
   "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
   "Climatización": "2026-12-22T16:01:23.218825+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-23T22:12:47.123538+00:00",
+ "next_at": "2026-12-24T07:31:06.499442+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1885,6 +1885,19 @@
    "title": "Ring Alarm Kit S | Alarma para el hogar, Vigilancia asistida opcional, Sin permanencia, Compatible con Alexa",
    "v": []
   },
+  "B08L7CXSYN": {
+   "c": "Camping y montaña",
+   "d": 54,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/61Y0jJKx4kL._AC_UL320_.jpg",
+   "m": 1532,
+   "op": 26.99,
+   "p": 12.34,
+   "s": "ofertas",
+   "t": "2026-12-24T07:03:23.290714+00:00",
+   "title": "GEMFUL 510ml Taza de Café para Llevar sin BPA",
+   "v": []
+  },
   "B08L8H6ZZ6": {
    "c": "Salud",
    "d": 17,
@@ -2858,19 +2871,6 @@
    "s": "ambas",
    "t": "2026-12-21T11:01:49.476655+00:00",
    "title": "Amazon Kindle Paperwhite (modelo de 2024), 16 GB, Negro | Pantalla de 7\" sin reflejos, Semanas de autonomía, Sin publicidad",
-   "v": []
-  },
-  "B0CFYJSQ62": {
-   "c": "Redes y wifi",
-   "d": 47,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/61wT37HqoeL._AC_UL320_.jpg",
-   "m": 1084,
-   "op": 69.9,
-   "p": 36.99,
-   "s": "ambas",
-   "t": "2026-12-10T07:01:42.170971+00:00",
-   "title": "TP-Link Archer AX18 - Router WiFi 6 AX1500 Doble Banda, 4 Puertos GE",
    "v": []
   },
   "B0CGVWV9Z2": {
@@ -5659,49 +5659,21 @@
   "B0DNLNSXJZ": {
    "t": "2026-12-23T11:05:42.874556+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DQLCDVVD": {
-   "t": "2026-12-23T07:01:21.155295+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "renew_day": "2026-12-23",
+ "renew_day": "2026-12-24",
  "reserve": [
   {
-   "a": "B0DD7L2JJW",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/81hPeH03ooL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 22.99,
-   "p": 18.91,
-   "r": 4.3,
-   "t": "2026-12-23T21:15:56.246911+00:00",
-   "title": "WaterWipes Sensitive+ Hydrating Boost Wipes, 6 Paquetes"
-  },
-  {
-   "a": "B08S41S9R5",
-   "c": "Oficina",
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/61f81tjEh3L._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 119.99,
-   "p": 99.99,
-   "r": 4.4,
-   "t": "2026-12-23T20:47:05.435172+00:00",
-   "title": "BASETBL Silla de Oficina 150 kg de Cuero PU con Altura Ajustable, Negro"
-  },
-  {
-   "a": "B07Z3CD6FQ",
-   "c": "Zapatillas",
-   "e": "👟",
-   "img": "https://m.media-amazon.com/images/I/71VxItzNDZL._AC_UL320_.jpg",
-   "n": 6500,
-   "op": 42.99,
-   "p": 29.23,
-   "r": 4.4,
-   "t": "2026-12-23T19:45:55.256427+00:00",
-   "title": "Barefoot Hombre Mujer Zapatillas Minimalistas para Zero Drop Soles y Wide Tox Box,Gr.35-48 EU"
+   "a": "B0CY2V89BV",
+   "c": "Camping y montaña",
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/410x0tmKRPL._AC_UL320_.jpg",
+   "n": 101,
+   "op": 19.95,
+   "p": 11.97,
+   "r": 4.2,
+   "t": "2026-12-24T07:02:49.518417+00:00",
+   "title": "Mr. Wonderful - Botella térmica - Drink first, think later - Capacidad 600 ml - Botella de Agua Acero Inoxidable"
   }
  ],
  "store_skip": {
@@ -5720,7 +5692,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-23",
-  "n": 28
+  "day": "2026-12-24",
+  "n": 1
  }
 }
