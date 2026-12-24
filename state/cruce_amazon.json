@@ -4510,6 +4510,13 @@
     ]
    }
   },
+  "5702018345313": {
+   "a": "B08XWCH2F4",
+   "t": "2026-12-24T06:20:29.097803+00:00",
+   "title": "LEGO Star Wars Luke Skywalker Pilot Minifigure Desde 75301 (Embolsado)",
+   "v": 3,
+   "via": "nombre"
+  },
   "5702018345344": {
    "a": "B0HJ5TTK12",
    "t": "2026-12-22T07:59:55.923312+00:00",
@@ -14082,7 +14089,7 @@
    "pp_drop": 26,
    "pp_median": 143.95,
    "pp_price": 106.95,
-   "t": "2026-12-22T05:50:28.155292+00:00",
+   "t": "2026-12-24T06:20:29.097803+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15336,7 +15343,7 @@
    "pp_drop": 24,
    "pp_median": 204.95,
    "pp_price": 154.95,
-   "t": "2026-12-22T05:50:28.155292+00:00",
+   "t": "2026-12-24T06:20:29.097803+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15392,6 +15399,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47154705869": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "LEGO Star Wars Luke Skywalker Pilot Minifigure Desde 75301 (Embolsado)",
+   "asin": "B08XWCH2F4",
+   "disponible": true,
+   "ean": "5702018345313",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Minifigura Grande LEGO Star Wars Luke Skywalker 75482",
+   "pista": "1581729 bytes; 37 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 27,
+   "pp_median": 117.95,
+   "pp_price": 85.95,
+   "t": "2026-12-24T06:20:29.097803+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "47154706219": {
    "ean": "5702018345528",
    "lista": "candidates",
@@ -15415,14 +15443,14 @@
    }
   }
  },
- "night_at": "2026-12-24T06:05:28.454827+00:00",
+ "night_at": "2026-12-24T06:20:29.097803+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 32,
   "oferta_real": 27,
   "pvpr_inflado": 0,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-24T06:05:28.454827+00:00"
+ "updated": "2026-12-24T06:20:29.097803+00:00"
 }
