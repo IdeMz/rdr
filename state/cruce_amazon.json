@@ -9007,11 +9007,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Sennheiser Momentum True Wireless 4 Negro ANC Bluetooth 5.4 30h IP54 Multipunto Auriculares inalámbricos",
-   "pista": "2301880 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2385242 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 199.0,
    "pp_price": 149.89,
-   "t": "2026-12-23T19:45:55.256427+00:00",
+   "t": "2026-12-24T01:50:29.385649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -9214,28 +9214,6 @@
    "t": "2026-12-23T07:37:10.830518+00:00",
    "v": 3,
    "veredicto": "dudoso"
-  },
-  "45403202130": {
-   "ean": "6972436988266",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "COLMI V03 Square Sunglasses Full HD audio abierto Bluetooth Gafas inteligentes",
-   "pp_drop": 36,
-   "pp_median": 83.95,
-   "pp_price": 53.95,
-   "t": "2026-12-10T01:05:28.642600+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "OhO sunshine Bluetooth Audio Sunglasses, Lightweight Open Ear Sport Glasses, 10H Playtime, UV400 ANS",
-     "NK Gafas de Sol Inteligentes con Audio Bluetooth (UV400)",
-     "FOSMET Gafas Inteligentes IA con Cámara, 165 Traducción"
-    ]
-   }
   },
   "45403202659": {
    "ahorro_vs_amazon": -26,
@@ -10731,26 +10709,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46186036016": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 84.99,
-   "amz_title": "Kenwood CR-M33DAB-B - Radio portátil Dab+ con Bluetooth, batería de Iones de Litio integrada y Pantalla a Color de 6,1 cm, Puerto de Carga USB-C, Salida de Auri",
-   "asin": "B0DMPCFZL1",
-   "disponible": true,
-   "ean": "19048241368",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (84.99)",
-   "name": "Kenwood Batería recargable DAB+, FM Bluetooth Blanco CR-M33DAB 6h 2000mAh Radio portátil",
-   "pp_drop": 41,
-   "pp_median": 119.0,
-   "pp_price": 69.95,
-   "t": "2026-12-10T00:35:25.263388+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46186036325": {
    "ean": "8720389056666",
    "lista": "candidates",
@@ -11116,26 +11074,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239683080": {
-   "ahorro_vs_amazon": 27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 380.31,
-   "amz_title": "Adata Ssd Legend 900 Pro 2tb M.2 Pcie Gen.4x4 R/w 7400/6000 (sleG-900P-2tcs)",
-   "asin": "B0C74C5Y9H",
-   "disponible": true,
-   "ean": "4711658150707",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (380.31)",
-   "name": "Adata Legend 900 Pro 2TB con disipador NVMe M.2 PCIe 4.0 Negro 7400MB/s SSD",
-   "pp_drop": 30,
-   "pp_median": 395.95,
-   "pp_price": 277.95,
-   "t": "2026-12-10T00:50:33.856486+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46239683083": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -11190,11 +11128,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1823181 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1834474 bytes; 22 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-23T19:45:55.256427+00:00",
+   "t": "2026-12-24T01:50:29.385649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11667,26 +11605,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46247662350": {
-   "ahorro_vs_amazon": -101,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 69.99,
-   "amz_title": "HyperX Cloud III, Auriculares Gaming con Cable, Para PC, PS5, Xbox",
-   "asin": "B0DQQT2ZS3",
-   "disponible": true,
-   "ean": "0198122306930",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 69.99 frente a 140.95",
-   "name": "HyperX Cloud III Diadema con micrófono Boom extraíble Auriculares gaming",
-   "pp_drop": 34,
-   "pp_median": 212.95,
-   "pp_price": 140.95,
-   "t": "2026-12-10T01:05:28.642600+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46247662410": {
    "ahorro_vs_amazon": -18,
    "amz_low30": null,
@@ -11879,31 +11797,6 @@
     ]
    }
   },
-  "46256206119": {
-   "ean": "8712581799960",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Adaptador Philips CRD22 WiFi 6 Bluetooth Inalámbrico",
-   "pp_drop": 48,
-   "pp_median": 75.0,
-   "pp_price": 38.95,
-   "t": "2026-12-10T00:20:32.141647+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "WIFI 5/6 + BT ACCS 3650Q QE AND 4650D"
-    ],
-    "modelo": [
-     "Philips TAZ2200 Lettore CD portatile con lettore cassette"
-    ],
-    "nombre": [
-     "AX900Mbs Adaptador Bluetooth 5.4 WLAN Stick WiFi6 para PC, Plug and Play 5,8 GHz/2,4 GHz Win10/11",
-     "Anadol Gold Line AWL150 - Memoria USB Wifi Micro 150 Mbps, color negro para OpenATV Enigma 2, Gigabl",
-     "CARGADOR ESP Cargador Corriente 9V Compatible con reemplazo para Altavoz Philips Fidelio DS3020/12 D"
-    ]
-   }
-  },
   "46256206201": {
    "ahorro_vs_amazon": -28,
    "amz_low30": null,
@@ -12011,26 +11904,6 @@
     ]
    }
   },
-  "46599138866": {
-   "ahorro_vs_amazon": 9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 237.0,
-   "amz_title": "JBL Xtreme 3 Altavoz Bluetooth portátil resistente al agua IP67 y al polvo con PartyBoost y 15h de reproducción continua, negro",
-   "asin": "B08FB4RSDJ",
-   "disponible": true,
-   "ean": "6925281977480",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 293.99 en PowerPlanet, pero en Amazon suele estar a 237.00",
-   "name": "JBL Xtreme 3 100W 15h IP67 5000mAh Altavoz Bluetooth 5.1",
-   "pp_drop": 27,
-   "pp_median": 293.99,
-   "pp_price": 214.94,
-   "t": "2026-12-10T00:35:25.263388+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46599138888": {
    "ean": "5099206127128",
    "lista": "candidates",
@@ -12052,26 +11925,6 @@
      "Ultimate Ears MINIROLL, Altavoz Bluetooth Resistente al Agua y ultraportátil, Graves potentes, IP67 "
     ]
    }
-  },
-  "46599138912": {
-   "ahorro_vs_amazon": -35,
-   "amz_low30": 19.99,
-   "amz_median": null,
-   "amz_price": 19.99,
-   "amz_title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini, 20H(Azul)",
-   "asin": "B0DB185PTZ",
-   "disponible": true,
-   "ean": "0194644297510",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 19.99 frente a 26.95",
-   "name": "Soundcore Select 4 Go Púrpura 5W 20h IP67 Altavoz Bluetooth 5.4",
-   "pp_drop": 44,
-   "pp_median": 47.99,
-   "pp_price": 26.95,
-   "t": "2026-12-10T00:35:25.263388+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599138920": {
    "ahorro_vs_amazon": null,
@@ -12387,26 +12240,6 @@
    "pp_median": 66.95,
    "pp_price": 33.95,
    "t": "2026-12-17T04:20:26.442409+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "46599139841": {
-   "ahorro_vs_amazon": 32,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 42.56,
-   "amz_title": "CHERRY XTRFY M68 Pro Wireless, Ratón Inalámbrico de Gaming Ultra Rápido, 2.4 GHz RF, Optimizado para esports, 8K, Forma Simétrica con Parte Frontal Baja, Blanco",
-   "asin": "B0D4596YTN",
-   "disponible": true,
-   "ean": "7340086914697",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "32 % por debajo del habitual en Amazon (42.56)",
-   "name": "Cherry Xtrfy M68 Pro Wireless 2,4 GHz 26000 DPI 5 botones USB 55 g Ratón gaming inalámbrico",
-   "pp_drop": 43,
-   "pp_median": 50.95,
-   "pp_price": 28.96,
-   "t": "2026-12-10T00:50:33.856486+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13311,33 +13144,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599142115": {
-   "ean": "0622356353182",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Freidora de aire Ninja DualZone 7,6L Doble Cesta 6 Programas Negro DZ801EU",
-   "pp_drop": 30,
-   "pp_median": 177.95,
-   "pp_price": 123.95,
-   "t": "2026-12-10T00:50:33.856486+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja Foodi MAX, Freidora de Aire 6 en 1 con Compartimento Doble, 9,6L",
-     "Ninja MAX, Freidora de Aire con 2 Cajones Independientes, 6 Funciones, 9,5L"
-    ],
-    "nombre": [
-     "Ninja, Freidora de Aire con Compartimento Doble, 7,6 L, Gris Metalizado",
-     "Ninja Double Stack XL, Freidora de Aire de Doble Cajón, 9,5L, Negro/Cobre",
-     "Ninja CRISPi DualZone Freidora de aire de cristal de doble cajón, 8 funciones de cocción, dos alimen"
-    ]
-   }
-  },
   "46599142117": {
    "ean": "3045387299064",
    "lista": "candidates",
@@ -14068,26 +13874,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599143626": {
-   "ahorro_vs_amazon": 28,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 58.47,
-   "amz_title": "MEDION S66822 Mini Radio Dab+ portátil con Bluetooth (batería Recargable, Pantalla a Color Regulable, Antena telescópica, Temporizador de Apagado, Despertador, ",
-   "asin": "B0DNQM68M5",
-   "disponible": true,
-   "ean": "4061275233445",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (58.47)",
-   "name": "Radio MEDION LIFE DAB+, FM Bluetooth 5.3 TFT 1.47 pulgadas Gris S66822",
-   "pp_drop": 48,
-   "pp_median": 79.99,
-   "pp_price": 41.95,
-   "t": "2026-12-10T00:20:32.141647+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599143756": {
    "ean": "4823114030710",
    "lista": "candidates",
@@ -14232,26 +14018,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599144258": {
-   "ahorro_vs_amazon": 27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 136.0,
-   "amz_title": "Logitech Zone Wired 2: Auriculares con Cancelación de Ruido, Rosa",
-   "asin": "B0FV36G69P",
-   "disponible": true,
-   "ean": "5099206133433",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (136.00)",
-   "name": "Auriculares Logitech Zone Wired 2 Diadema USB-C / USB-A Rosa",
-   "pp_drop": 39,
-   "pp_median": 160.95,
-   "pp_price": 98.95,
-   "t": "2026-12-10T00:20:32.141647+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599144291": {
    "ean": "17817860444",
    "lista": "candidates",
@@ -14273,26 +14039,6 @@
      "Bose QuietComfort Headphones, Auriculares inalámbricos con cancelación de ruido, Auriculares de diad"
     ]
    }
-  },
-  "46599144407": {
-   "ahorro_vs_amazon": -5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 68.6,
-   "amz_title": "Sony WF-C710N Auriculares Inalámbricos con Cancelación de Ruido, Blanco",
-   "asin": "B0FDBFDWLD",
-   "disponible": true,
-   "ean": "4548736164215",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 68.60 frente a 71.95",
-   "name": "Sony WF-C710N Blanco TWS ANC Bluetooth 5.3 40h IPX4 Auriculares inalámbricos",
-   "pp_drop": 39,
-   "pp_median": 117.95,
-   "pp_price": 71.95,
-   "t": "2026-12-10T01:20:35.480041+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599144432": {
    "ahorro_vs_amazon": 7,
@@ -14618,28 +14364,6 @@
    "t": "2026-12-18T13:01:31.888834+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599144998": {
-   "ean": "840493613741",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Motorola Moto Buds 2 Violeta TWS ANC Bluetooth 6.0 48h IP54 Auriculares inalámbricos",
-   "pp_drop": 49,
-   "pp_median": 60.95,
-   "pp_price": 30.95,
-   "t": "2026-12-10T01:20:35.480041+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Moto Buds 2 Violet Ice"
-    ],
-    "nombre": [
-     "Moto Buds 2 Violet Ice",
-     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Pantone Carbon",
-     "Motorola Moto Buds 2 Bluetooth 6.0, ANC, IP54 Gray Mist"
-    ]
-   }
   },
   "46599145191": {
    "ahorro_vs_amazon": null,
@@ -15511,7 +15235,7 @@
    }
   }
  },
- "night_at": "2026-12-24T00:20:31.920151+00:00",
+ "night_at": "2026-12-24T01:50:29.385649+00:00",
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 1,
@@ -15520,5 +15244,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 8
  },
- "updated": "2026-12-24T00:20:31.920151+00:00"
+ "updated": "2026-12-24T01:50:29.385649+00:00"
 }
