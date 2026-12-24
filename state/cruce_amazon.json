@@ -10205,26 +10205,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45992962773": {
-   "ahorro_vs_amazon": 17,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 799.0,
-   "amz_title": "Apple Watch Ultra 3 GPS + Cellular, Reloj prémium para Running y Multideporte con Caja de Titanio Resistente de 49 mm y Correa Loop Alpine Azul Claro - Talla S.",
-   "asin": "B0FQG9PC5H",
-   "disponible": true,
-   "ean": "195950608953",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "17 % por debajo del habitual en Amazon (799.00)",
-   "name": "Apple Watch Ultra 3 GPS + Cellular 49mm Titanio Natural NFC 72 horas",
-   "pp_drop": 26,
-   "pp_median": 897.95,
-   "pp_price": 662.95,
-   "t": "2026-12-10T14:31:01.810651+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45992962774": {
    "ahorro_vs_amazon": -10,
    "amz_low30": null,
@@ -11866,11 +11846,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2316987 bytes; 41 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2136012 bytes; 19 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 293.95,
    "pp_price": 235.95,
-   "t": "2026-12-24T08:35:41.813370+00:00",
+   "t": "2026-12-24T14:46:05.787741+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15406,5 +15386,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2026-12-24T14:15:47.483926+00:00"
+ "updated": "2026-12-24T14:46:05.787741+00:00"
 }

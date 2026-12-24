@@ -82,12 +82,12 @@
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-23T19:45:55.256427+00:00",
-  "eReaders": "2026-12-21T11:01:16.085320+00:00"
+  "eReaders": "2026-12-24T14:46:05.787741+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T14:41:11.503836+00:00",
+ "next_at": "2026-12-24T15:15:54.247833+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4058,6 +4058,19 @@
    "title": "2026 Versión Toputure Bicicleta Estatica con Pulsómetro y APP, Bici Estatica Profesional Ultra Silenciosa y Estable, Asiento Cómodo, Soporte para Tableta y Portabotellas, Volante 15 KG, MAX 160KG",
    "v": []
   },
+  "B0FC1RMLVN": {
+   "c": "eReaders",
+   "d": 30,
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/712+S1pnl3L._AC_UL320_.jpg",
+   "m": 1547,
+   "op": 649.99,
+   "p": 454.0,
+   "s": "busqueda",
+   "t": "2026-12-24T14:46:42.658093+00:00",
+   "title": "Amazon Kindle Scribe Colorsoft (última generación), 32 GB, Grafito | Pantalla a color de 11\" similar al papel, Fino, ligero y rápido, Luz frontal, Escribe en cuadernos, documentos y libros",
+   "v": []
+  },
   "B0FDKRQ6GL": {
    "c": "Iluminación",
    "d": 32,
@@ -5098,19 +5111,6 @@
    "title": "Proyector Portátil 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4 Android TV",
    "v": []
   },
-  "B0HHF4Y6GQ": {
-   "c": "Aspiradoras",
-   "d": 50,
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/71L6BsEYLEL._AC_UY218_.jpg",
-   "m": 1098,
-   "op": 199.99,
-   "p": 99.99,
-   "s": "ofertas",
-   "t": "2026-12-10T14:33:01.141940+00:00",
-   "title": "FAMIVAC FV3 Aspiradora Sin Cable, Plegable Anti-Enredo, Escoba Aspiradora",
-   "v": []
-  },
   "B0HJ1V5P7Z": {
    "c": "Móviles",
    "d": 35,
@@ -5623,10 +5623,6 @@
    "t": "2026-12-17T15:31:03.653746+00:00",
    "why": "descartada a mano"
   },
-  "B0BWDYY9Y7": {
-   "t": "2026-12-23T14:15:52.876759+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CB6TQ7YG": {
    "t": "2026-12-24T11:36:02.660999+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5642,6 +5638,18 @@
  },
  "renew_day": "2026-12-24",
  "reserve": [
+  {
+   "a": "B0CZXYV8GT",
+   "c": "eReaders",
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/61DMtK4OPLL._AC_UL320_.jpg",
+   "n": 3400,
+   "op": 169.0,
+   "p": 149.0,
+   "r": 4.7,
+   "t": "2026-12-24T14:46:05.787741+00:00",
+   "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
+  },
   {
    "a": "B0DZ745RCW",
    "c": "Cargadores y baterías",
@@ -5665,18 +5673,6 @@
    "r": 4.4,
    "t": "2026-12-24T13:45:48.878125+00:00",
    "title": "GF6145"
-  },
-  {
-   "a": "B0CRHL62XJ",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/81INxcUQOVL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 24.98,
-   "p": 16.5,
-   "r": 4.8,
-   "t": "2026-12-24T11:36:02.660999+00:00",
-   "title": "H&S Classic Champú Anticaspa, Todo Tipo de Pelo y Cuero Cabelludo, 2x1L"
   }
  ],
  "store_skip": {
@@ -5698,6 +5694,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 14
+  "n": 15
  }
 }
