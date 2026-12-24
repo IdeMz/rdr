@@ -30,7 +30,7 @@
   "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
   "Despensa": "2026-12-24T09:05:43.846961+00:00",
   "Domótica": "2026-12-23T14:45:54.825927+00:00",
-  "Droguería": "2026-12-22T15:01:18.311080+00:00",
+  "Droguería": "2026-12-24T15:20:52.459467+00:00",
   "Drones": "2026-12-23T08:05:44.764714+00:00",
   "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T15:16:25.051549+00:00",
+ "next_at": "2026-12-24T15:49:21.229652+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3460,19 +3460,6 @@
    "title": "TATAY Porta Embutidos Fresh 17x3,2x25,2 cm Set de 4 Estándar Apilable",
    "v": []
   },
-  "B0D9C3P46P": {
-   "c": "Componentes PC",
-   "d": 45,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71K5YbKrcYL._AC_UL320_.jpg",
-   "m": 1099,
-   "op": 209.9,
-   "p": 115.91,
-   "s": "busqueda",
-   "t": "2026-12-10T15:01:54.460884+00:00",
-   "title": "CORSAIR RM1000x Fuente de Alimentación ATX – Negro",
-   "v": []
-  },
   "B0DB1753RZ": {
    "c": "Altavoces",
    "d": 37,
@@ -3835,6 +3822,19 @@
    "s": "busqueda",
    "t": "2026-12-21T17:31:40.004616+00:00",
    "title": "LG 27U421A-B Monitor Curvo 27\" Full HD (1920x1080), VA, 100Hz",
+   "v": []
+  },
+  "B0F1DMV19Y": {
+   "c": "Droguería",
+   "d": 29,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71kUYX6rUYL._AC_UL320_.jpg",
+   "m": 1549,
+   "op": 16.99,
+   "p": 12.07,
+   "s": "ofertas",
+   "t": "2026-12-24T15:22:49.324160+00:00",
+   "title": "Lenor UNstoppables Perlas de Perfume para la Ropa, Fresh, 41 Lavados (495g)",
    "v": []
   },
   "B0F1YWFNBT": {
@@ -5707,6 +5707,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 15
+  "n": 16
  }
 }
