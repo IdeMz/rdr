@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
-  "Cuidado del cabello": "2026-12-22T11:31:02.257559+00:00",
+  "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
   "Cámaras de seguridad": "2026-12-23T08:35:42.174298+00:00",
   "Decoración navideña": "2026-12-23T11:31:07.057020+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T11:31:59.462250+00:00",
+ "next_at": "2026-12-24T12:01:22.806850+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1456,19 +1456,6 @@
    "title": "Logitech G G203 LIGHTSYNC Ratón Gaming Negro, 6 Botones Programables",
    "v": []
   },
-  "B07W864798": {
-   "c": "Cuidado del cabello",
-   "d": 52,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71+r4Vsq8SL._AC_UL320_.jpg",
-   "m": 1092,
-   "op": 69.9,
-   "p": 33.9,
-   "s": "ambas",
-   "t": "2026-12-10T11:31:30.756940+00:00",
-   "title": "BaByliss Plancha de Pelo Super Smooth - Tecnología iónica anti frizz, Alfombrilla térmica, Placas de cerámica para peinados ultrasuaves, Calentamiento rápido, 6 ajustes de 140°C a 235°C, ST393E",
-   "v": []
-  },
   "B07X56BRZV": {
    "c": "Fotografía",
    "d": 24,
@@ -1637,6 +1624,19 @@
    "s": "ofertas",
    "t": "2026-12-16T11:02:12.774278+00:00",
    "title": "Champú y cera para coche Turtle Wax Hybrid Solutions Ceramic, limpiador y abrillantador 2 en 1 con revestimiento cerámico, aroma afrutado, pH equilibrado, elimina la suciedad y deja brillo",
+   "v": []
+  },
+  "B083JJHLT4": {
+   "c": "Cuidado del cabello",
+   "d": 31,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/61MA6SLvQTL._AC_UL320_.jpg",
+   "m": 1541,
+   "op": 32.76,
+   "p": 22.67,
+   "s": "busqueda",
+   "t": "2026-12-24T11:36:43.591912+00:00",
+   "title": "Kérastase Genesis Hydra-Fortifiant Champú Anticaída Profesional 250ml",
    "v": []
   },
   "B084DB643R": {
@@ -5627,6 +5627,10 @@
    "t": "2026-12-23T14:15:52.876759+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CB6TQ7YG": {
+   "t": "2026-12-24T11:36:02.660999+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DDCQ72W6": {
    "t": "2026-12-24T07:06:48.133640+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5638,6 +5642,18 @@
  },
  "renew_day": "2026-12-24",
  "reserve": [
+  {
+   "a": "B0CRHL62XJ",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/81INxcUQOVL._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 24.98,
+   "p": 16.5,
+   "r": 4.8,
+   "t": "2026-12-24T11:36:02.660999+00:00",
+   "title": "H&S Classic Champú Anticaspa, Todo Tipo de Pelo y Cuero Cabelludo, 2x1L"
+  },
   {
    "a": "B09KY59CFP",
    "c": "Suplementos",
@@ -5661,18 +5677,6 @@
    "r": 4.7,
    "t": "2026-12-24T10:05:43.508278+00:00",
    "title": "Samsung Galaxy S26 256GB Black"
-  },
-  {
-   "a": "B0BFHYQP9Y",
-   "c": "Bolsos y carteras",
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/71x5ToBE8XL._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 24.99,
-   "p": 19.99,
-   "r": 4.3,
-   "t": "2026-12-24T08:35:41.813370+00:00",
-   "title": "Fundas para Tarjetas de Crédito para Hombre, Tarjetero Metalico Automatico Porta Tarjeta de Cartera Aluminio Tarjetero Hombre RFID, Marina"
   }
  ],
  "store_skip": {
@@ -5694,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 9
+  "n": 10
  }
 }
