@@ -11854,26 +11854,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46265356492": {
-   "ahorro_vs_amazon": 11,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 679.0,
-   "amz_title": "Apple Watch Series 11 GPS+Cellular con Caja de Titanio Natural de 42 mm y Correa Deportiva Gris Piedra-Talla S/M.Calidad del Sueño,monitores de entreno y Salud,",
-   "asin": "B0FQGVZCKB",
-   "disponible": true,
-   "ean": "195950470789",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "11 % por debajo del habitual en Amazon (679.00)",
-   "name": "Apple Watch Series 11 GPS 42mm Titanio sin Cellular NFC 38h 50m",
-   "pp_drop": 23,
-   "pp_median": 776.99,
-   "pp_price": 600.95,
-   "t": "2026-12-10T18:01:14.851400+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599138779": {
    "ahorro_vs_amazon": 2,
    "amz_low30": null,
@@ -13165,26 +13145,6 @@
      "Tefal Fryer Oleoclean Compact 2L (FR701616)"
     ]
    }
-  },
-  "46599142128": {
-   "ahorro_vs_amazon": 6,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 59.37,
-   "amz_title": "Princess Exprimidor de Cítricos, Brazo de Palanca, 160 W, Cono Universal",
-   "asin": "B07QFW3X1L",
-   "disponible": true,
-   "ean": "8713016083074",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 85.95 en PowerPlanet, pero en Amazon suele estar a 59.37",
-   "name": "Princess 160W Cono doble rotación Negro Acero Inoxidable 201853 Exprimidor",
-   "pp_drop": 35,
-   "pp_median": 85.95,
-   "pp_price": 55.95,
-   "t": "2026-12-10T18:30:59.670437+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46599142379": {
    "ahorro_vs_amazon": null,
@@ -15304,5 +15264,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2026-12-24T17:51:01.569314+00:00"
+ "updated": "2026-12-24T18:31:07.253122+00:00"
 }
