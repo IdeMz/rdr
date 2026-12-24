@@ -2013,6 +2013,13 @@
     ]
    }
   },
+  "3362932914334": {
+   "a": "B00CCYYC5Q",
+   "t": "2026-12-24T06:05:28.454827+00:00",
+   "title": "Thrustmaster Hotas Warthog Flightstick - Joystick de Precisión - PC",
+   "v": 3,
+   "via": "ean"
+  },
   "3362932914846": {
    "a": "B01H6KXGDY",
    "t": "2026-11-14T08:45:50.370542+00:00",
@@ -2317,6 +2324,13 @@
      "Oral-B iO 9 Cepillo de Dientes Eléctrico con 1 Cabezal, Negro"
     ]
    }
+  },
+  "4242002921808": {
+   "a": "B07CXZMVCB",
+   "t": "2026-12-24T06:05:28.454827+00:00",
+   "title": "Bosch MSM2650B - Licuadora (Batidora de vaso, Negro, CE, Eurasian, ROSTEST, SIQ, UA, De plástico, De plástico, De plástico)",
+   "v": 3,
+   "via": "ean"
   },
   "4242003862070": {
    "a": "B09P5CSXXN",
@@ -4478,6 +4492,21 @@
      "LEGO City Camión de Exposición de F1 con Coche de Carreras Audi F1 60493",
      "LEGO City Coches de F1 Williams Racing y Haas F1 60464",
      "LEGO City Parada en Boxes de F1, Equipo de Mecánicos y Coche Ferrari 60443"
+    ]
+   }
+  },
+  "5702018345177": {
+   "a": "",
+   "t": "2026-12-24T06:05:28.454827+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO Marvel Gargantos Showdown 76205 Monster Building Kit with Doctor Strange, Wong and America Chav",
+     "LEGO Marvel Busto del Doctor Doom 76345",
+     "LEGO Marvel Santuario, Modular Buildings, Mini Figuras Doctor Strange, Bruja Escarlata, Spider-Man, "
     ]
    }
   },
@@ -13446,6 +13475,26 @@
     ]
    }
   },
+  "46599142696": {
+   "ahorro_vs_amazon": 2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 282.99,
+   "amz_title": "Thrustmaster Hotas Warthog Flightstick - Joystick de Precisión - PC",
+   "asin": "B00CCYYC5Q",
+   "disponible": true,
+   "ean": "3362932914334",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 282.99 frente a 276.94",
+   "name": "Joystick Thrustmaster HOTAS Warthog Flight Stick 19 botones",
+   "pp_drop": 22,
+   "pp_median": 355.99,
+   "pp_price": 276.94,
+   "t": "2026-12-24T06:05:28.454827+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599142702": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -14064,6 +14113,26 @@
    "pp_median": 999.94,
    "pp_price": 416.95,
    "t": "2026-12-12T10:31:00.975637+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599144048": {
+   "ahorro_vs_amazon": 38,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 80.35,
+   "amz_title": "Bosch MSM2650B - Licuadora (Batidora de vaso, Negro, CE, Eurasian, ROSTEST, SIQ, UA, De plástico, De plástico, De plástico)",
+   "asin": "B07CXZMVCB",
+   "disponible": true,
+   "ean": "4242002921808",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "38 % por debajo del habitual en Amazon (80.35)",
+   "name": "Bosch CleverMixx 600W Minipicador incluido Negro MSM2650B acero inoxidable Batidora de mano",
+   "pp_drop": 32,
+   "pp_median": 73.96,
+   "pp_price": 49.95,
+   "t": "2026-12-24T06:05:28.454827+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15281,6 +15350,28 @@
     ]
    }
   },
+  "47131747369": {
+   "ean": "5702018345177",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Set de construcción LEGO Marvel 67005 Doctor Strange Supreme de Marvel ¿Qué Pasaría Si…? 814 Piezas 9+",
+   "pp_drop": 28,
+   "pp_median": 122.95,
+   "pp_price": 87.95,
+   "t": "2026-12-24T06:05:28.454827+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "LEGO Marvel Gargantos Showdown 76205 Monster Building Kit with Doctor Strange, Wong and America Chav",
+     "LEGO Marvel Busto del Doctor Doom 76345",
+     "LEGO Marvel Santuario, Modular Buildings, Mini Figuras Doctor Strange, Bruja Escarlata, Spider-Man, "
+    ]
+   }
+  },
   "47141846394": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -15324,14 +15415,14 @@
    }
   }
  },
- "night_at": "2026-12-24T05:50:25.966331+00:00",
+ "night_at": "2026-12-24T06:05:28.454827+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 0,
-  "no_esta": 31,
-  "oferta_real": 26,
+  "no_esta": 32,
+  "oferta_real": 27,
   "pvpr_inflado": 0,
   "sin_precio": 5
  },
- "updated": "2026-12-24T05:50:25.966331+00:00"
+ "updated": "2026-12-24T06:05:28.454827+00:00"
 }
