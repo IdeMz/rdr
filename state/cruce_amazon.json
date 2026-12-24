@@ -1014,6 +1014,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0740617348316": {
+   "a": "B0FCZTDKG6",
+   "t": "2026-12-24T06:35:27.783467+00:00",
+   "title": "Kingston Tarjeta de Memoria SD Canvas Select Plus 256GB SDXC Gen3 150MB/s C10 UHS-I U1 V10-SDS3/256GB",
+   "v": 3,
+   "via": "ean"
+  },
   "0740617348552": {
    "a": "B0FCZM23H9",
    "t": "2026-11-14T01:20:25.760497+00:00",
@@ -1512,6 +1519,13 @@
    "title": "Corsair HS35 v3 Auriculares para juegos con cable con micrófono - Carbono",
    "v": 3,
    "via": "ean"
+  },
+  "0840440442165": {
+   "a": "B07RW6Z692",
+   "t": "2026-12-24T06:35:27.783467+00:00",
+   "title": "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de Ordenador de Sobremesa - Negro (CMK32GX4M2E3200C16)",
+   "v": 3,
+   "via": "modelo"
   },
   "0840440484219": {
    "a": "B0DYV9NTG5",
@@ -9277,6 +9291,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45349879038": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.16,
+   "amz_title": "Kingston Tarjeta de Memoria SD Canvas Select Plus 256GB SDXC Gen3 150MB/s C10 UHS-I U1 V10-SDS3/256GB",
+   "asin": "B0FCZTDKG6",
+   "disponible": true,
+   "ean": "0740617348316",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 68.95 en PowerPlanet, pero en Amazon suele estar a 50.16",
+   "name": "Kingston Canvas Select Plus 256GB 150MB/s U1 V10 Tarjeta de memoria",
+   "pp_drop": 30,
+   "pp_median": 68.95,
+   "pp_price": 47.95,
+   "t": "2026-12-24T06:35:27.783467+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "45368123297": {
    "ahorro_vs_amazon": -126,
    "amz_low30": null,
@@ -12266,7 +12300,7 @@
    "pp_drop": 30,
    "pp_median": 65.29,
    "pp_price": 45.96,
-   "t": "2026-12-22T06:05:43.736223+00:00",
+   "t": "2026-12-24T06:35:27.783467+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15231,6 +15265,26 @@
     ]
    }
   },
+  "47007155673": {
+   "ahorro_vs_amazon": -127,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 259.99,
+   "amz_title": "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de Ordenador de Sobremesa - Negro (CMK32GX4M2E3200C16)",
+   "asin": "B07RW6Z692",
+   "disponible": true,
+   "ean": "0840440442165",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 259.99 frente a 588.96",
+   "name": "Memoria RAM Corsair Vengeance 32GB DDR5 2x16GB 6000MHz Blanco",
+   "pp_drop": 18,
+   "pp_median": 713.95,
+   "pp_price": 588.96,
+   "t": "2026-12-24T06:35:27.783467+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "47007155992": {
    "ahorro_vs_amazon": -16,
    "amz_low30": null,
@@ -15443,14 +15497,14 @@
    }
   }
  },
- "night_at": "2026-12-24T06:20:29.097803+00:00",
+ "night_at": "2026-12-24T06:35:27.783467+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 15,
   "dudoso": 0,
   "no_esta": 32,
   "oferta_real": 27,
-  "pvpr_inflado": 0,
+  "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-24T06:20:29.097803+00:00"
+ "updated": "2026-12-24T06:35:27.783467+00:00"
 }
