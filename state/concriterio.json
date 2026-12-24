@@ -15,7 +15,7 @@
   "Bolsos y carteras": "2026-12-24T08:35:41.813370+00:00",
   "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
   "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
-  "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
+  "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T13:11:19.809469+00:00",
+ "next_at": "2026-12-24T13:44:20.092862+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -699,6 +699,19 @@
    "s": "ofertas",
    "t": "2026-12-21T21:16:26.578423+00:00",
    "title": "VAHDAM Caja de Té Chai – 10 Masala Chai a Granel, Regalo de Té Navidad",
+   "v": []
+  },
+  "B016IL75S4": {
+   "c": "Café y cápsulas",
+   "d": 40,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/81JSZqba0wL._AC_UL320_.jpg",
+   "m": 1544,
+   "op": 17.99,
+   "p": 10.79,
+   "s": "ofertas",
+   "t": "2026-12-24T13:16:41.224946+00:00",
+   "title": "VAHDAM Surtido de Té a Granel – 10 Tés, 50 Tazas, Regalo de Té Navidad",
    "v": []
   },
   "B016UIXWD2": {
@@ -4890,19 +4903,6 @@
    "title": "Proyector 4K【Netflix Ready/App Integrada】1100ANSI HDR10 20W Dolby Speaker",
    "v": []
   },
-  "B0H6J3WYZF": {
-   "c": "Tablets",
-   "d": 33,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/71joI5ewYHL._AC_UL320_.jpg",
-   "m": 1095,
-   "op": 139.99,
-   "p": 94.23,
-   "s": "busqueda",
-   "t": "2026-12-10T13:01:50.771648+00:00",
-   "title": "Tablet 10,1 pulgadas Android 15 tableta Gemini AI, 30+64GB+(1GB TF),Morado",
-   "v": []
-  },
   "B0H6X11X86": {
    "c": "Climatización",
    "d": 42,
@@ -5597,10 +5597,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "8883707206": {
    "t": "2026-12-23T19:15:49.973225+00:00",
@@ -5668,18 +5665,6 @@
    "r": 4.3,
    "t": "2026-12-24T11:05:43.504475+00:00",
    "title": "Calcio + Magnesio | Vitaminas D3 y K2 | 90 Cápsulas Veganas"
-  },
-  {
-   "a": "B0GPDRTBFQ",
-   "c": "Móviles",
-   "e": "📱",
-   "img": "https://m.media-amazon.com/images/I/61f+-y0SmQL._AC_UL320_.jpg",
-   "n": 350,
-   "op": 898.95,
-   "p": 755.0,
-   "r": 4.7,
-   "t": "2026-12-24T10:05:43.508278+00:00",
-   "title": "Samsung Galaxy S26 256GB Black"
   }
  ],
  "store_skip": {
