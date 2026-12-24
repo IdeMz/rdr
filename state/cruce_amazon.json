@@ -1185,6 +1185,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0810038858722": {
+   "a": "B0B6WRPZCM",
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
+   "v": 3,
+   "via": "ean"
+  },
   "0810038858739": {
    "a": "B0B6WRRCM3",
    "t": "2026-12-22T04:50:32.713760+00:00",
@@ -4146,6 +4153,26 @@
    "v": 3,
    "via": "ean"
   },
+  "5055387669482": {
+   "a": "",
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Optoma Proyector ZH450ST 4200 LM 1920 x 1080 px",
+     "Optoma Uhz66 4000 Ansi Lumen Dlp Uhd 4k [3840x2160] Compatibilit? 3d Bianco (optoma Uhz66 - DlP-Proj",
+     "Optoma Proyector E9PD7M611EZ1 WXGA 4000 LM"
+    ],
+    "nombre": [
+     "Optoma Photon Go Proiettore a raggio Standard 650 ANSI Lumen DLP 1080p (1920x1080) Nero",
+     "Proyector Optoma Full HD 1920 x 1080 px",
+     "Thomson Sirius PG55B Proyector Láser RGB Inteligente, Tiro Ultra Corto, Full HD 1080p, Google TV, 60"
+    ]
+   }
+  },
   "5055387669666": {
    "a": "",
    "t": "2026-12-23T06:05:26.855366+00:00",
@@ -6483,6 +6510,13 @@
      "dreame L10s Ultra Gen 3 Kit-A Robot Aspirador y Friegasuelos, Succión de 25.000Pa, Cepillo Lateral y"
     ]
    }
+  },
+  "6978515253768": {
+   "a": "B0G92CHTP7",
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "title": "dreame Aqua10 Ultra Roller Complete, Robot Aspirador con Mopa AquaRoll",
+   "v": 3,
+   "via": "modelo"
   },
   "6978515254666": {
    "a": "B0FN847V6W",
@@ -9457,6 +9491,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "45626822255": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 581.03,
+   "amz_title": "dreame Aqua10 Ultra Roller Complete, Robot Aspirador con Mopa AquaRoll",
+   "asin": "B0G92CHTP7",
+   "disponible": true,
+   "ean": "6978515253768",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 581.03 frente a 579.00",
+   "name": "Dreame Aqua10 Ultra Roller Complete 30000Pa LiDAR friegasuelos autovaciado 6400mAh Robot aspirador",
+   "pp_drop": 36,
+   "pp_median": 898.99,
+   "pp_price": 579.0,
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45626822264": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -10317,6 +10371,26 @@
     ]
    }
   },
+  "46082385631": {
+   "ahorro_vs_amazon": 27,
+   "amz_low30": null,
+   "amz_median": 180.92,
+   "amz_price": 165.36,
+   "amz_title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
+   "asin": "B0B6WRPZCM",
+   "disponible": true,
+   "ean": "0810038858722",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "27 % por debajo del habitual en Amazon (180.92)",
+   "name": "Fitbit Versa 4 Platino GPS NFC 6 días +40 deportes 5ATM Smartwatch",
+   "pp_drop": 42,
+   "pp_median": 227.95,
+   "pp_price": 132.95,
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46082385635": {
    "ahorro_vs_amazon": 37,
    "amz_low30": null,
@@ -10607,6 +10681,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46186024150": {
+   "ean": "5055387669482",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Optoma Láser Tiro Corto Full HD 1080p 4200 Lúmenes ANSI Blanco ZH451ST altavoz 15W 29dB Proyector",
+   "pp_drop": 24,
+   "pp_median": 1900.95,
+   "pp_price": 1449.96,
+   "t": "2026-12-24T04:05:34.092633+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Optoma Proyector ZH450ST 4200 LM 1920 x 1080 px",
+     "Optoma Uhz66 4000 Ansi Lumen Dlp Uhd 4k [3840x2160] Compatibilit? 3d Bianco (optoma Uhz66 - DlP-Proj",
+     "Optoma Proyector E9PD7M611EZ1 WXGA 4000 LM"
+    ],
+    "nombre": [
+     "Optoma Photon Go Proiettore a raggio Standard 650 ANSI Lumen DLP 1080p (1920x1080) Nero",
+     "Proyector Optoma Full HD 1920 x 1080 px",
+     "Thomson Sirius PG55B Proyector Láser RGB Inteligente, Tiro Ultra Corto, Full HD 1080p, Google TV, 60"
+    ]
+   }
+  },
   "46186025332": {
    "ahorro_vs_amazon": 6,
    "amz_low30": null,
@@ -10648,26 +10749,6 @@
      "Antenas para vehículos Antena WiFi Doble Banda 2,4/5,8 GHz para enrutador inalámbrico para Cable Ada"
     ]
    }
-  },
-  "46186033855": {
-   "ahorro_vs_amazon": -2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 134.0,
-   "amz_title": "KENWOOD PMR446 PKT-300 ProTalk XLS (PKT-300)",
-   "asin": "B0FHWDV78F",
-   "disponible": true,
-   "ean": "19048242075",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 134.00 frente a 136.95",
-   "name": "Kenwood Electronics ProTalk XLS Negro 9,7km 16 Canales PKT-300 PMR446 Walkie-talkie",
-   "pp_drop": 31,
-   "pp_median": 198.98,
-   "pp_price": 136.95,
-   "t": "2026-12-10T03:20:40.907008+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46186036325": {
    "ean": "8720389056666",
@@ -11292,46 +11373,6 @@
    "t": "2026-12-18T00:20:30.181733+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46239687608": {
-   "ahorro_vs_amazon": -58,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 329.0,
-   "amz_title": "Bowers & Wilkins Px7 S3 Auriculares Over-Ear Bluetooth, Cancelación de Ruido, Sonido Hi-Res, aptX Lossless, 30h Reproducción, 8 Micrófonos, Carga Rápida - Blanc",
-   "asin": "B0F459PXR8",
-   "disponible": true,
-   "ean": "0714346347667",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 329.00 frente a 519.95",
-   "name": "Bowers & Wilkins Px7 S3 Blanco Diadema ANC con micrófono Auriculares",
-   "pp_drop": 24,
-   "pp_median": 681.96,
-   "pp_price": 519.95,
-   "t": "2026-12-10T03:50:31.451705+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46239687609": {
-   "ahorro_vs_amazon": -46,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 349.0,
-   "amz_title": "Bowers & Wilkins Pi8 Auriculares inalámbricos True Wireless con Bluetooth, AptX, cancelación de Ruido Activa (ANC) y micrófonos Integrados - Dove White",
-   "asin": "B0DBRF3KQT",
-   "disponible": true,
-   "ean": "0714346345700",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 349.00 frente a 507.95",
-   "name": "Bowers & Wilkins Pi8 Verde In-Ear TWS ANC Bluetooth 5.4 13,5h IP54 Auriculares inalámbricos",
-   "pp_drop": 24,
-   "pp_median": 668.95,
-   "pp_price": 507.95,
-   "t": "2026-12-10T03:50:31.451705+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46239687760": {
    "ahorro_vs_amazon": null,
@@ -14114,26 +14155,6 @@
     ]
    }
   },
-  "46599144920": {
-   "ahorro_vs_amazon": -19,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 69.99,
-   "amz_title": "Skullcandy Push 720 Open Wireless Open Ear Bluetooth Earbuds, Headphones, Waterproof, Clip-On Lightweight Design, 30 Hours Battery, Wireless Charging Pouch, Mic",
-   "asin": "B0DYH933QN",
-   "disponible": true,
-   "ean": "0810145323786",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 69.99 frente a 82.95",
-   "name": "Auriculares Skullcandy Push 720 Open-Ear Bluetooth 5.3 6h + 24h estuche IP67 Negro/Plata",
-   "pp_drop": 34,
-   "pp_median": 125.95,
-   "pp_price": 82.95,
-   "t": "2026-12-10T03:20:40.907008+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144926": {
    "ahorro_vs_amazon": -22,
    "amz_low30": null,
@@ -15044,14 +15065,14 @@
    }
   }
  },
- "night_at": "2026-12-24T03:20:34.756410+00:00",
+ "night_at": "2026-12-24T04:05:34.092633+00:00",
  "resumen": {
-  "amazon_mas_barato": 10,
-  "dudoso": 1,
-  "no_esta": 33,
-  "oferta_real": 29,
+  "amazon_mas_barato": 11,
+  "dudoso": 0,
+  "no_esta": 29,
+  "oferta_real": 24,
   "pvpr_inflado": 0,
-  "sin_precio": 8
+  "sin_precio": 2
  },
- "updated": "2026-12-24T03:20:34.756410+00:00"
+ "updated": "2026-12-24T04:05:34.092633+00:00"
 }
