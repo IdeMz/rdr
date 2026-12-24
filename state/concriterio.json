@@ -39,7 +39,7 @@
   "Gaming": "2026-12-22T19:01:24.419775+00:00",
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
-  "Herramientas": "2026-12-22T17:01:25.518750+00:00",
+  "Herramientas": "2026-12-24T17:21:06.774815+00:00",
   "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
   "Iluminación": "2026-12-21T08:01:11.677799+00:00",
   "Impresoras": "2026-12-22T18:31:11.409258+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T17:18:08.124473+00:00",
+ "next_at": "2026-12-24T17:48:50.603080+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -101,6 +101,19 @@
    "s": "busqueda",
    "t": "2026-12-16T20:46:27.253857+00:00",
    "title": "Blumat - Mecanismo para riego automático (3 unidades) [Importado de Alemania]",
+   "v": []
+  },
+  "B0001IW8TW": {
+   "c": "Herramientas",
+   "d": 44,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61WCYq5w7zL._AC_UL320_.jpg",
+   "m": 1553,
+   "op": 14.34,
+   "p": 7.97,
+   "s": "busqueda",
+   "t": "2026-12-24T17:21:40.674276+00:00",
+   "title": "STANLEY Sierra de arco con empuñadura de pistola 4 posiciones, 1-15-122",
    "v": []
   },
   "B00075U5IA": {
@@ -4903,19 +4916,6 @@
    "title": "Maleta Cabina,PC 56x37x23cm,39L S Maletas con Candado TSA",
    "v": []
   },
-  "B0H6HBDP94": {
-   "c": "Proyectores",
-   "d": 53,
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/81pJ2uVXmoL._AC_UL320_.jpg",
-   "m": 1103,
-   "op": 359.99,
-   "p": 170.99,
-   "s": "ambas",
-   "t": "2026-12-10T17:01:56.410088+00:00",
-   "title": "Proyector 4K【Netflix Ready/App Integrada】1100ANSI HDR10 20W Dolby Speaker",
-   "v": []
-  },
   "B0H6X11X86": {
    "c": "Climatización",
    "d": 42,
@@ -5620,14 +5620,6 @@
    "t": "2026-12-24T16:50:48.510308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B078RKYRWS": {
-   "t": "2026-12-23T17:15:53.845591+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07QK5JFJN": {
-   "t": "2026-12-23T17:15:53.845591+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
@@ -5656,6 +5648,18 @@
  "renew_day": "2026-12-24",
  "reserve": [
   {
+   "a": "B0853SGR52",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/815DJoZ2ZTL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 69.95,
+   "p": 50.99,
+   "r": 4.6,
+   "t": "2026-12-24T17:21:06.774815+00:00",
+   "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo"
+  },
+  {
    "a": "B09DGPRM22",
    "c": "Cuidado de la piel",
    "e": "🧴",
@@ -5678,18 +5682,6 @@
    "r": 4.7,
    "t": "2026-12-24T14:46:05.787741+00:00",
    "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
-  },
-  {
-   "a": "B0DZ745RCW",
-   "c": "Cargadores y baterías",
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/313H9jLAH8L._AC_UL320_.jpg",
-   "n": 7500,
-   "op": 19.0,
-   "p": 16.99,
-   "r": 4.8,
-   "t": "2026-12-24T14:15:47.483926+00:00",
-   "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
   }
  ],
  "store_skip": {
@@ -5711,6 +5703,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 19
+  "n": 20
  }
 }
