@@ -10589,26 +10589,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46186022871": {
-   "ahorro_vs_amazon": 30,
-   "amz_low30": 111.95,
-   "amz_median": 160.99,
-   "amz_price": 111.95,
-   "amz_title": "Razer Kiyo V2 - cámara Web 4K 30fps Encuadre automático basado en IA, 1080p 60fps, Cubierta integrada, HDR Lente Ultra Gran Angular, Compatible MS Teams, Zoom y",
-   "asin": "B0FK4WK9WF",
-   "disponible": true,
-   "ean": "8887910000526",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 111.95 frente a 111.95",
-   "name": "Razer Kiyo V2 4K Micrófono 60fps USB-C Negro autoenfoque Webcam",
-   "pp_drop": 39,
-   "pp_median": 182.95,
-   "pp_price": 111.95,
-   "t": "2026-12-09T23:20:36.585719+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186023027": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -11543,26 +11523,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46239687762": {
-   "ahorro_vs_amazon": 31,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 79.5,
-   "amz_title": "Jabra Evolve2 30 - Auriculares Monoaurales con Cancelación de Ruido y Tecnología de Llamada de 2 Micrófonos - Certificados para Microsoft Teams - Cable USB-C - ",
-   "asin": "B08V99X5HN",
-   "disponible": true,
-   "ean": "5706991024746",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "31 % por debajo del habitual en Amazon (79.50)",
-   "name": "Jabra Evolve2 30 Mono USB-C Diadema con micrófono Auriculares",
-   "pp_drop": 45,
-   "pp_median": 99.95,
-   "pp_price": 54.95,
-   "t": "2026-12-09T23:50:41.581752+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46247660815": {
    "ean": "6975532171228",
    "lista": "candidates",
@@ -12233,33 +12193,6 @@
    "t": "2026-12-10T14:01:12.355161+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599139253": {
-   "ean": "0840353900349",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Google Pixel Watch 2 41mm 4G 32GB Negro LTE NFC Pagos SpO2 Temperatura Piel",
-   "pp_drop": 35,
-   "pp_median": 273.94,
-   "pp_price": 176.95,
-   "t": "2026-12-09T23:50:41.581752+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Google Pixel Watch 2 - Carcasa de Aluminio, Color Negro Mate"
-    ],
-    "modelo": [
-     "Google Pixel Watch - Reloj inteligente Android con seguimiento de actividad - Reloj de seguimiento d",
-     "Google Pixel Watch 5 (45 mm) - Smartwatch - Pirita Satinada/Oliva, Wi-Fi",
-     "Google Fitbit Charge 6 Pulsera de actividad con 3 meses de suscripción al servicio Google Health Pre"
-    ],
-    "nombre": [
-     "Google Pixel Watch 5 (41 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi",
-     "Google Pixel Watch 5 (41 mm) - Smartwatch - Negro Mate/Obsidianaa, Wi-Fi",
-     "Google Pixel Watch 5 (45 mm) - Smartwatch - Plata Pulida/Correa Gris, Wi-Fi"
-    ]
-   }
   },
   "46599139459": {
    "ean": "0195348154444",
@@ -13329,11 +13262,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1311859 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1833235 bytes; 33 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-23T18:15:51.864551+00:00",
+   "t": "2026-12-24T00:20:31.920151+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14708,26 +14641,6 @@
     ]
    }
   },
-  "46599145050": {
-   "ahorro_vs_amazon": -41,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 246.0,
-   "amz_title": "Jabra Evolve 75 SE Auriculares Inalámbricos Estéreo Bluetooth - Micrófono con Supresor de Ruido y Cancelación Activa de Ruidos (ANC) - Certificado para MS Teams",
-   "asin": "B09Z2Q8Q43",
-   "disponible": true,
-   "ean": "5706991026481",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 246.00 frente a 345.95",
-   "name": "Auriculares Jabra Evolve 75 SE Stereo Diadema Bluetooth 18h Negro",
-   "pp_drop": 31,
-   "pp_median": 499.98,
-   "pp_price": 345.95,
-   "t": "2026-12-09T23:35:35.753175+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599145191": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -14948,26 +14861,6 @@
    "pp_median": 199.0,
    "pp_price": 149.0,
    "t": "2026-12-12T01:20:40.186199+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46789633915": {
-   "ahorro_vs_amazon": -8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 34.99,
-   "amz_title": "Tristar Freidora, 1,5 L, 1000 W, Termostato Regulable hasta 190 °C",
-   "asin": "B00ZCL48SW",
-   "disponible": true,
-   "ean": "8713016002945",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 34.99 frente a 37.95",
-   "name": "TriStar FR-6941 1000W 1,5L Freidora",
-   "pp_drop": 44,
-   "pp_median": 67.95,
-   "pp_price": 37.95,
-   "t": "2026-12-09T23:35:35.753175+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15242,26 +15135,6 @@
    "t": "2026-12-12T00:20:40.565415+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46897584770": {
-   "ahorro_vs_amazon": 20,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 246.28,
-   "amz_title": "HUAWEI WATCH GT 4 46mm Smartwatch, hasta 2 semanas de batería, iOS & Android, gestión de calorías, seguimiento profesional de la salud, SpO2, GPS, versión españ",
-   "asin": "B0CG9N58HW",
-   "disponible": true,
-   "ean": "6942103185588",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (246.28)",
-   "name": "Huawei Watch GT Runner 2 GPS Pulsómetro y SpO2 Titanio",
-   "pp_drop": 34,
-   "pp_median": 299.0,
-   "pp_price": 195.95,
-   "t": "2026-12-09T23:50:41.581752+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46897587255": {
    "ahorro_vs_amazon": -73,
@@ -15638,7 +15511,7 @@
    }
   }
  },
- "night_at": "2026-12-23T23:20:31.187820+00:00",
+ "night_at": "2026-12-24T00:20:31.920151+00:00",
  "resumen": {
   "amazon_mas_barato": 10,
   "dudoso": 1,
@@ -15647,5 +15520,5 @@
   "pvpr_inflado": 0,
   "sin_precio": 8
  },
- "updated": "2026-12-23T23:20:31.187820+00:00"
+ "updated": "2026-12-24T00:20:31.920151+00:00"
 }
