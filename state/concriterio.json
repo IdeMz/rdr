@@ -35,7 +35,7 @@
   "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
   "Fotografía": "2026-12-22T18:31:11.409258+00:00",
   "Freidoras de aire": "2026-12-22T13:01:19.457908+00:00",
-  "Gafas de sol": "2026-12-22T20:01:20.345144+00:00",
+  "Gafas de sol": "2026-12-24T13:45:48.878125+00:00",
   "Gaming": "2026-12-22T19:01:24.419775+00:00",
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T13:44:20.092862+00:00",
+ "next_at": "2026-12-24T14:15:12.672556+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1845,19 +1845,6 @@
    "s": "ofertas",
    "t": "2026-12-12T07:31:27.972384+00:00",
    "title": "OLIGHT RN 120C LED Linterna de Bici Trasera 120 Lúmenes MAX Recargable USB",
-   "v": []
-  },
-  "B08H2G67JK": {
-   "c": "Maquillaje",
-   "d": 36,
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/714EVS7nzXL._AC_UL320_.jpg",
-   "m": 1096,
-   "op": 7.99,
-   "p": 5.14,
-   "s": "ambas",
-   "t": "2026-12-10T13:31:46.262103+00:00",
-   "title": "OULAC Pintalabios Oro Desnudo Brillo Metálico, Brillo 3D de Larga Duración, Barras de Labios de Alta Pigmentación y Cobertura Total, Fórmula Cremosa e Hidratante, Vegan, 4.3 g, (10) Sahara Gold",
    "v": []
   },
   "B08H9ZNPCV": {
@@ -4058,6 +4045,19 @@
    "title": "Martillo perforador rotativo inalámbrico de 21 V, juego de destornilladores inalámbricos sin escobillas con 2 baterías de 2000 mAh, portabrocas de 3/8 pulgadas, par de torsión 21+3",
    "v": []
   },
+  "B0F9F8ST4D": {
+   "c": "Gafas de sol",
+   "d": 15,
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/61gFXAf77pL._AC_UL320_.jpg",
+   "m": 1545,
+   "op": 19.99,
+   "p": 16.99,
+   "s": "busqueda",
+   "t": "2026-12-24T13:47:14.147388+00:00",
+   "title": "Gafas de sol retro polarizadas hexagonales mujer hombre rectangulares de moda con protección UV400 SJ2389",
+   "v": []
+  },
   "B0F9F9T5ZV": {
    "c": "Ciclismo",
    "d": 42,
@@ -5643,6 +5643,18 @@
  "renew_day": "2026-12-24",
  "reserve": [
   {
+   "a": "B0948WWVMX",
+   "c": "Gafas de sol",
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/51CVU1GlDHL._AC_UL320_.jpg",
+   "n": 266,
+   "op": 48.0,
+   "p": 40.64,
+   "r": 4.4,
+   "t": "2026-12-24T13:45:48.878125+00:00",
+   "title": "GF6145"
+  },
+  {
    "a": "B0CRHL62XJ",
    "c": "Cuidado del cabello",
    "e": "💇",
@@ -5686,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 12
+  "n": 13
  }
 }
