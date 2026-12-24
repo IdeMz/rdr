@@ -21,7 +21,7 @@
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
   "Climatización": "2026-12-24T12:05:39.057121+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
-  "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
+  "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
   "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T12:32:28.019202+00:00",
+ "next_at": "2026-12-24T13:00:58.923934+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4019,19 +4019,6 @@
    "title": "Favoto Casco Bicicleta Adulto Unisex - Casco Ligero de Bicicleta de Montaña (MTB) con Triple Capa de Protección, 14 Ventilaciones, Visera Desmontable y Forro Lavable",
    "v": []
   },
-  "B0F6VQBY29": {
-   "c": "Freidoras de aire",
-   "d": 37,
-   "e": "🍟",
-   "img": "https://m.media-amazon.com/images/I/71xAfzsJ5sL._AC_UL320_.jpg",
-   "m": 1094,
-   "op": 94.99,
-   "p": 59.99,
-   "s": "ambas",
-   "t": "2026-12-10T12:31:40.897097+00:00",
-   "title": "Princess Freidora de Aire Slim, 8 L, 2000 W, Ventana de Visualización",
-   "v": []
-  },
   "B0F7RM7JNY": {
    "c": "Gafas de sol",
    "d": 40,
@@ -4667,6 +4654,19 @@
    "s": "busqueda",
    "t": "2026-12-18T07:01:57.341348+00:00",
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
+   "v": []
+  },
+  "B0GWD6R9C1": {
+   "c": "Componentes PC",
+   "d": 23,
+   "e": "🧩",
+   "img": "https://m.media-amazon.com/images/I/712YZypI7nL._AC_UY218_.jpg",
+   "m": 1543,
+   "op": 59.99,
+   "p": 46.28,
+   "s": "ofertas",
+   "t": "2026-12-24T12:38:06.876776+00:00",
+   "title": "LINKChef Picadora Eléctrica 1,5L Vaso de Vidrio, 2 Velocidades, Cuchillas de Acero Inoxidable de 3 Niveles – Mini Procesador de Alimentos para Carne, Verduras, Frutas, Frutos Secos y Comida para Bebé",
    "v": []
   },
   "B0GX1G31S7": {
@@ -5698,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 11
+  "n": 12
  }
 }
