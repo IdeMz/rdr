@@ -10298,11 +10298,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Aluminio Gris Espacial con Correa Deportiva M/L",
-   "pista": "1924301 bytes; 14 a-price; caja de precio; disponibilidad: No disponible.",
+   "pista": "1931969 bytes; 14 a-price; caja de precio; disponibilidad: No disponible.",
    "pp_drop": 29,
    "pp_median": 442.94,
    "pp_price": 313.95,
-   "t": "2026-12-24T04:20:29.281727+00:00",
+   "t": "2026-12-24T10:35:39.610320+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12015,26 +12015,6 @@
    "t": "2026-12-10T18:01:14.851400+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "46599138700": {
-   "ean": "5904238486689",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Garett Kids Essa 48,8 mm 4G Blanco 1,83 pulgadas IPS Llamadas 5 días IP67 Smartwatch",
-   "pp_drop": 62,
-   "pp_median": 265.99,
-   "pp_price": 99.95,
-   "t": "2026-12-10T10:30:54.616452+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "garett Smartwatch Niños Niñas Niños - 1.83″ - Face Unlock - GPS GEO Valla Video Llamada - Essa 4G Az"
-    ],
-    "nombre": [
-     "Garrett - ACE 300i Detector de metales"
-    ]
-   }
   },
   "46599138779": {
    "ahorro_vs_amazon": 2,
@@ -15506,5 +15486,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2026-12-24T10:05:43.508278+00:00"
+ "updated": "2026-12-24T10:35:39.610320+00:00"
 }
