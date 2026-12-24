@@ -10168,7 +10168,7 @@
   "45992962778": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
-   "amz_median": 324.49,
+   "amz_median": null,
    "amz_price": null,
    "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Panta",
    "asin": "B0FQFLQJB1",
@@ -10178,11 +10178,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Apple Watch Series 11 GPS 46mm Aluminio Gris Espacial con Correa Deportiva M/L",
-   "pista": "1941397 bytes; 15 a-price; caja de precio; disponibilidad: No disponible.",
+   "pista": "1965410 bytes; 8 a-price; caja de precio; disponibilidad: No disponible.",
    "pp_drop": 29,
    "pp_median": 442.94,
    "pp_price": 313.95,
-   "t": "2026-12-24T16:50:48.510308+00:00",
+   "t": "2026-12-24T23:05:23.411298+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15154,7 +15154,7 @@
    }
   }
  },
- "night_at": "2026-12-24T06:50:28.555848+00:00",
+ "night_at": "2026-12-24T23:05:23.411298+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
@@ -15163,5 +15163,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-24T21:01:21.343797+00:00"
+ "updated": "2026-12-24T23:05:23.411298+00:00"
 }
