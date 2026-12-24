@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-23T10:35:42.112671+00:00",
   "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
   "Salud": "2026-12-20T07:30:59.764714+00:00",
-  "Seguridad del hogar": "2026-12-22T21:31:26.288854+00:00",
+  "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-24T11:05:43.504475+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T15:49:21.229652+00:00",
+ "next_at": "2026-12-24T16:17:44.110111+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1300,19 +1300,6 @@
    "title": "Hollow Knight",
    "v": []
   },
-  "B07QFZTLG2": {
-   "c": "Zapatillas",
-   "d": 34,
-   "e": "👟",
-   "img": "https://m.media-amazon.com/images/I/81LTzL2KJ-L._AC_UL320_.jpg",
-   "m": 1100,
-   "op": 45.99,
-   "p": 30.39,
-   "s": "ofertas",
-   "t": "2026-12-10T15:31:49.772787+00:00",
-   "title": "Barefoot Zapatillas de Trail Running Minimalistas Zapatillas de Deporte Exterior Interior Zapatos de Deportes Acuaticos,Unisex-Adulto",
-   "v": []
-  },
   "B07R59FHVG": {
    "c": "Almacenamiento",
    "d": 36,
@@ -1975,6 +1962,19 @@
    "s": "ofertas",
    "t": "2026-12-22T09:31:47.956696+00:00",
    "title": "Camiseta Deportiva Manga Corta Hombre , 7XS -2XL - Ligera y Transpirable, Ideal para Todo Tipo de Deporte - Academy IV",
+   "v": []
+  },
+  "B0929TGRZF": {
+   "c": "Seguridad del hogar",
+   "d": 23,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/41AIYEsMuRL._AC_UL320_.jpg",
+   "m": 1550,
+   "op": 309.94,
+   "p": 239.99,
+   "s": "ofertas",
+   "t": "2026-12-24T15:52:09.447056+00:00",
+   "title": "Ring Alarm Kit L",
    "v": []
   },
   "B092R5MCB3": {
@@ -5632,10 +5632,6 @@
    "t": "2026-12-24T11:05:43.504475+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09PV7LM3T": {
-   "t": "2026-12-17T15:31:03.653746+00:00",
-   "why": "descartada a mano"
-  },
   "B0CB6TQ7YG": {
    "t": "2026-12-24T11:36:02.660999+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5707,6 +5703,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 16
+  "n": 17
  }
 }
