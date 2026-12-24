@@ -19,7 +19,7 @@
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
-  "Climatización": "2026-12-22T16:01:23.218825+00:00",
+  "Climatización": "2026-12-24T12:05:39.057121+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
   "Cuidado de la piel": "2026-12-21T18:01:15.063328+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T12:01:22.806850+00:00",
+ "next_at": "2026-12-24T12:32:28.019202+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1743,19 +1743,6 @@
    "title": "Gritin Linterna Frontal LED, [2 Pack] Linterna Cabeza COB Super Brillante",
    "v": []
   },
-  "B08CYCWD7R": {
-   "c": "Bebé",
-   "d": 40,
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/81MtWMOetXL._AC_UL320_.jpg",
-   "m": 1093,
-   "op": 47.99,
-   "p": 28.87,
-   "s": "ofertas",
-   "t": "2026-12-10T12:01:52.985567+00:00",
-   "title": "Huggies Extra Care Pañales para Recién Nacido con diseños Disney Talla 2 (3-6 kg) 160 pañales, con almohadillas suaves y 2 zonas absorbentes",
-   "v": []
-  },
   "B08F7FFRSP": {
    "c": "Afeitado y depilación",
    "d": 41,
@@ -2651,6 +2638,19 @@
    "s": "ofertas",
    "t": "2026-12-13T21:01:42.591956+00:00",
    "title": "UGREEN Revodok 105 Hub USB C 5 en 1 Adaptador de USB-C a HDMI",
+   "v": []
+  },
+  "B0BRNJY3YH": {
+   "c": "Climatización",
+   "d": 37,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/61jHmGxwXIL._AC_UL320_.jpg",
+   "m": 1542,
+   "op": 49.99,
+   "p": 31.39,
+   "s": "busqueda",
+   "t": "2026-12-24T12:06:17.623811+00:00",
+   "title": "briebe Radiador Convector Eléctrico Aire Caliente, Regulador de Temperatura, Termostato Para Bajo Consumo, Silencioso, Portátil, Asas de Transporte, 3 Niveles Potencia 750W, 1250W, 2000W (Blanco)",
    "v": []
   },
   "B0BRZYCWKP": {
@@ -5698,6 +5698,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 10
+  "n": 11
  }
 }
