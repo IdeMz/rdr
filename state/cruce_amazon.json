@@ -10624,26 +10624,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46165550597": {
-   "ahorro_vs_amazon": 1,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 229.0,
-   "amz_title": "Samsung Altavoz HW-LS60D/ZF Bluetooth y Q-Symphony",
-   "asin": "B0CXY22YM4",
-   "disponible": true,
-   "ean": "8806095465173",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 229.00 frente a 226.95",
-   "name": "Samsung Music Frame HW-LS60D Dolby Atmos 2.0 Negro WiFi Altavoz Bluetooth 5.2",
-   "pp_drop": 27,
-   "pp_median": 310.99,
-   "pp_price": 226.95,
-   "t": "2026-12-10T20:35:34.657198+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186022691": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11724,11 +11704,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2143726 bytes; 20 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2138752 bytes; 16 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 293.95,
    "pp_price": 235.95,
-   "t": "2026-12-24T14:49:57.254974+00:00",
+   "t": "2026-12-24T21:01:21.343797+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15183,5 +15163,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-24T20:31:26.338363+00:00"
+ "updated": "2026-12-24T21:01:21.343797+00:00"
 }
