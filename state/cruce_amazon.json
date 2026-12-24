@@ -5199,6 +5199,13 @@
     ]
    }
   },
+  "6939554905100": {
+   "a": "B0CW5JZ9V3",
+   "t": "2026-12-24T04:20:29.281727+00:00",
+   "title": "Dahua Monitor 22\" DHI-LM22-B201S-B3-V FHD VGA HDMI 75HZ Speaker",
+   "v": 3,
+   "via": "modelo"
+  },
   "6939554921513": {
    "a": "B0GWDT895J",
    "t": "2026-12-18T06:50:27.407682+00:00",
@@ -9110,22 +9117,22 @@
    }
   },
   "45243451548": {
-   "ahorro_vs_amazon": 54,
+   "ahorro_vs_amazon": 50,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 282.99,
+   "amz_price": 262.99,
    "amz_title": "COSORI Twinfry Chef Edition Freidora de Aire WiFi 10L Dual Basket + Tenacilla de Silicona",
    "asin": "B0DF3B3NGL",
    "disponible": true,
    "ean": "0810123673285",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "54 % por debajo del habitual en Amazon (282.99)",
+   "motivo": "50 % por debajo del habitual en Amazon (262.99)",
    "name": "Cosori Dual Blaze TwinFry Chef Edition 2800W 10 L Negro 9 programas WiFi Freidora de aire",
    "pp_drop": 34,
    "pp_median": 196.95,
    "pp_price": 130.95,
-   "t": "2026-12-22T04:05:26.449816+00:00",
+   "t": "2026-12-24T04:20:29.281727+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10121,6 +10128,27 @@
    "t": "2026-12-21T04:50:28.272289+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45992962778": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": 324.49,
+   "amz_price": null,
+   "amz_title": "Apple Watch Series 11 GPS con Caja de Aluminio en Gris Espacial de 46 mm y Correa Deportiva Negra-Talla M/L.Calidad del Sueño,monitores de entreno y Salud,Panta",
+   "asin": "B0FQFLQJB1",
+   "disponible": false,
+   "ean": "195950463330",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Apple Watch Series 11 GPS 46mm Aluminio Gris Espacial con Correa Deportiva M/L",
+   "pista": "1924301 bytes; 14 a-price; caja de precio; disponibilidad: No disponible.",
+   "pp_drop": 29,
+   "pp_median": 442.94,
+   "pp_price": 313.95,
+   "t": "2026-12-24T04:20:29.281727+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "45992962794": {
    "ahorro_vs_amazon": 2,
@@ -12426,6 +12454,26 @@
    "pp_median": 163.96,
    "pp_price": 109.95,
    "t": "2026-12-18T04:50:45.383875+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140346": {
+   "ahorro_vs_amazon": 17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 107.73,
+   "amz_title": "Dahua Monitor 22\" DHI-LM22-B201S-B3-V FHD VGA HDMI 75HZ Speaker",
+   "asin": "B0CW5JZ9V3",
+   "disponible": true,
+   "ean": "6939554905100",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "17 % por debajo del habitual en Amazon (107.73)",
+   "name": "Monitor Dahua Technology 21.5 pulgadas Full HD IPS 100Hz 5ms Gris DHI-LM22-C201P",
+   "pp_drop": 36,
+   "pp_median": 140.95,
+   "pp_price": 89.95,
+   "t": "2026-12-24T04:20:29.281727+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15065,14 +15113,14 @@
    }
   }
  },
- "night_at": "2026-12-24T04:05:34.092633+00:00",
+ "night_at": "2026-12-24T04:20:29.281727+00:00",
  "resumen": {
   "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 29,
-  "oferta_real": 24,
+  "oferta_real": 25,
   "pvpr_inflado": 0,
-  "sin_precio": 2
+  "sin_precio": 3
  },
- "updated": "2026-12-24T04:05:34.092633+00:00"
+ "updated": "2026-12-24T04:20:29.281727+00:00"
 }
