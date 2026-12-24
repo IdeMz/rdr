@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-18T15:46:06.174051+00:00",
   "Herramientas": "2026-12-24T17:21:06.774815+00:00",
   "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
-  "Iluminación": "2026-12-21T08:01:11.677799+00:00",
+  "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-22T18:31:11.409258+00:00",
   "Instrumentos musicales": "2026-12-22T12:01:21.242743+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T17:48:50.603080+00:00",
+ "next_at": "2026-12-24T18:20:09.391969+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2094,6 +2094,19 @@
    "title": "Gourmet Revelations Mousse con Salsa Pollo comida húmeda gato 24x57 g",
    "v": []
   },
+  "B098FJ6LXB": {
+   "c": "Iluminación",
+   "d": 32,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/61kTFvbDpkL._AC_UL320_.jpg",
+   "m": 1554,
+   "op": 24.99,
+   "p": 16.99,
+   "s": "busqueda",
+   "t": "2026-12-24T17:51:35.668744+00:00",
+   "title": "Tapo L900-5 - Tira LED Inteligente WiFi, Multicolor RGB, Control App/Voz",
+   "v": []
+  },
   "B09B2R276Z": {
    "c": "Altavoces",
    "d": 46,
@@ -3770,19 +3783,6 @@
    "s": "ambas",
    "t": "2026-12-15T17:31:26.078001+00:00",
    "title": "Anker Zolo 240W Cable USB C Carga Rapida, [1,8m+1,8m] 2Pack PD 3.1, Nylon",
-   "v": []
-  },
-  "B0DXQ27X44": {
-   "c": "Televisores",
-   "d": 29,
-   "e": "📺",
-   "img": "https://m.media-amazon.com/images/I/71zI94qN0eL._AC_UL320_.jpg",
-   "m": 1104,
-   "op": 849.0,
-   "p": 599.0,
-   "s": "ambas",
-   "t": "2026-12-10T17:31:29.784502+00:00",
-   "title": "TCL 65Q6C 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV, Google TV",
    "v": []
   },
   "B0DZCJCKHV": {
@@ -5639,14 +5639,22 @@
   "B0DDCQ72W6": {
    "t": "2026-12-24T07:06:48.133640+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DHSD9VPK": {
-   "t": "2026-12-23T17:45:54.855481+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-24",
  "reserve": [
+  {
+   "a": "B0FW4FDVLK",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/610NE4NArIL._AC_UL320_.jpg",
+   "n": 402,
+   "op": 349.99,
+   "p": 250.4,
+   "r": 4.6,
+   "t": "2026-12-24T17:51:01.569314+00:00",
+   "title": "Philips Hue OmniGlow Tira de Luces Inteligentes MicroLEDs, 10m, 4500lm"
+  },
   {
    "a": "B0853SGR52",
    "c": "Herramientas",
@@ -5670,18 +5678,6 @@
    "r": 4.7,
    "t": "2026-12-24T16:50:48.510308+00:00",
    "title": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50 PA++++ (50 ml)"
-  },
-  {
-   "a": "B0CZXYV8GT",
-   "c": "eReaders",
-   "e": "📖",
-   "img": "https://m.media-amazon.com/images/I/61DMtK4OPLL._AC_UL320_.jpg",
-   "n": 3400,
-   "op": 169.0,
-   "p": 149.0,
-   "r": 4.7,
-   "t": "2026-12-24T14:46:05.787741+00:00",
-   "title": "Kobo Clara BW | eReader | Pantalla táctil antirreflejos de 6” con ComfortLight Pro | Opción de Modo Oscuro | Audiolibros | Resistente al Agua | 16 GB de Almacenamiento | Negro"
   }
  ],
  "store_skip": {
@@ -5703,6 +5699,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 20
+  "n": 21
  }
 }
