@@ -11395,26 +11395,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239686444": {
-   "ahorro_vs_amazon": -76,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 200.86,
-   "amz_title": "Oura Ring Gen3 Heritage - Talla 9, Black | Anillo Que monitoriza el sueño, la FC y el estrés - hasta 7 días de autonomía - Compatible con iOS y Android - Averig",
-   "asin": "B0CSRMX74G",
-   "disponible": true,
-   "ean": "6975377556303",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 200.86 frente a 352.94",
-   "name": "Ringconn Gen3 Cepillado Talla 13 Oro Rosa Bluetooth Anillo inteligente",
-   "pp_drop": 25,
-   "pp_median": 472.95,
-   "pp_price": 352.94,
-   "t": "2026-12-10T19:01:18.970917+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239687438": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -14381,26 +14361,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46693747133": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 199.0,
-   "amz_title": "Bose SoundLink Home Altavoz, Altavoz Bluetooth de Estantería Portátil e Inalámbrico, hasta 9 Horas de Batería, Madera cálida",
-   "asin": "B0FJY8R169",
-   "disponible": true,
-   "ean": "17817856560",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "antes 249.00 en PowerPlanet, pero en Amazon suele estar a 199.00",
-   "name": "Altavoz portátil Bose SoundLink Home 9h Bluetooth 5.3 Plata",
-   "pp_drop": 27,
-   "pp_median": 249.0,
-   "pp_price": 182.95,
-   "t": "2026-12-10T19:01:18.970917+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46693747540": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -15212,25 +15172,24 @@
    "veredicto": "oferta_real"
   },
   "47154705869": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -483,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 14.75,
    "amz_title": "LEGO Star Wars Luke Skywalker Pilot Minifigure Desde 75301 (Embolsado)",
    "asin": "B08XWCH2F4",
    "disponible": true,
    "ean": "5702018345313",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 14.75 frente a 85.95",
    "name": "Minifigura Grande LEGO Star Wars Luke Skywalker 75482",
-   "pista": "1228982 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 27,
    "pp_median": 117.95,
    "pp_price": 85.95,
-   "t": "2026-12-24T12:35:42.881820+00:00",
+   "t": "2026-12-24T19:01:20.701926+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "47154706219": {
    "ean": "5702018345528",
@@ -15257,12 +15216,12 @@
  },
  "night_at": "2026-12-24T06:50:28.555848+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 0,
   "no_esta": 32,
   "oferta_real": 27,
   "pvpr_inflado": 1,
-  "sin_precio": 7
+  "sin_precio": 6
  },
- "updated": "2026-12-24T18:31:07.253122+00:00"
+ "updated": "2026-12-24T19:01:20.701926+00:00"
 }
