@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T19:29:10.060552+00:00",
+ "next_at": "2026-12-24T19:58:51.868659+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3707,19 +3707,6 @@
    "title": "Cargador USB C de 20 W, 2 Paquetes de Enchufe USB C, Cargador rápido con 2 x 2 m, Cable USBC, Cargador USB rápido para iPhone17 16 15 Plus Pro MAX Samsung Galaxy iPad Huawei Xiaomi, Toma USBC",
    "v": []
   },
-  "B0DS2B3P2B": {
-   "c": "Fotografía",
-   "d": 22,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/61OsUXKhWZL._AC_UL320_.jpg",
-   "m": 1107,
-   "op": 229.0,
-   "p": 179.0,
-   "s": "ofertas",
-   "t": "2026-12-10T19:02:11.037049+00:00",
-   "title": "Pack Essential dji Osmo Action 4, cámara de acción 4K/120 fps",
-   "v": []
-  },
   "B0DSWJBFM2": {
    "c": "Videojuegos",
    "d": 39,
@@ -5489,6 +5476,21 @@
    "u": "https://www.awin1.com/pclick.php?p=45154019882&a=3134713&m=77138",
    "v": []
   },
+  "pp:45368123686": {
+   "auto": true,
+   "c": "",
+   "d": 58,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/products/106571/withings-sleep-analyzer-principal_l.webp",
+   "m": 1557,
+   "op": 255.99,
+   "p": 107.99,
+   "st": "POWERPLANET",
+   "t": "2026-12-24T19:31:07.686724+00:00",
+   "title": "Withings Sleep Analyzer WiFi Bluetooth Monitor de sueño",
+   "u": "https://www.awin1.com/pclick.php?p=45368123686&a=3134713&m=77138",
+   "v": []
+  },
   "pp:45423057239": {
    "auto": true,
    "c": "",
@@ -5612,10 +5614,6 @@
  },
  "problem": {},
  "rejected": {
-  "8883707206": {
-   "t": "2026-12-23T19:15:49.973225+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00KYOVRLS": {
    "t": "2026-12-24T16:50:48.510308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5681,6 +5679,7 @@
   }
  ],
  "store_skip": {
+  "pp:45243451548": "2026-12-24T19:31:07.686724+00:00",
   "pp:46082385631": "2026-12-24T07:35:42.464476+00:00",
   "pp:46186024135": "2026-12-24T18:31:07.253122+00:00",
   "pp:46239685052": "2026-12-24T07:35:42.464476+00:00",
@@ -5696,6 +5695,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 23
+  "n": 24
  }
 }
