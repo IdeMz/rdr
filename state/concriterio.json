@@ -18,7 +18,7 @@
   "Café y cápsulas": "2026-12-21T21:15:52.409313+00:00",
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
   "Cargadores y baterías": "2026-12-22T13:01:19.457908+00:00",
-  "Ciclismo": "2026-12-21T19:45:48.276940+00:00",
+  "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
   "Climatización": "2026-12-22T16:01:23.218825+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-22T14:01:25.593206+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T08:04:43.033197+00:00",
+ "next_at": "2026-12-24T08:34:08.124278+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1690,19 +1690,6 @@
    "title": "Camiseta Train All Day Essentials Solid Cat Hombre",
    "v": []
   },
-  "B08CBJCQ39": {
-   "c": "Cafeteras",
-   "d": 38,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/61bIqkKjShL._AC_UL320_.jpg",
-   "m": 1086,
-   "op": 669.99,
-   "p": 415.06,
-   "s": "ofertas",
-   "t": "2026-12-10T08:01:55.065333+00:00",
-   "title": "Philips 5400 Cafetera Superautomática LatteGo, 12 bebidas, Negro",
-   "v": []
-  },
   "B08CXZBGPB": {
    "c": "Camping y montaña",
    "d": 27,
@@ -2221,6 +2208,19 @@
    "s": "ofertas",
    "t": "2026-12-19T15:52:18.697217+00:00",
    "title": "Amig - Escalera Plegable - 8 Peldaños para Uso Doméstico - Carga Máxima 150 kg - Peldaños 28x8 cm - Plataforma 25x25x28 cm - Aluminio",
+   "v": []
+  },
+  "B09H5MT5GG": {
+   "c": "Ciclismo",
+   "d": 41,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/719WFDqR3jL._AC_UL320_.jpg",
+   "m": 1535,
+   "op": 19.99,
+   "p": 11.75,
+   "s": "busqueda",
+   "t": "2026-12-24T08:06:15.265866+00:00",
+   "title": "Luces Bicicleta Delantera Y Trasera, Luz Bicicleta Recargable USB",
    "v": []
   },
   "B09LLRNGSD": {
@@ -5681,7 +5681,20 @@
   }
  },
  "renew_day": "2026-12-24",
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0BXRCKKYB",
+   "c": "Ciclismo",
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/61le3RX6xSL._AC_UL320_.jpg",
+   "n": 6600,
+   "op": 18.99,
+   "p": 14.65,
+   "r": 4.6,
+   "t": "2026-12-24T08:05:38.686090+00:00",
+   "title": "Glangeh Luz Bicicleta Ultrafina y Ligera, 4+6 Modos y Resistente IP65"
+  }
+ ],
  "store_skip": {
   "pp:45243451548": "2026-12-23T14:45:54.825927+00:00",
   "pp:45956991428": "2026-12-23T08:35:42.174298+00:00",
@@ -5701,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 2
+  "n": 3
  }
 }
