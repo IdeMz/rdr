@@ -32,7 +32,7 @@
   "Domótica": "2026-12-23T14:45:54.825927+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
   "Drones": "2026-12-23T08:05:44.764714+00:00",
-  "Fitness en casa": "2026-12-22T17:31:12.327958+00:00",
+  "Fitness en casa": "2026-12-24T20:01:11.788151+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
   "Gafas de sol": "2026-12-24T13:45:48.878125+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T19:58:51.868659+00:00",
+ "next_at": "2026-12-24T20:31:02.975569+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2066,19 +2066,6 @@
    "s": "ofertas",
    "t": "2026-12-21T21:46:18.902133+00:00",
    "title": "Linenspa Edredón nórdico de microfibra – relleno nórdico 4 estaciones – ultra suave – Edredon Cama 90 (155 x 220 cm), Blanco",
-   "v": []
-  },
-  "B097JSTC99": {
-   "c": "Afeitado y depilación",
-   "d": 52,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/710G19bOTKL._AC_UL320_.jpg",
-   "m": 1109,
-   "op": 54.99,
-   "p": 26.59,
-   "s": "ambas",
-   "t": "2026-12-10T19:34:59.720151+00:00",
-   "title": "GilletteLabs Cuchillas de Afeitar Hombre, Pack de 9",
    "v": []
   },
   "B097PKT683": {
@@ -4955,19 +4942,6 @@
    "title": "ROBOTIME Estación de radar de espacio aéreo, rompecabezas mecánico 3D con",
    "v": []
   },
-  "B0H87PQQ73": {
-   "c": "Fitness en casa",
-   "d": 44,
-   "e": "🏋️",
-   "img": "https://m.media-amazon.com/images/I/81z6xNdlFfL._AC_UL320_.jpg",
-   "m": 1108,
-   "op": 339.99,
-   "p": 188.99,
-   "s": "ambas",
-   "t": "2026-12-10T19:31:18.516097+00:00",
-   "title": "2026 Mejorar Burever Bicicleta Estática con Pantalla LCD Táctil, Objetivos Personalizables, Bici Estática con Soporte para Mancuernas y Portavasos, Volante 15 KG, MAX 170KG",
-   "v": []
-  },
   "B0H9LMXD4M": {
    "c": "Drones",
    "d": 38,
@@ -4979,6 +4953,19 @@
    "s": "ambas",
    "t": "2026-12-15T15:33:46.897840+00:00",
    "title": "Drones con Camara 1080P Adultos, Dron para Adultos/Niños 1080P Quadcopter RC Drones Plegable, Aterriza con Un Clic, 3D Flip. Regalos para Niñas/Niños",
+   "v": []
+  },
+  "B0H9S37BK8": {
+   "c": "Fitness en casa",
+   "d": 46,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/61-SixabolL._AC_UL320_.jpg",
+   "m": 1558,
+   "op": 369.99,
+   "p": 199.49,
+   "s": "ambas",
+   "t": "2026-12-24T20:03:15.241770+00:00",
+   "title": "1%-6%-12% Inclinación Cinta de Correr Plegable, 6 en 1 Cinta de Correr, 115 CM Pasamanos Telescópicos Ajustables (95°-105°), 2.5HP Walking Pad para Hogar/Oficina, 12KM/H, Pantalla LED, Remoto, App",
    "v": []
   },
   "B0H9SLT9WH": {
@@ -5637,6 +5624,10 @@
   "B0DDCQ72W6": {
    "t": "2026-12-24T07:06:48.133640+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FW4MSVX3": {
+   "t": "2026-12-24T20:01:11.788151+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-24",
@@ -5664,18 +5655,6 @@
    "r": 4.6,
    "t": "2026-12-24T17:21:06.774815+00:00",
    "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo"
-  },
-  {
-   "a": "B09DGPRM22",
-   "c": "Cuidado de la piel",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/51Rk6BDZDsL._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 17.46,
-   "p": 14.53,
-   "r": 4.7,
-   "t": "2026-12-24T16:50:48.510308+00:00",
-   "title": "ROUND LAB Birch Juice Moisturizing Sunscreen SPF50 PA++++ (50 ml)"
   }
  ],
  "store_skip": {
@@ -5695,6 +5674,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 24
+  "n": 25
  }
 }

@@ -8738,26 +8738,6 @@
     ]
    }
   },
-  "39140584518": {
-   "ahorro_vs_amazon": -6,
-   "amz_low30": null,
-   "amz_median": 46.06,
-   "amz_price": 43.98,
-   "amz_title": "VTech - Kidizoom Smartwatch MAX Rojo, Reloj Inteligente para niños, Doble cámara de Fotos, vídeos, Juegos, Pantalla táctil Horizontal, Versión ESP",
-   "asin": "B0CWVN23SP",
-   "disponible": true,
-   "ean": "3417765316272",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 43.98 frente a 48.94",
-   "name": "Vtech KidiZoom MAX Rojo 1,69 pulgadas Smartwatch",
-   "pp_drop": 36,
-   "pp_median": 76.96,
-   "pp_price": 48.94,
-   "t": "2026-12-10T19:30:30.271880+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "39147029473": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -10702,26 +10682,6 @@
    "pp_median": 300.95,
    "pp_price": 211.96,
    "t": "2026-12-12T15:45:46.472520+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "46186023051": {
-   "ahorro_vs_amazon": 58,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 130.4,
-   "amz_title": "darkFlash DH360D V1.2 - Enfriador líquido todo en uno para CPU con pantalla, monitoreo de CPU, sincronización ARGB, ventiladores PWM de 360 mm AIO, radiador de ",
-   "asin": "B0DRRVYJBT",
-   "disponible": true,
-   "ean": "4711527002151",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "58 % por debajo del habitual en Amazon (130.40)",
-   "name": "Darkflash 3x120mm 360mm Blanco DH360D Refrigeración líquida",
-   "pp_drop": 35,
-   "pp_median": 83.95,
-   "pp_price": 54.95,
-   "t": "2026-12-10T19:34:23.311836+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13050,11 +13010,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1318380 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1323303 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-24T13:15:54.883798+00:00",
+   "t": "2026-12-24T20:01:11.788151+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15223,5 +15183,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-24T19:01:20.701926+00:00"
+ "updated": "2026-12-24T20:01:11.788151+00:00"
 }
