@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-22T21:31:26.288854+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
-  "Suplementos": "2026-12-22T20:31:27.276173+00:00",
+  "Suplementos": "2026-12-24T11:05:43.504475+00:00",
   "Tablets": "2026-12-23T15:50:56.458038+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T11:01:34.976272+00:00",
+ "next_at": "2026-12-24T11:31:59.462250+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -192,6 +192,19 @@
    "s": "ofertas",
    "t": "2026-12-13T13:36:12.823432+00:00",
    "title": "Crew Single Billetera",
+   "v": []
+  },
+  "B000Z919TM": {
+   "c": "Suplementos",
+   "d": 24,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71dyoAj5NLL._AC_UL320_.jpg",
+   "m": 1540,
+   "op": 33.9,
+   "p": 25.89,
+   "s": "busqueda",
+   "t": "2026-12-24T11:06:37.664068+00:00",
+   "title": "Solgar Omega 3 Triple Concentración | Con EPA y DHA | 50 Cápsulas",
    "v": []
   },
   "B001LA57ZQ": {
@@ -5313,21 +5326,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4SVA6V3",
    "v": []
   },
-  "ae:1005012438588627": {
-   "auto": true,
-   "c": "",
-   "d": 14,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se5135e162e2e4c41a0d3890a9a69e01c9.jpg",
-   "m": 1091,
-   "op": 33.14,
-   "p": 28.47,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-10T11:01:14.832504+00:00",
-   "title": "Dispensador automático de jabón inductivo, dispensador de jabón inteligente para lavado de manos con espuma, dispensador de alcohol en aerosol",
-   "u": "https://s.click.aliexpress.com/e/_c3E1Ggjn",
-   "v": []
-  },
   "ae:1005012588749803": {
    "auto": true,
    "c": "",
@@ -5617,8 +5615,8 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
-  "B08LYSBQP4": {
-   "t": "2026-12-23T10:35:42.112671+00:00",
+  "B085S6LY3V": {
+   "t": "2026-12-24T11:05:43.504475+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09PV7LM3T": {
@@ -5636,14 +5634,22 @@
   "B0DHSD9VPK": {
    "t": "2026-12-23T17:45:54.855481+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DNLNSXJZ": {
-   "t": "2026-12-23T11:05:42.874556+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-24",
  "reserve": [
+  {
+   "a": "B09KY59CFP",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/711YNjNegBL._AC_UL320_.jpg",
+   "n": 55,
+   "op": 17.99,
+   "p": 14.35,
+   "r": 4.3,
+   "t": "2026-12-24T11:05:43.504475+00:00",
+   "title": "Calcio + Magnesio | Vitaminas D3 y K2 | 90 Cápsulas Veganas"
+  },
   {
    "a": "B0GPDRTBFQ",
    "c": "Móviles",
@@ -5667,18 +5673,6 @@
    "r": 4.3,
    "t": "2026-12-24T08:35:41.813370+00:00",
    "title": "Fundas para Tarjetas de Crédito para Hombre, Tarjetero Metalico Automatico Porta Tarjeta de Cartera Aluminio Tarjetero Hombre RFID, Marina"
-  },
-  {
-   "a": "B0BXRCKKYB",
-   "c": "Ciclismo",
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/61le3RX6xSL._AC_UL320_.jpg",
-   "n": 6600,
-   "op": 18.99,
-   "p": 14.65,
-   "r": 4.6,
-   "t": "2026-12-24T08:05:38.686090+00:00",
-   "title": "Glangeh Luz Bicicleta Ultrafina y Ligera, 4+6 Modos y Resistente IP65"
   }
  ],
  "store_skip": {
@@ -5700,6 +5694,6 @@
  },
  "x_copy": {
   "day": "2026-12-24",
-  "n": 8
+  "n": 9
  }
 }
