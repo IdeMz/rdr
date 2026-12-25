@@ -8,7 +8,7 @@
   "Altavoces": "2026-12-25T16:25:35.802150+00:00",
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
   "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
-  "Auriculares": "2026-12-21T12:01:18.508798+00:00",
+  "Auriculares": "2026-12-25T19:01:16.812164+00:00",
   "Barras de sonido": "2026-12-23T21:45:50.803220+00:00",
   "Baño": "2026-12-23T12:31:10.166404+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T18:58:18.201608+00:00",
+ "next_at": "2026-12-25T19:30:04.192618+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -114,19 +114,6 @@
    "s": "busqueda",
    "t": "2026-12-24T17:21:40.674276+00:00",
    "title": "STANLEY Sierra de arco con empuñadura de pistola 4 posiciones, 1-15-122",
-   "v": []
-  },
-  "B00075U5IA": {
-   "c": "Relojes",
-   "d": 38,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/71wI9zQZ8fL._AC_UL320_.jpg",
-   "m": 1139,
-   "op": 129.0,
-   "p": 80.31,
-   "s": "ofertas",
-   "t": "2026-12-11T18:32:37.571357+00:00",
-   "title": "Pro Diver - Scuba 0073 Men's Quartz Watch - 48 mm",
    "v": []
   },
   "B000CCZ7ZE": {
@@ -3173,6 +3160,19 @@
    "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
    "v": []
   },
+  "B0CYFSQPJH": {
+   "c": "Auriculares",
+   "d": 29,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/51DryLrEKpL._AC_UL320_.jpg",
+   "m": 1587,
+   "op": 139.0,
+   "p": 99.0,
+   "s": "busqueda",
+   "t": "2026-12-25T19:01:52.764247+00:00",
+   "title": "SHOKZ OpenRun Auriculares Conducción Ósea Open-Ear Bluetooth 5.1,IP67,Negro",
+   "v": []
+  },
   "B0CYT2KL98": {
    "c": "Almacenamiento",
    "d": 27,
@@ -5732,6 +5732,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 23
+  "n": 24
  }
 }
