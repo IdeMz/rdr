@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
   "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
-  "Cámaras de seguridad": "2026-12-23T08:35:42.174298+00:00",
+  "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
   "Decoración navideña": "2026-12-23T11:31:07.057020+00:00",
   "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
   "Despensa": "2026-12-24T09:05:43.846961+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T08:58:41.284054+00:00",
+ "next_at": "2026-12-25T09:27:51.096914+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2692,19 +2692,6 @@
    "title": "Athlyt - Par de Mancuernas de Neopreno",
    "v": []
   },
-  "B0BZ949HW8": {
-   "c": "Droguería",
-   "d": 44,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61VYRRPH7sL._AC_UL320_.jpg",
-   "m": 1118,
-   "op": 17.81,
-   "p": 10.06,
-   "s": "ambas",
-   "t": "2026-12-11T08:31:47.177402+00:00",
-   "title": "Dixan Gel Total 4 en 1, Detergente Lavadora Líquido para Ropa Blanca, 85D",
-   "v": []
-  },
   "B0BZD3BMZL": {
    "c": "Componentes PC",
    "d": 26,
@@ -3171,6 +3158,19 @@
    "s": "ofertas",
    "t": "2026-12-16T21:16:32.419973+00:00",
    "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris",
+   "v": []
+  },
+  "B0CVVTB2SB": {
+   "c": "Cámaras de seguridad",
+   "d": 30,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/51ezRauxMFL._AC_UY218_.jpg",
+   "m": 1568,
+   "op": 39.99,
+   "p": 28.0,
+   "s": "ofertas",
+   "t": "2026-12-25T09:02:00.158228+00:00",
+   "title": "Anker eufy Indoor CAM C220 Camara vigilancia WiFi Interior 2K",
    "v": []
   },
   "B0CX23H3G6": {
@@ -5673,6 +5673,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0D2XQV692",
+   "c": "Cámaras de seguridad",
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/51e16ZCkFHL._AC_UY218_.jpg",
+   "n": 381,
+   "op": 159.99,
+   "p": 135.99,
+   "r": 4.3,
+   "t": "2026-12-25T09:01:22.934307+00:00",
+   "title": "Reolink Cámara PoE IP 4K 8MP de Doble Lente de 180°, IK10, IP67, Duo 2V PoE"
+  },
+  {
    "a": "B0D261NDPV",
    "c": "Accesorios de coche",
    "e": "🚗",
@@ -5721,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 4
+  "n": 5
  }
 }

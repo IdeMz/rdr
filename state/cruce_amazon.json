@@ -8816,19 +8816,19 @@
    "ahorro_vs_amazon": 14,
    "amz_low30": null,
    "amz_median": 395.23,
-   "amz_price": 328.39,
+   "amz_price": 337.87,
    "amz_title": "ASUS ROG Strix X870-F Gaming WiFi - Placa Base AMD ATX, 16+2+2 etapas de Potencia, DDR5, 4X M.2, PCIe 5.0 Compatible con GPU de última generación, WiFi 7, USB 1",
    "asin": "B0DGQ91QLK",
    "disponible": true,
    "ean": "4711387732045",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 328.39 frente a 340.95",
+   "motivo": "Amazon 337.87 frente a 340.95",
    "name": "ASUS ROG STRIX X870-F GAMING WiFi Zócalo AM5 ATX 2,5G Ethernet 4 ranuras M.2 Placa base",
    "pp_drop": 21,
    "pp_median": 432.95,
    "pp_price": 340.95,
-   "t": "2026-12-23T08:35:42.174298+00:00",
+   "t": "2026-12-25T09:01:22.934307+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -10741,27 +10741,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46186022691": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Microcadena Kenwood M-918DAB - Sistema Home Audio - Mini Equipo de musica para casa",
-   "asin": "B07JPKJ39S",
-   "disponible": true,
-   "ean": "19048229540",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Kenwood M-918DAB-H Negro 2×50W Bluetooth Sistema micro Hi-Fi",
-   "pista": "1375411 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 31,
-   "pp_median": 231.94,
-   "pp_price": 158.95,
-   "t": "2026-12-11T09:01:09.150176+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46186023027": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -11321,11 +11300,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Braun Series 7 seco y mojado 72-C7200cc Dorado 60 min Afeitadora eléctrica",
-   "pista": "1827063 bytes; 23 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1838023 bytes; 24 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 219.95,
    "pp_price": 165.0,
-   "t": "2026-12-25T02:35:28.066052+00:00",
+   "t": "2026-12-25T09:01:22.934307+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15440,5 +15419,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-25T08:31:03.956241+00:00"
+ "updated": "2026-12-25T09:01:22.934307+00:00"
 }
