@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-23T17:15:53.845591+00:00",
   "Papelería y manualidades": "2026-12-23T19:15:49.973225+00:00",
   "Patinetes": "2026-12-22T19:01:24.419775+00:00",
-  "Pequeño electrodoméstico": "2026-12-23T07:33:21.185371+00:00",
+  "Pequeño electrodoméstico": "2026-12-25T07:31:09.980520+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T07:29:53.479930+00:00",
+ "next_at": "2026-12-25T07:57:58.934610+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -608,6 +608,19 @@
    "s": "ambas",
    "t": "2026-12-21T16:31:50.555147+00:00",
    "title": "suptek Soporte de Pared para TV y Monitor, Brazo Articulado de 15 a 32 Pulgadas y hasta 13 kg, Giro e Inclinación, VESA 75x75/100x100 mm - MA2720",
+   "v": []
+  },
+  "B00XVN7T70": {
+   "c": "Pequeño electrodoméstico",
+   "d": 42,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/71dG04HyxRL._AC_UL320_.jpg",
+   "m": 1565,
+   "op": 21.99,
+   "p": 12.68,
+   "s": "busqueda",
+   "t": "2026-12-25T07:31:47.006998+00:00",
+   "title": "Tristar Tostadora, 2 Rebanadas, Soporte para Panecillos, 800 W",
    "v": []
   },
   "B010S5VXKC": {
@@ -4552,19 +4565,6 @@
    "title": "Amazon Echo Time (nuevo), Blanco | Despertador inteligente personalizable, Alarmas inteligentes, Controlador de hogar digital, Con acceso anticipado a Alexa+",
    "v": []
   },
-  "B0GJ6VM6TR": {
-   "c": "Monitores",
-   "d": 17,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71fOx+rQSkL._AC_UL320_.jpg",
-   "m": 1116,
-   "op": 115.0,
-   "p": 94.99,
-   "s": "busqueda",
-   "t": "2026-12-11T07:01:58.439672+00:00",
-   "title": "DELL 27 Monitor - SE2726H, Full HD (1920x1080), 144Hz, IPS, 1ms MPRT",
-   "v": []
-  },
   "B0GKGSBWWH": {
    "c": "Accesorios de coche",
    "d": 34,
@@ -5649,10 +5649,6 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DDCQ72W6": {
-   "t": "2026-12-24T07:06:48.133640+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0DQLL8HPB": {
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5668,10 +5664,27 @@
   "B0FW4MSVX3": {
    "t": "2026-12-24T20:01:11.788151+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GJFK3VS9": {
+   "t": "2026-12-25T07:31:09.980520+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2026-12-25",
- "reserve": [],
+ "reserve": [
+  {
+   "a": "B0C2Q1TBZQ",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/71D43yRtBQL._AC_UY218_.jpg",
+   "n": 1300,
+   "op": 19.99,
+   "p": 17.09,
+   "r": 4.6,
+   "t": "2026-12-25T07:31:09.980520+00:00",
+   "title": "Airlab Tostadora de Madera Pop-up, Utensilios Cocina Juguete 2 3 4 5 Años"
+  }
+ ],
  "store_skip": {
   "pp:41405667926": "2026-12-24T21:01:21.343797+00:00",
   "pp:45243451548": "2026-12-24T19:31:07.686724+00:00",
@@ -5696,6 +5709,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 1
+  "n": 2
  }
 }
