@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
   "Oficina": "2026-12-23T20:47:05.435172+00:00",
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
-  "Papelería y manualidades": "2026-12-23T19:15:49.973225+00:00",
+  "Papelería y manualidades": "2026-12-25T18:20:51.547395+00:00",
   "Patinetes": "2026-12-25T08:01:21.363164+00:00",
   "Pequeño electrodoméstico": "2026-12-25T07:31:09.980520+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T18:20:24.118511+00:00",
+ "next_at": "2026-12-25T18:30:51.547395+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3408,19 +3408,6 @@
    "title": "TATAY Porta Embutidos Fresh 17x3,2x25,2 cm Set de 4 Estándar Apilable",
    "v": []
   },
-  "B0DB1753RZ": {
-   "c": "Altavoces",
-   "d": 37,
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/51CDJN3oxmL._AC_UL320_.jpg",
-   "m": 1138,
-   "op": 29.99,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-12-11T18:01:40.491275+00:00",
-   "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
-   "v": []
-  },
   "B0DBM5WYJH": {
    "c": "Portátiles",
    "d": 10,
@@ -5584,7 +5571,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "empties": 1,
+  "last": "sin candidatos"
+ },
  "rejected": {
   "B005LG2JN4": {
    "t": "2026-12-25T07:01:17.315049+00:00",
@@ -5632,6 +5622,10 @@
   },
   "B0F1NJZJH2": {
    "t": "2026-12-25T17:50:53.165713+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FF8YW1CJ": {
+   "t": "2026-12-25T18:20:51.547395+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FL2N5XY6": {
