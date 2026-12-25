@@ -9658,19 +9658,19 @@
    "ahorro_vs_amazon": 53,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 103.88,
+   "amz_price": 103.16,
    "amz_title": "Biurko gamingowe Huzaro Hero 1.6 Black",
    "asin": "B0BZJXZBB6",
    "disponible": true,
    "ean": "5903796012484",
    "encontrado_por": "ean",
    "lista": "to_verify",
-   "motivo": "53 % por debajo del habitual en Amazon (103.88)",
+   "motivo": "53 % por debajo del habitual en Amazon (103.16)",
    "name": "Huzaro Hero 1.6 MDF Carbon Flex 120x60cm Negro Mesa gaming",
    "pp_drop": 56,
    "pp_median": 110.11,
    "pp_price": 48.99,
-   "t": "2026-12-23T04:05:26.389896+00:00",
+   "t": "2026-12-25T04:05:32.345952+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11623,6 +11623,26 @@
    "t": "2026-12-15T04:05:32.080466+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46256205684": {
+   "ahorro_vs_amazon": -45,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 108.95,
+   "amz_title": "CORSAIR K65 PLUS WIRELESS 75% RGB Teclado Mecánico para Juegos Intercambiable en Caliente - Interruptores Lineales Rojos CORSAIR MLX Prelubricados - Insonorizac",
+   "asin": "B0CT8W3Y29",
+   "disponible": true,
+   "ean": "0840006667278",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 108.95 frente a 157.95",
+   "name": "Corsair K65 Plus Wireless 75% MLX Red RGB Negro Teclado gaming inalámbrico mecánico (Español)",
+   "pp_drop": 48,
+   "pp_median": 302.95,
+   "pp_price": 157.95,
+   "t": "2026-12-25T04:05:32.345952+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46256205805": {
    "ahorro_vs_amazon": 10,
@@ -14486,7 +14506,7 @@
    "pp_drop": 54,
    "pp_median": 2193.95,
    "pp_price": 999.0,
-   "t": "2026-12-23T04:05:26.389896+00:00",
+   "t": "2026-12-25T04:05:32.345952+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15154,14 +15174,14 @@
    }
   }
  },
- "night_at": "2026-12-25T03:05:28.280578+00:00",
+ "night_at": "2026-12-25T04:05:32.345952+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
-  "no_esta": 32,
-  "oferta_real": 27,
+  "no_esta": 31,
+  "oferta_real": 23,
   "pvpr_inflado": 1,
-  "sin_precio": 6
+  "sin_precio": 5
  },
- "updated": "2026-12-25T03:05:28.280578+00:00"
+ "updated": "2026-12-25T04:05:32.345952+00:00"
 }
