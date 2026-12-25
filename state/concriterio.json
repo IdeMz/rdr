@@ -74,7 +74,7 @@
   "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
   "Salud": "2026-12-25T11:05:40.715553+00:00",
   "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
-  "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
+  "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-25T17:50:53.165713+00:00",
   "Tablets": "2026-12-25T07:01:17.315049+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T21:12:38.765934+00:00",
+ "next_at": "2026-12-25T21:44:49.626694+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2599,6 +2599,19 @@
    "s": "ofertas",
    "t": "2026-12-21T18:01:46.975566+00:00",
    "title": "FOREO SUPERCHARGED SERUM 2.0 - Serum Acido Hialuronico- Colágeno Ácido Hialurónico y Vitamina E - Gel Conductor Radiofrecuencia Facial - Escualano - Vegano - Todas las pieles - 30 ml",
+   "v": []
+  },
+  "B0C2KMXRFV": {
+   "c": "Smartwatch",
+   "d": 41,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/61-jVPq+O0L._AC_UL320_.jpg",
+   "m": 1592,
+   "op": 399.99,
+   "p": 236.49,
+   "s": "busqueda",
+   "t": "2026-12-25T21:16:43.857441+00:00",
+   "title": "Garmin Edge 540, Compact GPS Cycling Computer with Button Controls, Targeted Adaptive Coaching, Advanced Navigation and More",
    "v": []
   },
   "B0C2Q2GFY3": {
@@ -5506,21 +5519,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46082385635&a=3134713&m=77138",
    "v": []
   },
-  "pp:46093615960": {
-   "auto": true,
-   "c": "",
-   "d": 64,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/nintendo_kirbys_return_to_dream_land_deluxe_nintendo_switch_01_l_sf.webp",
-   "m": 1144,
-   "op": 111.61,
-   "p": 39.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-11T21:01:13.244407+00:00",
-   "title": "Kirby's Return to Dream Land Deluxe Nintendo Switch",
-   "u": "https://www.awin1.com/pclick.php?p=46093615960&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46256205588": {
    "auto": true,
    "c": "",
@@ -5592,10 +5590,6 @@
    "t": "2026-12-25T20:16:38.000397+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B079Z9PTT7": {
-   "t": "2026-12-24T21:01:21.343797+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
@@ -5604,16 +5598,8 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B087PXS519": {
-   "t": "2026-12-24T21:01:21.343797+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BHSTNK8D": {
    "t": "2026-12-25T18:31:18.495601+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0BV75Q4DN": {
-   "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CJ4YPFPK": {
@@ -5642,10 +5628,6 @@
   },
   "B0DT9YT8YG": {
    "t": "2026-12-25T20:01:33.558358+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DWT7GRMY": {
-   "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F1NJZJH2": {
@@ -5684,6 +5666,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0CG6NBJ61",
+   "c": "Smartwatch",
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/610Jl4dUB7L._AC_UL320_.jpg",
+   "n": 13200,
+   "op": 239.99,
+   "p": 164.99,
+   "r": 4.4,
+   "t": "2026-12-25T21:16:08.748655+00:00",
+   "title": "Garmin Vívoactive 5, Smartwatch con GPS, Pantalla AMOLED, Funciones Esenciales de Salud y Forma física y hasta 11 días de autonomía"
+  },
+  {
    "a": "B0GKNBFYBY",
    "c": "Bricolaje",
    "e": "🪛",
@@ -5706,25 +5700,12 @@
    "r": 4.2,
    "t": "2026-12-25T18:31:18.495601+00:00",
    "title": "NYX Professional Makeup Make 'EM Wonder Foundation, Nude, 30ml"
-  },
-  {
-   "a": "B00J5FV190",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/71Vf6xLvnqL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 32.91,
-   "p": 25.89,
-   "r": 4.6,
-   "t": "2026-12-25T17:50:53.165713+00:00",
-   "title": "Supradyn Energy 90 Comprimidos con 13 vitaminas, 9 minerales y Coenzima Q10"
   }
  ],
  "store_skip": {
-  "pp:41405667926": "2026-12-24T21:01:21.343797+00:00",
+  "pp:41405667926": "2026-12-25T21:16:08.748655+00:00",
   "pp:45243451548": "2026-12-25T19:31:09.806347+00:00",
   "pp:45243451599": "2026-12-25T20:45:50.305401+00:00",
-  "pp:45956991755": "2026-12-24T21:01:21.343797+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
   "pp:46186024135": "2026-12-25T18:31:18.495601+00:00",
   "pp:46239681516": "2026-12-25T15:55:41.000788+00:00",
@@ -5732,7 +5713,7 @@
   "pp:46247661680": "2026-12-25T17:20:49.387560+00:00",
   "pp:46599140338": "2026-12-25T17:20:49.387560+00:00",
   "pp:46599140818": "2026-12-25T13:35:41.764790+00:00",
-  "pp:46599142001": "2026-12-24T21:01:21.343797+00:00",
+  "pp:46599142001": "2026-12-25T21:16:08.748655+00:00",
   "pp:46599143206": "2026-12-24T21:31:07.244731+00:00",
   "pp:46853995878": "2026-12-25T20:45:50.305401+00:00",
   "pp:46853995879": "2026-12-25T13:35:41.764790+00:00"
@@ -5745,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 28
+  "n": 29
  }
 }
