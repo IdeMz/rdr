@@ -9132,7 +9132,7 @@
    "pp_drop": 29,
    "pp_median": 69.99,
    "pp_price": 49.99,
-   "t": "2026-12-23T10:05:42.349019+00:00",
+   "t": "2026-12-25T10:35:39.655415+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9147,22 +9147,22 @@
    }
   },
   "44787548785": {
-   "ahorro_vs_amazon": 15,
+   "ahorro_vs_amazon": 14,
    "amz_low30": null,
-   "amz_median": 649.0,
-   "amz_price": 616.5,
+   "amz_median": 646.5,
+   "amz_price": 616.0,
    "amz_title": "Sony Alpha ZV-E10K, Cámara vlog APS-C mirrorless de objetivo intercambiable y kit de objetivo power zoom 16-50 mm f/3.5-5.6 II (24 MP, vídeo 4K, Eye AF en tiemp",
    "asin": "B0FLQ1MF47",
    "disponible": true,
    "ean": "4548736166950",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (649.00)",
+   "motivo": "14 % por debajo del habitual en Amazon (646.50)",
    "name": "Sony ZV-E10 + E PZ 16-50mm F3.5-5.6 OSS II Vlogging APS-C 24.2 MP estabilizador WiFi Bluetooth 4.1 Cámara EVIL",
    "pp_drop": 18,
    "pp_median": 673.95,
    "pp_price": 553.95,
-   "t": "2026-12-23T10:05:42.349019+00:00",
+   "t": "2026-12-25T10:35:39.655415+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13129,27 +13129,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599142076": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Moulinex Freidora de aire Easy Fry XL Surface 4L, AL402HF0, gris",
-   "asin": "B0FW4ZFT3W",
-   "disponible": true,
-   "ean": "3045380027114",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Moulinex Easy Fry XL Surface 4L 2200W 10 programas Gris AL402H pantalla táctil Freidora de aire",
-   "pista": "1587003 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 34,
-   "pp_median": 150.95,
-   "pp_price": 99.95,
-   "t": "2026-12-11T10:01:51.292697+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599142117": {
    "ean": "3045387299064",
    "lista": "candidates",
@@ -15398,5 +15377,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-25T10:01:17.448436+00:00"
+ "updated": "2026-12-25T10:35:39.655415+00:00"
 }

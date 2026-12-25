@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-25T08:31:03.956241+00:00",
   "Accesorios de móvil": "2026-12-24T19:01:20.701926+00:00",
-  "Accesorios de portátil": "2026-12-22T07:59:55.923312+00:00",
+  "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
   "Afeitado y depilación": "2026-12-23T14:15:52.876759+00:00",
   "Almacenamiento": "2026-12-23T10:05:42.349019+00:00",
   "Altavoces": "2026-12-22T16:31:08.417403+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T10:31:08.967554+00:00",
+ "next_at": "2026-12-25T11:01:50.372332+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -465,19 +465,6 @@
    "s": "busqueda",
    "t": "2026-12-20T10:31:39.664352+00:00",
    "title": "Nespresso Krups Inissia XN1005 - Cafetera monodosis de cápsulas Nespresso, 19 bares, apagado automático, color rojo",
-   "v": []
-  },
-  "B00GSLVV7G": {
-   "c": "Pequeño electrodoméstico",
-   "d": 45,
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61wTj0IuDfL._AC_UL320_.jpg",
-   "m": 1122,
-   "op": 20.99,
-   "p": 11.58,
-   "s": "ambas",
-   "t": "2026-12-11T10:02:18.881512+00:00",
-   "title": "Tristar Sandwichera Grill, 2 Sándwiches, Placas Antiadherentes, 750 W",
    "v": []
   },
   "B00H4VSO9M": {
@@ -1912,19 +1899,6 @@
    "title": "VITALDIN Gominolas de Biotina + Colágeno - Sin Gluten - 60uds",
    "v": []
   },
-  "B08RYXNN6T": {
-   "c": "Jardín",
-   "d": 10,
-   "e": "🌱",
-   "img": "https://m.media-amazon.com/images/I/81Au6nyBzrL._AC_UL320_.jpg",
-   "m": 1123,
-   "op": 549.9,
-   "p": 493.95,
-   "s": "ofertas",
-   "t": "2026-12-11T10:31:30.927500+00:00",
-   "title": "tectake® Conjunto Jardín de Ratán, Muebles Jardín Exterior 5 Sillones, 1 Mesa Cristal, 1 Caja Almacenamiento, Conjunto Terraza Resistente a la Intemperie, con Cojines, Estructura en Acero - Natural",
-   "v": []
-  },
   "B08WMTXJVF": {
    "c": "Cuidado del cabello",
    "d": 50,
@@ -2963,6 +2937,19 @@
    "s": "ofertas",
    "t": "2026-12-22T08:00:36.349142+00:00",
    "title": "ORICO Concentrador USB 3.0 de aluminio con conector de alimentación de 5 V, 5 Gbps, 4 puertos USB distribuidor con 3 tipos A 3.0 y 1 tipo C 3.0, cable de 100 cm (C a A/C), para monitores, escritorios",
+   "v": []
+  },
+  "B0CMHTFHSM": {
+   "c": "Accesorios de portátil",
+   "d": 30,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61c7Q-gIf5L._AC_UL320_.jpg",
+   "m": 1571,
+   "op": 33.99,
+   "p": 23.79,
+   "s": "ofertas",
+   "t": "2026-12-25T10:36:22.245828+00:00",
+   "title": "UGREEN Soporte Tablet Giratorio",
    "v": []
   },
   "B0CN3VDG4T": {
@@ -5632,6 +5619,10 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D66KN39R": {
+   "t": "2026-12-25T10:35:39.655415+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D7QFC3B9": {
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5660,6 +5651,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0H3MZ9DXV",
+   "c": "Accesorios de portátil",
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/81PDgMiywGL._AC_UL320_.jpg",
+   "n": 61,
+   "op": 49.99,
+   "p": 40.72,
+   "r": 4.3,
+   "t": "2026-12-25T10:35:39.655415+00:00",
+   "title": "BONTEC Elevador Monitor de Escritorio con Bandeja Ajustable para Portátil"
+  },
+  {
    "a": "B0D2XQV692",
    "c": "Cámaras de seguridad",
    "e": "📹",
@@ -5682,18 +5685,6 @@
    "r": 4.6,
    "t": "2026-12-25T08:31:03.956241+00:00",
    "title": "Gaahleri Airbrush Premium Series GHPM-Mobius 0.2mm"
-  },
-  {
-   "a": "B0C2Q1TBZQ",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/71D43yRtBQL._AC_UY218_.jpg",
-   "n": 1300,
-   "op": 19.99,
-   "p": 17.09,
-   "r": 4.6,
-   "t": "2026-12-25T07:31:09.980520+00:00",
-   "title": "Airlab Tostadora de Madera Pop-up, Utensilios Cocina Juguete 2 3 4 5 Años"
   }
  ],
  "store_skip": {
@@ -5720,6 +5711,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 7
+  "n": 8
  }
 }
