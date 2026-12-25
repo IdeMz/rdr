@@ -7149,6 +7149,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8003705120631": {
+   "a": "B09TKQM6MH",
+   "t": "2026-12-25T08:01:21.363164+00:00",
+   "title": "Ariete 4623 Airy Fryer Dual, Freidora de aire con doble cesta, 1700 W, capacidad 8 L, 3 funciones de cocción, panel digital LED táctil, 8 programas preestableci",
+   "v": 3,
+   "via": "ean"
+  },
   "8003705121379": {
    "a": "B0C59JRLM4",
    "t": "2026-11-13T14:01:00.760700+00:00",
@@ -9985,24 +9992,24 @@
    "veredicto": "oferta_real"
   },
   "45956991445": {
-   "ahorro_vs_amazon": -44,
+   "ahorro_vs_amazon": 6,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 260.0,
+   "amz_price": 399.99,
    "amz_title": "ViewSonic PA503S Proyector, 4000 ANSI Lumen, SVGA 800x600, Contraste 22.000:1, Imagen hasta 300\", HDMI, Corrección Trapezoidal Vertical +/-40°, Altavoz 2W",
    "asin": "B071G5H5Q1",
    "disponible": true,
    "ean": "0766907904710",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 260.00 frente a 374.95",
-   "name": "Viewsonic PA503S HD Gris 3600 lúmenes ANSI DLP Proyector",
+   "motivo": "antes 474.95 en PowerPlanet, pero en Amazon suele estar a 399.99",
+   "name": "Viewsonic PA503S SVGA Gris 3600 lúmenes ANSI DLP Proyector",
    "pp_drop": 21,
    "pp_median": 474.95,
    "pp_price": 374.95,
-   "t": "2026-12-23T07:37:10.830518+00:00",
+   "t": "2026-12-25T08:01:21.363164+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "pvpr_inflado"
   },
   "45956991470": {
    "ahorro_vs_amazon": 10,
@@ -11526,27 +11533,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46239687760": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Jabra Biz 1500 - Auriculares estéreo con Cable USB-A, micrófono con cancelación de Ruido y Unidad de Control - Protección contra Sonidos excesivamente Altos y d",
-   "asin": "B01E0Z5VO0",
-   "disponible": true,
-   "ean": "5706991019025",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Jabra Biz 1500 Duo USB Reducción de ruido Diadema con micrófono Auriculares",
-   "pista": "2280172 bytes; 19 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 47,
-   "pp_median": 91.98,
-   "pp_price": 48.94,
-   "t": "2026-12-11T08:01:08.962014+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46247660815": {
    "ean": "6975532171228",
    "lista": "candidates",
@@ -11606,6 +11592,26 @@
    "pp_median": 88.95,
    "pp_price": 59.96,
    "t": "2026-12-25T05:35:28.732029+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46247661680": {
+   "ahorro_vs_amazon": 27,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 157.44,
+   "amz_title": "Ariete 4623 Airy Fryer Dual, Freidora de aire con doble cesta, 1700 W, capacidad 8 L, 3 funciones de cocción, panel digital LED táctil, 8 programas preestableci",
+   "asin": "B09TKQM6MH",
+   "disponible": true,
+   "ean": "8003705120631",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "27 % por debajo del habitual en Amazon (157.44)",
+   "name": "Ariete 8L Doble Cesta 1700W Negro 4623/00 8 programas pantalla táctil Freidora de aire",
+   "pp_drop": 22,
+   "pp_median": 147.95,
+   "pp_price": 114.95,
+   "t": "2026-12-25T08:01:21.363164+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15427,12 +15433,12 @@
  },
  "night_at": "2026-12-25T06:54:34.257192+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 35,
-  "oferta_real": 25,
-  "pvpr_inflado": 1,
+  "oferta_real": 26,
+  "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-25T07:31:09.980520+00:00"
+ "updated": "2026-12-25T08:01:21.363164+00:00"
 }
