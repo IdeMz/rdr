@@ -1098,6 +1098,26 @@
    "v": 3,
    "via": "ean"
   },
+  "0760557862680": {
+   "a": "",
+   "t": "2026-12-25T04:35:30.026776+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo"
+    ],
+    "modelo": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 250GB, 3000 MB/s",
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo",
+     "Transcend SSD mSATA SATA III 128GB MSA220S, caché SLC"
+    ],
+    "nombre": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 250GB, 3000 MB/s",
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo",
+     "PNY CS1030 500GB M.2 NVMe PCIe Gen3 x4, Velocidad de Lectura de 2000MB/s, Velocidad de Escritura 110"
+    ]
+   }
+  },
   "0766907008555": {
    "a": "B08HDQBMJN",
    "t": "2026-12-11T23:20:32.814454+00:00",
@@ -10689,19 +10709,19 @@
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2628.99,
+   "amz_price": 2634.03,
    "amz_title": "Benq LU930 videoproyector 5000 lúmenes ANSI DLP WUXGA (1920x1200) Proyector para Escritorio Blanco",
    "asin": "B084GW7XJY",
    "disponible": true,
    "ean": "4718755080647",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (2628.99)",
+   "motivo": "13 % por debajo del habitual en Amazon (2634.03)",
    "name": "BenQ Láser WUXGA 1920x1200 5000 lúmenes ANSI DLP Blanco LU930 altavoz 10W 37dB Proyector",
    "pp_drop": 25,
    "pp_median": 3077.95,
    "pp_price": 2298.95,
-   "t": "2026-12-23T04:35:27.394275+00:00",
+   "t": "2026-12-25T04:35:30.026776+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11439,27 +11459,6 @@
     ]
    }
   },
-  "46247660943": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "soundcore Boom 2 SE - Altavoz Bluetooth",
-   "asin": "B0DV57BKKS",
-   "disponible": true,
-   "ean": "0194644040017",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Anker Soundcore Boom 2 SE Negro 30W 18h IPX7 entrada AUX Altavoz Bluetooth",
-   "pista": "1266388 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 31,
-   "pp_median": 144.99,
-   "pp_price": 99.95,
-   "t": "2026-12-11T04:35:24.568012+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46247661216": {
    "ahorro_vs_amazon": -15,
    "amz_low30": null,
@@ -11840,27 +11839,6 @@
      "03 Edifice CASIO"
     ]
    }
-  },
-  "46599138920": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "JBL 306P MKII Studio reference monitor",
-   "asin": "B07MLRD8GG",
-   "disponible": true,
-   "ean": "691991035722",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "JBL 306P MkII 112W Clase D XLR / TRS balanceado Monitor de estudio",
-   "pista": "1897414 bytes; 35 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 50,
-   "pp_median": 399.0,
-   "pp_price": 200.94,
-   "t": "2026-12-11T04:35:24.568012+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "46599138954": {
    "ahorro_vs_amazon": 24,
@@ -13687,24 +13665,24 @@
    "veredicto": "oferta_real"
   },
   "46599143210": {
-   "ahorro_vs_amazon": 28,
+   "ahorro_vs_amazon": -19,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2287.47,
+   "amz_price": 1383.08,
    "amz_title": "Microsoft Surface Pro 13\" (12. Edition) Touch Platin Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65068 (EP2-65068)",
    "asin": "B0GWFBB2QM",
    "disponible": true,
    "ean": "0196388769568",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (2287.47)",
+   "motivo": "Amazon 1383.08 frente a 1649.96",
    "name": "Microsoft Surface Pro 13 12ª Edición Copilot+ 16GB/1TB 13 pulgadas Platino OLED 120Hz Snapdragon X2 Elite",
    "pp_drop": 25,
    "pp_median": 2194.95,
    "pp_price": 1649.96,
-   "t": "2026-12-23T04:35:27.394275+00:00",
+   "t": "2026-12-25T04:35:30.026776+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "amazon_mas_barato"
   },
   "46599143346": {
    "ahorro_vs_amazon": 30,
@@ -15131,6 +15109,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47154704914": {
+   "ean": "0760557862680",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SSD Transcend 115S 500GB NVMe PCIe 3.0 M.2 2280",
+   "pp_drop": 32,
+   "pp_median": 185.95,
+   "pp_price": 126.95,
+   "t": "2026-12-25T04:35:30.026776+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo"
+    ],
+    "modelo": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 250GB, 3000 MB/s",
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo",
+     "Transcend SSD mSATA SATA III 128GB MSA220S, caché SLC"
+    ],
+    "nombre": [
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 250GB, 3000 MB/s",
+     "Transcend SSD MTE115S PCIe 3.0 M.2 2280 500GB, 3000 MB/s, bajo Consumo",
+     "PNY CS1030 500GB M.2 NVMe PCIe Gen3 x4, Velocidad de Lectura de 2000MB/s, Velocidad de Escritura 110"
+    ]
+   }
+  },
   "47154705869": {
    "ahorro_vs_amazon": -483,
    "amz_low30": null,
@@ -15174,14 +15179,14 @@
    }
   }
  },
- "night_at": "2026-12-25T04:20:34.399950+00:00",
+ "night_at": "2026-12-25T04:35:30.026776+00:00",
  "resumen": {
-  "amazon_mas_barato": 12,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 31,
-  "oferta_real": 23,
+  "no_esta": 32,
+  "oferta_real": 22,
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-25T04:20:34.399950+00:00"
+ "updated": "2026-12-25T04:35:30.026776+00:00"
 }
