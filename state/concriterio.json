@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-23T07:01:21.155295+00:00",
   "Lego": "2026-12-25T12:05:42.785203+00:00",
-  "Limpieza del hogar": "2026-12-23T07:37:10.830518+00:00",
+  "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
   "Maquillaje": "2026-12-24T10:35:39.610320+00:00",
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
   "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T12:35:35.383269+00:00",
+ "next_at": "2026-12-25T13:03:13.196002+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -283,19 +283,6 @@
    "s": "ofertas",
    "t": "2026-12-23T07:01:56.861907+00:00",
    "title": "Hot Wheels Pack de 50 vehículos a escala 1:64 (modelos surtidos)",
-   "v": []
-  },
-  "B003OJ8RAE": {
-   "c": "Mochilas y maletas",
-   "d": 53,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/912FNXgEz3L._AC_UL320_.jpg",
-   "m": 1127,
-   "op": 55.0,
-   "p": 26.0,
-   "s": "ofertas",
-   "t": "2026-12-11T12:32:07.775865+00:00",
-   "title": "PADDED PAK'R Mochila, 24 L - Sunday Grey (Gris)",
    "v": []
   },
   "B004VRO3DI": {
@@ -3004,6 +2991,19 @@
    "title": "GROHE Vitalio Start 110 Teleducha (ahorro de agua, patrón de chorro perfecto, sistema antidesgaste, duradero), redonda, cromo 27940001",
    "v": []
   },
+  "B0CN6RX6X8": {
+   "c": "Limpieza del hogar",
+   "d": 25,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/518B1hgeTLL._AC_UL320_.jpg",
+   "m": 1574,
+   "op": 169.95,
+   "p": 126.95,
+   "s": "busqueda",
+   "t": "2026-12-25T12:36:14.685755+00:00",
+   "title": "Kärcher SC 2 Deluxe Limpiadora de Vapor, 1500 W, Presión de Vapor de 3,2 bar, Boquilla EasyFix, Regulación de Vapor en 2 Niveles, limpieza sin detergentes",
+   "v": []
+  },
   "B0CNT61VMZ": {
    "c": "Periféricos",
    "d": 28,
@@ -5636,6 +5636,10 @@
   "B0GJFK3VS9": {
    "t": "2026-12-25T07:31:09.980520+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0HS3QNCDT": {
+   "t": "2026-12-25T12:35:37.533656+00:00",
+   "why": "alta hace 29 dias"
   }
  },
  "renew_day": "2026-12-25",
@@ -5701,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 11
+  "n": 12
  }
 }
