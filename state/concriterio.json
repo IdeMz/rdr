@@ -72,7 +72,7 @@
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
   "Ropa de abrigo": "2026-12-23T10:35:42.112671+00:00",
   "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
-  "Salud": "2026-12-20T07:30:59.764714+00:00",
+  "Salud": "2026-12-25T11:05:40.715553+00:00",
   "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T11:01:50.372332+00:00",
+ "next_at": "2026-12-25T11:31:46.668695+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -426,6 +426,19 @@
    "s": "ofertas",
    "t": "2026-12-18T18:17:34.657429+00:00",
    "title": "Valeo Silencio 2x Limpiaparabrisas VF423 - Delanteras - 650 mm / 600 mm",
+   "v": []
+  },
+  "B00E0JFQM4": {
+   "c": "Salud",
+   "d": 29,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/51aa9Er5IhL._AC_UL320_.jpg",
+   "m": null,
+   "op": 9.75,
+   "p": 6.9,
+   "s": "busqueda",
+   "t": "2026-12-25T11:06:22.103157+00:00",
+   "title": "ACOFAR TERMOMETRO GALISNTAN (El emabalaje puede variar)",
    "v": []
   },
   "B00FGK5FPY": {
@@ -3343,19 +3356,6 @@
    "title": "Recycled Claim Standard Blended",
    "v": []
   },
-  "B0D7MMF6HW": {
-   "c": "Colchones y almohadas",
-   "d": 32,
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/713bp7c0PVL._AC_UL320_.jpg",
-   "m": 1124,
-   "op": 62.99,
-   "p": 42.99,
-   "s": "ambas",
-   "t": "2026-12-11T11:01:45.439859+00:00",
-   "title": "Dreamzie - Edredón Cama 150 y 135 - Relleno Nórdico 4 Estaciones 220x240cm",
-   "v": []
-  },
   "B0D7Q6BGW8": {
    "c": "Componentes PC",
    "d": 28,
@@ -5711,6 +5711,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 8
+  "n": 9
  }
 }

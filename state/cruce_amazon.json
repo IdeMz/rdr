@@ -8896,24 +8896,25 @@
    "veredicto": "amazon_mas_barato"
   },
   "40470441031": {
-   "ahorro_vs_amazon": 14,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.76,
+   "amz_price": null,
    "amz_title": "Nilox NXM24REGWEB01W 23.8\" LED IPS FullHD 75Hz Altavoces Altura Ajustable Webcam",
    "asin": "B0DXKH91X1",
    "disponible": true,
    "ean": "8431775035522",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (99.76)",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Nilox NXM24REGWEB01W Blanco 24 pulgadas Full HD IPS 5ms Monitor",
+   "pista": "1689258 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 154.95,
    "pp_price": 85.95,
-   "t": "2026-12-23T10:35:42.112671+00:00",
+   "t": "2026-12-25T11:05:40.715553+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "sin_precio"
   },
   "40652600046": {
    "ean": "6972884751696",
@@ -11533,26 +11534,6 @@
      "Neakasa Protector de arena de entrada para caja de arena para gatos M1 Plus"
     ]
    }
-  },
-  "46247661216": {
-   "ahorro_vs_amazon": -15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 79.99,
-   "amz_title": "CORSAIR K70 CORE TKL RGB Teclado Tenkeyless para Juegos – Negro",
-   "asin": "B0DG37NWCJ",
-   "disponible": true,
-   "ean": "0840006678748",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 79.99 frente a 91.95",
-   "name": "Corsair K70 CORE TKL MLX Red RGB Negro Teclado gaming mecánico",
-   "pp_drop": 54,
-   "pp_median": 201.95,
-   "pp_price": 91.95,
-   "t": "2026-12-11T11:01:17.021776+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46247661679": {
    "ahorro_vs_amazon": 24,
@@ -15317,11 +15298,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera Superautomática Smeg 1,4L con Molinillo 19Bar Blanco BCC11WHMEU",
-   "pista": "1464579 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1448161 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 26,
    "pp_median": 500.95,
    "pp_price": 368.95,
-   "t": "2026-12-25T04:50:32.470915+00:00",
+   "t": "2026-12-25T11:05:40.715553+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15373,9 +15354,9 @@
   "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 35,
-  "oferta_real": 26,
+  "oferta_real": 25,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-25T10:35:39.655415+00:00"
+ "updated": "2026-12-25T11:05:40.715553+00:00"
 }
