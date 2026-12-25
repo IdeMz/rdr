@@ -8884,7 +8884,7 @@
    "pp_drop": 40,
    "pp_median": 49.95,
    "pp_price": 29.95,
-   "t": "2026-12-23T06:20:29.604964+00:00",
+   "t": "2026-12-25T06:20:33.323274+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -9260,22 +9260,22 @@
    "veredicto": "oferta_real"
   },
   "45243451599": {
-   "ahorro_vs_amazon": 14,
+   "ahorro_vs_amazon": 11,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2238.99,
+   "amz_price": 2168.99,
    "amz_title": "G.skill Trident Z5 Royal Neo Ddr5 32 Gb Ram 6000 Mt/s Cl28 Dimm Gold",
    "asin": "B0F2J1QT92",
    "disponible": true,
    "ean": "4713294236746",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (2238.99)",
+   "motivo": "11 % por debajo del habitual en Amazon (2168.99)",
    "name": "G.Skill Trident Z5 Royal Neo DDR5 32GB 2x16GB 6000MHz CL28 DIMM RGB Memoria RAM",
    "pp_drop": 18,
    "pp_median": 2358.96,
    "pp_price": 1929.95,
-   "t": "2026-12-23T06:20:29.604964+00:00",
+   "t": "2026-12-25T06:20:33.323274+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10149,7 +10149,7 @@
    "pp_drop": 27,
    "pp_median": 241.95,
    "pp_price": 176.95,
-   "t": "2026-12-23T06:05:26.855366+00:00",
+   "t": "2026-12-25T06:20:33.323274+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15267,7 +15267,7 @@
    }
   }
  },
- "night_at": "2026-12-25T06:05:28.655521+00:00",
+ "night_at": "2026-12-25T06:20:33.323274+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
@@ -15276,5 +15276,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-25T06:05:28.655521+00:00"
+ "updated": "2026-12-25T06:20:33.323274+00:00"
 }
