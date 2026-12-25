@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T20:27:59.738555+00:00",
+ "next_at": "2026-12-25T20:15:27.784811+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1220,19 +1220,6 @@
    "s": "ofertas",
    "t": "2026-12-19T10:01:37.772163+00:00",
    "title": "Guantes Gimnasio, para Hombre y Mujer, los Mejores Guantes Gym para Levantamiento de Pesas, Ciclismo, Gimnasio, Entrenamiento, Transpirable y Ajustado",
-   "v": []
-  },
-  "B07M63LBWP": {
-   "c": "Patinetes",
-   "d": 15,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/712S0rl1K8L._AC_UL320_.jpg",
-   "m": 1142,
-   "op": 189.99,
-   "p": 161.49,
-   "s": "ambas",
-   "t": "2026-12-11T20:02:20.501177+00:00",
-   "title": "RCB Hoverboard 6.5\" Overboard Hover Borad con LED Luces/Bluetooth Regalo para Adultos y Niños Monopatín Hoverboards, Regalo para niños",
    "v": []
   },
   "B07MM4V7NR": {
@@ -5582,7 +5569,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B005LG2JN4": {
    "t": "2026-12-25T07:01:17.315049+00:00",
