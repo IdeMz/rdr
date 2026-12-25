@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-25T08:31:03.956241+00:00",
   "Accesorios de móvil": "2026-12-24T19:01:20.701926+00:00",
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
-  "Afeitado y depilación": "2026-12-23T14:15:52.876759+00:00",
+  "Afeitado y depilación": "2026-12-25T14:37:12.632379+00:00",
   "Almacenamiento": "2026-12-23T10:05:42.349019+00:00",
   "Altavoces": "2026-12-22T16:31:08.417403+00:00",
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T14:34:13.127468+00:00",
+ "next_at": "2026-12-25T15:03:43.229958+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1574,19 +1574,6 @@
    "title": "Unisex H/H Scout Neceser, Negro, STD",
    "v": []
   },
-  "B0813YSMGN": {
-   "c": "Café y cápsulas",
-   "d": 40,
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71z61sWhg-L._AC_UL320_.jpg",
-   "m": 1131,
-   "op": 2.0,
-   "p": 1.19,
-   "s": "busqueda",
-   "t": "2026-12-11T14:31:43.664670+00:00",
-   "title": "Ship - Té Verde de Jengibre y Limón - Caja de 25 Unidades - Aporta Vitaminas y Minerales - Sabor Dulce",
-   "v": []
-  },
   "B082BQGL8Y": {
    "c": "Droguería",
    "d": 46,
@@ -2066,6 +2053,19 @@
    "s": "busqueda",
    "t": "2026-12-24T17:51:35.668744+00:00",
    "title": "Tapo L900-5 - Tira LED Inteligente WiFi, Multicolor RGB, Control App/Voz",
+   "v": []
+  },
+  "B098P52S8V": {
+   "c": "Afeitado y depilación",
+   "d": 46,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/711pjyDRW2L._AC_UL320_.jpg",
+   "m": 1578,
+   "op": 559.99,
+   "p": 299.99,
+   "s": "busqueda",
+   "t": "2026-12-25T14:37:44.533322+00:00",
+   "title": "Philips Lumea serie 8000, dispositivo de depilación IPL, alternativa de depilación láser, tecnología SenseIQ, 4 accesorios para el cuerpo, la cara, la zona del bikini y las axilas, modelo BRI948/00",
    "v": []
   },
   "B09B2R276Z": {
@@ -5643,6 +5643,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0GCZPCMT4",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81dCx++gXeL._AC_UL320_.jpg",
+   "n": 672,
+   "op": 669.0,
+   "p": 331.55,
+   "r": 4.2,
+   "t": "2026-12-25T14:37:12.632379+00:00",
+   "title": "Braun Depiladora Luz Pulsada Silk·expert Pro 5, PL5311, Blanco/Oro"
+  },
+  {
    "a": "B07Y4MJFWC",
    "c": "Bebé",
    "e": "🍼",
@@ -5665,18 +5677,6 @@
    "r": 4.4,
    "t": "2026-12-25T12:05:42.785203+00:00",
    "title": "TYCOLE Nave Espacial de Construcción 536 Piezas para Niños Niñas de 6 Años"
-  },
-  {
-   "a": "B0HD6TKPDM",
-   "c": "Textil hogar",
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/81pmXnsO9jL._AC_UL320_.jpg",
-   "n": 56,
-   "op": 25.59,
-   "p": 21.75,
-   "r": 4.3,
-   "t": "2026-12-25T11:35:44.116328+00:00",
-   "title": "Edredón 4 Estaciones Blanco 140x200 cm, Microfibra 300 gsm"
   }
  ],
  "store_skip": {
