@@ -47,7 +47,7 @@
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-23T07:01:21.155295+00:00",
-  "Lego": "2026-12-23T17:45:54.855481+00:00",
+  "Lego": "2026-12-25T12:05:42.785203+00:00",
   "Limpieza del hogar": "2026-12-23T07:37:10.830518+00:00",
   "Maquillaje": "2026-12-24T10:35:39.610320+00:00",
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T12:04:23.352270+00:00",
+ "next_at": "2026-12-25T12:35:35.383269+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4253,6 +4253,19 @@
    "title": "Nuki Smart Lock Go con Keypad, cerradura inteligente, Matter & WiFi",
    "v": []
   },
+  "B0FPXCTW4P": {
+   "c": "Lego",
+   "d": 33,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71SOhumvAJL._AC_UL320_.jpg",
+   "m": 1573,
+   "op": 29.99,
+   "p": 19.99,
+   "s": "ambas",
+   "t": "2026-12-25T12:06:17.957659+00:00",
+   "title": "LEGO Star Wars Speeder de Cobb Vanth 75437",
+   "v": []
+  },
   "B0FPXDXXYR": {
    "c": "Lego",
    "d": 32,
@@ -5152,21 +5165,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3My8pbP",
    "v": []
   },
-  "ae:1005006861963087": {
-   "auto": true,
-   "c": "",
-   "d": 23,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sb7a5651d013044a6ac8a3bf3d711e117g.jpg",
-   "m": 1126,
-   "op": 62.81,
-   "p": 48.59,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-11T12:01:10.310930+00:00",
-   "title": "Nuevos bloques de construcción WeDo 2,0 compatibles con el juego central 45300 juguetes DIY regalos de Navidad para niños versión de carga",
-   "u": "https://s.click.aliexpress.com/e/_c3jv8laZ",
-   "v": []
-  },
   "ae:1005006904612618": {
    "auto": true,
    "c": "",
@@ -5607,10 +5605,6 @@
    "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CB6TQ7YG": {
-   "t": "2026-12-24T11:36:02.660999+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CJ4YPFPK": {
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5647,6 +5641,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0F8MPFC9P",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71s6xHuI+5L._AC_UL320_.jpg",
+   "n": 129,
+   "op": 31.99,
+   "p": 25.98,
+   "r": 4.4,
+   "t": "2026-12-25T12:05:42.785203+00:00",
+   "title": "TYCOLE Nave Espacial de Construcción 536 Piezas para Niños Niñas de 6 Años"
+  },
+  {
    "a": "B0HD6TKPDM",
    "c": "Textil hogar",
    "e": "🧺",
@@ -5669,18 +5675,6 @@
    "r": 4.3,
    "t": "2026-12-25T10:35:39.655415+00:00",
    "title": "BONTEC Elevador Monitor de Escritorio con Bandeja Ajustable para Portátil"
-  },
-  {
-   "a": "B0D2XQV692",
-   "c": "Cámaras de seguridad",
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/51e16ZCkFHL._AC_UY218_.jpg",
-   "n": 381,
-   "op": 159.99,
-   "p": 135.99,
-   "r": 4.3,
-   "t": "2026-12-25T09:01:22.934307+00:00",
-   "title": "Reolink Cámara PoE IP 4K 8MP de Doble Lente de 180°, IK10, IP67, Duo 2V PoE"
   }
  ],
  "store_skip": {
@@ -5707,6 +5701,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 10
+  "n": 11
  }
 }
