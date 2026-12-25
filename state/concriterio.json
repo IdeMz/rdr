@@ -13,7 +13,7 @@
   "Baño": "2026-12-23T12:31:10.166404+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-24T08:35:41.813370+00:00",
-  "Bricolaje": "2026-12-21T13:31:21.891012+00:00",
+  "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
   "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
   "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
-  "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
+  "Deportes de equipo": "2026-12-25T20:01:33.558358+00:00",
   "Despensa": "2026-12-24T09:05:43.846961+00:00",
   "Domótica": "2026-12-23T14:45:54.825927+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T20:01:01.200935+00:00",
+ "next_at": "2026-12-25T20:27:59.738555+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4656,6 +4656,19 @@
    "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
    "v": []
   },
+  "B0GVQGJXK9": {
+   "c": "Bricolaje",
+   "d": 24,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/61qYTAK1qKL._AC_UL320_.jpg",
+   "m": 1589,
+   "op": 35.99,
+   "p": 27.19,
+   "s": "ofertas",
+   "t": "2026-12-25T20:02:27.265086+00:00",
+   "title": "Medidor Láser 50M,RockSeed Pantalla HD IPS Medidor de Distancia Láser Digital con Sensor de Ángulo Eléctrico,Telémetro Láser Portátil con 5 Unidades,Medición de Distancia/Área/Volumen/Pitagórico,etc.",
+   "v": []
+  },
   "B0GWD6R9C1": {
    "c": "Componentes PC",
    "d": 23,
@@ -5603,6 +5616,10 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CPY89WS1": {
+   "t": "2026-12-25T20:01:33.558358+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D66KN39R": {
    "t": "2026-12-25T10:35:39.655415+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5611,8 +5628,16 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D962CNSQ": {
+   "t": "2026-12-25T20:01:33.558358+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DQLL8HPB": {
    "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DT9YT8YG": {
+   "t": "2026-12-25T20:01:33.558358+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DWT7GRMY": {
@@ -5629,10 +5654,6 @@
   },
   "B0FL2N5XY6": {
    "t": "2026-12-25T07:01:17.315049+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FW4MSVX3": {
-   "t": "2026-12-24T20:01:11.788151+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GJFK3VS9": {
@@ -5654,6 +5675,18 @@
  },
  "renew_day": "2026-12-25",
  "reserve": [
+  {
+   "a": "B0GKNBFYBY",
+   "c": "Bricolaje",
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/71kAV5gJlBL._AC_UL320_.jpg",
+   "n": 94,
+   "op": 139.99,
+   "p": 104.68,
+   "r": 4.5,
+   "t": "2026-12-25T20:01:33.558358+00:00",
+   "title": "Huepar Nivel Láser con Trípode de 1,5m, 30m 3D Verde Compacto 3x360° Autonivelante, Ideal para Espacios Reducidos, Modo Pulso 70m, con Recargable USB-C, Estuche, Soporte Magnético para Obras&Bricolaje"
+  },
   {
    "a": "B0FZCDFJLF",
    "c": "Maquillaje",
@@ -5677,18 +5710,6 @@
    "r": 4.6,
    "t": "2026-12-25T17:50:53.165713+00:00",
    "title": "Supradyn Energy 90 Comprimidos con 13 vitaminas, 9 minerales y Coenzima Q10"
-  },
-  {
-   "a": "B0GVSHW14M",
-   "c": "Televisores",
-   "e": "📺",
-   "img": "https://m.media-amazon.com/images/I/71s+GrCTeDL._AC_UL320_.jpg",
-   "n": 64,
-   "op": 929.0,
-   "p": 699.0,
-   "r": 4.7,
-   "t": "2026-12-25T16:55:40.295670+00:00",
-   "title": "TCL 55C7L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 2.700 Nits"
   }
  ],
  "store_skip": {
@@ -5717,6 +5738,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 25
+  "n": 26
  }
 }
