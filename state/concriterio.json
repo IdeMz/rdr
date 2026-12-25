@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
-  "Decoración navideña": "2026-12-23T11:31:07.057020+00:00",
+  "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
   "Deportes de equipo": "2026-12-23T08:35:42.174298+00:00",
   "Despensa": "2026-12-24T09:05:43.846961+00:00",
   "Domótica": "2026-12-23T14:45:54.825927+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T13:03:13.196002+00:00",
+ "next_at": "2026-12-25T13:32:34.697600+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -660,19 +660,6 @@
    "s": "ofertas",
    "t": "2026-12-20T11:04:16.311452+00:00",
    "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid",
-   "v": []
-  },
-  "B015I0NRLU": {
-   "c": "Decoración navideña",
-   "d": 33,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/710BE85vQjL._AC_UL320_.jpg",
-   "m": 1128,
-   "op": 26.99,
-   "p": 17.99,
-   "s": "ofertas",
-   "t": "2026-12-11T13:01:56.484880+00:00",
-   "title": "2.7M / 9FT Guirnalda Navidad,Guirnaldas Navideñas con Luces,y 220 Puntas de Ramas, con 30 LED Luces,para Escaleras,Chimenea,Puerta, Interior/Exterior Decoracion Navidad",
    "v": []
   },
   "B015MSX7QS": {
@@ -1428,6 +1415,19 @@
    "s": "ambas",
    "t": "2026-12-18T11:01:43.728716+00:00",
    "title": "UGREEN Soporte Móvil Coche Gravedad con Gancho para Ventilación",
+   "v": []
+  },
+  "B07VD39Z36": {
+   "c": "Decoración navideña",
+   "d": 37,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71cf7Xx6iEL._AC_UL320_.jpg",
+   "m": 1575,
+   "op": 23.99,
+   "p": 15.19,
+   "s": "ofertas",
+   "t": "2026-12-25T13:06:32.194008+00:00",
+   "title": "BLOOMWIN Guirnaldas Cortina Luces USB 1.5m Cadena Luces de Navidad Ventana",
    "v": []
   },
   "B07W5JKFQC": {
@@ -5705,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 12
+  "n": 13
  }
 }
