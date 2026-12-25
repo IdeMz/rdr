@@ -40,7 +40,7 @@
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-24T21:01:21.343797+00:00",
   "Herramientas": "2026-12-24T17:21:06.774815+00:00",
-  "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
+  "Higiene personal": "2026-12-25T15:25:42.155063+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-22T18:31:11.409258+00:00",
   "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T15:21:09.860576+00:00",
+ "next_at": "2026-12-25T15:54:47.612129+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1011,19 +1011,6 @@
    "s": "ambas",
    "t": "2026-12-15T11:01:48.274729+00:00",
    "title": "Olay Eyes Ultimate Contorno de Ojos Antiarrugas para Ojeras y Bolsas, 15ml",
-   "v": []
-  },
-  "B074MFYGSF": {
-   "c": "Bricolaje",
-   "d": 21,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/9154f8zK31L._AC_UL320_.jpg",
-   "m": 1132,
-   "op": 68.71,
-   "p": 54.07,
-   "s": "ofertas",
-   "t": "2026-12-11T15:02:01.960388+00:00",
-   "title": "Amazon Basics Juego de llaves (201 unidades)",
    "v": []
   },
   "B075DKMRPS": {
@@ -3785,6 +3772,19 @@
    "title": "LG 27U421A-B Monitor Curvo 27\" Full HD (1920x1080), VA, 100Hz",
    "v": []
   },
+  "B0F14X81KY": {
+   "c": "Higiene personal",
+   "d": 52,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/6145417Yl4L._AC_UL320_.jpg",
+   "m": 1580,
+   "op": 4.12,
+   "p": 1.99,
+   "s": "ofertas",
+   "t": "2026-12-25T15:26:31.229050+00:00",
+   "title": "Rexona Aerosol All Over Body Ocean Rush 150 ml",
+   "v": []
+  },
   "B0F1DMV19Y": {
    "c": "Droguería",
    "d": 29,
@@ -5656,6 +5656,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B09H7M3RM6",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/81Z5HxXDKRL._AC_UL320_.jpg",
+   "n": 614,
+   "op": 26.34,
+   "p": 19.99,
+   "r": 4.8,
+   "t": "2026-12-25T15:25:42.155063+00:00",
+   "title": "Gillette Clear Gel Eucalipto Antitranspirante Y Desodorante Hombre 6x70ml"
+  },
+  {
    "a": "B0GCZPCMT4",
    "c": "Afeitado y depilación",
    "e": "🪒",
@@ -5678,18 +5690,6 @@
    "r": 4.8,
    "t": "2026-12-25T13:35:41.764790+00:00",
    "title": "Pañales Bambo Nature talla 4 – 7 a 14kg (Pack 6 × 24 Un)"
-  },
-  {
-   "a": "B0F8MPFC9P",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71s6xHuI+5L._AC_UL320_.jpg",
-   "n": 129,
-   "op": 31.99,
-   "p": 25.98,
-   "r": 4.4,
-   "t": "2026-12-25T12:05:42.785203+00:00",
-   "title": "TYCOLE Nave Espacial de Construcción 536 Piezas para Niños Niñas de 6 Años"
   }
  ],
  "store_skip": {
@@ -5716,6 +5716,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 16
+  "n": 17
  }
 }
