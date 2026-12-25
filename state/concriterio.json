@@ -5,7 +5,7 @@
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
   "Afeitado y depilación": "2026-12-25T14:37:12.632379+00:00",
   "Almacenamiento": "2026-12-23T10:05:42.349019+00:00",
-  "Altavoces": "2026-12-22T16:31:08.417403+00:00",
+  "Altavoces": "2026-12-25T16:25:35.802150+00:00",
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
   "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
   "Auriculares": "2026-12-21T12:01:18.508798+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T16:23:42.516658+00:00",
+ "next_at": "2026-12-25T16:51:15.857123+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3720,6 +3720,19 @@
    "title": "Anker Zolo 240W Cable USB C Carga Rapida, [1,8m+1,8m] 2Pack PD 3.1, Nylon",
    "v": []
   },
+  "B0DXKNBQS6": {
+   "c": "Altavoces",
+   "d": 30,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/71OAC2L15TL._AC_UL320_.jpg",
+   "m": 1582,
+   "op": 199.99,
+   "p": 139.0,
+   "s": "busqueda",
+   "t": "2026-12-25T16:26:14.265913+00:00",
+   "title": "JBL Charge 6, Altavoz Bluetooth Portátil Inalámbrico, Negro",
+   "v": []
+  },
   "B0DZCJCKHV": {
    "c": "Domótica",
    "d": 37,
@@ -4407,19 +4420,6 @@
    "s": "ambas",
    "t": "2026-12-16T07:31:35.810348+00:00",
    "title": "Escritorio Elevable Eléctrico, Mesa de Trabajo Ajustable en Altura, Mesa de Oficina en Casa con Tablero Ensamblado, 120 x 60 cm, para Trabajo, Redacción, Juegos",
-   "v": []
-  },
-  "B0G14W2ZWW": {
-   "c": "Tablets",
-   "d": 31,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/61U1OXOnAZL._AC_UL320_.jpg",
-   "m": 1134,
-   "op": 329.0,
-   "p": 225.99,
-   "s": "busqueda",
-   "t": "2026-12-11T16:01:45.034122+00:00",
-   "title": "Samsung Galaxy Tab A11+ 128GB, Tableta con IA, Pantalla de 11\" con 90 Hz, 6GB de Memoria, Altavoces Cuádruples Dolby, Garantía del Fabricante 3 Años + 1 Año Extra, Gris (Versión Española)",
    "v": []
   },
   "B0G3X79XFL": {
@@ -5650,6 +5650,10 @@
    "t": "2026-12-25T07:31:09.980520+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GXH3N61Z": {
+   "t": "2026-12-25T16:25:35.802150+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
@@ -5720,6 +5724,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 18
+  "n": 19
  }
 }
