@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-24T11:05:43.504475+00:00",
   "Tablets": "2026-12-25T07:01:17.315049+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
-  "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
+  "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-23T19:45:55.256427+00:00",
   "eReaders": "2026-12-24T14:46:05.787741+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T11:31:46.668695+00:00",
+ "next_at": "2026-12-25T12:04:23.352270+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3486,6 +3486,19 @@
    "title": "MySims: Colección Sofá y Mantita Switch / Switch 2 | Videojuegos | Castellano",
    "v": []
   },
+  "B0DFTV5C73": {
+   "c": "Textil hogar",
+   "d": 38,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/51nCL1JKioL._AC_UL320_.jpg",
+   "m": 1572,
+   "op": 121.9,
+   "p": 75.99,
+   "s": "ambas",
+   "t": "2026-12-25T11:36:19.110139+00:00",
+   "title": "DWR Edredón de Plumas y Plumón 4 Estaciones, Cama 135/150-220x240cm",
+   "v": []
+  },
   "B0DFZR8R74": {
    "c": "Impresoras",
    "d": 10,
@@ -3549,19 +3562,6 @@
    "s": "ambas",
    "t": "2026-12-21T14:01:44.942678+00:00",
    "title": "Reloj Inteligente Hombre Mujer, 126+Deportes Smartwatch HD de 1,47\" con Notificaciones Bluetooth, Podómetro, Monitor de Sueño, Monitor de Frecuencia Cardíaca, SpO2, Impermeable IP68 para Android/iOS",
-   "v": []
-  },
-  "B0DK14GTR2": {
-   "c": "Redes y wifi",
-   "d": 36,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/61-nLoRf00L._AC_UL320_.jpg",
-   "m": 1125,
-   "op": 13.99,
-   "p": 8.99,
-   "s": "ambas",
-   "t": "2026-12-11T11:31:32.444157+00:00",
-   "title": "UGREEN USB WiFi 6 AX900 Adaptador WiFi USB para PC Doble Banda 5GHz 2.4GHz",
    "v": []
   },
   "B0DMSJ9L5T": {
@@ -5595,10 +5595,6 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B085S6LY3V": {
-   "t": "2026-12-24T11:05:43.504475+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B087PXS519": {
    "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5651,6 +5647,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0HD6TKPDM",
+   "c": "Textil hogar",
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/81pmXnsO9jL._AC_UL320_.jpg",
+   "n": 56,
+   "op": 25.59,
+   "p": 21.75,
+   "r": 4.3,
+   "t": "2026-12-25T11:35:44.116328+00:00",
+   "title": "Edredón 4 Estaciones Blanco 140x200 cm, Microfibra 300 gsm"
+  },
+  {
    "a": "B0H3MZ9DXV",
    "c": "Accesorios de portátil",
    "e": "🖲️",
@@ -5673,18 +5681,6 @@
    "r": 4.3,
    "t": "2026-12-25T09:01:22.934307+00:00",
    "title": "Reolink Cámara PoE IP 4K 8MP de Doble Lente de 180°, IK10, IP67, Duo 2V PoE"
-  },
-  {
-   "a": "B0D261NDPV",
-   "c": "Accesorios de coche",
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/618KJifz9CL._AC_UL320_.jpg",
-   "n": 549,
-   "op": 96.99,
-   "p": 67.44,
-   "r": 4.6,
-   "t": "2026-12-25T08:31:03.956241+00:00",
-   "title": "Gaahleri Airbrush Premium Series GHPM-Mobius 0.2mm"
   }
  ],
  "store_skip": {
@@ -5711,6 +5707,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 9
+  "n": 10
  }
 }
