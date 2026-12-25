@@ -2982,6 +2982,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711387293935": {
+   "a": "B0CT614TLV",
+   "t": "2026-12-25T05:09:51.992597+00:00",
+   "title": "ASUS Prime H610M-A-CSM Intel H610 LGA 1700 Micro ATX Marca",
+   "v": 3,
+   "via": "ean"
+  },
   "4711387334386": {
    "a": "B07M6J19V9",
    "t": "2026-11-28T16:01:01.710112+00:00",
@@ -7409,6 +7416,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8431775036222": {
+   "a": "B0FM78Z7GP",
+   "t": "2026-12-25T05:09:51.992597+00:00",
+   "title": "Nilox nxm272k20001 Monitor 27\" 2k 200hz IPS",
+   "v": 3,
+   "via": "ean"
+  },
   "8431775136595": {
    "a": "B0GTW8VRGC",
    "t": "2026-12-02T21:15:40.179233+00:00",
@@ -11057,6 +11071,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46239681516": {
+   "ahorro_vs_amazon": 15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 43.61,
+   "amz_title": "ASUS Prime H610M-A-CSM Intel H610 LGA 1700 Micro ATX Marca",
+   "asin": "B0CT614TLV",
+   "disponible": true,
+   "ean": "4711387293935",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "15 % por debajo del habitual en Amazon (43.61)",
+   "name": "ASUS PRIME H610M-A-CSM Intel H610 LGA 1700 DDR5 mATX Negro 2 ranuras M.2 Placa base",
+   "pp_drop": 41,
+   "pp_median": 62.94,
+   "pp_price": 36.95,
+   "t": "2026-12-25T05:09:51.992597+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46239681999": {
    "ahorro_vs_amazon": -11,
    "amz_low30": null,
@@ -11292,11 +11326,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry Mega Compact 7,5L 2020W Programas predefinidos Negro EZ8618 pantalla táctil Freidora de aire",
-   "pista": "1467563 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 24,
-   "pp_median": 132.95,
-   "pp_price": 100.95,
-   "t": "2026-12-23T23:20:31.187820+00:00",
+   "pista": "1531310 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 35,
+   "pp_median": 121.96,
+   "pp_price": 78.95,
+   "t": "2026-12-25T05:09:51.992597+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12608,6 +12642,26 @@
    "pp_median": 390.95,
    "pp_price": 299.95,
    "t": "2026-12-21T04:50:28.272289+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599140818": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 188.0,
+   "amz_title": "Nilox nxm272k20001 Monitor 27\" 2k 200hz IPS",
+   "asin": "B0FM78Z7GP",
+   "disponible": true,
+   "ean": "8431775036222",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (188.00)",
+   "name": "Monitor gaming Nilox 27 pulgadas 200Hz 2K IPS Negro NXM272K20001",
+   "pp_drop": 30,
+   "pp_median": 210.0,
+   "pp_price": 146.95,
+   "t": "2026-12-25T05:09:51.992597+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15207,14 +15261,14 @@
    }
   }
  },
- "night_at": "2026-12-25T04:50:32.470915+00:00",
+ "night_at": "2026-12-25T05:09:51.992597+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 32,
-  "oferta_real": 22,
+  "oferta_real": 24,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-25T04:50:32.470915+00:00"
+ "updated": "2026-12-25T05:09:51.992597+00:00"
 }
