@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T15:54:47.612129+00:00",
+ "next_at": "2026-12-25T16:23:42.516658+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1194,19 +1194,6 @@
    "s": "busqueda",
    "t": "2026-12-23T08:06:19.771228+00:00",
    "title": "DJI Neo, dron mini con cámara 4K UHD para adultos",
-   "v": []
-  },
-  "B07GPWY8S6": {
-   "c": "Barras de sonido",
-   "d": 38,
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/71cHoHJZkYL._AC_UY218_.jpg",
-   "m": 1133,
-   "op": 29.99,
-   "p": 18.49,
-   "s": "ofertas",
-   "t": "2026-12-11T15:32:12.227931+00:00",
-   "title": "Trust Arys Barra de Sonido para PC/Ordenador Portátil, 12 W, Negro",
    "v": []
   },
   "B07GXS35PG": {
@@ -5416,6 +5403,21 @@
    "u": "https://www.awin1.com/pclick.php?p=40470441031&a=3134713&m=77138",
    "v": []
   },
+  "pp:44787548785": {
+   "auto": true,
+   "c": "",
+   "d": 32,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/products/102973/sony-zv-e10-16-50mm-oss-ii-camara-vlogging-aps-c-24-2mp_1_l.webp",
+   "m": 1581,
+   "op": 816.15,
+   "p": 553.95,
+   "st": "POWERPLANET",
+   "t": "2026-12-25T15:55:41.000788+00:00",
+   "title": "Sony ZV-E10 + E PZ 16-50mm F3.5-5.6 OSS II Vlogging APS-C 24.2 MP estabilizador WiFi Bluetooth 4.1 Cámara EVIL",
+   "u": "https://www.awin1.com/pclick.php?p=44787548785&a=3134713&m=77138",
+   "v": []
+  },
   "pp:44787548808": {
    "auto": true,
    "c": "",
@@ -5699,6 +5701,8 @@
   "pp:45956991755": "2026-12-24T21:01:21.343797+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
   "pp:46186024135": "2026-12-24T18:31:07.253122+00:00",
+  "pp:46239681516": "2026-12-25T15:55:41.000788+00:00",
+  "pp:46239685052": "2026-12-25T15:55:41.000788+00:00",
   "pp:46256205805": "2026-12-24T18:31:07.253122+00:00",
   "pp:46599140818": "2026-12-25T13:35:41.764790+00:00",
   "pp:46599142001": "2026-12-24T21:01:21.343797+00:00",
@@ -5716,6 +5720,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 17
+  "n": 18
  }
 }
