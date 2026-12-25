@@ -7093,6 +7093,13 @@
    "title": "Ariete 00c462800ar0 Hei?luftfritteuse 7 L Antihaftbeschichtung, BpA-Frei, Digitaler Timer, F?r Lebensmittel, Hei?lufT-Funktion, LcD-Display, UmlufT-F",
    "via": "ean"
   },
+  "8003705122260": {
+   "a": "B0BVVWBPRR",
+   "t": "2026-12-25T05:35:28.732029+00:00",
+   "title": "Freidora sin aceite Ariete 4626 6L, 1300 W, Capacidad 6L, Capacidad de cocción 2,5kg, 8 programas preestablecidos, Temperatura hasta 200°, Cesta transparente pa",
+   "v": 3,
+   "via": "nombre"
+  },
   "8003705122444": {
    "a": "",
    "t": "2026-12-15T04:05:32.080466+00:00",
@@ -11520,6 +11527,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46247661679": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 78.9,
+   "amz_title": "Freidora sin aceite Ariete 4626 6L, 1300 W, Capacidad 6L, Capacidad de cocción 2,5kg, 8 programas preestablecidos, Temperatura hasta 200°, Cesta transparente pa",
+   "asin": "B0BVVWBPRR",
+   "disponible": true,
+   "ean": "8003705122260",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "24 % por debajo del habitual en Amazon (78.90)",
+   "name": "Ariete 6L 1300W 8 programas Blanco 4626/03 pantalla táctil Freidora de aire",
+   "pp_drop": 33,
+   "pp_median": 88.95,
+   "pp_price": 59.96,
+   "t": "2026-12-25T05:35:28.732029+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46247662259": {
    "ahorro_vs_amazon": -13,
    "amz_low30": null,
@@ -12794,7 +12821,7 @@
    "pp_drop": 29,
    "pp_median": 414.95,
    "pp_price": 292.95,
-   "t": "2026-12-23T05:09:52.936881+00:00",
+   "t": "2026-12-25T05:35:28.732029+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13534,10 +13561,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Sensor de movimiento Ajax MotionCam Outdoor Blanco Inalámbrico",
-   "pp_drop": 32,
-   "pp_median": 273.94,
+   "pp_drop": 27,
+   "pp_median": 254.95,
    "pp_price": 185.95,
-   "t": "2026-12-23T05:09:52.936881+00:00",
+   "t": "2026-12-25T05:35:28.732029+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15261,14 +15288,14 @@
    }
   }
  },
- "night_at": "2026-12-25T05:09:51.992597+00:00",
+ "night_at": "2026-12-25T05:35:28.732029+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 32,
-  "oferta_real": 24,
+  "oferta_real": 25,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-25T05:09:51.992597+00:00"
+ "updated": "2026-12-25T05:35:28.732029+00:00"
 }
