@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
   "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
   "Auriculares": "2026-12-25T19:01:16.812164+00:00",
-  "Barras de sonido": "2026-12-23T21:45:50.803220+00:00",
+  "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
   "Baño": "2026-12-23T12:31:10.166404+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-24T08:35:41.813370+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T19:30:04.192618+00:00",
+ "next_at": "2026-12-25T20:01:01.200935+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1702,19 +1702,6 @@
    "s": "ambas",
    "t": "2026-12-19T07:31:42.891346+00:00",
    "title": "Gillette Blue3 Smooth Maquinillas de Afeitar Desechables Hombre, Pack de 16",
-   "v": []
-  },
-  "B08FHXNT8X": {
-   "c": "Videojuegos",
-   "d": 46,
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/716X+Z6ZwqL._AC_UY218_.jpg",
-   "m": 1140,
-   "op": 30.7,
-   "p": 16.48,
-   "s": "ofertas",
-   "t": "2026-12-11T19:01:58.267144+00:00",
-   "title": "Paladone Luz de Iconos Xbox - Lámpara Decorativa, Modo Dinámico, Accesorio de Escritorio, Producto Oficial",
    "v": []
   },
   "B08G4R7SG5": {
@@ -4604,6 +4591,19 @@
    "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
    "v": []
   },
+  "B0GT1L936M": {
+   "c": "Barras de sonido",
+   "d": 35,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/31HfQg8CNZL._AC_UL320_.jpg",
+   "m": 1588,
+   "op": 399.0,
+   "p": 259.0,
+   "s": "busqueda",
+   "t": "2026-12-25T19:32:54.678975+00:00",
+   "title": "Sony BRAVIA Theatre Bar 5 Barra de Sonido 3.1 Canales HT-B500",
+   "v": []
+  },
   "B0GTR33L2Y": {
    "c": "Monitores",
    "d": 30,
@@ -5373,21 +5373,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3PaKZkl",
    "v": []
   },
-  "pp:39147029473": {
-   "auto": true,
-   "c": "",
-   "d": 61,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/86728/razer_blackshark_v2_x_negro_verde_l.webp",
-   "m": 1141,
-   "op": 109.94,
-   "p": 42.96,
-   "st": "POWERPLANET",
-   "t": "2026-12-11T19:30:58.255844+00:00",
-   "title": "Razer Blackshark V2 X Negro/Verde ANC con micrófono Auriculares gaming",
-   "u": "https://www.awin1.com/pclick.php?p=39147029473&a=3134713&m=77138",
-   "v": []
-  },
   "pp:40470441031": {
    "auto": true,
    "c": "",
@@ -5708,7 +5693,7 @@
  ],
  "store_skip": {
   "pp:41405667926": "2026-12-24T21:01:21.343797+00:00",
-  "pp:45243451548": "2026-12-24T19:31:07.686724+00:00",
+  "pp:45243451548": "2026-12-25T19:31:09.806347+00:00",
   "pp:45243451599": "2026-12-24T20:31:26.338363+00:00",
   "pp:45956991755": "2026-12-24T21:01:21.343797+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
@@ -5732,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 24
+  "n": 25
  }
 }
