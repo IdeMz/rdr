@@ -14,7 +14,7 @@
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-24T08:35:41.813370+00:00",
   "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
-  "Cafeteras": "2026-12-22T12:31:07.667671+00:00",
+  "Cafeteras": "2026-12-25T20:45:50.305401+00:00",
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
   "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
   "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T20:44:55.468500+00:00",
+ "next_at": "2026-12-25T21:12:38.765934+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2391,19 +2391,6 @@
    "s": "ofertas",
    "t": "2026-12-13T19:02:10.437163+00:00",
    "title": "RYZE IKARUS Pala de Padel 100% Fibra de Carbono - Máxima Potencia y Control - 360g con Superficie 3D Spin - Raqueta de Padel Duradera - Espuma EVA-17 Flex - para Hombre y Mujer con Funda Incluido",
-   "v": []
-  },
-  "B0BHJ2ZMV7": {
-   "c": "Perros",
-   "d": 33,
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/61I1qa09lPL._AC_UL320_.jpg",
-   "m": 1143,
-   "op": 19.91,
-   "p": 13.29,
-   "s": "ofertas",
-   "t": "2026-12-11T20:31:32.376304+00:00",
-   "title": "Arnés Táctico para Perros Medianos y Grandes, Antitirones, Reflectante, Uso Profesional, M, Negro",
    "v": []
   },
   "B0BJV1PY2N": {
@@ -5072,6 +5059,19 @@
    "title": "Drone GPS con Camara para Adulto Principiante,Pantalla 4.5\" LCD HD,Tarjeta SD de 32GB Drone Profesional Drone Follow Me con Seguimiento Automatico,Vuelo Circular Posicionamiento Óptico,3 Velocidades",
    "v": []
   },
+  "B0HDYR5V4T": {
+   "c": "Cafeteras",
+   "d": 23,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/81jjwp3MpTL._AC_UL320_.jpg",
+   "m": 1591,
+   "op": 259.0,
+   "p": 199.99,
+   "s": "ofertas",
+   "t": "2026-12-25T20:48:24.670003+00:00",
+   "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes",
+   "v": []
+  },
   "B0HFLN64VZ": {
    "c": "Audio y hi-fi",
    "d": 31,
@@ -5723,7 +5723,7 @@
  "store_skip": {
   "pp:41405667926": "2026-12-24T21:01:21.343797+00:00",
   "pp:45243451548": "2026-12-25T19:31:09.806347+00:00",
-  "pp:45243451599": "2026-12-24T20:31:26.338363+00:00",
+  "pp:45243451599": "2026-12-25T20:45:50.305401+00:00",
   "pp:45956991755": "2026-12-24T21:01:21.343797+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
   "pp:46186024135": "2026-12-25T18:31:18.495601+00:00",
@@ -5734,9 +5734,8 @@
   "pp:46599140818": "2026-12-25T13:35:41.764790+00:00",
   "pp:46599142001": "2026-12-24T21:01:21.343797+00:00",
   "pp:46599143206": "2026-12-24T21:31:07.244731+00:00",
-  "pp:46853995878": "2026-12-24T20:31:26.338363+00:00",
-  "pp:46853995879": "2026-12-25T13:35:41.764790+00:00",
-  "pp:47141846394": "2026-12-24T20:31:26.338363+00:00"
+  "pp:46853995878": "2026-12-25T20:45:50.305401+00:00",
+  "pp:46853995879": "2026-12-25T13:35:41.764790+00:00"
  },
  "summary_day": "2026-12-24",
  "tg_offset": 511048346,
@@ -5746,6 +5745,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 27
+  "n": 28
  }
 }
