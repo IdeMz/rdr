@@ -1118,6 +1118,26 @@
     ]
    }
   },
+  "0760557865339": {
+   "a": "",
+   "t": "2026-12-25T06:35:24.181313+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 2TB, 5000 MB/s, Lenovo Legion Go"
+    ],
+    "modelo": [
+     "Transcend Cámara acción DrivePro Body 40 128GB con visión nocturna",
+     "Transcend Disco duro Externo Antigolpes StoreJet 25H3 2TB, Backup One-Touch",
+     "Transcend SSD portátil Doble ESD310 512GB, 1050 MB/s, USB-A+C, Memoria USB"
+    ],
+    "nombre": [
+     "Transcend SSD MTE220S PCIe 3.0 M.2 2280 512GB, 3500 MB/s, caché DRAM",
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go",
+     "Kingspec 2TB M.2 SSD 2280 NVMe PCIe Gen4x4, Velocidad de Lectura hasta 7400 MB/s, 3D NAND Flash Inte"
+    ]
+   }
+  },
   "0766907008555": {
    "a": "B08HDQBMJN",
    "t": "2026-12-11T23:20:32.814454+00:00",
@@ -3338,6 +3358,13 @@
    "a": "B09CL8BDSY",
    "t": "2026-11-16T15:05:39.512603+00:00",
    "title": "Asus Rog Strix X870E-H Gaming Wifi7 - Hatsune Miku Edition - Motherboard - Atx - Socket Am5 - Amd X870e Chipsatz - Usb4, UsB-C 3.2 Gen 2x2, UsB-C 3.2",
+   "via": "ean"
+  },
+  "4711636234245": {
+   "a": "B09BMQNNR1",
+   "t": "2026-12-25T06:35:24.181313+00:00",
+   "title": "ASUS Prime Radeon RX 9070 XT 16GB GDDR6 White OC Edition - Tarjeta gráfica (PCIe 5.0, HDMI/DP 2.1, diseño de 2,5 Ranuras, Ventiladores Axial-Tech, rodamientos d",
+   "v": 3,
    "via": "ean"
   },
   "4711636236980": {
@@ -9372,11 +9399,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "SanDisk Extreme Portable V3 2TB USB 3.2 Gen 2x2 2000MB/s IP65 SSD externo",
-   "pista": "2089233 bytes; 31 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2213804 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 21,
    "pp_median": 573.95,
    "pp_price": 453.96,
-   "t": "2026-12-25T00:05:25.449932+00:00",
+   "t": "2026-12-25T06:35:24.181313+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12101,6 +12128,26 @@
    "t": "2026-12-11T18:01:06.116732+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599139715": {
+   "ahorro_vs_amazon": -7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 999.99,
+   "amz_title": "ASUS Prime Radeon RX 9070 XT 16GB GDDR6 White OC Edition - Tarjeta gráfica (PCIe 5.0, HDMI/DP 2.1, diseño de 2,5 Ranuras, Ventiladores Axial-Tech, rodamientos d",
+   "asin": "B09BMQNNR1",
+   "disponible": true,
+   "ean": "4711636234245",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 999.99 frente a 1065.95",
+   "name": "ASUS Prime Radeon RX 9070 XT OC 16GB GDDR6 3 ventiladores Tarjeta gráfica",
+   "pp_drop": 17,
+   "pp_median": 1277.95,
+   "pp_price": 1065.95,
+   "t": "2026-12-25T06:35:24.181313+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46599139734": {
    "ahorro_vs_amazon": -4,
@@ -15176,6 +15223,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47154704862": {
+   "ean": "0760557865339",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Transcend PCIe SSD 410S 2TB NVMe M.2 2242 Negro",
+   "pp_drop": 18,
+   "pp_median": 848.95,
+   "pp_price": 699.95,
+   "t": "2026-12-25T06:35:24.181313+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 2TB, 5000 MB/s, Lenovo Legion Go"
+    ],
+    "modelo": [
+     "Transcend Cámara acción DrivePro Body 40 128GB con visión nocturna",
+     "Transcend Disco duro Externo Antigolpes StoreJet 25H3 2TB, Backup One-Touch",
+     "Transcend SSD portátil Doble ESD310 512GB, 1050 MB/s, USB-A+C, Memoria USB"
+    ],
+    "nombre": [
+     "Transcend SSD MTE220S PCIe 3.0 M.2 2280 512GB, 3500 MB/s, caché DRAM",
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go",
+     "Kingspec 2TB M.2 SSD 2280 NVMe PCIe Gen4x4, Velocidad de Lectura hasta 7400 MB/s, 3D NAND Flash Inte"
+    ]
+   }
+  },
   "47154704914": {
    "ean": "0760557862680",
    "lista": "candidates",
@@ -15267,14 +15341,14 @@
    }
   }
  },
- "night_at": "2026-12-25T06:20:33.323274+00:00",
+ "night_at": "2026-12-25T06:35:24.181313+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 0,
-  "no_esta": 32,
+  "no_esta": 33,
   "oferta_real": 25,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-25T06:20:33.323274+00:00"
+ "updated": "2026-12-25T06:35:24.181313+00:00"
 }
