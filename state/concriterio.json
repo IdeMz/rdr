@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-24T11:05:43.504475+00:00",
   "Tablets": "2026-12-25T07:01:17.315049+00:00",
-  "Televisores": "2026-12-20T10:01:11.857036+00:00",
+  "Televisores": "2026-12-25T16:55:40.295670+00:00",
   "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-25T14:06:03.767593+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T16:51:15.857123+00:00",
+ "next_at": "2026-12-25T17:20:47.386327+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4526,19 +4526,6 @@
    "title": "MOVA LiDAX Ultra 1200 Robot cortacésped, sin RTK",
    "v": []
   },
-  "B0GFPJXKN7": {
-   "c": "Aspiradoras",
-   "d": 50,
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/61gJOfWwV4L._AC_UL320_.jpg",
-   "m": 1135,
-   "op": 399.0,
-   "p": 199.0,
-   "s": "ambas",
-   "t": "2026-12-11T16:31:30.435681+00:00",
-   "title": "iRobot Roomba Mini Robot Aspirador y Friegasuelos con Base AutoEmpty (hasta 90 días), Navegación LiDAR, Aspiración 7000Pa, Diseño Compacto para Espacios Reducidos, App, Mopas perfumadas, Blanco",
-   "v": []
-  },
   "B0GFYDJ6R7": {
    "c": "Altavoces",
    "d": 51,
@@ -4628,6 +4615,19 @@
    "s": "busqueda",
    "t": "2026-12-19T09:31:28.587212+00:00",
    "title": "Xiaomi Monitor Gaming Curvo 2K 34 Pulgadas,180Hz,1ms GTG,1500R,C34WQDA-RGGL",
+   "v": []
+  },
+  "B0GVF2P153": {
+   "c": "Televisores",
+   "d": 37,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71u9Hy9if8L._AC_UL320_.jpg",
+   "m": 1583,
+   "op": 629.0,
+   "p": 399.0,
+   "s": "busqueda",
+   "t": "2026-12-25T16:56:16.986922+00:00",
+   "title": "LG 55QNED80B6B - Smart TV QNED EVO AI 55\" 4K Sin Reflejos 94%, 2026",
    "v": []
   },
   "B0GVJFFL9F": {
@@ -5590,10 +5590,6 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00KYOVRLS": {
-   "t": "2026-12-24T16:50:48.510308+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B079Z9PTT7": {
    "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5608,10 +5604,6 @@
   },
   "B087PXS519": {
    "t": "2026-12-24T21:01:21.343797+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B09SLGZDXH": {
-   "t": "2026-12-24T16:50:48.510308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BV75Q4DN": {
@@ -5650,6 +5642,10 @@
    "t": "2026-12-25T07:31:09.980520+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GR9JWH4T": {
+   "t": "2026-12-25T16:55:40.295670+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GXH3N61Z": {
    "t": "2026-12-25T16:25:35.802150+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5661,6 +5657,18 @@
  },
  "renew_day": "2026-12-25",
  "reserve": [
+  {
+   "a": "B0GVSHW14M",
+   "c": "Televisores",
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71s+GrCTeDL._AC_UL320_.jpg",
+   "n": 64,
+   "op": 929.0,
+   "p": 699.0,
+   "r": 4.7,
+   "t": "2026-12-25T16:55:40.295670+00:00",
+   "title": "TCL 55C7L 55 Pulgadas SQD-Mini LED 4K HDR10+ Smart TV, 2.700 Nits"
+  },
   {
    "a": "B09H7M3RM6",
    "c": "Higiene personal",
@@ -5684,18 +5692,6 @@
    "r": 4.2,
    "t": "2026-12-25T14:37:12.632379+00:00",
    "title": "Braun Depiladora Luz Pulsada Silk·expert Pro 5, PL5311, Blanco/Oro"
-  },
-  {
-   "a": "B07Y4MJFWC",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/71Bva5ICNsL._AC_UL320_.jpg",
-   "n": 89,
-   "op": 50.79,
-   "p": 35.93,
-   "r": 4.8,
-   "t": "2026-12-25T13:35:41.764790+00:00",
-   "title": "Pañales Bambo Nature talla 4 – 7 a 14kg (Pack 6 × 24 Un)"
   }
  ],
  "store_skip": {
@@ -5724,6 +5720,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 19
+  "n": 20
  }
 }
