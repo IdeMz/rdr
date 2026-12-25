@@ -71,7 +71,7 @@
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
   "Ropa de abrigo": "2026-12-23T10:35:42.112671+00:00",
-  "Ropa deportiva": "2026-12-22T09:31:08.523123+00:00",
+  "Ropa deportiva": "2026-12-25T21:46:12.295705+00:00",
   "Salud": "2026-12-25T11:05:40.715553+00:00",
   "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T21:44:49.626694+00:00",
+ "next_at": "2026-12-25T22:12:59.269011+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1196,19 +1196,6 @@
    "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
    "v": []
   },
-  "B07K96BMXB": {
-   "c": "Oficina",
-   "d": 30,
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/71SQF+ZHmSL._AC_UL320_.jpg",
-   "m": 1145,
-   "op": 17.19,
-   "p": 12.03,
-   "s": "ofertas",
-   "t": "2026-12-11T21:31:48.590500+00:00",
-   "title": "Amazon Basics Rectangular Organizador de cartas apilable de oficina, bandeja de escritorio, paquete de 2, Tamaño carta, negro",
-   "v": []
-  },
   "B07KQR9VXG": {
    "c": "Ciclismo",
    "d": 27,
@@ -1611,6 +1598,19 @@
    "s": "ofertas",
    "t": "2026-12-23T13:16:34.974049+00:00",
    "title": "Todocama - Almohada viscoelástica, núcleo Compacto. Doble Funda con Cremallera. Tejido Aloe Vera Plus. Termorregulable adaptabilidad al Cuello. (Pack de 2 Unidades - 75 cm)",
+   "v": []
+  },
+  "B0874V8THD": {
+   "c": "Ropa deportiva",
+   "d": 36,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/51BcAOQs+PL._AC_UL320_.jpg",
+   "m": 1593,
+   "op": 40.0,
+   "p": 25.49,
+   "s": "busqueda",
+   "t": "2026-12-25T21:46:53.153122+00:00",
+   "title": "Men's Heatgearâ® Armour Long Sleeve Camiseta Hombre (Pack de 1)",
    "v": []
   },
   "B087MJ6B9J": {
@@ -5598,6 +5598,10 @@
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0B6P75WB9": {
+   "t": "2026-12-25T21:46:12.295705+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BHSTNK8D": {
    "t": "2026-12-25T18:31:18.495601+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5666,6 +5670,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B0CZ9K2V4X",
+   "c": "Ropa deportiva",
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/51EFiF9b8pL._AC_UL320_.jpg",
+   "n": 2400,
+   "op": 23.0,
+   "p": 14.99,
+   "r": 4.5,
+   "t": "2026-12-25T21:46:12.295705+00:00",
+   "title": "Men's Camiseta Squadra 25"
+  },
+  {
    "a": "B0CG6NBJ61",
    "c": "Smartwatch",
    "e": "⌚",
@@ -5688,18 +5704,6 @@
    "r": 4.5,
    "t": "2026-12-25T20:01:33.558358+00:00",
    "title": "Huepar Nivel Láser con Trípode de 1,5m, 30m 3D Verde Compacto 3x360° Autonivelante, Ideal para Espacios Reducidos, Modo Pulso 70m, con Recargable USB-C, Estuche, Soporte Magnético para Obras&Bricolaje"
-  },
-  {
-   "a": "B0FZCDFJLF",
-   "c": "Maquillaje",
-   "e": "💄",
-   "img": "https://m.media-amazon.com/images/I/61aL0u8enpL._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 14.95,
-   "p": 10.88,
-   "r": 4.2,
-   "t": "2026-12-25T18:31:18.495601+00:00",
-   "title": "NYX Professional Makeup Make 'EM Wonder Foundation, Nude, 30ml"
   }
  ],
  "store_skip": {
@@ -5714,7 +5718,7 @@
   "pp:46599140338": "2026-12-25T17:20:49.387560+00:00",
   "pp:46599140818": "2026-12-25T13:35:41.764790+00:00",
   "pp:46599142001": "2026-12-25T21:16:08.748655+00:00",
-  "pp:46599143206": "2026-12-24T21:31:07.244731+00:00",
+  "pp:46599143206": "2026-12-25T21:46:12.295705+00:00",
   "pp:46853995878": "2026-12-25T20:45:50.305401+00:00",
   "pp:46853995879": "2026-12-25T13:35:41.764790+00:00"
  },
@@ -5726,6 +5730,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 29
+  "n": 30
  }
 }
