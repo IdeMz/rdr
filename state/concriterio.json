@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
-  "Suplementos": "2026-12-24T11:05:43.504475+00:00",
+  "Suplementos": "2026-12-25T17:50:53.165713+00:00",
   "Tablets": "2026-12-25T07:01:17.315049+00:00",
   "Televisores": "2026-12-25T16:55:40.295670+00:00",
   "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T17:48:02.752162+00:00",
+ "next_at": "2026-12-25T18:20:24.118511+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -465,6 +465,19 @@
    "s": "busqueda",
    "t": "2026-12-20T10:31:39.664352+00:00",
    "title": "Nespresso Krups Inissia XN1005 - Cafetera monodosis de cápsulas Nespresso, 19 bares, apagado automático, color rojo",
+   "v": []
+  },
+  "B00GY2JCXE": {
+   "c": "Suplementos",
+   "d": 38,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71KvJlcKM0L._AC_UL320_.jpg",
+   "m": 1585,
+   "op": 13.98,
+   "p": 8.69,
+   "s": "ambas",
+   "t": "2026-12-25T17:52:29.880679+00:00",
+   "title": "Multicentrum Mujer Multivitamínico Multimineral Sin Gluten, 30 Comprimidos",
    "v": []
   },
   "B00H4VSO9M": {
@@ -959,19 +972,6 @@
    "s": "ofertas",
    "t": "2026-12-21T12:31:30.262895+00:00",
    "title": "Gabel Uomo - Juego de Toallas, Color Azul eléctrico, 100 x 60 cm",
-   "v": []
-  },
-  "B071NFGZH4": {
-   "c": "Cuidado del cabello",
-   "d": 47,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/61naa1bHqtL._AC_UL320_.jpg",
-   "m": 1137,
-   "op": 9.9,
-   "p": 5.23,
-   "s": "ofertas",
-   "t": "2026-12-11T17:31:56.064543+00:00",
-   "title": "Nuggela & Sulé Champú Nº1 Fuerza & Volumen. Extracto de Cebolla Roja",
    "v": []
   },
   "B073JZ5F8V": {
@@ -5630,6 +5630,10 @@
    "t": "2026-12-24T21:01:21.343797+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F1NJZJH2": {
+   "t": "2026-12-25T17:50:53.165713+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FL2N5XY6": {
    "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5658,6 +5662,18 @@
  "renew_day": "2026-12-25",
  "reserve": [
   {
+   "a": "B00J5FV190",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/71Vf6xLvnqL._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 32.91,
+   "p": 25.89,
+   "r": 4.6,
+   "t": "2026-12-25T17:50:53.165713+00:00",
+   "title": "Supradyn Energy 90 Comprimidos con 13 vitaminas, 9 minerales y Coenzima Q10"
+  },
+  {
    "a": "B0GVSHW14M",
    "c": "Televisores",
    "e": "📺",
@@ -5680,18 +5696,6 @@
    "r": 4.8,
    "t": "2026-12-25T15:25:42.155063+00:00",
    "title": "Gillette Clear Gel Eucalipto Antitranspirante Y Desodorante Hombre 6x70ml"
-  },
-  {
-   "a": "B0GCZPCMT4",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81dCx++gXeL._AC_UL320_.jpg",
-   "n": 672,
-   "op": 669.0,
-   "p": 331.55,
-   "r": 4.2,
-   "t": "2026-12-25T14:37:12.632379+00:00",
-   "title": "Braun Depiladora Luz Pulsada Silk·expert Pro 5, PL5311, Blanco/Oro"
   }
  ],
  "store_skip": {
@@ -5722,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 21
+  "n": 22
  }
 }
