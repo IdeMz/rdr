@@ -81,13 +81,13 @@
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
-  "Zapatillas": "2026-12-23T19:45:55.256427+00:00",
+  "Zapatillas": "2026-12-25T14:06:03.767593+00:00",
   "eReaders": "2026-12-24T14:46:05.787741+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T14:03:21.508666+00:00",
+ "next_at": "2026-12-25T14:34:13.127468+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1481,6 +1481,19 @@
    "s": "ofertas",
    "t": "2026-12-18T20:17:31.401482+00:00",
    "title": "Reloj Carlie para Mujer, Movimiento de Cuarzo de Tres Agujas con Correa de Piel",
+   "v": []
+  },
+  "B07Z3CD6FQ": {
+   "c": "Zapatillas",
+   "d": 32,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/71VxItzNDZL._AC_UL320_.jpg",
+   "m": 1577,
+   "op": 42.99,
+   "p": 29.23,
+   "s": "ofertas",
+   "t": "2026-12-25T14:06:31.834370+00:00",
+   "title": "Barefoot Hombre Mujer Zapatillas Minimalistas para Zero Drop Soles y Wide Tox Box,Gr.35-48 EU",
    "v": []
   },
   "B07Z4XRRWS": {
@@ -5270,21 +5283,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4s0ZxLP",
    "v": []
   },
-  "ae:1005012297293142": {
-   "auto": true,
-   "c": "",
-   "d": 10,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S2dce5c7ccec043059d96f15898d59378U.jpg",
-   "m": 1130,
-   "op": 33.7,
-   "p": 30.19,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-11T14:01:10.344065+00:00",
-   "title": "Teclado Mecánico Akko MonsGeek FUN60 PRO HE con Interruptores Magnéticos, Teclado para Juegos al 60%, Respuesta Rápida de 0.01 mm, 8K, Cableado, Personalizable",
-   "u": "https://s.click.aliexpress.com/e/_c4SVA6V3",
-   "v": []
-  },
   "ae:1005012588749803": {
    "auto": true,
    "c": "",
@@ -5705,6 +5703,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 14
+  "n": 15
  }
 }
