@@ -9647,7 +9647,7 @@
    "pp_drop": 21,
    "pp_median": 305.95,
    "pp_price": 240.95,
-   "t": "2026-12-23T09:35:44.166564+00:00",
+   "t": "2026-12-25T10:01:17.448436+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11975,22 +11975,22 @@
    "veredicto": "oferta_real"
   },
   "46599139193": {
-   "ahorro_vs_amazon": 2,
+   "ahorro_vs_amazon": -3,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 448.0,
+   "amz_price": 427.0,
    "amz_title": "OPPO Reno16 F 5G Smartphone Libre, 8GB RAM + 256GB, Pantalla AMOLED 6,57” 120Hz HDR10+, Cámara 50MP con Teleobjetivo, Selfie 50MP, Batería 6500mAh, Carga 45W, I",
    "asin": "B0H4N9BLB7",
    "disponible": true,
    "ean": "6942675401215",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 448.00 frente a 437.95",
+   "motivo": "Amazon 427.00 frente a 437.95",
    "name": "OPPO Reno16 F 5G 8GB/256GB Negro 6,57 pulgadas AMOLED 120Hz 50MP 6500mAh 45W NFC",
    "pp_drop": 19,
    "pp_median": 539.99,
    "pp_price": 437.95,
-   "t": "2026-12-23T09:35:44.166564+00:00",
+   "t": "2026-12-25T10:01:17.448436+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15398,5 +15398,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-25T09:31:09.319286+00:00"
+ "updated": "2026-12-25T10:01:17.448436+00:00"
 }

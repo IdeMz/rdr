@@ -31,7 +31,7 @@
   "Despensa": "2026-12-24T09:05:43.846961+00:00",
   "Domótica": "2026-12-23T14:45:54.825927+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
-  "Drones": "2026-12-23T08:05:44.764714+00:00",
+  "Drones": "2026-12-25T10:01:17.448436+00:00",
   "Fitness en casa": "2026-12-24T20:01:11.788151+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T09:58:23.986401+00:00",
+ "next_at": "2026-12-25T10:31:08.967554+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1274,19 +1274,6 @@
    "title": "Amazon Basics Rectangular Organizador de cartas apilable de oficina, bandeja de escritorio, paquete de 2, Tamaño carta, negro",
    "v": []
   },
-  "B07KN16F7V": {
-   "c": "Textil hogar",
-   "d": 40,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/71GmsEPRaxL._AC_UL320_.jpg",
-   "m": 1120,
-   "op": 19.99,
-   "p": 11.91,
-   "s": "ambas",
-   "t": "2026-12-11T09:31:29.787197+00:00",
-   "title": "Topfinel Cortinas Salon 2 Piezas Blanco 140x225cm Moderna Visillos Bohemia con Ojales De Barra para Vetanas Grandes Dormitorios Y Comedor",
-   "v": []
-  },
   "B07KQR9VXG": {
    "c": "Ciclismo",
    "d": 27,
@@ -1949,19 +1936,6 @@
    "s": "ambas",
    "t": "2026-12-15T17:01:57.491960+00:00",
    "title": "BaByliss Plancha Straight And Curl Brilliance – Alisa y Ondula, Placas de titanio, Tecnología iónica, Calentamiento Rápido en 15 s, Diseño curvo, Peinado fácil, 5 temperaturas hasta 235°C, ST482E",
-   "v": []
-  },
-  "B08X6DCJT2": {
-   "c": "Cámaras de seguridad",
-   "d": 28,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/51ibns6pBhL._AC_UL320_.jpg",
-   "m": 1121,
-   "op": 27.69,
-   "p": 19.84,
-   "s": "ambas",
-   "t": "2026-12-11T09:58:42.456938+00:00",
-   "title": "Imou Cámara IP WiFi Interior 2K/3MP Cámara de Vigilancia WiFi Interior 360°",
    "v": []
   },
   "B08Y1SG29P": {
@@ -5059,6 +5033,19 @@
    "title": "Dron GPS con Cámara 4K, Pantalla FPV de 4.5\", Regreso Automático, Función Sígueme, Motor sin Escobillas, Quadcopter Plegable para Adultos, Niños y Principiantes, Control por Gestos, 22 Min de Vuelo",
    "v": []
   },
+  "B0HDS79YYL": {
+   "c": "Drones",
+   "d": 30,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/71F3ckLqBvL._AC_UL320_.jpg",
+   "m": 1570,
+   "op": 199.99,
+   "p": 139.99,
+   "s": "ambas",
+   "t": "2026-12-25T10:01:50.352919+00:00",
+   "title": "Drone GPS con Camara para Adulto Principiante,Pantalla 4.5\" LCD HD,Tarjeta SD de 32GB Drone Profesional Drone Follow Me con Seguimiento Automatico,Vuelo Circular Posicionamiento Óptico,3 Velocidades",
+   "v": []
+  },
   "B0HFLN64VZ": {
    "c": "Audio y hi-fi",
    "d": 31,
@@ -5733,6 +5720,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 6
+  "n": 7
  }
 }
