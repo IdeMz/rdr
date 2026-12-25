@@ -12863,7 +12863,7 @@
    "pp_drop": 21,
    "pp_median": 220.95,
    "pp_price": 173.95,
-   "t": "2026-12-23T12:31:10.166404+00:00",
+   "t": "2026-12-25T13:35:41.764790+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13480,22 +13480,22 @@
    }
   },
   "46599142785": {
-   "ahorro_vs_amazon": 16,
+   "ahorro_vs_amazon": 23,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 169.9,
+   "amz_price": 185.46,
    "amz_title": "Detector de Movimiento Ajax Curtain Outdoor 101441 Dual-Tecnología Wi-Fi para Exterior",
    "asin": "B0DTZ13SCK",
    "disponible": true,
    "ean": "4823114061639",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (169.90)",
+   "motivo": "23 % por debajo del habitual en Amazon (185.46)",
    "name": "Detector de Movimiento Ajax Curtain Outdoor Jeweller Blanco Dual PIR + Microondas",
    "pp_drop": 22,
    "pp_median": 180.96,
    "pp_price": 141.95,
-   "t": "2026-12-23T12:31:10.166404+00:00",
+   "t": "2026-12-25T13:35:41.764790+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15338,5 +15338,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-25T13:05:58.904989+00:00"
+ "updated": "2026-12-25T13:35:41.764790+00:00"
 }
