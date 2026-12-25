@@ -1098,6 +1098,26 @@
    "v": 3,
    "via": "ean"
   },
+  "0760557843115": {
+   "a": "",
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M"
+    ],
+    "modelo": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 256GB, caché DRAM, clave B+M",
+     "Transcend 128GB MTS430S M.2 SATA III 2242 SSD, Dram Cache, B+M Key",
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M"
+    ],
+    "nombre": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M",
+     "Transcend SSD MTS420S M.2 SATA III 2242 240GB, caché SLC, clave B+M",
+     "Transcend SSD MTE400S PCIe 3.0 2242 512GB, 2000 MB/s, para Lenovo Legion Go"
+    ]
+   }
+  },
   "0760557862680": {
    "a": "",
    "t": "2026-12-25T04:35:30.026776+00:00",
@@ -1322,6 +1342,21 @@
    "title": "Ecouteurs sans fil Shokz OpenFit 2 à conduction aérienne Noir",
    "v": 3,
    "via": "ean"
+  },
+  "0826581033035": {
+   "a": "",
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "HP EliteBook 8 G2i 16 Wolf Pro Security Edition",
+     "HP EliteBook 6 G2i 14 AI PC Wolf Pro Security Edition",
+     "HP EliteBook 8 G1i Next Gen AI PC Wolf Pro Security Edition"
+    ]
+   }
   },
   "0826581572633": {
    "a": "B0G12ZC81W",
@@ -15223,6 +15258,28 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47154704512": {
+   "ean": "0826581033035",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Portátil HP EliteBook 8 G2i 13 Wolf Pro Security Edition 32GB/512GB 13.3 pulgadas IPS Intel Core Ultra 5 325 SSD Plata",
+   "pp_drop": 14,
+   "pp_median": 2637.95,
+   "pp_price": 2270.95,
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "HP EliteBook 8 G2i 16 Wolf Pro Security Edition",
+     "HP EliteBook 6 G2i 14 AI PC Wolf Pro Security Edition",
+     "HP EliteBook 8 G1i Next Gen AI PC Wolf Pro Security Edition"
+    ]
+   }
+  },
   "47154704862": {
    "ean": "0760557865339",
    "lista": "candidates",
@@ -15247,6 +15304,33 @@
      "Transcend SSD MTE220S PCIe 3.0 M.2 2280 512GB, 3500 MB/s, caché DRAM",
      "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go",
      "Kingspec 2TB M.2 SSD 2280 NVMe PCIe Gen4x4, Velocidad de Lectura hasta 7400 MB/s, 3D NAND Flash Inte"
+    ]
+   }
+  },
+  "47154704907": {
+   "ean": "0760557843115",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SSD Transcend 430S 512GB M.2 2242 SATA III Verde",
+   "pp_drop": 22,
+   "pp_median": 229.95,
+   "pp_price": 179.95,
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M"
+    ],
+    "modelo": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 256GB, caché DRAM, clave B+M",
+     "Transcend 128GB MTS430S M.2 SATA III 2242 SSD, Dram Cache, B+M Key",
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M"
+    ],
+    "nombre": [
+     "Transcend SSD MTS430S M.2 SATA III 2242 512GB, caché DRAM, clave B+M",
+     "Transcend SSD MTS420S M.2 SATA III 2242 240GB, caché SLC, clave B+M",
+     "Transcend SSD MTE400S PCIe 3.0 2242 512GB, 2000 MB/s, para Lenovo Legion Go"
     ]
    }
   },
@@ -15345,10 +15429,10 @@
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 0,
-  "no_esta": 33,
+  "no_esta": 35,
   "oferta_real": 25,
   "pvpr_inflado": 1,
   "sin_precio": 6
  },
- "updated": "2026-12-25T06:54:34.257192+00:00"
+ "updated": "2026-12-25T07:01:17.315049+00:00"
 }

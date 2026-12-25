@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-22T14:31:08.203491+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-22T18:31:11.409258+00:00",
-  "Instrumentos musicales": "2026-12-22T12:01:21.242743+00:00",
+  "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-23T07:01:21.155295+00:00",
@@ -66,7 +66,7 @@
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-20T15:01:13.334280+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
-  "Pádel y raqueta": "2026-12-23T11:05:42.874556+00:00",
+  "Pádel y raqueta": "2026-12-25T07:01:17.315049+00:00",
   "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
   "Relojes": "2026-12-18T20:16:50.621977+00:00",
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-21T14:01:11.353294+00:00",
   "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
   "Suplementos": "2026-12-24T11:05:43.504475+00:00",
-  "Tablets": "2026-12-23T15:50:56.458038+00:00",
+  "Tablets": "2026-12-25T07:01:17.315049+00:00",
   "Televisores": "2026-12-20T10:01:11.857036+00:00",
   "Textil hogar": "2026-12-21T12:31:02.672008+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-24T22:00:12.117203+00:00",
+ "next_at": "2026-12-25T07:29:53.479930+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4136,19 +4136,6 @@
    "title": "CERA+ PCM03S Cafetera Espresso Portátil Autocalentable,13500mAh,20BAR,USB-C",
    "v": []
   },
-  "B0FJ8JD13T": {
-   "c": "Climatización",
-   "d": 38,
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/71ezAdCTKBL._AC_UY218_.jpg",
-   "m": 1113,
-   "op": 89.99,
-   "p": 55.72,
-   "s": "ofertas",
-   "t": "2026-12-10T21:47:24.622567+00:00",
-   "title": "Fitabok Calefactor Cerámico PTC 2000W",
-   "v": []
-  },
   "B0FJ8X8D1R": {
    "c": "Iluminación",
    "d": 36,
@@ -4342,6 +4329,19 @@
    "s": "ambas",
    "t": "2026-12-18T11:31:39.383103+00:00",
    "title": "Energy Sistem Woodspin",
+   "v": []
+  },
+  "B0FQWJ9K15": {
+   "c": "Tablets",
+   "d": 19,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/61wUOzjPk+L._AC_UL320_.jpg",
+   "m": 1564,
+   "op": 539.0,
+   "p": 439.0,
+   "s": "busqueda",
+   "t": "2026-12-25T07:02:27.256083+00:00",
+   "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)",
    "v": []
   },
   "B0FRN6T4GH": {
@@ -5601,6 +5601,10 @@
  },
  "problem": {},
  "rejected": {
+  "B005LG2JN4": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00KYOVRLS": {
    "t": "2026-12-24T16:50:48.510308+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5612,6 +5616,10 @@
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
+  },
+  "B07RM4B5LJ": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B085S6LY3V": {
    "t": "2026-12-24T11:05:43.504475+00:00",
@@ -5633,12 +5641,28 @@
    "t": "2026-12-24T11:36:02.660999+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CJ4YPFPK": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0D7QFC3B9": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DDCQ72W6": {
    "t": "2026-12-24T07:06:48.133640+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DQLL8HPB": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DWT7GRMY": {
    "t": "2026-12-24T21:01:21.343797+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FL2N5XY6": {
+   "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FW4MSVX3": {
@@ -5646,7 +5670,7 @@
    "why": "referencia: la ficha no trae precio de referencia"
   }
  },
- "renew_day": "2026-12-24",
+ "renew_day": "2026-12-25",
  "reserve": [],
  "store_skip": {
   "pp:41405667926": "2026-12-24T21:01:21.343797+00:00",
@@ -5671,7 +5695,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-24",
-  "n": 28
+  "day": "2026-12-25",
+  "n": 1
  }
 }
