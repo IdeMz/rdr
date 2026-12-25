@@ -9812,26 +9812,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45948306627": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 76.73,
-   "amz_title": "ASUS Pro A520M-C II/CSM AMD A520 Emplacement AM4 Micro ATX",
-   "asin": "B0979QCJXK",
-   "disponible": true,
-   "ean": "4711081250098",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (76.73)",
-   "name": "ASUS Pro A520M-C II/CSM A520 AM4 DDR4 mATX Placa base",
-   "pp_drop": 32,
-   "pp_median": 100.95,
-   "pp_price": 68.95,
-   "t": "2026-12-11T23:50:33.964706+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45948306726": {
    "ahorro_vs_amazon": 27,
    "amz_low30": null,
@@ -11362,11 +11342,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry Mega Compact 7,5L 2020W Programas predefinidos Negro EZ8618 pantalla táctil Freidora de aire",
-   "pista": "1532171 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1537275 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 121.96,
    "pp_price": 78.95,
-   "t": "2026-12-25T17:50:53.165713+00:00",
+   "t": "2026-12-25T23:54:11.949117+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14086,28 +14066,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599144905": {
-   "ean": "6971362040666",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Auriculares Traductores Timekettle W4 Plus TWS Bluetooth 5.3 12h con estuche Dorado",
-   "pp_drop": 24,
-   "pp_median": 378.95,
-   "pp_price": 289.0,
-   "t": "2026-12-11T23:35:36.471710+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Timekettle W4 Plus Auriculares Traductores con IA, Sin Suscripción, Negro",
-     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Gris",
-     "Timekettle W4 Pro Auriculares Traductores en Tiempo Real, Morado"
-    ]
-   }
-  },
   "46599144910": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15249,7 +15207,7 @@
    }
   }
  },
- "night_at": "2026-12-25T23:35:29.200030+00:00",
+ "night_at": "2026-12-25T23:54:11.949117+00:00",
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
@@ -15258,5 +15216,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-25T23:35:29.200030+00:00"
+ "updated": "2026-12-25T23:54:11.949117+00:00"
 }
