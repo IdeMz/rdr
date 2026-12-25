@@ -64,7 +64,7 @@
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
-  "Portátiles": "2026-12-20T15:01:13.334280+00:00",
+  "Portátiles": "2026-12-25T09:31:09.319286+00:00",
   "Proyectores": "2026-12-20T07:01:12.039309+00:00",
   "Pádel y raqueta": "2026-12-25T07:01:17.315049+00:00",
   "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T09:27:51.096914+00:00",
+ "next_at": "2026-12-25T09:58:23.986401+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2250,19 +2250,6 @@
    "title": "Luces Bicicleta Delantera Y Trasera, Luz Bicicleta Recargable USB",
    "v": []
   },
-  "B09LLRNGSD": {
-   "c": "Cargadores y baterías",
-   "d": 37,
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/51TuNcAsEuL._AC_UL320_.jpg",
-   "m": 1119,
-   "op": 29.99,
-   "p": 18.99,
-   "s": "ambas",
-   "t": "2026-12-11T09:01:35.284980+00:00",
-   "title": "Anker Nano II Cargador Carga Rapida USB C 65W con 3 Puertos PPS",
-   "v": []
-  },
   "B09LVKQMBQ": {
    "c": "Bebé",
    "d": 41,
@@ -3471,6 +3458,19 @@
    "s": "ambas",
    "t": "2026-12-11T18:01:40.491275+00:00",
    "title": "Soundcore Select 4 Go de Anker Altavoz Bluetooth Portátil Mini(Negro)",
+   "v": []
+  },
+  "B0DBM5WYJH": {
+   "c": "Portátiles",
+   "d": 10,
+   "e": "💻",
+   "img": "https://m.media-amazon.com/images/I/61N2aI22z0L._AC_UL320_.jpg",
+   "m": 1569,
+   "op": 349.0,
+   "p": 314.1,
+   "s": "ambas",
+   "t": "2026-12-25T09:31:36.085059+00:00",
+   "title": "HP Chromebook x360 14\" FHD, Intel N100, 4GB, 128GB, ChromeOS",
    "v": []
   },
   "B0DDCFZBQD": {
@@ -5733,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 5
+  "n": 6
  }
 }
