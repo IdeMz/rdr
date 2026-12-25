@@ -10234,7 +10234,7 @@
    "pp_drop": 50,
    "pp_median": 99.99,
    "pp_price": 49.99,
-   "t": "2026-12-23T04:20:28.538813+00:00",
+   "t": "2026-12-25T04:20:34.399950+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11031,7 +11031,7 @@
    "veredicto": "oferta_real"
   },
   "46239681999": {
-   "ahorro_vs_amazon": -15,
+   "ahorro_vs_amazon": -11,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 2125.9,
@@ -11041,12 +11041,12 @@
    "ean": "4719331357542",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 2125.90 frente a 2452.95",
+   "motivo": "Amazon 2125.90 frente a 2351.95",
    "name": "Gigabyte AORUS GeForce RTX 5080 Infinity 16GB GDDR7 Negro 3 ventiladores HDMI 2.1 3 DisplayPort Tarjeta gráfica",
-   "pp_drop": 17,
+   "pp_drop": 20,
    "pp_median": 2953.95,
-   "pp_price": 2452.95,
-   "t": "2026-12-24T05:09:57.240206+00:00",
+   "pp_price": 2351.95,
+   "t": "2026-12-25T04:20:34.399950+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13390,7 +13390,7 @@
    "pp_drop": 38,
    "pp_median": 375.95,
    "pp_price": 231.94,
-   "t": "2026-12-23T04:20:28.538813+00:00",
+   "t": "2026-12-25T04:20:34.399950+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15174,7 +15174,7 @@
    }
   }
  },
- "night_at": "2026-12-25T04:05:32.345952+00:00",
+ "night_at": "2026-12-25T04:20:34.399950+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
@@ -15183,5 +15183,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 5
  },
- "updated": "2026-12-25T04:05:32.345952+00:00"
+ "updated": "2026-12-25T04:20:34.399950+00:00"
 }
