@@ -42,7 +42,7 @@
   "Herramientas": "2026-12-24T17:21:06.774815+00:00",
   "Higiene personal": "2026-12-25T15:25:42.155063+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
-  "Impresoras": "2026-12-22T18:31:11.409258+00:00",
+  "Impresoras": "2026-12-25T20:16:38.000397+00:00",
   "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T20:15:27.784811+00:00",
+ "next_at": "2026-12-25T20:44:55.468500+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3538,6 +3538,19 @@
    "title": "Reloj Inteligente Hombre Mujer, 126+Deportes Smartwatch HD de 1,47\" con Notificaciones Bluetooth, Podómetro, Monitor de Sueño, Monitor de Frecuencia Cardíaca, SpO2, Impermeable IP68 para Android/iOS",
    "v": []
   },
+  "B0DL5NN29J": {
+   "c": "Impresoras",
+   "d": 16,
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/719-COyBHNL._AC_UY218_.jpg",
+   "m": 1590,
+   "op": 13.99,
+   "p": 11.72,
+   "s": "ofertas",
+   "t": "2026-12-25T20:17:45.634052+00:00",
+   "title": "ColorKing LC422XL Compatible con Brother LC422 Brother LC422XL LC-422VAL",
+   "v": []
+  },
   "B0DMSJ9L5T": {
    "c": "Monitores",
    "d": 26,
@@ -5569,13 +5582,14 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B005LG2JN4": {
    "t": "2026-12-25T07:01:17.315049+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00ET2LU2M": {
+   "t": "2026-12-25T20:16:38.000397+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B079Z9PTT7": {
@@ -5654,6 +5668,10 @@
    "t": "2026-12-25T16:55:40.295670+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GR9LPTP2": {
+   "t": "2026-12-25T20:16:38.000397+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GXH3N61Z": {
    "t": "2026-12-25T16:25:35.802150+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5728,6 +5746,6 @@
  },
  "x_copy": {
   "day": "2026-12-25",
-  "n": 26
+  "n": 27
  }
 }
