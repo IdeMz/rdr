@@ -39,7 +39,7 @@
   "Gaming": "2026-12-26T07:31:02.684250+00:00",
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-24T21:01:21.343797+00:00",
-  "Herramientas": "2026-12-24T17:21:06.774815+00:00",
+  "Herramientas": "2026-12-26T09:31:25.518343+00:00",
   "Higiene personal": "2026-12-25T15:25:42.155063+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T09:26:42.189683+00:00",
+ "next_at": "2026-12-26T10:01:11.802175+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -192,6 +192,19 @@
    "s": "ofertas",
    "t": "2026-12-13T13:36:12.823432+00:00",
    "title": "Crew Single Billetera",
+   "v": []
+  },
+  "B000VZC9PI": {
+   "c": "Herramientas",
+   "d": 30,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61tp4ob18YL._AC_UL320_.jpg",
+   "m": 1601,
+   "op": 61.99,
+   "p": 43.39,
+   "s": "ofertas",
+   "t": "2026-12-26T09:31:59.514829+00:00",
+   "title": "Ingersoll Rand 3107G - Molinillo de aire recto de 1/4 pulgadas con agarre ergonómico",
    "v": []
   },
   "B000Z919TM": {
@@ -504,19 +517,6 @@
    "s": "busqueda",
    "t": "2026-12-21T13:31:56.557611+00:00",
    "title": "Home Vida Escalera de 4 peldaños, acero resistente, plegable, portátil con alfombrilla antideslizante",
-   "v": []
-  },
-  "B00SB0N878": {
-   "c": "Suplementos",
-   "d": 26,
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61mSP7xKUqL._AC_UL320_.jpg",
-   "m": 1152,
-   "op": 30.99,
-   "p": 22.93,
-   "s": "ambas",
-   "t": "2026-12-12T09:01:51.103390+00:00",
-   "title": "Omega 3 Aceite de Pescado - 400 Cápsulas - 1000mg por Cápsula - Con ácidos grasos Omega-3 EPA y DHA - Omega3 fish oil para colesterol, cerebro, visión y corazón*. Perfecto para compartir.",
    "v": []
   },
   "B00T0C9XRK": {
@@ -1572,19 +1572,6 @@
    "s": "ofertas",
    "t": "2026-12-19T16:21:24.719166+00:00",
    "title": "Pld 4089/F/S Sunglasses Mujer (Pack de 1)",
-   "v": []
-  },
-  "B084ZLV279": {
-   "c": "Menaje de cocina",
-   "d": 34,
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/71N4ktC90BL._AC_UL320_.jpg",
-   "m": 1153,
-   "op": 62.89,
-   "p": 41.79,
-   "s": "ambas",
-   "t": "2026-12-12T09:31:24.405434+00:00",
-   "title": "BRA Dupla Premiere | Sartén Doble para Tortilla de Patatas 26 cm",
    "v": []
   },
   "B0851CG5MW": {
@@ -5727,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 5
+  "n": 6
  }
 }
