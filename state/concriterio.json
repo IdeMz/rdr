@@ -56,7 +56,7 @@
   "Muebles": "2026-12-26T10:01:32.632988+00:00",
   "Móviles": "2026-12-24T10:05:43.508278+00:00",
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
-  "Oficina": "2026-12-23T20:47:05.435172+00:00",
+  "Oficina": "2026-12-26T11:01:21.739908+00:00",
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
   "Papelería y manualidades": "2026-12-25T18:20:51.547395+00:00",
   "Patinetes": "2026-12-25T08:01:21.363164+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T10:57:32.631985+00:00",
+ "next_at": "2026-12-26T11:31:11.567237+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1339,19 +1339,6 @@
    "title": "Energy Sistem Home Audio 7 Micro Hi-Fi",
    "v": []
   },
-  "B07TD52VFP": {
-   "c": "Gatos",
-   "d": 21,
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/71EzHohKzfL._AC_UL320_.jpg",
-   "m": 1155,
-   "op": 49.99,
-   "p": 39.69,
-   "s": "ofertas",
-   "t": "2026-12-12T10:31:31.698903+00:00",
-   "title": "Yaheetech Árbol Rascador para Gatos 139cm Torre con Postes Sisal Gris Claro",
-   "v": []
-  },
   "B07TRG2Y57": {
    "c": "Camping y montaña",
    "d": 43,
@@ -1832,6 +1819,19 @@
    "s": "ofertas",
    "t": "2026-12-22T20:32:00.036709+00:00",
    "title": "VITALDIN Gominolas de Biotina + Colágeno - Sin Gluten - 60uds",
+   "v": []
+  },
+  "B08S41S9R5": {
+   "c": "Oficina",
+   "d": 17,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61f81tjEh3L._AC_UL320_.jpg",
+   "m": 1604,
+   "op": 119.99,
+   "p": 99.99,
+   "s": "ofertas",
+   "t": "2026-12-26T11:02:11.790163+00:00",
+   "title": "BASETBL Silla de Oficina 150 kg de Cuero PU con Altura Ajustable, Negro",
    "v": []
   },
   "B08WMTXJVF": {
@@ -5627,10 +5627,6 @@
    "t": "2026-12-25T20:01:33.558358+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D66KN39R": {
-   "t": "2026-12-25T10:35:39.655415+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D962CNSQ": {
    "t": "2026-12-25T20:01:33.558358+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5738,6 +5734,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 8
+  "n": 9
  }
 }
