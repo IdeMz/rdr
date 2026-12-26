@@ -18,7 +18,7 @@
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
   "Camping y montaña": "2026-12-26T08:01:23.642579+00:00",
   "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
-  "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
+  "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T19:22:00.797502+00:00",
+ "next_at": "2026-12-26T19:52:43.421676+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3551,6 +3551,19 @@
    "title": "ColorKing LC422XL Compatible con Brother LC422 Brother LC422XL LC-422VAL",
    "v": []
   },
+  "B0DLGD3N84": {
+   "c": "Ciclismo",
+   "d": 40,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/71iFEyNMj1L._AC_UL320_.jpg",
+   "m": 1621,
+   "op": 53.99,
+   "p": 32.63,
+   "s": "ofertas",
+   "t": "2026-12-26T19:28:35.232100+00:00",
+   "title": "EULANT Casco Integral Niño,Casco de Patinaje para Chicos y Chicas,Casco con Cubierta Protectora Extraíble para Barbilla para BMX MTB Bicicleta Moto Scooter",
+   "v": []
+  },
   "B0DMSJ9L5T": {
    "c": "Monitores",
    "d": 26,
@@ -3783,19 +3796,6 @@
    "s": "ofertas",
    "t": "2026-12-26T09:02:04.319871+00:00",
    "title": "【Google TV Oficial】HAPPRUN Smart Proyector Google TV, Soporte 4K, Proyector Full HD Nativo con Dolby Audio, WiFi6 Bluetooth5.2 Projector Cine en Casa, Control de Voz, con Netflix, Prime Video, Youtube",
-   "v": []
-  },
-  "B0F1YWFNBT": {
-   "c": "Monitores",
-   "d": 23,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/613VQyejdaL._AC_UL320_.jpg",
-   "m": 1171,
-   "op": 89.0,
-   "p": 68.9,
-   "s": "busqueda",
-   "t": "2026-12-12T19:02:04.728664+00:00",
-   "title": "AOC 24B31H Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, (1920x1080 HDMI 1x 1.4) Negro",
    "v": []
   },
   "B0F227Q92B": {
@@ -5702,18 +5702,6 @@
    "r": 4.2,
    "t": "2026-12-26T18:10:48.932450+00:00",
    "title": "Black Hair Dye Shampoo 3 en 1 Cubre Canas, Champú Tinte Negro Cubrir Canas"
-  },
-  {
-   "a": "B0945Z99P2",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61ianVs-U4L._AC_UY218_.jpg",
-   "n": 146,
-   "op": 89.37,
-   "p": 70.99,
-   "r": 4.3,
-   "t": "2026-12-26T16:01:20.726415+00:00",
-   "title": "BLACK+DECKER - Tostadora 1960W, 4 Ranuras Anchas, LCD, Descongelar"
   }
  ],
  "store_skip": {
@@ -5745,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 23
+  "n": 24
  }
 }
