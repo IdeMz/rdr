@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
-  "Ropa de abrigo": "2026-12-23T10:35:42.112671+00:00",
+  "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
   "Ropa deportiva": "2026-12-25T21:46:12.295705+00:00",
   "Salud": "2026-12-25T11:05:40.715553+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T17:36:00.720891+00:00",
+ "next_at": "2026-12-26T18:06:11.013779+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1442,19 +1442,6 @@
    "s": "ambas",
    "t": "2026-12-16T17:06:39.843567+00:00",
    "title": "Pasamontañas Térmico y Cortaviento para Ciclismo y Motociclismo",
-   "v": []
-  },
-  "B07ZV31T1G": {
-   "c": "Mochilas y maletas",
-   "d": 46,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/81HHAw8MBjL._AC_UL320_.jpg",
-   "m": 1168,
-   "op": 30.0,
-   "p": 16.08,
-   "s": "ambas",
-   "t": "2026-12-12T17:16:10.400153+00:00",
-   "title": "Unisex H/H Scout Neceser, Negro, STD",
    "v": []
   },
   "B08293NKQ8": {
@@ -4955,6 +4942,19 @@
    "title": "ROBOTIME Estación de radar de espacio aéreo, rompecabezas mecánico 3D con",
    "v": []
   },
+  "B0H83S58PR": {
+   "c": "Ropa de abrigo",
+   "d": 29,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/819yCcDnUCL._AC_UL320_.jpg",
+   "m": 1618,
+   "op": 27.99,
+   "p": 19.99,
+   "s": "ofertas",
+   "t": "2026-12-26T17:41:14.498926+00:00",
+   "title": "Guantes de invierno para hombre y mujer, térmicos y táctiles",
+   "v": []
+  },
   "B0H9LMXD4M": {
    "c": "Drones",
    "d": 38,
@@ -5765,6 +5765,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 20
+  "n": 21
  }
 }
