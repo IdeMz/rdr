@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
   "Cafeteras": "2026-12-25T20:45:50.305401+00:00",
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
-  "Camping y montaña": "2026-12-24T07:02:49.518417+00:00",
+  "Camping y montaña": "2026-12-26T08:01:23.642579+00:00",
   "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
   "Climatización": "2026-12-24T12:05:39.057121+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T07:59:39.355716+00:00",
+ "next_at": "2026-12-26T08:29:41.305205+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1728,19 +1728,6 @@
    "s": "ofertas",
    "t": "2026-12-13T15:36:36.775307+00:00",
    "title": "Asmodee 7 Wonders, Juego de Civilizaciones Ganador de Varios Premios",
-   "v": []
-  },
-  "B08GWVZSXS": {
-   "c": "Ciclismo",
-   "d": 25,
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/61MRtdmTuaL._AC_UL320_.jpg",
-   "m": 1149,
-   "op": 41.95,
-   "p": 31.46,
-   "s": "ofertas",
-   "t": "2026-12-12T07:31:27.972384+00:00",
-   "title": "OLIGHT RN 120C LED Linterna de Bici Trasera 120 Lúmenes MAX Recargable USB",
    "v": []
   },
   "B08H9ZNPCV": {
@@ -4851,6 +4838,19 @@
    "title": "Bose SoundLink Flex (2.ª Gen.), Altavoz portátil inalámbrico con Bluetooth pequeño y Potente para Fiestas al Aire Libre, 12 h de autonomía, IP67, Malva Rosado - Edición Limitada",
    "v": []
   },
+  "B0H32CQ6HM": {
+   "c": "Camping y montaña",
+   "d": 29,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/61DiWcjzYCL._AC_UL320_.jpg",
+   "m": 1598,
+   "op": 16.99,
+   "p": 11.98,
+   "s": "busqueda",
+   "t": "2026-12-26T08:01:47.330445+00:00",
+   "title": "Blukar Linterna Frontal Gen 2, 1400mAh de Larga Duración, Súper Luminosa",
+   "v": []
+  },
   "B0H33GM5KB": {
    "c": "Patinetes",
    "d": 19,
@@ -5647,10 +5647,6 @@
    "t": "2026-12-26T07:31:02.684250+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GJFK3VS9": {
-   "t": "2026-12-25T07:31:09.980520+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GR9JWH4T": {
    "t": "2026-12-25T16:55:40.295670+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5719,6 +5715,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 2
+  "n": 3
  }
 }
