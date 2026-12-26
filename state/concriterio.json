@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
   "Monitores": "2026-12-26T08:31:04.917620+00:00",
-  "Muebles": "2026-12-24T20:31:26.338363+00:00",
+  "Muebles": "2026-12-26T10:01:32.632988+00:00",
   "Móviles": "2026-12-24T10:05:43.508278+00:00",
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
   "Oficina": "2026-12-23T20:47:05.435172+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T10:01:11.802175+00:00",
+ "next_at": "2026-12-26T10:26:37.992915+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -803,6 +803,19 @@
    "s": "ofertas",
    "t": "2026-12-24T18:32:42.957693+00:00",
    "title": "Severin HV 7144, Aspiradora manual para sólidos y líquidos, batería de iones de litio de 7.4 V, Incluye cable 12V para encendedor de coche y 3 accesorios, S´POWER home & car Li 20, Blanco/Rojo",
+   "v": []
+  },
+  "B01KO2I7XU": {
+   "c": "Muebles",
+   "d": 21,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/51Ba9yPCtnL._AC_UL320_.jpg",
+   "m": 1602,
+   "op": 85.99,
+   "p": 67.99,
+   "s": "busqueda",
+   "t": "2026-12-26T10:02:05.093673+00:00",
+   "title": "EGGREE Pack 4 Sillas Comedor Cocina Nórdicas Tapizadas Patas Haya Blanco",
    "v": []
   },
   "B01LTC3PZE": {
@@ -2625,19 +2638,6 @@
    "s": "ofertas",
    "t": "2026-12-22T07:02:00.097778+00:00",
    "title": "XTCASE Funda Magnética para iPhone 13 Translúcido Mate, Negro",
-   "v": []
-  },
-  "B0C6MBLKZZ": {
-   "c": "Higiene personal",
-   "d": 31,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/71n7eHqJOAL._AC_UL320_.jpg",
-   "m": 1154,
-   "op": 129.95,
-   "p": 89.9,
-   "s": "ambas",
-   "t": "2026-12-12T10:01:31.451701+00:00",
-   "title": "Oral-B Centro de Salud Bucal + Cepillo de Dientes Eléctrico Pro 1, Blanco",
    "v": []
   },
   "B0C8Z8K343": {
@@ -5654,6 +5654,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B074P3GF8M",
+   "c": "Muebles",
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/71VZyxLrz4L._AC_UL320_.jpg",
+   "n": 1900,
+   "op": 179.99,
+   "p": 154.32,
+   "r": 4.6,
+   "t": "2026-12-26T10:01:32.632988+00:00",
+   "title": "WOLTU Juego de 4 Silla de Comedor,Patchwork de Lino,Multicolor"
+  },
+  {
    "a": "B0GJLD9SVJ",
    "c": "Monitores",
    "e": "🖥️",
@@ -5676,24 +5688,14 @@
    "r": 4.4,
    "t": "2026-12-26T07:31:02.684250+00:00",
    "title": "Corsair HS35 v3 Auriculares Inalámbricos para Videojuegos – Negro"
-  },
-  {
-   "a": "B0F5GQTQLJ",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/51SqcWPalFL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 26.99,
-   "p": 19.84,
-   "r": 4.5,
-   "t": "2026-12-26T07:01:25.766317+00:00",
-   "title": "Mochila 40x20x25 Ryanair, 20L Mochila Viaje Hombres Mujeres"
   }
  ],
  "store_skip": {
   "pp:41405667926": "2026-12-25T21:16:08.748655+00:00",
   "pp:45243451548": "2026-12-25T19:31:09.806347+00:00",
   "pp:45243451599": "2026-12-25T20:45:50.305401+00:00",
+  "pp:45956992247": "2026-12-26T10:01:32.632988+00:00",
+  "pp:46009647838": "2026-12-26T10:01:32.632988+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
   "pp:46186024135": "2026-12-25T18:31:18.495601+00:00",
   "pp:46239681516": "2026-12-25T15:55:41.000788+00:00",
@@ -5704,7 +5706,8 @@
   "pp:46599142001": "2026-12-25T21:16:08.748655+00:00",
   "pp:46599143206": "2026-12-25T21:46:12.295705+00:00",
   "pp:46853995878": "2026-12-25T20:45:50.305401+00:00",
-  "pp:46853995879": "2026-12-25T13:35:41.764790+00:00"
+  "pp:46853995879": "2026-12-25T13:35:41.764790+00:00",
+  "pp:47154704878": "2026-12-26T10:01:32.632988+00:00"
  },
  "summary_day": "2026-12-25",
  "tg_offset": 511048346,
@@ -5714,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 6
+  "n": 7
  }
 }
