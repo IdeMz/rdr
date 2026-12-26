@@ -87,8 +87,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T14:45:45.702824+00:00",
- "offer": null,
+ "next_at": "2026-12-26T14:55:47.255335+00:00",
+ "offer": {
+  "a": "B06XDNTN17",
+  "m": 1909,
+  "t": "2026-12-26T14:45:47.255335+00:00"
+ },
  "posted": {
   "B0001IOZ98": {
    "c": "Jardín",
@@ -5594,7 +5598,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
