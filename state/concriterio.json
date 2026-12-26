@@ -12,7 +12,7 @@
   "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
   "Baño": "2026-12-23T12:31:10.166404+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
-  "Bolsos y carteras": "2026-12-24T08:35:41.813370+00:00",
+  "Bolsos y carteras": "2026-12-26T12:05:47.332905+00:00",
   "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
   "Cafeteras": "2026-12-25T20:45:50.305401+00:00",
   "Café y cápsulas": "2026-12-24T13:15:54.883798+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T12:02:39.109124+00:00",
+ "next_at": "2026-12-26T12:33:56.503905+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3980,6 +3980,19 @@
    "title": "Spicoli Sunglasses Gafas Unisex adulto (Pack de 1)",
    "v": []
   },
+  "B0F7XMY9CS": {
+   "c": "Bolsos y carteras",
+   "d": 22,
+   "e": "👜",
+   "img": "https://m.media-amazon.com/images/I/61GDZ+WjW2L._AC_UL320_.jpg",
+   "m": 1607,
+   "op": 22.89,
+   "p": 17.89,
+   "s": "ofertas",
+   "t": "2026-12-26T12:06:41.442520+00:00",
+   "title": "Hombres Cuero genunio Bolsa de Mensajero Bandolera Bolsa de teléfono Bolsa de Viaje al Aire Libre Bolsa de Cintura con ganche (611-1 Negro Grande 2)",
+   "v": []
+  },
   "B0F8HWGNV7": {
    "c": "Herramientas",
    "d": 23,
@@ -5307,21 +5320,6 @@
    "u": "https://s.click.aliexpress.com/e/_c4KtogOp",
    "v": []
   },
-  "ae:1005010759569355": {
-   "auto": true,
-   "c": "",
-   "d": 41,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S336d528b95e44679872b29d4f86a33efz.jpg",
-   "m": 1158,
-   "op": 19.92,
-   "p": 11.67,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-12T12:01:11.722337+00:00",
-   "title": "Hagibis 2230 M.2 NVMe SSD carcasa USB 3,2 Gen 2 a PCI-E M.2 SSD 2242 disco de disquete SSD externo para portátiles iPhone 17 Pro",
-   "u": "https://s.click.aliexpress.com/e/_c4s0ZxLP",
-   "v": []
-  },
   "ae:1005012588749803": {
    "auto": true,
    "c": "",
@@ -5603,9 +5601,17 @@
    "t": "2026-12-26T07:01:25.766317+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B07DNZFVW1": {
+   "t": "2026-12-26T12:05:47.332905+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
+  },
+  "B0835GSWMN": {
+   "t": "2026-12-26T12:05:47.332905+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09QFYNJMB": {
    "t": "2026-12-26T07:31:02.684250+00:00",
@@ -5623,8 +5629,16 @@
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CN9TQHBB": {
+   "t": "2026-12-26T12:05:47.332905+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CPY89WS1": {
    "t": "2026-12-25T20:01:33.558358+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CYQB8CV6": {
+   "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D962CNSQ": {
@@ -5637,6 +5651,10 @@
   },
   "B0F1NJZJH2": {
    "t": "2026-12-25T17:50:53.165713+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F4DPQX2R": {
+   "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FF8YW1CJ": {
@@ -5734,6 +5752,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 10
+  "n": 11
  }
 }
