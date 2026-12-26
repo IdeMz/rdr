@@ -3215,6 +3215,13 @@
    "title": "ASUS ROG Keris II Origin - Ratón Gaming Inalámbrico Ergonómico - Blanco",
    "via": "ean"
   },
+  "4711387994269": {
+   "a": "B0F7LVWBKZ",
+   "t": "2026-12-26T06:05:24.806853+00:00",
+   "title": "ASUS Dual Radeon RX 9060 XT 8 GB GDDR6 - Tarjeta gráfica (PCIe 5.0, HDMI 2.1b, DisplayPort 2.1a, diseño de 2.5 Ranuras, Ventilador Axial-Tech, tecnología 0dB)",
+   "v": 3,
+   "via": "ean"
+  },
   "4711394396216": {
    "a": "B0H94XPBG6",
    "t": "2026-11-15T01:50:27.381232+00:00",
@@ -8688,6 +8695,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8887910074169": {
+   "a": "B0FPM8K8MV",
+   "t": "2026-12-26T06:05:24.806853+00:00",
+   "title": "Razer Huntsman V3 Pro Tenkeyless 8KHz - TKL PC-Teclado mecánico para Juegos - 8KHz HyperPolling - Switches ópticos analógicos - 0,1-4,0mm - Snap Tap - Rapid Tri",
+   "v": 3,
+   "via": "ean"
+  },
   "8887910075500": {
    "a": "B0GX2219JY",
    "t": "2026-11-20T11:30:53.381638+00:00",
@@ -11190,6 +11204,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46239682012": {
+   "ahorro_vs_amazon": 1,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 259.99,
+   "amz_title": "Razer Huntsman V3 Pro Tenkeyless 8KHz - TKL PC-Teclado mecánico para Juegos - 8KHz HyperPolling - Switches ópticos analógicos - 0,1-4,0mm - Snap Tap - Rapid Tri",
+   "asin": "B0FPM8K8MV",
+   "disponible": true,
+   "ean": "8887910074169",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 259.99 frente a 256.96",
+   "name": "Razer Huntsman V3 Pro Tenkeyless 8KHz Switch Óptico RGB Blanco Teclado gaming (Inglés US)",
+   "pp_drop": 20,
+   "pp_median": 320.99,
+   "pp_price": 256.96,
+   "t": "2026-12-26T06:05:24.806853+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46239682294": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -11385,11 +11419,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry Mega Compact 7,5L 2020W Programas predefinidos Negro EZ8618 pantalla táctil Freidora de aire",
-   "pista": "1537275 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1717763 bytes; 37 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 35,
    "pp_median": 121.96,
    "pp_price": 78.95,
-   "t": "2026-12-25T23:54:11.949117+00:00",
+   "t": "2026-12-26T06:05:24.806853+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15208,16 +15242,37 @@
      "LEGO Creator 3 en 1 Simpáticos Animales: Cachorro Juguetón 31382"
     ]
    }
+  },
+  "47175707610": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "ASUS Dual Radeon RX 9060 XT 8 GB GDDR6 - Tarjeta gráfica (PCIe 5.0, HDMI 2.1b, DisplayPort 2.1a, diseño de 2.5 Ranuras, Ventilador Axial-Tech, tecnología 0dB)",
+   "asin": "B0F7LVWBKZ",
+   "disponible": true,
+   "ean": "4711387994269",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "ASUS DUAL-RX9060XT-8G AMD Radeon RX 9060 XT 8GB GDDR6 PCIe 5.0 2 ventiladores HDMI 2.1 2 DisplayPort Tarjeta gráfica",
+   "pista": "1521483 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 19,
+   "pp_median": 784.95,
+   "pp_price": 635.95,
+   "t": "2026-12-26T06:05:24.806853+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-26T05:50:29.649035+00:00",
+ "night_at": "2026-12-26T06:05:24.806853+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 30,
   "oferta_real": 24,
   "pvpr_inflado": 3,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-26T05:50:29.649035+00:00"
+ "updated": "2026-12-26T06:05:24.806853+00:00"
 }
