@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
   "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
   "Suplementos": "2026-12-25T17:50:53.165713+00:00",
-  "Tablets": "2026-12-25T07:01:17.315049+00:00",
+  "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-25T16:55:40.295670+00:00",
   "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T20:32:25.734582+00:00",
+ "next_at": "2026-12-26T21:01:19.383441+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3252,19 +3252,6 @@
    "title": "Carteras para Hombre - Tarjetero Ultrafino Hombre con RFID & Monedas",
    "v": []
   },
-  "B0D4MJM4MB": {
-   "c": "Colchones y almohadas",
-   "d": 26,
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/713lfskPP+L._AC_UL320_.jpg",
-   "m": 1173,
-   "op": 33.99,
-   "p": 25.32,
-   "s": "ambas",
-   "t": "2026-12-12T20:17:16.448617+00:00",
-   "title": "Dreamzie - Edredón Cama 150 y 135 - Acolchado Ligero 220x240cm - 300 gsm",
-   "v": []
-  },
   "B0D4MLPD9H": {
    "c": "Barras de sonido",
    "d": 42,
@@ -4708,6 +4695,19 @@
    "title": "Rowenta Intense Comfort, Radiador de refuerzo, Potencia de 2400 W, Ahorro de energía, Silencioso, SO2360F0",
    "v": []
   },
+  "B0GYX14VVZ": {
+   "c": "Tablets",
+   "d": 55,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/810QUeQoehL._AC_UY218_.jpg",
+   "m": 1623,
+   "op": 199.0,
+   "p": 89.99,
+   "s": "ofertas",
+   "t": "2026-12-26T20:37:05.009796+00:00",
+   "title": "Tablet Octa-Core con Funda, Teclado y Ratón-Negro",
+   "v": []
+  },
   "B0H17ZSKRY": {
    "c": "Droguería",
    "d": 40,
@@ -5608,10 +5608,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00ET2LU2M": {
-   "t": "2026-12-25T20:16:38.000397+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
@@ -5664,8 +5660,8 @@
    "t": "2026-12-26T07:31:02.684250+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GR9LPTP2": {
-   "t": "2026-12-25T20:16:38.000397+00:00",
+  "B0GQLCSPB7": {
+   "t": "2026-12-26T20:35:36.374709+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0H88M3DCQ": {
@@ -5715,6 +5711,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 25
+  "n": 26
  }
 }
