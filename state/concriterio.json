@@ -29,7 +29,7 @@
   "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
   "Deportes de equipo": "2026-12-25T20:01:33.558358+00:00",
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
-  "Domótica": "2026-12-23T14:45:54.825927+00:00",
+  "Domótica": "2026-12-26T16:31:19.195870+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
   "Drones": "2026-12-25T10:01:17.448436+00:00",
   "Fitness en casa": "2026-12-24T20:01:11.788151+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T16:26:21.886843+00:00",
+ "next_at": "2026-12-26T17:00:52.642200+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2105,19 +2105,6 @@
    "s": "ofertas",
    "t": "2026-12-13T17:21:17.687208+00:00",
    "title": "Gafas de sol polarizadas para hombre, gafas deportivas casuales con protección UV, marco hexagonal TR90",
-   "v": []
-  },
-  "B09PRG6MJX": {
-   "c": "Redes y wifi",
-   "d": 25,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/71F6FaKpBpL._AC_UL320_.jpg",
-   "m": 1166,
-   "op": 79.99,
-   "p": 59.99,
-   "s": "ambas",
-   "t": "2026-12-12T16:16:42.704272+00:00",
-   "title": "TP-Link RE700X - Repetidor WiFi 6 AX3000, Doble Banda, Puerto GE, EasyMesh",
    "v": []
   },
   "B09QT2C1BL": {
@@ -4162,6 +4149,19 @@
    "title": "Xbox Mando inalámbrico Ice Breaker Special Edition Series X|S, One, PC y dispositivos habilitados para la nube",
    "v": []
   },
+  "B0FLCHY1KL": {
+   "c": "Domótica",
+   "d": 20,
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/71NXNGfv6LL._AC_UL320_.jpg",
+   "m": 1615,
+   "op": 249.0,
+   "p": 199.0,
+   "s": "busqueda",
+   "t": "2026-12-26T16:31:43.920294+00:00",
+   "title": "WELOCK U81 Smart Lock,Cerradura Inteligente con Huella Digital,Contraseña,Tarjeta RFID y APP,Cerradura Inteligente WiFi,cerradura electronica exterior para puertas de 50-90mm,Fácil instalación",
+   "v": []
+  },
   "B0FM3XM3BW": {
    "c": "Seguridad del hogar",
    "d": 39,
@@ -5679,10 +5679,6 @@
    "t": "2026-12-25T20:16:38.000397+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GXH3N61Z": {
-   "t": "2026-12-25T16:25:35.802150+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
@@ -5760,6 +5756,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 18
+  "n": 19
  }
 }
