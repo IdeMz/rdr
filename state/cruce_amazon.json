@@ -2534,6 +2534,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4260052187319": {
+   "a": "B07R5TQQMR",
+   "t": "2026-12-26T06:50:29.371942+00:00",
+   "title": "be quiet! Dark Rock Slim Disipador CPU, 4 Heatpipes, 180W TDP, silencioso",
+   "v": 3,
+   "via": "ean"
+  },
   "4260113135303": {
    "a": "B0D9QFZ86W",
    "t": "2026-12-12T01:35:25.736037+00:00",
@@ -8095,6 +8102,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8715946715711": {
+   "a": "B0C5CC3QJ2",
+   "t": "2026-12-26T06:50:29.371942+00:00",
+   "title": "Epson EB-775f (eB-775f Projector - 4100 Ansi Lumens Full Hd Laser Projector - Black)",
+   "v": 3,
+   "via": "ean"
+  },
   "8715946718156": {
    "a": "B0C5BY9S5M",
    "t": "2026-12-23T07:37:10.830518+00:00",
@@ -9589,6 +9603,26 @@
    "v": 3,
    "veredicto": "dudoso"
   },
+  "45403202118": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1964.68,
+   "amz_title": "Epson EB-775f (eB-775f Projector - 4100 Ansi Lumens Full Hd Laser Projector - Black)",
+   "asin": "B0C5CC3QJ2",
+   "disponible": true,
+   "ean": "8715946715711",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 1964.68 frente a 2003.95",
+   "name": "Epson EB-775F Láser Tiro Ultracorto 1080p 4100 lúmenes ANSI 3LCD altavoz 16W hasta 150 pulgadas 37dB Proyector",
+   "pp_drop": 13,
+   "pp_median": 2307.95,
+   "pp_price": 2003.95,
+   "t": "2026-12-26T06:50:29.371942+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45403202659": {
    "ahorro_vs_amazon": -26,
    "amz_low30": null,
@@ -9908,6 +9942,26 @@
    "pp_median": 200.94,
    "pp_price": 145.95,
    "t": "2026-12-15T18:45:45.560751+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "45948306643": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 56.9,
+   "amz_title": "be quiet! Dark Rock Slim Disipador CPU, 4 Heatpipes, 180W TDP, silencioso",
+   "asin": "B07R5TQQMR",
+   "disponible": true,
+   "ean": "4260052187319",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (56.90)",
+   "name": "Be Quiet! Dark Rock Slim 180W TDP 120mm PWM 24dB Disipador de CPU",
+   "pp_drop": 26,
+   "pp_median": 61.95,
+   "pp_price": 45.99,
+   "t": "2026-12-26T06:50:29.371942+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13415,19 +13469,19 @@
    "ahorro_vs_amazon": 8,
    "amz_low30": null,
    "amz_median": 34.77,
-   "amz_price": 29.9,
+   "amz_price": 32.87,
    "amz_title": "Mando a Distancia SpaceControl para Sistema de Seguridad, Color Negro Ajax",
    "asin": "B07NF67YC2",
    "disponible": true,
    "ean": "4823114015786",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "Amazon 29.90 frente a 31.94",
+   "motivo": "Amazon 32.87 frente a 31.94",
    "name": "Mando a distancia de alarma Ajax SpaceControl Jeweller Negro",
    "pp_drop": 33,
    "pp_median": 47.95,
    "pp_price": 31.94,
-   "t": "2026-12-24T06:50:28.555848+00:00",
+   "t": "2026-12-26T06:50:29.371942+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15307,14 +15361,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-26T06:35:38.677530+00:00",
+ "night_at": "2026-12-26T06:50:29.371942+00:00",
  "resumen": {
-  "amazon_mas_barato": 12,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 32,
-  "oferta_real": 25,
+  "oferta_real": 26,
   "pvpr_inflado": 2,
   "sin_precio": 9
  },
- "updated": "2026-12-26T06:35:38.677530+00:00"
+ "updated": "2026-12-26T06:50:29.371942+00:00"
 }
