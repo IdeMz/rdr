@@ -65,7 +65,7 @@
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-25T09:31:09.319286+00:00",
-  "Proyectores": "2026-12-20T07:01:12.039309+00:00",
+  "Proyectores": "2026-12-26T09:01:16.401834+00:00",
   "Pádel y raqueta": "2026-12-25T07:01:17.315049+00:00",
   "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T08:57:28.788426+00:00",
+ "next_at": "2026-12-26T09:26:42.189683+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3655,19 +3655,6 @@
    "title": "Mellerware - Freidora sin aceite Crunchy Plus 5.5L 1500W | 11 Menús Predefinidos | Capacidad para 3-5 raciones | Temporizador Programable | Pantalla para controlar la temperatura | Air Fryer 80-200º",
    "v": []
   },
-  "B0DWFMD52T": {
-   "c": "Almacenamiento",
-   "d": 28,
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/71jw0TILnsL._AC_UL320_.jpg",
-   "m": 1151,
-   "op": 302.99,
-   "p": 218.89,
-   "s": "busqueda",
-   "t": "2026-12-12T08:31:24.711217+00:00",
-   "title": "Samsung 9100 PRO SSD Interno, 1 TB, PCIe 5.0 x4, NVMe 2.0, M.2 2280",
-   "v": []
-  },
   "B0DWT5XL24": {
    "c": "Gatos",
    "d": 27,
@@ -3783,6 +3770,19 @@
    "s": "ofertas",
    "t": "2026-12-24T15:22:49.324160+00:00",
    "title": "Lenor UNstoppables Perlas de Perfume para la Ropa, Fresh, 41 Lavados (495g)",
+   "v": []
+  },
+  "B0F1N2K3QW": {
+   "c": "Proyectores",
+   "d": 41,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71PriDwgToL._AC_UL320_.jpg",
+   "m": 1600,
+   "op": 349.99,
+   "p": 207.57,
+   "s": "ofertas",
+   "t": "2026-12-26T09:02:04.319871+00:00",
+   "title": "【Google TV Oficial】HAPPRUN Smart Proyector Google TV, Soporte 4K, Proyector Full HD Nativo con Dolby Audio, WiFi6 Bluetooth5.2 Projector Cine en Casa, Control de Voz, con Netflix, Prime Video, Youtube",
    "v": []
   },
   "B0F1YWFNBT": {
@@ -5727,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 4
+  "n": 5
  }
 }
