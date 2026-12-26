@@ -19,7 +19,7 @@
   "Camping y montaña": "2026-12-26T08:01:23.642579+00:00",
   "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
   "Ciclismo": "2026-12-24T08:05:38.686090+00:00",
-  "Climatización": "2026-12-24T12:05:39.057121+00:00",
+  "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
   "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T10:26:37.992915+00:00",
+ "next_at": "2026-12-26T10:57:32.631985+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1194,6 +1194,19 @@
    "s": "ofertas",
    "t": "2026-12-12T15:48:08.525506+00:00",
    "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
+   "v": []
+  },
+  "B07HGFBXT8": {
+   "c": "Climatización",
+   "d": 36,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/51gxPyhmWFL._AC_UL320_.jpg",
+   "m": 1603,
+   "op": 413.0,
+   "p": 264.9,
+   "s": "busqueda",
+   "t": "2026-12-26T10:32:10.988099+00:00",
+   "title": "De'Longhi Tasciugo AriaDry Light - Deshumidificador 7,5L/Día 16m²",
    "v": []
   },
   "B07KQR9VXG": {
@@ -5606,6 +5619,10 @@
    "t": "2026-12-25T18:31:18.495601+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BS1QGN4Y": {
+   "t": "2026-12-26T10:31:29.157446+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CPY89WS1": {
    "t": "2026-12-25T20:01:33.558358+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5646,6 +5663,10 @@
    "t": "2026-12-25T16:25:35.802150+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0H88M3DCQ": {
+   "t": "2026-12-26T10:31:29.157446+00:00",
+   "why": "alta hace 29 dias"
+  },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
@@ -5653,6 +5674,18 @@
  },
  "renew_day": "2026-12-26",
  "reserve": [
+  {
+   "a": "B0HHRC4444",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/61p-qVjFSML._AC_UY218_.jpg",
+   "n": 118,
+   "op": 299.0,
+   "p": 256.36,
+   "r": 4.5,
+   "t": "2026-12-26T10:31:29.157446+00:00",
+   "title": "Deshumidificador Profesional Eléctrico Industrial 80L/Día con Bomba"
+  },
   {
    "a": "B074P3GF8M",
    "c": "Muebles",
@@ -5676,18 +5709,6 @@
    "r": 4.4,
    "t": "2026-12-26T08:31:04.917620+00:00",
    "title": "Gawfolk Monitor Gaming Curvo 32 Pulgadas,resolución 4K UHD,160Hz"
-  },
-  {
-   "a": "B0GY5LWSR9",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/71Ndbx1zugL._AC_UY218_.jpg",
-   "n": 143,
-   "op": 79.99,
-   "p": 59.9,
-   "r": 4.4,
-   "t": "2026-12-26T07:31:02.684250+00:00",
-   "title": "Corsair HS35 v3 Auriculares Inalámbricos para Videojuegos – Negro"
   }
  ],
  "store_skip": {
@@ -5717,6 +5738,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 7
+  "n": 8
  }
 }
