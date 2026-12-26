@@ -46,7 +46,7 @@
   "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
-  "Juguetes": "2026-12-23T07:01:21.155295+00:00",
+  "Juguetes": "2026-12-26T15:01:19.206018+00:00",
   "Lego": "2026-12-25T12:05:42.785203+00:00",
   "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T14:55:47.255335+00:00",
+ "next_at": "2026-12-26T15:29:02.191678+00:00",
  "offer": {
   "a": "B06XDNTN17",
   "m": 1909,
@@ -1133,19 +1133,6 @@
    "s": "busqueda",
    "t": "2026-12-24T10:36:14.441560+00:00",
    "title": "L'Oréal Paris Infalible 32H Fresh Wear Base en Polvo 200",
-   "v": []
-  },
-  "B07D93JK17": {
-   "c": "Periféricos",
-   "d": 39,
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/71Gv0FxJOWL._AC_UY218_.jpg",
-   "m": 1163,
-   "op": 74.99,
-   "p": 46.09,
-   "s": "ofertas",
-   "t": "2026-12-12T14:46:17.983745+00:00",
-   "title": "Razer Goliathus Extended Chroma - Alfombrilla Suave para Juegos con iluminación RGB (Soporte para Cables, Superficie de Tela, Borde Cosido, optimizado para Todos los Ratones) Negro",
    "v": []
   },
   "B07FMM2W12": {
@@ -4829,6 +4816,19 @@
    "title": "【Google TV 14.0 Auténtico/Autoenfoque y 6D Keystone】Proyector 4K Control por Voz 1080P FHD Nativo HDR10,Dolby,WiFi 6 & Bluetooth5.4,Proyector Portatil Tiro ultracorto0,8:1 para Exterior/Techo/HDMI/USB",
    "v": []
   },
+  "B0H29MCH5T": {
+   "c": "Juguetes",
+   "d": 37,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/71yhagdTCZL._AC_UL320_.jpg",
+   "m": 1612,
+   "op": 44.99,
+   "p": 28.15,
+   "s": "ofertas",
+   "t": "2026-12-26T15:01:53.649887+00:00",
+   "title": "Anfibio Coche Teledirigido Niño - Coche RC con Pistola de Agua para Niños",
+   "v": []
+  },
   "B0H2B6Q4QN": {
    "c": "Altavoces",
    "d": 44,
@@ -5597,10 +5597,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00ET2LU2M": {
    "t": "2026-12-25T20:16:38.000397+00:00",
@@ -5698,6 +5695,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B0FBGK1C8K",
+   "c": "Juguetes",
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81ztOhVNIBL._AC_UL320_.jpg",
+   "n": 197,
+   "op": 84.99,
+   "p": 58.83,
+   "r": 4.3,
+   "t": "2026-12-26T15:01:19.206018+00:00",
+   "title": "Coche Teledirigido - 1:18 Coches De Control Remoto 40km/H"
+  },
+  {
    "a": "B06XDNTN17",
    "c": "Baño",
    "e": "🛁",
@@ -5708,18 +5717,6 @@
    "r": 4.3,
    "t": "2026-12-26T14:05:45.727079+00:00",
    "title": "Beelee F103-CP Pulverizador de repuestorociador extraíble para grifo de cocina Pieza de repuesto universal aireado de flujo de 2 funciones, Niquel pulido"
-  },
-  {
-   "a": "B0DWPFR8WB",
-   "c": "Despensa",
-   "e": "🥫",
-   "img": "https://m.media-amazon.com/images/I/61BljyUu9fL._AC_UL320_.jpg",
-   "n": 1700,
-   "op": 3.29,
-   "p": 2.3,
-   "r": 4.6,
-   "t": "2026-12-26T11:36:05.174273+00:00",
-   "title": "by Amazon Amandes Californiennes - 200g"
   }
  ],
  "store_skip": {
@@ -5751,6 +5748,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 15
+  "n": 16
  }
 }
