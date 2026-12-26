@@ -50,7 +50,7 @@
   "Lego": "2026-12-25T12:05:42.785203+00:00",
   "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
-  "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
+  "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
   "Monitores": "2026-12-26T08:31:04.917620+00:00",
   "Muebles": "2026-12-26T10:01:32.632988+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T17:00:52.642200+00:00",
+ "next_at": "2026-12-26T17:30:15.833277+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4071,6 +4071,19 @@
    "title": "Reloj Mujer Digital Relojes 30M Impermeables para Mujeres Reloj",
    "v": []
   },
+  "B0FGY3HQ2Q": {
+   "c": "Menaje de cocina",
+   "d": 41,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/61UUT2a+1xL._AC_UL320_.jpg",
+   "m": 1616,
+   "op": 139.99,
+   "p": 82.0,
+   "s": "ofertas",
+   "t": "2026-12-26T17:03:17.574372+00:00",
+   "title": "Tefal Ingenio Serenity - Juego de 5 Piezas + 6 Accesorios, Azul Cielo",
+   "v": []
+  },
   "B0FHL1P65V": {
    "c": "Monitores",
    "d": 35,
@@ -4537,19 +4550,6 @@
    "s": "ofertas",
    "t": "2026-12-12T17:46:20.923595+00:00",
    "title": "Bosch, Picadora de carne, MultiPower Serie 8, 500W, MFWS840M",
-   "v": []
-  },
-  "B0GQ3FLTL5": {
-   "c": "Smartwatch",
-   "d": 20,
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/6165iGMjNiL._AC_UL320_.jpg",
-   "m": 1167,
-   "op": 84.99,
-   "p": 67.99,
-   "s": "busqueda",
-   "t": "2026-12-12T16:46:15.988673+00:00",
-   "title": "Xiaomi Smart Band 10 Pro, Pulsera Inteligente, 21 días, Plata",
    "v": []
   },
   "B0GQL9JZS7": {
@@ -5671,10 +5671,6 @@
    "t": "2026-12-26T07:31:02.684250+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GR9JWH4T": {
-   "t": "2026-12-25T16:55:40.295670+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GR9LPTP2": {
    "t": "2026-12-25T20:16:38.000397+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5756,6 +5752,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 19
+  "n": 20
  }
 }
