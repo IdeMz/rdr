@@ -2780,6 +2780,13 @@
    "title": "Acer - Ratón inalámbrico RF M501 (Funciona con Chromebook, con USB Plug and Play para diestros/Zurdos (para Chromebooks, Windows PC y Mac)",
    "via": "modelo"
   },
+  "4711027798615": {
+   "a": "B0CRVFXY78",
+   "t": "2026-12-26T04:49:37.767004+00:00",
+   "title": "CyberPower CP1600EPFCLCD SAI Línea Interactiva 1600VA/1000W 6 Salidas PFC Activo LCD Formato Torre",
+   "v": 3,
+   "via": "ean"
+  },
   "4711081173960": {
    "a": "B09HXMKKCM",
    "t": "2026-11-20T00:20:29.083235+00:00",
@@ -10729,6 +10736,27 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46165551771": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "CyberPower CP1600EPFCLCD SAI Línea Interactiva 1600VA/1000W 6 Salidas PFC Activo LCD Formato Torre",
+   "asin": "B0CRVFXY78",
+   "disponible": true,
+   "ean": "4711027798615",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "CyberPower Systems CP1600EPFCLCD Línea Interactiva Negro 1600VA 1000W 6 tomas SAI",
+   "pista": "1496605 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 28,
+   "pp_median": 401.95,
+   "pp_price": 287.96,
+   "t": "2026-12-26T04:49:37.767004+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46186023027": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -13200,7 +13228,7 @@
    "pp_drop": 29,
    "pp_median": 361.95,
    "pp_price": 257.95,
-   "t": "2026-12-24T04:35:28.596153+00:00",
+   "t": "2026-12-26T04:49:37.767004+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -14556,10 +14584,10 @@
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
    "name": "Dell Precision 5540 15,5 Core i7-9850H 32GB- 512GB SSD - QWERTY Renovado - Estado Excelente",
-   "pp_drop": 22,
+   "pp_drop": 25,
    "pp_median": 769.0,
-   "pp_price": 599.0,
-   "t": "2026-12-24T04:50:28.958891+00:00",
+   "pp_price": 579.0,
+   "t": "2026-12-26T04:49:37.767004+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15154,14 +15182,14 @@
    }
   }
  },
- "night_at": "2026-12-26T04:35:22.532156+00:00",
+ "night_at": "2026-12-26T04:49:37.767004+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 30,
   "oferta_real": 24,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-26T04:35:22.532156+00:00"
+ "updated": "2026-12-26T04:49:37.767004+00:00"
 }
