@@ -9105,26 +9105,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "44002890341": {
-   "ahorro_vs_amazon": 0,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 56.95,
-   "amz_title": "AGM M10 Flip 4g Black - Rugerizado - Móvil 2.4\"",
-   "asin": "B0F667DLVX",
-   "disponible": true,
-   "ean": "6934663605965",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 56.95 frente a 56.99",
-   "name": "AGM M10 4G Rugged 2,4 pulgadas 1200mAh Móvil básico",
-   "pp_drop": 29,
-   "pp_median": 79.99,
-   "pp_price": 56.99,
-   "t": "2026-12-12T02:20:31.432512+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "44787548764": {
    "ean": "6972884751948",
    "lista": "candidates",
@@ -9388,26 +9368,6 @@
    "t": "2026-12-24T06:35:27.783467+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45368123297": {
-   "ahorro_vs_amazon": -126,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.99,
-   "amz_title": "Hyperx Pulsefire Saga Pro - Ratón Gaming inalámbrico Modular RGB, Peso 72g, batería 90h, 4K, Sensor 26K, OMEN Instant Pair, 6 Botones, Color Negro",
-   "asin": "B0DSQ4L7VK",
-   "disponible": true,
-   "ean": "0198415001658",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 49.99 frente a 112.95",
-   "name": "HyperX Pulsefire Saga Pro 26000 DPI RGB 6 botones Bluetooth + 2.4GHz 72 g Ratón gaming inalámbrico",
-   "pp_drop": 25,
-   "pp_median": 151.0,
-   "pp_price": 112.95,
-   "t": "2026-12-12T02:05:28.545673+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "45368123334": {
    "ahorro_vs_amazon": 8,
@@ -9910,26 +9870,6 @@
    "t": "2026-12-17T04:35:18.733771+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "45956991379": {
-   "ahorro_vs_amazon": 4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 190.96,
-   "amz_title": "Kingston Dual Tragbare Ssd 1 Tb UsB-A/usB-C Usb 3.2 Gen 2 Schwarz, Rot",
-   "asin": "B0FXY8BYJS",
-   "disponible": true,
-   "ean": "0740617352221",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 235.95 en PowerPlanet, pero en Amazon suele estar a 190.96",
-   "name": "Kingston Dual Portable 1TB USB 3.2 Gen 2 1050MB/s SSD externo",
-   "pp_drop": 22,
-   "pp_median": 235.95,
-   "pp_price": 183.94,
-   "t": "2026-12-12T02:50:30.121890+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "45956991412": {
    "ahorro_vs_amazon": 10,
@@ -12914,11 +12854,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1296036 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1299403 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-25T20:45:50.305401+00:00",
+   "t": "2026-12-26T02:50:32.004624+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13136,26 +13076,6 @@
    "t": "2026-12-24T06:05:28.454827+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46599142702": {
-   "ahorro_vs_amazon": 19,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 99.0,
-   "amz_title": "TCL S55H Barra de Sonido 2.1ch con Subwoofer Inalámbrico, Dolby Atmos",
-   "asin": "B0D96Q5P49",
-   "disponible": true,
-   "ean": "8720568106038",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (99.00)",
-   "name": "Barra de Sonido TCL S55H Dolby Atmos 2.1 Subwoofer inalámbrico Titanio",
-   "pp_drop": 27,
-   "pp_median": 109.0,
-   "pp_price": 79.9,
-   "t": "2026-12-12T01:50:30.359268+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46599142721": {
    "ean": "4823114015762",
@@ -15099,7 +15019,7 @@
    }
   }
  },
- "night_at": "2026-12-26T01:35:27.016849+00:00",
+ "night_at": "2026-12-26T02:50:32.004624+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 0,
@@ -15108,5 +15028,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-26T01:35:27.016849+00:00"
+ "updated": "2026-12-26T02:50:32.004624+00:00"
 }
