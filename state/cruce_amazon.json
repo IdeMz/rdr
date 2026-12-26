@@ -695,6 +695,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0619659231965": {
+   "a": "B0GJDLQV1N",
+   "t": "2026-12-26T04:05:48.976551+00:00",
+   "title": "SANDISK Optimus GX PRO 850X SSD NVMe 2 TB, lectura hasta 7300 MB/s",
+   "v": 3,
+   "via": "ean"
+  },
   "0622356271622": {
    "a": "",
    "t": "2026-12-18T04:35:22.657269+00:00",
@@ -7771,6 +7778,13 @@
    "title": "KROM KENTA - Combo Gaming 4 en 1 - Teclado RGB Rainbow, Layout Español, Antighosting, Ratón óptico 7200 dpi, Auriculares 50mm Estéreo y Alfombrilla 450x400x3mm,",
    "via": "nombre"
   },
+  "8436606900024": {
+   "a": "B0CX7PLYX8",
+   "t": "2026-12-26T04:05:48.976551+00:00",
+   "title": "Patinete Eléctrico Youin SC4002 XL3 Negro 800 W",
+   "v": 3,
+   "via": "ean"
+  },
   "8437025767908": {
    "a": "B0FKHLK43H",
    "t": "2026-11-16T22:05:20.966983+00:00",
@@ -10155,6 +10169,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956992247": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 451.42,
+   "amz_title": "Patinete Eléctrico Youin SC4002 XL3 Negro 800 W",
+   "asin": "B0CX7PLYX8",
+   "disponible": true,
+   "ean": "8436606900024",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (451.42)",
+   "name": "YOUIN SC4002 XL3 10 500W 25km/h 45km 120kg Patinete eléctrico",
+   "pp_drop": 31,
+   "pp_median": 528.95,
+   "pp_price": 366.94,
+   "t": "2026-12-26T04:05:48.976551+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45992962774": {
    "ahorro_vs_amazon": -10,
    "amz_low30": null,
@@ -10446,22 +10480,22 @@
    }
   },
   "46082385631": {
-   "ahorro_vs_amazon": 27,
+   "ahorro_vs_amazon": 24,
    "amz_low30": null,
-   "amz_median": 180.92,
-   "amz_price": 165.36,
+   "amz_median": null,
+   "amz_price": 175.24,
    "amz_title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
    "asin": "B0B6WRPZCM",
    "disponible": true,
    "ean": "0810038858722",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (180.92)",
+   "motivo": "24 % por debajo del habitual en Amazon (175.24)",
    "name": "Fitbit Versa 4 Platino GPS NFC 6 días +40 deportes 5ATM Smartwatch",
    "pp_drop": 42,
    "pp_median": 227.95,
    "pp_price": 132.95,
-   "t": "2026-12-24T04:05:34.092633+00:00",
+   "t": "2026-12-26T04:05:48.976551+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14901,6 +14935,26 @@
     ]
    }
   },
+  "47154704878": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 481.99,
+   "amz_title": "SANDISK Optimus GX PRO 850X SSD NVMe 2 TB, lectura hasta 7300 MB/s",
+   "asin": "B0GJDLQV1N",
+   "disponible": true,
+   "ean": "0619659231965",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "24 % por debajo del habitual en Amazon (481.99)",
+   "name": "SSD SanDisk Optimus GX PRO 850X 2TB NVMe PCIe 4.0 M.2 Negro",
+   "pp_drop": 36,
+   "pp_median": 570.95,
+   "pp_price": 364.95,
+   "t": "2026-12-26T04:05:48.976551+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "47154704907": {
    "ean": "0760557843115",
    "lista": "candidates",
@@ -15019,14 +15073,14 @@
    }
   }
  },
- "night_at": "2026-12-26T03:50:30.510736+00:00",
+ "night_at": "2026-12-26T04:05:48.976551+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 11,
   "dudoso": 0,
-  "no_esta": 35,
-  "oferta_real": 25,
+  "no_esta": 30,
+  "oferta_real": 22,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-26T03:50:30.510736+00:00"
+ "updated": "2026-12-26T04:05:48.976551+00:00"
 }
