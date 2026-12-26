@@ -10876,26 +10876,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46186023027": {
-   "ahorro_vs_amazon": 13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 244.38,
-   "amz_title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
-   "asin": "B0CS9P4QQK",
-   "disponible": true,
-   "ean": "4251538816922",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (244.38)",
-   "name": "Intel Core i5-14600T Tray 14 Núcleos LGA1700 20 hilos 5,1GHz Procesador",
-   "pp_drop": 30,
-   "pp_median": 300.95,
-   "pp_price": 211.96,
-   "t": "2026-12-12T15:45:46.472520+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46186024135": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -15310,5 +15290,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 9
  },
- "updated": "2026-12-26T15:31:08.021004+00:00"
+ "updated": "2026-12-26T16:01:20.726415+00:00"
 }

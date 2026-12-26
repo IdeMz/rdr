@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
   "Papelería y manualidades": "2026-12-25T18:20:51.547395+00:00",
   "Patinetes": "2026-12-25T08:01:21.363164+00:00",
-  "Pequeño electrodoméstico": "2026-12-25T07:31:09.980520+00:00",
+  "Pequeño electrodoméstico": "2026-12-26T16:01:20.726415+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T16:00:09.018276+00:00",
+ "next_at": "2026-12-26T16:26:21.886843+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1155,19 +1155,6 @@
    "s": "busqueda",
    "t": "2026-12-23T08:06:19.771228+00:00",
    "title": "DJI Neo, dron mini con cámara 4K UHD para adultos",
-   "v": []
-  },
-  "B07GXS35PG": {
-   "c": "Limpieza del hogar",
-   "d": 33,
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71PEgi0LW+L._AC_UL320_.jpg",
-   "m": 1165,
-   "op": 149.98,
-   "p": 99.99,
-   "s": "ofertas",
-   "t": "2026-12-12T15:48:08.525506+00:00",
-   "title": "BISSELL SpotClean ProHeat Aspiradora de Agua Tapicería 330W 36988",
    "v": []
   },
   "B07HGFBXT8": {
@@ -3197,6 +3184,19 @@
    "s": "ambas",
    "t": "2026-12-13T11:01:39.219701+00:00",
    "title": "medicube Capsule Cream with Deep Vitamin C",
+   "v": []
+  },
+  "B0D319Q42S": {
+   "c": "Pequeño electrodoméstico",
+   "d": 18,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61PeaH3Q8EL._AC_UY218_.jpg",
+   "m": 1614,
+   "op": 170.99,
+   "p": 139.99,
+   "s": "ofertas",
+   "t": "2026-12-26T16:03:26.737730+00:00",
+   "title": "AMZCHEF Multifuncional 4 en 1 grill de contacto, plancha, gofrera y sandwichera con 4 placas antiadherentes extraíbles, tiempo y temperatura individuales, pantalla LED, grill saludable 2000W",
    "v": []
   },
   "B0D3DT1Q7H": {
@@ -5695,6 +5695,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B0945Z99P2",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61ianVs-U4L._AC_UY218_.jpg",
+   "n": 146,
+   "op": 89.37,
+   "p": 70.99,
+   "r": 4.3,
+   "t": "2026-12-26T16:01:20.726415+00:00",
+   "title": "BLACK+DECKER - Tostadora 1960W, 4 Ranuras Anchas, LCD, Descongelar"
+  },
+  {
    "a": "B08HQHW4LS",
    "c": "Accesorios de coche",
    "e": "🚗",
@@ -5748,6 +5760,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 17
+  "n": 18
  }
 }
