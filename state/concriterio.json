@@ -54,7 +54,7 @@
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
   "Monitores": "2026-12-26T08:31:04.917620+00:00",
   "Muebles": "2026-12-26T10:01:32.632988+00:00",
-  "Móviles": "2026-12-24T10:05:43.508278+00:00",
+  "Móviles": "2026-12-26T21:31:06.326569+00:00",
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
   "Oficina": "2026-12-26T11:01:21.739908+00:00",
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T21:26:46.860151+00:00",
+ "next_at": "2026-12-26T22:00:57.751071+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3304,19 +3304,6 @@
    "title": "Recycled Claim Standard Blended",
    "v": []
   },
-  "B0D7Q6BGW8": {
-   "c": "Componentes PC",
-   "d": 28,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/71ldHlc3PJL._AC_UY218_.jpg",
-   "m": 1175,
-   "op": 22.36,
-   "p": 15.99,
-   "s": "ofertas",
-   "t": "2026-12-12T21:12:53.069699+00:00",
-   "title": "ELEGOO 3pcs Placa Nano pre-soldada con Cable USB, Placas Base Compatible con Arduino",
-   "v": []
-  },
   "B0D83XT598": {
    "c": "Almacenamiento",
    "d": 26,
@@ -4539,6 +4526,19 @@
    "title": "ROCAM Radio Portátil Dab/Dab+/FM con Bluetooth & 3000mAh Recargable Batería",
    "v": []
   },
+  "B0GNNTX269": {
+   "c": "Móviles",
+   "d": 26,
+   "e": "📱",
+   "img": "https://m.media-amazon.com/images/I/61tQzecadhL._AC_UL320_.jpg",
+   "m": 1625,
+   "op": 659.0,
+   "p": 489.0,
+   "s": "ambas",
+   "t": "2026-12-26T21:31:48.542931+00:00",
+   "title": "Samsung Galaxy A57 5G, 256GB, Móvil Fino con IA, 8GB, Gran Angular 50MP, Autonomía 2 Días, Batería 5000mAh, IP68, Garantía del Fabricante 3 Años + 1 Año Extra, Color Azul Oscuro (Versión Española)",
+   "v": []
+  },
   "B0GQL9JZS7": {
    "c": "Smartwatch",
    "d": 32,
@@ -5680,6 +5680,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B0GPDRTBFQ",
+   "c": "Móviles",
+   "e": "📱",
+   "img": "https://m.media-amazon.com/images/I/61f+-y0SmQL._AC_UL320_.jpg",
+   "n": 357,
+   "op": 898.95,
+   "p": 755.0,
+   "r": 4.7,
+   "t": "2026-12-26T21:31:06.326569+00:00",
+   "title": "Samsung Galaxy S26 256GB Black"
+  },
+  {
    "a": "B0C637Z4Z7",
    "c": "Higiene personal",
    "e": "🪥",
@@ -5690,33 +5702,20 @@
    "r": 4.7,
    "t": "2026-12-26T21:01:21.192586+00:00",
    "title": "Natural Honey, Gel de Ducha con Extracto Natural de Coco Hidratante y Suavizante, con Hydradermal Complex para una Piel Suave, Fresca y Protegida, Aroma Tropical, Línea Sensations, 650 ml"
-  },
-  {
-   "a": "B0CNTDZMHV",
-   "c": "Cuidado del cabello",
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71uil5LGUML._AC_UL320_.jpg",
-   "n": 1700,
-   "op": 21.0,
-   "p": 14.43,
-   "r": 4.2,
-   "t": "2026-12-26T18:10:48.932450+00:00",
-   "title": "Black Hair Dye Shampoo 3 en 1 Cubre Canas, Champú Tinte Negro Cubrir Canas"
   }
  ],
  "store_skip": {
   "pp:37600254899": "2026-12-26T13:05:40.220923+00:00",
-  "pp:41405667926": "2026-12-25T21:16:08.748655+00:00",
   "pp:45243451548": "2026-12-26T19:55:42.750051+00:00",
-  "pp:45243451599": "2026-12-25T20:45:50.305401+00:00",
   "pp:45349879038": "2026-12-26T13:05:40.220923+00:00",
   "pp:45956992247": "2026-12-26T10:01:32.632988+00:00",
   "pp:46009647838": "2026-12-26T10:01:32.632988+00:00",
   "pp:46082385631": "2026-12-26T19:55:42.750051+00:00",
   "pp:46186024135": "2026-12-26T19:55:42.750051+00:00",
-  "pp:46599142001": "2026-12-25T21:16:08.748655+00:00",
+  "pp:46239685052": "2026-12-26T21:31:06.326569+00:00",
+  "pp:46599140818": "2026-12-26T21:31:06.326569+00:00",
   "pp:46599143206": "2026-12-25T21:46:12.295705+00:00",
-  "pp:46853995878": "2026-12-25T20:45:50.305401+00:00",
+  "pp:46853995879": "2026-12-26T21:31:06.326569+00:00",
   "pp:47154704878": "2026-12-26T10:01:32.632988+00:00"
  },
  "summary_day": "2026-12-25",
@@ -5727,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 27
+  "n": 28
  }
 }
