@@ -9430,25 +9430,24 @@
    "veredicto": "dudoso"
   },
   "45368123356": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -1,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 449.0,
    "amz_title": "SANDISK Extreme Portable SSD 2 TB, velocidades de Lectura hasta 2000MB/s",
    "asin": "B0GMX4CN7X",
    "disponible": true,
    "ean": "0619659223199",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 449.00 frente a 453.96",
    "name": "SanDisk Extreme Portable V3 2TB USB 3.2 Gen 2x2 2000MB/s IP65 SSD externo",
-   "pista": "1798997 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 21,
    "pp_median": 573.95,
    "pp_price": 453.96,
-   "t": "2026-12-25T19:01:16.812164+00:00",
+   "t": "2026-12-26T01:05:27.028783+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "45368123686": {
    "ahorro_vs_amazon": 28,
@@ -10115,33 +10114,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956991641": {
-   "ean": "622356282956",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ninja AF140EU 4,7L 2000W 4 Funciones Freidora de aire",
-   "pp_drop": 27,
-   "pp_median": 150.95,
-   "pp_price": 109.95,
-   "t": "2026-12-12T00:50:34.183545+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
-     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar",
-     "Ninja CRISPi, Freidora de Aire Portátil 4 en 1, 2 Recipientes, 3,8L, Gris"
-    ],
-    "nombre": [
-     "Ninja, Freidora de Aire de 4,7L, Monocajón, 3 en 1, Digital, Negra",
-     "Philips 2000 Airfryer - Freidora de Aire 4,2L, 13 opciones, Táctil, Negro",
-     "Ninja MAX PRO, Freidora de Aire, 6,2L, Cajón Individual Tamaño Familiar"
-    ]
-   }
-  },
   "45956991755": {
    "ahorro_vs_amazon": 16,
    "amz_low30": null,
@@ -10739,26 +10711,6 @@
    "pp_median": 300.95,
    "pp_price": 211.96,
    "t": "2026-12-12T15:45:46.472520+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
-  "46186023354": {
-   "ahorro_vs_amazon": 23,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1128.68,
-   "amz_title": "Lenovo v15 i7-13620h 16gb 512gb w11pro 15.6\" fhd",
-   "asin": "B0H1K1PXQ8",
-   "disponible": true,
-   "ean": "0199271993255",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "23 % por debajo del habitual en Amazon (1128.68)",
-   "name": "Lenovo V15 G5 IRL 16GB/512GB 15,6 pulgadas FHD Intel Core i7-13620H SSD NVMe PCIe 4.0 Windows 11 Pro Negro Portátil",
-   "pp_drop": 23,
-   "pp_median": 1122.95,
-   "pp_price": 867.95,
-   "t": "2026-12-12T00:20:40.565415+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14584,26 +14536,6 @@
     ]
    }
   },
-  "46871663218": {
-   "ahorro_vs_amazon": 9,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 54.9,
-   "amz_title": "Cecotec Freidora de Aire 6,5 L Cecofry&Grill Duoheat 6500 Grill",
-   "asin": "B0G7HSS6JP",
-   "disponible": true,
-   "ean": "8435771915888",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "antes 75.00 en PowerPlanet, pero en Amazon suele estar a 54.90",
-   "name": "Cecotec Cecofry&Grill Duoheat 6500 6.5 L 2200 W Negro - Freidora de Aire",
-   "pp_drop": 33,
-   "pp_median": 75.0,
-   "pp_price": 49.95,
-   "t": "2026-12-12T00:20:40.565415+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46897587255": {
    "ahorro_vs_amazon": -73,
    "amz_low30": null,
@@ -15207,14 +15139,14 @@
    }
   }
  },
- "night_at": "2026-12-25T23:54:11.949117+00:00",
+ "night_at": "2026-12-26T01:05:27.028783+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 35,
   "oferta_real": 25,
   "pvpr_inflado": 2,
-  "sin_precio": 7
+  "sin_precio": 6
  },
- "updated": "2026-12-25T23:54:11.949117+00:00"
+ "updated": "2026-12-26T01:05:27.028783+00:00"
 }
