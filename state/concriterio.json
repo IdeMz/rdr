@@ -75,7 +75,7 @@
   "Salud": "2026-12-25T11:05:40.715553+00:00",
   "Seguridad del hogar": "2026-12-24T15:50:48.041096+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
-  "Streaming y TV": "2026-12-23T10:05:42.349019+00:00",
+  "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
   "Suplementos": "2026-12-25T17:50:53.165713+00:00",
   "Tablets": "2026-12-25T07:01:17.315049+00:00",
   "Televisores": "2026-12-25T16:55:40.295670+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T11:31:11.567237+00:00",
+ "next_at": "2026-12-26T11:57:50.718140+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -296,19 +296,6 @@
    "s": "ofertas",
    "t": "2026-12-19T13:02:14.636154+00:00",
    "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
-   "v": []
-  },
-  "B0057DVWYI": {
-   "c": "Nutrición deportiva",
-   "d": 24,
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/71YWIHMAE9L._AC_UL320_.jpg",
-   "m": 1156,
-   "op": 50.9,
-   "p": 38.43,
-   "s": "busqueda",
-   "t": "2026-12-12T11:01:55.107782+00:00",
-   "title": "ESN Designer Whey Protein, Vainilla, 1 kg",
    "v": []
   },
   "B0057ED9AM": {
@@ -2874,6 +2861,19 @@
    "title": "ULTIMEA 2.2ch Barra de Sonido para TV, 2 en 1 Soundbar Divisible con VoiceMX y BassMX, Bluetooth 5.3, 6 Modos de Ecualización, Graves Ajustables, Conexión ARC/Óptico/Aux, Apollo S40 Pro",
    "v": []
   },
+  "B0CLXKJ44F": {
+   "c": "Streaming y TV",
+   "d": 39,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/51cnK-6+Z6L._AC_UY218_.jpg",
+   "m": 1605,
+   "op": 52.99,
+   "p": 32.29,
+   "s": "ofertas",
+   "t": "2026-12-26T11:32:46.229807+00:00",
+   "title": "Suptek Soporte TV Pared de Esquina con Brazo de Extensión de 1.02 m para la Mayoría de los TV de 26-65 Pulgadas, Giratorio e Inclinable, VESA Máx. 400x400mm, hasta 88 LB(40KG) - A1L",
+   "v": []
+  },
   "B0CMC73ZX9": {
    "c": "Accesorios de portátil",
    "d": 29,
@@ -3848,19 +3848,6 @@
    "s": "ambas",
    "t": "2026-12-16T15:02:40.543785+00:00",
    "title": "Fairy Original Todo en Uno Pastillas Lavavajillas Limón, 100 Cápsulas",
-   "v": []
-  },
-  "B0F32W2YBH": {
-   "c": "Textil hogar",
-   "d": 39,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/91PmX2yKlnL._AC_UL320_.jpg",
-   "m": 1157,
-   "op": 40.99,
-   "p": 24.85,
-   "s": "ambas",
-   "t": "2026-12-12T11:31:41.118722+00:00",
-   "title": "Topfinel Cortinas Verde Salvia Salon 2 Piezas 140x245cm(Ancho x Alto) Semitranslúcido Boho Cortinas de Imitación de Lino con Ojales Modernas Decorativas para Dormitorio Ventanas",
    "v": []
   },
   "B0F45BLD1H": {
@@ -5693,18 +5680,6 @@
    "r": 4.6,
    "t": "2026-12-26T10:01:32.632988+00:00",
    "title": "WOLTU Juego de 4 Silla de Comedor,Patchwork de Lino,Multicolor"
-  },
-  {
-   "a": "B0GJLD9SVJ",
-   "c": "Monitores",
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71ENOjthXwL._AC_UY218_.jpg",
-   "n": 410,
-   "op": 399.99,
-   "p": 341.99,
-   "r": 4.4,
-   "t": "2026-12-26T08:31:04.917620+00:00",
-   "title": "Gawfolk Monitor Gaming Curvo 32 Pulgadas,resolución 4K UHD,160Hz"
   }
  ],
  "store_skip": {
@@ -5734,6 +5709,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 9
+  "n": 10
  }
 }
