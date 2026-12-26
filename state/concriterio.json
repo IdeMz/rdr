@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T13:03:19.188716+00:00",
+ "next_at": "2026-12-26T13:34:37.021361+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2755,19 +2755,6 @@
    "s": "ambas",
    "t": "2026-12-21T11:01:49.476655+00:00",
    "title": "Amazon Kindle Paperwhite (modelo de 2024), 16 GB, Negro | Pantalla de 7\" sin reflejos, Semanas de autonomía, Sin publicidad",
-   "v": []
-  },
-  "B0CGVWV9Z2": {
-   "c": "eReaders",
-   "d": 13,
-   "e": "📖",
-   "img": "https://m.media-amazon.com/images/I/61gc4C8pf2L._AC_UL320_.jpg",
-   "m": 1160,
-   "op": 132.76,
-   "p": 115.0,
-   "s": "busqueda",
-   "t": "2026-12-12T13:01:50.233571+00:00",
-   "title": "PocketBook VERSE MIST GREY (GRIS)",
    "v": []
   },
   "B0CHWL7B11": {
@@ -5500,6 +5487,21 @@
    "u": "https://www.awin1.com/pclick.php?p=45423057239&a=3134713&m=77138",
    "v": []
   },
+  "pp:45948306643": {
+   "auto": true,
+   "c": "",
+   "d": 52,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/products/109513/be-quiet-disipador-de-cpu-be-quiet-dark-rock-slim-negro-principal-2_l.webp",
+   "m": 1609,
+   "op": 96.13,
+   "p": 45.99,
+   "st": "POWERPLANET",
+   "t": "2026-12-26T13:05:40.220923+00:00",
+   "title": "Be Quiet! Dark Rock Slim 180W TDP 120mm PWM 24dB Disipador de CPU",
+   "u": "https://www.awin1.com/pclick.php?p=45948306643&a=3134713&m=77138",
+   "v": []
+  },
   "pp:46009647901": {
    "auto": true,
    "c": "",
@@ -5726,9 +5728,11 @@
   }
  ],
  "store_skip": {
+  "pp:37600254899": "2026-12-26T13:05:40.220923+00:00",
   "pp:41405667926": "2026-12-25T21:16:08.748655+00:00",
   "pp:45243451548": "2026-12-25T19:31:09.806347+00:00",
   "pp:45243451599": "2026-12-25T20:45:50.305401+00:00",
+  "pp:45349879038": "2026-12-26T13:05:40.220923+00:00",
   "pp:45956992247": "2026-12-26T10:01:32.632988+00:00",
   "pp:46009647838": "2026-12-26T10:01:32.632988+00:00",
   "pp:46082385631": "2026-12-25T13:35:41.764790+00:00",
@@ -5752,6 +5756,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 12
+  "n": 13
  }
 }
