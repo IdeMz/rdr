@@ -11690,11 +11690,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2137619 bytes; 16 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2327030 bytes; 36 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 293.95,
    "pp_price": 235.95,
-   "t": "2026-12-25T19:31:09.806347+00:00",
+   "t": "2026-12-26T01:35:27.016849+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11757,26 +11757,6 @@
    "pp_median": 164.95,
    "pp_price": 127.95,
    "t": "2026-12-15T06:05:26.344697+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46599138779": {
-   "ahorro_vs_amazon": 2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 366.77,
-   "amz_title": "Huawei Watch GT 7 Pro - Reloj Inteligente de 46 mm, ECG, GPS, batería de 21",
-   "asin": "B0HC6QR531",
-   "disponible": true,
-   "ean": "6942711308669",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 366.77 frente a 359.90",
-   "name": "Huawei Watch GT 7 Pro 46 mm Verde 1,47 pulgadas AMOLED NFC Temperatura de la piel SpO2 FC 5ATM IP69",
-   "pp_drop": 21,
-   "pp_median": 455.95,
-   "pp_price": 359.9,
-   "t": "2026-12-12T01:35:25.736037+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14264,26 +14244,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46772243521": {
-   "ahorro_vs_amazon": -49,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 99.99,
-   "amz_title": "AZDOME PG17 4K 12\" Mirror Dash CAM, Cámara de Espejo Retrovisor WiFi con Cámara Trasera Impermeable 1080P, Tarjeta de 64 GB Incluida, GPS, WDR, Visión Nocturna,",
-   "asin": "B0DGSMWXL2",
-   "disponible": true,
-   "ean": "6973888262621",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 99.99 frente a 149.00",
-   "name": "Dashcam AZDOME PG17 Max 64GB Negro 2CH 4K GPS",
-   "pp_drop": 25,
-   "pp_median": 199.0,
-   "pp_price": 149.0,
-   "t": "2026-12-12T01:20:40.186199+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46853995712": {
    "ean": "6978794731575",
    "lista": "candidates",
@@ -15139,7 +15099,7 @@
    }
   }
  },
- "night_at": "2026-12-26T01:05:27.028783+00:00",
+ "night_at": "2026-12-26T01:35:27.016849+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 0,
@@ -15148,5 +15108,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-26T01:05:27.028783+00:00"
+ "updated": "2026-12-26T01:35:27.016849+00:00"
 }
