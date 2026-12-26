@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
-  "Monitores": "2026-12-23T09:35:44.166564+00:00",
+  "Monitores": "2026-12-26T08:31:04.917620+00:00",
   "Muebles": "2026-12-24T20:31:26.338363+00:00",
   "Móviles": "2026-12-24T10:05:43.508278+00:00",
   "Nutrición deportiva": "2026-12-24T09:35:42.436077+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T08:29:41.305205+00:00",
+ "next_at": "2026-12-26T08:57:28.788426+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1196,6 +1196,19 @@
    "title": "Guantes Gimnasio, para Hombre y Mujer, los Mejores Guantes Gym para Levantamiento de Pesas, Ciclismo, Gimnasio, Entrenamiento, Transpirable y Ajustado",
    "v": []
   },
+  "B07ML1X6SC": {
+   "c": "Monitores",
+   "d": 17,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71+0bDGnrbL._AC_UL320_.jpg",
+   "m": 1599,
+   "op": 184.83,
+   "p": 153.48,
+   "s": "ambas",
+   "t": "2026-12-26T08:31:43.797565+00:00",
+   "title": "ASUS VY27UQ Monitor Eye Care de 27 Pulgadas 4K, 3840 x 2160, IPS, HDR-10, Adaptive Sync, tecnología Eye Care Plus, Filtro de luz Azul, antiparpadeo, Tratamiento Antibacteriano",
+   "v": []
+  },
   "B07MM4V7NR": {
    "c": "",
    "d": 44,
@@ -1897,19 +1910,6 @@
    "s": "ofertas",
    "t": "2026-12-18T08:58:48.208909+00:00",
    "title": "GrandCA HOME Juego de 4 Sillas de Comedor, Silla de Cocina con Estructura de Madera, Sillas Tapizadas con Asiento de Tela de Retazos (Marrón)",
-   "v": []
-  },
-  "B095SVKHDX": {
-   "c": "Salud",
-   "d": 17,
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/615pB8g0CdL._AC_UL320_.jpg",
-   "m": 1150,
-   "op": 29.99,
-   "p": 24.99,
-   "s": "busqueda",
-   "t": "2026-12-12T08:01:39.897602+00:00",
-   "title": "Pulsioxímetro de Dedo FARMAQO con App Bluetooth iOS Android – Medidor de Oxígeno en Sangre SpO2 y Pulso, Índice de Perfusión, Pantalla OLED, Oxímetro Profesional Certificado CE con Alarma y Funda",
    "v": []
   },
   "B095VBGJPP": {
@@ -5667,6 +5667,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B0GJLD9SVJ",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71ENOjthXwL._AC_UY218_.jpg",
+   "n": 410,
+   "op": 399.99,
+   "p": 341.99,
+   "r": 4.4,
+   "t": "2026-12-26T08:31:04.917620+00:00",
+   "title": "Gawfolk Monitor Gaming Curvo 32 Pulgadas,resolución 4K UHD,160Hz"
+  },
+  {
    "a": "B0GY5LWSR9",
    "c": "Gaming",
    "e": "🕹️",
@@ -5715,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 3
+  "n": 4
  }
 }
