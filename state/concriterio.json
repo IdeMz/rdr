@@ -40,7 +40,7 @@
   "Gatos": "2026-12-22T19:31:31.465490+00:00",
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
   "Herramientas": "2026-12-26T09:31:25.518343+00:00",
-  "Higiene personal": "2026-12-25T15:25:42.155063+00:00",
+  "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
   "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T21:01:19.383441+00:00",
+ "next_at": "2026-12-26T21:26:46.860151+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -530,19 +530,6 @@
    "s": "busqueda",
    "t": "2026-12-23T07:37:43.013069+00:00",
    "title": "Luminia - Producto de Limpia Cristales - 750 ml",
-   "v": []
-  },
-  "B00WN2BY7G": {
-   "c": "Cuidado del cabello",
-   "d": 37,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/61jixBW8nsL._AC_UL320_.jpg",
-   "m": 1174,
-   "op": 26.9,
-   "p": 16.96,
-   "s": "busqueda",
-   "t": "2026-12-12T20:46:09.629709+00:00",
-   "title": "Vichy, Dercos Technique, Champú anticaspa, Para cabello graso, 390 ml",
    "v": []
   },
   "B00WW8XR4O": {
@@ -1337,6 +1324,19 @@
    "s": "ofertas",
    "t": "2026-12-19T18:21:24.562862+00:00",
    "title": "Samyang AF 18MM F2.8 FE SONY E - Objetivo de gran angular para cámaras réflex Sony Alpha (montura tipo E), con formato completo y sensor APS-C, color negro",
+   "v": []
+  },
+  "B07XWW29Y1": {
+   "c": "Higiene personal",
+   "d": 26,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/71MKK-p8omL._AC_UL320_.jpg",
+   "m": 1624,
+   "op": 11.43,
+   "p": 8.51,
+   "s": "ofertas",
+   "t": "2026-12-26T21:02:02.629617+00:00",
+   "title": "Bulldog - Gel de ducha de limón y bergamota (500 ml)",
    "v": []
   },
   "B07YFR5FJF": {
@@ -5644,6 +5644,10 @@
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C7H1TX6M": {
+   "t": "2026-12-26T21:01:21.192586+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CN9TQHBB": {
    "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5675,6 +5679,18 @@
  },
  "renew_day": "2026-12-26",
  "reserve": [
+  {
+   "a": "B0C637Z4Z7",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/51dgb3EwIEL._AC_UL320_.jpg",
+   "n": 242,
+   "op": 2.65,
+   "p": 1.89,
+   "r": 4.7,
+   "t": "2026-12-26T21:01:21.192586+00:00",
+   "title": "Natural Honey, Gel de Ducha con Extracto Natural de Coco Hidratante y Suavizante, con Hydradermal Complex para una Piel Suave, Fresca y Protegida, Aroma Tropical, Línea Sensations, 650 ml"
+  },
   {
    "a": "B0CNTDZMHV",
    "c": "Cuidado del cabello",
@@ -5711,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 26
+  "n": 27
  }
 }

@@ -11749,29 +11749,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46247662478": {
-   "ean": "4044155051360",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "EPOS Impact SC 260 Cable USB Diadema con micrófono Auriculares",
-   "pp_drop": 23,
-   "pp_median": 121.96,
-   "pp_price": 93.94,
-   "t": "2026-12-12T20:45:41.473201+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Sennheiser Auriculares con Micrófono SC 260",
-     "Sennheiser SC 260 - Auriculares con micrófono"
-    ],
-    "nombre": [
-     "EPOS I SENNHEISER Adapt 165 USB-C II - Adapt 100 Series - Auriculares - en la Oreja - con Cable - Co",
-     "Venker Auriculares USB con micrófono para PC portátil, Auriculares Ajustables con cancelación de Rui",
-     "QD - Cable adaptador USB compatible con Plantronics QD (desconexión rápida), auriculares con cable a"
-    ]
-   }
-  },
   "46256205369": {
    "ahorro_vs_amazon": 8,
    "amz_low30": null,
@@ -13116,11 +13093,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1322196 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1314906 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-26T15:01:19.206018+00:00",
+   "t": "2026-12-26T21:01:21.192586+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15263,5 +15240,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 9
  },
- "updated": "2026-12-26T20:35:36.374709+00:00"
+ "updated": "2026-12-26T21:01:21.192586+00:00"
 }
