@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-23T20:16:11.661553+00:00",
-  "Mochilas y maletas": "2026-12-22T18:01:24.671464+00:00",
+  "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
   "Monitores": "2026-12-23T09:35:44.166564+00:00",
   "Muebles": "2026-12-24T20:31:26.338363+00:00",
   "Móviles": "2026-12-24T10:05:43.508278+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-25T22:12:59.269011+00:00",
+ "next_at": "2026-12-26T07:30:03.503520+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3356,6 +3356,19 @@
    "title": "ELEGOO 3pcs Placa Nano pre-soldada con Cable USB, Placas Base Compatible con Arduino",
    "v": []
   },
+  "B0D8B1DQPC": {
+   "c": "Mochilas y maletas",
+   "d": 35,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/61rbM72C2yL._AC_UL320_.jpg",
+   "m": 1596,
+   "op": 24.99,
+   "p": 16.28,
+   "s": "ofertas",
+   "t": "2026-12-26T07:02:09.974092+00:00",
+   "title": "Mochila Cabina 40x30x20 Ryanair EasyJet Eurowings Laptopfach",
+   "v": []
+  },
   "B0D8K66SJ3": {
    "c": "Oficina",
    "d": 24,
@@ -5582,21 +5595,17 @@
  },
  "problem": {},
  "rejected": {
-  "B005LG2JN4": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00ET2LU2M": {
    "t": "2026-12-25T20:16:38.000397+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B079M59MSH": {
+   "t": "2026-12-26T07:01:25.766317+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
-  },
-  "B07RM4B5LJ": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0B6P75WB9": {
    "t": "2026-12-25T21:46:12.295705+00:00",
@@ -5604,10 +5613,6 @@
   },
   "B0BHSTNK8D": {
    "t": "2026-12-25T18:31:18.495601+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CJ4YPFPK": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CPY89WS1": {
@@ -5618,16 +5623,8 @@
    "t": "2026-12-25T10:35:39.655415+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D7QFC3B9": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D962CNSQ": {
    "t": "2026-12-25T20:01:33.558358+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DQLL8HPB": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DT9YT8YG": {
@@ -5640,10 +5637,6 @@
   },
   "B0FF8YW1CJ": {
    "t": "2026-12-25T18:20:51.547395+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FL2N5XY6": {
-   "t": "2026-12-25T07:01:17.315049+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GJFK3VS9": {
@@ -5667,43 +5660,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-25",
+ "renew_day": "2026-12-26",
  "reserve": [
   {
-   "a": "B0CZ9K2V4X",
-   "c": "Ropa deportiva",
-   "e": "🏃",
-   "img": "https://m.media-amazon.com/images/I/51EFiF9b8pL._AC_UL320_.jpg",
-   "n": 2400,
-   "op": 23.0,
-   "p": 14.99,
+   "a": "B0F5GQTQLJ",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/51SqcWPalFL._AC_UL320_.jpg",
+   "n": 1300,
+   "op": 26.99,
+   "p": 19.84,
    "r": 4.5,
-   "t": "2026-12-25T21:46:12.295705+00:00",
-   "title": "Men's Camiseta Squadra 25"
-  },
-  {
-   "a": "B0CG6NBJ61",
-   "c": "Smartwatch",
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/610Jl4dUB7L._AC_UL320_.jpg",
-   "n": 13200,
-   "op": 239.99,
-   "p": 164.99,
-   "r": 4.4,
-   "t": "2026-12-25T21:16:08.748655+00:00",
-   "title": "Garmin Vívoactive 5, Smartwatch con GPS, Pantalla AMOLED, Funciones Esenciales de Salud y Forma física y hasta 11 días de autonomía"
-  },
-  {
-   "a": "B0GKNBFYBY",
-   "c": "Bricolaje",
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/71kAV5gJlBL._AC_UL320_.jpg",
-   "n": 94,
-   "op": 139.99,
-   "p": 104.68,
-   "r": 4.5,
-   "t": "2026-12-25T20:01:33.558358+00:00",
-   "title": "Huepar Nivel Láser con Trípode de 1,5m, 30m 3D Verde Compacto 3x360° Autonivelante, Ideal para Espacios Reducidos, Modo Pulso 70m, con Recargable USB-C, Estuche, Soporte Magnético para Obras&Bricolaje"
+   "t": "2026-12-26T07:01:25.766317+00:00",
+   "title": "Mochila 40x20x25 Ryanair, 20L Mochila Viaje Hombres Mujeres"
   }
  ],
  "store_skip": {
@@ -5729,7 +5698,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-25",
-  "n": 30
+  "day": "2026-12-26",
+  "n": 1
  }
 }
