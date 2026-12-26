@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
   "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
-  "Cuidado del cabello": "2026-12-24T11:36:02.660999+00:00",
+  "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
   "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T18:06:11.013779+00:00",
+ "next_at": "2026-12-26T18:36:58.167947+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2965,6 +2965,19 @@
    "title": "Kärcher SC 3 Deluxe Limpiadora de Vapor, 1900 W, 3,5 bar, Calentamiento en 30 Segundos, Depósito Rellenable de 1 L, Boquilla EasyFix, Regulación de Vapor en 2 Niveles",
    "v": []
   },
+  "B0CRHL62XJ": {
+   "c": "Cuidado del cabello",
+   "d": 34,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/81INxcUQOVL._AC_UL320_.jpg",
+   "m": 1619,
+   "op": 24.98,
+   "p": 16.5,
+   "s": "busqueda",
+   "t": "2026-12-26T18:11:23.625650+00:00",
+   "title": "H&S Classic Champú Anticaspa, Todo Tipo de Pelo y Cuero Cabelludo, 2x1L",
+   "v": []
+  },
   "B0CRV1X4X1": {
    "c": "Patinetes",
    "d": 10,
@@ -4539,19 +4552,6 @@
    "title": "ROCAM Radio Portátil Dab/Dab+/FM con Bluetooth & 3000mAh Recargable Batería",
    "v": []
   },
-  "B0GPRPFCNW": {
-   "c": "Robots de cocina",
-   "d": 23,
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/718Jh+4F8zL._AC_UY218_.jpg",
-   "m": 1169,
-   "op": 219.99,
-   "p": 169.99,
-   "s": "ofertas",
-   "t": "2026-12-12T17:46:20.923595+00:00",
-   "title": "Bosch, Picadora de carne, MultiPower Serie 8, 500W, MFWS840M",
-   "v": []
-  },
   "B0GQL9JZS7": {
    "c": "Smartwatch",
    "d": 32,
@@ -5668,10 +5668,6 @@
    "t": "2026-12-25T20:01:33.558358+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F1NJZJH2": {
-   "t": "2026-12-25T17:50:53.165713+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0F4DPQX2R": {
    "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5700,6 +5696,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B0CNTDZMHV",
+   "c": "Cuidado del cabello",
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71uil5LGUML._AC_UL320_.jpg",
+   "n": 1700,
+   "op": 21.0,
+   "p": 14.43,
+   "r": 4.2,
+   "t": "2026-12-26T18:10:48.932450+00:00",
+   "title": "Black Hair Dye Shampoo 3 en 1 Cubre Canas, Champú Tinte Negro Cubrir Canas"
+  },
+  {
    "a": "B0945Z99P2",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5722,18 +5730,6 @@
    "r": 4.5,
    "t": "2026-12-26T15:31:08.021004+00:00",
    "title": "Bosch bomba de aire bicicleta, compresor de aire a batería EasyPump (batería de 3,0 Ah, 3,6 voltios, función de parada automática, 150 psi, 10,3 bar, LED, recargable mediante cable USB-C, en caja)"
-  },
-  {
-   "a": "B0FBGK1C8K",
-   "c": "Juguetes",
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/81ztOhVNIBL._AC_UL320_.jpg",
-   "n": 197,
-   "op": 84.99,
-   "p": 58.83,
-   "r": 4.3,
-   "t": "2026-12-26T15:01:19.206018+00:00",
-   "title": "Coche Teledirigido - 1:18 Coches De Control Remoto 40km/H"
   }
  ],
  "store_skip": {
@@ -5765,6 +5761,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 21
+  "n": 22
  }
 }
