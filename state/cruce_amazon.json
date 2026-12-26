@@ -7428,6 +7428,26 @@
    "v": 3,
    "via": "ean"
   },
+  "840006631897": {
+   "a": "",
+   "t": "2026-12-26T06:20:26.981920+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N"
+    ],
+    "modelo": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N",
+     "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de ",
+     "CORSAIR Vengeance RGB Pro 32GB (2x16GB) DDR4 hasta 3200MHz (PC4-25600) C16 Módulos de Memoria de Alt"
+    ],
+    "nombre": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N",
+     "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de ",
+     "Crucial RAM DDR4 32GB 3200MHz SODIMM CL22, Memoria para Ordenador Portátil/Laptop, Mini PC (o 2933MH"
+    ]
+   }
+  },
   "840006666493": {
    "a": "B0CP6BWBF5",
    "t": "2026-11-13T22:35:19.548446+00:00",
@@ -8303,6 +8323,21 @@
    "v": 3,
    "via": "ean"
   },
+  "8806094951776": {
+   "a": "",
+   "t": "2026-12-26T06:20:26.981920+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "SAMSUNG The Freestyle DLP LED"
+    ],
+    "nombre": [
+     "SAMSUNG The Freestyle DLP LED",
+     "Samsung The Freestyle 2nd Gen SP-LFF3CLAXXXE Smart 2023 - Proyector de 100\", Diseño 360º, Smart TV d",
+     "SAMSUNG The Freestyle SP-LFF3CLA - Proyector portátil con pantalla de 100\", color blanco"
+    ]
+   }
+  },
   "8806094957228": {
    "a": "B0CBMFJF7V",
    "t": "2026-11-16T13:55:32.747613+00:00",
@@ -8834,6 +8869,28 @@
    "t": "2026-12-24T02:20:30.175021+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "37690381246": {
+   "ean": "8806094951776",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Samsung The Freestyle 2da Gen WiFi BT Blanco 230 lúmenes Full HD corrección trapezoidal automática Proyector",
+   "pp_drop": 16,
+   "pp_median": 632.95,
+   "pp_price": 533.95,
+   "t": "2026-12-26T06:20:26.981920+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "SAMSUNG The Freestyle DLP LED"
+    ],
+    "nombre": [
+     "SAMSUNG The Freestyle DLP LED",
+     "Samsung The Freestyle 2nd Gen SP-LFF3CLAXXXE Smart 2023 - Proyector de 100\", Diseño 360º, Smart TV d",
+     "SAMSUNG The Freestyle SP-LFF3CLA - Proyector portátil con pantalla de 100\", color blanco"
+    ]
+   }
   },
   "38123582600": {
    "ahorro_vs_amazon": -22,
@@ -10177,27 +10234,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45956991775": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "G.Skill DDR4 32GB PC 3200 CL16 Kit (4X8GB) 32GVRB RIPJAWS 4",
-   "asin": "B015FXU0SS",
-   "disponible": true,
-   "ean": "4713294224057",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "G.Skill Trident Z Neo 32GB 4x8GB DDR4 3000MHz CL16 DIMM RGB Memoria RAM",
-   "pista": "1095332 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 24,
-   "pp_median": 322.95,
-   "pp_price": 243.95,
-   "t": "2026-12-12T06:05:26.403408+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "45956991832": {
    "ahorro_vs_amazon": -25,
    "amz_low30": null,
@@ -10217,6 +10253,33 @@
    "t": "2026-12-25T06:20:33.323274+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45956991942": {
+   "ean": "840006631897",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Corsair Vengeance CMSX32GX4M2A3200C22 DDR4 32GB CL22 SO-DIMM Memoria RAM",
+   "pp_drop": 18,
+   "pp_median": 333.95,
+   "pp_price": 272.95,
+   "t": "2026-12-26T06:20:26.981920+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N"
+    ],
+    "modelo": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N",
+     "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de ",
+     "CORSAIR Vengeance RGB Pro 32GB (2x16GB) DDR4 hasta 3200MHz (PC4-25600) C16 Módulos de Memoria de Alt"
+    ],
+    "nombre": [
+     "Corsair Vengeance SODIMM 32GB (2x16GB) DDR4 hasta 3200MHz C22 Memoria para portátiles/portátiles - N",
+     "CORSAIR Vengeance LPX DDR4 RAM 32GB (2x16GB) hasta 3200MHz CL16-20-20-38 1.35V Intel AMD Memoria de ",
+     "Crucial RAM DDR4 32GB 3200MHz SODIMM CL22, Memoria para Ordenador Portátil/Laptop, Mini PC (o 2933MH"
+    ]
+   }
   },
   "45956991967": {
    "ahorro_vs_amazon": 5,
@@ -13334,7 +13397,7 @@
    "pp_drop": 20,
    "pp_median": 185.99,
    "pp_price": 148.95,
-   "t": "2026-12-21T11:31:07.413495+00:00",
+   "t": "2026-12-26T06:20:26.981920+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15265,14 +15328,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-26T06:05:24.806853+00:00",
+ "night_at": "2026-12-26T06:20:26.981920+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
-  "no_esta": 30,
+  "no_esta": 32,
   "oferta_real": 24,
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-26T06:05:24.806853+00:00"
+ "updated": "2026-12-26T06:20:26.981920+00:00"
 }
