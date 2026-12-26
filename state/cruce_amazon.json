@@ -994,6 +994,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0718037906218": {
+   "a": "B0F4R6SNJG",
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "title": "WD Red Plus 12TB NAS Disco Duro Interno 3,5\" - 7200 RPM, SATA 6Gb/s, CMR, 256MB Caché",
+   "v": 3,
+   "via": "ean"
+  },
   "0725882053929": {
    "a": "B08411DQ96",
    "t": "2026-12-03T00:05:24.450919+00:00",
@@ -3041,6 +3048,13 @@
    "a": "B0BRYG1XM7",
    "t": "2026-11-30T15:01:22.616774+00:00",
    "title": "ASUS ROG Strix Scope II 96 Wireless - Teclado Gaming mecánico inalámbrico",
+   "v": 3,
+   "via": "ean"
+  },
+  "4711387259795": {
+   "a": "B0C9YNBCCC",
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "title": "Placa Base ASUS Prime H610M-E LGA 1700 H610",
    "v": 3,
    "via": "ean"
   },
@@ -5549,6 +5563,13 @@
    "a": "B0C6D2DH5D",
    "t": "2026-11-27T10:35:40.471392+00:00",
    "title": "HUAWEI Watch Fit SE Black",
+   "v": 3,
+   "via": "ean"
+  },
+  "6941764490178": {
+   "a": "B0GY2PXJPV",
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "title": "realme Watch S5 Smartwatch, Pantalla AMOLED de 1,43\", GPS Independiente, batería de 20 días, 110 Modos Deportivos, 5ATM, versión Bluetooth 5.4, monitoreo de Sal",
    "v": 3,
    "via": "ean"
   },
@@ -8745,6 +8766,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "37600254899": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 41.38,
+   "amz_title": "Placa Base ASUS Prime H610M-E LGA 1700 H610",
+   "asin": "B0C9YNBCCC",
+   "disponible": true,
+   "ean": "4711387259795",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (41.38)",
+   "name": "ASUS PRIME H610M-E-CSM LAN Gigabit ATX 24 pines Intel H610 LGA 1700 2 ranuras M.2 Placa base",
+   "pp_drop": 50,
+   "pp_median": 71.95,
+   "pp_price": 35.95,
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "37600260859": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -10355,6 +10396,26 @@
     ]
    }
   },
+  "46009647838": {
+   "ahorro_vs_amazon": 31,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 569.95,
+   "amz_title": "WD Red Plus 12TB NAS Disco Duro Interno 3,5\" - 7200 RPM, SATA 6Gb/s, CMR, 256MB Caché",
+   "asin": "B0F4R6SNJG",
+   "disponible": true,
+   "ean": "0718037906218",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "31 % por debajo del habitual en Amazon (569.95)",
+   "name": "WD Red Plus WD120EFGX 12TB SATA 3,5 pulgadas 7200rpm Disco duro",
+   "pp_drop": 30,
+   "pp_median": 567.95,
+   "pp_price": 395.95,
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46009647896": {
    "ahorro_vs_amazon": -25,
    "amz_low30": null,
@@ -11420,6 +11481,26 @@
      "Neakasa Protector de arena de entrada para caja de arena para gatos M1 Plus"
     ]
    }
+  },
+  "46247660853": {
+   "ahorro_vs_amazon": -7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 97.9,
+   "amz_title": "realme Watch S5 Smartwatch, Pantalla AMOLED de 1,43\", GPS Independiente, batería de 20 días, 110 Modos Deportivos, 5ATM, versión Bluetooth 5.4, monitoreo de Sal",
+   "asin": "B0GY2PXJPV",
+   "disponible": true,
+   "ean": "6941764490178",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 97.90 frente a 105.00",
+   "name": "Realme Watch S5 Blanco Arena 1,43 pulgadas AMOLED GPS Llamadas Bluetooth 20 días +110 deportes 5ATM",
+   "pp_drop": 39,
+   "pp_median": 171.95,
+   "pp_price": 105.0,
+   "t": "2026-12-26T04:20:34.066454+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46247661679": {
    "ahorro_vs_amazon": 24,
@@ -15073,14 +15154,14 @@
    }
   }
  },
- "night_at": "2026-12-26T04:05:48.976551+00:00",
+ "night_at": "2026-12-26T04:20:34.066454+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 30,
-  "oferta_real": 22,
+  "oferta_real": 24,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-26T04:05:48.976551+00:00"
+ "updated": "2026-12-26T04:20:34.066454+00:00"
 }
