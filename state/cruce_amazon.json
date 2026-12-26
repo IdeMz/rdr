@@ -3058,6 +3058,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711387198506": {
+   "a": "B0BVPR7JKN",
+   "t": "2026-12-26T05:10:05.669232+00:00",
+   "title": "ASUS Prime B760M-K Placa Base Intel B760 (LGA 1700 mATX con PCIe 4.0, Dos Ranuras PCIe 4.0 M.2, DDR5, Realtek 2.5Gb Ethernet, VGA, HDMI, SATA 6 Gbps, USB 3.2 Ge",
+   "v": 3,
+   "via": "ean"
+  },
   "4711387259795": {
    "a": "B0C9YNBCCC",
    "t": "2026-12-26T04:20:34.066454+00:00",
@@ -9696,7 +9703,7 @@
    "pp_drop": 42,
    "pp_median": 59.96,
    "pp_price": 34.94,
-   "t": "2026-12-24T04:35:28.596153+00:00",
+   "t": "2026-12-26T05:10:05.669232+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -9892,6 +9899,26 @@
    "t": "2026-12-17T11:01:17.987980+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45956990652": {
+   "ahorro_vs_amazon": 4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 63.25,
+   "amz_title": "ASUS Prime B760M-K Placa Base Intel B760 (LGA 1700 mATX con PCIe 4.0, Dos Ranuras PCIe 4.0 M.2, DDR5, Realtek 2.5Gb Ethernet, VGA, HDMI, SATA 6 Gbps, USB 3.2 Ge",
+   "asin": "B0BVPR7JKN",
+   "disponible": true,
+   "ean": "4711387198506",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 93.94 en PowerPlanet, pero en Amazon suele estar a 63.25",
+   "name": "ASUS PRIME B760M-K LGA 1700 micro ATX USB 3.2 Gen 2 Intel B760 2,5G Ethernet 2 ranuras M.2 Placa base",
+   "pp_drop": 35,
+   "pp_median": 93.94,
+   "pp_price": 60.95,
+   "t": "2026-12-26T05:10:05.669232+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "45956990661": {
    "ahorro_vs_amazon": 10,
@@ -11308,19 +11335,19 @@
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 326.0,
+   "amz_price": 326.1,
    "amz_title": "Ninja Artisan Horno con Función Air Fry y Pizza de Exterior, Gris",
    "asin": "B0DYFB6NVL",
    "disponible": true,
    "ean": "0622356320559",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "21 % por debajo del habitual en Amazon (326.00)",
+   "motivo": "21 % por debajo del habitual en Amazon (326.10)",
    "name": "Horno para pizza Ninja Artisan 1760W Acero Inoxidable MO201EU",
    "pp_drop": 26,
    "pp_median": 344.95,
    "pp_price": 256.96,
-   "t": "2026-12-24T04:35:28.596153+00:00",
+   "t": "2026-12-26T05:10:05.669232+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15182,14 +15209,14 @@
    }
   }
  },
- "night_at": "2026-12-26T04:53:23.939951+00:00",
+ "night_at": "2026-12-26T05:10:05.669232+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 30,
   "oferta_real": 24,
-  "pvpr_inflado": 2,
+  "pvpr_inflado": 3,
   "sin_precio": 7
  },
- "updated": "2026-12-26T04:53:23.939951+00:00"
+ "updated": "2026-12-26T05:10:05.669232+00:00"
 }
