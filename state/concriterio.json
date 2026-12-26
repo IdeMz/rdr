@@ -10,7 +10,7 @@
   "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
   "Auriculares": "2026-12-25T19:01:16.812164+00:00",
   "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
-  "Baño": "2026-12-23T12:31:10.166404+00:00",
+  "Baño": "2026-12-26T14:05:45.727079+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-26T12:05:47.332905+00:00",
   "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T14:05:22.581325+00:00",
+ "next_at": "2026-12-26T14:32:18.371123+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3121,6 +3121,19 @@
    "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
    "v": []
   },
+  "B0CXP12QDQ": {
+   "c": "Baño",
+   "d": 29,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/81xNUtXj9FL._AC_UL320_.jpg",
+   "m": 1611,
+   "op": 35.99,
+   "p": 25.64,
+   "s": "ofertas",
+   "t": "2026-12-26T14:07:52.873169+00:00",
+   "title": "Cobbe Alcachofa de Ducha con Filtro de 20 Pasos, Filtro Cabezal de Ducha con Manguera de 1.5M, Alcachofa Ducha Antical 6 Modos de Rociado Cabezal de Ducha de Alta Presión (Cromado)",
+   "v": []
+  },
   "B0CYFSQPJH": {
    "c": "Auriculares",
    "d": 29,
@@ -5294,21 +5307,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3nr93VJ",
    "v": []
   },
-  "ae:1005010572731728": {
-   "auto": true,
-   "c": "",
-   "d": 12,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S640214c0d074437083c364c45213da3cE.jpg",
-   "m": 1162,
-   "op": 26.58,
-   "p": 23.39,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-12T14:01:03.393018+00:00",
-   "title": "Set de Bloques de Construcción de Motocicleta 1:8, Kit de Modelo de Supermoto, Juguete Técnico de Carreras para Armar, Regalos",
-   "u": "https://s.click.aliexpress.com/e/_c4KtogOp",
-   "v": []
-  },
   "ae:1005012588749803": {
    "auto": true,
    "c": "",
@@ -5693,6 +5691,18 @@
  "renew_day": "2026-12-26",
  "reserve": [
   {
+   "a": "B06XDNTN17",
+   "c": "Baño",
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/513fm9Dar9L._AC_UL320_.jpg",
+   "n": 1400,
+   "op": 16.15,
+   "p": 12.92,
+   "r": 4.3,
+   "t": "2026-12-26T14:05:45.727079+00:00",
+   "title": "Beelee F103-CP Pulverizador de repuestorociador extraíble para grifo de cocina Pieza de repuesto universal aireado de flujo de 2 funciones, Niquel pulido"
+  },
+  {
    "a": "B0DWPFR8WB",
    "c": "Despensa",
    "e": "🥫",
@@ -5703,30 +5713,6 @@
    "r": 4.6,
    "t": "2026-12-26T11:36:05.174273+00:00",
    "title": "by Amazon Amandes Californiennes - 200g"
-  },
-  {
-   "a": "B0HHRC4444",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/61p-qVjFSML._AC_UY218_.jpg",
-   "n": 118,
-   "op": 299.0,
-   "p": 256.36,
-   "r": 4.5,
-   "t": "2026-12-26T10:31:29.157446+00:00",
-   "title": "Deshumidificador Profesional Eléctrico Industrial 80L/Día con Bomba"
-  },
-  {
-   "a": "B074P3GF8M",
-   "c": "Muebles",
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/71VZyxLrz4L._AC_UL320_.jpg",
-   "n": 1900,
-   "op": 179.99,
-   "p": 154.32,
-   "r": 4.6,
-   "t": "2026-12-26T10:01:32.632988+00:00",
-   "title": "WOLTU Juego de 4 Silla de Comedor,Patchwork de Lino,Multicolor"
   }
  ],
  "store_skip": {
@@ -5758,6 +5744,6 @@
  },
  "x_copy": {
   "day": "2026-12-26",
-  "n": 14
+  "n": 15
  }
 }
