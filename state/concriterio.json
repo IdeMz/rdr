@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
   "Instrumentos musicales": "2026-12-27T12:17:30.579213+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
-  "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
+  "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
   "Juguetes": "2026-12-26T15:01:19.206018+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
   "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T20:05:40.303461+00:00",
+ "next_at": "2026-12-27T20:34:35.376949+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -907,6 +907,19 @@
    "s": "ofertas",
    "t": "2026-12-21T12:31:30.262895+00:00",
    "title": "Gabel Uomo - Juego de Toallas, Color Azul eléctrico, 100 x 60 cm",
+   "v": []
+  },
+  "B071L7ZBD7": {
+   "c": "Juegos de mesa",
+   "d": 30,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71Suj6WWS6L._AC_UL320_.jpg",
+   "m": 1654,
+   "op": 16.99,
+   "p": 11.86,
+   "s": "ofertas",
+   "t": "2026-12-27T20:08:58.644216+00:00",
+   "title": "Asmodee Dobble Impermeable Juego de Cartas de Observación y Velocidad",
    "v": []
   },
   "B073JZ5F8V": {
@@ -5046,19 +5059,6 @@
    "title": "Baseus Bass BC2 Auriculares Abiertos, Auriculares de Clip",
    "v": []
   },
-  "B0HDRZZGVJ": {
-   "c": "Drones",
-   "d": 53,
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/71HNQ7EFxyL._AC_UL320_.jpg",
-   "m": 1205,
-   "op": 239.99,
-   "p": 113.99,
-   "s": "ofertas",
-   "t": "2026-12-13T20:01:37.819320+00:00",
-   "title": "Dron GPS con Cámara 4K, Pantalla FPV de 4.5\", Regreso Automático, Función Sígueme, Motor sin Escobillas, Quadcopter Plegable para Adultos, Niños y Principiantes, Control por Gestos, 22 Min de Vuelo",
-   "v": []
-  },
   "B0HDS79YYL": {
    "c": "Drones",
    "d": 30,
@@ -5606,10 +5606,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B01MV3SVUZ": {
    "t": "2026-12-27T19:25:57.440783+00:00",
@@ -5633,6 +5630,10 @@
   },
   "B0C8154V2R": {
    "t": "2026-12-27T07:01:29.006122+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CBNR2ML6": {
+   "t": "2026-12-27T20:05:41.100994+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CKJN4QKL": {
@@ -5667,6 +5668,10 @@
    "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F979GZ8B": {
+   "t": "2026-12-27T20:05:41.100994+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0FF8YW1CJ": {
    "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5695,6 +5700,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B01LXPWCHE",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71N57c0sPFL._AC_UL320_.jpg",
+   "n": 998,
+   "op": 20.99,
+   "p": 14.69,
+   "r": 4.5,
+   "t": "2026-12-27T20:05:41.100994+00:00",
+   "title": "Asmodee Time's Up! Party Amarillo"
+  },
+  {
    "a": "B099273CX3",
    "c": "Robots de cocina",
    "e": "🥣",
@@ -5717,27 +5734,14 @@
    "r": 4.4,
    "t": "2026-12-27T18:05:20.270325+00:00",
    "title": "SHANNA Fundas Sofa Cubre Sofas Universal, Chenilla con Doble Cara Fundas para Sofas 2 Plazas, Protector de Muebles para Perros, Antideslizante Antimanchas Protector Fundas de Sofa"
-  },
-  {
-   "a": "B09QFYNJMB",
-   "c": "Gaming",
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/71+QqMdwkAL._AC_UL320_.jpg",
-   "n": 3800,
-   "op": 79.99,
-   "p": 39.99,
-   "r": 4.6,
-   "t": "2026-12-27T17:01:16.587008+00:00",
-   "title": "Razer BlackShark V2 X - Auriculares Gaming con Cable Multiplataparama (Diafragmas 50mm, Micrófono Cardioide HyperClear, Ligereza y Comodidad, Compatibilidad Multiplataparama) Mercury"
   }
  ],
  "store_skip": {
   "pp:37600254899": "2026-12-27T16:31:04.027998+00:00",
-  "pp:45243451548": "2026-12-26T19:55:42.750051+00:00",
   "pp:45912508731": "2026-12-27T16:31:04.027998+00:00",
   "pp:45956992247": "2026-12-27T12:13:29.971003+00:00",
-  "pp:46082385631": "2026-12-26T19:55:42.750051+00:00",
-  "pp:46186024135": "2026-12-26T19:55:42.750051+00:00",
+  "pp:46082385631": "2026-12-27T20:05:41.100994+00:00",
+  "pp:46186024135": "2026-12-27T20:05:41.100994+00:00",
   "pp:46239685052": "2026-12-26T21:31:06.326569+00:00",
   "pp:46599140818": "2026-12-26T21:31:06.326569+00:00",
   "pp:46599143206": "2026-12-27T16:31:04.027998+00:00",
@@ -5753,6 +5757,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 24
+  "n": 25
  }
 }
