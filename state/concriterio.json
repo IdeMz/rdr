@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T16:25:52.630145+00:00",
+ "next_at": "2026-12-27T16:56:20.911325+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1011,19 +1011,6 @@
    "s": "ambas",
    "t": "2026-12-22T21:32:02.039770+00:00",
    "title": "Amazon Basics Caja de seguridad en forma de libro - Cerradura con llave - Grande, Negro",
-   "v": []
-  },
-  "B078SYM7X5": {
-   "c": "Grandes electrodomésticos",
-   "d": 34,
-   "e": "🧊",
-   "img": "https://m.media-amazon.com/images/I/71XB13hJY-L._AC_UY218_.jpg",
-   "m": 1198,
-   "op": 196.64,
-   "p": 129.99,
-   "s": "ofertas",
-   "t": "2026-12-13T16:22:37.866323+00:00",
-   "title": "Klarstein Congelador vertical pequeño 34 litros, 4 estrellas, silencioso, con estante, depósito de hielo y rascador, para casa y oficina, blanco",
    "v": []
   },
   "B07B2R998Y": {
@@ -5303,6 +5290,21 @@
    "u": "https://s.click.aliexpress.com/e/_c3NV0WTJ",
    "v": []
   },
+  "ae:1005007857021904": {
+   "auto": true,
+   "c": "",
+   "d": 28,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S9a4f842e81804b5da2bf3660b17e3623L.jpg",
+   "m": 1647,
+   "op": 17.07,
+   "p": 12.29,
+   "st": "ALIEXPRESS",
+   "t": "2026-12-27T16:31:04.027998+00:00",
+   "title": "Vaso Mezclador Eléctrico Portátil, Botella Mezcladora Automática para Mezclar Proteínas y Leche, Ideal para Entusiastas del Gimnasio y Viajes al Aire Libre",
+   "u": "https://s.click.aliexpress.com/e/_c3AtEucY",
+   "v": []
+  },
   "ae:1005008660202641": {
    "auto": true,
    "c": "",
@@ -5710,14 +5712,15 @@
   }
  ],
  "store_skip": {
-  "pp:37600254899": "2026-12-26T13:05:40.220923+00:00",
+  "pp:37600254899": "2026-12-27T16:31:04.027998+00:00",
   "pp:45243451548": "2026-12-26T19:55:42.750051+00:00",
-  "pp:45349879038": "2026-12-26T13:05:40.220923+00:00",
+  "pp:45912508731": "2026-12-27T16:31:04.027998+00:00",
   "pp:45956992247": "2026-12-27T12:13:29.971003+00:00",
   "pp:46082385631": "2026-12-26T19:55:42.750051+00:00",
   "pp:46186024135": "2026-12-26T19:55:42.750051+00:00",
   "pp:46239685052": "2026-12-26T21:31:06.326569+00:00",
   "pp:46599140818": "2026-12-26T21:31:06.326569+00:00",
+  "pp:46599143206": "2026-12-27T16:31:04.027998+00:00",
   "pp:46853995878": "2026-12-27T12:13:29.971003+00:00",
   "pp:46853995879": "2026-12-26T21:31:06.326569+00:00",
   "pp:47154704878": "2026-12-27T12:13:29.971003+00:00"
@@ -5730,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 18
+  "n": 19
  }
 }
