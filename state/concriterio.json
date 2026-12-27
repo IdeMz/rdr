@@ -8,7 +8,7 @@
   "Altavoces": "2026-12-25T16:25:35.802150+00:00",
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
   "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
-  "Auriculares": "2026-12-25T19:01:16.812164+00:00",
+  "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
   "Baño": "2026-12-26T14:05:45.727079+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T11:27:49.517459+00:00",
+ "next_at": "2026-12-27T11:58:26.882509+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -478,6 +478,19 @@
    "s": "ofertas",
    "t": "2026-12-17T18:01:44.905204+00:00",
    "title": "Unisex 7886 Sunglasses (pack of 1)",
+   "v": []
+  },
+  "B00NBR70DO": {
+   "c": "Auriculares",
+   "d": 39,
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/51udwldPBbL._AC_UL320_.jpg",
+   "m": 1637,
+   "op": 15.0,
+   "p": 9.2,
+   "s": "busqueda",
+   "t": "2026-12-27T11:31:47.777034+00:00",
+   "title": "Sony MDR-ZX110 - Auriculares cerrados, negro",
    "v": []
   },
   "B00QSR9URI": {
@@ -3186,19 +3199,6 @@
    "title": "Magnesio Complex 4 en 1 - Citrato, Bisglicinato Quelado, Malato y Taurato",
    "v": []
   },
-  "B0D2Z3GGCY": {
-   "c": "Cuidado de la piel",
-   "d": 41,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/61rR7R-zsML._AC_UL320_.jpg",
-   "m": 1188,
-   "op": 21.3,
-   "p": 12.48,
-   "s": "ambas",
-   "t": "2026-12-13T11:01:39.219701+00:00",
-   "title": "medicube Capsule Cream with Deep Vitamin C",
-   "v": []
-  },
   "B0D319Q42S": {
    "c": "Pequeño electrodoméstico",
    "d": 18,
@@ -5664,6 +5664,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B09B1JFLYH",
+   "c": "Auriculares",
+   "e": "🎧",
+   "img": "https://m.media-amazon.com/images/I/71Hx8b6HGbL._AC_UL320_.jpg",
+   "n": 40600,
+   "op": 29.99,
+   "p": 18.72,
+   "r": 4.6,
+   "t": "2026-12-27T11:31:07.558307+00:00",
+   "title": "KVIDIO Cascos Inalámbricos Bluetooth Diadema 65h Batería Sonido HiFi"
+  },
+  {
    "a": "B086QRL7TH",
    "c": "Salud",
    "e": "🩺",
@@ -5686,18 +5698,6 @@
    "r": 4.2,
    "t": "2026-12-27T08:31:09.714147+00:00",
    "title": "biManán BeKomplett - Barritas de Chocolate Crujiente - Ricas en Proteínas y Fibra, con 12 Vitaminas y 4 Minerales - sin Aceite de Palma, sin Gluten - 8 Unidades (280g)"
-  },
-  {
-   "a": "B00J5FV190",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/71Vf6xLvnqL._AC_UL320_.jpg",
-   "n": 1300,
-   "op": 32.91,
-   "p": 25.89,
-   "r": 4.6,
-   "t": "2026-12-27T08:01:18.656372+00:00",
-   "title": "Supradyn Energy 90 Comprimidos con 13 vitaminas, 9 minerales y Coenzima Q10"
   }
  ],
  "store_skip": {
@@ -5722,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 9
+  "n": 10
  }
 }

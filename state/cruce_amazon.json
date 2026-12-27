@@ -1260,6 +1260,13 @@
     ]
    }
   },
+  "0766907032567": {
+   "a": "B0DM7KHYSJ",
+   "t": "2026-12-27T11:31:07.558307+00:00",
+   "title": "ViewSonic VA3820C Monitor Curvo 38 pulgadas UWQHD, 3840 × 1600, USB-C 96W, IPS, 2300R, 4ms GtG, 75Hz, HDR10, Ángulo y altura ajustables, Altavoces incorporados,",
+   "v": 3,
+   "via": "ean"
+  },
   "0766907033052": {
    "a": "B0F8MHRHLP",
    "t": "2026-11-14T11:40:39.802795+00:00",
@@ -9486,7 +9493,7 @@
    "pp_drop": 29,
    "pp_median": 69.99,
    "pp_price": 49.99,
-   "t": "2026-12-25T10:35:39.655415+00:00",
+   "t": "2026-12-27T11:31:07.558307+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12821,6 +12828,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140306": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 660.0,
+   "amz_title": "ViewSonic VA3820C Monitor Curvo 38 pulgadas UWQHD, 3840 × 1600, USB-C 96W, IPS, 2300R, 4ms GtG, 75Hz, HDR10, Ángulo y altura ajustables, Altavoces incorporados,",
+   "asin": "B0DM7KHYSJ",
+   "disponible": true,
+   "ean": "0766907032567",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 660.00 frente a 670.95",
+   "name": "Monitor ViewSonic 38 pulgadas Curvo WQHD+ IPS 75Hz Negro VA3820C",
+   "pp_drop": 14,
+   "pp_median": 781.84,
+   "pp_price": 670.95,
+   "t": "2026-12-27T11:31:07.558307+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599140329": {
    "ean": "0766907030839",
    "lista": "to_verify",
@@ -15758,12 +15785,12 @@
  },
  "night_at": "2026-12-27T06:50:42.619687+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 0,
   "no_esta": 27,
   "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-27T11:01:16.765947+00:00"
+ "updated": "2026-12-27T11:31:07.558307+00:00"
 }
