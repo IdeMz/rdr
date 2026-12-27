@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T19:15:18.701323+00:00",
+ "next_at": "2026-12-27T19:25:50.495309+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2196,19 +2196,6 @@
    "s": "ofertas",
    "t": "2026-12-14T14:46:50.470244+00:00",
    "title": "SKYSPER 20L Mochila Pequeña de Senderismo Trekking para Hombres Mujeres",
-   "v": []
-  },
-  "B0BGYLHF9N": {
-   "c": "Pádel y raqueta",
-   "d": 20,
-   "e": "🎾",
-   "img": "https://m.media-amazon.com/images/I/81aquexKvbL._AC_UL320_.jpg",
-   "m": 1203,
-   "op": 109.0,
-   "p": 87.2,
-   "s": "ofertas",
-   "t": "2026-12-13T19:02:10.437163+00:00",
-   "title": "RYZE IKARUS Pala de Padel 100% Fibra de Carbono - Máxima Potencia y Control - 360g con Superficie 3D Spin - Raqueta de Padel Duradera - Espuma EVA-17 Flex - para Hombre y Mujer con Funda Incluido",
    "v": []
   },
   "B0BJV1PY2N": {
@@ -5619,7 +5606,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
@@ -5632,10 +5622,6 @@
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
-  },
-  "B0BQ1QX198": {
-   "t": "2026-12-26T18:55:55.171583+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0C7H1TX6M": {
    "t": "2026-12-26T21:01:21.192586+00:00",
