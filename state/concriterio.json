@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
   "Altavoces": "2026-12-25T16:25:35.802150+00:00",
   "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
-  "Audio y hi-fi": "2026-12-24T21:01:21.343797+00:00",
+  "Audio y hi-fi": "2026-12-27T13:15:52.706040+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
   "Baño": "2026-12-26T14:05:45.727079+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T13:12:14.041683+00:00",
+ "next_at": "2026-12-27T13:42:02.604906+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3759,6 +3759,19 @@
    "title": "【Google TV Oficial】HAPPRUN Smart Proyector Google TV, Soporte 4K, Proyector Full HD Nativo con Dolby Audio, WiFi6 Bluetooth5.2 Projector Cine en Casa, Control de Voz, con Netflix, Prime Video, Youtube",
    "v": []
   },
+  "B0F1NGVZQ9": {
+   "c": "Audio y hi-fi",
+   "d": 39,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/61WPfEC0XAL._AC_UL320_.jpg",
+   "m": 1641,
+   "op": 179.0,
+   "p": 109.0,
+   "s": "busqueda",
+   "t": "2026-12-27T13:16:20.861549+00:00",
+   "title": "LG xboom La Bestia CK43N - Altavoces, 300W, Bluetooth, Negro",
+   "v": []
+  },
   "B0F227Q92B": {
    "c": "Televisores",
    "d": 19,
@@ -4864,19 +4877,6 @@
    "title": "RCB Hoverboard 8.5\" Todo Terreno, Función de App Control, Estándar de la UE- Bluetooth Integrado con Potente Motor, Monopatín Eléctrico Auto-Equilibrio, Regalo para Adolescentes y Adultos",
    "v": []
   },
-  "B0H4YH3WV8": {
-   "c": "Muebles",
-   "d": 34,
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/71bwpS-rekL._AC_UL320_.jpg",
-   "m": 1192,
-   "op": 129.99,
-   "p": 85.49,
-   "s": "ofertas",
-   "t": "2026-12-13T13:06:06.932502+00:00",
-   "title": "ODK Escritorio Esquinero con 4 Cajones de Tela, 140x45cm, Blanco",
-   "v": []
-  },
   "B0H62PJHDM": {
    "c": "Móviles",
    "d": 29,
@@ -5707,6 +5707,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 12
+  "n": 13
  }
 }
