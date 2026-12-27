@@ -72,7 +72,7 @@
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
   "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
   "Ropa deportiva": "2026-12-25T21:46:12.295705+00:00",
-  "Salud": "2026-12-25T11:05:40.715553+00:00",
+  "Salud": "2026-12-27T10:31:07.254408+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
   "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T10:29:48.250504+00:00",
+ "next_at": "2026-12-27T11:00:07.045698+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2703,6 +2703,19 @@
    "s": "busqueda",
    "t": "2026-12-14T15:47:20.847186+00:00",
    "title": "Levoit LVAC200 Aspiradora sin Cable, Anti-Enredos, 4 en 1, Ligero, Blanco",
+   "v": []
+  },
+  "B0CHYB46QW": {
+   "c": "Salud",
+   "d": 28,
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/61pGQx5GoOL._AC_UL320_.jpg",
+   "m": 1635,
+   "op": 19.99,
+   "p": 14.43,
+   "s": "ambas",
+   "t": "2026-12-27T10:31:39.168307+00:00",
+   "title": "HealthTree Pulsioximetro de Dedo Bluetooth,Oximetro Dedo Profesional con PI",
    "v": []
   },
   "B0CHZ523X6": {
@@ -5655,6 +5668,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B086QRL7TH",
+   "c": "Salud",
+   "e": "🩺",
+   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
+   "n": 118,
+   "op": 53.95,
+   "p": 45.95,
+   "r": 4.4,
+   "t": "2026-12-27T10:31:07.254408+00:00",
+   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
+  },
+  {
    "a": "B00GY1ZRA2",
    "c": "Nutrición deportiva",
    "e": "💪",
@@ -5677,18 +5702,6 @@
    "r": 4.6,
    "t": "2026-12-27T08:01:18.656372+00:00",
    "title": "Supradyn Energy 90 Comprimidos con 13 vitaminas, 9 minerales y Coenzima Q10"
-  },
-  {
-   "a": "B0DZ745RCW",
-   "c": "Cargadores y baterías",
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/313H9jLAH8L._AC_UL320_.jpg",
-   "n": 7600,
-   "op": 19.0,
-   "p": 16.99,
-   "r": 4.8,
-   "t": "2026-12-27T07:01:29.006122+00:00",
-   "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
   }
  ],
  "store_skip": {
@@ -5713,6 +5726,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 7
+  "n": 8
  }
 }
