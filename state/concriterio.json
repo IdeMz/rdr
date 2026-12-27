@@ -16,7 +16,7 @@
   "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
   "Cafeteras": "2026-12-25T20:45:50.305401+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
-  "Camping y montaña": "2026-12-26T08:01:23.642579+00:00",
+  "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
   "Cargadores y baterías": "2026-12-27T07:01:29.006122+00:00",
   "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T14:14:18.123243+00:00",
+ "next_at": "2026-12-27T14:42:27.717532+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1091,19 +1091,6 @@
    "title": "Scottex Papel Higiénico Sensitive 42 rollos con 3 capas cuidado delicado gracias al toque de leche de almendras (7 packs de 6 rollos)",
    "v": []
   },
-  "B07CWV3PRS": {
-   "c": "Seguridad del hogar",
-   "d": 36,
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/6106D6+GH9L._AC_UL320_.jpg",
-   "m": 1194,
-   "op": 19.99,
-   "p": 12.76,
-   "s": "ambas",
-   "t": "2026-12-13T14:06:12.858768+00:00",
-   "title": "X-Sense Detector de Humo, Alarma de Incendio con Batería de 10 Años para el Hogar, Indicador LED y Botón de Silencio, Alarma de Humo con Batería, Conforma al Estándar EN 14604, SD11",
-   "v": []
-  },
   "B07D7LGK8X": {
    "c": "Maquillaje",
    "d": 38,
@@ -2040,6 +2027,19 @@
    "s": "ofertas",
    "t": "2026-12-19T15:52:18.697217+00:00",
    "title": "Amig - Escalera Plegable - 8 Peldaños para Uso Doméstico - Carga Máxima 150 kg - Peldaños 28x8 cm - Plataforma 25x25x28 cm - Aluminio",
+   "v": []
+  },
+  "B09GVNX1L8": {
+   "c": "Camping y montaña",
+   "d": 14,
+   "e": "🏕️",
+   "img": "https://m.media-amazon.com/images/I/61pLLLFIIlL._AC_UL320_.jpg",
+   "m": 1643,
+   "op": 32.99,
+   "p": 28.49,
+   "s": "ofertas",
+   "t": "2026-12-27T14:16:19.991305+00:00",
+   "title": "Linterna de Camping con Solar Manivela, Farol LED Ultrabrillante Portátil, 30-35 Horas de Funcionamiento, Cargador USB, Banco de Energía de 3000mAh, Linterna Electrónica para Exteriores",
    "v": []
   },
   "B09H5MT5GG": {
@@ -5731,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 14
+  "n": 15
  }
 }
