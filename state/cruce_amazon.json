@@ -7600,6 +7600,13 @@
    "v": 3,
    "via": "ean"
   },
+  "840006614692": {
+   "a": "B096QQXJ92",
+   "t": "2026-12-27T14:45:49.698878+00:00",
+   "title": "Corsair Whiit CMW16GX4M2E3200C16W - Memoria para PC de escritorio VENGANCE RGB Series DDR4-3200MHz de 16 GB [2 x 8 GB]",
+   "v": 3,
+   "via": "ean"
+  },
   "840006631897": {
    "a": "",
    "t": "2026-12-26T06:20:26.981920+00:00",
@@ -9890,6 +9897,26 @@
      "dreame L10s Ultra Gen 3 Kit-A Robot Aspirador y Friegasuelos, Succión de 25.000Pa, Cepillo Lateral y"
     ]
    }
+  },
+  "45403205397": {
+   "ahorro_vs_amazon": 7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 166.79,
+   "amz_title": "Corsair Whiit CMW16GX4M2E3200C16W - Memoria para PC de escritorio VENGANCE RGB Series DDR4-3200MHz de 16 GB [2 x 8 GB]",
+   "asin": "B096QQXJ92",
+   "disponible": true,
+   "ean": "840006614692",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "solo 7 % por debajo del habitual en Amazon (166.79)",
+   "name": "Corsair Vengeance RGB Pro 16GB DDR4 3200MHz CL16 DIMM Memoria RAM",
+   "pp_drop": 18,
+   "pp_median": 187.95,
+   "pp_price": 154.95,
+   "t": "2026-12-27T14:45:49.698878+00:00",
+   "v": 3,
+   "veredicto": "dudoso"
   },
   "45403212372": {
    "ahorro_vs_amazon": 7,
@@ -13198,26 +13225,6 @@
     ]
    }
   },
-  "46599141130": {
-   "ahorro_vs_amazon": 47,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1099.0,
-   "amz_title": "LG gram 16UD55U-G.AX55BN - Ordenador Portátil, 16 GB RAM, 512 GB SSD, 16\"",
-   "asin": "B0H2FFW3CZ",
-   "disponible": true,
-   "ean": "8806096826386",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "47 % por debajo del habitual en Amazon (1099.00)",
-   "name": "Portátil LG Gram 16GB/512GB 16 pulgadas AMD Ryzen AI 5 430 SSD Sin Sistema Operativo Negro carbón 16UD55U-G.AX55BN",
-   "pp_drop": 40,
-   "pp_median": 967.95,
-   "pp_price": 581.95,
-   "t": "2026-12-13T14:35:33.013084+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599141135": {
    "ean": "6939236146050",
    "lista": "candidates",
@@ -15786,11 +15793,11 @@
  "night_at": "2026-12-27T06:50:42.619687+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
-  "dudoso": 0,
+  "dudoso": 1,
   "no_esta": 27,
   "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-27T14:15:51.990615+00:00"
+ "updated": "2026-12-27T14:45:49.698878+00:00"
 }

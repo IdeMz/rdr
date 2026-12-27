@@ -47,7 +47,7 @@
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-26T15:01:19.206018+00:00",
-  "Lego": "2026-12-25T12:05:42.785203+00:00",
+  "Lego": "2026-12-27T14:45:49.698878+00:00",
   "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T14:42:27.717532+00:00",
+ "next_at": "2026-12-27T15:10:51.794744+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4279,6 +4279,19 @@
    "title": "Nuki Smart Lock Go con Keypad, cerradura inteligente, Matter & WiFi",
    "v": []
   },
+  "B0FPXBGJFX": {
+   "c": "Lego",
+   "d": 25,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/61yigXVAszL._AC_UL320_.jpg",
+   "m": 1644,
+   "op": 19.99,
+   "p": 14.99,
+   "s": "ofertas",
+   "t": "2026-12-27T14:49:02.921595+00:00",
+   "title": "LEGO City Camión de Patatas Fritas 60488",
+   "v": []
+  },
   "B0FPXCTW4P": {
    "c": "Lego",
    "d": 33,
@@ -5111,19 +5124,6 @@
    "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes",
    "v": []
   },
-  "B0HFLN64VZ": {
-   "c": "Audio y hi-fi",
-   "d": 31,
-   "e": "📻",
-   "img": "https://m.media-amazon.com/images/I/71gKka+nYwL._AC_UY218_.jpg",
-   "m": 1195,
-   "op": 99.97,
-   "p": 69.32,
-   "s": "ofertas",
-   "t": "2026-12-13T14:38:05.315683+00:00",
-   "title": "FYDEE Tocadiscos Bluetooth 5.4, USB, 3 Velocidades, 2 Altavoces Integrados",
-   "v": []
-  },
   "B0HHJKRFPD": {
    "c": "Drones",
    "d": 21,
@@ -5674,6 +5674,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B0FPXF7Q9H",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81kO9xPUs1L._AC_UL320_.jpg",
+   "n": 241,
+   "op": 49.99,
+   "p": 37.45,
+   "r": 4.7,
+   "t": "2026-12-27T14:45:49.698878+00:00",
+   "title": "LEGO City Experiencia de Pizza a Domicilio con Vehículos 60496"
+  },
+  {
    "a": "B0BXN86Q7Q",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5696,18 +5708,6 @@
    "r": 4.6,
    "t": "2026-12-27T12:17:30.579213+00:00",
    "title": "Yamaha P-45 - Piano digital ligero y portátil para aficionados y principiantes, color negro"
-  },
-  {
-   "a": "B09B1JFLYH",
-   "c": "Auriculares",
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/71Hx8b6HGbL._AC_UL320_.jpg",
-   "n": 40600,
-   "op": 29.99,
-   "p": 18.72,
-   "r": 4.6,
-   "t": "2026-12-27T11:31:07.558307+00:00",
-   "title": "KVIDIO Cascos Inalámbricos Bluetooth Diadema 65h Batería Sonido HiFi"
   }
  ],
  "store_skip": {
@@ -5731,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 15
+  "n": 16
  }
 }
