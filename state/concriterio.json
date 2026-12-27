@@ -69,7 +69,7 @@
   "Pádel y raqueta": "2026-12-27T15:45:49.989058+00:00",
   "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
-  "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
+  "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
   "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
   "Ropa deportiva": "2026-12-25T21:46:12.295705+00:00",
   "Salud": "2026-12-27T10:31:07.254408+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T18:45:37.750183+00:00",
+ "next_at": "2026-12-27T19:15:18.701323+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3356,6 +3356,19 @@
    "title": "JUPPLIES Juego de Mancuernas Ajustables 2 en 1 | 10kg 20kg 35kg",
    "v": []
   },
+  "B0DG97JWRP": {
+   "c": "Robots de cocina",
+   "d": 34,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/4187LpYChXL._AC_UY218_.jpg",
+   "m": 1652,
+   "op": 29.99,
+   "p": 19.9,
+   "s": "ofertas",
+   "t": "2026-12-27T18:48:03.329296+00:00",
+   "title": "Black+Decker BXHB600E Batidora de Mano 600W, Compacta, Vaso Medidor 500 ml",
+   "v": []
+  },
   "B0DHSF27HD": {
    "c": "Lego",
    "d": 27,
@@ -5606,10 +5619,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
@@ -5687,6 +5697,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B099273CX3",
+   "c": "Robots de cocina",
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/615JTgD8dpL._AC_UY218_.jpg",
+   "n": 3800,
+   "op": 82.99,
+   "p": 67.6,
+   "r": 4.4,
+   "t": "2026-12-27T18:45:52.495355+00:00",
+   "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1300W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades"
+  },
+  {
    "a": "B0DBVNHT5J",
    "c": "Muebles",
    "e": "🪑",
@@ -5733,6 +5755,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 22
+  "n": 23
  }
 }
