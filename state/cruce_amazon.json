@@ -3848,7 +3848,7 @@
   },
   "4823114044113": {
    "a": "",
-   "t": "2026-12-19T04:05:29.045028+00:00",
+   "t": "2026-12-27T04:35:21.618855+00:00",
    "v": 3,
    "vistos": {
     "ean": [
@@ -3857,7 +3857,7 @@
     "nombre": [
      "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
      "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
-     "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+     "Reolink NVR PoE 4K de 8 Canales, Sistema de Vigilancia IP Hogar, RLN8-410"
     ]
    }
   },
@@ -4166,6 +4166,13 @@
    "a": "B014NH56D6",
    "t": "2026-11-18T00:50:38.693542+00:00",
    "title": "Iiyama Prolite T1531sr, 38,1cm (15\"), Wei? Touchmonitor (4:3), 38,1cm (15\"), Resistiv (5-Draht), 1024x768 Pixel, 8ms, Helligkeit: 350cd, Blickwinkel:",
+   "v": 3,
+   "via": "ean"
+  },
+  "4948570124237": {
+   "a": "B0CWDCT1K5",
+   "t": "2026-12-27T04:35:21.618855+00:00",
+   "title": "iiyama XUB2293HS-B6-21.5\", IPS, 1920X1080/100Hz,1H1DP, HAS",
    "v": 3,
    "via": "ean"
   },
@@ -11311,7 +11318,7 @@
    "pp_drop": 20,
    "pp_median": 2953.95,
    "pp_price": 2351.95,
-   "t": "2026-12-25T04:20:34.399950+00:00",
+   "t": "2026-12-27T04:35:21.618855+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12569,6 +12576,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599140416": {
+   "ahorro_vs_amazon": 0,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 94.85,
+   "amz_title": "iiyama XUB2293HS-B6-21.5\", IPS, 1920X1080/100Hz,1H1DP, HAS",
+   "asin": "B0CWDCT1K5",
+   "disponible": true,
+   "ean": "4948570124237",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 94.85 frente a 94.95",
+   "name": "Monitor iiyama ProLite 21,5 pulgadas Full HD IPS 100Hz 1 ms Negro Mate XUB2293HS-B6",
+   "pp_drop": 29,
+   "pp_median": 133.95,
+   "pp_price": 94.95,
+   "t": "2026-12-27T04:35:21.618855+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599140551": {
    "ean": "4711474159458",
    "lista": "candidates",
@@ -13486,7 +13513,7 @@
    "pp_drop": 38,
    "pp_median": 375.95,
    "pp_price": 231.94,
-   "t": "2026-12-25T04:20:34.399950+00:00",
+   "t": "2026-12-27T04:35:21.618855+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13496,7 +13523,7 @@
     "nombre": [
      "Reolink 16 Canales 4K PoE NVR, Sistema de Cámara Vigilancia IP con 4TB HDD Hogar Grabador de Video R",
      "Reolink NVR PoE 4K de 16 Canales, Sistema de Vigilancia IP Hogar, RLN16-410",
-     "Reolink 4K PoE NVR 8 Canales Sistema de Cámara Vigilancia IP, RLN8-410"
+     "Reolink NVR PoE 4K de 8 Canales, Sistema de Vigilancia IP Hogar, RLN8-410"
     ]
    }
   },
@@ -15285,14 +15312,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-27T04:20:28.553927+00:00",
+ "night_at": "2026-12-27T04:35:21.618855+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 21,
   "oferta_real": 24,
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-27T04:20:28.553927+00:00"
+ "updated": "2026-12-27T04:35:21.618855+00:00"
 }
