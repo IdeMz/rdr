@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-26T15:01:19.206018+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
-  "Limpieza del hogar": "2026-12-25T12:35:37.533656+00:00",
+  "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T15:10:51.794744+00:00",
+ "next_at": "2026-12-27T15:44:51.734665+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -751,19 +751,6 @@
    "s": "ambas",
    "t": "2026-12-18T16:16:26.672321+00:00",
    "title": "Bolso de hombro de lona para mujer, bolso de mano y bolso cruzado, bolsa de mensajero, bolsa de viaje para mamá para mujer",
-   "v": []
-  },
-  "B01DZXE9NC": {
-   "c": "Instrumentos musicales",
-   "d": 20,
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/71G1IShHgRL._AC_UL320_.jpg",
-   "m": 1196,
-   "op": 259.99,
-   "p": 208.51,
-   "s": "ambas",
-   "t": "2026-12-13T15:06:16.014340+00:00",
-   "title": "Alesis Recital Piano Digital de 88 Teclas Semicontrapesadas",
    "v": []
   },
   "B01E1FHHNW": {
@@ -5228,6 +5215,19 @@
    "title": "Aspirador de Mano, 32000Pa Aspirador Coche sin Cable Motor sin Escobillas",
    "v": []
   },
+  "B0HQNN6FDF": {
+   "c": "Limpieza del hogar",
+   "d": 43,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/813LLHYERcL._AC_UL320_.jpg",
+   "m": 1645,
+   "op": 210.0,
+   "p": 119.99,
+   "s": "ambas",
+   "t": "2026-12-27T15:17:18.117881+00:00",
+   "title": "Waitbird limpiador a vapor multiusos, vaporizador de 5 bares y 160 °C",
+   "v": []
+  },
   "ae:1005005037921254": {
    "auto": true,
    "c": "",
@@ -5731,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 16
+  "n": 17
  }
 }
