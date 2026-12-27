@@ -66,7 +66,7 @@
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-25T09:31:09.319286+00:00",
   "Proyectores": "2026-12-26T09:01:16.401834+00:00",
-  "Pádel y raqueta": "2026-12-25T07:01:17.315049+00:00",
+  "Pádel y raqueta": "2026-12-27T15:45:49.989058+00:00",
   "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T15:44:51.734665+00:00",
+ "next_at": "2026-12-27T16:12:14.520386+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1637,19 +1637,6 @@
    "s": "ambas",
    "t": "2026-12-21T20:46:16.748016+00:00",
    "title": "Tapo L530E - Bombilla Inteligente WiFi, RGB Multicolor, 800lm, 8.3W, E27",
-   "v": []
-  },
-  "B08GMD6ZGK": {
-   "c": "Juegos de mesa",
-   "d": 36,
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71+vpwJ2rfL._AC_UL320_.jpg",
-   "m": 1197,
-   "op": 47.99,
-   "p": 30.69,
-   "s": "ofertas",
-   "t": "2026-12-13T15:36:36.775307+00:00",
-   "title": "Asmodee 7 Wonders, Juego de Civilizaciones Ganador de Varios Premios",
    "v": []
   },
   "B08H9ZNPCV": {
@@ -4357,6 +4344,19 @@
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
    "v": []
   },
+  "B0FSDST3V2": {
+   "c": "Pádel y raqueta",
+   "d": 33,
+   "e": "🎾",
+   "img": "https://m.media-amazon.com/images/I/51Z818b3PBL._AC_UL320_.jpg",
+   "m": 1646,
+   "op": 14.9,
+   "p": 9.95,
+   "s": "ambas",
+   "t": "2026-12-27T15:47:37.957515+00:00",
+   "title": "Bullpadel Mochila Tour Gris Oscuro",
+   "v": []
+  },
   "B0FSL6VHYR": {
    "c": "Gatos",
    "d": 18,
@@ -5638,6 +5638,10 @@
    "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DSJXHPV8": {
+   "t": "2026-12-27T15:45:49.989058+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F1NJZJH2": {
    "t": "2026-12-27T08:01:18.656372+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5652,6 +5656,10 @@
   },
   "B0FF8YW1CJ": {
    "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FSDRLRZC": {
+   "t": "2026-12-27T15:45:49.989058+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FZD6VSDY": {
@@ -5696,18 +5704,6 @@
    "r": 4.2,
    "t": "2026-12-27T13:46:07.479281+00:00",
    "title": "Cudy AC1200 Wi-Fi 5 Mini Router VPN de Viaje, 6 Modos, OpenWRT, TR1200"
-  },
-  {
-   "a": "B00UBJ4L32",
-   "c": "Instrumentos musicales",
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/71dJirSSewL._AC_UL320_.jpg",
-   "n": 2900,
-   "op": 287.0,
-   "p": 236.0,
-   "r": 4.6,
-   "t": "2026-12-27T12:17:30.579213+00:00",
-   "title": "Yamaha P-45 - Piano digital ligero y portátil para aficionados y principiantes, color negro"
   }
  ],
  "store_skip": {
@@ -5731,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 17
+  "n": 18
  }
 }
