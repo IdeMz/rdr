@@ -1357,6 +1357,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0810160666288": {
+   "a": "B0DWF69VGQ",
+   "t": "2026-12-27T05:35:26.079997+00:00",
+   "title": "SHOKZ OpenDots One Auriculares Open-Ear Clip-on, Bluetooth 5.4, 6,5g, Gris",
+   "v": 3,
+   "via": "nombre"
+  },
   "0810160666967": {
    "a": "B0FCD9YRC2",
    "t": "2026-11-25T11:01:10.670462+00:00",
@@ -7576,6 +7583,13 @@
    "v": 3,
    "via": "ean"
   },
+  "840440421757": {
+   "a": "B0G1MPVH7D",
+   "t": "2026-12-27T05:35:26.079997+00:00",
+   "title": "Corsair Vengeance Rgb 64 Gb Ddr5 5600 Mt/s Cl40 Grau",
+   "v": 3,
+   "via": "ean"
+  },
   "840493613628": {
    "a": "B0GP24SCNN",
    "t": "2026-12-03T13:01:13.764563+00:00",
@@ -9254,6 +9268,26 @@
     ]
    }
   },
+  "43475505424": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 129.0,
+   "amz_title": "SHOKZ OpenDots One Auriculares Open-Ear Clip-on, Bluetooth 5.4, 6,5g, Gris",
+   "asin": "B0DWF69VGQ",
+   "disponible": true,
+   "ean": "0810160666288",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (129.00)",
+   "name": "Shokz OpenDots ONE Open-Ear Gris Bluetooth 5.4 40h IP54 Auriculares inalámbricos",
+   "pp_drop": 21,
+   "pp_median": 132.95,
+   "pp_price": 104.99,
+   "t": "2026-12-27T05:35:26.079997+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "43803281789": {
    "ahorro_vs_amazon": -84,
    "amz_low30": null,
@@ -9977,6 +10011,26 @@
    "pp_median": 200.94,
    "pp_price": 145.95,
    "t": "2026-12-15T18:45:45.560751+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "45912508731": {
+   "ahorro_vs_amazon": 40,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1541.38,
+   "amz_title": "Corsair Vengeance Rgb 64 Gb Ddr5 5600 Mt/s Cl40 Grau",
+   "asin": "B0G1MPVH7D",
+   "disponible": true,
+   "ean": "840440421757",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "40 % por debajo del habitual en Amazon (1541.38)",
+   "name": "Corsair Vengeance RGB DDR5 64GB 2x32GB 5600MHz CL40 UDIMM Memoria RAM",
+   "pp_drop": 18,
+   "pp_median": 1124.95,
+   "pp_price": 917.95,
+   "t": "2026-12-27T05:35:26.079997+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10964,11 +11018,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "CyberPower Systems CP1600EPFCLCD Línea Interactiva Negro 1600VA 1000W 6 tomas SAI",
-   "pista": "1731866 bytes; 43 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2332297 bytes; 37 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 28,
    "pp_median": 401.95,
    "pp_price": 287.96,
-   "t": "2026-12-26T23:20:25.892030+00:00",
+   "t": "2026-12-27T05:35:26.079997+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15376,14 +15430,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-27T05:10:26.365555+00:00",
+ "night_at": "2026-12-27T05:35:26.079997+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 24,
+  "oferta_real": 26,
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-27T05:10:26.365555+00:00"
+ "updated": "2026-12-27T05:35:26.079997+00:00"
 }
