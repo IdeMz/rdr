@@ -6114,6 +6114,13 @@
     ]
    }
   },
+  "6971636400189": {
+   "a": "B0GLF176V4",
+   "t": "2026-12-27T09:31:04.923261+00:00",
+   "title": "Creality Escáner 3D CR-Scan Raptor Pro para impresión 3D, 60fps de alta velocidad y objetos de 5 mm a 4 m, 22+7 láser azul y escáner de mano NIR, precisión de 0",
+   "v": 3,
+   "via": "nombre"
+  },
   "6971636400448": {
    "a": "",
    "t": "2026-12-20T05:50:29.862063+00:00",
@@ -9282,6 +9289,26 @@
    "t": "2026-12-17T06:05:19.795591+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "42237370985": {
+   "ahorro_vs_amazon": 41,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1359.0,
+   "amz_title": "Creality Escáner 3D CR-Scan Raptor Pro para impresión 3D, 60fps de alta velocidad y objetos de 5 mm a 4 m, 22+7 láser azul y escáner de mano NIR, precisión de 0",
+   "asin": "B0GLF176V4",
+   "disponible": true,
+   "ean": "6971636400189",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "41 % por debajo del habitual en Amazon (1359.00)",
+   "name": "Escáner 3D Creality CR-Scan Raptor para impresión 3D, precisión de 0,02 mm, seguimiento antivibración, velocidad de escaneo de hasta 60 fps, soporte d",
+   "pp_drop": 14,
+   "pp_median": 929.0,
+   "pp_price": 799.0,
+   "t": "2026-12-27T09:31:04.923261+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "42237371313": {
    "ean": "6971636400448",
@@ -13457,11 +13484,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1262481 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1279314 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-27T03:05:22.400949+00:00",
+   "t": "2026-12-27T09:31:04.923261+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15670,9 +15697,9 @@
   "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 26,
-  "oferta_real": 27,
+  "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-27T09:01:38.459920+00:00"
+ "updated": "2026-12-27T09:31:04.923261+00:00"
 }

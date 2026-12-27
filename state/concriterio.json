@@ -22,7 +22,7 @@
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
-  "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
+  "Cuidado de la piel": "2026-12-27T09:31:04.923261+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T09:31:03.266989+00:00",
+ "next_at": "2026-12-27T09:56:23.114553+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -556,6 +556,19 @@
    "s": "busqueda",
    "t": "2026-12-24T08:36:22.118534+00:00",
    "title": "Hombre Cartera Eton de Cuero",
+   "v": []
+  },
+  "B00X9WY1II": {
+   "c": "Cuidado de la piel",
+   "d": 51,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61BJIagejKL._AC_UL320_.jpg",
+   "m": 1633,
+   "op": 21.9,
+   "p": 10.84,
+   "s": "ambas",
+   "t": "2026-12-27T09:31:29.964511+00:00",
+   "title": "L'Oréal Paris Revitalift Filler Crema Hidratante con Ácido Hialurónico 50ml",
    "v": []
   },
   "B00XUARRLW": {
@@ -5700,6 +5713,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 5
+  "n": 6
  }
 }
