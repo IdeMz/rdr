@@ -82,12 +82,12 @@
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-25T14:06:03.767593+00:00",
-  "eReaders": "2026-12-24T14:46:05.787741+00:00"
+  "eReaders": "2026-12-27T12:46:12.643926+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T12:45:44.799645+00:00",
+ "next_at": "2026-12-27T13:12:14.041683+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -816,19 +816,6 @@
    "s": "busqueda",
    "t": "2026-12-26T10:02:05.093673+00:00",
    "title": "EGGREE Pack 4 Sillas Comedor Cocina Nórdicas Tapizadas Patas Haya Blanco",
-   "v": []
-  },
-  "B01LTC3PZE": {
-   "c": "Cuidado del coche",
-   "d": 24,
-   "e": "🚙",
-   "img": "https://m.media-amazon.com/images/I/519Ttw+bgIL._AC_UL320_.jpg",
-   "m": 1191,
-   "op": 17.16,
-   "p": 12.98,
-   "s": "ofertas",
-   "t": "2026-12-13T12:36:09.733504+00:00",
-   "title": "Altair Pro - Aceite específico para compresores de aire de pistones para Abac, Ceccato, Fini, etc.",
    "v": []
   },
   "B01LYU5FF9": {
@@ -4123,6 +4110,19 @@
    "title": "HUANUO Escritorio Elevable Eléctrico 80x48cm, 4 Memorias, Oficina",
    "v": []
   },
+  "B0FKCM425G": {
+   "c": "eReaders",
+   "d": 11,
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/51dNADcIj5L._AC_UL320_.jpg",
+   "m": 1640,
+   "op": 189.99,
+   "p": 169.0,
+   "s": "ambas",
+   "t": "2026-12-27T12:47:03.165858+00:00",
+   "title": "Kobo Clara Colour-Lector electr³Nico a | Pantalla Kaleido 3 de 6 Pulgadas sin Reflejos a Color y Tinta | Opci³n de Modo Oscuro | Resistente al Agua | Audiolibros | 16 GB de Almacenamiento",
+   "v": []
+  },
   "B0FKG8G3X9": {
    "c": "Organización del hogar",
    "d": 40,
@@ -5630,6 +5630,10 @@
    "t": "2026-12-27T08:01:18.656372+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0FZD6VSDY": {
+   "t": "2026-12-27T12:46:12.643926+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GQLCSPB7": {
    "t": "2026-12-26T20:35:36.374709+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5703,6 +5707,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 11
+  "n": 12
  }
 }
