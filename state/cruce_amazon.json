@@ -2237,6 +2237,13 @@
    "v": 3,
    "via": "ean"
   },
+  "3391892037944": {
+   "a": "B0FKTK6SG5",
+   "t": "2026-12-27T08:31:09.714147+00:00",
+   "title": "Dragon Ball: Sparking! Zero ? Gioco Nintendo Switch 2",
+   "v": 3,
+   "via": "nombre"
+  },
   "3417765316272": {
    "a": "B0CWVN23SP",
    "t": "2026-12-10T19:30:30.271880+00:00",
@@ -9362,6 +9369,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "43437141541": {
+   "ahorro_vs_amazon": 27,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.72,
+   "amz_title": "Dragon Ball: Sparking! Zero ? Gioco Nintendo Switch 2",
+   "asin": "B0FKTK6SG5",
+   "disponible": true,
+   "ean": "3391892037944",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "27 % por debajo del habitual en Amazon (50.72)",
+   "name": "Dragon Ball Sparking Zero - Nintendo Switch",
+   "pp_drop": 26,
+   "pp_median": 49.95,
+   "pp_price": 36.95,
+   "t": "2026-12-27T08:31:09.714147+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "43475505424": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -10333,24 +10360,24 @@
    "veredicto": "oferta_real"
   },
   "45956991445": {
-   "ahorro_vs_amazon": 6,
+   "ahorro_vs_amazon": -44,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 399.99,
+   "amz_price": 260.0,
    "amz_title": "ViewSonic PA503S Proyector, 4000 ANSI Lumen, SVGA 800x600, Contraste 22.000:1, Imagen hasta 300\", HDMI, Corrección Trapezoidal Vertical +/-40°, Altavoz 2W",
    "asin": "B071G5H5Q1",
    "disponible": true,
    "ean": "0766907904710",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 474.95 en PowerPlanet, pero en Amazon suele estar a 399.99",
+   "motivo": "Amazon 260.00 frente a 374.95",
    "name": "Viewsonic PA503S SVGA Gris 3600 lúmenes ANSI DLP Proyector",
    "pp_drop": 21,
    "pp_median": 474.95,
    "pp_price": 374.95,
-   "t": "2026-12-25T08:01:21.363164+00:00",
+   "t": "2026-12-27T08:31:09.714147+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "amazon_mas_barato"
   },
   "45956991470": {
    "ahorro_vs_amazon": 10,
@@ -15640,12 +15667,12 @@
  },
  "night_at": "2026-12-27T06:50:42.619687+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 26,
-  "oferta_real": 26,
-  "pvpr_inflado": 2,
+  "oferta_real": 27,
+  "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-27T08:01:18.656372+00:00"
+ "updated": "2026-12-27T08:31:09.714147+00:00"
 }
