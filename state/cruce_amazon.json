@@ -2494,6 +2494,26 @@
    "v": 3,
    "via": "ean"
   },
+  "4242005346622": {
+   "a": "",
+   "t": "2026-12-27T08:01:18.656372+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,"
+    ],
+    "modelo": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,",
+     "Bosch ErgoMixx – Batidora de mano 1000 W, 12+1 velocidades, Turbo, QuattroBlade, Picador y vaso, Neg",
+     "Bosch - Batidora de mano, ErgoMaster, Serie 6, 1200 W, QuattroBlade, Acero Inoxidable, MSM6M810"
+    ],
+    "nombre": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,",
+     "Bosch ErgoMixx – Batidora de mano 1000 W, 12+1 velocidades, Turbo, QuattroBlade, Picador y vaso, Neg",
+     "Bosch MSM6M673 ErgoMaster Serie 6 - Batidora de mano, bol multifunción"
+    ]
+   }
+  },
   "4242005525997": {
    "a": "B0FGJS65NS",
    "t": "2026-11-24T15:30:53.979529+00:00",
@@ -6720,6 +6740,21 @@
      "Honor Auriculares Bluetooth Choice Earbuds Clip con Estuche de Carga- Autonomía 7h- Negros",
      "Honor Choice Earbuds S8 Auriculares Bluetooth ANC 50dB LDAC",
      "Honor Earbuds A Pro True - Auriculares in-Ear inalámbricos, Color Blanco"
+    ]
+   }
+  },
+  "6977402873034": {
+   "a": "",
+   "t": "2026-12-27T08:01:18.656372+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Dream Air SLAM (PCVR) blanco y negro"
+    ],
+    "nombre": [
+     "DESTEK V5 Gafas de Realidad Virtual con 50.000 películas VR para móviles",
+     "XWP Gafas VR 3D con Auriculares HiFi, Visor de Realidad Virtual, Lentes HD, Experiencia inmersiva co",
+     "Gafas VR de Realidad Virtual 3D para Móvil con Mando, Ajuste de Miopía (0-7 Dioptrías), Lentes HD co"
     ]
    }
   },
@@ -14178,6 +14213,33 @@
     ]
    }
   },
+  "46599144042": {
+   "ean": "4242005346622",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Bosch Serie 4 0,6L 1000W Antracita MSM4B621 acero inoxidable Batidora de inmersión",
+   "pp_drop": 22,
+   "pp_median": 93.94,
+   "pp_price": 72.95,
+   "t": "2026-12-27T08:01:18.656372+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,"
+    ],
+    "modelo": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,",
+     "Bosch ErgoMixx – Batidora de mano 1000 W, 12+1 velocidades, Turbo, QuattroBlade, Picador y vaso, Neg",
+     "Bosch - Batidora de mano, ErgoMaster, Serie 6, 1200 W, QuattroBlade, Acero Inoxidable, MSM6M810"
+    ],
+    "nombre": [
+     "Bosch - Batidora de Mano, ErgoMaster, 1000W, QuattroBlade, Accesorios Incluidos, Serie 4, Antracita,",
+     "Bosch ErgoMixx – Batidora de mano 1000 W, 12+1 velocidades, Turbo, QuattroBlade, Picador y vaso, Neg",
+     "Bosch MSM6M673 ErgoMaster Serie 6 - Batidora de mano, bol multifunción"
+    ]
+   }
+  },
   "46599144048": {
    "ahorro_vs_amazon": 38,
    "amz_low30": null,
@@ -14643,6 +14705,28 @@
    "t": "2026-12-23T06:20:29.604964+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46839987186": {
+   "ean": "6977402873034",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Pimax Dream Air SLAM Blanco Realidad Virtual 3840x3552 por ojo",
+   "pp_drop": 12,
+   "pp_median": 2908.95,
+   "pp_price": 2560.95,
+   "t": "2026-12-27T08:01:18.656372+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Dream Air SLAM (PCVR) blanco y negro"
+    ],
+    "nombre": [
+     "DESTEK V5 Gafas de Realidad Virtual con 50.000 películas VR para móviles",
+     "XWP Gafas VR 3D con Auriculares HiFi, Visor de Realidad Virtual, Lentes HD, Experiencia inmersiva co",
+     "Gafas VR de Realidad Virtual 3D para Móvil con Mando, Ajuste de Miopía (0-7 Dioptrías), Lentes HD co"
+    ]
+   }
   },
   "46853995712": {
    "ean": "6978794731575",
@@ -15558,10 +15642,10 @@
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 24,
+  "no_esta": 26,
   "oferta_real": 26,
   "pvpr_inflado": 2,
   "sin_precio": 9
  },
- "updated": "2026-12-27T07:31:09.545550+00:00"
+ "updated": "2026-12-27T08:01:18.656372+00:00"
 }
