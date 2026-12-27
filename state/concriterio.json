@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
-  "Instrumentos musicales": "2026-12-25T07:01:17.315049+00:00",
+  "Instrumentos musicales": "2026-12-27T12:17:30.579213+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-20T17:35:33.978710+00:00",
   "Juguetes": "2026-12-26T15:01:19.206018+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T12:43:22.186237+00:00",
+ "next_at": "2026-12-27T12:45:44.799645+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4084,6 +4084,19 @@
    "title": "CERA+ PCM03S Cafetera Espresso Portátil Autocalentable,13500mAh,20BAR,USB-C",
    "v": []
   },
+  "B0FHW9BL3T": {
+   "c": "Instrumentos musicales",
+   "d": 35,
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/71ucjL5LwML._AC_UL320_.jpg",
+   "m": 1639,
+   "op": 24.99,
+   "p": 16.27,
+   "s": "ambas",
+   "t": "2026-12-27T12:18:04.213608+00:00",
+   "title": "Piano Infantil de 37 Teclas con Micrófono Juguete Musical Portátil - Negro",
+   "v": []
+  },
   "B0FJ8X8D1R": {
    "c": "Iluminación",
    "d": 36,
@@ -5591,10 +5604,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
@@ -5636,6 +5646,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B00UBJ4L32",
+   "c": "Instrumentos musicales",
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/71dJirSSewL._AC_UL320_.jpg",
+   "n": 2900,
+   "op": 287.0,
+   "p": 236.0,
+   "r": 4.6,
+   "t": "2026-12-27T12:17:30.579213+00:00",
+   "title": "Yamaha P-45 - Piano digital ligero y portátil para aficionados y principiantes, color negro"
+  },
+  {
    "a": "B09B1JFLYH",
    "c": "Auriculares",
    "e": "🎧",
@@ -5658,18 +5680,6 @@
    "r": 4.4,
    "t": "2026-12-27T10:31:07.254408+00:00",
    "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
-  },
-  {
-   "a": "B00GY1ZRA2",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/61CVl+Ts0rL._AC_UL320_.jpg",
-   "n": 237,
-   "op": 19.23,
-   "p": 13.49,
-   "r": 4.2,
-   "t": "2026-12-27T08:31:09.714147+00:00",
-   "title": "biManán BeKomplett - Barritas de Chocolate Crujiente - Ricas en Proteínas y Fibra, con 12 Vitaminas y 4 Minerales - sin Aceite de Palma, sin Gluten - 8 Unidades (280g)"
   }
  ],
  "store_skip": {
