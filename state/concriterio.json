@@ -46,7 +46,7 @@
   "Instrumentos musicales": "2026-12-27T12:17:30.579213+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
-  "Juguetes": "2026-12-26T15:01:19.206018+00:00",
+  "Juguetes": "2026-12-27T20:35:40.330266+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
   "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T20:34:35.376949+00:00",
+ "next_at": "2026-12-27T21:03:17.528742+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2926,6 +2926,19 @@
    "title": "TP-Link TL-MR110 - Router 4G LTE SIM, WiFi 4 300 Mbps, 2 Puertos Ethernet",
    "v": []
   },
+  "B0CSFT36D4": {
+   "c": "Juguetes",
+   "d": 32,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/61YagYMSPGL._AC_UL320_.jpg",
+   "m": 1655,
+   "op": 31.99,
+   "p": 21.75,
+   "s": "ofertas",
+   "t": "2026-12-27T20:36:05.177364+00:00",
+   "title": "shownicer Peluche de Rana y Gato de Peluche Kawaii, cojín de Peluche, Regalo para niños y niñas (50 cm, Gato Rana)",
+   "v": []
+  },
   "B0CVGZBYBQ": {
    "c": "Barras de sonido",
    "d": 40,
@@ -5515,21 +5528,6 @@
    "u": "https://www.awin1.com/pclick.php?p=45948306643&a=3134713&m=77138",
    "v": []
   },
-  "pp:46009647901": {
-   "auto": true,
-   "c": "",
-   "d": 60,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/107705/celly-sparco-spwheadphone-principal_l.webp",
-   "m": 1206,
-   "op": 79.99,
-   "p": 31.94,
-   "st": "POWERPLANET",
-   "t": "2026-12-13T20:30:54.433574+00:00",
-   "title": "Celly Sparco SPWHEADPHONE Speed Rainbow LED 15h Auriculares gaming inalámbricos",
-   "u": "https://www.awin1.com/pclick.php?p=46009647901&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46082385635": {
    "auto": true,
    "c": "",
@@ -5684,10 +5682,6 @@
    "t": "2026-12-27T12:46:12.643926+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GQLCSPB7": {
-   "t": "2026-12-26T20:35:36.374709+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
@@ -5757,6 +5751,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 25
+  "n": 26
  }
 }
