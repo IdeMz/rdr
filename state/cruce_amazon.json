@@ -10953,7 +10953,7 @@
    "pp_drop": 25,
    "pp_median": 3077.95,
    "pp_price": 2298.95,
-   "t": "2026-12-25T04:35:30.026776+00:00",
+   "t": "2026-12-27T04:50:29.918887+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13789,22 +13789,22 @@
    "veredicto": "oferta_real"
   },
   "46599143210": {
-   "ahorro_vs_amazon": -19,
+   "ahorro_vs_amazon": -22,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1383.08,
+   "amz_price": 1355.59,
    "amz_title": "Microsoft Surface Pro 13\" (12. Edition) Touch Platin Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65068 (EP2-65068)",
    "asin": "B0GWFBB2QM",
    "disponible": true,
    "ean": "0196388769568",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 1383.08 frente a 1649.96",
+   "motivo": "Amazon 1355.59 frente a 1649.96",
    "name": "Microsoft Surface Pro 13 12ª Edición Copilot+ 16GB/1TB 13 pulgadas Platino OLED 120Hz Snapdragon X2 Elite",
    "pp_drop": 25,
    "pp_median": 2194.95,
    "pp_price": 1649.96,
-   "t": "2026-12-25T04:35:30.026776+00:00",
+   "t": "2026-12-27T04:50:29.918887+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15208,7 +15208,7 @@
    "pp_drop": 32,
    "pp_median": 185.95,
    "pp_price": 126.95,
-   "t": "2026-12-25T04:35:30.026776+00:00",
+   "t": "2026-12-27T04:50:29.918887+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15312,7 +15312,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-27T04:35:21.618855+00:00",
+ "night_at": "2026-12-27T04:50:29.918887+00:00",
  "resumen": {
   "amazon_mas_barato": 12,
   "dudoso": 0,
@@ -15321,5 +15321,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 7
  },
- "updated": "2026-12-27T04:35:21.618855+00:00"
+ "updated": "2026-12-27T04:50:29.918887+00:00"
 }
