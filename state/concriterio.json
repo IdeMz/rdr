@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T18:32:15.940578+00:00",
+ "next_at": "2026-12-27T18:45:37.750183+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2861,19 +2861,6 @@
    "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
    "v": []
   },
-  "B0CQG718QX": {
-   "c": "Deportes de equipo",
-   "d": 34,
-   "e": "⚽",
-   "img": "https://m.media-amazon.com/images/I/71xPdZMgZcL._AC_UL320_.jpg",
-   "m": 1202,
-   "op": 13.99,
-   "p": 9.29,
-   "s": "ofertas",
-   "t": "2026-12-13T18:21:33.413163+00:00",
-   "title": "Calcetines de fútbol para hombre, 2 pares, 35-39 39-46 46-50, Calcetines de fútbol, calcetines deportivos antideslizantes",
-   "v": []
-  },
   "B0CQTJCF6F": {
    "c": "Limpieza del hogar",
    "d": 23,
@@ -5619,7 +5606,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
