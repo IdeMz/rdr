@@ -17,14 +17,14 @@
   "Cafeteras": "2026-12-25T20:45:50.305401+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-26T08:01:23.642579+00:00",
-  "Cargadores y baterías": "2026-12-24T14:15:47.483926+00:00",
+  "Cargadores y baterías": "2026-12-27T07:01:29.006122+00:00",
   "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
   "Cuidado de la piel": "2026-12-24T16:50:48.510308+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
-  "Cuidado del coche": "2026-12-23T18:45:52.740688+00:00",
+  "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
   "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
   "Deportes de equipo": "2026-12-25T20:01:33.558358+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-26T22:00:57.751071+00:00",
+ "next_at": "2026-12-27T07:29:32.830428+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2549,19 +2549,6 @@
    "title": "A&D Medical Oxímetro de Pulso, Dispositivo No Invasivo Destinado a Verificar la Saturación de Oxígeno de la Hemoglobina Arterial (Spo2) y La Frecuencia del Pulso",
    "v": []
   },
-  "B0C3BC4QG2": {
-   "c": "Iluminación",
-   "d": 38,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/711p9Q6p0vL._AC_UL320_.jpg",
-   "m": 1176,
-   "op": 17.59,
-   "p": 10.99,
-   "s": "busqueda",
-   "t": "2026-12-12T21:41:14.859005+00:00",
-   "title": "Gritin 19 LED Luz de Lectura, Lámpara de Lectura Recargable, 360° Flexible",
-   "v": []
-  },
   "B0C3HCD34R": {
    "c": "Auriculares",
    "d": 40,
@@ -4370,6 +4357,19 @@
    "title": "YAMAHA ARIUS YDP-105 Piano Digital, Blanco",
    "v": []
   },
+  "B0FX4GQ5L2": {
+   "c": "Cargadores y baterías",
+   "d": 40,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/61V8ZuAjjlL._AC_UL320_.jpg",
+   "m": 1628,
+   "op": 39.99,
+   "p": 23.98,
+   "s": "ofertas",
+   "t": "2026-12-27T07:02:14.228574+00:00",
+   "title": "Anker Zolo Cargador iPhone Carga rapida GAN 50W con 4 Puertos 2 Pack",
+   "v": []
+  },
   "B0FX4PK1DW": {
    "c": "Colchones y almohadas",
    "d": 22,
@@ -5612,10 +5612,6 @@
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
-  "B079M59MSH": {
-   "t": "2026-12-26T07:01:25.766317+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07DNZFVW1": {
    "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5632,10 +5628,6 @@
    "t": "2026-12-26T07:31:02.684250+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0B6P75WB9": {
-   "t": "2026-12-25T21:46:12.295705+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BQ1QX198": {
    "t": "2026-12-26T18:55:55.171583+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5646,6 +5638,10 @@
   },
   "B0C7H1TX6M": {
    "t": "2026-12-26T21:01:21.192586+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0C8154V2R": {
+   "t": "2026-12-27T07:01:29.006122+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CN9TQHBB": {
@@ -5677,31 +5673,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-26",
+ "renew_day": "2026-12-27",
  "reserve": [
   {
-   "a": "B0GPDRTBFQ",
-   "c": "Móviles",
-   "e": "📱",
-   "img": "https://m.media-amazon.com/images/I/61f+-y0SmQL._AC_UL320_.jpg",
-   "n": 357,
-   "op": 898.95,
-   "p": 755.0,
-   "r": 4.7,
-   "t": "2026-12-26T21:31:06.326569+00:00",
-   "title": "Samsung Galaxy S26 256GB Black"
-  },
-  {
-   "a": "B0C637Z4Z7",
-   "c": "Higiene personal",
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/51dgb3EwIEL._AC_UL320_.jpg",
-   "n": 242,
-   "op": 2.65,
-   "p": 1.89,
-   "r": 4.7,
-   "t": "2026-12-26T21:01:21.192586+00:00",
-   "title": "Natural Honey, Gel de Ducha con Extracto Natural de Coco Hidratante y Suavizante, con Hydradermal Complex para una Piel Suave, Fresca y Protegida, Aroma Tropical, Línea Sensations, 650 ml"
+   "a": "B0DZ745RCW",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/313H9jLAH8L._AC_UL320_.jpg",
+   "n": 7600,
+   "op": 19.0,
+   "p": 16.99,
+   "r": 4.8,
+   "t": "2026-12-27T07:01:29.006122+00:00",
+   "title": "Apple Adaptador de Corriente USB-C de 20 W ​​​​​​(2025)"
   }
  ],
  "store_skip": {
@@ -5725,7 +5709,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-26",
-  "n": 28
+  "day": "2026-12-27",
+  "n": 1
  }
 }
