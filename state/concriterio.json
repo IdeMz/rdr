@@ -1,7 +1,7 @@
 {
  "cats": {
   "Accesorios de coche": "2026-12-26T15:31:08.021004+00:00",
-  "Accesorios de móvil": "2026-12-24T19:01:20.701926+00:00",
+  "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
   "Afeitado y depilación": "2026-12-25T14:37:12.632379+00:00",
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T17:30:55.299479+00:00",
+ "next_at": "2026-12-27T17:57:46.917675+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2016,19 +2016,6 @@
    "title": "Maxi-Cosi CabrioFix i-Size, Silla Coche Bebé, 0–12 kg, Essential Graphite",
    "v": []
   },
-  "B09MHHP6S7": {
-   "c": "Gafas de sol",
-   "d": 36,
-   "e": "🕶️",
-   "img": "https://m.media-amazon.com/images/I/61OFjrwG3ZL._AC_UL320_.jpg",
-   "m": 1200,
-   "op": 38.0,
-   "p": 24.37,
-   "s": "ofertas",
-   "t": "2026-12-13T17:21:17.687208+00:00",
-   "title": "Gafas de sol polarizadas para hombre, gafas deportivas casuales con protección UV, marco hexagonal TR90",
-   "v": []
-  },
   "B09QT2C1BL": {
    "c": "Despensa",
    "d": 42,
@@ -3601,6 +3588,19 @@
    "s": "busqueda",
    "t": "2026-12-25T16:26:14.265913+00:00",
    "title": "JBL Charge 6, Altavoz Bluetooth Portátil Inalámbrico, Negro",
+   "v": []
+  },
+  "B0DYCWTP6H": {
+   "c": "Accesorios de móvil",
+   "d": 37,
+   "e": "🤳",
+   "img": "https://m.media-amazon.com/images/I/81T2e6A2B8L._AC_UL320_.jpg",
+   "m": 1649,
+   "op": 8.99,
+   "p": 5.68,
+   "s": "busqueda",
+   "t": "2026-12-27T17:31:36.638471+00:00",
+   "title": "GIANAC 100W Cable USB C a USB C [2Pack 2M] Cable USB Tipo C Carga Rápida 5A",
    "v": []
   },
   "B0DYWJJRDV": {
@@ -5730,6 +5730,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 20
+  "n": 21
  }
 }
