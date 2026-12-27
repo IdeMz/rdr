@@ -702,6 +702,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0622356239561": {
+   "a": "B08GC1QZ5W",
+   "t": "2026-12-27T04:20:28.553927+00:00",
+   "title": "Ninja Foodi, Freidora de Aire con Compartimento Doble, 7,6L, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "0622356271622": {
    "a": "",
    "t": "2026-12-18T04:35:22.657269+00:00",
@@ -8737,6 +8744,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8887910072943": {
+   "a": "B0D31XQVRS",
+   "t": "2026-12-27T04:20:28.553927+00:00",
+   "title": "Razer BlackWidow V4 X - Edición Fortnite Teclado mecánico para Juegos con RGB (interruptores Amarillos, 6 Teclas Macro dedicadas, Teclas ABS de Doble Disparo) Q",
+   "v": 3,
+   "via": "nombre"
+  },
   "8887910073490": {
    "a": "B0CVS74DSZ",
    "t": "2026-11-28T16:01:01.710112+00:00",
@@ -9803,6 +9817,26 @@
     ]
    }
   },
+  "45554418796": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 162.93,
+   "amz_title": "Ninja Foodi, Freidora de Aire con Compartimento Doble, 7,6L, Negro",
+   "asin": "B08GC1QZ5W",
+   "disponible": true,
+   "ean": "0622356239561",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 162.93 frente a 171.95",
+   "name": "Ninja Foodi Dual Zone AF300EU 7,6L 2470W 6 programas doble cesta pantalla táctil Freidora de aire",
+   "pp_drop": 27,
+   "pp_median": 236.99,
+   "pp_price": 171.95,
+   "t": "2026-12-27T04:20:28.553927+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45626822241": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -9880,7 +9914,7 @@
    "pp_drop": 56,
    "pp_median": 110.11,
    "pp_price": 48.99,
-   "t": "2026-12-25T04:05:32.345952+00:00",
+   "t": "2026-12-27T04:20:28.553927+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10765,6 +10799,27 @@
    "t": "2026-12-15T21:45:42.133568+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46146890828": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Razer BlackWidow V4 X - Edición Fortnite Teclado mecánico para Juegos con RGB (interruptores Amarillos, 6 Teclas Macro dedicadas, Teclas ABS de Doble Disparo) Q",
+   "asin": "B0D31XQVRS",
+   "disponible": true,
+   "ean": "8887910072943",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Razer BlackWidow V4 X Pokémon Kanto Starters Edition QWERTY US Negro mecánico RGB Teclado gaming",
+   "pista": "1480732 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 45,
+   "pp_median": 381.95,
+   "pp_price": 211.96,
+   "t": "2026-12-27T04:20:28.553927+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46146891207": {
    "ean": "5055387669666",
@@ -15230,14 +15285,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-27T04:05:35.513087+00:00",
+ "night_at": "2026-12-27T04:20:28.553927+00:00",
  "resumen": {
-  "amazon_mas_barato": 10,
+  "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 21,
   "oferta_real": 24,
   "pvpr_inflado": 2,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-27T04:05:35.513087+00:00"
+ "updated": "2026-12-27T04:20:28.553927+00:00"
 }
