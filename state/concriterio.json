@@ -36,7 +36,7 @@
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
-  "Gaming": "2026-12-26T07:31:02.684250+00:00",
+  "Gaming": "2026-12-27T17:01:16.587008+00:00",
   "Gatos": "2026-12-27T07:31:09.545550+00:00",
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
   "Herramientas": "2026-12-26T09:31:25.518343+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T16:56:20.911325+00:00",
+ "next_at": "2026-12-27T17:30:55.299479+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -153,19 +153,6 @@
    "s": "busqueda",
    "t": "2026-12-16T14:58:51.274125+00:00",
    "title": "TP-Link TL-SG1005D - Switch Ethernet Gigabit de 5 Puertos, Plug & Play, Carcasa de Plástico, Silencioso, Sobremesa",
-   "v": []
-  },
-  "B000MQHDKM": {
-   "c": "Papelería y manualidades",
-   "d": 41,
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/81StyvaUeCL._AC_UL320_.jpg",
-   "m": 1199,
-   "op": 22.5,
-   "p": 13.22,
-   "s": "ofertas",
-   "t": "2026-12-13T16:51:29.810667+00:00",
-   "title": "STABILO - lápiz de color, acuarela y cera - woody 3 in 1",
    "v": []
   },
   "B000OZEY3A": {
@@ -3616,6 +3603,19 @@
    "title": "JBL Charge 6, Altavoz Bluetooth Portátil Inalámbrico, Negro",
    "v": []
   },
+  "B0DYWJJRDV": {
+   "c": "Gaming",
+   "d": 49,
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/61ZlLrCZzzL._AC_UY218_.jpg",
+   "m": 1648,
+   "op": 34.99,
+   "p": 17.99,
+   "s": "ofertas",
+   "t": "2026-12-27T17:01:55.377401+00:00",
+   "title": "Turtle Beach Recon 70 Mando con cable, Nintendo Switch 2",
+   "v": []
+  },
   "B0DZ1SKZGJ": {
    "c": "Fitness en casa",
    "d": 25,
@@ -5606,10 +5606,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
@@ -5687,6 +5684,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B09QFYNJMB",
+   "c": "Gaming",
+   "e": "🕹️",
+   "img": "https://m.media-amazon.com/images/I/71+QqMdwkAL._AC_UL320_.jpg",
+   "n": 3800,
+   "op": 79.99,
+   "p": 39.99,
+   "r": 4.6,
+   "t": "2026-12-27T17:01:16.587008+00:00",
+   "title": "Razer BlackShark V2 X - Auriculares Gaming con Cable Multiplataparama (Diafragmas 50mm, Micrófono Cardioide HyperClear, Ligereza y Comodidad, Compatibilidad Multiplataparama) Mercury"
+  },
+  {
    "a": "B0FPXF7Q9H",
    "c": "Lego",
    "e": "🧱",
@@ -5697,18 +5706,6 @@
    "r": 4.7,
    "t": "2026-12-27T14:45:49.698878+00:00",
    "title": "LEGO City Experiencia de Pizza a Domicilio con Vehículos 60496"
-  },
-  {
-   "a": "B0BXN86Q7Q",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/61VDbSVArsL._AC_UY218_.jpg",
-   "n": 451,
-   "op": 35.0,
-   "p": 28.4,
-   "r": 4.2,
-   "t": "2026-12-27T13:46:07.479281+00:00",
-   "title": "Cudy AC1200 Wi-Fi 5 Mini Router VPN de Viaje, 6 Modos, OpenWRT, TR1200"
   }
  ],
  "store_skip": {
@@ -5733,6 +5730,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 19
+  "n": 20
  }
 }
