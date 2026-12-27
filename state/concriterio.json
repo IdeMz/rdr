@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T11:58:26.882509+00:00",
+ "next_at": "2026-12-27T12:11:20.814467+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2053,19 +2053,6 @@
    "s": "ofertas",
    "t": "2026-12-16T18:06:58.952985+00:00",
    "title": "TECLAST Tablet 13.4 Pulgadas Android 17, 32GB+128GB, Tablet 4G LTE",
-   "v": []
-  },
-  "B09FL1YV4X": {
-   "c": "Tablets",
-   "d": 14,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/71FthRkXb1L._AC_UL320_.jpg",
-   "m": 1189,
-   "op": 139.99,
-   "p": 119.99,
-   "s": "ambas",
-   "t": "2026-12-13T11:36:06.499627+00:00",
-   "title": "TECLAST P50T Tablet 11\" con 10 Accesorios Android16, 90Hz 128GB+5TB 8000mAh",
    "v": []
   },
   "B09GS9RPLS": {
@@ -5602,7 +5589,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
