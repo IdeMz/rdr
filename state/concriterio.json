@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
   "Gaming": "2026-12-26T07:31:02.684250+00:00",
-  "Gatos": "2026-12-22T19:31:31.465490+00:00",
+  "Gatos": "2026-12-27T07:31:09.545550+00:00",
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
   "Herramientas": "2026-12-26T09:31:25.518343+00:00",
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T07:29:32.830428+00:00",
+ "next_at": "2026-12-27T07:57:23.470596+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2731,19 +2731,6 @@
    "title": "Mando por voz Alexa para el Fire TV de Amazon con controles para el televisor (se necesita un dispositivo Fire TV compatible)",
    "v": []
   },
-  "B0CK2L1CW1": {
-   "c": "Relojes",
-   "d": 33,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/715A8Ib3goL._AC_UL320_.jpg",
-   "m": 1180,
-   "op": 75.0,
-   "p": 50.52,
-   "s": "ofertas",
-   "t": "2026-12-13T07:29:52.369495+00:00",
-   "title": "Speedway Stainless Steel Men's Quartz Watch - 42mm",
-   "v": []
-  },
   "B0CKML3W6R": {
    "c": "Fotografía",
    "d": 40,
@@ -3380,19 +3367,6 @@
    "p": 21.4,
    "t": "2026-12-16T20:05:46.458724+00:00",
    "title": "Poppy Playtime Triple Pack - PS5",
-   "v": []
-  },
-  "B0DDDBJBPQ": {
-   "c": "Patinetes",
-   "d": 25,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/61US-1K0zKL._AC_UL320_.jpg",
-   "m": 1179,
-   "op": 199.99,
-   "p": 149.99,
-   "s": "ofertas",
-   "t": "2026-12-13T07:01:45.578174+00:00",
-   "title": "FanttikRide C9 Patinete Electrico Niño, 10/16 km/h, Alcance de 8 km",
    "v": []
   },
   "B0DDDCVN2P": {
@@ -4342,6 +4316,19 @@
    "p": 9.9,
    "t": "2026-12-14T17:15:45.355928+00:00",
    "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
+   "v": []
+  },
+  "B0FSL6VHYR": {
+   "c": "Gatos",
+   "d": 18,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/71c5vPE0LOL._AC_UL320_.jpg",
+   "m": 1629,
+   "op": 10.99,
+   "p": 9.02,
+   "s": "ofertas",
+   "t": "2026-12-27T07:31:35.042648+00:00",
+   "title": "18 Filtros de Fuente para Gatos con Herramienta de Apertura",
    "v": []
   },
   "B0FTFL84J6": {
@@ -5624,10 +5611,6 @@
    "t": "2026-12-26T12:05:47.332905+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09QFYNJMB": {
-   "t": "2026-12-26T07:31:02.684250+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BQ1QX198": {
    "t": "2026-12-26T18:55:55.171583+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5654,10 +5637,6 @@
   },
   "B0F4DPQX2R": {
    "t": "2026-12-26T12:05:47.332905+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FP1YT84W": {
-   "t": "2026-12-26T07:31:02.684250+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GQLCSPB7": {
@@ -5710,6 +5689,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 1
+  "n": 2
  }
 }
