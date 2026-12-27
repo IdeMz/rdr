@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
   "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
-  "Deportes de equipo": "2026-12-25T20:01:33.558358+00:00",
+  "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-27T08:31:09.714147+00:00",
   "Oficina": "2026-12-26T11:01:21.739908+00:00",
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
-  "Papelería y manualidades": "2026-12-25T18:20:51.547395+00:00",
+  "Papelería y manualidades": "2026-12-27T13:46:07.479281+00:00",
   "Patinetes": "2026-12-25T08:01:21.363164+00:00",
   "Pequeño electrodoméstico": "2026-12-26T16:01:20.726415+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
@@ -67,7 +67,7 @@
   "Portátiles": "2026-12-25T09:31:09.319286+00:00",
   "Proyectores": "2026-12-26T09:01:16.401834+00:00",
   "Pádel y raqueta": "2026-12-25T07:01:17.315049+00:00",
-  "Redes y wifi": "2026-12-21T20:15:53.662502+00:00",
+  "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
   "Robots de cocina": "2026-12-24T07:06:48.133640+00:00",
   "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T13:42:02.604906+00:00",
+ "next_at": "2026-12-27T14:14:18.123243+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -179,19 +179,6 @@
    "s": "busqueda",
    "t": "2026-12-20T21:06:12.871895+00:00",
    "title": "Double A 3613630000042 - Pack de 500 hojas papel folio, 80 gr",
-   "v": []
-  },
-  "B000V12E2U": {
-   "c": "Bolsos y carteras",
-   "d": 39,
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/81re7E+tHAL._AC_UL320_.jpg",
-   "m": 1193,
-   "op": 23.0,
-   "p": 14.0,
-   "s": "ofertas",
-   "t": "2026-12-13T13:36:12.823432+00:00",
-   "title": "Crew Single Billetera",
    "v": []
   },
   "B000VZC9PI": {
@@ -3772,6 +3759,19 @@
    "title": "LG xboom La Bestia CK43N - Altavoces, 300W, Bluetooth, Negro",
    "v": []
   },
+  "B0F21LNT1H": {
+   "c": "Redes y wifi",
+   "d": 45,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61GTSCrlVDL._AC_UL320_.jpg",
+   "m": 1642,
+   "op": 99.99,
+   "p": 54.99,
+   "s": "busqueda",
+   "t": "2026-12-27T13:47:31.391930+00:00",
+   "title": "HUAWEI WiFi BE3 Pro, WiFi 7 Router, Banda Dual 3600Mbps, Antena Inteligente",
+   "v": []
+  },
   "B0F227Q92B": {
    "c": "Televisores",
    "d": 19,
@@ -5610,6 +5610,10 @@
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
+  "B07DWJVNX2": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
@@ -5626,8 +5630,28 @@
    "t": "2026-12-27T07:01:29.006122+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D1YLLK2B": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DHV4CXYR": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0F1NJZJH2": {
    "t": "2026-12-27T08:01:18.656372+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F34F9F5V": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F63SFMPP": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FF8YW1CJ": {
+   "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FZD6VSDY": {
@@ -5649,6 +5673,18 @@
  },
  "renew_day": "2026-12-27",
  "reserve": [
+  {
+   "a": "B0BXN86Q7Q",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/61VDbSVArsL._AC_UY218_.jpg",
+   "n": 451,
+   "op": 35.0,
+   "p": 28.4,
+   "r": 4.2,
+   "t": "2026-12-27T13:46:07.479281+00:00",
+   "title": "Cudy AC1200 Wi-Fi 5 Mini Router VPN de Viaje, 6 Modos, OpenWRT, TR1200"
+  },
   {
    "a": "B00UBJ4L32",
    "c": "Instrumentos musicales",
@@ -5672,18 +5708,6 @@
    "r": 4.6,
    "t": "2026-12-27T11:31:07.558307+00:00",
    "title": "KVIDIO Cascos Inalámbricos Bluetooth Diadema 65h Batería Sonido HiFi"
-  },
-  {
-   "a": "B086QRL7TH",
-   "c": "Salud",
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/51KXmmOQugL._AC_UL320_.jpg",
-   "n": 118,
-   "op": 53.95,
-   "p": 45.95,
-   "r": 4.4,
-   "t": "2026-12-27T10:31:07.254408+00:00",
-   "title": "Mobiclinic, MD300C29, Pulsioxímetro de dedo, Pulsómetro de dedo, Oxímetro de dedo, Frecuencia cardíaca y SpO2, Pantalla OLED"
   }
  ],
  "store_skip": {
@@ -5707,6 +5731,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 13
+  "n": 14
  }
 }
