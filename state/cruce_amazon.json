@@ -5387,6 +5387,21 @@
     ]
    }
   },
+  "6932704936436": {
+   "a": "",
+   "t": "2026-12-27T10:01:13.991784+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Carcasa multifuncional para impresora 3D con kit de ventilación ajustable que elimina olores. Cubier",
+     "Silencioso para tienda de campaña 3D Printer Enclosure Reducción de ruido",
+     "Cubierta para impresora 3D, tela Oxford, resistente al calor"
+    ]
+   }
+  },
   "6934177745430": {
    "a": "B096SYTYJK",
    "t": "2026-11-28T19:30:53.919598+00:00",
@@ -5905,6 +5920,13 @@
      "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro"
     ]
    }
+  },
+  "6948052903785": {
+   "a": "B0GH578WXS",
+   "t": "2026-12-27T10:01:13.991784+00:00",
+   "title": "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Aluminio CNC, Conexión Directa, Compatible Windows 7/8/10/11",
+   "v": 3,
+   "via": "nombre"
   },
   "6948052904089": {
    "a": "",
@@ -14267,6 +14289,28 @@
     ]
    }
   },
+  "46599143764": {
+   "ean": "6932704936436",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Carcasa Elegoo Canvas Enclosure CC2 Sin Cubierta FDM",
+   "pp_drop": 21,
+   "pp_median": 99.99,
+   "pp_price": 79.0,
+   "t": "2026-12-27T10:01:13.991784+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Carcasa multifuncional para impresora 3D con kit de ventilación ajustable que elimina olores. Cubier",
+     "Silencioso para tienda de campaña 3D Printer Enclosure Reducción de ruido",
+     "Cubierta para impresora 3D, tela Oxford, resistente al calor"
+    ]
+   }
+  },
   "46599144042": {
    "ean": "4242005346622",
    "lista": "candidates",
@@ -14614,6 +14658,26 @@
    "pp_median": 189.95,
    "pp_price": 154.95,
    "t": "2026-12-18T13:01:31.888834+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46599145176": {
+   "ahorro_vs_amazon": 12,
+   "amz_low30": null,
+   "amz_median": 139.0,
+   "amz_price": 119.0,
+   "amz_title": "PXN SF U Palanca de Cambios Manual para Simulador de Carreras PC | 7+R Velocidades, Aleación Aluminio CNC, Conexión Directa, Compatible Windows 7/8/10/11",
+   "asin": "B0GH578WXS",
+   "disponible": true,
+   "ean": "6948052903785",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 119.00 frente a 121.99",
+   "name": "Palanca de cambios PXN SF SMG Gris",
+   "pp_drop": 19,
+   "pp_median": 149.96,
+   "pp_price": 121.99,
+   "t": "2026-12-27T10:01:13.991784+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15694,12 +15758,12 @@
  },
  "night_at": "2026-12-27T06:50:42.619687+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 15,
   "dudoso": 0,
-  "no_esta": 26,
+  "no_esta": 27,
   "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-27T09:31:04.923261+00:00"
+ "updated": "2026-12-27T10:01:13.991784+00:00"
 }

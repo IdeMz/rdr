@@ -31,7 +31,7 @@
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
   "Droguería": "2026-12-24T15:20:52.459467+00:00",
-  "Drones": "2026-12-25T10:01:17.448436+00:00",
+  "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-24T20:01:11.788151+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T09:56:23.114553+00:00",
+ "next_at": "2026-12-27T10:29:48.250504+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3160,19 +3160,6 @@
    "title": "Beats Solo 4 - Auriculares Wireless Bluetooth on-Ear, compatibles con Apple y Android, con hasta 50 Horas de batería - Nergo Mate",
    "v": []
   },
-  "B0D1XZL4NF": {
-   "c": "Juguetes",
-   "d": 40,
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/81gn8J87ObL._AC_UL320_.jpg",
-   "m": 1185,
-   "op": 99.99,
-   "p": 59.99,
-   "s": "busqueda",
-   "t": "2026-12-13T09:31:24.845453+00:00",
-   "title": "PLAYMOBIL Action Heroes 71615 Hospital Moderno, con Cuatro Figuras y Equipo médico, Hecho de más del 80% de Materiales reciclados y de Base biológica, Juguetes para niños y niñas a Partir de 4 años",
-   "v": []
-  },
   "B0D2Y15NJ5": {
    "c": "Suplementos",
    "d": 33,
@@ -5137,6 +5124,19 @@
    "title": "FYDEE Tocadiscos Bluetooth 5.4, USB, 3 Velocidades, 2 Altavoces Integrados",
    "v": []
   },
+  "B0HHJKRFPD": {
+   "c": "Drones",
+   "d": 21,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/51n6RGWwNfL._AC_UL320_.jpg",
+   "m": 1634,
+   "op": 32.99,
+   "p": 25.93,
+   "s": "ofertas",
+   "t": "2026-12-27T10:01:42.701863+00:00",
+   "title": "TELESIN SE3 Soporte Cuello para Cámara Acción, POV 360°, Gris",
+   "v": []
+  },
   "B0HJ1V5P7Z": {
    "c": "Móviles",
    "d": 35,
@@ -5713,6 +5713,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 6
+  "n": 7
  }
 }
