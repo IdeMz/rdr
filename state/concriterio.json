@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T16:12:14.520386+00:00",
+ "next_at": "2026-12-27T16:25:52.630145+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -5604,7 +5604,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
