@@ -30,7 +30,7 @@
   "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
-  "Droguería": "2026-12-24T15:20:52.459467+00:00",
+  "Droguería": "2026-12-27T21:05:43.523588+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
@@ -59,12 +59,12 @@
   "Oficina": "2026-12-26T11:01:21.739908+00:00",
   "Organización del hogar": "2026-12-25T17:20:49.387560+00:00",
   "Papelería y manualidades": "2026-12-27T13:46:07.479281+00:00",
-  "Patinetes": "2026-12-25T08:01:21.363164+00:00",
+  "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-26T16:01:20.726415+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
-  "Portátiles": "2026-12-25T09:31:09.319286+00:00",
+  "Portátiles": "2026-12-27T21:05:43.523588+00:00",
   "Proyectores": "2026-12-26T09:01:16.401834+00:00",
   "Pádel y raqueta": "2026-12-27T15:45:49.989058+00:00",
   "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T21:03:17.528742+00:00",
+ "next_at": "2026-12-27T21:32:53.301374+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2016,6 +2016,19 @@
    "title": "Luces Bicicleta Delantera Y Trasera, Luz Bicicleta Recargable USB",
    "v": []
   },
+  "B09HV4V2NM": {
+   "c": "Droguería",
+   "d": 32,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/81F+XxbJa5L._AC_UL320_.jpg",
+   "m": 1656,
+   "op": 21.89,
+   "p": 14.99,
+   "s": "ambas",
+   "t": "2026-12-27T21:06:43.697630+00:00",
+   "title": "Finish Ultimate Infinity Shine Pastillas para lavavajillas aroma Limón - 80",
+   "v": []
+  },
   "B09LVKQMBQ": {
    "c": "Bebé",
    "d": 41,
@@ -2339,19 +2352,6 @@
    "s": "busqueda",
    "t": "2026-12-25T18:32:00.201915+00:00",
    "title": "essence BASE NATURAL MATTE MOUSSE, matificante, cubriente, expresión del resultado, mate (16g)",
-   "v": []
-  },
-  "B0BR3M8XHK": {
-   "c": "Accesorios de portátil",
-   "d": 34,
-   "e": "🖲️",
-   "img": "https://m.media-amazon.com/images/I/61ZrDcJ4nYL._AC_UL320_.jpg",
-   "m": 1207,
-   "op": 19.99,
-   "p": 13.29,
-   "s": "ofertas",
-   "t": "2026-12-13T21:01:42.591956+00:00",
-   "title": "UGREEN Revodok 105 Hub USB C 5 en 1 Adaptador de USB-C a HDMI",
    "v": []
   },
   "B0BRNJY3YH": {
@@ -5622,10 +5622,6 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
-  "B0C7H1TX6M": {
-   "t": "2026-12-26T21:01:21.192586+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0C8154V2R": {
    "t": "2026-12-27T07:01:29.006122+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5638,6 +5634,10 @@
    "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CKQQRDNK": {
+   "t": "2026-12-27T21:05:43.523588+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0CYTFH5X8": {
    "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5648,6 +5648,10 @@
   },
   "B0DHV4CXYR": {
    "t": "2026-12-27T13:46:07.479281+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DQLD2RZ2": {
+   "t": "2026-12-27T21:05:43.523588+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DSJXHPV8": {
@@ -5694,6 +5698,18 @@
  "renew_day": "2026-12-27",
  "reserve": [
   {
+   "a": "B01MU5B01J",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71I19juUP5L._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 10.74,
+   "p": 8.49,
+   "r": 4.5,
+   "t": "2026-12-27T21:05:43.523588+00:00",
+   "title": "Finish Power Gel lavavajillas, 76 lavados, Limipeza Eficaz"
+  },
+  {
    "a": "B01LXPWCHE",
    "c": "Juegos de mesa",
    "e": "🎲",
@@ -5716,18 +5732,6 @@
    "r": 4.4,
    "t": "2026-12-27T18:45:52.495355+00:00",
    "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1300W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades"
-  },
-  {
-   "a": "B0DBVNHT5J",
-   "c": "Muebles",
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/81oExpe-wWL._AC_UL320_.jpg",
-   "n": 1100,
-   "op": 41.99,
-   "p": 35.9,
-   "r": 4.4,
-   "t": "2026-12-27T18:05:20.270325+00:00",
-   "title": "SHANNA Fundas Sofa Cubre Sofas Universal, Chenilla con Doble Cara Fundas para Sofas 2 Plazas, Protector de Muebles para Perros, Antideslizante Antimanchas Protector Fundas de Sofa"
   }
  ],
  "store_skip": {
@@ -5751,6 +5755,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 26
+  "n": 27
  }
 }
