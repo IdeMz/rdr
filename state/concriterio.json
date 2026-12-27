@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-27T08:01:18.656372+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-25T16:55:40.295670+00:00",
-  "Textil hogar": "2026-12-25T11:35:44.116328+00:00",
+  "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-25T14:06:03.767593+00:00",
   "eReaders": "2026-12-24T14:46:05.787741+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T08:57:57.299429+00:00",
+ "next_at": "2026-12-27T09:31:03.266989+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -309,19 +309,6 @@
    "s": "ofertas",
    "t": "2026-12-14T11:21:16.294425+00:00",
    "title": "ESN Creatina Monohidrato Ultrapura, 500 g, 142 porciones",
-   "v": []
-  },
-  "B005LU5G44": {
-   "c": "Perfumes",
-   "d": 37,
-   "e": "🌸",
-   "img": "https://m.media-amazon.com/images/I/71DZG0bxa3L._AC_UL320_.jpg",
-   "m": 1183,
-   "op": 49.16,
-   "p": 31.09,
-   "s": "ambas",
-   "t": "2026-12-13T08:31:42.035780+00:00",
-   "title": "ESCADA ESPECIALLY Eau de Parfum",
    "v": []
   },
   "B005VPR688": {
@@ -3252,6 +3239,19 @@
    "title": "Carteras para Hombre - Tarjetero Ultrafino Hombre con RFID & Monedas",
    "v": []
   },
+  "B0D4MJM4MB": {
+   "c": "Textil hogar",
+   "d": 29,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/713lfskPP+L._AC_UL320_.jpg",
+   "m": 1632,
+   "op": 33.99,
+   "p": 24.05,
+   "s": "ofertas",
+   "t": "2026-12-27T09:02:04.907015+00:00",
+   "title": "Dreamzie - Edredón Cama 150 y 135 - Acolchado Ligero 220x240cm - 300 gsm",
+   "v": []
+  },
   "B0D4MLPD9H": {
    "c": "Barras de sonido",
    "d": 42,
@@ -5320,21 +5320,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3nr93VJ",
    "v": []
   },
-  "ae:1005012588749803": {
-   "auto": true,
-   "c": "",
-   "d": 11,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S250be17016c84c56ad6defd26f4837dbe.jpg",
-   "m": 1184,
-   "op": 565.47,
-   "p": 503.27,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-13T09:01:13.725004+00:00",
-   "title": "Versión Europea de la Tablet OnePlus Pad 4, Snapdragon 8 Elite Gen 5, Pantalla de 13.2 Pulgadas 3.4K 144Hz con Color Real, 8 Altavoces, Wi-Fi 7, Android 16, Bat",
-   "u": "https://s.click.aliexpress.com/e/_c33kDu33",
-   "v": []
-  },
   "ae:1005012640549793": {
    "auto": true,
    "c": "",
@@ -5715,6 +5700,6 @@
  },
  "x_copy": {
   "day": "2026-12-27",
-  "n": 4
+  "n": 5
  }
 }
