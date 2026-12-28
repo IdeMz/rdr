@@ -75,7 +75,7 @@
   "Salud": "2026-12-27T10:31:07.254408+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
-  "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
+  "Streaming y TV": "2026-12-28T21:45:49.968184+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-28T08:01:20.712933+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T21:42:26.164882+00:00",
+ "next_at": "2026-12-28T22:15:17.468085+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3434,6 +3434,19 @@
    "title": "Reloj Inteligente Hombre Mujer, 126+Deportes Smartwatch HD de 1,47\" con Notificaciones Bluetooth, Podómetro, Monitor de Sueño, Monitor de Frecuencia Cardíaca, SpO2, Impermeable IP68 para Android/iOS",
    "v": []
   },
+  "B0DKTD7C8N": {
+   "c": "Streaming y TV",
+   "d": 14,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/518WC84JBZL._AC_UY218_.jpg",
+   "m": 1689,
+   "op": 11.9,
+   "p": 10.19,
+   "s": "ofertas",
+   "t": "2026-12-28T21:46:20.050281+00:00",
+   "title": "Cudy Adaptador de USB 3.0 a Gigabit Ethernet, USB-A, RJ45, UE10A",
+   "v": []
+  },
   "B0DL5NN29J": {
    "c": "Impresoras",
    "d": 16,
@@ -4877,19 +4890,6 @@
    "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
    "v": []
   },
-  "B0H29D4R26": {
-   "c": "Barras de sonido",
-   "d": 44,
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/71G89IHoiWL._AC_UY218_.jpg",
-   "m": 1234,
-   "op": 319.99,
-   "p": 179.18,
-   "s": "ofertas",
-   "t": "2026-12-14T21:16:23.556720+00:00",
-   "title": "【Google TV 14.0 Auténtico/Autoenfoque y 6D Keystone】Proyector 4K Control por Voz 1080P FHD Nativo HDR10,Dolby,WiFi 6 & Bluetooth5.4,Proyector Portatil Tiro ultracorto0,8:1 para Exterior/Techo/HDMI/USB",
-   "v": []
-  },
   "B0H29MCH5T": {
    "c": "Juguetes",
    "d": 37,
@@ -5786,12 +5786,11 @@
   "pp:45912508731": "2026-12-28T19:45:55.860541+00:00",
   "pp:46082385631": "2026-12-28T20:15:57.699513+00:00",
   "pp:46186024135": "2026-12-28T20:15:57.699513+00:00",
-  "pp:46239685052": "2026-12-27T21:35:43.522182+00:00",
-  "pp:46599140818": "2026-12-27T21:35:43.522182+00:00",
+  "pp:46599140818": "2026-12-28T21:45:49.968184+00:00",
   "pp:46599141167": "2026-12-28T09:01:22.553932+00:00",
   "pp:46599143206": "2026-12-28T19:45:55.860541+00:00",
   "pp:46853995878": "2026-12-28T12:31:06.888357+00:00",
-  "pp:46853995879": "2026-12-27T21:35:43.522182+00:00"
+  "pp:46853995879": "2026-12-28T21:45:49.968184+00:00"
  },
  "summary_day": "2026-12-27",
  "tg_offset": 511048349,
@@ -5801,6 +5800,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 29
+  "n": 30
  }
 }
