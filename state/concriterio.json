@@ -71,7 +71,7 @@
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
   "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
   "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
-  "Ropa deportiva": "2026-12-25T21:46:12.295705+00:00",
+  "Ropa deportiva": "2026-12-28T07:31:11.167724+00:00",
   "Salud": "2026-12-27T10:31:07.254408+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T07:29:19.902543+00:00",
+ "next_at": "2026-12-28T07:58:04.553730+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2224,19 +2224,6 @@
    "title": "Amazon Basics Juguete para Perro, dispensador de Comida, masticable, Juego de 2, tamaño Grande, Azul, Naranja",
    "v": []
   },
-  "B0BG463JTZ": {
-   "c": "Organización del hogar",
-   "d": 41,
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/619nujqXVQL._AC_UL320_.jpg",
-   "m": 1210,
-   "op": 44.99,
-   "p": 26.72,
-   "s": "ambas",
-   "t": "2026-12-14T07:01:44.495850+00:00",
-   "title": "HOOBRO Zapatero, Estantería para Zapatos de 4 Niveles, 3 Compartimentos de Tela Oxford y Placa Superior, para 12-16 Pares de Zapatos, para Entrada, Aparador, Marrón Rústico EBF47XJ01G1",
-   "v": []
-  },
   "B0BGKYB199": {
    "c": "Camping y montaña",
    "d": 31,
@@ -2482,6 +2469,19 @@
    "s": "busqueda",
    "t": "2026-12-14T09:31:36.686164+00:00",
    "title": "soundcore Q20i de Anker Cascos Bluetooth con ANC Híbrida, Hi-Res, 40H",
+   "v": []
+  },
+  "B0C61T595H": {
+   "c": "Ropa deportiva",
+   "d": 40,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/71QImKNCvzL._AC_UL320_.jpg",
+   "m": 1661,
+   "op": 24.99,
+   "p": 14.99,
+   "s": "ofertas",
+   "t": "2026-12-28T07:32:04.532676+00:00",
+   "title": "Camiseta Interior térmica de Invierno para Hombre Camiseta de Manga Larga con Cuello Alto S-XXL",
    "v": []
   },
   "B0C65LCXNL": {
@@ -5419,21 +5419,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3qo2kEQ",
    "v": []
   },
-  "ae:1005013107884505": {
-   "auto": true,
-   "c": "",
-   "d": 20,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa619c2a87ba24252b36f8ff402aa30938.jpg",
-   "m": 1211,
-   "op": 166.24,
-   "p": 132.99,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-14T07:31:06.719752+00:00",
-   "title": "GL.iNet GL-BE3600 (Slate 7) Router Portátil de Viaje, Wi-Fi 7 de Doble Banda de Bolsillo, Router 2.5G, Routers VPN Portátiles",
-   "u": "https://s.click.aliexpress.com/e/_c3Jge0W1",
-   "v": []
-  },
   "ae:1005013118346472": {
    "auto": true,
    "c": "",
@@ -5632,6 +5617,18 @@
  },
  "problem": {},
  "rejected": {
+  "B00473TTXK": {
+   "t": "2026-12-28T07:31:11.167724+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00LV412QU": {
+   "t": "2026-12-28T07:31:11.167724+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0107S4ANC": {
+   "t": "2026-12-28T07:31:11.167724+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01MV3SVUZ": {
    "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5648,8 +5645,8 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
-  "B0C8154V2R": {
-   "t": "2026-12-27T07:01:29.006122+00:00",
+  "B089Z829R9": {
+   "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CBNR2ML6": {
@@ -5662,6 +5659,10 @@
   },
   "B0CKQQRDNK": {
    "t": "2026-12-27T21:05:43.523588+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0CKSS2M18": {
+   "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CYTFH5X8": {
@@ -5757,6 +5758,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 1
+  "n": 2
  }
 }
