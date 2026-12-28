@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T18:58:38.447876+00:00",
+ "next_at": "2026-12-28T19:11:21.871488+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1011,19 +1011,6 @@
    "s": "ambas",
    "t": "2026-12-22T21:32:02.039770+00:00",
    "title": "Amazon Basics Caja de seguridad en forma de libro - Cerradura con llave - Grande, Negro",
-   "v": []
-  },
-  "B07B2R998Y": {
-   "c": "Fotografía",
-   "d": 28,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/71bniLu0g7L._AC_UY218_.jpg",
-   "m": 1230,
-   "op": 99.99,
-   "p": 72.19,
-   "s": "ofertas",
-   "t": "2026-12-14T18:46:34.771679+00:00",
-   "title": "AKASO Brave 4 Cámara Deportiva 4K 20MP Cámara de Acción para Motociclismo",
    "v": []
   },
   "B07BGVD8CG": {
@@ -5641,7 +5628,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B003OOFZIQ": {
    "t": "2026-12-28T11:01:22.587873+00:00",
