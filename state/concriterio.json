@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
   "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
-  "Suplementos": "2026-12-27T08:01:18.656372+00:00",
+  "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-28T08:01:20.712933+00:00",
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T15:28:56.369653+00:00",
+ "next_at": "2026-12-28T15:59:05.503519+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1780,6 +1780,19 @@
    "s": "busqueda",
    "t": "2026-12-15T12:01:48.998066+00:00",
    "title": "Razer DeathAdder Essential - Ratón Gaming con sensor óptico, 6400 DPI (5 botones programables, interruptores mecánicos, agarres laterales de goma), Negro",
+   "v": []
+  },
+  "B094R1JQ6K": {
+   "c": "Suplementos",
+   "d": 38,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61xJf8BhkcL._AC_UL320_.jpg",
+   "m": 1677,
+   "op": 22.9,
+   "p": 14.09,
+   "s": "ofertas",
+   "t": "2026-12-28T15:31:36.425364+00:00",
+   "title": "Vegavero Magnesio Bisglicinato, Citrato, Malato y Taurato, complejo de 375 mg al día, 100% VRN, 180 cápsulas, con vitaminas B6 y B2, ayuda a reducir la fatiga, testado en laboratorio, sin aditivos",
    "v": []
   },
   "B0953X73TP": {
@@ -5150,19 +5163,6 @@
    "title": "Aspiradora sin Cable 50 Min/500W/50 KPa, Cuerpo Ligero 1,48 kg",
    "v": []
   },
-  "B0HJ1V5P7Z": {
-   "c": "Móviles",
-   "d": 35,
-   "e": "📱",
-   "img": "https://m.media-amazon.com/images/I/71PocrHGtnL._AC_UY218_.jpg",
-   "m": 1226,
-   "op": 259.99,
-   "p": 169.99,
-   "s": "ofertas",
-   "t": "2026-12-14T15:19:00.798409+00:00",
-   "title": "HOTWAV T8 Móvil Irrompible Android 16, 12GB RAM + 128GB ROM",
-   "v": []
-  },
   "B0HJ5RJQCD": {
    "c": "Accesorios de coche",
    "d": 38,
@@ -5738,6 +5738,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B0196S5A5G",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61Nh83+nX7L._AC_UL320_.jpg",
+   "n": 1500,
+   "op": 16.99,
+   "p": 12.99,
+   "r": 4.5,
+   "t": "2026-12-28T15:31:07.172253+00:00",
+   "title": "Magnesio Marino | Vitamina B6 | 120 Cápsulas Veganas"
+  },
+  {
    "a": "B0FGXNMDJ4",
    "c": "Organización del hogar",
    "e": "🗃️",
@@ -5771,6 +5783,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 17
+  "n": 18
  }
 }
