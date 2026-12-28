@@ -28,7 +28,7 @@
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
   "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
-  "Despensa": "2026-12-26T11:36:05.174273+00:00",
+  "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
   "Droguería": "2026-12-27T21:05:43.523588+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T13:28:09.960967+00:00",
+ "next_at": "2026-12-28T13:56:26.992055+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -907,6 +907,19 @@
    "s": "ofertas",
    "t": "2026-12-27T20:08:58.644216+00:00",
    "title": "Asmodee Dobble Impermeable Juego de Cartas de Observación y Velocidad",
+   "v": []
+  },
+  "B072DWQWJS": {
+   "c": "Despensa",
+   "d": 15,
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/619zvDSVqbL._AC_UL320_.jpg",
+   "m": 1673,
+   "op": 3.29,
+   "p": 2.8,
+   "s": "ofertas",
+   "t": "2026-12-28T13:31:42.497943+00:00",
+   "title": "House of Caramel Fudge De Vainilla 120 g",
    "v": []
   },
   "B073JZ5F8V": {
@@ -3954,19 +3967,6 @@
    "title": "Luces Arbol Navidad, 400 LED Impermeables 2Mx16 Hilos, 8 Modos con Temporizador, Luces Navidad Árbol para Decoración Navideña de Interior y Exterior, Blanco Cálido",
    "v": []
   },
-  "B0FFNDHNHB": {
-   "c": "Monitores",
-   "d": 28,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/91ehlCjxpTL._AC_UL320_.jpg",
-   "m": 1223,
-   "op": 949.0,
-   "p": 684.42,
-   "s": "busqueda",
-   "t": "2026-12-14T13:21:25.760228+00:00",
-   "title": "ASUS ROG Strix XG32UCWG - Monitor OLED Gaming 4K 165Hz de 32\"",
-   "v": []
-  },
   "B0FGX3PFNL": {
    "c": "Relojes",
    "d": 40,
@@ -5637,6 +5637,10 @@
    "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B01IT18LX4": {
+   "t": "2026-12-28T13:31:10.546388+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01MV3SVUZ": {
    "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5802,6 +5806,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 13
+  "n": 14
  }
 }
