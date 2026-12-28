@@ -6806,6 +6806,13 @@
     ]
    }
   },
+  "6977390120691": {
+   "a": "B0H8Y1Q94T",
+   "t": "2026-12-28T06:20:40.815542+00:00",
+   "title": "ECG HRV Pulsera Inteligente Mujer Hombre - Sin Pantalla Smartwatch Monitor Saludable 3ATM Impermeable Frecuencia Cardíaca SpO2 Sangre Presión Arterial Monitor S",
+   "v": 3,
+   "via": "nombre"
+  },
   "6977400140022": {
    "a": "",
    "t": "2026-11-19T13:35:35.066412+00:00",
@@ -9127,7 +9134,7 @@
    "pp_drop": 16,
    "pp_median": 632.95,
    "pp_price": 533.95,
-   "t": "2026-12-26T06:20:26.981920+00:00",
+   "t": "2026-12-28T06:20:40.815542+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10655,7 +10662,7 @@
    "pp_drop": 18,
    "pp_median": 333.95,
    "pp_price": 272.95,
-   "t": "2026-12-26T06:20:26.981920+00:00",
+   "t": "2026-12-28T06:20:40.815542+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11912,6 +11919,26 @@
      "WalkingPad Cinta de Correr Plegable, Cinta Caminar Passadeira con Manija para Oficina en el Hogar, P"
     ]
    }
+  },
+  "46239686412": {
+   "ahorro_vs_amazon": -202,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 79.99,
+   "amz_title": "ECG HRV Pulsera Inteligente Mujer Hombre - Sin Pantalla Smartwatch Monitor Saludable 3ATM Impermeable Frecuencia Cardíaca SpO2 Sangre Presión Arterial Monitor S",
+   "asin": "B0H8Y1Q94T",
+   "disponible": true,
+   "ean": "6977390120691",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 79.99 frente a 241.95",
+   "name": "Even Realities R1 Temperatura Cutánea Frecuencia Cardíaca SpO2 HRV Gris Bluetooth Anillo inteligente",
+   "pp_drop": 16,
+   "pp_median": 287.96,
+   "pp_price": 241.95,
+   "t": "2026-12-28T06:20:40.815542+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46239686422": {
    "ean": "6975377556242",
@@ -15818,14 +15845,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T06:05:24.110068+00:00",
+ "night_at": "2026-12-28T06:20:40.815542+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
   "no_esta": 28,
   "oferta_real": 25,
   "pvpr_inflado": 2,
   "sin_precio": 9
  },
- "updated": "2026-12-28T06:05:24.110068+00:00"
+ "updated": "2026-12-28T06:20:40.815542+00:00"
 }
