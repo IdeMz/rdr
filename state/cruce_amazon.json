@@ -363,6 +363,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0196388558254": {
+   "a": "B0FCXJWSZJ",
+   "t": "2026-12-28T04:50:48.940862+00:00",
+   "title": "Microsoft Surface Pro For Business - 11th Edition - Tablet - Snapdragon X Plus X1P-64-100 - Win 11 Pro - Qualcomm Adreno - 16 Gb Ram - 512 Gb Ssd - 3",
+   "v": 3,
+   "via": "ean"
+  },
   "0196388684168": {
    "a": "B0HKFGMNMV",
    "t": "2026-11-24T21:35:33.439110+00:00",
@@ -12869,7 +12876,7 @@
    "pp_drop": 36,
    "pp_median": 140.95,
    "pp_price": 89.95,
-   "t": "2026-12-26T04:35:22.532156+00:00",
+   "t": "2026-12-28T04:50:48.940862+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13451,11 +13458,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1335816 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1492604 bytes; 34 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-27T22:09:20.113045+00:00",
+   "t": "2026-12-28T04:50:48.940862+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14044,6 +14051,27 @@
    "t": "2026-12-23T15:13:47.785422+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599143194": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Microsoft Surface Pro For Business - 11th Edition - Tablet - Snapdragon X Plus X1P-64-100 - Win 11 Pro - Qualcomm Adreno - 16 Gb Ram - 512 Gb Ssd - 3",
+   "asin": "B0FCXJWSZJ",
+   "disponible": true,
+   "ean": "0196388558254",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Microsoft Surface Pro 11 Snapdragon X Plus 5G 16GB/512GB 13 pulgadas Táctil",
+   "pista": "997530 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 14,
+   "pp_median": 2176.95,
+   "pp_price": 1866.95,
+   "t": "2026-12-28T04:50:48.940862+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46599143206": {
    "ahorro_vs_amazon": 24,
@@ -15674,14 +15702,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T04:35:25.924945+00:00",
+ "night_at": "2026-12-28T04:50:48.940862+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
   "no_esta": 27,
   "oferta_real": 24,
   "pvpr_inflado": 2,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-28T04:35:25.924945+00:00"
+ "updated": "2026-12-28T04:50:48.940862+00:00"
 }
