@@ -9417,27 +9417,6 @@
     ]
    }
   },
-  "42813051057": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Xiaomi TV S Pro Mini LED 55, Smart TV, Dolby Vision, 4k QLED, 1700 nits",
-   "asin": "B0FNRFGSKY",
-   "disponible": true,
-   "ean": "6941948707597",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Xiaomi S Pro 2026 55 pulgadas 4K Mini LED 144Hz Dolby Vision HDR10+ Google TV",
-   "pista": "2255531 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 20,
-   "pp_median": 649.9,
-   "pp_price": 518.99,
-   "t": "2026-12-14T22:50:33.229774+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "42887633960": {
    "ean": "6978602500041",
    "lista": "candidates",
@@ -10027,33 +10006,6 @@
    "t": "2026-12-22T03:20:35.814931+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "45454760641": {
-   "ean": "8806097942566",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Samsung TQ50QN80H 50 pulgadas 4K Neo QLED 120Hz Tizen Smart TV",
-   "pp_drop": 17,
-   "pp_median": 749.0,
-   "pp_price": 619.0,
-   "t": "2026-12-14T23:35:23.764497+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA"
-    ],
-    "modelo": [
-     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
-     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA",
-     "Samsung TV Neo QLED QN73H 65\" 4K Smart TV con IA"
-    ],
-    "nombre": [
-     "Samsung TV Neo QLED QN73H 50\" 4K Smart TV con IA",
-     "Samsung TV Neo QLED QN80H 50\" 4K Smart TV con IA",
-     "Samsung TV Neo QLED QN73H 55\" 4K Smart TV con IA"
-    ]
-   }
   },
   "45463833390": {
    "ean": "4894947024740",
@@ -13382,26 +13334,6 @@
     ]
    }
   },
-  "46599141427": {
-   "ahorro_vs_amazon": 22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 573.18,
-   "amz_title": "Western Digital 8TB HGST Ultrastar DC HC320 HUS728T8TALE6L4 * Ent.",
-   "asin": "B0893P5JGN",
-   "disponible": true,
-   "ean": "0829686005181",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "22 % por debajo del habitual en Amazon (573.18)",
-   "name": "WD Ultrastar DC HC320 8TB Gris SATA III 3,5 pulgadas 7200rpm Disco duro",
-   "pp_drop": 18,
-   "pp_median": 544.95,
-   "pp_price": 445.95,
-   "t": "2026-12-14T23:20:31.910404+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599141529": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -13518,11 +13450,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "2124718 bytes; 39 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1312463 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-28T17:31:11.758944+00:00",
+   "t": "2026-12-28T23:35:26.957720+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14125,11 +14057,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Microsoft Surface Pro 11 Snapdragon X Plus 5G 16GB/512GB 13 pulgadas Táctil",
-   "pista": "1293148 bytes; 30 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "995920 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 14,
    "pp_median": 2176.95,
    "pp_price": 1866.95,
-   "t": "2026-12-28T17:31:11.758944+00:00",
+   "t": "2026-12-28T23:35:26.957720+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15802,7 +15734,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T22:05:28.491478+00:00",
+ "night_at": "2026-12-28T23:35:26.957720+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15811,5 +15743,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2026-12-28T22:05:28.491478+00:00"
+ "updated": "2026-12-28T23:35:26.957720+00:00"
 }
