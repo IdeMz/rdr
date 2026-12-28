@@ -9918,26 +9918,6 @@
    "v": 3,
    "veredicto": "dudoso"
   },
-  "45403212372": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 35.36,
-   "amz_title": "Baseus Eli Sport 1 Open-Ear TWS Earbuds bianco",
-   "asin": "B0CZ9D12MJ",
-   "disponible": true,
-   "ean": "6932172648268",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 48.94 en PowerPlanet, pero en Amazon suele estar a 35.36",
-   "name": "Auriculares Baseus Eli Sport 1 Blanco TWS Open-Ear Bluetooth 5.3",
-   "pp_drop": 33,
-   "pp_median": 48.94,
-   "pp_price": 32.95,
-   "t": "2026-12-14T02:50:36.277659+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "45403214460": {
    "ahorro_vs_amazon": 10,
    "amz_low30": null,
@@ -12254,11 +12234,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2157171 bytes; 16 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2071496 bytes; 16 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 293.95,
    "pp_price": 235.95,
-   "t": "2026-12-27T21:35:43.522182+00:00",
+   "t": "2026-12-28T03:50:28.361803+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15694,7 +15674,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T02:50:34.618931+00:00",
+ "night_at": "2026-12-28T03:50:28.361803+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
@@ -15703,5 +15683,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-28T02:50:34.618931+00:00"
+ "updated": "2026-12-28T03:50:28.361803+00:00"
 }
