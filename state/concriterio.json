@@ -56,7 +56,7 @@
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-26T21:31:06.326569+00:00",
   "Nutrición deportiva": "2026-12-27T08:31:09.714147+00:00",
-  "Oficina": "2026-12-26T11:01:21.739908+00:00",
+  "Oficina": "2026-12-28T19:45:55.860541+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-27T13:46:07.479281+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T19:45:02.589982+00:00",
+ "next_at": "2026-12-28T20:12:41.462425+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -114,6 +114,19 @@
    "s": "busqueda",
    "t": "2026-12-24T17:21:40.674276+00:00",
    "title": "STANLEY Sierra de arco con empuñadura de pistola 4 posiciones, 1-15-122",
+   "v": []
+  },
+  "B0006U0NVK": {
+   "c": "Oficina",
+   "d": 53,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/61WXkbQHDhL._AC_UY218_.jpg",
+   "m": 1685,
+   "op": 9.99,
+   "p": 4.7,
+   "s": "ofertas",
+   "t": "2026-12-28T19:46:57.606229+00:00",
+   "title": "Genie 540 - Calculadora con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado",
    "v": []
   },
   "B000C79HKU": {
@@ -5228,19 +5241,6 @@
    "title": "Cámara Digital 4K 64MP WiFi Autofocus Cámara Vlog, Pantalla Abatible 180°",
    "v": []
   },
-  "B0HNV8L14W": {
-   "c": "Colchones y almohadas",
-   "d": 26,
-   "e": "🛏️",
-   "img": "https://m.media-amazon.com/images/I/81NF0R5l9nL._AC_UY218_.jpg",
-   "m": 1231,
-   "op": 173.25,
-   "p": 127.49,
-   "s": "ofertas",
-   "t": "2026-12-14T19:16:22.655804+00:00",
-   "title": "VASAGLE Marco de Cama Individual, 90 x 190 cm, 4 Cajones, Metal, LED",
-   "v": []
-  },
   "B0HQ65DGH1": {
    "c": "Accesorios de coche",
    "d": 43,
@@ -5667,10 +5667,6 @@
    "t": "2026-12-28T13:31:10.546388+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01MV3SVUZ": {
-   "t": "2026-12-27T19:25:57.440783+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
@@ -5703,20 +5699,12 @@
    "t": "2026-12-27T20:05:41.100994+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CKJN4QKL": {
-   "t": "2026-12-27T19:25:57.440783+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CKQQRDNK": {
    "t": "2026-12-27T21:05:43.523588+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CKSS2M18": {
    "t": "2026-12-28T07:31:11.167724+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CYTFH5X8": {
-   "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D4F1JTMV": {
@@ -5776,15 +5764,15 @@
   }
  ],
  "store_skip": {
-  "pp:37600254899": "2026-12-27T16:31:04.027998+00:00",
+  "pp:37600254899": "2026-12-28T19:45:55.860541+00:00",
   "pp:45243451548": "2026-12-28T09:01:22.553932+00:00",
-  "pp:45912508731": "2026-12-27T16:31:04.027998+00:00",
+  "pp:45912508731": "2026-12-28T19:45:55.860541+00:00",
   "pp:46082385631": "2026-12-27T20:05:41.100994+00:00",
   "pp:46186024135": "2026-12-27T20:05:41.100994+00:00",
   "pp:46239685052": "2026-12-27T21:35:43.522182+00:00",
   "pp:46599140818": "2026-12-27T21:35:43.522182+00:00",
   "pp:46599141167": "2026-12-28T09:01:22.553932+00:00",
-  "pp:46599143206": "2026-12-27T16:31:04.027998+00:00",
+  "pp:46599143206": "2026-12-28T19:45:55.860541+00:00",
   "pp:46853995878": "2026-12-28T12:31:06.888357+00:00",
   "pp:46853995879": "2026-12-27T21:35:43.522182+00:00"
  },
@@ -5796,6 +5784,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 25
+  "n": 26
  }
 }
