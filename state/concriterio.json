@@ -38,7 +38,7 @@
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
   "Gatos": "2026-12-28T14:31:14.054204+00:00",
-  "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
+  "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-28T07:01:25.139305+00:00",
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
   "Iluminación": "2026-12-28T10:01:20.464467+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T16:56:20.655079+00:00",
+ "next_at": "2026-12-28T17:28:21.891440+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2211,19 +2211,6 @@
    "title": "Filtre Fontaine à Eau Chat, 6 Pièces Rechange pour 3L",
    "v": []
   },
-  "B0BD58BZ6F": {
-   "c": "Iluminación",
-   "d": 45,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71QuXJioJDL._AC_UL320_.jpg",
-   "m": null,
-   "op": 99.99,
-   "p": 54.99,
-   "s": "ofertas",
-   "t": "2026-12-14T16:46:18.460503+00:00",
-   "title": "Tapo L930-10 -Tiras LED Adhesivas Wi-Fi, 2x5M, RGBW Multicolor 1000 lúmenes",
-   "v": []
-  },
   "B0BFR6WDZG": {
    "c": "Perros",
    "d": 39,
@@ -2885,6 +2872,19 @@
    "s": "ofertas",
    "t": "2026-12-27T20:36:05.177364+00:00",
    "title": "shownicer Peluche de Rana y Gato de Peluche Kawaii, cojín de Peluche, Regalo para niños y niñas (50 cm, Gato Rana)",
+   "v": []
+  },
+  "B0CSHT3VN7": {
+   "c": "Grandes electrodomésticos",
+   "d": 10,
+   "e": "🧊",
+   "img": "https://m.media-amazon.com/images/I/51NQj+F8E7L._AC_UL320_.jpg",
+   "m": 1680,
+   "op": 549.0,
+   "p": 492.99,
+   "s": "busqueda",
+   "t": "2026-12-28T17:01:50.003407+00:00",
+   "title": "Samsung Frigorífico Combi No Frost 185.5cm 344L SpaceMax RB34C602DSA/EF",
    "v": []
   },
   "B0CVGZBYBQ": {
@@ -5691,6 +5691,10 @@
    "t": "2026-12-28T16:01:27.919126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0BQ1QX198": {
+   "t": "2026-12-28T17:01:17.270166+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BVZFVH7Y": {
    "t": "2026-12-28T08:31:06.351247+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5804,6 +5808,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 20
+  "n": 21
  }
 }
