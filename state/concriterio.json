@@ -33,7 +33,7 @@
   "Droguería": "2026-12-27T21:05:43.523588+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
-  "Fotografía": "2026-12-24T14:49:57.254974+00:00",
+  "Fotografía": "2026-12-28T19:15:54.253424+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T19:11:21.871488+00:00",
+ "next_at": "2026-12-28T19:45:02.589982+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4383,6 +4383,19 @@
    "title": "Bedsure Edredon Cama 150/180 Nordico - Relleno Nordico 240x260, Blanco",
    "v": []
   },
+  "B0FYDLMRWD": {
+   "c": "Fotografía",
+   "d": 40,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61fCB3mEQ+L._AC_UL320_.jpg",
+   "m": 1684,
+   "op": 14.99,
+   "p": 9.06,
+   "s": "ofertas",
+   "t": "2026-12-28T19:18:04.163140+00:00",
+   "title": "Palo Selfie y Trípode para Móvil, 170cm Tripe Telemovel Portátil con Mando a Distancia, Compatible con iPhone/Android",
+   "v": []
+  },
   "B0FYYGGYPZ": {
    "c": "Oficina",
    "d": 43,
@@ -5628,10 +5641,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B003OOFZIQ": {
    "t": "2026-12-28T11:01:22.587873+00:00",
@@ -5741,6 +5751,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B0CSYWWM3Z",
+   "c": "Fotografía",
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61T81hNnsiL._AC_UL320_.jpg",
+   "n": 451,
+   "op": 34.99,
+   "p": 24.64,
+   "r": 4.5,
+   "t": "2026-12-28T19:15:54.253424+00:00",
+   "title": "Soporte para Proyector Trípode Ajustable con Bandeja Plegable"
+  },
+  {
    "a": "B00P2KG8G8",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5751,18 +5773,6 @@
    "r": 4.3,
    "t": "2026-12-28T18:01:22.556319+00:00",
    "title": "Klarstein Microondas con grill Fine Dinesty, 23 L, 800 W, estilo retro"
-  },
-  {
-   "a": "B08MQBKVD6",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/71gEpsT4eWL._AC_UL320_.jpg",
-   "n": 2900,
-   "op": 22.0,
-   "p": 13.82,
-   "r": 4.6,
-   "t": "2026-12-28T16:01:27.919126+00:00",
-   "title": "Digital F-91W-1YEG"
   }
  ],
  "store_skip": {
@@ -5786,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 24
+  "n": 25
  }
 }
