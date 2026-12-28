@@ -68,7 +68,7 @@
   "Proyectores": "2026-12-28T13:01:19.223259+00:00",
   "Pádel y raqueta": "2026-12-27T15:45:49.989058+00:00",
   "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
-  "Relojes": "2026-12-25T14:55:40.769665+00:00",
+  "Relojes": "2026-12-28T16:01:27.919126+00:00",
   "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
   "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
   "Ropa deportiva": "2026-12-28T07:31:11.167724+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T15:59:05.503519+00:00",
+ "next_at": "2026-12-28T16:30:29.013082+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2601,19 +2601,6 @@
    "title": "Amazon Kindle Paperwhite (modelo de 2024), 16 GB, Negro | Pantalla de 7\" sin reflejos, Semanas de autonomía, Sin publicidad",
    "v": []
   },
-  "B0CHWL7B11": {
-   "c": "Aspiradoras",
-   "d": 41,
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/611E-Ag8qSL._AC_UL320_.jpg",
-   "m": null,
-   "op": 179.99,
-   "p": 106.99,
-   "s": "busqueda",
-   "t": "2026-12-14T15:47:20.847186+00:00",
-   "title": "Levoit LVAC200 Aspiradora sin Cable, Anti-Enredos, 4 en 1, Ligero, Blanco",
-   "v": []
-  },
   "B0CHYB46QW": {
    "c": "Salud",
    "d": 28,
@@ -3015,6 +3002,19 @@
    "s": "ambas",
    "t": "2026-12-15T13:06:06.315180+00:00",
    "title": "Fairy Original TodoEn1 Cápsulas Lavavajillas Máquina Limón, 5x29 Cápsulas",
+   "v": []
+  },
+  "B0CZHN4KKF": {
+   "c": "Relojes",
+   "d": 40,
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/71VxpShJ19L._AC_UL320_.jpg",
+   "m": 1678,
+   "op": 18.99,
+   "p": 11.36,
+   "s": "ofertas",
+   "t": "2026-12-28T16:02:08.086479+00:00",
+   "title": "Reloj Digital Infantil para Niños y Niñas 5-16 Años con Alarma",
    "v": []
   },
   "B0CZPMXGSH": {
@@ -5674,6 +5674,10 @@
    "t": "2026-12-28T12:31:06.888357+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09L196XFD": {
+   "t": "2026-12-28T16:01:27.919126+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BVZFVH7Y": {
    "t": "2026-12-28T08:31:06.351247+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5706,16 +5710,8 @@
    "t": "2026-12-27T21:05:43.523588+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0DSJXHPV8": {
-   "t": "2026-12-27T15:45:49.989058+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0F979GZ8B": {
    "t": "2026-12-27T20:05:41.100994+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FSDRLRZC": {
-   "t": "2026-12-27T15:45:49.989058+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GHKWY3KT": {
@@ -5737,6 +5733,18 @@
  },
  "renew_day": "2026-12-28",
  "reserve": [
+  {
+   "a": "B08MQBKVD6",
+   "c": "Relojes",
+   "e": "🕰️",
+   "img": "https://m.media-amazon.com/images/I/71gEpsT4eWL._AC_UL320_.jpg",
+   "n": 2900,
+   "op": 22.0,
+   "p": 13.82,
+   "r": 4.6,
+   "t": "2026-12-28T16:01:27.919126+00:00",
+   "title": "Digital F-91W-1YEG"
+  },
   {
    "a": "B0196S5A5G",
    "c": "Suplementos",
@@ -5783,6 +5791,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 18
+  "n": 19
  }
 }
