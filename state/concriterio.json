@@ -65,7 +65,7 @@
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-27T21:05:43.523588+00:00",
-  "Proyectores": "2026-12-26T09:01:16.401834+00:00",
+  "Proyectores": "2026-12-28T13:01:19.223259+00:00",
   "Pádel y raqueta": "2026-12-27T15:45:49.989058+00:00",
   "Redes y wifi": "2026-12-27T13:46:07.479281+00:00",
   "Relojes": "2026-12-25T14:55:40.769665+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T12:58:22.918929+00:00",
+ "next_at": "2026-12-28T13:28:09.960967+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2874,19 +2874,6 @@
    "title": "Team Butterfly - Raqueta de ping pong profesional para principiantes y avanzados con autorización ITTF para competiciones",
    "v": []
   },
-  "B0CS3FD17C": {
-   "c": "Redes y wifi",
-   "d": 32,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/71W+5CRTwNL._AC_UL320_.jpg",
-   "m": 1222,
-   "op": 65.99,
-   "p": 44.99,
-   "s": "ambas",
-   "t": "2026-12-14T12:51:21.539344+00:00",
-   "title": "TP-Link TL-MR110 - Router 4G LTE SIM, WiFi 4 300 Mbps, 2 Puertos Ethernet",
-   "v": []
-  },
   "B0CSFT36D4": {
    "c": "Juguetes",
    "d": 32,
@@ -3341,6 +3328,19 @@
    "s": "ofertas",
    "t": "2026-12-27T18:48:03.329296+00:00",
    "title": "Black+Decker BXHB600E Batidora de Mano 600W, Compacta, Vaso Medidor 500 ml",
+   "v": []
+  },
+  "B0DHG8XRVV": {
+   "c": "Proyectores",
+   "d": 40,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71IzYa2D9iL._AC_UL320_.jpg",
+   "m": 1672,
+   "op": 99.99,
+   "p": 59.99,
+   "s": "busqueda",
+   "t": "2026-12-28T13:01:51.889920+00:00",
+   "title": "Proyector Portátil 2026 Upgraded 1920x1080P 4K Supote WiFi 6 Bluetooth 5.4",
    "v": []
   },
   "B0DHK6KBGH": {
@@ -5725,10 +5725,6 @@
    "t": "2026-12-27T15:45:49.989058+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0FZD6VSDY": {
-   "t": "2026-12-27T12:46:12.643926+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GHKWY3KT": {
    "t": "2026-12-28T10:31:11.460337+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5806,6 +5802,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 12
+  "n": 13
  }
 }
