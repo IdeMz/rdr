@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-27T13:46:07.479281+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
-  "Pequeño electrodoméstico": "2026-12-26T16:01:20.726415+00:00",
+  "Pequeño electrodoméstico": "2026-12-28T18:01:22.556319+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
   "Periféricos": "2026-12-23T15:13:47.785422+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T17:56:37.795927+00:00",
+ "next_at": "2026-12-28T18:30:45.828729+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2328,6 +2328,19 @@
    "title": "Cecotec Horno de sobremesa Bake&Toast 4600 Black Gyro, 46 L, 2000 W, 12 funciones combinables de calor, Incluye rustidor giratorio, bandeja recogemigas.",
    "v": []
   },
+  "B0BQ13YSVT": {
+   "c": "Pequeño electrodoméstico",
+   "d": 22,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/51nfBSIY8eL._AC_UL320_.jpg",
+   "m": 1682,
+   "op": 42.2,
+   "p": 32.9,
+   "s": "ambas",
+   "t": "2026-12-28T18:01:58.284719+00:00",
+   "title": "Cecotec Horno de sobremesa Bake&Toast 1090 Black, 10 L, 1000 W, Temporizador 60min, Temperatura regulable hasta 230ºC, bandeja para hornear, parrilla y una asa con pinzas",
+   "v": []
+  },
   "B0BQJVKVQR": {
    "c": "Cámaras de seguridad",
    "d": 37,
@@ -4552,19 +4565,6 @@
    "title": "Samsung Galaxy A57 5G, 256GB, Móvil Fino con IA, 8GB, Gran Angular 50MP, Autonomía 2 Días, Batería 5000mAh, IP68, Garantía del Fabricante 3 Años + 1 Año Extra, Color Azul Oscuro (Versión Española)",
    "v": []
   },
-  "B0GQL9JZS7": {
-   "c": "Smartwatch",
-   "d": 32,
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/61Axxs+8H4L._AC_UL320_.jpg",
-   "m": 1228,
-   "op": 109.99,
-   "p": 74.3,
-   "s": "busqueda",
-   "t": "2026-12-14T17:46:20.632256+00:00",
-   "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
-   "v": []
-  },
   "B0GQZMFZ3J": {
    "c": "Cámaras de seguridad",
    "d": 37,
@@ -5751,6 +5751,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B00P2KG8G8",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61s6AqJo6PL._AC_UY218_.jpg",
+   "n": 327,
+   "op": 157.99,
+   "p": 127.05,
+   "r": 4.3,
+   "t": "2026-12-28T18:01:22.556319+00:00",
+   "title": "Klarstein Microondas con grill Fine Dinesty, 23 L, 800 W, estilo retro"
+  },
+  {
    "a": "B08MQBKVD6",
    "c": "Relojes",
    "e": "🕰️",
@@ -5773,18 +5785,6 @@
    "r": 4.5,
    "t": "2026-12-28T15:31:07.172253+00:00",
    "title": "Magnesio Marino | Vitamina B6 | 120 Cápsulas Veganas"
-  },
-  {
-   "a": "B0FGXNMDJ4",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/81atIldvabL._AC_UL320_.jpg",
-   "n": 340,
-   "op": 189.99,
-   "p": 153.42,
-   "r": 4.4,
-   "t": "2026-12-28T15:01:20.661201+00:00",
-   "title": "BonVache Zapatero de Ratán, 4 Puertas, 120x24x95,5 cm, Fondo Reducido"
   }
  ],
  "store_skip": {
@@ -5808,6 +5808,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 22
+  "n": 23
  }
 }
