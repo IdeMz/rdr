@@ -9777,22 +9777,22 @@
    "veredicto": "dudoso"
   },
   "45368123356": {
-   "ahorro_vs_amazon": -1,
+   "ahorro_vs_amazon": -2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 449.0,
+   "amz_price": 443.57,
    "amz_title": "SANDISK Extreme Portable SSD 2 TB, velocidades de Lectura hasta 2000MB/s",
    "asin": "B0GMX4CN7X",
    "disponible": true,
    "ean": "0619659223199",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 449.00 frente a 453.96",
+   "motivo": "Amazon 443.57 frente a 453.96",
    "name": "SanDisk Extreme Portable V3 2TB USB 3.2 Gen 2x2 2000MB/s IP65 SSD externo",
    "pp_drop": 21,
    "pp_median": 573.95,
    "pp_price": 453.96,
-   "t": "2026-12-26T01:05:27.028783+00:00",
+   "t": "2026-12-28T01:20:28.431648+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15741,7 +15741,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T00:50:27.551188+00:00",
+ "night_at": "2026-12-28T01:20:28.431648+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
@@ -15750,5 +15750,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 9
  },
- "updated": "2026-12-28T00:50:27.551188+00:00"
+ "updated": "2026-12-28T01:20:28.431648+00:00"
 }
