@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-28T10:31:11.460337+00:00",
   "Audio y hi-fi": "2026-12-27T13:15:52.706040+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
-  "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
+  "Barras de sonido": "2026-12-28T14:01:16.987432+00:00",
   "Baño": "2026-12-26T14:05:45.727079+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T13:56:26.992055+00:00",
+ "next_at": "2026-12-28T14:26:24.983165+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2131,19 +2131,6 @@
    "s": "ofertas",
    "t": "2026-12-27T19:26:44.024712+00:00",
    "title": "Zapatillas para Correr Deportivas Running Hombre Bambas Sneakers",
-   "v": []
-  },
-  "B09YYJWG4J": {
-   "c": "Afeitado y depilación",
-   "d": 50,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/71TEQAKTF-L._AC_UL320_.jpg",
-   "m": 1224,
-   "op": 14.99,
-   "p": 7.53,
-   "s": "ambas",
-   "t": "2026-12-14T13:51:26.284427+00:00",
-   "title": "Gillette Blue II Máquinilla de Afeitar Desechable para Hombre, Pack de 40",
    "v": []
   },
   "B09ZQF5GZW": {
@@ -5033,6 +5020,19 @@
    "title": "De'Longhi Classic - Cafetera Espresso Manual con Espumador Manual Gris",
    "v": []
   },
+  "B0HC7JV5DX": {
+   "c": "Barras de sonido",
+   "d": 20,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/61CL3jnC1DL._AC_UL320_.jpg",
+   "m": 1674,
+   "op": 299.95,
+   "p": 239.99,
+   "s": "ambas",
+   "t": "2026-12-28T14:01:43.740660+00:00",
+   "title": "Bose Altavoz para TV (2.ª generación) - Barra de Sonido compacta con Bluetooth y conexión HDMI-ARC, diálogos nítidos, Dolby Atmos, Graves Profundos, Mando para una configuración Sencilla, Negro",
+   "v": []
+  },
   "B0HCBBP23C": {
    "c": "Barras de sonido",
    "d": 39,
@@ -5649,10 +5649,6 @@
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
-  "B07DWJVNX2": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
@@ -5689,16 +5685,8 @@
    "t": "2026-12-27T19:25:57.440783+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0D1YLLK2B": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D4F1JTMV": {
    "t": "2026-12-28T12:31:06.888357+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DHV4CXYR": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DQLD2RZ2": {
@@ -5709,20 +5697,8 @@
    "t": "2026-12-27T15:45:49.989058+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F34F9F5V": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F63SFMPP": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0F979GZ8B": {
    "t": "2026-12-27T20:05:41.100994+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0FF8YW1CJ": {
-   "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0FSDRLRZC": {
@@ -5806,6 +5782,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 14
+  "n": 15
  }
 }
