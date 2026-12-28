@@ -11134,25 +11134,24 @@
    "veredicto": "oferta_real"
   },
   "46146890828": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -404,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 42.09,
    "amz_title": "Razer BlackWidow V4 X - Edición Fortnite Teclado mecánico para Juegos con RGB (interruptores Amarillos, 6 Teclas Macro dedicadas, Teclas ABS de Doble Disparo) Q",
    "asin": "B0D31XQVRS",
    "disponible": true,
    "ean": "8887910072943",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 42.09 frente a 211.96",
    "name": "Razer BlackWidow V4 X Pokémon Kanto Starters Edition QWERTY US Negro mecánico RGB Teclado gaming",
-   "pista": "1482570 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 381.95,
    "pp_price": 211.96,
-   "t": "2026-12-28T05:10:32.390724+00:00",
+   "t": "2026-12-28T11:31:04.961063+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "46146891207": {
    "ean": "5055387669666",
@@ -15847,12 +15846,12 @@
  },
  "night_at": "2026-12-28T06:50:28.486638+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 28,
   "oferta_real": 25,
   "pvpr_inflado": 2,
-  "sin_precio": 9
+  "sin_precio": 8
  },
- "updated": "2026-12-28T11:01:22.587873+00:00"
+ "updated": "2026-12-28T11:31:04.961063+00:00"
 }

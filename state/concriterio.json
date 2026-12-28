@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-27T09:31:04.923261+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
-  "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
+  "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
   "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T11:26:57.833510+00:00",
+ "next_at": "2026-12-28T11:56:25.242681+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -283,19 +283,6 @@
    "s": "ofertas",
    "t": "2026-12-19T13:02:14.636154+00:00",
    "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
-   "v": []
-  },
-  "B0057ED9AM": {
-   "c": "Nutrición deportiva",
-   "d": 30,
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/61rwcZl7qrL._AC_UL320_.jpg",
-   "m": 1219,
-   "op": 29.9,
-   "p": 20.93,
-   "s": "ofertas",
-   "t": "2026-12-14T11:21:16.294425+00:00",
-   "title": "ESN Creatina Monohidrato Ultrapura, 500 g, 142 porciones",
    "v": []
   },
   "B005VPR688": {
@@ -4552,6 +4539,19 @@
    "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
    "v": []
   },
+  "B0GQZMFZ3J": {
+   "c": "Cámaras de seguridad",
+   "d": 37,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/61QCzJcfTYL._AC_UL320_.jpg",
+   "m": 1669,
+   "op": 17.99,
+   "p": 11.39,
+   "s": "busqueda",
+   "t": "2026-12-28T11:31:43.391271+00:00",
+   "title": "WOLFANG Cámara Vigilancia WiFi Interior 1080P, Cámara de Seguridad Interior con Visión Nocturna, Detección de Movimiento, Audio Bidireccional, Compatible con Alexa & Google Home, Solo WiFi 2,4 GHz",
+   "v": []
+  },
   "B0GR9JWH4T": {
    "c": "Televisores",
    "d": 39,
@@ -5739,6 +5739,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B09NX7BW16",
+   "c": "Cámaras de seguridad",
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/51t23W8SafL._AC_UY218_.jpg",
+   "n": 908,
+   "op": 94.99,
+   "p": 79.99,
+   "r": 4.4,
+   "t": "2026-12-28T11:31:04.961063+00:00",
+   "title": "Reolink 4K 8MP Camara Vigilancia Exterior PoE, Acceso Remoto RLC-810A Negra"
+  },
+  {
    "a": "B00ET2LU2M",
    "c": "Impresoras",
    "e": "🖨️",
@@ -5786,6 +5798,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 9
+  "n": 10
  }
 }
