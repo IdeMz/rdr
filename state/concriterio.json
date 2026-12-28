@@ -82,12 +82,12 @@
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-27T19:25:57.440783+00:00",
-  "eReaders": "2026-12-27T12:46:12.643926+00:00"
+  "eReaders": "2026-12-28T18:31:08.133277+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T18:30:45.828729+00:00",
+ "next_at": "2026-12-28T18:58:38.447876+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4422,6 +4422,19 @@
    "title": "Monster High x Wednesday Addams Muñeca en vestido negro",
    "v": []
   },
+  "B0G4SM81G1": {
+   "c": "eReaders",
+   "d": 20,
+   "e": "📖",
+   "img": "https://m.media-amazon.com/images/I/61JmwSWnB4L._AC_UY218_.jpg",
+   "m": 1683,
+   "op": 154.99,
+   "p": 124.0,
+   "s": "ofertas",
+   "t": "2026-12-28T18:33:10.544759+00:00",
+   "title": "Amazon Kindle (última generación), Pantalla de 6\", 16 GB, Morado Ube | Ahora más fino, ligero y rápido, Con publicidad",
+   "v": []
+  },
   "B0G4W7Q1F3": {
    "c": "Oficina",
    "d": 25,
@@ -5031,19 +5044,6 @@
    "s": "ambas",
    "t": "2026-12-18T19:18:42.849254+00:00",
    "title": "Guantes Termicos Mujer 100% Lana Tactiles Invierno Espesado Doble Forro",
-   "v": []
-  },
-  "B0HBD524RW": {
-   "c": "Cafeteras",
-   "d": 34,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/61JrfV2cdBL._AC_UL320_.jpg",
-   "m": 1229,
-   "op": 149.9,
-   "p": 99.52,
-   "s": "ambas",
-   "t": "2026-12-14T18:16:18.954881+00:00",
-   "title": "De'Longhi Classic - Cafetera Espresso Manual con Espumador Manual Gris",
    "v": []
   },
   "B0HC7JV5DX": {
@@ -5773,18 +5773,6 @@
    "r": 4.6,
    "t": "2026-12-28T16:01:27.919126+00:00",
    "title": "Digital F-91W-1YEG"
-  },
-  {
-   "a": "B0196S5A5G",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61Nh83+nX7L._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 16.99,
-   "p": 12.99,
-   "r": 4.5,
-   "t": "2026-12-28T15:31:07.172253+00:00",
-   "title": "Magnesio Marino | Vitamina B6 | 120 Cápsulas Veganas"
   }
  ],
  "store_skip": {
@@ -5808,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 23
+  "n": 24
  }
 }
