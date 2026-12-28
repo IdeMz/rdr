@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
   "Herramientas": "2026-12-28T07:01:25.139305+00:00",
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
-  "Iluminación": "2026-12-24T17:51:01.569314+00:00",
+  "Iluminación": "2026-12-28T10:01:20.464467+00:00",
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
   "Instrumentos musicales": "2026-12-27T12:17:30.579213+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T09:59:40.849965+00:00",
+ "next_at": "2026-12-28T10:29:23.795573+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1379,6 +1379,19 @@
    "title": "Chaqueta militar de algodón tipo cargo, combate británico, táctica, bombardero polar, invierno, para invierno, informal",
    "v": []
   },
+  "B07ZCY9XZ9": {
+   "c": "Iluminación",
+   "d": 25,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/41hkXRPrNIL._AC_UL320_.jpg",
+   "m": 1666,
+   "op": 26.16,
+   "p": 19.6,
+   "s": "ambas",
+   "t": "2026-12-28T10:01:45.234151+00:00",
+   "title": "Lámpara Escritorio LED, Flexo de Escritorio (Cuidado Ocular, Puerto USB, 5 Modos,10 Niveles de Brillo,Temporizador de 30/60min, Función de Memoria)",
+   "v": []
+  },
   "B07ZHNJN7Z": {
    "c": "Cuidado del cabello",
    "d": 45,
@@ -2456,19 +2469,6 @@
    "s": "busqueda",
    "t": "2026-12-25T21:16:43.857441+00:00",
    "title": "Garmin Edge 540, Compact GPS Cycling Computer with Button Controls, Targeted Adaptive Coaching, Advanced Navigation and More",
-   "v": []
-  },
-  "B0C3HCD34R": {
-   "c": "Auriculares",
-   "d": 40,
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/61+2Wr079NL._AC_UL320_.jpg",
-   "m": 1215,
-   "op": 49.99,
-   "p": 29.99,
-   "s": "busqueda",
-   "t": "2026-12-14T09:31:36.686164+00:00",
-   "title": "soundcore Q20i de Anker Cascos Bluetooth con ANC Híbrida, Hi-Res, 40H",
    "v": []
   },
   "B0C61T595H": {
@@ -5799,6 +5799,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 6
+  "n": 7
  }
 }
