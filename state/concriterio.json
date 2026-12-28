@@ -39,7 +39,7 @@
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
   "Gatos": "2026-12-27T07:31:09.545550+00:00",
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
-  "Herramientas": "2026-12-26T09:31:25.518343+00:00",
+  "Herramientas": "2026-12-28T07:01:25.139305+00:00",
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
   "Iluminación": "2026-12-24T17:51:01.569314+00:00",
   "Impresoras": "2026-12-25T20:16:38.000397+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-27T22:01:21.929680+00:00",
+ "next_at": "2026-12-28T07:29:19.902543+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -114,6 +114,19 @@
    "s": "busqueda",
    "t": "2026-12-24T17:21:40.674276+00:00",
    "title": "STANLEY Sierra de arco con empuñadura de pistola 4 posiciones, 1-15-122",
+   "v": []
+  },
+  "B000C79HKU": {
+   "c": "Herramientas",
+   "d": 44,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61bFoliug4L._AC_UL320_.jpg",
+   "m": 1660,
+   "op": 12.78,
+   "p": 7.2,
+   "s": "ofertas",
+   "t": "2026-12-28T07:01:59.707041+00:00",
+   "title": "IRWIN 10503533 - Serrucho para planchas/chapas de madera, 13 pulgadas/325 mm",
    "v": []
   },
   "B000CCZ7ZE": {
@@ -5708,43 +5721,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-27",
+ "renew_day": "2026-12-28",
  "reserve": [
   {
-   "a": "B01MU5B01J",
-   "c": "Droguería",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/71I19juUP5L._AC_UL320_.jpg",
-   "n": 1500,
-   "op": 10.74,
-   "p": 8.49,
-   "r": 4.5,
-   "t": "2026-12-27T21:05:43.523588+00:00",
-   "title": "Finish Power Gel lavavajillas, 76 lavados, Limipeza Eficaz"
-  },
-  {
-   "a": "B01LXPWCHE",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71N57c0sPFL._AC_UL320_.jpg",
-   "n": 998,
-   "op": 20.99,
-   "p": 14.69,
-   "r": 4.5,
-   "t": "2026-12-27T20:05:41.100994+00:00",
-   "title": "Asmodee Time's Up! Party Amarillo"
-  },
-  {
-   "a": "B099273CX3",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/615JTgD8dpL._AC_UY218_.jpg",
-   "n": 3800,
-   "op": 82.99,
-   "p": 67.6,
-   "r": 4.4,
-   "t": "2026-12-27T18:45:52.495355+00:00",
-   "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1300W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades"
+   "a": "B0853SGR52",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/815DJoZ2ZTL._AC_UL320_.jpg",
+   "n": 2200,
+   "op": 69.95,
+   "p": 50.89,
+   "r": 4.6,
+   "t": "2026-12-28T07:01:25.139305+00:00",
+   "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo"
   }
  ],
  "store_skip": {
@@ -5767,7 +5756,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-27",
-  "n": 28
+  "day": "2026-12-28",
+  "n": 1
  }
 }
