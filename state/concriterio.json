@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
-  "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
+  "Mochilas y maletas": "2026-12-28T20:15:57.699513+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-26T21:31:06.326569+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T20:12:41.462425+00:00",
+ "next_at": "2026-12-28T20:42:05.425816+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3941,6 +3941,19 @@
    "title": "Amazon Kindle Scribe Colorsoft (última generación), 32 GB, Grafito | Pantalla a color de 11\" similar al papel, Fino, ligero y rápido, Luz frontal, Escribe en cuadernos, documentos y libros",
    "v": []
   },
+  "B0FCSDMX49": {
+   "c": "Mochilas y maletas",
+   "d": 53,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/61B0YbSLP5L._AC_UL320_.jpg",
+   "m": 1686,
+   "op": 19.99,
+   "p": 9.49,
+   "s": "ofertas",
+   "t": "2026-12-28T20:16:33.948784+00:00",
+   "title": "Mochilas Escolares Adolescentes Mujer Mochilas Universitarias Mochilas Escolares Chica Mochila Instituto Ligera Mochilas Colegio Impermeable Mochilas Tipo Casual para Mujer Niñas",
+   "v": []
+  },
   "B0FDKRQ6GL": {
    "c": "Iluminación",
    "d": 32,
@@ -5695,10 +5708,6 @@
    "t": "2026-12-28T08:31:06.351247+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CBNR2ML6": {
-   "t": "2026-12-27T20:05:41.100994+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CKQQRDNK": {
    "t": "2026-12-27T21:05:43.523588+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5713,10 +5722,6 @@
   },
   "B0DQLD2RZ2": {
    "t": "2026-12-27T21:05:43.523588+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F979GZ8B": {
-   "t": "2026-12-27T20:05:41.100994+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GHKWY3KT": {
@@ -5738,6 +5743,18 @@
  },
  "renew_day": "2026-12-28",
  "reserve": [
+  {
+   "a": "B0CZLP3F2N",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71MNrPbhfgL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 28.0,
+   "p": 15.95,
+   "r": 4.7,
+   "t": "2026-12-28T20:15:57.699513+00:00",
+   "title": "Unisex adulto Classic Three Stripes Back To School Backpack, Black/White, One Size"
+  },
   {
    "a": "B0CSYWWM3Z",
    "c": "Fotografía",
@@ -5767,8 +5784,8 @@
   "pp:37600254899": "2026-12-28T19:45:55.860541+00:00",
   "pp:45243451548": "2026-12-28T09:01:22.553932+00:00",
   "pp:45912508731": "2026-12-28T19:45:55.860541+00:00",
-  "pp:46082385631": "2026-12-27T20:05:41.100994+00:00",
-  "pp:46186024135": "2026-12-27T20:05:41.100994+00:00",
+  "pp:46082385631": "2026-12-28T20:15:57.699513+00:00",
+  "pp:46186024135": "2026-12-28T20:15:57.699513+00:00",
   "pp:46239685052": "2026-12-27T21:35:43.522182+00:00",
   "pp:46599140818": "2026-12-27T21:35:43.522182+00:00",
   "pp:46599141167": "2026-12-28T09:01:22.553932+00:00",
@@ -5784,6 +5801,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 26
+  "n": 27
  }
 }
