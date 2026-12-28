@@ -62,7 +62,7 @@
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-28T18:01:22.556319+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
-  "Periféricos": "2026-12-23T15:13:47.785422+00:00",
+  "Periféricos": "2026-12-28T21:15:55.593824+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-27T21:05:43.523588+00:00",
   "Proyectores": "2026-12-28T13:01:19.223259+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T21:12:45.718848+00:00",
+ "next_at": "2026-12-28T21:42:26.164882+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1285,6 +1285,19 @@
    "s": "ofertas",
    "t": "2026-12-25T13:06:32.194008+00:00",
    "title": "BLOOMWIN Guirnaldas Cortina Luces USB 1.5m Cadena Luces de Navidad Ventana",
+   "v": []
+  },
+  "B07W6HCFYX": {
+   "c": "Periféricos",
+   "d": 51,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/51MV3ECR-RL._AC_UL320_.jpg",
+   "m": 1688,
+   "op": 22.99,
+   "p": 11.35,
+   "s": "ofertas",
+   "t": "2026-12-28T21:16:27.364249+00:00",
+   "title": "Logitech M240 Silencioso Bluetooth Ratón, inalámbrico, Compacto",
    "v": []
   },
   "B07X56BRZV": {
@@ -4513,19 +4526,6 @@
    "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB",
    "v": []
   },
-  "B0GCFH4M8Q": {
-   "c": "Limpieza del hogar",
-   "d": 30,
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/51TgRBO9xCL._AC_UL320_.jpg",
-   "m": 1233,
-   "op": 699.0,
-   "p": 489.76,
-   "s": "ofertas",
-   "t": "2026-12-14T20:46:19.076611+00:00",
-   "title": "ECOVACS WINBOT W3 OMNI Robot Limpiacristales con Estación Multifunción, Autolavado de Mopa, Limpieza Inteligente de Bordes, Atomizador Triple, Control vía App, Protección de 12 Fases",
-   "v": []
-  },
   "B0GCZPCMT4": {
    "c": "Afeitado y depilación",
    "d": 50,
@@ -5716,20 +5716,12 @@
    "t": "2026-12-28T08:31:06.351247+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CKQQRDNK": {
-   "t": "2026-12-27T21:05:43.523588+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0CKSS2M18": {
    "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0D4F1JTMV": {
    "t": "2026-12-28T12:31:06.888357+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DQLD2RZ2": {
-   "t": "2026-12-27T21:05:43.523588+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GHKWY3KT": {
@@ -5751,6 +5743,18 @@
  },
  "renew_day": "2026-12-28",
  "reserve": [
+  {
+   "a": "B07W7KMK4W",
+   "c": "Periféricos",
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/61Rqvrdp61L._AC_UL320_.jpg",
+   "n": 510,
+   "op": 69.99,
+   "p": 37.99,
+   "r": 4.6,
+   "t": "2026-12-28T21:15:55.593824+00:00",
+   "title": "Logitech G G413 TKL SE Teclado Mecánico Gaming"
+  },
   {
    "a": "B0CZLP3F2N",
    "c": "Mochilas y maletas",
@@ -5774,18 +5778,6 @@
    "r": 4.5,
    "t": "2026-12-28T19:15:54.253424+00:00",
    "title": "Soporte para Proyector Trípode Ajustable con Bandeja Plegable"
-  },
-  {
-   "a": "B00P2KG8G8",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61s6AqJo6PL._AC_UY218_.jpg",
-   "n": 327,
-   "op": 157.99,
-   "p": 127.05,
-   "r": 4.3,
-   "t": "2026-12-28T18:01:22.556319+00:00",
-   "title": "Klarstein Microondas con grill Fine Dinesty, 23 L, 800 W, estilo retro"
   }
  ],
  "store_skip": {
@@ -5809,6 +5801,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 28
+  "n": 29
  }
 }
