@@ -13,7 +13,7 @@
   "Baño": "2026-12-26T14:05:45.727079+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
-  "Bricolaje": "2026-12-25T20:01:33.558358+00:00",
+  "Bricolaje": "2026-12-28T20:46:07.083237+00:00",
   "Cafeteras": "2026-12-27T18:01:13.525590+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T20:42:05.425816+00:00",
+ "next_at": "2026-12-28T21:12:45.718848+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -556,6 +556,19 @@
    "s": "ambas",
    "t": "2026-12-27T09:31:29.964511+00:00",
    "title": "L'Oréal Paris Revitalift Filler Crema Hidratante con Ácido Hialurónico 50ml",
+   "v": []
+  },
+  "B00XGPVQRC": {
+   "c": "Bricolaje",
+   "d": 24,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/81AzuGup34L._AC_UL320_.jpg",
+   "m": 1687,
+   "op": 46.23,
+   "p": 35.09,
+   "s": "ofertas",
+   "t": "2026-12-28T20:46:45.412519+00:00",
+   "title": "BGS 7071 | Juego de puntas combinadas | 40 piezas",
    "v": []
   },
   "B00XUARRLW": {
@@ -1949,19 +1962,6 @@
    "s": "ofertas",
    "t": "2026-12-19T16:51:52.157948+00:00",
    "title": "elago Soporte de Pared para Mando Apple TV Siri Remote 4.ª/3.ª/2.ª/1.ª Gen.",
-   "v": []
-  },
-  "B09BN1ZTVN": {
-   "c": "Relojes",
-   "d": 31,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/51OBfDQPbyL._AC_UL320_.jpg",
-   "m": 1232,
-   "op": 142.43,
-   "p": 97.99,
-   "s": "ofertas",
-   "t": "2026-12-14T20:16:46.798601+00:00",
-   "title": "Reloj Analógico de Cuarzo Multifunción para Mujer con Correa de Acero Inoxidable",
    "v": []
   },
   "B09BNRS15Q": {
@@ -5676,6 +5676,10 @@
    "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B013ERL6KS": {
+   "t": "2026-12-28T20:46:07.083237+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B01IT18LX4": {
    "t": "2026-12-28T13:31:10.546388+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5683,6 +5687,10 @@
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
+  },
+  "B07B9FRR6Z": {
+   "t": "2026-12-28T20:46:07.083237+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
@@ -5801,6 +5809,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 27
+  "n": 28
  }
 }
