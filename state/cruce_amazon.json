@@ -9037,22 +9037,22 @@
    "veredicto": "oferta_real"
   },
   "37600254899": {
-   "ahorro_vs_amazon": 13,
+   "ahorro_vs_amazon": 10,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 41.38,
+   "amz_price": 39.75,
    "amz_title": "Placa Base ASUS Prime H610M-E LGA 1700 H610",
    "asin": "B0C9YNBCCC",
    "disponible": true,
    "ean": "4711387259795",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (41.38)",
+   "motivo": "10 % por debajo del habitual en Amazon (39.75)",
    "name": "ASUS PRIME H610M-E-CSM LAN Gigabit ATX 24 pines Intel H610 LGA 1700 2 ranuras M.2 Placa base",
    "pp_drop": 50,
    "pp_median": 71.95,
    "pp_price": 35.95,
-   "t": "2026-12-26T04:20:34.066454+00:00",
+   "t": "2026-12-28T04:35:25.924945+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -9692,7 +9692,7 @@
    "pp_drop": 34,
    "pp_median": 196.95,
    "pp_price": 130.95,
-   "t": "2026-12-26T04:35:22.532156+00:00",
+   "t": "2026-12-28T04:35:25.924945+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11242,7 +11242,7 @@
    "pp_drop": 24,
    "pp_median": 1900.95,
    "pp_price": 1449.96,
-   "t": "2026-12-26T04:35:22.532156+00:00",
+   "t": "2026-12-28T04:35:25.924945+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15674,7 +15674,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T04:20:44.983134+00:00",
+ "night_at": "2026-12-28T04:35:25.924945+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
@@ -15683,5 +15683,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2026-12-28T04:20:44.983134+00:00"
+ "updated": "2026-12-28T04:35:25.924945+00:00"
 }
