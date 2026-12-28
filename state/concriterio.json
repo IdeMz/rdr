@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-26T11:32:18.714549+00:00",
   "Suplementos": "2026-12-27T08:01:18.656372+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
-  "Televisores": "2026-12-25T16:55:40.295670+00:00",
+  "Televisores": "2026-12-28T08:01:20.712933+00:00",
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
   "Zapatillas": "2026-12-27T19:25:57.440783+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T07:58:04.553730+00:00",
+ "next_at": "2026-12-28T08:27:57.361670+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4604,6 +4604,19 @@
    "title": "Xiaomi Redmi Watch 6, smartwatch Hombre y Mujer, 24 días, Negro",
    "v": []
   },
+  "B0GR9JWH4T": {
+   "c": "Televisores",
+   "d": 39,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71GltqyC-iL._AC_UL320_.jpg",
+   "m": 1662,
+   "op": 699.0,
+   "p": 429.0,
+   "s": "busqueda",
+   "t": "2026-12-28T08:02:03.072635+00:00",
+   "title": "TCL 55T8D 55 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Gaming 144Hz VRR",
+   "v": []
+  },
   "B0GT1L936M": {
    "c": "Barras de sonido",
    "d": 35,
@@ -5685,10 +5698,6 @@
    "t": "2026-12-27T15:45:49.989058+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F1NJZJH2": {
-   "t": "2026-12-27T08:01:18.656372+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0F34F9F5V": {
    "t": "2026-12-27T13:46:07.479281+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5725,6 +5734,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B0H2FBDJSR",
+   "c": "Televisores",
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71OErzNXqqL._AC_UL320_.jpg",
+   "n": 57,
+   "op": 269.0,
+   "p": 179.0,
+   "r": 4.3,
+   "t": "2026-12-28T08:01:20.712933+00:00",
+   "title": "Haier S80 QLED Full HD 32\" H32S80GFX, Smart TV con Google TV, Chromecast, Dolby Audio, HDR10, Bluetooth 5.1, USB 2.0 x 2, Total Sonics, HDMI 2.1 x 4 [2026]"
+  },
+  {
    "a": "B0853SGR52",
    "c": "Herramientas",
    "e": "🔧",
@@ -5758,6 +5779,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 2
+  "n": 3
  }
 }
