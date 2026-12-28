@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
-  "Gatos": "2026-12-27T07:31:09.545550+00:00",
+  "Gatos": "2026-12-28T14:31:14.054204+00:00",
   "Grandes electrodomésticos": "2026-12-26T18:55:55.171583+00:00",
   "Herramientas": "2026-12-28T07:01:25.139305+00:00",
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T14:26:24.983165+00:00",
+ "next_at": "2026-12-28T15:00:52.199144+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -5046,6 +5046,19 @@
    "title": "Proyector Portatil 【Google TV 14.0】 Proyector 4K 1080P FHD Nativo con TV Directo App Integrado, Auto Focus/Keystone, Giro 330° WiFi Bluetooth Mini Proyectors Projector Cine en Casa/Exterior/HDMI",
    "v": []
   },
+  "B0HCBP287X": {
+   "c": "Gatos",
+   "d": 34,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/71iAt5p8fzL._AC_UL320_.jpg",
+   "m": 1675,
+   "op": 39.99,
+   "p": 26.59,
+   "s": "ambas",
+   "t": "2026-12-28T14:31:46.919229+00:00",
+   "title": "KYG Fuente para Gatos sin Cable, Bebedero Gatos con Sensor Movimiento",
+   "v": []
+  },
   "B0HCW8ZZGZ": {
    "c": "Aspiradoras",
    "d": 46,
@@ -5735,30 +5748,6 @@
    "r": 4.6,
    "t": "2026-12-28T12:01:17.748578+00:00",
    "title": "Acer Vero CB22Y Monitor 23,8\" IPS Full HD, 120 Hz, 1 ms VRB, AdaptiveSync"
-  },
-  {
-   "a": "B09NX7BW16",
-   "c": "Cámaras de seguridad",
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/51t23W8SafL._AC_UY218_.jpg",
-   "n": 908,
-   "op": 94.99,
-   "p": 79.99,
-   "r": 4.4,
-   "t": "2026-12-28T11:31:04.961063+00:00",
-   "title": "Reolink 4K 8MP Camara Vigilancia Exterior PoE, Acceso Remoto RLC-810A Negra"
-  },
-  {
-   "a": "B00ET2LU2M",
-   "c": "Impresoras",
-   "e": "🖨️",
-   "img": "https://m.media-amazon.com/images/I/614iFO-t9aL._AC_UL320_.jpg",
-   "n": 27400,
-   "op": 19.99,
-   "p": 16.99,
-   "r": 4.6,
-   "t": "2026-12-28T11:01:22.587873+00:00",
-   "title": "Canon PG-545 Fine Cartucho de Tinta Negro Original"
   }
  ],
  "store_skip": {
@@ -5782,6 +5771,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 15
+  "n": 16
  }
 }
