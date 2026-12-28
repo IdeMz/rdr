@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-27T18:01:13.525590+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
-  "Cargadores y baterías": "2026-12-27T07:01:29.006122+00:00",
+  "Cargadores y baterías": "2026-12-28T16:31:11.113052+00:00",
   "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T16:30:29.013082+00:00",
+ "next_at": "2026-12-28T16:56:20.655079+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3993,6 +3993,19 @@
    "title": "Tefal Ingenio Serenity - Juego de 5 Piezas + 6 Accesorios, Azul Cielo",
    "v": []
   },
+  "B0FHGG71GR": {
+   "c": "Cargadores y baterías",
+   "d": 30,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/61vmH4lIF8L._AC_UL320_.jpg",
+   "m": 1679,
+   "op": 17.99,
+   "p": 12.56,
+   "s": "ambas",
+   "t": "2026-12-28T16:31:38.890385+00:00",
+   "title": "45W Cargador USB C Carga Rapida 2M+1M, Cargador USB C con Cable Tipo C,Enchufe Tipo C para Samsung Galaxy S26/S25/S24/S23 Ultra/S22/S21/S20+/Note 20/10/A73/A53/A52/s10/s9-Negro",
+   "v": []
+  },
   "B0FHL1P65V": {
    "c": "Monitores",
    "d": 35,
@@ -5791,6 +5804,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 19
+  "n": 20
  }
 }
