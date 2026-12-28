@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
   "Cámaras de seguridad": "2026-12-25T09:01:22.934307+00:00",
-  "Decoración navideña": "2026-12-25T13:05:58.904989+00:00",
+  "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
   "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
   "Despensa": "2026-12-26T11:36:05.174273+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T09:28:30.334586+00:00",
+ "next_at": "2026-12-28T09:59:40.849965+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1052,19 +1052,6 @@
    "title": "Kult X - Picadora Eléctrica, Multifuncion de picar, trocear y mezclar, Cuchillas Desmontables de acero inoxidable, Capacidad 1 l, 2 velocidades, Cristal resistente, 320 W, panel control LED",
    "v": []
   },
-  "B07BMP1FVZ": {
-   "c": "Ropa de abrigo",
-   "d": 39,
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/71jUINE2O4L._AC_UL320_.jpg",
-   "m": 1214,
-   "op": 35.9,
-   "p": 21.78,
-   "s": "ofertas",
-   "t": "2026-12-14T09:01:38.692214+00:00",
-   "title": "Chaqueta Acolchada con Capucha, Ligera e Impermeable Mujer",
-   "v": []
-  },
   "B07BQD5J18": {
    "c": "Droguería",
    "d": 33,
@@ -1975,6 +1962,19 @@
    "s": "busqueda",
    "t": "2026-12-24T07:07:27.958781+00:00",
    "title": "Batidora Amasadora 8.5L 2000W Facelle Amasadora de Pan Para Repostería",
+   "v": []
+  },
+  "B09FG28C5T": {
+   "c": "Decoración navideña",
+   "d": 40,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/71esZpyPo6L._AC_UL320_.jpg",
+   "m": 1665,
+   "op": 9.5,
+   "p": 5.7,
+   "s": "busqueda",
+   "t": "2026-12-28T09:31:41.720137+00:00",
+   "title": "Haribo - Calendario de Adviento para regalo con dulces de Navidad, 2021",
    "v": []
   },
   "B09FL1QBTM": {
@@ -5799,6 +5799,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 5
+  "n": 6
  }
 }
