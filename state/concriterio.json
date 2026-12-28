@@ -34,7 +34,7 @@
   "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
   "Fotografía": "2026-12-24T14:49:57.254974+00:00",
-  "Freidoras de aire": "2026-12-24T16:20:50.913794+00:00",
+  "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
   "Gatos": "2026-12-28T14:31:14.054204+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T17:28:21.891440+00:00",
+ "next_at": "2026-12-28T17:56:37.795927+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4305,19 +4305,6 @@
    "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)",
    "v": []
   },
-  "B0FS1XXLLJ": {
-   "c": "",
-   "d": 69,
-   "e": "",
-   "img": "https://m.media-amazon.com/images/I/81Igib3GtGL._AC_SL1500_.jpg",
-   "m": 1227,
-   "manual": true,
-   "op": 32.24,
-   "p": 9.9,
-   "t": "2026-12-14T17:15:45.355928+00:00",
-   "title": "HOMCOM Árbol de Navidad Artificial 150 cm, Efecto Nieve, Soporte de Acero",
-   "v": []
-  },
   "B0FSDST3V2": {
    "c": "Pádel y raqueta",
    "d": 33,
@@ -4355,6 +4342,19 @@
    "s": "ofertas",
    "t": "2026-12-20T19:59:56.297556+00:00",
    "title": "YAMAHA ARIUS YDP-105 Piano Digital, Blanco",
+   "v": []
+  },
+  "B0FWKGDJLD": {
+   "c": "Freidoras de aire",
+   "d": 41,
+   "e": "🍟",
+   "img": "https://m.media-amazon.com/images/I/61PsxKSwpgL._AC_UL320_.jpg",
+   "m": 1681,
+   "op": 159.99,
+   "p": 94.98,
+   "s": "busqueda",
+   "t": "2026-12-28T17:31:46.254145+00:00",
+   "title": "Bosch Freidora de Aire Serie 6 MAF671C0 de 7.2L con Ventana y Luz LED",
    "v": []
   },
   "B0FX4GQ5L2": {
@@ -5808,6 +5808,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 21
+  "n": 22
  }
 }
