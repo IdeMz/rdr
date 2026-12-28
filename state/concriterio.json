@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2026-12-27T21:35:43.522182+00:00",
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
   "Altavoces": "2026-12-25T16:25:35.802150+00:00",
-  "Aspiradoras": "2026-12-24T18:31:07.253122+00:00",
+  "Aspiradoras": "2026-12-28T10:31:11.460337+00:00",
   "Audio y hi-fi": "2026-12-27T13:15:52.706040+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-25T19:31:09.806347+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T10:29:23.795573+00:00",
+ "next_at": "2026-12-28T10:58:47.743451+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -530,19 +530,6 @@
    "s": "busqueda",
    "t": "2026-12-23T07:37:43.013069+00:00",
    "title": "Luminia - Producto de Limpia Cristales - 750 ml",
-   "v": []
-  },
-  "B00WW8XR4O": {
-   "c": "Bebé",
-   "d": 42,
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/51vAVSPyb7L._AC_UL320_.jpg",
-   "m": 1216,
-   "op": 12.39,
-   "p": 7.22,
-   "s": "ofertas",
-   "t": "2026-12-14T10:16:35.707425+00:00",
-   "title": "Naty Toallitas para Recién Nacidos y Bebés, 98% Agua, 168 uds (3 pqtes)",
    "v": []
   },
   "B00X0W9WW2": {
@@ -5137,6 +5124,19 @@
    "title": "TELESIN SE3 Soporte Cuello para Cámara Acción, POV 360°, Gris",
    "v": []
   },
+  "B0HHK57B38": {
+   "c": "Aspiradoras",
+   "d": 25,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/71L4JIjgiJL._AC_UL320_.jpg",
+   "m": 1667,
+   "op": 119.99,
+   "p": 89.99,
+   "s": "busqueda",
+   "t": "2026-12-28T10:31:51.057506+00:00",
+   "title": "Aspiradora sin Cable 50 Min/500W/50 KPa, Cuerpo Ligero 1,48 kg",
+   "v": []
+  },
   "B0HJ1V5P7Z": {
    "c": "Móviles",
    "d": 35,
@@ -5728,6 +5728,14 @@
    "t": "2026-12-27T12:46:12.643926+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GHKWY3KT": {
+   "t": "2026-12-28T10:31:11.460337+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GK6Q2WC4": {
+   "t": "2026-12-28T10:31:11.460337+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
@@ -5762,18 +5770,6 @@
    "r": 4.3,
    "t": "2026-12-28T08:01:20.712933+00:00",
    "title": "Haier S80 QLED Full HD 32\" H32S80GFX, Smart TV con Google TV, Chromecast, Dolby Audio, HDR10, Bluetooth 5.1, USB 2.0 x 2, Total Sonics, HDMI 2.1 x 4 [2026]"
-  },
-  {
-   "a": "B0853SGR52",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/815DJoZ2ZTL._AC_UL320_.jpg",
-   "n": 2200,
-   "op": 69.95,
-   "p": 50.89,
-   "r": 4.6,
-   "t": "2026-12-28T07:01:25.139305+00:00",
-   "title": "Einhell Sierra circular de mano con batería TE-CS 18/150 Li-Solo"
   }
  ],
  "store_skip": {
@@ -5799,6 +5795,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 7
+  "n": 8
  }
 }
