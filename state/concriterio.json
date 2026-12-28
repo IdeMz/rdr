@@ -52,7 +52,7 @@
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
   "Mochilas y maletas": "2026-12-26T07:01:25.766317+00:00",
-  "Monitores": "2026-12-26T08:31:04.917620+00:00",
+  "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-26T21:31:06.326569+00:00",
   "Nutrición deportiva": "2026-12-27T08:31:09.714147+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T11:56:25.242681+00:00",
+ "next_at": "2026-12-28T12:28:01.123876+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4500,6 +4500,19 @@
    "title": "Arrancador de Baterías de Coche con Compresor de Aire y Soplador, 7000A Joltekon 12V Arrancador de Coche Portatil (Todo Gas/12,0L Diesel) con 160PSI Inflador, Soplador de Inflado/Desinflado y Linterna",
    "v": []
   },
+  "B0GJLD9SVJ": {
+   "c": "Monitores",
+   "d": 15,
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/71ENOjthXwL._AC_UL320_.jpg",
+   "m": 1670,
+   "op": 399.99,
+   "p": 341.99,
+   "s": "ambas",
+   "t": "2026-12-28T12:01:47.559065+00:00",
+   "title": "Gawfolk Monitor Gaming Curvo 32 Pulgadas,resolución 4K UHD,160Hz",
+   "v": []
+  },
   "B0GLWJ6QHJ": {
    "c": "Audio y hi-fi",
    "d": 19,
@@ -5286,21 +5299,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3W82jgN",
    "v": []
   },
-  "ae:1005006904629622": {
-   "auto": true,
-   "c": "",
-   "d": 17,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sf4135fea335d4ccda62732a385981ca1j.jpg",
-   "m": 1220,
-   "op": 38.75,
-   "p": 31.99,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-14T11:50:46.758080+00:00",
-   "title": "Set de Bloques de Construcción de Coche Deportivo 1:14, 1000+ Piezas, Apto para Mayores de 14 Años, Modelo Educativo para Armar, Decoración del Hogar y Regalo",
-   "u": "https://s.click.aliexpress.com/e/_c3dLAqWD",
-   "v": []
-  },
   "ae:1005007170297857": {
    "auto": true,
    "c": "",
@@ -5739,6 +5737,18 @@
  "renew_day": "2026-12-28",
  "reserve": [
   {
+   "a": "B0DM62MYPT",
+   "c": "Monitores",
+   "e": "🖥️",
+   "img": "https://m.media-amazon.com/images/I/81voyKTppgL._AC_UY218_.jpg",
+   "n": 87,
+   "op": 114.9,
+   "p": 94.9,
+   "r": 4.6,
+   "t": "2026-12-28T12:01:17.748578+00:00",
+   "title": "Acer Vero CB22Y Monitor 23,8\" IPS Full HD, 120 Hz, 1 ms VRB, AdaptiveSync"
+  },
+  {
    "a": "B09NX7BW16",
    "c": "Cámaras de seguridad",
    "e": "📹",
@@ -5761,18 +5771,6 @@
    "r": 4.6,
    "t": "2026-12-28T11:01:22.587873+00:00",
    "title": "Canon PG-545 Fine Cartucho de Tinta Negro Original"
-  },
-  {
-   "a": "B0717B4J32",
-   "c": "Accesorios de coche",
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/61g5+jTnrxL._AC_UL320_.jpg",
-   "n": 634,
-   "op": 32.59,
-   "p": 26.99,
-   "r": 4.5,
-   "t": "2026-12-28T08:31:06.351247+00:00",
-   "title": "MTM SP-1973 Alfombrillas a Medida en Velour para Mercedes Clase A (W176) / Clase B (W246) / GLA (X156) / CLA / CLA shooting brake 10.2012-2019"
   }
  ],
  "store_skip": {
@@ -5798,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-28",
-  "n": 10
+  "n": 11
  }
 }
