@@ -10673,24 +10673,24 @@
    "veredicto": "oferta_real"
   },
   "45956992247": {
-   "ahorro_vs_amazon": 19,
+   "ahorro_vs_amazon": 7,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 451.42,
+   "amz_price": 392.81,
    "amz_title": "Patinete Eléctrico Youin SC4002 XL3 Negro 800 W",
    "asin": "B0CX7PLYX8",
    "disponible": true,
    "ean": "8436606900024",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (451.42)",
+   "motivo": "antes 528.95 en PowerPlanet, pero en Amazon suele estar a 392.81",
    "name": "YOUIN SC4002 XL3 10 500W 25km/h 45km 120kg Patinete eléctrico",
    "pp_drop": 31,
    "pp_median": 528.95,
    "pp_price": 366.94,
-   "t": "2026-12-26T04:05:48.976551+00:00",
+   "t": "2026-12-28T04:20:44.983134+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "pvpr_inflado"
   },
   "45992962774": {
    "ahorro_vs_amazon": null,
@@ -10984,22 +10984,22 @@
    }
   },
   "46082385631": {
-   "ahorro_vs_amazon": 24,
+   "ahorro_vs_amazon": 25,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 175.24,
+   "amz_price": 177.71,
    "amz_title": "Google Fitbit Versa 4 smartwatch, con Google Health Premium",
    "asin": "B0B6WRPZCM",
    "disponible": true,
    "ean": "0810038858722",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "24 % por debajo del habitual en Amazon (175.24)",
+   "motivo": "25 % por debajo del habitual en Amazon (177.71)",
    "name": "Fitbit Versa 4 Platino GPS NFC 6 días +40 deportes 5ATM Smartwatch",
    "pp_drop": 42,
    "pp_median": 227.95,
    "pp_price": 132.95,
-   "t": "2026-12-26T04:05:48.976551+00:00",
+   "t": "2026-12-28T04:20:44.983134+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12010,7 +12010,7 @@
    "pp_drop": 39,
    "pp_median": 171.95,
    "pp_price": 105.0,
-   "t": "2026-12-26T04:20:34.066454+00:00",
+   "t": "2026-12-28T04:20:44.983134+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15674,14 +15674,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T04:05:45.089643+00:00",
+ "night_at": "2026-12-28T04:20:44.983134+00:00",
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 1,
   "no_esta": 27,
-  "oferta_real": 25,
-  "pvpr_inflado": 1,
+  "oferta_real": 24,
+  "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2026-12-28T04:05:45.089643+00:00"
+ "updated": "2026-12-28T04:20:44.983134+00:00"
 }
