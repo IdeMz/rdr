@@ -12637,26 +12637,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140266": {
-   "ahorro_vs_amazon": 19,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 165.99,
-   "amz_title": "ViewSonic VG2409U-2 Monitor IPS sin marco FHD de 24 pulgadas con 2 HDMI, entrada DisplayPort, salida DisplayPort, USB tipo C, RJ45 Ethernet, USB, cadena de marg",
-   "asin": "B0D459PVH5",
-   "disponible": true,
-   "ean": "0766907028775",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "19 % por debajo del habitual en Amazon (165.99)",
-   "name": "Monitor ViewSonic 23,8 pulgadas Full HD IPS 100Hz 4 ms Negro VG2409-MHDU-2",
-   "pp_drop": 39,
-   "pp_median": 220.62,
-   "pp_price": 134.95,
-   "t": "2026-12-15T16:01:19.227669+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140269": {
    "ahorro_vs_amazon": 40,
    "amz_low30": null,
@@ -12997,33 +12977,6 @@
      "Apple iMac de 24″ con chip M6, 16 GB de memoria unificada; azul",
      "Apple iMac de 24″ con chip M6, 16 GB de memoria unificada; plata",
      "Apple iMac de 24″ con chip M6, 16 GB de memoria unificada; azul"
-    ]
-   }
-  },
-  "46599141107": {
-   "ean": "8806099226404",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Portátil Samsung Galaxy Book5 360 16GB/512GB 15,6 pulgadas AMOLED Táctil Intel Core Ultra 7 256V SSD Windows 11 Pro Gris NP754QHA-KA4ES",
-   "pp_drop": 32,
-   "pp_median": 1933.96,
-   "pp_price": 1320.94,
-   "t": "2026-12-15T16:01:19.227669+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "Samsung Galaxy Book5 Pro Copilot+ PC Intel Core Ultra 5 226V Computer portatile 35,6 cm [14] Touch s",
-     "Samsung NP960Q Book5 Pro 360 16'' Ultra7 32 GB+ 1 TB Gray - 1.000 GB - 32 GB (NP960QHA-KG4DE)",
-     "PC Portable Samsung Galaxy Book5 Pro écran tactile 14 120Hz Copilot+ Intel® Core™ Ultra 7 16 Go RAM "
-    ],
-    "nombre": [
-     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i7 13th Gen i7-1355",
-     "SAMSUNG Galaxy Book4 360 Laptop, 15,6\", Intel Core 7, 16 GB, 512 GB, Gris [versión Italiana]",
-     "Samsung Galaxy Book4, Ordenador Portátil Ultrafino 15.6\" Full HD LED, Intel Core i5-1335U, 16GB RAM,"
     ]
    }
   },
@@ -15637,5 +15590,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-29T16:01:16.484937+00:00"
+ "updated": "2026-12-29T16:31:11.957293+00:00"
 }
