@@ -9,7 +9,7 @@
   "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
   "Audio y hi-fi": "2026-12-29T13:05:48.269041+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
-  "Barras de sonido": "2026-12-28T14:01:16.987432+00:00",
+  "Barras de sonido": "2026-12-29T21:15:55.005678+00:00",
   "Baño": "2026-12-29T10:01:23.992404+00:00",
   "Bebé": "2026-12-29T12:35:43.915246+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T21:12:22.523523+00:00",
+ "next_at": "2026-12-29T21:45:05.752881+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2326,19 +2326,6 @@
    "s": "ambas",
    "t": "2026-12-29T20:16:40.870858+00:00",
    "title": "Beurer BF 500 báscula de baño digital con Bluetooth y aplicación, con medición de grasa corporal, porcentaje muscular, necesidad calórica, etc. transferencia de datos a Apple Health y otros",
-   "v": []
-  },
-  "B0BM9HR6NX": {
-   "c": "Muebles",
-   "d": 27,
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/71HwRjWEjuL._AC_UL320_.jpg",
-   "m": 1264,
-   "op": 51.99,
-   "p": 37.89,
-   "s": "ofertas",
-   "t": "2026-12-15T20:46:09.601087+00:00",
-   "title": "VASAGLE Mesa de Centro Redonda, Juego de 2 Mesas Auxiliares, Marco de Acero",
    "v": []
   },
   "B0BNJN4W2G": {
@@ -5072,6 +5059,19 @@
    "title": "POCO F9 Pro, Smartphone 12+256, Verde, batería de 6330mAh, carga de 100 W",
    "v": []
   },
+  "B0H73L68NL": {
+   "c": "Barras de sonido",
+   "d": 15,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/61opA5NBnlL._AC_UL320_.jpg",
+   "m": 1721,
+   "op": 59.99,
+   "p": 51.29,
+   "s": "ambas",
+   "t": "2026-12-29T21:16:24.551755+00:00",
+   "title": "Saiyin Barra de Sonido de 90 W de Potencia máxima para Smart TV",
+   "v": []
+  },
   "B0H7K2NZJ5": {
    "c": "Freidoras de aire",
    "d": 21,
@@ -5702,17 +5702,9 @@
  },
  "problem": {},
  "rejected": {
-  "B013ERL6KS": {
-   "t": "2026-12-28T20:46:07.083237+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
-  },
-  "B07B9FRR6Z": {
-   "t": "2026-12-28T20:46:07.083237+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
@@ -5796,18 +5788,6 @@
    "r": 4.3,
    "t": "2026-12-29T19:05:53.583526+00:00",
    "title": "Cafetera Portátil, Cafetera Portatil Capsulas 20BAR, 9600mAh, USB-C"
-  },
-  {
-   "a": "B0FJXYBBXH",
-   "c": "Jardín",
-   "e": "🌱",
-   "img": "https://m.media-amazon.com/images/I/71-VovG1ACL._AC_UL320_.jpg",
-   "n": 83,
-   "op": 129.99,
-   "p": 117.32,
-   "r": 4.5,
-   "t": "2026-12-29T18:01:19.212029+00:00",
-   "title": "Juego de 6 Sillas Plegables, Silla de Comedor Plegable con Cojín de Tela y Marco de Acero Reforzado, Silla Plegable Aluminio Exterior Jardín Camping, Sillas de Jardín Apilables hasta 158 kg Caqui"
   }
  ],
  "store_skip": {
@@ -5832,6 +5812,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 28
+  "n": 29
  }
 }
