@@ -50,7 +50,7 @@
   "Lego": "2026-12-27T14:45:49.698878+00:00",
   "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
-  "Menaje de cocina": "2026-12-26T17:02:49.269297+00:00",
+  "Menaje de cocina": "2026-12-29T07:01:21.000599+00:00",
   "Mochilas y maletas": "2026-12-28T20:15:57.699513+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-28T22:15:17.468085+00:00",
+ "next_at": "2026-12-29T07:29:13.966933+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4357,6 +4357,19 @@
    "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)",
    "v": []
   },
+  "B0FSD6P46T": {
+   "c": "Menaje de cocina",
+   "d": 28,
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/71M5Ox5JhAL._AC_UL320_.jpg",
+   "m": 1692,
+   "op": 19.99,
+   "p": 14.47,
+   "s": "ofertas",
+   "t": "2026-12-29T07:02:07.423845+00:00",
+   "title": "Kitchen Academy Mango Desmontable, Reemplazo para Asas de Sartén",
+   "v": []
+  },
   "B0FSDST3V2": {
    "c": "Pádel y raqueta",
    "d": 33,
@@ -5724,6 +5737,10 @@
    "t": "2026-12-28T12:31:06.888357+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0G2BTFW6D": {
+   "t": "2026-12-29T07:01:21.000599+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GHKWY3KT": {
    "t": "2026-12-28T10:31:11.460337+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5741,43 +5758,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-28",
+ "renew_day": "2026-12-29",
  "reserve": [
   {
-   "a": "B07W7KMK4W",
-   "c": "Periféricos",
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/61Rqvrdp61L._AC_UL320_.jpg",
-   "n": 510,
-   "op": 69.99,
-   "p": 37.99,
+   "a": "B0GT57MN84",
+   "c": "Menaje de cocina",
+   "e": "🍳",
+   "img": "https://m.media-amazon.com/images/I/61+1wsJSWTL._AC_UL320_.jpg",
+   "n": 91,
+   "op": 197.99,
+   "p": 135.04,
    "r": 4.6,
-   "t": "2026-12-28T21:15:55.593824+00:00",
-   "title": "Logitech G G413 TKL SE Teclado Mecánico Gaming"
-  },
-  {
-   "a": "B0CZLP3F2N",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/71MNrPbhfgL._AC_UL320_.jpg",
-   "n": 1000,
-   "op": 28.0,
-   "p": 15.95,
-   "r": 4.7,
-   "t": "2026-12-28T20:15:57.699513+00:00",
-   "title": "Unisex adulto Classic Three Stripes Back To School Backpack, Black/White, One Size"
-  },
-  {
-   "a": "B0CSYWWM3Z",
-   "c": "Fotografía",
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/61T81hNnsiL._AC_UL320_.jpg",
-   "n": 451,
-   "op": 34.99,
-   "p": 24.64,
-   "r": 4.5,
-   "t": "2026-12-28T19:15:54.253424+00:00",
-   "title": "Soporte para Proyector Trípode Ajustable con Bandeja Plegable"
+   "t": "2026-12-29T07:01:21.000599+00:00",
+   "title": "Tefal Ingenio Comfort Max - Juego de 8 Piezas + 12 Acc, Acero inoxidable"
   }
  ],
  "store_skip": {
@@ -5793,13 +5786,13 @@
   "pp:46853995879": "2026-12-28T21:45:49.968184+00:00"
  },
  "summary_day": "2026-12-28",
- "tg_offset": 511048349,
+ "tg_offset": 511048354,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-28",
-  "n": 30
+  "day": "2026-12-29",
+  "n": 1
  }
 }
