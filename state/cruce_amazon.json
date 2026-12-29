@@ -9252,24 +9252,25 @@
    "veredicto": "amazon_mas_barato"
   },
   "40470441031": {
-   "ahorro_vs_amazon": 14,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 99.76,
+   "amz_price": null,
    "amz_title": "Nilox NXM24REGWEB01W 23.8\" LED IPS FullHD 75Hz Altavoces Altura Ajustable Webcam",
    "asin": "B0DXKH91X1",
    "disponible": true,
    "ean": "8431775035522",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "14 % por debajo del habitual en Amazon (99.76)",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Nilox NXM24REGWEB01W Blanco 24 pulgadas Full HD IPS 5ms Monitor",
+   "pista": "1698150 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 45,
    "pp_median": 154.95,
    "pp_price": 85.95,
-   "t": "2026-12-27T00:20:26.038857+00:00",
+   "t": "2026-12-29T00:20:31.819917+00:00",
    "v": 3,
-   "veredicto": "oferta_real"
+   "veredicto": "sin_precio"
   },
   "40652600046": {
    "ean": "6972884751696",
@@ -15734,14 +15735,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-28T23:35:26.957720+00:00",
+ "night_at": "2026-12-29T00:20:31.819917+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 28,
-  "oferta_real": 25,
+  "oferta_real": 24,
   "pvpr_inflado": 2,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-28T23:35:26.957720+00:00"
+ "updated": "2026-12-29T00:20:31.819917+00:00"
 }
