@@ -22,7 +22,7 @@
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-29T08:01:23.931749+00:00",
-  "Cuidado de la piel": "2026-12-27T09:31:04.923261+00:00",
+  "Cuidado de la piel": "2026-12-29T15:35:46.615726+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T15:33:08.555117+00:00",
+ "next_at": "2026-12-29T16:00:48.496774+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1168,6 +1168,19 @@
    "p": 56.0,
    "t": "2026-12-21T10:01:16.201346+00:00",
    "title": "Logitech Webcam C920S Pro HD, Camara para PC/Mac/Xbox, 1080p",
+   "v": []
+  },
+  "B07P4L991H": {
+   "c": "Cuidado de la piel",
+   "d": 41,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61NzpKMYZEL._AC_UL320_.jpg",
+   "m": 1710,
+   "op": 10.71,
+   "p": 6.28,
+   "s": "ofertas",
+   "t": "2026-12-29T15:36:23.302416+00:00",
+   "title": "L'Oréal Paris Magic BB Cream 5 en 1 con Color, Tono 03 Medio Claro",
    "v": []
   },
   "B07P6QCPS8": {
@@ -5072,19 +5085,6 @@
    "title": "Guantes de invierno para hombre y mujer, térmicos y táctiles",
    "v": []
   },
-  "B0H9LMXD4M": {
-   "c": "Drones",
-   "d": 38,
-   "e": "🚁",
-   "img": "https://m.media-amazon.com/images/I/81T-B68hzDL._AC_UL320_.jpg",
-   "m": 1255,
-   "op": 75.99,
-   "p": 47.48,
-   "s": "ambas",
-   "t": "2026-12-15T15:33:46.897840+00:00",
-   "title": "Drones con Camara 1080P Adultos, Dron para Adultos/Niños 1080P Quadcopter RC Drones Plegable, Aterriza con Un Clic, 3D Flip. Regalos para Niñas/Niños",
-   "v": []
-  },
   "B0H9S37BK8": {
    "c": "Fitness en casa",
    "d": 46,
@@ -5697,6 +5697,10 @@
    "t": "2026-12-28T17:01:17.270166+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CGJLC8G9": {
+   "t": "2026-12-29T15:35:46.615726+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DP5FWHFG": {
    "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5769,6 +5773,7 @@
   "pp:46165551771": "2026-12-29T14:05:48.662739+00:00",
   "pp:46186024135": "2026-12-28T20:15:57.699513+00:00",
   "pp:46599140818": "2026-12-28T21:45:49.968184+00:00",
+  "pp:46599141167": "2026-12-29T15:35:46.615726+00:00",
   "pp:46599143206": "2026-12-28T19:45:55.860541+00:00",
   "pp:46853995878": "2026-12-29T14:05:48.662739+00:00",
   "pp:46853995879": "2026-12-28T21:45:49.968184+00:00"
@@ -5781,6 +5786,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 17
+  "n": 18
  }
 }
