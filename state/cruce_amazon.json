@@ -11031,26 +11031,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46093615960": {
-   "ahorro_vs_amazon": 34,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 60.25,
-   "amz_title": "Videogioco Nintendo Kirby'S Return To Dream Land Deluxe",
-   "asin": "B0BFRWYBJ1",
-   "disponible": true,
-   "ean": "0045496478674",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "34 % por debajo del habitual en Amazon (60.25)",
-   "name": "Kirby's Return to Dream Land Deluxe Nintendo Switch",
-   "pp_drop": 43,
-   "pp_median": 69.95,
-   "pp_price": 39.95,
-   "t": "2026-12-15T21:45:42.133568+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46146890828": {
    "ahorro_vs_amazon": -404,
    "amz_low30": null,
@@ -15179,11 +15159,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera Espresso Smeg 1,1L Vaporizador 15bar Crema de color ECF02CREU",
-   "pista": "1620101 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1629902 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 362.95,
    "pp_price": 302.95,
-   "t": "2026-12-29T15:35:46.615726+00:00",
+   "t": "2026-12-29T21:46:00.681706+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15530,5 +15510,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-29T21:15:55.005678+00:00"
+ "updated": "2026-12-29T21:46:00.681706+00:00"
 }

@@ -4,7 +4,7 @@
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
   "Afeitado y depilación": "2026-12-29T16:01:16.484937+00:00",
-  "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
+  "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
   "Audio y hi-fi": "2026-12-29T13:05:48.269041+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T21:45:05.752881+00:00",
+ "next_at": "2026-12-29T22:12:50.287720+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -634,19 +634,6 @@
    "s": "busqueda",
    "t": "2026-12-25T07:31:47.006998+00:00",
    "title": "Tristar Tostadora, 2 Rebanadas, Soporte para Panecillos, 800 W",
-   "v": []
-  },
-  "B010S5VXKC": {
-   "c": "Textil hogar",
-   "d": 33,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/610UzCDhebL._AC_UL320_.jpg",
-   "m": 1265,
-   "op": 20.88,
-   "p": 13.89,
-   "s": "ambas",
-   "t": "2026-12-15T21:16:23.965800+00:00",
-   "title": "Amazon Basics Juego Toallas Baño 100% Algodón Absorbente Toalla Lavabo 30x30 cm, Blanco, Pack 24 Unidades",
    "v": []
   },
   "B010TQY7A8": {
@@ -5319,6 +5306,19 @@
    "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Allwinner A537, Widevine L1",
    "v": []
   },
+  "B0HK8CPTRS": {
+   "c": "Almacenamiento",
+   "d": 12,
+   "e": "💾",
+   "img": "https://m.media-amazon.com/images/I/51B0G8-fkvL._AC_UL320_.jpg",
+   "m": 1722,
+   "op": 25.99,
+   "p": 22.99,
+   "s": "busqueda",
+   "t": "2026-12-29T21:47:19.645164+00:00",
+   "title": "Lexar E31 Pendrive 128GB, USB 3.2 Gen 1",
+   "v": []
+  },
   "B0HL93W991": {
    "c": "Tablets",
    "d": 50,
@@ -5702,13 +5702,29 @@
  },
  "problem": {},
  "rejected": {
+  "B00BX5FOCK": {
+   "t": "2026-12-29T21:46:00.681706+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00DQGBYDC": {
+   "t": "2026-12-29T21:46:00.681706+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
+  "B077VYCV37": {
+   "t": "2026-12-29T21:46:00.681706+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07QNZTFLM": {
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
+  },
+  "B07YYJL21Z": {
+   "t": "2026-12-29T21:46:00.681706+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B08CXBTRJS": {
    "t": "2026-12-29T18:35:46.748455+00:00",
@@ -5798,11 +5814,11 @@
   "pp:46082385631": "2026-12-29T20:45:51.685237+00:00",
   "pp:46165551771": "2026-12-29T14:05:48.662739+00:00",
   "pp:46186024135": "2026-12-29T20:45:51.685237+00:00",
-  "pp:46599140818": "2026-12-28T21:45:49.968184+00:00",
+  "pp:46599140818": "2026-12-29T21:46:00.681706+00:00",
   "pp:46599141167": "2026-12-29T15:35:46.615726+00:00",
   "pp:46599143206": "2026-12-29T20:05:42.665171+00:00",
   "pp:46853995878": "2026-12-29T14:05:48.662739+00:00",
-  "pp:46853995879": "2026-12-28T21:45:49.968184+00:00"
+  "pp:46853995879": "2026-12-29T21:46:00.681706+00:00"
  },
  "summary_day": "2026-12-28",
  "tg_offset": 511048354,
@@ -5812,6 +5828,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 29
+  "n": 30
  }
 }
