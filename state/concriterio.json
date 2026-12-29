@@ -40,7 +40,7 @@
   "Gatos": "2026-12-28T14:31:14.054204+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-28T07:01:25.139305+00:00",
-  "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
+  "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
   "Iluminación": "2026-12-28T10:01:20.464467+00:00",
   "Impresoras": "2026-12-28T11:01:22.587873+00:00",
   "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T11:31:09.580799+00:00",
+ "next_at": "2026-12-29T11:34:16.432678+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -959,19 +959,6 @@
    "s": "ofertas",
    "t": "2026-12-17T16:36:12.215343+00:00",
    "title": "Amazon Basics Cubos de almacenamiento de tela plegables con asas, 26,6 x 26,6 x 27,9 cm, color negro, paquete de 6 unidades",
-   "v": []
-  },
-  "B073Y72LJ8": {
-   "c": "Cuidado de la piel",
-   "d": 49,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/71p4zV8TBiL._AC_UL320_.jpg",
-   "m": 1246,
-   "op": 29.99,
-   "p": 15.25,
-   "s": "ambas",
-   "t": "2026-12-15T11:01:48.274729+00:00",
-   "title": "Olay Eyes Ultimate Contorno de Ojos Antiarrugas para Ojeras y Bolsas, 15ml",
    "v": []
   },
   "B075DKMRPS": {
@@ -3538,6 +3525,19 @@
    "title": "Furby Minis, Calendario de Adviento",
    "v": []
   },
+  "B0DP1MRNXM": {
+   "c": "Higiene personal",
+   "d": 47,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/81U956n69nL._AC_UL320_.jpg",
+   "m": 1701,
+   "op": 84.95,
+   "p": 44.95,
+   "s": "ambas",
+   "t": "2026-12-29T11:05:44.752839+00:00",
+   "title": "Oral-B iO 2 Cepillo de Dientes Eléctrico con 1 Cabezal, Negro Noche",
+   "v": []
+  },
   "B0DPJ96Y4W": {
    "c": "Componentes PC",
    "d": 10,
@@ -5652,14 +5652,6 @@
  },
  "problem": {},
  "rejected": {
-  "B003OOFZIQ": {
-   "t": "2026-12-28T11:01:22.587873+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B00T7L20AQ": {
-   "t": "2026-12-29T11:01:19.718732+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00X0W9WZY": {
    "t": "2026-12-28T12:31:06.888357+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5736,6 +5728,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0DP1HDP4W",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/81qF2gclpEL._AC_UL320_.jpg",
+   "n": 919,
+   "op": 144.95,
+   "p": 69.95,
+   "r": 4.2,
+   "t": "2026-12-29T11:05:09.505349+00:00",
+   "title": "Oral-B iO 2 Cepillos de Dientes Eléctricos, Negro Y Rosa, Pack de 2"
+  },
+  {
    "a": "B0DPJW9RNV",
    "c": "Domótica",
    "e": "💡",
@@ -5758,18 +5762,6 @@
    "r": 4.5,
    "t": "2026-12-29T10:01:23.992404+00:00",
    "title": "Toalleros Adhesivos de Baño sin Taladro 26 cm, Acero Inoxidable"
-  },
-  {
-   "a": "B0FN3S5126",
-   "c": "Papelería y manualidades",
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/91D-WU3hlHL._AC_UL320_.jpg",
-   "n": 1800,
-   "op": 49.99,
-   "p": 29.99,
-   "r": 4.7,
-   "t": "2026-12-29T08:01:23.931749+00:00",
-   "title": "120 Colores Rotuladores Acrílicos Punta Pincel con Tinta Directa"
   }
  ],
  "store_skip": {
