@@ -41,7 +41,7 @@
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-29T11:36:00.446005+00:00",
   "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
-  "Iluminación": "2026-12-28T10:01:20.464467+00:00",
+  "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-28T11:01:22.587873+00:00",
   "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T14:31:47.741843+00:00",
+ "next_at": "2026-12-29T15:03:37.765921+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2237,6 +2237,19 @@
    "title": "Filtre Fontaine à Eau Chat, 6 Pièces Rechange pour 3L",
    "v": []
   },
+  "B0BD382MFL": {
+   "c": "Iluminación",
+   "d": 30,
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/711SockC13L._AC_UL320_.jpg",
+   "m": 1708,
+   "op": 10.99,
+   "p": 7.68,
+   "s": "ambas",
+   "t": "2026-12-29T14:36:27.851024+00:00",
+   "title": "Tira de luces LED para TV, kit de retroiluminación USB con control remoto, sincronización de aplicación con música, iluminación LED 5050 RGB para HDTV (2m para TV de 32 a 42 pulgadas)",
+   "v": []
+  },
   "B0BFR6WDZG": {
    "c": "Perros",
    "d": 39,
@@ -3276,19 +3289,6 @@
    "p": 21.4,
    "t": "2026-12-16T20:05:46.458724+00:00",
    "title": "Poppy Playtime Triple Pack - PS5",
-   "v": []
-  },
-  "B0DDDCVN2P": {
-   "c": "Patinetes",
-   "d": 23,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/51bx6dQp-8L._AC_UL320_.jpg",
-   "m": 1253,
-   "op": 219.99,
-   "p": 169.99,
-   "s": "ambas",
-   "t": "2026-12-15T14:31:41.081789+00:00",
-   "title": "FanttikRide C9 Pro Patinete Eléctrico para Niños, 8/13/16 km/h",
    "v": []
   },
   "B0DDPWL6TK": {
@@ -5725,6 +5725,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0FDQJ4XKW",
+   "c": "Iluminación",
+   "e": "🪔",
+   "img": "https://m.media-amazon.com/images/I/81gzUZcnNdL._AC_UL320_.jpg",
+   "n": 437,
+   "op": 23.99,
+   "p": 19.99,
+   "r": 4.7,
+   "t": "2026-12-29T14:35:47.199877+00:00",
+   "title": "400+20 LED Luces Árbol de Navidad, 8 Modos Luci per Albero di Natale"
+  },
+  {
    "a": "B0CSYHS6HD",
    "c": "Audio y hi-fi",
    "e": "📻",
@@ -5757,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 15
+  "n": 16
  }
 }
