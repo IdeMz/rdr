@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2026-12-29T16:01:16.484937+00:00",
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
-  "Aspiradoras": "2026-12-28T10:31:11.460337+00:00",
+  "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
   "Audio y hi-fi": "2026-12-29T13:05:48.269041+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-28T14:01:16.987432+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T19:31:43.587493+00:00",
+ "next_at": "2026-12-29T20:05:19.914138+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4240,6 +4240,19 @@
    "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
    "v": []
   },
+  "B0FNWFJ8KK": {
+   "c": "Aspiradoras",
+   "d": 50,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/61gy07SS-PL._AC_UL320_.jpg",
+   "m": 1718,
+   "op": 199.99,
+   "p": 99.99,
+   "s": "ambas",
+   "t": "2026-12-29T19:36:28.029429+00:00",
+   "title": "Lefant M210 Pro Robot Aspirador 2200Pa,Silenciador 55dB,120min Autonomía",
+   "v": []
+  },
   "B0FP93YKVN": {
    "c": "Perfumes",
    "d": 29,
@@ -5777,21 +5790,10 @@
    "r": 4.5,
    "t": "2026-12-29T18:01:19.212029+00:00",
    "title": "Juego de 6 Sillas Plegables, Silla de Comedor Plegable con Cojín de Tela y Marco de Acero Reforzado, Silla Plegable Aluminio Exterior Jardín Camping, Sillas de Jardín Apilables hasta 158 kg Caqui"
-  },
-  {
-   "a": "B0FBWQ6CK6",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/516p53X7wnL._AC_UL320_.jpg",
-   "n": 126,
-   "op": 34.9,
-   "p": 30.9,
-   "r": 4.2,
-   "t": "2026-12-29T16:31:11.957293+00:00",
-   "title": "Cudy Wi-Fi 7 de Alta Ganancia BE6500 MU-MIMO WPA3 WU6, WU6500"
   }
  ],
  "store_skip": {
+  "ae:1005006018271876": "2026-12-29T19:35:49.215405+00:00",
   "pp:37600254899": "2026-12-28T19:45:55.860541+00:00",
   "pp:45243451548": "2026-12-29T14:05:48.662739+00:00",
   "pp:45912508731": "2026-12-28T19:45:55.860541+00:00",
@@ -5812,6 +5814,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 25
+  "n": 26
  }
 }
