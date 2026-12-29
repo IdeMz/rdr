@@ -5,7 +5,7 @@
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
   "Afeitado y depilación": "2026-12-27T21:35:43.522182+00:00",
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
-  "Altavoces": "2026-12-25T16:25:35.802150+00:00",
+  "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-28T10:31:11.460337+00:00",
   "Audio y hi-fi": "2026-12-29T13:05:48.269041+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T15:03:37.765921+00:00",
+ "next_at": "2026-12-29T15:33:08.555117+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3239,19 +3239,6 @@
    "title": "Silla Ergonómica de Oficina con Soporte Lumbar y Reposabrazos Abatibles",
    "v": []
   },
-  "B0D8KBN958": {
-   "c": "Portátiles",
-   "d": 13,
-   "e": "💻",
-   "img": "https://m.media-amazon.com/images/I/71Tbst2824L._AC_UY218_.jpg",
-   "m": 1254,
-   "op": 299.99,
-   "p": 259.99,
-   "s": "ofertas",
-   "t": "2026-12-15T15:01:48.922688+00:00",
-   "title": "Portátil 14 Pulgadas 8GB RAM 256GB SSD Ordenador portatil Core i3 Silver-B",
-   "v": []
-  },
   "B0D9B67WJS": {
    "c": "Menaje de cocina",
    "d": 42,
@@ -3588,6 +3575,19 @@
    "s": "ofertas",
    "t": "2026-12-16T17:36:19.497975+00:00",
    "title": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
+   "v": []
+  },
+  "B0DTQF1MQT": {
+   "c": "Altavoces",
+   "d": 50,
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/51GogcbvNjL._AC_UL320_.jpg",
+   "m": 1709,
+   "op": 219.99,
+   "p": 109.0,
+   "s": "busqueda",
+   "t": "2026-12-29T15:06:15.032919+00:00",
+   "title": "Amazon Echo Show 8 (última generación), Pantalla HD de 8,7\", Gris grafito | Asistente diario, Audio espacial, Videollamadas con encuadre automático, Hogar digital, Con acceso anticipado a Alexa+",
    "v": []
   },
   "B0DVLGQX5N": {
@@ -5725,6 +5725,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0BXLJN2QC",
+   "c": "Altavoces",
+   "e": "🔊",
+   "img": "https://m.media-amazon.com/images/I/71IipPCYGaL._AC_UL320_.jpg",
+   "n": 735,
+   "op": 229.0,
+   "p": 160.65,
+   "r": 4.6,
+   "t": "2026-12-29T15:05:41.123304+00:00",
+   "title": "Sonos Era 100 | Altavoz Inteligente con Wi-Fi, Bluetooth, Compatible con Amazon Alexa - Blanco"
+  },
+  {
    "a": "B0FDQJ4XKW",
    "c": "Iluminación",
    "e": "🪔",
@@ -5769,6 +5781,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 16
+  "n": 17
  }
 }
