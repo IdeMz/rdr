@@ -197,24 +197,11 @@
    "via": "nombre"
   },
   "0195348154444": {
-   "a": "",
-   "t": "2026-12-20T04:20:28.403682+00:00",
+   "a": "B08LZFFFRF",
+   "t": "2026-12-29T04:05:27.540941+00:00",
+   "title": "Lenovo Essential FHD Webcam",
    "v": 3,
-   "vistos": {
-    "ean": [
-     "Essential FHD Webcam"
-    ],
-    "modelo": [
-     "Lenovo Essential FHD Webcam",
-     "Lenovo Digital Pen 2 - Boligrafo Digital con 4096 Niveles de Sensibilidad de Presión, Color Gris",
-     "Lenovo 300 ratón inalámbrico Compacto"
-    ],
-    "nombre": [
-     "Lenovo 310 Cámara Web Full HD, Cámara para Ordenador con resolución nítida, micrófono estéreo Integr",
-     "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
-     "Lenovo 4XC1Q44952 cámara Web 2 MP 1920 x 1080 Pixeles USB 2.0 Negro"
-    ]
-   }
+   "via": "ean"
   },
   "0195892018278": {
    "a": "B09S2B2QX2",
@@ -1720,6 +1707,13 @@
    "a": "B0DRSRHLV4",
    "t": "2026-11-27T22:50:37.797029+00:00",
    "title": "LEXAR Carte microSDXC Silver Plus UHS-1 1TB V30 R205/W150MB/s",
+   "v": 3,
+   "via": "ean"
+  },
+  "0850005352082": {
+   "a": "B07VRQWBMR",
+   "t": "2026-12-29T04:05:27.540941+00:00",
+   "title": "GLORIOUS Model O- Ratón Gaming Superligero Pequeño Cable (Blanco Mate)",
    "v": 3,
    "via": "ean"
   },
@@ -8796,6 +8790,21 @@
    "v": 3,
    "via": "ean"
   },
+  "8806099400897": {
+   "a": "",
+   "t": "2026-12-29T04:05:27.540941+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Samsung X940 Galaxy Tab S12 Ultra 14.6\", Wi-Fi, 1TB 16GB RAM, Gray",
+     "Samsung Galaxy Tab S12 Ultra, 256GB, 12GB RAM, 11600mAh, IP68, Gris",
+     "Samsung Galaxy Tab S12 Ultra, 1 TB, 12GB RAM, 11600mAh, IP68, Gris"
+    ]
+   }
+  },
   "8886307700032": {
    "a": "B0DTZ441G7",
    "t": "2026-11-18T19:01:22.092208+00:00",
@@ -9230,6 +9239,26 @@
    "t": "2026-12-17T17:31:01.023186+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "39715052158": {
+   "ahorro_vs_amazon": -38,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 26.0,
+   "amz_title": "GLORIOUS Model O- Ratón Gaming Superligero Pequeño Cable (Blanco Mate)",
+   "asin": "B07VRQWBMR",
+   "disponible": true,
+   "ean": "0850005352082",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 26.00 frente a 35.95",
+   "name": "Glorious Model O Minus 3200 DPI Blanco 6 botones USB 58 g Ratón",
+   "pp_drop": 33,
+   "pp_median": 53.95,
+   "pp_price": 35.95,
+   "t": "2026-12-29T04:05:27.540941+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "39796004442": {
    "ahorro_vs_amazon": -14,
@@ -12364,31 +12393,24 @@
    "veredicto": "oferta_real"
   },
   "46599139459": {
+   "ahorro_vs_amazon": 5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 49.64,
+   "amz_title": "Lenovo Essential FHD Webcam",
+   "asin": "B08LZFFFRF",
+   "disponible": true,
    "ean": "0195348154444",
+   "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "motivo": "antes 70.95 en PowerPlanet, pero en Amazon suele estar a 49.64",
    "name": "Webcam Lenovo Essential FHD Full HD Negro 4XC1B34802",
-   "pp_drop": 31,
+   "pp_drop": 34,
    "pp_median": 70.95,
-   "pp_price": 48.94,
-   "t": "2026-12-20T04:20:28.403682+00:00",
+   "pp_price": 46.95,
+   "t": "2026-12-29T04:05:27.540941+00:00",
    "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Essential FHD Webcam"
-    ],
-    "modelo": [
-     "Lenovo Essential FHD Webcam",
-     "Lenovo Digital Pen 2 - Boligrafo Digital con 4096 Niveles de Sensibilidad de Presión, Color Gris",
-     "Lenovo 300 ratón inalámbrico Compacto"
-    ],
-    "nombre": [
-     "Lenovo 310 Cámara Web Full HD, Cámara para Ordenador con resolución nítida, micrófono estéreo Integr",
-     "Lenovo Essential - Webcam - Farbe - 1920 x 1080",
-     "Lenovo 4XC1Q44952 cámara Web 2 MP 1920 x 1080 Pixeles USB 2.0 Negro"
-    ]
-   }
+   "veredicto": "pvpr_inflado"
   },
   "46599139571": {
    "ahorro_vs_amazon": 16,
@@ -14749,6 +14771,28 @@
     ]
    }
   },
+  "46693748098": {
+   "ean": "8806099400897",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Samsung Galaxy Tab S12 Ultra 5G 16GB/1TB Gris S Pen Dynamic AMOLED 2X 14.6 pulgadas",
+   "pp_drop": 29,
+   "pp_median": 2263.95,
+   "pp_price": 1599.0,
+   "t": "2026-12-29T04:05:27.540941+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Samsung X940 Galaxy Tab S12 Ultra 14.6\", Wi-Fi, 1TB 16GB RAM, Gray",
+     "Samsung Galaxy Tab S12 Ultra, 256GB, 12GB RAM, 11600mAh, IP68, Gris",
+     "Samsung Galaxy Tab S12 Ultra, 1 TB, 12GB RAM, 11600mAh, IP68, Gris"
+    ]
+   }
+  },
   "46772243227": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -15714,14 +15758,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T03:20:51.915448+00:00",
+ "night_at": "2026-12-29T04:05:27.540941+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 28,
-  "oferta_real": 24,
-  "pvpr_inflado": 2,
+  "oferta_real": 22,
+  "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T03:20:51.915448+00:00"
+ "updated": "2026-12-29T04:05:27.540941+00:00"
 }
