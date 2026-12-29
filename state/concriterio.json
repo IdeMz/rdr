@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
-  "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
+  "Deportes de equipo": "2026-12-29T09:31:09.700159+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-26T16:31:19.195870+00:00",
   "Droguería": "2026-12-27T21:05:43.523588+00:00",
@@ -80,14 +80,14 @@
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-28T08:01:20.712933+00:00",
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
-  "Videojuegos": "2026-12-23T18:15:51.864551+00:00",
+  "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
   "Zapatillas": "2026-12-27T19:25:57.440783+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T09:27:49.289850+00:00",
+ "next_at": "2026-12-29T10:00:29.495083+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -896,19 +896,6 @@
    "title": "Optimum Nutrition Gold Standard BCAA en Polvo, Sabor Melocotón y Maracuyá, 266g, 28 Servicios",
    "v": []
   },
-  "B06Y3TZP84": {
-   "c": "Componentes PC",
-   "d": 15,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/81k7HtjqTXL._AC_UY218_.jpg",
-   "m": 1242,
-   "op": 22.25,
-   "p": 18.99,
-   "s": "ofertas",
-   "t": "2026-12-15T09:06:12.420175+00:00",
-   "title": "ELEGOO Placa controladora Mega 2560 R3 Compatible con Arduino (versión Negra)",
-   "v": []
-  },
   "B06Y5KVZXR": {
    "c": "Textil hogar",
    "d": 32,
@@ -1181,6 +1168,19 @@
    "s": "ambas",
    "t": "2026-12-18T21:46:14.174107+00:00",
    "title": "Hollow Knight",
+   "v": []
+  },
+  "B07R4LQ6HS": {
+   "c": "Videojuegos",
+   "d": 49,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/81Z0bTnMmlL._AC_UY218_.jpg",
+   "m": 1697,
+   "op": 49.99,
+   "p": 25.26,
+   "s": "ofertas",
+   "t": "2026-12-29T09:31:57.612276+00:00",
+   "title": "HEYSTOP Funda para Nintendo Switch 2 Paquete de Accesorios",
    "v": []
   },
   "B07R59FHVG": {
@@ -5694,6 +5694,10 @@
    "t": "2026-12-28T16:01:27.919126+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0B5HFVH7L": {
+   "t": "2026-12-29T09:31:09.700159+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BQ1QX198": {
    "t": "2026-12-28T17:01:17.270166+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5704,6 +5708,14 @@
   },
   "B0DP5FWHFG": {
    "t": "2026-12-29T08:01:23.931749+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DPGC2PJ4": {
+   "t": "2026-12-29T09:31:09.700159+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DZNRZV7D": {
+   "t": "2026-12-29T09:31:09.700159+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0G2BTFW6D": {
@@ -5786,6 +5798,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 5
+  "n": 6
  }
 }
