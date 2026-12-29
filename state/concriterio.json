@@ -35,7 +35,7 @@
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
   "Fotografía": "2026-12-28T19:15:54.253424+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
-  "Gafas de sol": "2026-12-25T18:31:18.495601+00:00",
+  "Gafas de sol": "2026-12-29T07:31:07.284478+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
   "Gatos": "2026-12-28T14:31:14.054204+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T07:29:13.966933+00:00",
+ "next_at": "2026-12-29T07:57:30.223934+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -842,19 +842,6 @@
    "s": "busqueda",
    "t": "2026-12-23T17:16:53.465229+00:00",
    "title": "Amazon Basics Perchas de Terciopelo para Trajes - Paquete de 50, Marfil",
-   "v": []
-  },
-  "B01MYDNDXZ": {
-   "c": "Pequeño electrodoméstico",
-   "d": 43,
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/51b0ruoeNYL._AC_UL320_.jpg",
-   "m": 1237,
-   "op": 44.55,
-   "p": 25.3,
-   "s": "busqueda",
-   "t": "2026-12-15T07:01:51.037500+00:00",
-   "title": "Russell Hobbs 20415-70 Hervidor Classic, Filtro extraíble y lavable, Color Crema, 1.7 l",
    "v": []
   },
   "B01MYEY0LH": {
@@ -1780,6 +1767,19 @@
    "s": "ofertas",
    "t": "2026-12-22T09:31:47.956696+00:00",
    "title": "Camiseta Deportiva Manga Corta Hombre , 7XS -2XL - Ligera y Transpirable, Ideal para Todo Tipo de Deporte - Academy IV",
+   "v": []
+  },
+  "B08ZHSYSSW": {
+   "c": "Gafas de sol",
+   "d": 23,
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/61QPEzNV7iS._AC_UL320_.jpg",
+   "m": 1693,
+   "op": 23.99,
+   "p": 18.56,
+   "s": "ofertas",
+   "t": "2026-12-29T07:31:45.734333+00:00",
+   "title": "2 Pares Gafas De Sol Polarizadas para Mujer Hombre Retro Redondas Cuadradas Protección UV400 Unisex Gafas de Sol",
    "v": []
   },
   "B0929TGRZF": {
@@ -5761,6 +5761,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0BS3ZJJGT",
+   "c": "Gafas de sol",
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/6183hCApCJL._AC_UL320_.jpg",
+   "n": 1600,
+   "op": 21.99,
+   "p": 17.76,
+   "r": 4.3,
+   "t": "2026-12-29T07:31:07.284478+00:00",
+   "title": "Cat Eye Sunglasses Women"
+  },
+  {
    "a": "B0GT57MN84",
    "c": "Menaje de cocina",
    "e": "🍳",
@@ -5793,6 +5805,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 1
+  "n": 2
  }
 }
