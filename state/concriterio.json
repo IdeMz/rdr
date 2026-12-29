@@ -21,7 +21,7 @@
   "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
-  "Componentes PC": "2026-12-24T12:35:42.881820+00:00",
+  "Componentes PC": "2026-12-29T08:01:23.931749+00:00",
   "Cuidado de la piel": "2026-12-27T09:31:04.923261+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-26T21:01:21.192586+00:00",
   "Iluminación": "2026-12-28T10:01:20.464467+00:00",
   "Impresoras": "2026-12-28T11:01:22.587873+00:00",
-  "Instrumentos musicales": "2026-12-27T12:17:30.579213+00:00",
+  "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
   "Jardín": "2026-12-21T10:31:03.515064+00:00",
   "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
   "Juguetes": "2026-12-27T20:35:40.330266+00:00",
@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-27T08:31:09.714147+00:00",
   "Oficina": "2026-12-28T19:45:55.860541+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
-  "Papelería y manualidades": "2026-12-27T13:46:07.479281+00:00",
+  "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-28T18:01:22.556319+00:00",
   "Perfumes": "2026-12-23T16:45:54.369695+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T07:57:30.223934+00:00",
+ "next_at": "2026-12-29T08:30:23.988184+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -127,6 +127,19 @@
    "s": "ofertas",
    "t": "2026-12-28T19:46:57.606229+00:00",
    "title": "Genie 540 - Calculadora con pantalla inclinada de 10 dígitos (panel solar y batería), color plateado",
+   "v": []
+  },
+  "B0007OEE2E": {
+   "c": "Papelería y manualidades",
+   "d": 37,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/8124OHonagL._AC_UL320_.jpg",
+   "m": 1694,
+   "op": 11.13,
+   "p": 7.0,
+   "s": "ofertas",
+   "t": "2026-12-29T08:02:20.051037+00:00",
+   "title": "STABILO - rotulador punta fina - point 88",
    "v": []
   },
   "B000C79HKU": {
@@ -4825,19 +4838,6 @@
    "title": "Tablet Octa-Core con Funda, Teclado y Ratón-Negro",
    "v": []
   },
-  "B0H17ZSKRY": {
-   "c": "Droguería",
-   "d": 40,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/6177xuc6piL._AC_UL320_.jpg",
-   "m": 1238,
-   "op": 19.96,
-   "p": 11.99,
-   "s": "ofertas",
-   "t": "2026-12-15T07:31:31.295013+00:00",
-   "title": "Fairy Poder Sin Remojo Limón Spray Recambio, Vajilla y Cocina, Antigrasa, 500ml (Paquete de 4)",
-   "v": []
-  },
   "B0H1CWKZ8J": {
    "c": "Afeitado y depilación",
    "d": 43,
@@ -5673,20 +5673,8 @@
    "t": "2026-12-28T11:01:22.587873+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00473TTXK": {
-   "t": "2026-12-28T07:31:11.167724+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B00LV412QU": {
-   "t": "2026-12-28T07:31:11.167724+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00X0W9WZY": {
    "t": "2026-12-28T12:31:06.888357+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0107S4ANC": {
-   "t": "2026-12-28T07:31:11.167724+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B013ERL6KS": {
@@ -5709,12 +5697,12 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
-  "B089Z829R9": {
-   "t": "2026-12-28T07:31:11.167724+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08RLDG7R7": {
    "t": "2026-12-28T12:31:06.888357+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B091PD782Y": {
+   "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09L196XFD": {
@@ -5729,12 +5717,12 @@
    "t": "2026-12-28T08:31:06.351247+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CKSS2M18": {
-   "t": "2026-12-28T07:31:11.167724+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D4F1JTMV": {
    "t": "2026-12-28T12:31:06.888357+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DP5FWHFG": {
+   "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0G2BTFW6D": {
@@ -5760,6 +5748,18 @@
  },
  "renew_day": "2026-12-29",
  "reserve": [
+  {
+   "a": "B0FN3S5126",
+   "c": "Papelería y manualidades",
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/91D-WU3hlHL._AC_UL320_.jpg",
+   "n": 1800,
+   "op": 49.99,
+   "p": 29.99,
+   "r": 4.7,
+   "t": "2026-12-29T08:01:23.931749+00:00",
+   "title": "120 Colores Rotuladores Acrílicos Punta Pincel con Tinta Directa"
+  },
   {
    "a": "B0BS3ZJJGT",
    "c": "Gafas de sol",
@@ -5805,6 +5805,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 2
+  "n": 3
  }
 }
