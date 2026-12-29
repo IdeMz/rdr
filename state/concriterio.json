@@ -29,7 +29,7 @@
   "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
   "Deportes de equipo": "2026-12-29T09:31:09.700159+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
-  "Domótica": "2026-12-26T16:31:19.195870+00:00",
+  "Domótica": "2026-12-29T10:31:13.182956+00:00",
   "Droguería": "2026-12-27T21:05:43.523588+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T10:29:19.901919+00:00",
+ "next_at": "2026-12-29T10:57:43.625275+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1585,6 +1585,19 @@
    "s": "ofertas",
    "t": "2026-12-23T19:18:33.220343+00:00",
    "title": "Cuaderno de piel sintética, páginas en blanco, recargable, vintage, cuaderno de viaje para niñas, niños, mujeres y hombres, 23,3 × 16 cm, color marrón",
+   "v": []
+  },
+  "B0895PDSM5": {
+   "c": "Domótica",
+   "d": 27,
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/51082SHGTzL._AC_UL320_.jpg",
+   "m": 1699,
+   "op": 18.99,
+   "p": 13.9,
+   "s": "ofertas",
+   "t": "2026-12-29T10:31:44.602149+00:00",
+   "title": "TECKNET Timbre Inalámbrico Exterior Impermeable, Modelo Para Pilas, Blanco",
    "v": []
   },
   "B089NGC4ZZ": {
@@ -4201,19 +4214,6 @@
    "title": "WELOCK U81 Smart Lock,Cerradura Inteligente con Huella Digital,Contraseña,Tarjeta RFID y APP,Cerradura Inteligente WiFi,cerradura electronica exterior para puertas de 50-90mm,Fácil instalación",
    "v": []
   },
-  "B0FM3XM3BW": {
-   "c": "Seguridad del hogar",
-   "d": 39,
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/61w80utPCvL._AC_UL320_.jpg",
-   "m": 1244,
-   "op": 17.99,
-   "p": 10.99,
-   "s": "ambas",
-   "t": "2026-12-15T10:06:06.456872+00:00",
-   "title": "Smartwares Detector de Humo, Sensor de 10 Años, Pila Reemplazable de 5 Años",
-   "v": []
-  },
   "B0FM8LZ89W": {
    "c": "Audio y hi-fi",
    "d": 27,
@@ -5720,14 +5720,6 @@
    "t": "2026-12-29T07:01:21.000599+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GHKWY3KT": {
-   "t": "2026-12-28T10:31:11.460337+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0GK6Q2WC4": {
-   "t": "2026-12-28T10:31:11.460337+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
@@ -5739,6 +5731,18 @@
  },
  "renew_day": "2026-12-29",
  "reserve": [
+  {
+   "a": "B0DPJW9RNV",
+   "c": "Domótica",
+   "e": "💡",
+   "img": "https://m.media-amazon.com/images/I/61BNwmruOwL._AC_UL320_.jpg",
+   "n": 144,
+   "op": 29.99,
+   "p": 24.89,
+   "r": 4.3,
+   "t": "2026-12-29T10:31:13.182956+00:00",
+   "title": "PHYSEN Sensor de Movimiento Inalámbrico con Alarma Sonora"
+  },
   {
    "a": "B08FDKWZWB",
    "c": "Baño",
@@ -5762,18 +5766,6 @@
    "r": 4.7,
    "t": "2026-12-29T08:01:23.931749+00:00",
    "title": "120 Colores Rotuladores Acrílicos Punta Pincel con Tinta Directa"
-  },
-  {
-   "a": "B0BS3ZJJGT",
-   "c": "Gafas de sol",
-   "e": "🕶️",
-   "img": "https://m.media-amazon.com/images/I/6183hCApCJL._AC_UL320_.jpg",
-   "n": 1600,
-   "op": 21.99,
-   "p": 17.76,
-   "r": 4.3,
-   "t": "2026-12-29T07:31:07.284478+00:00",
-   "title": "Cat Eye Sunglasses Women"
   }
  ],
  "store_skip": {
@@ -5796,6 +5788,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 7
+  "n": 8
  }
 }
