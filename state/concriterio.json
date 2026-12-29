@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
   "Relojes": "2026-12-28T16:01:27.919126+00:00",
   "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
-  "Ropa de abrigo": "2026-12-26T17:40:48.206419+00:00",
+  "Ropa de abrigo": "2026-12-29T18:35:46.748455+00:00",
   "Ropa deportiva": "2026-12-28T07:31:11.167724+00:00",
   "Salud": "2026-12-27T10:31:07.254408+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T18:31:18.421838+00:00",
+ "next_at": "2026-12-29T19:05:12.017438+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -790,19 +790,6 @@
    "s": "ofertas",
    "t": "2026-12-29T11:36:35.928870+00:00",
    "title": "BGS 9019 | Juego de llaves fijas dobles | e x tra planas | 6 - 23 mm | 7 piezas",
-   "v": []
-  },
-  "B01E1FHHNW": {
-   "c": "Juegos de mesa",
-   "d": 33,
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71CMBBcqaIL._AC_UL320_.jpg",
-   "m": 1260,
-   "op": 34.95,
-   "p": 23.39,
-   "s": "ofertas",
-   "t": "2026-12-15T18:01:47.615662+00:00",
-   "title": "Asmodee Potion Explosion, ¡Elabora Pociones Mágicas y Desata Su Poder!",
    "v": []
   },
   "B01HFF6BI2": {
@@ -5228,6 +5215,19 @@
    "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes",
    "v": []
   },
+  "B0HFZTH61K": {
+   "c": "Ropa de abrigo",
+   "d": 19,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/81VNn0SOFjL._AC_UL320_.jpg",
+   "m": 1716,
+   "op": 14.99,
+   "p": 12.19,
+   "s": "ambas",
+   "t": "2026-12-29T18:36:26.138606+00:00",
+   "title": "Guantes Invierno de Lana Merino: Forro con Aislamiento Térmico",
+   "v": []
+  },
   "B0HHJ8F3ZC": {
    "c": "Limpieza del hogar",
    "d": 36,
@@ -5707,6 +5707,10 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
+  "B08CXBTRJS": {
+   "t": "2026-12-29T18:35:46.748455+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B091PD782Y": {
    "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5739,6 +5743,10 @@
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
   },
+  "B0HJZ45HF4": {
+   "t": "2026-12-29T18:35:46.748455+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
@@ -5769,18 +5777,6 @@
    "r": 4.2,
    "t": "2026-12-29T16:31:11.957293+00:00",
    "title": "Cudy Wi-Fi 7 de Alta Ganancia BE6500 MU-MIMO WPA3 WU6, WU6500"
-  },
-  {
-   "a": "B0BXLJN2QC",
-   "c": "Altavoces",
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/71IipPCYGaL._AC_UL320_.jpg",
-   "n": 735,
-   "op": 229.0,
-   "p": 160.65,
-   "r": 4.6,
-   "t": "2026-12-29T15:05:41.123304+00:00",
-   "title": "Sonos Era 100 | Altavoz Inteligente con Wi-Fi, Bluetooth, Compatible con Amazon Alexa - Blanco"
   }
  ],
  "store_skip": {
@@ -5804,6 +5800,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 23
+  "n": 24
  }
 }
