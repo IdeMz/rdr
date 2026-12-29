@@ -61,7 +61,7 @@
   "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-28T18:01:22.556319+00:00",
-  "Perfumes": "2026-12-23T16:45:54.369695+00:00",
+  "Perfumes": "2026-12-29T08:31:09.516281+00:00",
   "Periféricos": "2026-12-28T21:15:55.593824+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-27T21:05:43.523588+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T08:30:23.988184+00:00",
+ "next_at": "2026-12-29T08:57:10.081020+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1285,6 +1285,19 @@
    "s": "ofertas",
    "t": "2026-12-25T13:06:32.194008+00:00",
    "title": "BLOOMWIN Guirnaldas Cortina Luces USB 1.5m Cadena Luces de Navidad Ventana",
+   "v": []
+  },
+  "B07VZLDFQM": {
+   "c": "Perfumes",
+   "d": 28,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/61l7MnfEECL._AC_UL320_.jpg",
+   "m": 1695,
+   "op": 20.9,
+   "p": 14.96,
+   "s": "busqueda",
+   "t": "2026-12-29T08:31:37.150958+00:00",
+   "title": "LATTAFA QIMMAH - Perfume para mujer, 100 ML, EDP",
    "v": []
   },
   "B07W6HCFYX": {
@@ -3954,19 +3967,6 @@
    "title": "Gafas de sol retro polarizadas hexagonales mujer hombre rectangulares de moda con protección UV400 SJ2389",
    "v": []
   },
-  "B0F9F9T5ZV": {
-   "c": "Ciclismo",
-   "d": 42,
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/81V+G8zUkwL._AC_UL320_.jpg",
-   "m": 1239,
-   "op": 319.99,
-   "p": 186.9,
-   "s": "ambas",
-   "t": "2026-12-15T08:03:48.914204+00:00",
-   "title": "2026 Versión Toputure Bicicleta Estatica con Pulsómetro y APP, Bici Estatica Profesional Ultra Silenciosa y Estable, Asiento Cómodo, Soporte para Tableta y Portabotellas, Volante 15 KG, MAX 160KG",
-   "v": []
-  },
   "B0FC1RMLVN": {
    "c": "eReaders",
    "d": 30,
@@ -4316,19 +4316,6 @@
    "s": "ambas",
    "t": "2026-12-25T12:06:17.957659+00:00",
    "title": "LEGO Star Wars Speeder de Cobb Vanth 75437",
-   "v": []
-  },
-  "B0FPXDXXYR": {
-   "c": "Lego",
-   "d": 32,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/71GYS7L0XIL._AC_UL320_.jpg",
-   "m": 1240,
-   "op": 27.99,
-   "p": 18.99,
-   "s": "busqueda",
-   "t": "2026-12-15T08:07:34.898779+00:00",
-   "title": "LEGO Speed Champions Máquina del Tiempo de Regreso al Futuro 77256",
    "v": []
   },
   "B0FQJFJWX6": {
@@ -5713,10 +5700,6 @@
    "t": "2026-12-28T17:01:17.270166+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0BVZFVH7Y": {
-   "t": "2026-12-28T08:31:06.351247+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0D4F1JTMV": {
    "t": "2026-12-28T12:31:06.888357+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5805,6 +5788,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 3
+  "n": 4
  }
 }

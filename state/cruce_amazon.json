@@ -10217,7 +10217,7 @@
    "pp_drop": 14,
    "pp_median": 999.0,
    "pp_price": 859.0,
-   "t": "2026-12-27T06:50:42.619687+00:00",
+   "t": "2026-12-29T08:31:09.516281+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15446,22 +15446,22 @@
    }
   },
   "47154704855": {
-   "ahorro_vs_amazon": 0,
+   "ahorro_vs_amazon": -2,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 605.89,
+   "amz_price": 592.12,
    "amz_title": "Transcend SSD MTE255S PCIe 4.0 M.2 2280 2TB, 7400 MB/s, con Disipador",
    "asin": "B0DWSCW59P",
    "disponible": true,
    "ean": "0760557854210",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 605.89 frente a 604.95",
+   "motivo": "Amazon 592.12 frente a 604.95",
    "name": "SSD Transcend 2TB NVMe PCIe 4.0 M.2 2280 Negro MTE255S TS2TMTE255S",
    "pp_drop": 15,
    "pp_median": 713.95,
    "pp_price": 604.95,
-   "t": "2026-12-27T06:50:42.619687+00:00",
+   "t": "2026-12-29T08:31:09.516281+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15660,5 +15660,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T08:01:23.931749+00:00"
+ "updated": "2026-12-29T08:31:09.516281+00:00"
 }
