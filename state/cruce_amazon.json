@@ -12175,11 +12175,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Ninja Combi 12,5L 1780W 12 Programas Gris SFP700EU pantalla táctil Freidora de aire",
-   "pista": "2139446 bytes; 21 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
+   "pista": "2144292 bytes; 16 a-price; caja de precio; disponibilidad: No disponible.; sin vendedor destacado",
    "pp_drop": 20,
    "pp_median": 293.95,
    "pp_price": 235.95,
-   "t": "2026-12-28T22:05:28.491478+00:00",
+   "t": "2026-12-29T04:35:26.688526+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12823,7 +12823,7 @@
    "pp_drop": 29,
    "pp_median": 133.95,
    "pp_price": 94.95,
-   "t": "2026-12-27T04:35:21.618855+00:00",
+   "t": "2026-12-29T04:35:26.688526+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13745,7 +13745,7 @@
    "pp_drop": 38,
    "pp_median": 375.95,
    "pp_price": 231.94,
-   "t": "2026-12-27T04:35:21.618855+00:00",
+   "t": "2026-12-29T04:35:26.688526+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15691,7 +15691,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T04:20:31.361703+00:00",
+ "night_at": "2026-12-29T04:35:26.688526+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15700,5 +15700,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T04:20:31.361703+00:00"
+ "updated": "2026-12-29T04:35:26.688526+00:00"
 }
