@@ -11388,7 +11388,7 @@
    "pp_drop": 32,
    "pp_median": 73.96,
    "pp_price": 49.95,
-   "t": "2026-12-27T05:10:26.365555+00:00",
+   "t": "2026-12-29T05:10:31.295851+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11474,7 +11474,7 @@
    "pp_drop": 24,
    "pp_median": 320.95,
    "pp_price": 242.96,
-   "t": "2026-12-27T05:10:26.365555+00:00",
+   "t": "2026-12-29T05:10:31.295851+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12981,26 +12981,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599140762": {
-   "ahorro_vs_amazon": 18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 1039.77,
-   "amz_title": "Acer CE320QKXw OLED 31,5\" 80,0cm 16:9 240Hz 3840x2160 white (UM.JC0EE.X01)",
-   "asin": "B0GZWWNR83",
-   "disponible": true,
-   "ean": "4711474933300",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "18 % por debajo del habitual en Amazon (1039.77)",
-   "name": "Monitor Acer X CE 31,5 pulgadas 240Hz 4K TFT Blanco CE320QK",
-   "pp_drop": 19,
-   "pp_median": 1055.95,
-   "pp_price": 850.94,
-   "t": "2026-12-15T05:10:13.730082+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140782": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -13037,7 +13017,7 @@
    "pp_drop": 30,
    "pp_median": 210.0,
    "pp_price": 146.95,
-   "t": "2026-12-27T05:10:26.365555+00:00",
+   "t": "2026-12-29T05:10:31.295851+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15691,7 +15671,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T04:50:47.971403+00:00",
+ "night_at": "2026-12-29T05:10:31.295851+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15700,5 +15680,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T04:50:47.971403+00:00"
+ "updated": "2026-12-29T05:10:31.295851+00:00"
 }
