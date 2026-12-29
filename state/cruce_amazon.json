@@ -12245,26 +12245,6 @@
     ]
    }
   },
-  "46256206201": {
-   "ahorro_vs_amazon": -28,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 99.95,
-   "amz_title": "MEDION P85333 Radio por Internet con Dab+ (WiFi, FM, Spotify Connect, Amazon Music, USB, Toma de Auriculares, AUX, Stereo Line-out Cinch, Temporizador de sueño)",
-   "asin": "B0CRHWHTB3",
-   "disponible": true,
-   "ean": "4061275222050",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 99.95 frente a 127.95",
-   "name": "Medion MD DAB+, FM WiFi, Bluetooth TFT 2,8 pulgadas Gris 89289 Radio por internet",
-   "pp_drop": 22,
-   "pp_median": 164.95,
-   "pp_price": 127.95,
-   "t": "2026-12-15T06:05:26.344697+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599138954": {
    "ahorro_vs_amazon": 24,
    "amz_low30": 49.95,
@@ -15671,7 +15651,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T05:50:44.983822+00:00",
+ "night_at": "2026-12-29T06:05:29.273009+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15680,5 +15660,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T05:50:44.983822+00:00"
+ "updated": "2026-12-29T06:05:29.273009+00:00"
 }
