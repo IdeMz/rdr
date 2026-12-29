@@ -48,7 +48,7 @@
   "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
   "Juguetes": "2026-12-27T20:35:40.330266+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
-  "Limpieza del hogar": "2026-12-27T15:15:51.367905+00:00",
+  "Limpieza del hogar": "2026-12-29T17:31:23.323569+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-29T07:01:21.000599+00:00",
   "Mochilas y maletas": "2026-12-28T20:15:57.699513+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T17:26:57.359111+00:00",
+ "next_at": "2026-12-29T17:57:12.357016+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1806,19 +1806,6 @@
    "s": "ofertas",
    "t": "2026-12-26T11:02:11.790163+00:00",
    "title": "BASETBL Silla de Oficina 150 kg de Cuero PU con Altura Ajustable, Negro",
-   "v": []
-  },
-  "B08WMTXJVF": {
-   "c": "Cuidado del cabello",
-   "d": 50,
-   "e": "💇",
-   "img": "https://m.media-amazon.com/images/I/71DiQs42I+L._AC_UL320_.jpg",
-   "m": 1258,
-   "op": 99.9,
-   "p": 49.9,
-   "s": "ambas",
-   "t": "2026-12-15T17:01:57.491960+00:00",
-   "title": "BaByliss Plancha Straight And Curl Brilliance – Alisa y Ondula, Placas de titanio, Tecnología iónica, Calentamiento Rápido en 15 s, Diseño curvo, Peinado fácil, 5 temperaturas hasta 235°C, ST482E",
    "v": []
   },
   "B08Y1SG29P": {
@@ -5241,6 +5228,19 @@
    "title": "AMZCHEF Cafetera Espresso con Molinillo, Portafiltro 58 mm, 40 Ajustes",
    "v": []
   },
+  "B0HHJ8F3ZC": {
+   "c": "Limpieza del hogar",
+   "d": 36,
+   "e": "🧽",
+   "img": "https://m.media-amazon.com/images/I/71gWwhrX+UL._AC_UL320_.jpg",
+   "m": 1714,
+   "op": 69.99,
+   "p": 44.79,
+   "s": "ofertas",
+   "t": "2026-12-29T17:31:54.709594+00:00",
+   "title": "Limpiador de Vapor con Calentamiento Rápido en 10 s, Pantalla Táctil",
+   "v": []
+  },
   "B0HHJKRFPD": {
    "c": "Drones",
    "d": 21,
@@ -5804,6 +5804,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 21
+  "n": 22
  }
 }
