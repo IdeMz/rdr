@@ -10289,7 +10289,7 @@
    "pp_drop": 18,
    "pp_median": 1124.95,
    "pp_price": 917.95,
-   "t": "2026-12-27T05:35:26.079997+00:00",
+   "t": "2026-12-29T05:50:44.983822+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13406,11 +13406,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Rowenta Swift Power Cyclonic RO2957 21 kPa 750W Aspirador",
-   "pista": "1312463 bytes; 8 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1527506 bytes; 42 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 150.95,
    "pp_price": 115.95,
-   "t": "2026-12-28T23:35:26.957720+00:00",
+   "t": "2026-12-29T05:50:44.983822+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -14013,11 +14013,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Microsoft Surface Pro 11 Snapdragon X Plus 5G 16GB/512GB 13 pulgadas Táctil",
-   "pista": "995920 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1004475 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 14,
    "pp_median": 2176.95,
    "pp_price": 1866.95,
-   "t": "2026-12-28T23:35:26.957720+00:00",
+   "t": "2026-12-29T05:50:44.983822+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15671,7 +15671,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T05:35:25.921071+00:00",
+ "night_at": "2026-12-29T05:50:44.983822+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15680,5 +15680,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T05:35:25.921071+00:00"
+ "updated": "2026-12-29T05:50:44.983822+00:00"
 }
