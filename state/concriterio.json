@@ -32,7 +32,7 @@
   "Domótica": "2026-12-29T10:31:13.182956+00:00",
   "Droguería": "2026-12-29T12:05:51.834463+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
-  "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
+  "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
   "Fotografía": "2026-12-28T19:15:54.253424+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-29T07:31:07.284478+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T14:03:01.364236+00:00",
+ "next_at": "2026-12-29T14:31:47.741843+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3928,6 +3928,19 @@
    "title": "Amazon Alexa Tablet 11 (novedad), 8 GB de RAM, 64 GB, Grafito | Pantalla 2,5K de 11″, Batería para todo el día, Con Google Play, Diseñada para Alexa+",
    "v": []
   },
+  "B0F6LKKVQQ": {
+   "c": "Fitness en casa",
+   "d": 41,
+   "e": "🏋️",
+   "img": "https://m.media-amazon.com/images/I/71cbt9gnXJL._AC_UY218_.jpg",
+   "m": 1707,
+   "op": 199.99,
+   "p": 117.32,
+   "s": "ofertas",
+   "t": "2026-12-29T14:06:18.138919+00:00",
+   "title": "3.0 HP Cinta Correr Inclinación 10%, 10KM/H Cinta Andar Escritorio en Casa 0%-5%-10% Inclinación, Pantalla LED RGB Colorida, Motor Silencioso sin Escobillas, Magnético Mute Remoto, Bluetooth, App",
+   "v": []
+  },
   "B0F7RM7JNY": {
    "c": "Gafas de sol",
    "d": 40,
@@ -5722,30 +5735,18 @@
    "r": 4.2,
    "t": "2026-12-29T13:05:48.269041+00:00",
    "title": "Herdio 3.5 Pulgadas Bluetooth Altavoces Al Aire Libre Altavoces Marinos 3 Senderos 200W Impermeables a Prueba de Agua para Terraza de Bota de Campista De Jardín de Patio Interior Al Aire Libre"
-  },
-  {
-   "a": "B0DP1HDP4W",
-   "c": "Higiene personal",
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/81qF2gclpEL._AC_UL320_.jpg",
-   "n": 919,
-   "op": 144.95,
-   "p": 69.95,
-   "r": 4.2,
-   "t": "2026-12-29T11:05:09.505349+00:00",
-   "title": "Oral-B iO 2 Cepillos de Dientes Eléctricos, Negro Y Rosa, Pack de 2"
   }
  ],
  "store_skip": {
   "pp:37600254899": "2026-12-28T19:45:55.860541+00:00",
-  "pp:45243451548": "2026-12-28T09:01:22.553932+00:00",
+  "pp:45243451548": "2026-12-29T14:05:48.662739+00:00",
   "pp:45912508731": "2026-12-28T19:45:55.860541+00:00",
   "pp:46082385631": "2026-12-28T20:15:57.699513+00:00",
+  "pp:46165551771": "2026-12-29T14:05:48.662739+00:00",
   "pp:46186024135": "2026-12-28T20:15:57.699513+00:00",
   "pp:46599140818": "2026-12-28T21:45:49.968184+00:00",
-  "pp:46599141167": "2026-12-28T09:01:22.553932+00:00",
   "pp:46599143206": "2026-12-28T19:45:55.860541+00:00",
-  "pp:46853995878": "2026-12-28T12:31:06.888357+00:00",
+  "pp:46853995878": "2026-12-29T14:05:48.662739+00:00",
   "pp:46853995879": "2026-12-28T21:45:49.968184+00:00"
  },
  "summary_day": "2026-12-28",
@@ -5756,6 +5757,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 14
+  "n": 15
  }
 }
