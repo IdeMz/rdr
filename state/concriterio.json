@@ -14,7 +14,7 @@
   "Bebé": "2026-12-29T12:35:43.915246+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
   "Bricolaje": "2026-12-28T20:46:07.083237+00:00",
-  "Cafeteras": "2026-12-27T18:01:13.525590+00:00",
+  "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
   "Cargadores y baterías": "2026-12-28T16:31:11.113052+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T19:05:12.017438+00:00",
+ "next_at": "2026-12-29T19:31:43.587493+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1509,6 +1509,19 @@
    "title": "Reckitt Finish Power Gel 0% Detergente Gel Lavavajilla con Certificado Ecológico, 2 unidades - 120 Dosis",
    "v": []
   },
+  "B082FRXZNM": {
+   "c": "Cafeteras",
+   "d": 30,
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/612c3xpMwvL._AC_UL320_.jpg",
+   "m": 1717,
+   "op": 46.99,
+   "p": 32.99,
+   "s": "ofertas",
+   "t": "2026-12-29T19:06:32.530479+00:00",
+   "title": "Moulinex Soleil, Cafetera de filtro, Capacidad de 1,25 L, Hasta 15 tazas",
+   "v": []
+  },
   "B082N3CB8G": {
    "c": "Bebé",
    "d": 28,
@@ -1689,19 +1702,6 @@
    "s": "ofertas",
    "t": "2026-12-19T21:41:35.603654+00:00",
    "title": "CAMPROS CP Tienda de Campaña 6-8 Personas, Tienda Familiar Grande 427 x 274 x 183 cm, 2 Habitaciones con Separador, Altura Cómoda, Montaje Rápido en 5 Minutos, Ventilada, Camping Familiar",
-   "v": []
-  },
-  "B08G548Z1W": {
-   "c": "Decoración navideña",
-   "d": 29,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/71rKNfzxtKL._AC_UL320_.jpg",
-   "m": 1261,
-   "op": 21.99,
-   "p": 15.69,
-   "s": "ofertas",
-   "t": "2026-12-15T18:47:52.862846+00:00",
-   "title": "Kinamy Arbol LED Decorativo, Lámpara de Mesita de Decoración con 108 Luces, Alambre de Cobre Ajustable, Decoración del Hogar, Navidad, Crea un Ambiente Romántico y Cálido",
    "v": []
   },
   "B08GDC99PX": {
@@ -5755,6 +5755,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0GK7G1QY3",
+   "c": "Cafeteras",
+   "e": "☕",
+   "img": "https://m.media-amazon.com/images/I/61qFP9g3-WL._AC_UL320_.jpg",
+   "n": 236,
+   "op": 79.99,
+   "p": 55.05,
+   "r": 4.3,
+   "t": "2026-12-29T19:05:53.583526+00:00",
+   "title": "Cafetera Portátil, Cafetera Portatil Capsulas 20BAR, 9600mAh, USB-C"
+  },
+  {
    "a": "B0FJXYBBXH",
    "c": "Jardín",
    "e": "🌱",
@@ -5800,6 +5812,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 24
+  "n": 25
  }
 }

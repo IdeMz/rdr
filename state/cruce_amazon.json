@@ -10251,26 +10251,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45912508631": {
-   "ahorro_vs_amazon": 20,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 181.75,
-   "amz_title": "Disco Duro Gigabyte Gen3 2500E SSD 1TB 1 TB SSD",
-   "asin": "B0BF4KSRD7",
-   "disponible": true,
-   "ean": "4719331844387",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (181.75)",
-   "name": "Gigabyte Gen3 2500E 1TB NVMe M.2 PCIe 3.0 2400MB/s SSD",
-   "pp_drop": 27,
-   "pp_median": 200.94,
-   "pp_price": 145.95,
-   "t": "2026-12-15T18:45:45.560751+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45912508731": {
    "ahorro_vs_amazon": 40,
    "amz_low30": null,
@@ -15550,5 +15530,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-29T18:35:46.748455+00:00"
+ "updated": "2026-12-29T19:05:53.583526+00:00"
 }
