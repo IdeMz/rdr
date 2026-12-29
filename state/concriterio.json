@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-28T21:45:49.968184+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
-  "Televisores": "2026-12-28T08:01:20.712933+00:00",
+  "Televisores": "2026-12-29T13:35:43.965925+00:00",
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
   "Zapatillas": "2026-12-27T19:25:57.440783+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T13:31:18.128158+00:00",
+ "next_at": "2026-12-29T14:03:01.364236+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2705,19 +2705,6 @@
    "title": "Unisex Kids' Zapatilla Advantage Base 2.0 (Niños)",
    "v": []
   },
-  "B0CKXT51LV": {
-   "c": "Zapatillas",
-   "d": 40,
-   "e": "👟",
-   "img": "https://m.media-amazon.com/images/I/51tZGjMiXzL._AC_UL320_.jpg",
-   "m": 1251,
-   "op": 60.0,
-   "p": 36.0,
-   "s": "busqueda",
-   "t": "2026-12-15T13:31:32.982969+00:00",
-   "title": "Hombre Runfalcon 5 Zapatillas de Correr",
-   "v": []
-  },
   "B0CL6ZMTCG": {
    "c": "Barras de sonido",
    "d": 17,
@@ -3041,19 +3028,6 @@
    "s": "ofertas",
    "t": "2026-12-19T12:32:57.049482+00:00",
    "title": "2 Pack Tarjeta De Memoria 8GB con Adaptador SD, Tarjeta De Memoria De Alta Velocidad, UHS-I C10 A1, Tarjeta TF para Tablet/Móvil/Fotocámara/Audio del Coche/Consola De Juegos (TF162 8GB)",
-   "v": []
-  },
-  "B0CZ7GRCPR": {
-   "c": "Grandes electrodomésticos",
-   "d": 28,
-   "e": "🧊",
-   "img": "https://m.media-amazon.com/images/I/81+Q0Lyj5qL._AC_UL320_.jpg",
-   "m": 1250,
-   "op": 28.99,
-   "p": 20.99,
-   "s": "ambas",
-   "t": "2026-12-15T13:06:06.315180+00:00",
-   "title": "Fairy Original TodoEn1 Cápsulas Lavavajillas Máquina Limón, 5x29 Cápsulas",
    "v": []
   },
   "B0CZHN4KKF": {
@@ -3627,6 +3601,19 @@
    "s": "ofertas",
    "t": "2026-12-24T16:21:24.396068+00:00",
    "title": "Mellerware - Freidora sin aceite Crunchy Plus 5.5L 1500W | 11 Menús Predefinidos | Capacidad para 3-5 raciones | Temporizador Programable | Pantalla para controlar la temperatura | Air Fryer 80-200º",
+   "v": []
+  },
+  "B0DW96CFKL": {
+   "c": "Televisores",
+   "d": 25,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71qbM7hXrXL._AC_UL320_.jpg",
+   "m": 1706,
+   "op": 649.0,
+   "p": 489.0,
+   "s": "busqueda",
+   "t": "2026-12-29T13:36:14.870971+00:00",
+   "title": "TCL 65T6C 65 Pulgadas QLED 4K HDR10+ Smart TV con Fire TV, Dolby Atmos",
    "v": []
   },
   "B0DWT5XL24": {
@@ -5669,10 +5656,6 @@
    "t": "2026-12-28T20:46:07.083237+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B01IT18LX4": {
-   "t": "2026-12-28T13:31:10.546388+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
@@ -5751,18 +5734,6 @@
    "r": 4.2,
    "t": "2026-12-29T11:05:09.505349+00:00",
    "title": "Oral-B iO 2 Cepillos de Dientes Eléctricos, Negro Y Rosa, Pack de 2"
-  },
-  {
-   "a": "B0DPJW9RNV",
-   "c": "Domótica",
-   "e": "💡",
-   "img": "https://m.media-amazon.com/images/I/61BNwmruOwL._AC_UL320_.jpg",
-   "n": 144,
-   "op": 29.99,
-   "p": 24.89,
-   "r": 4.3,
-   "t": "2026-12-29T10:31:13.182956+00:00",
-   "title": "PHYSEN Sensor de Movimiento Inalámbrico con Alarma Sonora"
   }
  ],
  "store_skip": {
@@ -5785,6 +5756,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 13
+  "n": 14
  }
 }
