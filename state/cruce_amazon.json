@@ -9566,7 +9566,7 @@
    "pp_drop": 39,
    "pp_median": 100.95,
    "pp_price": 61.95,
-   "t": "2026-12-27T05:50:47.076220+00:00",
+   "t": "2026-12-29T06:20:28.074413+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13110,7 +13110,7 @@
    "pp_drop": 29,
    "pp_median": 414.95,
    "pp_price": 292.95,
-   "t": "2026-12-27T05:50:47.076220+00:00",
+   "t": "2026-12-29T06:20:28.074413+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14045,7 +14045,7 @@
    "ahorro_vs_amazon": 30,
    "amz_low30": null,
    "amz_median": 49.99,
-   "amz_price": 48.31,
+   "amz_price": 47.67,
    "amz_title": "Ariete 155 Tostador 2 ranuras vintage, 810 W, Metal, Verde",
    "asin": "B01MYLJ4WM",
    "disponible": true,
@@ -14057,7 +14057,7 @@
    "pp_drop": 46,
    "pp_median": 64.95,
    "pp_price": 34.99,
-   "t": "2026-12-27T05:50:47.076220+00:00",
+   "t": "2026-12-29T06:20:28.074413+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15651,7 +15651,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T06:05:29.273009+00:00",
+ "night_at": "2026-12-29T06:20:28.074413+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
@@ -15660,5 +15660,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T06:05:29.273009+00:00"
+ "updated": "2026-12-29T06:20:28.074413+00:00"
 }
