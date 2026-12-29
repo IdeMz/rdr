@@ -55,7 +55,7 @@
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-26T21:31:06.326569+00:00",
-  "Nutrición deportiva": "2026-12-27T08:31:09.714147+00:00",
+  "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
   "Oficina": "2026-12-28T19:45:55.860541+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T10:57:43.625275+00:00",
+ "next_at": "2026-12-29T11:31:09.580799+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1925,19 +1925,6 @@
    "title": "Candado Moto Disco con Alarma 110 dB, Antirrobo Moto Freno 7mm",
    "v": []
   },
-  "B0989WQ8LP": {
-   "c": "Gatos",
-   "d": 44,
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/71KhIT5uIVL._AC_UL320_.jpg",
-   "m": 1245,
-   "op": 20.4,
-   "p": 11.48,
-   "s": "ambas",
-   "t": "2026-12-15T10:36:14.056918+00:00",
-   "title": "Gourmet Revelations Mousse con Salsa Pollo comida húmeda gato 24x57 g",
-   "v": []
-  },
   "B098FJ6LXB": {
    "c": "Iluminación",
    "d": 32,
@@ -2300,6 +2287,19 @@
    "s": "ofertas",
    "t": "2026-12-23T12:31:55.579883+00:00",
    "title": "LYLIN Perchero de Pared, Perchas de Acero Inoxidable Montaje en Pared, Ganchos de Perchero para Dormitorio Baño y Cocina (9 Gancho, 1Pcs, Negro Mate)",
+   "v": []
+  },
+  "B0BK8STFVG": {
+   "c": "Nutrición deportiva",
+   "d": 28,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61ul6jP0QnL._AC_UL320_.jpg",
+   "m": 1700,
+   "op": 21.9,
+   "p": 15.69,
+   "s": "ofertas",
+   "t": "2026-12-29T11:01:53.100745+00:00",
+   "title": "L-Citrulina + L-Arginina + Remolacha Vegavero | más de 2900 mg de L Citrulin Malato | Fermentación Vegetal | Sin Aditivos | Pre Workout | Testado en Laboratorio | Vegano | Calidad Alemán",
    "v": []
   },
   "B0BKQXMK3C": {
@@ -5656,6 +5656,10 @@
    "t": "2026-12-28T11:01:22.587873+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00T7L20AQ": {
+   "t": "2026-12-29T11:01:19.718732+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00X0W9WZY": {
    "t": "2026-12-28T12:31:06.888357+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5788,6 +5792,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 8
+  "n": 9
  }
 }
