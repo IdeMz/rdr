@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-28T08:31:06.351247+00:00",
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
   "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
-  "Afeitado y depilación": "2026-12-27T21:35:43.522182+00:00",
+  "Afeitado y depilación": "2026-12-29T16:01:16.484937+00:00",
   "Almacenamiento": "2026-12-26T12:35:45.337120+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-28T10:31:11.460337+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T16:00:48.496774+00:00",
+ "next_at": "2026-12-29T16:28:51.135383+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4864,6 +4864,19 @@
    "title": "Tablet Octa-Core con Funda, Teclado y Ratón-Negro",
    "v": []
   },
+  "B0GYYP2RPN": {
+   "c": "Afeitado y depilación",
+   "d": 20,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/61sgh3n7YkL._AC_UL320_.jpg",
+   "m": 1711,
+   "op": 89.99,
+   "p": 72.19,
+   "s": "ofertas",
+   "t": "2026-12-29T16:01:51.427829+00:00",
+   "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Azul Oscuro",
+   "v": []
+  },
   "B0H1CWKZ8J": {
    "c": "Afeitado y depilación",
    "d": 43,
@@ -5786,6 +5799,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 18
+  "n": 19
  }
 }
