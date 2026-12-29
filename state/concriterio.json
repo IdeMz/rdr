@@ -10,7 +10,7 @@
   "Audio y hi-fi": "2026-12-27T13:15:52.706040+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-28T14:01:16.987432+00:00",
-  "Baño": "2026-12-26T14:05:45.727079+00:00",
+  "Baño": "2026-12-29T10:01:23.992404+00:00",
   "Bebé": "2026-12-25T13:35:41.764790+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
   "Bricolaje": "2026-12-28T20:46:07.083237+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T10:00:29.495083+00:00",
+ "next_at": "2026-12-29T10:29:19.901919+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3551,6 +3551,19 @@
    "title": "Braun Recortadora Todo en Uno Series 5, AIO5565, Negro",
    "v": []
   },
+  "B0DQXZ1LX1": {
+   "c": "Baño",
+   "d": 51,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/71196wvYLGL._AC_UL320_.jpg",
+   "m": 1698,
+   "op": 23.99,
+   "p": 11.72,
+   "s": "ofertas",
+   "t": "2026-12-29T10:01:55.409278+00:00",
+   "title": "BIRDDIE Ganchos de Ventosa para Toallas 2 Uds Dorado Cepillado",
+   "v": []
+  },
   "B0DR8QQSWK": {
    "c": "Baño",
    "d": 34,
@@ -5411,21 +5424,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3tH5fbb",
    "v": []
   },
-  "ae:1005010114604823": {
-   "auto": true,
-   "c": "",
-   "d": 12,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S7e94fe8a8e314d1699cf9308f7994ddbT.png",
-   "m": 1243,
-   "op": 126.08,
-   "p": 110.99,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-15T09:35:45.193148+00:00",
-   "title": "Cámara para Auto DDPAI N5 Dual 4K HDR Delantera y Trasera con IA, Visión Nocturna, WiFi 6, GPS, ADAS, Control por Voz, Modo de Estacionamiento 24H, DVR",
-   "u": "https://s.click.aliexpress.com/e/_c3nr93VJ",
-   "v": []
-  },
   "ae:1005011781311561": {
    "auto": true,
    "c": "",
@@ -5742,6 +5740,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B08FDKWZWB",
+   "c": "Baño",
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/8190D7nGFsL._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 15.99,
+   "p": 10.57,
+   "r": 4.5,
+   "t": "2026-12-29T10:01:23.992404+00:00",
+   "title": "Toalleros Adhesivos de Baño sin Taladro 26 cm, Acero Inoxidable"
+  },
+  {
    "a": "B0FN3S5126",
    "c": "Papelería y manualidades",
    "e": "🎨",
@@ -5764,18 +5774,6 @@
    "r": 4.3,
    "t": "2026-12-29T07:31:07.284478+00:00",
    "title": "Cat Eye Sunglasses Women"
-  },
-  {
-   "a": "B0GT57MN84",
-   "c": "Menaje de cocina",
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/61+1wsJSWTL._AC_UL320_.jpg",
-   "n": 91,
-   "op": 197.99,
-   "p": 135.04,
-   "r": 4.6,
-   "t": "2026-12-29T07:01:21.000599+00:00",
-   "title": "Tefal Ingenio Comfort Max - Juego de 8 Piezas + 12 Acc, Acero inoxidable"
   }
  ],
  "store_skip": {
@@ -5798,6 +5796,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 6
+  "n": 7
  }
 }
