@@ -9530,6 +9530,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "43757357888": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 125.68,
+   "amz_title": "Oral-B iO Series 4 Cepillo de dientes eléctrico – Cepillo de dientes eléctrico, incluye 1 cepillo, tecnología magnética, estuche de viaje, 4 modos de cepillado ",
+   "asin": "B0B4SGW9YW",
+   "disponible": true,
+   "ean": "4210201415022",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "24 % por debajo del habitual en Amazon (125.68)",
+   "name": "Oral-B iO Series 4 Negro Cepillo de dientes eléctrico",
+   "pp_drop": 23,
+   "pp_median": 122.95,
+   "pp_price": 94.95,
+   "t": "2026-12-29T04:50:47.971403+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "43803281789": {
    "ahorro_vs_amazon": -84,
    "amz_low30": null,
@@ -11203,22 +11223,22 @@
    "veredicto": "sin_precio"
   },
   "46186024135": {
-   "ahorro_vs_amazon": 13,
+   "ahorro_vs_amazon": 20,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 2634.03,
+   "amz_price": 2861.89,
    "amz_title": "Benq LU930 videoproyector 5000 lúmenes ANSI DLP WUXGA (1920x1200) Proyector para Escritorio Blanco",
    "asin": "B084GW7XJY",
    "disponible": true,
    "ean": "4718755080647",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "13 % por debajo del habitual en Amazon (2634.03)",
+   "motivo": "20 % por debajo del habitual en Amazon (2861.89)",
    "name": "BenQ Láser WUXGA 1920x1200 5000 lúmenes ANSI DLP Blanco LU930 altavoz 10W 37dB Proyector",
    "pp_drop": 25,
    "pp_median": 3077.95,
    "pp_price": 2298.95,
-   "t": "2026-12-27T04:50:29.918887+00:00",
+   "t": "2026-12-29T04:50:47.971403+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14042,22 +14062,22 @@
    "veredicto": "oferta_real"
   },
   "46599143210": {
-   "ahorro_vs_amazon": -22,
+   "ahorro_vs_amazon": -27,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 1355.59,
+   "amz_price": 1297.91,
    "amz_title": "Microsoft Surface Pro 13\" (12. Edition) Touch Platin Snapdragon X2 Elite 16GB/1TB SSD Win11 EP2-65068 (EP2-65068)",
    "asin": "B0GWFBB2QM",
    "disponible": true,
    "ean": "0196388769568",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 1355.59 frente a 1649.96",
+   "motivo": "Amazon 1297.91 frente a 1649.96",
    "name": "Microsoft Surface Pro 13 12ª Edición Copilot+ 16GB/1TB 13 pulgadas Platino OLED 120Hz Snapdragon X2 Elite",
    "pp_drop": 25,
    "pp_median": 2194.95,
    "pp_price": 1649.96,
-   "t": "2026-12-27T04:50:29.918887+00:00",
+   "t": "2026-12-29T04:50:47.971403+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14621,26 +14641,6 @@
    "t": "2026-12-19T02:20:30.787641+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599145208": {
-   "ahorro_vs_amazon": 35,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 267.78,
-   "amz_title": "Thrustmaster TX Racing Wheel Servo Base, Servo Base (Addon, Base Volante, XboxOne/PC, Force Feedback, Motor Brushless De Clase Industrial), USB 2.0, no_operatin",
-   "asin": "B013WB0OL8",
-   "disponible": true,
-   "ean": "3362934001322",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "35 % por debajo del habitual en Amazon (267.78)",
-   "name": "Thrustmaster TX Racing Wheel Servo Base PC/Xbox One Negro",
-   "pp_drop": 28,
-   "pp_median": 242.96,
-   "pp_price": 174.95,
-   "t": "2026-12-15T04:35:36.028724+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46680832464": {
    "ahorro_vs_amazon": -10,
@@ -15691,14 +15691,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-29T04:35:26.688526+00:00",
+ "night_at": "2026-12-29T04:50:47.971403+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 28,
-  "oferta_real": 22,
+  "oferta_real": 23,
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2026-12-29T04:35:26.688526+00:00"
+ "updated": "2026-12-29T04:50:47.971403+00:00"
 }
