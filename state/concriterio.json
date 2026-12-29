@@ -44,7 +44,7 @@
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-28T11:01:22.587873+00:00",
   "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
-  "Jardín": "2026-12-21T10:31:03.515064+00:00",
+  "Jardín": "2026-12-29T18:01:19.212029+00:00",
   "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
   "Juguetes": "2026-12-27T20:35:40.330266+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T17:57:12.357016+00:00",
+ "next_at": "2026-12-29T18:31:18.421838+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3577,6 +3577,19 @@
    "title": "Cargador USB C de 20 W, 2 Paquetes de Enchufe USB C, Cargador rápido con 2 x 2 m, Cable USBC, Cargador USB rápido para iPhone17 16 15 Plus Pro MAX Samsung Galaxy iPad Huawei Xiaomi, Toma USBC",
    "v": []
   },
+  "B0DSTZZKDX": {
+   "c": "Jardín",
+   "d": 25,
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/71xokuOs5FL._AC_UL320_.jpg",
+   "m": 1715,
+   "op": 37.99,
+   "p": 28.49,
+   "s": "ofertas",
+   "t": "2026-12-29T18:01:52.447190+00:00",
+   "title": "Fundas para muebles de patio, para todas las estaciones 250x150x75cm",
+   "v": []
+  },
   "B0DSWJBFM2": {
    "c": "Videojuegos",
    "d": 39,
@@ -3653,19 +3666,6 @@
    "s": "ambas",
    "t": "2026-12-17T19:02:06.090933+00:00",
    "title": "Swiffer Mopa Seco Y Húmedo Kit (1 Mopa, 8 Paños Secos, 3 Paños Húmedos)",
-   "v": []
-  },
-  "B0DXDTX47W": {
-   "c": "Accesorios de móvil",
-   "d": 44,
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/7118kMkU5rL._AC_UL320_.jpg",
-   "m": 1259,
-   "op": 18.99,
-   "p": 10.59,
-   "s": "ambas",
-   "t": "2026-12-15T17:31:26.078001+00:00",
-   "title": "Anker Zolo 240W Cable USB C Carga Rapida, [1,8m+1,8m] 2Pack PD 3.1, Nylon",
    "v": []
   },
   "B0DXKNBQS6": {
@@ -5747,6 +5747,18 @@
  "renew_day": "2026-12-29",
  "reserve": [
   {
+   "a": "B0FJXYBBXH",
+   "c": "Jardín",
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/71-VovG1ACL._AC_UL320_.jpg",
+   "n": 83,
+   "op": 129.99,
+   "p": 117.32,
+   "r": 4.5,
+   "t": "2026-12-29T18:01:19.212029+00:00",
+   "title": "Juego de 6 Sillas Plegables, Silla de Comedor Plegable con Cojín de Tela y Marco de Acero Reforzado, Silla Plegable Aluminio Exterior Jardín Camping, Sillas de Jardín Apilables hasta 158 kg Caqui"
+  },
+  {
    "a": "B0FBWQ6CK6",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5769,18 +5781,6 @@
    "r": 4.6,
    "t": "2026-12-29T15:05:41.123304+00:00",
    "title": "Sonos Era 100 | Altavoz Inteligente con Wi-Fi, Bluetooth, Compatible con Amazon Alexa - Blanco"
-  },
-  {
-   "a": "B0FDQJ4XKW",
-   "c": "Iluminación",
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/81gzUZcnNdL._AC_UL320_.jpg",
-   "n": 437,
-   "op": 23.99,
-   "p": 19.99,
-   "r": 4.7,
-   "t": "2026-12-29T14:35:47.199877+00:00",
-   "title": "400+20 LED Luces Árbol de Navidad, 8 Modos Luci per Albero di Natale"
   }
  ],
  "store_skip": {
@@ -5804,6 +5804,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 22
+  "n": 23
  }
 }
