@@ -30,7 +30,7 @@
   "Deportes de equipo": "2026-12-29T09:31:09.700159+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-29T10:31:13.182956+00:00",
-  "Droguería": "2026-12-27T21:05:43.523588+00:00",
+  "Droguería": "2026-12-29T12:05:51.834463+00:00",
   "Drones": "2026-12-27T10:01:13.991784+00:00",
   "Fitness en casa": "2026-12-27T11:01:16.765947+00:00",
   "Fotografía": "2026-12-28T19:15:54.253424+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T12:02:03.826679+00:00",
+ "next_at": "2026-12-29T12:33:29.085371+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -556,6 +556,19 @@
    "s": "busqueda",
    "t": "2026-12-24T08:36:22.118534+00:00",
    "title": "Hombre Cartera Eton de Cuero",
+   "v": []
+  },
+  "B00X9VT5TO": {
+   "c": "Droguería",
+   "d": 20,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71dop4mxrbL._AC_UL320_.jpg",
+   "m": 1703,
+   "op": 9.99,
+   "p": 7.98,
+   "s": "busqueda",
+   "t": "2026-12-29T12:06:19.394936+00:00",
+   "title": "Scottex Megarollo Papel Higiénico Seco 12 rollos (24 rollos de un rollo original)",
    "v": []
   },
   "B00X9WY1II": {
@@ -1819,19 +1832,6 @@
    "s": "ofertas",
    "t": "2026-12-24T15:52:09.447056+00:00",
    "title": "Ring Alarm Kit L",
-   "v": []
-  },
-  "B092R5MCB3": {
-   "c": "Gaming",
-   "d": 45,
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/81Wl3jXuL6L._AC_UL320_.jpg",
-   "m": 1248,
-   "op": 29.99,
-   "p": 16.52,
-   "s": "busqueda",
-   "t": "2026-12-15T12:01:48.998066+00:00",
-   "title": "Razer DeathAdder Essential - Ratón Gaming con sensor óptico, 6400 DPI (5 botones programables, interruptores mecánicos, agarres laterales de goma), Negro",
    "v": []
   },
   "B094R1JQ6K": {
@@ -5784,6 +5784,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 10
+  "n": 11
  }
 }
