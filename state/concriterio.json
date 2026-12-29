@@ -24,7 +24,7 @@
   "Componentes PC": "2026-12-29T08:01:23.931749+00:00",
   "Cuidado de la piel": "2026-12-27T09:31:04.923261+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
-  "Cuidado del coche": "2026-12-27T07:01:29.006122+00:00",
+  "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
   "Deportes de equipo": "2026-12-27T13:46:07.479281+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T08:57:10.081020+00:00",
+ "next_at": "2026-12-29T09:27:49.289850+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4682,6 +4682,19 @@
    "title": "Sony BRAVIA Theatre Bar 5 Barra de Sonido 3.1 Canales HT-B500",
    "v": []
   },
+  "B0GTQDV61C": {
+   "c": "Cuidado del coche",
+   "d": 30,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/61pHhiGzqGL._AC_UY218_.jpg",
+   "m": 1696,
+   "op": 8.99,
+   "p": 6.31,
+   "s": "ofertas",
+   "t": "2026-12-29T09:02:06.213857+00:00",
+   "title": "URAQT 2 Piezas Escobillas Limpiaparabrisas de Repuesto, 700mm Gomas de Repuesto Universales, Gomas Limpiaparabrisas De Caucho de Primera Calidad Compatible con Todos los Limpiaparabrisas, Recortables",
+   "v": []
+  },
   "B0GTR33L2Y": {
    "c": "Monitores",
    "d": 30,
@@ -5593,21 +5606,6 @@
    "u": "https://www.awin1.com/pclick.php?p=46082385635&a=3134713&m=77138",
    "v": []
   },
-  "pp:46256205588": {
-   "auto": true,
-   "c": "",
-   "d": 46,
-   "e": "",
-   "img": "https://www.powerplanetonline.com/cdnassets/products/116351/amd-procesador-epyc-9454p-tray-2-75-ghz-principal_l.webp",
-   "m": 1241,
-   "op": 2906.95,
-   "p": 1579.95,
-   "st": "POWERPLANET",
-   "t": "2026-12-15T08:35:33.332215+00:00",
-   "title": "AMD EPYC 9454P Tray 48 Núcleos Socket SP5 96 hilos 3,8GHz Procesador",
-   "u": "https://www.awin1.com/pclick.php?p=46256205588&a=3134713&m=77138",
-   "v": []
-  },
   "pp:46599143346": {
    "auto": true,
    "c": "",
@@ -5788,6 +5786,6 @@
  },
  "x_copy": {
   "day": "2026-12-29",
-  "n": 4
+  "n": 5
  }
 }
