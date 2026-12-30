@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-29T07:31:07.284478+00:00",
   "Gaming": "2026-12-27T17:01:16.587008+00:00",
-  "Gatos": "2026-12-28T14:31:14.054204+00:00",
+  "Gatos": "2026-12-30T15:35:44.757453+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-29T11:36:00.446005+00:00",
   "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T15:35:22.876660+00:00",
+ "next_at": "2026-12-30T16:05:36.519310+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1533,6 +1533,19 @@
    "s": "ofertas",
    "t": "2026-12-17T15:31:42.132689+00:00",
    "title": "MjAMjAM - comida húmeda premium para perros - pura carne disfrute - delicioso puro caballo, paquete de 6 (6 x 800 g), sin cereales con carne extra",
+   "v": []
+  },
+  "B0882C9B7F": {
+   "c": "Gatos",
+   "d": 38,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/61iH2oTZZrL._AC_UL320_.jpg",
+   "m": 1741,
+   "op": 19.21,
+   "p": 11.9,
+   "s": "ofertas",
+   "t": "2026-12-30T15:37:42.702341+00:00",
+   "title": "Venandi Animal Comida de Calidad para Gatos - Pollo, con Carne de Ave Fresca, Comida Seca, sin Cereales, 1 Paquete (1 x 1,5 kg)",
    "v": []
   },
   "B088R5S5TG": {
@@ -4084,19 +4097,6 @@
    "title": "Piano Infantil de 37 Teclas con Micrófono Juguete Musical Portátil - Negro",
    "v": []
   },
-  "B0FJ8X8D1R": {
-   "c": "Iluminación",
-   "d": 36,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/71+XPG3-L5L._AC_UL320_.jpg",
-   "m": 1287,
-   "op": 69.99,
-   "p": 44.99,
-   "s": "busqueda",
-   "t": "2026-12-16T15:31:30.454921+00:00",
-   "title": "Philips Hue Essential Blanco y Color Bombilla LED Inteligente E27 Pack de 4",
-   "v": []
-  },
   "B0FJRNW4C1": {
    "c": "Muebles",
    "d": 37,
@@ -5758,6 +5758,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B01M0IQUYI",
+   "c": "Gatos",
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/81uiv9KEBAL._AC_UL320_.jpg",
+   "n": 113,
+   "op": 22.6,
+   "p": 15.83,
+   "r": 4.2,
+   "t": "2026-12-30T15:35:44.757453+00:00",
+   "title": "Lily's Kitchen Orgánico Pienso Humeda para Gatos Cena de Vacuno (19 x 85g)"
+  },
+  {
    "a": "B0F5VQH4VS",
    "c": "Papelería y manualidades",
    "e": "🎨",
@@ -5806,6 +5818,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 16
+  "n": 17
  }
 }
