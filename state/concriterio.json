@@ -87,8 +87,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T13:41:11.820848+00:00",
- "offer": null,
+ "next_at": "2026-12-30T13:55:53.673290+00:00",
+ "offer": {
+  "a": "B094F93HHL",
+  "m": 2043,
+  "t": "2026-12-30T13:45:53.673290+00:00"
+ },
  "posted": {
   "B0001IOZ98": {
    "c": "Jardín",
@@ -1220,19 +1224,6 @@
    "s": "ofertas",
    "t": "2026-12-29T09:31:57.612276+00:00",
    "title": "HEYSTOP Funda para Nintendo Switch 2 Paquete de Accesorios",
-   "v": []
-  },
-  "B07R59FHVG": {
-   "c": "Almacenamiento",
-   "d": 36,
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/51397sF3bBL._AC_UY218_.jpg",
-   "m": 1282,
-   "op": 9.29,
-   "p": 5.99,
-   "s": "ofertas",
-   "t": "2026-12-16T13:33:48.771828+00:00",
-   "title": "PNY Performance Plus microSDHC Card 32GB Class 10",
    "v": []
   },
   "B07RK6CVS3": {
@@ -5703,7 +5694,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
