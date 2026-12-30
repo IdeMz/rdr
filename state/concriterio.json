@@ -81,13 +81,13 @@
   "Televisores": "2026-12-29T13:35:43.965925+00:00",
   "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
-  "Zapatillas": "2026-12-27T19:25:57.440783+00:00",
+  "Zapatillas": "2026-12-30T10:01:21.207410+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T09:59:33.840007+00:00",
+ "next_at": "2026-12-30T10:31:06.781909+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1220,19 +1220,6 @@
    "s": "busqueda",
    "t": "2026-12-21T20:16:35.556210+00:00",
    "title": "Mercusys MS105G - Switch 5G, 5 Puertos, Plug and Play, sin Ventilador, RJ45",
-   "v": []
-  },
-  "B07RLFCDZS": {
-   "c": "Higiene personal",
-   "d": 39,
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/71TaA3uwYAL._AC_UL320_.jpg",
-   "m": 1274,
-   "op": 21.42,
-   "p": 12.99,
-   "s": "ambas",
-   "t": "2026-12-16T09:31:31.755854+00:00",
-   "title": "Old Spice Deep Sea Desodorante en Barra para Hombre Sin Aluminio, 6x50ml",
    "v": []
   },
   "B07RSWWMLG": {
@@ -3824,6 +3811,19 @@
    "title": "LG 32LR60006LA - TV 32\" FHD (80 cm), Smart TV webOS 23, Procesador α5 AI Gen6, HDR10/HLG, Dolby Digital Plus, AI Sound, Google Assistant, Apple AirPlay, ThinQ, HDMI, USB, Bluetooth, Wi-Fi",
    "v": []
   },
+  "B0F2FCV1RN": {
+   "c": "Zapatillas",
+   "d": 38,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/61Hk7xqiUIL._AC_UL320_.jpg",
+   "m": 1731,
+   "op": 60.0,
+   "p": 37.49,
+   "s": "busqueda",
+   "t": "2026-12-30T10:01:49.460560+00:00",
+   "title": "Mujer BREAKNET Sleek Zapatos",
+   "v": []
+  },
   "B0F2HKDC1Y": {
    "c": "Cuidado de la piel",
    "d": 40,
@@ -5847,6 +5847,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 6
+  "n": 7
  }
 }
