@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-29T18:35:46.748455+00:00",
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
-  "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
+  "Seguridad del hogar": "2026-12-30T08:31:11.188259+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
   "Streaming y TV": "2026-12-28T21:45:49.968184+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T08:30:24.451060+00:00",
+ "next_at": "2026-12-30T09:00:20.113685+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -233,6 +233,19 @@
    "title": "Solgar Omega 3 Triple Concentración | Con EPA y DHA | 50 Cápsulas",
    "v": []
   },
+  "B001BMG22Q": {
+   "c": "Seguridad del hogar",
+   "d": 21,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/51hJ8kZZVHL._AC_UL320_.jpg",
+   "m": 1728,
+   "op": 6.57,
+   "p": 5.2,
+   "s": "ofertas",
+   "t": "2026-12-30T08:32:06.063373+00:00",
+   "title": "Alberts 116774 Cerrojo porta-candados, Recto, con maneta plana y cerradero fijado, Galvanizado, pasivado con capa gruesa, Pletina 140 x 52 mm",
+   "v": []
+  },
   "B001LA57ZQ": {
    "c": "Mochilas y maletas",
    "d": 36,
@@ -257,19 +270,6 @@
    "s": "ofertas",
    "t": "2026-12-22T12:02:04.608883+00:00",
    "title": "Tiger GST35-BK - Reposapiés para guitarrista, color negro",
-   "v": []
-  },
-  "B002VA464S": {
-   "c": "Instrumentos musicales",
-   "d": 36,
-   "e": "🎸",
-   "img": "https://m.media-amazon.com/images/I/61rsWwkSp7L._AC_UL320_.jpg",
-   "m": 1271,
-   "op": 119.99,
-   "p": 76.93,
-   "s": "ofertas",
-   "t": "2026-12-16T08:01:49.717288+00:00",
-   "title": "Logitech G Blue Yeti Micrófono USB para Grabación, Streaming, Gaming",
    "v": []
   },
   "B0030BG9QA": {
@@ -5704,6 +5704,10 @@
  },
  "problem": {},
  "rejected": {
+  "B002WP0EUM": {
+   "t": "2026-12-30T08:31:11.188259+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00BX5FOCK": {
    "t": "2026-12-29T21:46:00.681706+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5728,12 +5732,12 @@
    "t": "2026-12-29T21:46:00.681706+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08CXBTRJS": {
-   "t": "2026-12-29T18:35:46.748455+00:00",
+  "B08563RK1Z": {
+   "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B091PD782Y": {
-   "t": "2026-12-29T08:01:23.931749+00:00",
+  "B08CXBTRJS": {
+   "t": "2026-12-29T18:35:46.748455+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B099FH1GXR": {
@@ -5754,10 +5758,6 @@
   },
   "B0DNTTDKKB": {
    "t": "2026-12-29T20:15:53.345454+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DP5FWHFG": {
-   "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DPGC2PJ4": {
@@ -5787,6 +5787,18 @@
  },
  "renew_day": "2026-12-30",
  "reserve": [
+  {
+   "a": "B07C6BTZLC",
+   "c": "Seguridad del hogar",
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/61AK6iOhpBL._AC_UL320_.jpg",
+   "n": 105,
+   "op": 18.0,
+   "p": 14.4,
+   "r": 4.2,
+   "t": "2026-12-30T08:31:11.188259+00:00",
+   "title": "Cerrojo Cerrado Cerrojo Cerradura Bisagra Cerradura de seguridad Cerradura en acero endurecido chapado en zinc"
+  },
   {
    "a": "B0DFZSGN7J",
    "c": "Impresoras",
@@ -5836,6 +5848,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 3
+  "n": 4
  }
 }
