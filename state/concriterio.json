@@ -47,7 +47,7 @@
   "Jardín": "2026-12-29T18:01:19.212029+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
   "Juguetes": "2026-12-29T20:45:51.685237+00:00",
-  "Lego": "2026-12-27T14:45:49.698878+00:00",
+  "Lego": "2026-12-30T21:15:59.994199+00:00",
   "Limpieza del hogar": "2026-12-29T17:31:23.323569+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-29T07:01:21.000599+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T21:15:30.513285+00:00",
+ "next_at": "2026-12-30T21:43:37.919630+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3395,6 +3395,19 @@
    "title": "MSI mag 274F, 27\", FHD, 1920x1080 - Monitor Gaming, Rapid IPS, 200Hz, 0.5ms, HDR Ready, Eye Care, HDMI 2.0b, DP 1.2a, Sin Marcos, Ajustable en inclinación, Soporte Vesa, Negro",
    "v": []
   },
+  "B0DMSVXBDV": {
+   "c": "Lego",
+   "d": 41,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81Exh1bdcHL._AC_UL320_.jpg",
+   "m": 1752,
+   "op": 32.99,
+   "p": 19.3,
+   "s": "ofertas",
+   "t": "2026-12-30T21:16:33.254320+00:00",
+   "title": "TOSY Magnet Pyramid Stone - 1 Cubo, mil Millones de Formas, 12 Piezas, 243 imanes, diseño holográfico, Puzzle magnético Creativo, Juguete Stem/Steam",
+   "v": []
+  },
   "B0DMWL2XDY": {
    "c": "Decoración navideña",
    "d": 52,
@@ -5787,6 +5800,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B0BGLTYW59",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81Q7GtEiP8L._AC_UL320_.jpg",
+   "n": 13200,
+   "op": 24.99,
+   "p": 16.44,
+   "r": 4.8,
+   "t": "2026-12-30T21:15:59.994199+00:00",
+   "title": "Bloques Magnéticos de Construcción Juguete Educativo Montessori para Niños y Niñas de 3 y 4 Años Bloques Magnéticos para Construcción Infantil Juguetes para Niños 3 Años Juguetes para Niños 3 Años"
+  },
+  {
    "a": "B0CXHYN48P",
    "c": "Smartwatch",
    "e": "⌚",
@@ -5809,18 +5834,6 @@
    "r": 4.3,
    "t": "2026-12-30T18:35:39.386014+00:00",
    "title": "Reloj Cuadrado Delicado para Mujer con NÚMeros ArÁBigos FÁCiles De Leer, Relojes De Vestir para Mujer"
-  },
-  {
-   "a": "B074JFWBVZ",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/816CpelYxBL._AC_UL320_.jpg",
-   "n": 297,
-   "op": 15.99,
-   "p": 10.59,
-   "r": 4.4,
-   "t": "2026-12-30T18:05:53.517428+00:00",
-   "title": "Asmodee Cortex² Challenge Kids, ¡Desafia a tu Cerebro!"
   }
  ],
  "store_skip": {
@@ -5846,6 +5859,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 27
+  "n": 28
  }
 }
