@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
-  "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
+  "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
   "Perfumes": "2026-12-29T08:31:09.516281+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T15:02:29.602095+00:00",
+ "next_at": "2026-12-30T15:35:22.876660+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -179,19 +179,6 @@
    "s": "busqueda",
    "t": "2026-12-17T13:01:46.455918+00:00",
    "title": "Men's Watch",
-   "v": []
-  },
-  "B000FNFSPY": {
-   "c": "Redes y wifi",
-   "d": 40,
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/61BSHSj2AIL._AC_UL320_.jpg",
-   "m": 1285,
-   "op": 12.9,
-   "p": 7.76,
-   "s": "busqueda",
-   "t": "2026-12-16T14:58:51.274125+00:00",
-   "title": "TP-Link TL-SG1005D - Switch Ethernet Gigabit de 5 Puertos, Plug & Play, Carcasa de Plástico, Silencioso, Sobremesa",
    "v": []
   },
   "B000OZEY3A": {
@@ -1181,6 +1168,19 @@
    "s": "ambas",
    "t": "2026-12-18T21:46:14.174107+00:00",
    "title": "Hollow Knight",
+   "v": []
+  },
+  "B07P9ZS8PV": {
+   "c": "Papelería y manualidades",
+   "d": 31,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/61QuIfe1+pL._AC_UL320_.jpg",
+   "m": 1740,
+   "op": 32.11,
+   "p": 22.3,
+   "s": "ofertas",
+   "t": "2026-12-30T15:06:23.619272+00:00",
+   "title": "BIC My Stationery Box, Multipack de 28 Unidades para Regalo, 10 Rotuladores, 6 Bolígrafos, 4 Subrayadores, 1 Corrector de Cinta, 5 Rotuladores Permanentes, 2 Blocs de Notas Adhesivas y 1 Cuaderno A5.",
    "v": []
   },
   "B07R4LQ6HS": {
@@ -3811,19 +3811,6 @@
    "title": "WOLFANG Cámara de Coche 2.5K FHD, Dashcam de Doble Lente para Coches",
    "v": []
   },
-  "B0F32LHPQV": {
-   "c": "Droguería",
-   "d": 37,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/81rDNoNz9LL._AC_UL320_.jpg",
-   "m": 1286,
-   "op": 23.89,
-   "p": 14.99,
-   "s": "ambas",
-   "t": "2026-12-16T15:02:40.543785+00:00",
-   "title": "Fairy Original Todo en Uno Pastillas Lavavajillas Limón, 100 Cápsulas",
-   "v": []
-  },
   "B0F489KXJR": {
    "c": "Bebé",
    "d": 35,
@@ -5691,6 +5678,10 @@
  },
  "problem": {},
  "rejected": {
+  "8883707206": {
+   "t": "2026-12-30T15:05:46.335024+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B002WP0EUM": {
    "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5767,6 +5758,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B0F5VQH4VS",
+   "c": "Papelería y manualidades",
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/81-geIUoNUL._AC_UL320_.jpg",
+   "n": 144,
+   "op": 18.99,
+   "p": 11.99,
+   "r": 4.8,
+   "t": "2026-12-30T15:05:46.335024+00:00",
+   "title": "MGGAO Cuaderno de Rayas para Mujeres y Hombres, 320 Páginas Numeradas"
+  },
+  {
    "a": "B0H7M6HVH4",
    "c": "Accesorios de portátil",
    "e": "🖲️",
@@ -5803,6 +5806,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 15
+  "n": 16
  }
 }
