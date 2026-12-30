@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-29T13:35:43.965925+00:00",
-  "Textil hogar": "2026-12-27T09:01:38.459920+00:00",
+  "Textil hogar": "2026-12-30T11:31:05.864909+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
   "Zapatillas": "2026-12-30T10:01:21.207410+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T11:30:06.945785+00:00",
+ "next_at": "2026-12-30T11:56:20.454063+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -738,6 +738,19 @@
    "s": "busqueda",
    "t": "2026-12-23T15:14:23.168255+00:00",
    "title": "TECKNET Alfombrilla Ratón con Reposamuñecas, Viscoelástica Tacto Agradable",
+   "v": []
+  },
+  "B019JNA68O": {
+   "c": "Textil hogar",
+   "d": 31,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/61MgSFy7eGL._AC_UL320_.jpg",
+   "m": 1734,
+   "op": 29.45,
+   "p": 20.33,
+   "s": "ambas",
+   "t": "2026-12-30T11:31:30.160833+00:00",
+   "title": "Deconovo Cortinas Opacas Térmicas para Dormitorio y Salón, 2 Piezas",
    "v": []
   },
   "B01CP05DFE": {
@@ -1507,19 +1520,6 @@
    "s": "ambas",
    "t": "2026-12-23T21:16:30.175926+00:00",
    "title": "Dodot Toallitas Bebé Sensitive, 840 Toallitas (15 Packs x 56 uds) (El empaque puede variar)",
-   "v": []
-  },
-  "B0833KHBWB": {
-   "c": "Cuidado del coche",
-   "d": 35,
-   "e": "🚙",
-   "img": "https://m.media-amazon.com/images/I/71NZPXQRXkL._AC_UL320_.jpg",
-   "m": 1277,
-   "op": 18.0,
-   "p": 11.73,
-   "s": "ofertas",
-   "t": "2026-12-16T11:02:12.774278+00:00",
-   "title": "Champú y cera para coche Turtle Wax Hybrid Solutions Ceramic, limpiador y abrillantador 2 en 1 con revestimiento cerámico, aroma afrutado, pH equilibrado, elimina la suciedad y deja brillo",
    "v": []
   },
   "B083JJHLT4": {
@@ -5851,6 +5851,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 9
+  "n": 10
  }
 }
