@@ -13291,27 +13291,6 @@
     ]
    }
   },
-  "46599142379": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "PS5 Elden Ring: Shadow of the Erdtree Edition (R2)",
-   "asin": "B0D7PKJPK3",
-   "disponible": true,
-   "ean": "3391892032086",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Elden Ring Shadow of the Erdtree Edition PS5",
-   "pista": "782826 bytes; 0 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 63,
-   "pp_median": 103.95,
-   "pp_price": 38.95,
-   "t": "2026-12-16T01:50:24.250672+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46599142380": {
    "ahorro_vs_amazon": 34,
    "amz_low30": null,
@@ -15481,7 +15460,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T01:20:29.050385+00:00",
+ "night_at": "2026-12-30T03:20:29.036920+00:00",
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 1,
@@ -15490,5 +15469,5 @@
   "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-30T01:20:29.050385+00:00"
+ "updated": "2026-12-30T03:20:29.036920+00:00"
 }
