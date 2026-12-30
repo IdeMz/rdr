@@ -26,7 +26,7 @@
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
-  "Decoración navideña": "2026-12-28T09:31:08.747540+00:00",
+  "Decoración navideña": "2026-12-30T09:31:09.832217+00:00",
   "Deportes de equipo": "2026-12-29T09:31:09.700159+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-29T10:31:13.182956+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T09:28:20.389526+00:00",
+ "next_at": "2026-12-30T09:59:33.840007+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -3980,6 +3980,19 @@
    "title": "Gafas de sol retro polarizadas hexagonales mujer hombre rectangulares de moda con protección UV400 SJ2389",
    "v": []
   },
+  "B0FBWBVF71": {
+   "c": "Decoración navideña",
+   "d": 47,
+   "e": "🎄",
+   "img": "https://m.media-amazon.com/images/I/81LD53u6MoL._AC_UL320_.jpg",
+   "m": 1730,
+   "op": 169.99,
+   "p": 89.99,
+   "s": "busqueda",
+   "t": "2026-12-30T09:31:35.423722+00:00",
+   "title": "Govee Christmas Sparkle String Lights 30M, Control por Aplicación con Alexa",
+   "v": []
+  },
   "B0FC1RMLVN": {
    "c": "eReaders",
    "d": 30,
@@ -5444,21 +5457,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3GzorhA",
    "v": []
   },
-  "ae:1005007540104034": {
-   "auto": true,
-   "c": "",
-   "d": 14,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Se8ceb1c15632469bb6f2b26506b77c24m.png",
-   "m": 1273,
-   "op": 46.74,
-   "p": 40.2,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-16T09:01:23.648634+00:00",
-   "title": "Nuevo Router Xiaomi BE3600 WiFi7 2.4/5GHz Doble Banda 160Mhz 3570Mbps Red Mesh Aceleración de Juegos Puerto Ethernet 2.5G CN",
-   "u": "https://s.click.aliexpress.com/e/_c3NV0WTJ",
-   "v": []
-  },
   "ae:1005007857021904": {
    "auto": true,
    "c": "",
@@ -5757,10 +5755,6 @@
    "t": "2026-12-30T07:01:22.849196+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0B5HFVH7L": {
-   "t": "2026-12-29T09:31:09.700159+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BT4W9JYX": {
    "t": "2026-12-29T20:15:53.345454+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5771,14 +5765,6 @@
   },
   "B0DNTTDKKB": {
    "t": "2026-12-29T20:15:53.345454+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DPGC2PJ4": {
-   "t": "2026-12-29T09:31:09.700159+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0DZNRZV7D": {
-   "t": "2026-12-29T09:31:09.700159+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F5B611WQ": {
@@ -5861,6 +5847,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 5
+  "n": 6
  }
 }
