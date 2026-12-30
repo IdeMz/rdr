@@ -12124,25 +12124,24 @@
    "veredicto": "oferta_real"
   },
   "46239685099": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -3,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": null,
+   "amz_price": 76.63,
    "amz_title": "Moulinex Easy Fry Mega Compact Air Fryer – 7 programas – 7,5 L – Negro",
    "asin": "B0GXK6RX41",
    "disponible": true,
    "ean": "3045380405639",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "Amazon 76.63 frente a 78.95",
    "name": "Moulinex Easy Fry Mega Compact 7,5L 2020W Programas predefinidos Negro EZ8618 pantalla táctil Freidora de aire",
-   "pista": "1539942 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 118.96,
    "pp_price": 78.95,
-   "t": "2026-12-30T10:01:21.207410+00:00",
+   "t": "2026-12-30T16:05:42.693110+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "amazon_mas_barato"
   },
   "46239685492": {
    "ean": "6970492718919",
@@ -15488,11 +15487,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera Espresso Smeg 1,1L Vaporizador 15bar Crema de color ECF02CREU",
-   "pista": "1640358 bytes; 3 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1637211 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 362.95,
    "pp_price": 302.95,
-   "t": "2026-12-30T10:01:21.207410+00:00",
+   "t": "2026-12-30T16:05:42.693110+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15873,12 +15872,12 @@
  },
  "night_at": "2026-12-30T06:50:30.816543+00:00",
  "resumen": {
-  "amazon_mas_barato": 21,
+  "amazon_mas_barato": 22,
   "dudoso": 1,
   "no_esta": 24,
   "oferta_real": 29,
   "pvpr_inflado": 2,
-  "sin_precio": 5
+  "sin_precio": 4
  },
- "updated": "2026-12-30T15:35:44.757453+00:00"
+ "updated": "2026-12-30T16:05:42.693110+00:00"
 }

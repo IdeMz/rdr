@@ -61,7 +61,7 @@
   "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
-  "Perfumes": "2026-12-29T08:31:09.516281+00:00",
+  "Perfumes": "2026-12-30T16:05:42.693110+00:00",
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-27T21:05:43.523588+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T16:05:36.519310+00:00",
+ "next_at": "2026-12-30T16:33:28.865543+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -595,6 +595,19 @@
    "s": "ambas",
    "t": "2026-12-27T09:31:29.964511+00:00",
    "title": "L'Oréal Paris Revitalift Filler Crema Hidratante con Ácido Hialurónico 50ml",
+   "v": []
+  },
+  "B00XAIT3VG": {
+   "c": "Perfumes",
+   "d": 10,
+   "e": "🌸",
+   "img": "https://m.media-amazon.com/images/I/31jfTIMm+dL._AC_UL320_.jpg",
+   "m": 1742,
+   "op": 2.2,
+   "p": 1.99,
+   "s": "busqueda",
+   "t": "2026-12-30T16:06:27.169456+00:00",
+   "title": "Gotas Frescas Colonia Concentrada - Instituto Español 80 ML (14912)",
    "v": []
   },
   "B00XGPVQRC": {
@@ -3265,19 +3278,6 @@
    "title": "DWR Edredón de Plumas y Plumón 4 Estaciones, Cama 135/150-220x240cm",
    "v": []
   },
-  "B0DFZR8R74": {
-   "c": "Impresoras",
-   "d": 10,
-   "e": "🖨️",
-   "img": "https://m.media-amazon.com/images/I/61gVmsMwrcL._AC_UL320_.jpg",
-   "m": 1288,
-   "op": 51.99,
-   "p": 46.9,
-   "s": "ambas",
-   "t": "2026-12-16T16:01:47.117425+00:00",
-   "title": "Canon PIXMA TS3751i Impresora Multifunción Inalámbrica Print App",
-   "v": []
-  },
   "B0DG3T1K2W": {
    "c": "Fitness en casa",
    "d": 46,
@@ -5686,6 +5686,10 @@
    "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0077NQVZQ": {
+   "t": "2026-12-30T16:05:42.693110+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B00BX5FOCK": {
    "t": "2026-12-29T21:46:00.681706+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5706,6 +5710,10 @@
    "t": "2026-12-23T17:08:39.187611+00:00",
    "why": "descartada a mano"
   },
+  "B07R2DDH32": {
+   "t": "2026-12-30T16:05:42.693110+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B07YYJL21Z": {
    "t": "2026-12-29T21:46:00.681706+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5724,10 +5732,6 @@
   },
   "B0BT4W9JYX": {
    "t": "2026-12-29T20:15:53.345454+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0CGJLC8G9": {
-   "t": "2026-12-29T15:35:46.615726+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DNTTDKKB": {
@@ -5798,16 +5802,15 @@
   "ae:1005006018271876": "2026-12-29T19:35:49.215405+00:00",
   "pp:37600254899": "2026-12-29T20:05:42.665171+00:00",
   "pp:37877432550": "2026-12-30T08:01:23.167659+00:00",
-  "pp:45243451548": "2026-12-29T14:05:48.662739+00:00",
   "pp:45912508731": "2026-12-29T20:05:42.665171+00:00",
   "pp:46082385631": "2026-12-29T20:45:51.685237+00:00",
-  "pp:46165551771": "2026-12-29T14:05:48.662739+00:00",
+  "pp:46165551771": "2026-12-30T16:05:42.693110+00:00",
   "pp:46186024135": "2026-12-29T20:45:51.685237+00:00",
   "pp:46186025304": "2026-12-30T08:01:23.167659+00:00",
+  "pp:46256205894": "2026-12-30T16:05:42.693110+00:00",
   "pp:46599140818": "2026-12-29T21:46:00.681706+00:00",
-  "pp:46599141167": "2026-12-29T15:35:46.615726+00:00",
   "pp:46599143206": "2026-12-29T20:05:42.665171+00:00",
-  "pp:46853995878": "2026-12-29T14:05:48.662739+00:00",
+  "pp:46853995878": "2026-12-30T16:05:42.693110+00:00",
   "pp:46853995879": "2026-12-29T21:46:00.681706+00:00"
  },
  "summary_day": "2026-12-29",
@@ -5818,6 +5821,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 17
+  "n": 18
  }
 }
