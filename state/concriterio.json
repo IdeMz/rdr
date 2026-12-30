@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
-  "Audio y hi-fi": "2026-12-29T13:05:48.269041+00:00",
+  "Audio y hi-fi": "2026-12-30T21:45:53.578557+00:00",
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-29T21:15:55.005678+00:00",
   "Baño": "2026-12-29T10:01:23.992404+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T21:43:37.919630+00:00",
+ "next_at": "2026-12-30T22:13:09.247134+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -465,6 +465,19 @@
    "s": "ambas",
    "t": "2026-12-25T08:01:48.521082+00:00",
    "title": "HUDORA BigWheel Scooter 205 I Scooter Robusto de Aluminio I Scooter Urbano Regulable en Altura y Plegable I Scooter para niños y Adultos de hasta 100 kg I Scooter a Pedales con Pata de Cabra",
+   "v": []
+  },
+  "B00IAV917O": {
+   "c": "Audio y hi-fi",
+   "d": 17,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/71oKWt9xnzL._AC_UL320_.jpg",
+   "m": 1753,
+   "op": 89.99,
+   "p": 74.99,
+   "s": "busqueda",
+   "t": "2026-12-30T21:46:26.163722+00:00",
+   "title": "Panasonic RF-D10EG-K Radio Digital Portátil Dab/Dab+/FM, Pantalla LCD Retroiluminada, Alimentación por Batería y por Red Eléctrica, Reloj, Color Negro",
    "v": []
   },
   "B00J0CRUVQ": {
@@ -2885,19 +2898,6 @@
    "s": "ambas",
    "t": "2026-12-30T07:02:06.756763+00:00",
    "title": "Calcetines de Running, Antiampollas, 3 y 5 Pack",
-   "v": []
-  },
-  "B0CVGZBYBQ": {
-   "c": "Barras de sonido",
-   "d": 40,
-   "e": "🎶",
-   "img": "https://m.media-amazon.com/images/I/71o-WVfqsuL._AC_UY218_.jpg",
-   "m": 1297,
-   "op": 39.99,
-   "p": 23.99,
-   "s": "ofertas",
-   "t": "2026-12-16T21:16:32.419973+00:00",
-   "title": "GXTrust Rhox Barra de Sonido con Iluminación RGB 12W (6W RMS), Gris",
    "v": []
   },
   "B0CVVTB2SB": {
@@ -5822,18 +5822,6 @@
    "r": 4.4,
    "t": "2026-12-30T19:05:53.489007+00:00",
    "title": "Polar Grit X2 Pro Titan Reloj GPS Outdoor Cristal de Zafiro"
-  },
-  {
-   "a": "B0DK3QH8L2",
-   "c": "Relojes",
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/51yFEHc9FnL._AC_UL320_.jpg",
-   "n": 538,
-   "op": 27.89,
-   "p": 20.48,
-   "r": 4.3,
-   "t": "2026-12-30T18:35:39.386014+00:00",
-   "title": "Reloj Cuadrado Delicado para Mujer con NÚMeros ArÁBigos FÁCiles De Leer, Relojes De Vestir para Mujer"
   }
  ],
  "store_skip": {
@@ -5859,6 +5847,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 28
+  "n": 29
  }
 }
