@@ -2082,6 +2082,13 @@
     ]
    }
   },
+  "3030050196566": {
+   "a": "B0FRGMSZR4",
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "title": "CUISINART® Máquina de Espresso | Moler, Compactar, Preparar | Espresso, Americano, Cold Brew | Espumador integrado | 16 ajustes | 20 bares | 2,2L | Grano a taza",
+   "v": 3,
+   "via": "ean"
+  },
   "3045380020757": {
    "a": "B09DL7KV24",
    "t": "2026-12-22T06:50:33.417993+00:00",
@@ -6228,6 +6235,13 @@
     ]
    }
   },
+  "6971669788476": {
+   "a": "B0GKGSBWWH",
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "title": "70mai M310 Plus 4K Dash Cam Front, cámara coche mini Wi-Fi 2160P",
+   "v": 3,
+   "via": "modelo"
+  },
   "6971820280290": {
    "a": "B08G4JBL4M",
    "t": "2026-11-29T20:01:01.493532+00:00",
@@ -7703,6 +7717,13 @@
    "title": "Corsair K70 Core Tkl Rgb - Tastatur - Tkl - Hintergrundbeleuchtet - Usb - Qwertz - Deutsch - Tastenschalter: Corsair Mlx Red V2 - Schwarz (cH-911911e",
    "v": 3,
    "via": "nombre"
+  },
+  "840268944810": {
+   "a": "B0C7XHY6YS",
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "title": "Amazon Echo Show 15 (última generación), Pantalla Full HD de 15,6\" | Centro de organización familiar, Fire TV integrado, Mando por voz Alexa, Sonido potente, Co",
+   "v": 3,
+   "via": "ean"
   },
   "840353931473": {
    "a": "B0FJFS8KTY",
@@ -9691,6 +9712,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "44787548913": {
+   "ahorro_vs_amazon": -27,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 219.99,
+   "amz_title": "Amazon Echo Show 15 (última generación), Pantalla Full HD de 15,6\" | Centro de organización familiar, Fire TV integrado, Mando por voz Alexa, Sonido potente, Co",
+   "asin": "B0C7XHY6YS",
+   "disponible": true,
+   "ean": "840268944810",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 219.99 frente a 279.90",
+   "name": "Amazon Echo Show 15 con Fire TV 2024 WiFi Altavoz inteligente Alexa",
+   "pp_drop": 20,
+   "pp_median": 349.0,
+   "pp_price": 279.9,
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "44787551166": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11266,6 +11307,26 @@
      "Thomson Sirius PG55B Proyector Láser RGB Inteligente, Tiro Ultra Corto, Full HD 1080p, Google TV, 60"
     ]
    }
+  },
+  "46186025304": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 374.9,
+   "amz_title": "CUISINART® Máquina de Espresso | Moler, Compactar, Preparar | Espresso, Americano, Cold Brew | Espumador integrado | 16 ajustes | 20 bares | 2,2L | Grano a taza",
+   "asin": "B0FRGMSZR4",
+   "disponible": true,
+   "ean": "3030050196566",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (374.90)",
+   "name": "Cuisinart 2,2L Molinillo integrado 16 posiciones Negro/Plata EM640E 20 bares vaporizador de leche Cafetera espresso",
+   "pp_drop": 22,
+   "pp_median": 383.95,
+   "pp_price": 299.9,
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46186025332": {
    "ahorro_vs_amazon": 6,
@@ -15146,6 +15207,26 @@
     ]
    }
   },
+  "47108335713": {
+   "ahorro_vs_amazon": 43,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 69.79,
+   "amz_title": "70mai M310 Plus 4K Dash Cam Front, cámara coche mini Wi-Fi 2160P",
+   "asin": "B0GKGSBWWH",
+   "disponible": true,
+   "ean": "6971669788476",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "43 % por debajo del habitual en Amazon (69.79)",
+   "name": "70mai M310 Plus 4K WiFi 6 control por voz Dashcam",
+   "pp_drop": 32,
+   "pp_median": 59.0,
+   "pp_price": 39.95,
+   "t": "2026-12-30T04:20:32.576823+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "47131747293": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15521,14 +15602,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T04:05:42.831728+00:00",
+ "night_at": "2026-12-30T04:20:32.576823+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 22,
-  "oferta_real": 21,
+  "oferta_real": 23,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-30T04:05:42.831728+00:00"
+ "updated": "2026-12-30T04:20:32.576823+00:00"
 }
