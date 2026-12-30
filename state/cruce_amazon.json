@@ -7993,6 +7993,13 @@
     ]
    }
   },
+  "8434388428507": {
+   "a": "B0GZGY81Y9",
+   "t": "2026-12-30T07:01:22.849196+00:00",
+   "title": "Android 13 TV Box, RK3528 Quad-Core 4GB RAM 64GB ROM Android Box",
+   "v": 3,
+   "via": "modelo"
+  },
   "8434388447881": {
    "a": "B0DRVDWPV1",
    "t": "2026-11-27T21:15:42.612919+00:00",
@@ -11391,6 +11398,26 @@
    "t": "2026-12-29T13:35:43.965925+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46165552016": {
+   "ahorro_vs_amazon": -10,
+   "amz_low30": null,
+   "amz_median": 49.99,
+   "amz_price": 47.99,
+   "amz_title": "Android 13 TV Box, RK3528 Quad-Core 4GB RAM 64GB ROM Android Box",
+   "asin": "B0GZGY81Y9",
+   "disponible": true,
+   "ean": "8434388428507",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 47.99 frente a 54.99",
+   "name": "Vontar R3 RK3528 4GB/64GB Android 13 4K, Wi-Fi 6, Bluetooth 5.0 y Ethernet 100 Mbps",
+   "pp_drop": 21,
+   "pp_median": 69.99,
+   "pp_price": 54.99,
+   "t": "2026-12-30T07:01:22.849196+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46186024135": {
    "ahorro_vs_amazon": 20,
@@ -15817,12 +15844,12 @@
  },
  "night_at": "2026-12-30T06:50:30.816543+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 21,
   "dudoso": 1,
   "no_esta": 23,
   "oferta_real": 27,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-30T06:50:30.816543+00:00"
+ "updated": "2026-12-30T07:01:22.849196+00:00"
 }

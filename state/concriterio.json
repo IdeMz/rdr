@@ -71,7 +71,7 @@
   "Relojes": "2026-12-28T16:01:27.919126+00:00",
   "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
   "Ropa de abrigo": "2026-12-29T18:35:46.748455+00:00",
-  "Ropa deportiva": "2026-12-28T07:31:11.167724+00:00",
+  "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
   "Seguridad del hogar": "2026-12-26T17:06:46.004276+00:00",
   "Smartwatch": "2026-12-25T21:16:08.748655+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-29T22:12:50.287720+00:00",
+ "next_at": "2026-12-30T07:26:27.332301+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1626,19 +1626,6 @@
    "title": "TECKNET Timbre Inalámbrico Exterior Impermeable, Modelo Para Pilas, Blanco",
    "v": []
   },
-  "B089NGC4ZZ": {
-   "c": "Organización del hogar",
-   "d": 40,
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/71xDDF0xtlL._AC_UL320_.jpg",
-   "m": 1266,
-   "op": 17.99,
-   "p": 10.79,
-   "s": "ofertas",
-   "t": "2026-12-15T21:46:19.799544+00:00",
-   "title": "SONGMICS Juego de 30 Perchas Aterciopeladas, 41,5 cm de Largo, Finas",
-   "v": []
-  },
   "B089Z79YM4": {
    "c": "Ropa deportiva",
    "d": 36,
@@ -2924,6 +2911,19 @@
    "s": "busqueda",
    "t": "2026-12-28T17:01:50.003407+00:00",
    "title": "Samsung Frigorífico Combi No Frost 185.5cm 344L SpaceMax RB34C602DSA/EF",
+   "v": []
+  },
+  "B0CTRXN9WT": {
+   "c": "Ropa deportiva",
+   "d": 36,
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/81ruk1EOZoL._AC_UL320_.jpg",
+   "m": 1725,
+   "op": 42.95,
+   "p": 27.5,
+   "s": "ambas",
+   "t": "2026-12-30T07:02:06.756763+00:00",
+   "title": "Calcetines de Running, Antiampollas, 3 y 5 Pack",
    "v": []
   },
   "B0CVGZBYBQ": {
@@ -5734,6 +5734,10 @@
    "t": "2026-12-29T08:01:23.931749+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B099FH1GXR": {
+   "t": "2026-12-30T07:01:22.849196+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0B5HFVH7L": {
    "t": "2026-12-29T09:31:09.700159+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5762,8 +5766,8 @@
    "t": "2026-12-29T09:31:09.700159+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0G2BTFW6D": {
-   "t": "2026-12-29T07:01:21.000599+00:00",
+  "B0F5B611WQ": {
+   "t": "2026-12-30T07:01:22.849196+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0H88M3DCQ": {
@@ -5779,31 +5783,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-29",
+ "renew_day": "2026-12-30",
  "reserve": [
   {
-   "a": "B00DW5C6IY",
-   "c": "Salud",
-   "e": "🩺",
-   "img": "https://m.media-amazon.com/images/I/51h0uD6uQfL._AC_UL320_.jpg",
-   "n": 694,
-   "op": 20.9,
-   "p": 13.99,
+   "a": "B0C77NMTQ4",
+   "c": "Ropa deportiva",
+   "e": "🏃",
+   "img": "https://m.media-amazon.com/images/I/81DwXrN0XuL._AC_UL320_.jpg",
+   "n": 6200,
+   "op": 18.99,
+   "p": 12.48,
    "r": 4.5,
-   "t": "2026-12-29T20:15:53.345454+00:00",
-   "title": "Beurer KS19 Black BALANZA Cocina 5KG Slate Pizarra Funcion Tara Pantalla LCD Aviso SOBRECARGA Precision 1GRM, Negro Brillante"
-  },
-  {
-   "a": "B0GK7G1QY3",
-   "c": "Cafeteras",
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/61qFP9g3-WL._AC_UL320_.jpg",
-   "n": 236,
-   "op": 79.99,
-   "p": 55.05,
-   "r": 4.3,
-   "t": "2026-12-29T19:05:53.583526+00:00",
-   "title": "Cafetera Portátil, Cafetera Portatil Capsulas 20BAR, 9600mAh, USB-C"
+   "t": "2026-12-30T07:01:22.849196+00:00",
+   "title": "Calcetines Hombre Running, Deporte Algodon Con Acolchado 6 Pares"
   }
  ],
  "store_skip": {
@@ -5827,7 +5819,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-29",
-  "n": 30
+  "day": "2026-12-30",
+  "n": 1
  }
 }
