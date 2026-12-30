@@ -5055,6 +5055,13 @@
    "title": "ECOINKO Cartucho 308XL Negro - 730+ Páginas, Reemplazo para Tinta HP 308 Negro, Tinta Impresora 308 XL para HP Envy 6100e 6120e 6122e 6132e 6152e 6520e 6530e 65",
    "via": "modelo"
   },
+  "5900415030270": {
+   "a": "B0FQC6S6RL",
+   "t": "2026-12-30T07:31:08.336702+00:00",
+   "title": "Huzaro Hero 4.6 RGB Escritorio Gaming ajustable en altura, gestión de cables",
+   "v": 3,
+   "via": "ean"
+  },
   "5901292529925": {
    "a": "B0GVT5HYB3",
    "t": "2026-11-30T17:30:59.997456+00:00",
@@ -9174,6 +9181,24 @@
    "v": 3,
    "via": "ean"
   },
+  "9331911828447": {
+   "a": "",
+   "t": "2026-12-30T07:31:08.336702+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AMZCHEF Extractor de zumos y verduras, Boca XXL de 158MM, Capacidad de 2,8L",
+     "AMZCHEF Multifuncional 4 en 1 grill de contacto, plancha, gofrera y sandwichera con 4 placas antiadh",
+     "AMZCHEF Espumador y vaporizador de leche 8 en 1 con calefacción por"
+    ]
+   }
+  },
   "9331911828744": {
    "a": "",
    "t": "2026-11-26T22:20:33.778537+00:00",
@@ -10857,6 +10882,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45956992108": {
+   "ahorro_vs_amazon": 28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 182.99,
+   "amz_title": "Huzaro Hero 4.6 RGB Escritorio Gaming ajustable en altura, gestión de cables",
+   "asin": "B0FQC6S6RL",
+   "disponible": true,
+   "ean": "5900415030270",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "28 % por debajo del habitual en Amazon (182.99)",
+   "name": "Huzaro Hero 4.6 Fibra de carbono RGB LED con mando 160×60cm 100kg Mesa gaming",
+   "pp_drop": 17,
+   "pp_median": 156.95,
+   "pp_price": 130.95,
+   "t": "2026-12-30T07:31:08.336702+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45956992247": {
    "ahorro_vs_amazon": 7,
    "amz_low30": null,
@@ -11485,6 +11530,31 @@
    "t": "2026-12-30T04:20:32.576823+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46186025310": {
+   "ean": "9331911828447",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "AMZCHEF Vaporizador orientable 20bar Plata CE-AZ-EM1501-SV 1350W 1,5 L Cafetera espresso",
+   "pp_drop": 19,
+   "pp_median": 100.95,
+   "pp_price": 81.9,
+   "t": "2026-12-30T07:31:08.336702+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "AMZCHEF Extractor de zumos y verduras, Boca XXL de 158MM, Capacidad de 2,8L",
+     "AMZCHEF Multifuncional 4 en 1 grill de contacto, plancha, gofrera y sandwichera con 4 placas antiadh",
+     "AMZCHEF Espumador y vaporizador de leche 8 en 1 con calefacción por"
+    ]
+   }
   },
   "46186025332": {
    "ahorro_vs_amazon": 6,
@@ -15846,10 +15916,10 @@
  "resumen": {
   "amazon_mas_barato": 21,
   "dudoso": 1,
-  "no_esta": 23,
-  "oferta_real": 27,
+  "no_esta": 24,
+  "oferta_real": 28,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-30T07:01:22.849196+00:00"
+ "updated": "2026-12-30T07:31:08.336702+00:00"
 }

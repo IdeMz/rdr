@@ -42,7 +42,7 @@
   "Herramientas": "2026-12-29T11:36:00.446005+00:00",
   "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
-  "Impresoras": "2026-12-28T11:01:22.587873+00:00",
+  "Impresoras": "2026-12-30T07:31:08.336702+00:00",
   "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
   "Jardín": "2026-12-29T18:01:19.212029+00:00",
   "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T07:26:27.332301+00:00",
+ "next_at": "2026-12-30T08:00:52.412991+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -738,19 +738,6 @@
    "s": "busqueda",
    "t": "2026-12-23T15:14:23.168255+00:00",
    "title": "TECKNET Alfombrilla Ratón con Reposamuñecas, Viscoelástica Tacto Agradable",
-   "v": []
-  },
-  "B01C8XGXW0": {
-   "c": "Nutrición deportiva",
-   "d": 22,
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/71O7CTJEvLL._AC_UL320_.jpg",
-   "m": 1269,
-   "op": 26.99,
-   "p": 20.99,
-   "s": "ofertas",
-   "t": "2026-12-16T07:02:03.370797+00:00",
-   "title": "Grenade Barra de Proteína - White Chocolate Cookie, 12 x 60 g",
    "v": []
   },
   "B01CP05DFE": {
@@ -2833,6 +2820,19 @@
    "s": "busqueda",
    "t": "2026-12-19T20:41:13.519691+00:00",
    "title": "Epson Impresora multifunción EcoTank ET-2862 A4 con depósito de Tinta, conexión Wi-Fi y hasta 3 años de Tinta incluida",
+   "v": []
+  },
+  "B0CQRGZHNR": {
+   "c": "Impresoras",
+   "d": 22,
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/714y-yQVE-L._AC_UY218_.jpg",
+   "m": 1726,
+   "op": 21.99,
+   "p": 17.14,
+   "s": "ofertas",
+   "t": "2026-12-30T07:31:39.942788+00:00",
+   "title": "colorfly CF244A 44A Cartuchos de Tóner 44A Compatibles para HP 44A CF244A",
    "v": []
   },
   "B0CQTJCF6F": {
@@ -5786,6 +5786,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B0DFZSGN7J",
+   "c": "Impresoras",
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/714m9hvBjeL._AC_UL320_.jpg",
+   "n": 2500,
+   "op": 49.32,
+   "p": 41.69,
+   "r": 4.2,
+   "t": "2026-12-30T07:31:08.336702+00:00",
+   "title": "Canon PIXMA TS3750i Impresora Multifunción Wi-Fi de Inyección de Tinta"
+  },
+  {
    "a": "B0C77NMTQ4",
    "c": "Ropa deportiva",
    "e": "🏃",
@@ -5820,6 +5832,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 1
+  "n": 2
  }
 }
