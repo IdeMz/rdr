@@ -62,7 +62,7 @@
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
   "Perfumes": "2026-12-29T08:31:09.516281+00:00",
-  "Periféricos": "2026-12-28T21:15:55.593824+00:00",
+  "Periféricos": "2026-12-30T12:01:21.136446+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-27T21:05:43.523588+00:00",
   "Proyectores": "2026-12-28T13:01:19.223259+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T11:56:20.454063+00:00",
+ "next_at": "2026-12-30T12:28:42.143311+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2055,19 +2055,6 @@
    "title": "Finish Ultimate Infinity Shine Pastillas para lavavajillas aroma Limón - 80",
    "v": []
   },
-  "B09LVKQMBQ": {
-   "c": "Bebé",
-   "d": 41,
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/71jl62GtcnL._AC_UL320_.jpg",
-   "m": 1278,
-   "op": 169.99,
-   "p": 99.99,
-   "s": "ofertas",
-   "t": "2026-12-16T11:32:16.463334+00:00",
-   "title": "Maxi-Cosi CabrioFix i-Size, Silla Coche Bebé, 0–12 kg, Essential Graphite",
-   "v": []
-  },
   "B09T9P4MSL": {
    "c": "Componentes PC",
    "d": 27,
@@ -3718,6 +3705,19 @@
    "s": "ambas",
    "t": "2026-12-23T09:06:13.382445+00:00",
    "title": "Ultima Pienso para Perros Pequeños Senior con Pollo - 2,5kg",
+   "v": []
+  },
+  "B0DZWMWNRB": {
+   "c": "Periféricos",
+   "d": 32,
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/61oqxc6TioL._AC_UY218_.jpg",
+   "m": 1735,
+   "op": 85.99,
+   "p": 58.47,
+   "s": "ofertas",
+   "t": "2026-12-30T12:01:57.194929+00:00",
+   "title": "MAMBASNAKE X Attack Shark X68PRO HE Teclado Inalámbrico-Contornos Negros",
    "v": []
   },
   "B0DZXQDXK4": {
@@ -5791,6 +5791,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B094F93HHL",
+   "c": "Periféricos",
+   "e": "⌨️",
+   "img": "https://m.media-amazon.com/images/I/71bv8ER-ucL._AC_UY218_.jpg",
+   "n": 3000,
+   "op": 50.15,
+   "p": 40.12,
+   "r": 4.4,
+   "t": "2026-12-30T12:01:21.136446+00:00",
+   "title": "AK33 Teclado Mecánico Con Cable Con Retroiluminación Arcoíris-Azul"
+  },
+  {
    "a": "B07NPWGG81",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5813,18 +5825,6 @@
    "r": 4.7,
    "t": "2026-12-30T10:31:10.835955+00:00",
    "title": "Coleshome Escritorio Pequeño con Estantería Superior, 100x40cm, Negro"
-  },
-  {
-   "a": "B07C6BTZLC",
-   "c": "Seguridad del hogar",
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/61AK6iOhpBL._AC_UL320_.jpg",
-   "n": 105,
-   "op": 18.0,
-   "p": 14.4,
-   "r": 4.2,
-   "t": "2026-12-30T08:31:11.188259+00:00",
-   "title": "Cerrojo Cerrado Cerrojo Cerradura Bisagra Cerradura de seguridad Cerradura en acero endurecido chapado en zinc"
   }
  ],
  "store_skip": {
@@ -5851,6 +5851,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 10
+  "n": 11
  }
 }
