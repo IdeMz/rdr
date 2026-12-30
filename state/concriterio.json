@@ -60,7 +60,7 @@
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
-  "Pequeño electrodoméstico": "2026-12-28T18:01:22.556319+00:00",
+  "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
   "Perfumes": "2026-12-29T08:31:09.516281+00:00",
   "Periféricos": "2026-12-28T21:15:55.593824+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T10:59:29.098353+00:00",
+ "next_at": "2026-12-30T11:30:06.945785+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4344,19 +4344,6 @@
    "title": "LEGO Star Wars Speeder de Cobb Vanth 75437",
    "v": []
   },
-  "B0FQJFJWX6": {
-   "c": "Bolsos y carteras",
-   "d": 40,
-   "e": "👜",
-   "img": "https://m.media-amazon.com/images/I/817xMuVNxCL._AC_UL320_.jpg",
-   "m": 1276,
-   "op": 39.99,
-   "p": 23.99,
-   "s": "ofertas",
-   "t": "2026-12-16T10:31:42.483065+00:00",
-   "title": "Carteras para Hombre Ultrafina co Monedero y protección RFID",
-   "v": []
-  },
   "B0FQNZWLKC": {
    "c": "Audio y hi-fi",
    "d": 22,
@@ -4576,6 +4563,19 @@
    "s": "ambas",
    "t": "2026-12-27T21:36:11.973580+00:00",
    "title": "Braun Depiladora Luz Pulsada Silk·expert Pro 5, PL5311, Blanco/Oro",
+   "v": []
+  },
+  "B0GFX2Q3ZD": {
+   "c": "Pequeño electrodoméstico",
+   "d": 23,
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/71KvZNPjRoL._AC_UY218_.jpg",
+   "m": 1733,
+   "op": 64.99,
+   "p": 49.99,
+   "s": "ofertas",
+   "t": "2026-12-30T11:01:52.895519+00:00",
+   "title": "Midea Microondas 20 litros y 700 W de potencia | Microwave | Horno Microondas Negro de Sobremesa con Plato Giratorio, Función Descongelación, 5 Niveles de Potencia, Temporizador | Microondas sin grill",
    "v": []
   },
   "B0GFYDJ6R7": {
@@ -5791,6 +5791,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B07NPWGG81",
+   "c": "Pequeño electrodoméstico",
+   "e": "🍞",
+   "img": "https://m.media-amazon.com/images/I/61j-TWMLwTL._AC_UY218_.jpg",
+   "n": 296,
+   "op": 100.44,
+   "p": 86.12,
+   "r": 4.3,
+   "t": "2026-12-30T11:01:19.016721+00:00",
+   "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1800W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades"
+  },
+  {
    "a": "B0GSQTRTPC",
    "c": "Oficina",
    "e": "🖊️",
@@ -5839,6 +5851,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 8
+  "n": 9
  }
 }
