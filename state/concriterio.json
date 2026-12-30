@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-28T08:31:06.351247+00:00",
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
-  "Accesorios de portátil": "2026-12-25T10:35:39.655415+00:00",
+  "Accesorios de portátil": "2026-12-30T14:35:47.671205+00:00",
   "Afeitado y depilación": "2026-12-29T16:01:16.484937+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T14:35:43.453770+00:00",
+ "next_at": "2026-12-30T15:02:29.602095+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -1000,19 +1000,6 @@
    "title": "Imex El Zorro - Cajón Barbacoa con Parrilla Inoxidable | 71x41x35 cm | Diseño Robusto y Compacto para Parrilladas al Aire Libre",
    "v": []
   },
-  "B0775PGLD7": {
-   "c": "Fitness en casa",
-   "d": 50,
-   "e": "🏋️",
-   "img": "https://m.media-amazon.com/images/I/71d+fWXyjWL._AC_UL320_.jpg",
-   "m": 1284,
-   "op": 47.99,
-   "p": 23.99,
-   "s": "ambas",
-   "t": "2026-12-16T14:31:39.479845+00:00",
-   "title": "SONGMICS 2 mancuernas hexagonales con revestimiento de neopreno para entrenamiento de fuerza, fitness y hogar",
-   "v": []
-  },
   "B078HGD5SN": {
    "c": "Seguridad del hogar",
    "d": 23,
@@ -1819,6 +1806,19 @@
    "s": "ofertas",
    "t": "2026-12-18T08:58:48.208909+00:00",
    "title": "GrandCA HOME Juego de 4 Sillas de Comedor, Silla de Cocina con Estructura de Madera, Sillas Tapizadas con Asiento de Tela de Retazos (Marrón)",
+   "v": []
+  },
+  "B095KR4LWY": {
+   "c": "Accesorios de portátil",
+   "d": 19,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61L2AHOXpFL._AC_UL320_.jpg",
+   "m": 1739,
+   "op": 10.99,
+   "p": 8.89,
+   "s": "ofertas",
+   "t": "2026-12-30T14:37:34.436205+00:00",
+   "title": "Ewent EW1250 - Ventilador para Portátil - Silencioso - Para Portátiles de hasta 16\" - Almacenamiento de Cables Integrado - Puerto USB Adicional - Antideslizante - Fácil de Transportar",
    "v": []
   },
   "B095VBGJPP": {
@@ -5689,11 +5689,7 @@
    "v": []
   }
  },
- "problem": {
-  "alerted_at": "2026-12-30T14:25:43.453770+00:00",
-  "fails": 3,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B002WP0EUM": {
    "t": "2026-12-30T08:31:11.188259+00:00",
@@ -5771,16 +5767,16 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
-   "a": "B07NPWGG81",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/61j-TWMLwTL._AC_UY218_.jpg",
-   "n": 296,
-   "op": 100.44,
-   "p": 86.12,
-   "r": 4.3,
-   "t": "2026-12-30T11:01:19.016721+00:00",
-   "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1800W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades"
+   "a": "B0H7M6HVH4",
+   "c": "Accesorios de portátil",
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/81Zs5N1L4wL._AC_UL320_.jpg",
+   "n": 262,
+   "op": 21.77,
+   "p": 17.99,
+   "r": 4.4,
+   "t": "2026-12-30T14:35:47.671205+00:00",
+   "title": "TopMate C302 Base de Refrigeración para Portátil Ultra Delgada, Soporte de Enfriamiento con 2 Ventiladores Grandes y Silenciosos y Luz LED Azul"
   }
  ],
  "store_skip": {
@@ -5807,6 +5803,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 14
+  "n": 15
  }
 }
