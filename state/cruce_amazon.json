@@ -6578,6 +6578,13 @@
    "title": "KOSPET Tank T3 Ultra 2 Reloj Inteligente Hombre GPS, Acero Inoxidable Bateria Larga Duracion Reloj Inteligente, 1,43'' AMOLED 5ATM Impermeable Smartwatch Hombre",
    "via": "nombre"
   },
+  "6975069302829": {
+   "a": "B0FJFDPZ6X",
+   "t": "2026-12-30T06:35:26.335358+00:00",
+   "title": "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5000mAh Batería Recargable, Control de App, 3L Bebedero Gatos",
+   "v": 3,
+   "via": "nombre"
+  },
   "6975069309002": {
    "a": "",
    "t": "2026-12-01T15:45:51.080649+00:00",
@@ -9242,7 +9249,7 @@
    "pp_drop": 16,
    "pp_median": 632.95,
    "pp_price": 533.95,
-   "t": "2026-12-28T06:20:40.815542+00:00",
+   "t": "2026-12-30T06:35:26.335358+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -10757,7 +10764,7 @@
    "pp_drop": 18,
    "pp_median": 333.95,
    "pp_price": 272.95,
-   "t": "2026-12-28T06:20:40.815542+00:00",
+   "t": "2026-12-30T06:35:26.335358+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -12400,6 +12407,26 @@
      "Segway Kit de extensión de Antena, Accesorio para cortacéspedes robóticos i2 AWD, i105E, i108E, H500"
     ]
    }
+  },
+  "46599138606": {
+   "ahorro_vs_amazon": 24,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 94.99,
+   "amz_title": "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5000mAh Batería Recargable, Control de App, 3L Bebedero Gatos",
+   "asin": "B0FJFDPZ6X",
+   "disponible": true,
+   "ean": "6975069302829",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "24 % por debajo del habitual en Amazon (94.99)",
+   "name": "PETKIT Eversweet MAX (UVC）3L Fuente para Gatos Sin Cable acero inoxidable inalámbrico",
+   "pp_drop": 20,
+   "pp_median": 89.95,
+   "pp_price": 71.95,
+   "t": "2026-12-30T06:35:26.335358+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599138954": {
    "ahorro_vs_amazon": 24,
@@ -15761,14 +15788,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T06:20:30.034175+00:00",
+ "night_at": "2026-12-30T06:35:26.335358+00:00",
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 23,
-  "oferta_real": 26,
+  "oferta_real": 27,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-30T06:20:30.034175+00:00"
+ "updated": "2026-12-30T06:35:26.335358+00:00"
 }
