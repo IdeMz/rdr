@@ -27,7 +27,7 @@
   "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-30T09:31:09.832217+00:00",
-  "Deportes de equipo": "2026-12-29T09:31:09.700159+00:00",
+  "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
   "Droguería": "2026-12-29T12:05:51.834463+00:00",
@@ -78,7 +78,7 @@
   "Streaming y TV": "2026-12-28T21:45:49.968184+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
-  "Televisores": "2026-12-29T13:35:43.965925+00:00",
+  "Televisores": "2026-12-30T19:45:59.919637+00:00",
   "Textil hogar": "2026-12-30T11:31:05.864909+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
   "Zapatillas": "2026-12-30T10:01:21.207410+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T19:45:41.584523+00:00",
+ "next_at": "2026-12-30T20:11:42.819678+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4929,6 +4929,19 @@
    "title": "HelloBaby Cámara Vigilancia Bebé 5\" IPS sin WiFi, Monitor Bebé con Pantalla",
    "v": []
   },
+  "B0H2FBDJSR": {
+   "c": "Televisores",
+   "d": 33,
+   "e": "📺",
+   "img": "https://m.media-amazon.com/images/I/71OErzNXqqL._AC_UL320_.jpg",
+   "m": 1748,
+   "op": 269.0,
+   "p": 179.0,
+   "s": "busqueda",
+   "t": "2026-12-30T19:47:21.666255+00:00",
+   "title": "Haier S80 QLED Full HD 32\" H32S80GFX, Smart TV con Google TV, Chromecast, Dolby Audio, HDR10, Bluetooth 5.1, USB 2.0 x 2, Total Sonics, HDMI 2.1 x 4 [2026]",
+   "v": []
+  },
   "B0H32CQ6HM": {
    "c": "Camping y montaña",
    "d": 29,
@@ -5674,10 +5687,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "8883707206": {
    "t": "2026-12-30T15:05:46.335024+00:00",
@@ -5731,12 +5741,20 @@
    "t": "2026-12-29T20:15:53.345454+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0D2LK46W8": {
+   "t": "2026-12-30T19:45:59.919637+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DBL9384Q": {
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DNTTDKKB": {
    "t": "2026-12-29T20:15:53.345454+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0DZNRZV7D": {
+   "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0F5B611WQ": {
@@ -5749,6 +5767,10 @@
   },
   "B0GGXQFT7Q": {
    "t": "2026-12-30T10:31:10.835955+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0GR5W4ZNJ": {
+   "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GY4QKF99": {
@@ -5826,6 +5848,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 24
+  "n": 25
  }
 }
