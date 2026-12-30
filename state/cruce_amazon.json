@@ -11113,26 +11113,6 @@
     ]
    }
   },
-  "46034946288": {
-   "ahorro_vs_amazon": 3,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 69.9,
-   "amz_title": "Aiwa WHF-930D Auriculares TV Inalámbricos, Supraaurales HiFi con Conexión óptica. Transmisión Inalámbrica por RF, Selector de 3 Canales, Completamente Recargabl",
-   "asin": "B09LVDTHLT",
-   "disponible": true,
-   "ean": "8435256897784",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 69.90 frente a 67.95",
-   "name": "Aiwa WHF-930D con base de carga Diadema RF 15h Auriculares inalámbricos",
-   "pp_drop": 26,
-   "pp_median": 91.95,
-   "pp_price": 67.95,
-   "t": "2026-12-16T23:50:44.312745+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46034946289": {
    "ahorro_vs_amazon": -7,
    "amz_low30": null,
@@ -12184,26 +12164,6 @@
      "Funda de silicona para RingConn Gen 3 Smart Ring, resistente a los arañazos, antigolpes, suave, apta"
     ]
    }
-  },
-  "46239686435": {
-   "ahorro_vs_amazon": -65,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 197.06,
-   "amz_title": "ULTRAHUMAN Ring Air: Rastreador de sueño y Actividad física, Anillo Inteligente para Mujeres y Hombres, Sin Tarifa de aplicación para Funciones estándar, 7, Oro",
-   "asin": "B0CHF54FW6",
-   "disponible": true,
-   "ean": "8906184873831",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 197.06 frente a 325.95",
-   "name": "Ultrahuman Ring Air Talla 12 Gris Bluetooth Anillo inteligente",
-   "pp_drop": 19,
-   "pp_median": 402.95,
-   "pp_price": 325.95,
-   "t": "2026-12-16T23:50:44.312745+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46239687446": {
    "ahorro_vs_amazon": null,
@@ -15386,11 +15346,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera de filtro Krups AromaCafe 5 0,6L 650W Negro",
-   "pista": "1447091 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1348521 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 72.95,
    "pp_price": 56.0,
-   "t": "2026-12-30T17:35:41.706887+00:00",
+   "t": "2026-12-30T23:50:48.518296+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15790,7 +15750,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T23:20:31.096357+00:00",
+ "night_at": "2026-12-30T23:50:48.518296+00:00",
  "resumen": {
   "amazon_mas_barato": 22,
   "dudoso": 1,
@@ -15799,5 +15759,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-30T23:20:31.096357+00:00"
+ "updated": "2026-12-30T23:50:48.518296+00:00"
 }
