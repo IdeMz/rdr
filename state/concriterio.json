@@ -31,7 +31,7 @@
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-29T10:31:13.182956+00:00",
   "Droguería": "2026-12-29T12:05:51.834463+00:00",
-  "Drones": "2026-12-27T10:01:13.991784+00:00",
+  "Drones": "2026-12-30T16:35:54.986919+00:00",
   "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
   "Fotografía": "2026-12-28T19:15:54.253424+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T16:33:28.865543+00:00",
+ "next_at": "2026-12-30T17:04:59.987396+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -4097,6 +4097,19 @@
    "title": "Piano Infantil de 37 Teclas con Micrófono Juguete Musical Portátil - Negro",
    "v": []
   },
+  "B0FJ1QH15P": {
+   "c": "Drones",
+   "d": 20,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/61MbI25kflL._AC_UL320_.jpg",
+   "m": 1743,
+   "op": 579.0,
+   "p": 463.2,
+   "s": "busqueda",
+   "t": "2026-12-30T16:36:20.982867+00:00",
+   "title": "DJI Pack Neo 2 Motion Vuela Más con RC Motion 3 y Goggles N3",
+   "v": []
+  },
   "B0FJRNW4C1": {
    "c": "Muebles",
    "d": 37,
@@ -5821,6 +5834,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 18
+  "n": 19
  }
 }
