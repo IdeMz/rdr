@@ -2909,6 +2909,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4711081138372": {
+   "a": "B09ND5R61T",
+   "t": "2026-12-30T05:35:21.779946+00:00",
+   "title": "ASUS TUF Gaming M4 Wireless - Ratón Gaming Inalámbrico - Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "4711081173960": {
    "a": "B09HXMKKCM",
    "t": "2026-11-20T00:20:29.083235+00:00",
@@ -5383,6 +5390,13 @@
    "a": "B08VD857CR",
    "t": "2026-11-27T12:35:34.223179+00:00",
    "title": "JBL Charge 5 Altavoz inalámbrico portátil con Bluetooth y batería integrada, resistente al agua (IP67), con PartyBoost para subir el nivel de la fiesta, hasta 2",
+   "v": 3,
+   "via": "nombre"
+  },
+  "6925284312165": {
+   "a": "B0D9RXN8SV",
+   "t": "2026-12-30T05:35:21.779946+00:00",
+   "title": "Zealot Altavoz Bluetooth 60W Portátil Potente Impermeable IPX6 Negro",
    "v": 3,
    "via": "nombre"
   },
@@ -9928,6 +9942,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45368123333": {
+   "ahorro_vs_amazon": 35,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.52,
+   "amz_title": "ASUS TUF Gaming M4 Wireless - Ratón Gaming Inalámbrico - Negro",
+   "asin": "B09ND5R61T",
+   "disponible": true,
+   "ean": "4711081138372",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "35 % por debajo del habitual en Amazon (50.52)",
+   "name": "ASUS TUF Gaming M4 Wireless 12000 DPI 6 botones Bluetooth + 2.4GHz 62 g Ratón gaming inalámbrico",
+   "pp_drop": 25,
+   "pp_median": 43.95,
+   "pp_price": 32.95,
+   "t": "2026-12-30T05:35:21.779946+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45368123334": {
    "ahorro_vs_amazon": 8,
    "amz_low30": null,
@@ -10067,28 +10101,6 @@
    "t": "2026-12-22T12:01:21.242743+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "45403202661": {
-   "ean": "6978515253386",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Dreame Aqua 10 30000Pa LiDAR friegasuelos autovaciado 196 min 6400mAh compatible con Alexa y Google Robot aspirador",
-   "pp_drop": 21,
-   "pp_median": 619.0,
-   "pp_price": 489.9,
-   "t": "2026-12-16T05:10:09.345791+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Dreame Aqua10 Roller White"
-    ],
-    "nombre": [
-     "dreame D20 Air Plus Robot Aspirador y Fregasuelos, Succión de 20.000 Pa",
-     "dreame L10s Ultra Gen 2 Robot Aspirador y Fregasuelo, Succión 10.000 Pa",
-     "dreame L10s Ultra Gen 3 Kit-A Robot Aspirador y Friegasuelos, Succión de 25.000Pa, Cepillo Lateral y"
-    ]
-   }
   },
   "45403205397": {
    "ahorro_vs_amazon": 7,
@@ -11144,6 +11156,26 @@
    "pp_median": 131.95,
    "pp_price": 99.99,
    "t": "2026-12-19T06:35:21.896829+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46146890213": {
+   "ahorro_vs_amazon": -43,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 55.79,
+   "amz_title": "Zealot Altavoz Bluetooth 60W Portátil Potente Impermeable IPX6 Negro",
+   "asin": "B0D9RXN8SV",
+   "disponible": true,
+   "ean": "6925284312165",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 55.79 frente a 79.99",
+   "name": "Zealot S97 80W - Altavoz Bluetooth",
+   "pp_drop": 20,
+   "pp_median": 99.99,
+   "pp_price": 79.99,
+   "t": "2026-12-30T05:35:21.779946+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -14895,11 +14927,11 @@
    "ean": "8434388459815",
    "lista": "candidates",
    "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Dell Precision 5540 15,5 Core i7-9850H 32GB- 512GB SSD - QWERTY Renovado - Estado Excelente",
+   "name": "Dell Precision 5540 15,5 Core i7-9850H 32GB- 512GB SSD - QWERTY Europeo Renovado - Estado Excelente",
    "pp_drop": 25,
    "pp_median": 769.0,
    "pp_price": 579.0,
-   "t": "2026-12-28T05:10:32.390724+00:00",
+   "t": "2026-12-30T05:35:21.779946+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15638,14 +15670,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T05:10:02.805758+00:00",
+ "night_at": "2026-12-30T05:35:21.779946+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 22,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-30T05:10:02.805758+00:00"
+ "updated": "2026-12-30T05:35:21.779946+00:00"
 }
