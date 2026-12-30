@@ -2124,6 +2124,13 @@
    "v": 3,
    "via": "ean"
   },
+  "3045386373505": {
+   "a": "B01CI2JT7C",
+   "t": "2026-12-30T05:10:02.805758+00:00",
+   "title": "Krups F1830110 - Cafetera de goteo, 850 W, de café molido, plástico, blanco",
+   "v": 3,
+   "via": "ean"
+  },
   "3045387293741": {
    "a": "B0DT9SW2LH",
    "t": "2026-11-14T05:50:24.845085+00:00",
@@ -9144,22 +9151,22 @@
    "veredicto": "oferta_real"
   },
   "37600254899": {
-   "ahorro_vs_amazon": 10,
+   "ahorro_vs_amazon": 12,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 39.75,
+   "amz_price": 40.81,
    "amz_title": "Placa Base ASUS Prime H610M-E LGA 1700 H610",
    "asin": "B0C9YNBCCC",
    "disponible": true,
    "ean": "4711387259795",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (39.75)",
+   "motivo": "12 % por debajo del habitual en Amazon (40.81)",
    "name": "ASUS PRIME H610M-E-CSM LAN Gigabit ATX 24 pines Intel H610 LGA 1700 2 ranuras M.2 Placa base",
    "pp_drop": 50,
    "pp_median": 71.95,
    "pp_price": 35.95,
-   "t": "2026-12-28T04:35:25.924945+00:00",
+   "t": "2026-12-30T05:10:02.805758+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -11296,7 +11303,7 @@
    "pp_drop": 24,
    "pp_median": 1900.95,
    "pp_price": 1449.96,
-   "t": "2026-12-28T04:35:25.924945+00:00",
+   "t": "2026-12-30T05:10:02.805758+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15214,6 +15221,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47131747271": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Krups F1830110 - Cafetera de goteo, 850 W, de café molido, plástico, blanco",
+   "asin": "B01CI2JT7C",
+   "disponible": true,
+   "ean": "3045386373505",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Cafetera de filtro Krups AromaCafe 5 0,6L 650W Negro",
+   "pista": "1456694 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 23,
+   "pp_median": 72.95,
+   "pp_price": 56.0,
+   "t": "2026-12-30T05:10:02.805758+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "47131747293": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15610,14 +15638,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T04:50:28.819010+00:00",
+ "night_at": "2026-12-30T05:10:02.805758+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 22,
   "oferta_real": 23,
   "pvpr_inflado": 2,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-30T04:50:28.819010+00:00"
+ "updated": "2026-12-30T05:10:02.805758+00:00"
 }
