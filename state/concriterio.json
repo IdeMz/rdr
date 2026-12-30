@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
-  "Cargadores y baterías": "2026-12-28T16:31:11.113052+00:00",
+  "Cargadores y baterías": "2026-12-30T10:31:10.835955+00:00",
   "Ciclismo": "2026-12-30T09:01:23.143192+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
@@ -56,7 +56,7 @@
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-29T17:01:22.469955+00:00",
   "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
-  "Oficina": "2026-12-28T19:45:55.860541+00:00",
+  "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-29T08:01:23.931749+00:00",
   "Patinetes": "2026-12-27T21:05:43.523588+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T10:31:06.781909+00:00",
+ "next_at": "2026-12-30T10:59:29.098353+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -2172,19 +2172,6 @@
    "title": "CXWXC Rodillo Bicicleta para Bicicleta de 26 a 29 Pulgadas Rodillo Bicicleta Carretera Plegable Rodillo Bicicleta Montaña 150 kg Cargables Rodillos para Bicicletas 6 Velocidades",
    "v": []
   },
-  "B0B94523BB": {
-   "c": "Herramientas",
-   "d": 50,
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/61lFecygMoL._AC_UL320_.jpg",
-   "m": 1275,
-   "op": 59.99,
-   "p": 29.99,
-   "s": "ofertas",
-   "t": "2026-12-16T10:01:37.272645+00:00",
-   "title": "HOTO Juego de Destornillador Eléctrico 3.6V Inalámbrico, 4 N.m de Par",
-   "v": []
-  },
   "B0B9BSNPNK": {
    "c": "Gatos",
    "d": 28,
@@ -2781,6 +2768,19 @@
    "s": "busqueda",
    "t": "2026-12-20T11:00:14.374983+00:00",
    "title": "Powder Lite II Hooded Jacket, Chaqueta Acolchada Con Capucha para Hombre",
+   "v": []
+  },
+  "B0CN6KX41Y": {
+   "c": "Oficina",
+   "d": 30,
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/81RYk6BG+jL._AC_UL320_.jpg",
+   "m": 1732,
+   "op": 239.99,
+   "p": 168.76,
+   "s": "ofertas",
+   "t": "2026-12-30T10:31:57.440733+00:00",
+   "title": "IBF 180 CM Escritorio Grande de Madera para computadora, Escritorio de Oficina en casa de Largo para Dos Personas, Escritorio Ejecutivo de Trabajo rústico en Dormitorio, estación de Trabajo de",
    "v": []
   },
   "B0CN6RX6X8": {
@@ -5771,6 +5771,10 @@
    "t": "2026-12-30T07:01:22.849196+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0GGXQFT7Q": {
+   "t": "2026-12-30T10:31:10.835955+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
@@ -5787,6 +5791,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B0GSQTRTPC",
+   "c": "Oficina",
+   "e": "🖊️",
+   "img": "https://m.media-amazon.com/images/I/71X2WJ3uaKL._AC_UL320_.jpg",
+   "n": 89,
+   "op": 59.99,
+   "p": 48.86,
+   "r": 4.7,
+   "t": "2026-12-30T10:31:10.835955+00:00",
+   "title": "Coleshome Escritorio Pequeño con Estantería Superior, 100x40cm, Negro"
+  },
+  {
    "a": "B07C6BTZLC",
    "c": "Seguridad del hogar",
    "e": "🔐",
@@ -5797,30 +5813,6 @@
    "r": 4.2,
    "t": "2026-12-30T08:31:11.188259+00:00",
    "title": "Cerrojo Cerrado Cerrojo Cerradura Bisagra Cerradura de seguridad Cerradura en acero endurecido chapado en zinc"
-  },
-  {
-   "a": "B0DFZSGN7J",
-   "c": "Impresoras",
-   "e": "🖨️",
-   "img": "https://m.media-amazon.com/images/I/714m9hvBjeL._AC_UL320_.jpg",
-   "n": 2500,
-   "op": 49.32,
-   "p": 41.69,
-   "r": 4.2,
-   "t": "2026-12-30T07:31:08.336702+00:00",
-   "title": "Canon PIXMA TS3750i Impresora Multifunción Wi-Fi de Inyección de Tinta"
-  },
-  {
-   "a": "B0C77NMTQ4",
-   "c": "Ropa deportiva",
-   "e": "🏃",
-   "img": "https://m.media-amazon.com/images/I/81DwXrN0XuL._AC_UL320_.jpg",
-   "n": 6200,
-   "op": 18.99,
-   "p": 12.48,
-   "r": 4.5,
-   "t": "2026-12-30T07:01:22.849196+00:00",
-   "title": "Calcetines Hombre Running, Deporte Algodon Con Acolchado 6 Pares"
   }
  ],
  "store_skip": {
@@ -5847,6 +5839,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 7
+  "n": 8
  }
 }
