@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T14:21:53.186360+00:00",
+ "next_at": "2026-12-30T14:35:43.453770+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -998,19 +998,6 @@
    "s": "ofertas",
    "t": "2026-12-21T10:31:46.450061+00:00",
    "title": "Imex El Zorro - Cajón Barbacoa con Parrilla Inoxidable | 71x41x35 cm | Diseño Robusto y Compacto para Parrilladas al Aire Libre",
-   "v": []
-  },
-  "B0771KH8FL": {
-   "c": "Mochilas y maletas",
-   "d": 55,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/61rQNLR7TeL._AC_UL320_.jpg",
-   "m": 1283,
-   "op": 165.0,
-   "p": 74.0,
-   "s": "ofertas",
-   "t": "2026-12-16T14:01:50.357943+00:00",
-   "title": "TRANVERZ S Maleta, 45 cm, 42 L",
    "v": []
   },
   "B0775PGLD7": {
@@ -5703,7 +5690,8 @@
   }
  },
  "problem": {
-  "fails": 2,
+  "alerted_at": "2026-12-30T14:25:43.453770+00:00",
+  "fails": 3,
   "last": "HTTP 503"
  },
  "rejected": {
