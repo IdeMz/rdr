@@ -18,7 +18,7 @@
   "Café y cápsulas": "2026-12-26T20:05:45.065748+00:00",
   "Camping y montaña": "2026-12-27T14:15:51.990615+00:00",
   "Cargadores y baterías": "2026-12-28T16:31:11.113052+00:00",
-  "Ciclismo": "2026-12-26T19:25:39.824366+00:00",
+  "Ciclismo": "2026-12-30T09:01:23.143192+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-29T08:01:23.931749+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T09:00:20.113685+00:00",
+ "next_at": "2026-12-30T09:28:20.389526+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -777,6 +777,19 @@
    "s": "ofertas",
    "t": "2026-12-24T18:32:42.957693+00:00",
    "title": "Severin HV 7144, Aspiradora manual para sólidos y líquidos, batería de iones de litio de 7.4 V, Incluye cable 12V para encendedor de coche y 3 accesorios, S´POWER home & car Li 20, Blanco/Rojo",
+   "v": []
+  },
+  "B01ING0CZ0": {
+   "c": "Ciclismo",
+   "d": 46,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/716za2SpQQL._AC_UL320_.jpg",
+   "m": 1729,
+   "op": 11.99,
+   "p": 6.5,
+   "s": "ofertas",
+   "t": "2026-12-30T09:01:52.270244+00:00",
+   "title": "Fischer Luz Trasera LED para Bicicleta con batería y Reflector Integrado, protección contra Salpicaduras de Agua según IP44, homologación StVZO",
    "v": []
   },
   "B01KO2I7XU": {
@@ -5848,6 +5861,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 4
+  "n": 5
  }
 }
