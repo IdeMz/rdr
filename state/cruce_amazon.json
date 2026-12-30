@@ -14476,26 +14476,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599144256": {
-   "ahorro_vs_amazon": -81,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 14.9,
-   "amz_title": "Logitech H151 Auriculares con Cable",
-   "asin": "B00ZOOKDU4",
-   "disponible": true,
-   "ean": "5715063064993",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "Amazon 14.90 frente a 26.95",
-   "name": "Logitech H151 Jack 3,5 mm Diadema con micrófono Auriculares",
-   "pp_drop": 34,
-   "pp_median": 40.99,
-   "pp_price": 26.95,
-   "t": "2026-12-16T17:05:55.645833+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144448": {
    "ahorro_vs_amazon": -4,
    "amz_low30": null,
@@ -15466,11 +15446,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera de filtro Krups AromaCafe 5 0,6L 650W Negro",
-   "pista": "1456501 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1447091 bytes; 18 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 23,
    "pp_median": 72.95,
    "pp_price": 56.0,
-   "t": "2026-12-30T11:31:05.864909+00:00",
+   "t": "2026-12-30T17:35:41.706887+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15879,5 +15859,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2026-12-30T17:05:40.738753+00:00"
+ "updated": "2026-12-30T17:35:41.706887+00:00"
 }
