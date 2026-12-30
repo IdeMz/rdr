@@ -45,7 +45,7 @@
   "Impresoras": "2026-12-30T07:31:08.336702+00:00",
   "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
   "Jardín": "2026-12-29T18:01:19.212029+00:00",
-  "Juegos de mesa": "2026-12-27T20:05:41.100994+00:00",
+  "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
   "Juguetes": "2026-12-29T20:45:51.685237+00:00",
   "Lego": "2026-12-27T14:45:49.698878+00:00",
   "Limpieza del hogar": "2026-12-29T17:31:23.323569+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T18:04:07.022814+00:00",
+ "next_at": "2026-12-30T18:32:09.323585+00:00",
  "offer": null,
  "posted": {
   "B0001IOZ98": {
@@ -829,6 +829,19 @@
    "s": "busqueda",
    "t": "2026-12-26T10:02:05.093673+00:00",
    "title": "EGGREE Pack 4 Sillas Comedor Cocina Nórdicas Tapizadas Patas Haya Blanco",
+   "v": []
+  },
+  "B01LXPWCHE": {
+   "c": "Juegos de mesa",
+   "d": 30,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71N57c0sPFL._AC_UL320_.jpg",
+   "m": 1745,
+   "op": 20.99,
+   "p": 14.69,
+   "s": "ofertas",
+   "t": "2026-12-30T18:06:32.639192+00:00",
+   "title": "Asmodee Time's Up! Party Amarillo",
    "v": []
   },
   "B01LYU5FF9": {
@@ -3525,19 +3538,6 @@
    "title": "Fundas para muebles de patio, para todas las estaciones 250x150x75cm",
    "v": []
   },
-  "B0DSWJBFM2": {
-   "c": "Videojuegos",
-   "d": 39,
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
-   "m": 1291,
-   "op": 49.99,
-   "p": 30.49,
-   "s": "ofertas",
-   "t": "2026-12-16T17:36:19.497975+00:00",
-   "title": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
-   "v": []
-  },
   "B0DTQF1MQT": {
    "c": "Altavoces",
    "d": 50,
@@ -5771,6 +5771,18 @@
  "renew_day": "2026-12-30",
  "reserve": [
   {
+   "a": "B074JFWBVZ",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/816CpelYxBL._AC_UL320_.jpg",
+   "n": 297,
+   "op": 15.99,
+   "p": 10.59,
+   "r": 4.4,
+   "t": "2026-12-30T18:05:53.517428+00:00",
+   "title": "Asmodee Cortex² Challenge Kids, ¡Desafia a tu Cerebro!"
+  },
+  {
    "a": "B01M0IQUYI",
    "c": "Gatos",
    "e": "🐱",
@@ -5781,30 +5793,6 @@
    "r": 4.2,
    "t": "2026-12-30T15:35:44.757453+00:00",
    "title": "Lily's Kitchen Orgánico Pienso Humeda para Gatos Cena de Vacuno (19 x 85g)"
-  },
-  {
-   "a": "B0F5VQH4VS",
-   "c": "Papelería y manualidades",
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/81-geIUoNUL._AC_UL320_.jpg",
-   "n": 144,
-   "op": 18.99,
-   "p": 11.99,
-   "r": 4.8,
-   "t": "2026-12-30T15:05:46.335024+00:00",
-   "title": "MGGAO Cuaderno de Rayas para Mujeres y Hombres, 320 Páginas Numeradas"
-  },
-  {
-   "a": "B0H7M6HVH4",
-   "c": "Accesorios de portátil",
-   "e": "🖲️",
-   "img": "https://m.media-amazon.com/images/I/81Zs5N1L4wL._AC_UL320_.jpg",
-   "n": 262,
-   "op": 21.77,
-   "p": 17.99,
-   "r": 4.4,
-   "t": "2026-12-30T14:35:47.671205+00:00",
-   "title": "TopMate C302 Base de Refrigeración para Portátil Ultra Delgada, Soporte de Enfriamiento con 2 Ventiladores Grandes y Silenciosos y Luz LED Azul"
   }
  ],
  "store_skip": {
@@ -5830,6 +5818,6 @@
  },
  "x_copy": {
   "day": "2026-12-30",
-  "n": 21
+  "n": 22
  }
 }
