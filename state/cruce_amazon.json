@@ -7644,6 +7644,21 @@
    "v": 3,
    "via": "ean"
   },
+  "8021735202998": {
+   "a": "",
+   "t": "2026-12-30T06:05:23.707823+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Celly Smartwatch Negro"
+    ],
+    "nombre": [
+     "Vivo Watch GT2 Reloj Inteligente, 25 Días, GPS y Modos Deportivos",
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días",
+     "Reloj Inteligente Hombre GPS, 2,13\"AMOLED Militar Smartwatch Hombre Brújula"
+    ]
+   }
+  },
   "8021735229193": {
    "a": "",
    "t": "2026-12-22T06:05:43.736223+00:00",
@@ -10939,6 +10954,28 @@
     ]
    }
   },
+  "46009647768": {
+   "ean": "8021735202998",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Celly Trainer Watch 2 1,81 pulgadas GPS IP67",
+   "pp_drop": 22,
+   "pp_median": 62.94,
+   "pp_price": 48.99,
+   "t": "2026-12-30T06:05:23.707823+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Celly Smartwatch Negro"
+    ],
+    "nombre": [
+     "Vivo Watch GT2 Reloj Inteligente, 25 Días, GPS y Modos Deportivos",
+     "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días",
+     "Reloj Inteligente Hombre GPS, 2,13\"AMOLED Militar Smartwatch Hombre Brújula"
+    ]
+   }
+  },
   "46009647769": {
    "ean": "6953281010470",
    "lista": "candidates",
@@ -13174,10 +13211,10 @@
    "lista": "candidates",
    "motivo": "14 % por debajo del habitual en Amazon (37.15)",
    "name": "Cámara de Vigilancia Trust 2K Exterior IP65 Visión Nocturna Negro/Blanco IPCAM-3900",
-   "pp_drop": 29,
-   "pp_median": 44.95,
+   "pp_drop": 26,
+   "pp_median": 42.96,
    "pp_price": 31.94,
-   "t": "2026-12-28T05:50:31.631076+00:00",
+   "t": "2026-12-30T06:05:23.707823+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -13537,7 +13574,7 @@
    "pp_drop": 29,
    "pp_median": 170.95,
    "pp_price": 121.96,
-   "t": "2026-12-28T05:50:31.631076+00:00",
+   "t": "2026-12-30T06:05:23.707823+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15697,14 +15734,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-30T05:50:30.023244+00:00",
+ "night_at": "2026-12-30T06:05:23.707823+00:00",
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 1,
-  "no_esta": 22,
+  "no_esta": 23,
   "oferta_real": 25,
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-30T05:50:30.023244+00:00"
+ "updated": "2026-12-30T06:05:23.707823+00:00"
 }
