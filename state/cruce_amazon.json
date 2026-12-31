@@ -1624,6 +1624,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0840353943346": {
+   "a": "B0GHSNQKXX",
+   "t": "2026-12-31T08:31:09.304318+00:00",
+   "title": "Fitbit Google Air - Pulseira de atividade com monitorização da atividade física, frequência cardíaca e Sono, aconselhamento Personalizado baseado em IA - bateri",
+   "v": 3,
+   "via": "ean"
+  },
   "0840353956360": {
    "a": "",
    "t": "2026-12-27T06:50:42.619687+00:00",
@@ -8775,6 +8782,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8720689021784": {
+   "a": "B0DCGK1Y7X",
+   "t": "2026-12-31T08:31:09.304318+00:00",
+   "title": "Philips Sonicare 6100 cepillo dental eléctrico, sónico, 2 modos de cepillado, 3 niveles de intensidad, alerta de presión, EasyStart, SmarTimer, azul claro, HX74",
+   "v": 3,
+   "via": "ean"
+  },
   "8720689027083": {
    "a": "B0GC4J6L69",
    "t": "2026-11-18T00:20:26.737343+00:00",
@@ -10528,6 +10542,26 @@
      "KOSPET Pulse 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
     ]
    }
+  },
+  "45531886680": {
+   "ahorro_vs_amazon": -20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.99,
+   "amz_title": "Fitbit Google Air - Pulseira de atividade com monitorização da atividade física, frequência cardíaca e Sono, aconselhamento Personalizado baseado em IA - bateri",
+   "asin": "B0GHSNQKXX",
+   "disponible": true,
+   "ean": "0840353943346",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 99.99 frente a 119.95",
+   "name": "Google Fitbit Air Obsidiana +40 deportes 5ATM Pulsera de actividad",
+   "pp_drop": 16,
+   "pp_median": 142.95,
+   "pp_price": 119.95,
+   "t": "2026-12-31T08:31:09.304318+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45554418796": {
    "ahorro_vs_amazon": -3,
@@ -12439,6 +12473,26 @@
    "t": "2026-12-30T04:35:24.657007+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46247661580": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 104.99,
+   "amz_title": "Philips Sonicare 6100 cepillo dental eléctrico, sónico, 2 modos de cepillado, 3 niveles de intensidad, alerta de presión, EasyStart, SmarTimer, azul claro, HX74",
+   "asin": "B0DCGK1Y7X",
+   "disponible": true,
+   "ean": "8720689021784",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (104.99)",
+   "name": "Philips Sonicare 6100 21 días HX7406/02 Azul Claro 3 velocidades inalámbrico Cepillo de dientes eléctrico",
+   "pp_drop": 17,
+   "pp_median": 103.95,
+   "pp_price": 85.95,
+   "t": "2026-12-31T08:31:09.304318+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46247661679": {
    "ahorro_vs_amazon": 24,
@@ -15997,12 +16051,12 @@
  },
  "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 1,
   "no_esta": 14,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-31T08:01:28.792486+00:00"
+ "updated": "2026-12-31T08:31:09.304318+00:00"
 }
