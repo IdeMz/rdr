@@ -33,7 +33,7 @@
   "Droguería": "2026-12-29T12:05:51.834463+00:00",
   "Drones": "2026-12-30T16:35:54.986919+00:00",
   "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
-  "Fotografía": "2026-12-28T19:15:54.253424+00:00",
+  "Fotografía": "2026-12-31T09:01:15.710218+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-29T07:31:07.284478+00:00",
   "Gaming": "2026-12-30T17:05:40.738753+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T08:59:35.385269+00:00",
+ "next_at": "2026-12-31T09:29:39.330489+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1366,19 +1366,6 @@
    "title": "Barefoot Hombre Mujer Zapatillas Minimalistas para Zero Drop Soles y Wide Tox Box,Gr.35-48 EU",
    "v": []
   },
-  "B07Z4XRRWS": {
-   "c": "Ropa de abrigo",
-   "d": 30,
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/71ppt5JNIvL._AC_UL320_.jpg",
-   "m": 1304,
-   "op": 90.98,
-   "p": 63.69,
-   "s": "ambas",
-   "t": "2026-12-17T08:31:48.208972+00:00",
-   "title": "Hombre Impermeables Lana Chaquetas Impermeables Esquí Cálidos Invierno Abrigos Térmicos Exteriores Abrigos con Capucha Desmontable",
-   "v": []
-  },
   "B07Z6N28RD": {
    "c": "Cargadores y baterías",
    "d": 44,
@@ -2456,6 +2443,19 @@
    "s": "ofertas",
    "t": "2026-12-22T07:02:00.097778+00:00",
    "title": "XTCASE Funda Magnética para iPhone 13 Translúcido Mate, Negro",
+   "v": []
+  },
+  "B0C783YNW7": {
+   "c": "Fotografía",
+   "d": 21,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61rjFD2GORL._AC_UL320_.jpg",
+   "m": 1760,
+   "op": 239.0,
+   "p": 189.0,
+   "s": "busqueda",
+   "t": "2026-12-31T09:01:46.041733+00:00",
+   "title": "DJI Pack Estándar Osmo Action 4, cámara de acción 4K/120 fps",
    "v": []
   },
   "B0C8Z8K343": {
@@ -4812,19 +4812,6 @@
    "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Azul Oscuro",
    "v": []
   },
-  "B0H1CWKZ8J": {
-   "c": "Afeitado y depilación",
-   "d": 43,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/718sTWWFfyL._AC_UL320_.jpg",
-   "m": 1305,
-   "op": 34.99,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-12-17T08:59:59.698367+00:00",
-   "title": "Braun Mini Depiladora Facial para Mujer, FS1005, Blanco",
-   "v": []
-  },
   "B0H1M9GBWB": {
    "c": "Proyectores",
    "d": 48,
@@ -5708,10 +5695,6 @@
    "t": "2026-12-30T15:05:46.335024+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B002WP0EUM": {
-   "t": "2026-12-30T08:31:11.188259+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0077NQVZQ": {
    "t": "2026-12-30T16:05:42.693110+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5726,10 +5709,6 @@
   },
   "B0844WTQG9": {
    "t": "2026-12-30T18:35:39.386014+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B08563RK1Z": {
-   "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09BZWZS6S": {
@@ -5771,6 +5750,10 @@
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
+  },
+  "B0HJ463B77": {
+   "t": "2026-12-31T09:01:15.710218+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
@@ -5839,6 +5822,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 4
+  "n": 5
  }
 }

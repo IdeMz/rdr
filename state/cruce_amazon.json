@@ -5111,6 +5111,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5707119069571": {
+   "a": "B0HHJLS6J4",
+   "t": "2026-12-31T09:01:15.710218+00:00",
+   "title": "SteelSeries Arctis- GameBuds™ - Auriculares inalámbricos para Gaming - Edición Fortnite - Objeto de bonificación para el Juego, ANC, 2,4 GHz + BT 5.3, Batería 4",
+   "v": 3,
+   "via": "ean"
+  },
   "5714708009405": {
    "a": "B0D71GD3H9",
    "t": "2026-12-31T04:05:33.979418+00:00",
@@ -10652,7 +10659,7 @@
    "pp_drop": 14,
    "pp_median": 999.0,
    "pp_price": 859.0,
-   "t": "2026-12-29T08:31:09.516281+00:00",
+   "t": "2026-12-31T09:01:15.710218+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15531,6 +15538,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "47007155880": {
+   "ahorro_vs_amazon": -6,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 199.99,
+   "amz_title": "SteelSeries Arctis- GameBuds™ - Auriculares inalámbricos para Gaming - Edición Fortnite - Objeto de bonificación para el Juego, ANC, 2,4 GHz + BT 5.3, Batería 4",
+   "asin": "B0HHJLS6J4",
+   "disponible": true,
+   "ean": "5707119069571",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 199.99 frente a 211.96",
+   "name": "Auriculares gaming SteelSeries Arctis GameBuds Fortnite Edition Multicolor",
+   "pp_drop": 14,
+   "pp_median": 246.95,
+   "pp_price": 211.96,
+   "t": "2026-12-31T09:01:15.710218+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "47007155987": {
    "ahorro_vs_amazon": 25,
    "amz_low30": null,
@@ -16051,12 +16078,12 @@
  },
  "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 14,
   "oferta_real": 24,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-31T08:31:09.304318+00:00"
+ "updated": "2026-12-31T09:01:15.710218+00:00"
 }
