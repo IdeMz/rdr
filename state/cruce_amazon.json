@@ -4818,6 +4818,25 @@
     ]
    }
   },
+  "5609060928405": {
+   "a": "",
+   "t": "2026-12-31T06:50:32.003630+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Delta 1903-ss-dst Classic",
+     "DELTA 1903-DST Bar, 5.00 x 12.00 x 5.00 inches, Chrome"
+    ],
+    "nombre": [
+     "Delta Q | Cafetera Cápsulas IconiQ Negra + 60 Cápsulas Café",
+     "Delta Q | Cafetera Cápsulas IconiQ Azul + 60 Cápsulas Café",
+     "Delta Q Cafetera IconiQ Blanca+ 60 cápsulas"
+    ]
+   }
+  },
   "5702017583716": {
    "a": "B0CFVZT2HB",
    "t": "2026-11-19T22:35:22.253874+00:00",
@@ -7980,6 +7999,13 @@
    "t": "2026-11-13T13:25:30.604640+00:00",
    "title": "SaveFamily Slim 4G | Reloj Inteligente Niño/a con Localizador GPS",
    "via": "ean"
+  },
+  "8427542142937": {
+   "a": "B0H94G325S",
+   "t": "2026-12-31T06:50:32.003630+00:00",
+   "title": "ECG Smartwatch Reloj Inteligente Hombre con Llamadas: 1.43\" AMOLED Pantalla Táctil Deportivo Smart Watch con Bluetooth IP68 Impermeable Frecuencia Cardíaca Pres",
+   "v": 3,
+   "via": "nombre"
   },
   "8431775035522": {
    "a": "B0DXKH91X1",
@@ -12532,6 +12558,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599138642": {
+   "ahorro_vs_amazon": 25,
+   "amz_low30": 45.59,
+   "amz_median": 47.99,
+   "amz_price": 43.31,
+   "amz_title": "ECG Smartwatch Reloj Inteligente Hombre con Llamadas: 1.43\" AMOLED Pantalla Táctil Deportivo Smart Watch con Bluetooth IP68 Impermeable Frecuencia Cardíaca Pres",
+   "asin": "B0H94G325S",
+   "disponible": true,
+   "ean": "8427542142937",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "25 % por debajo del habitual en Amazon (47.99)",
+   "name": "Ksix Titanium 1.43 pulgadas Negro Llamadas Bluetooth Frecuencia cardíaca, SpO2, Tensión arterial",
+   "pp_drop": 22,
+   "pp_median": 45.96,
+   "pp_price": 35.95,
+   "t": "2026-12-31T06:50:32.003630+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599138747": {
    "ahorro_vs_amazon": 16,
    "amz_low30": null,
@@ -13581,6 +13627,32 @@
    "t": "2026-12-25T07:31:09.980520+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "46599142047": {
+   "ean": "5609060928405",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Delta Q IconiQ Cápsulas 19bar 0,8L 1200W Cafetera",
+   "pp_drop": 18,
+   "pp_median": 90.96,
+   "pp_price": 74.95,
+   "t": "2026-12-31T06:50:32.003630+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "Delta 1903-ss-dst Classic",
+     "DELTA 1903-DST Bar, 5.00 x 12.00 x 5.00 inches, Chrome"
+    ],
+    "nombre": [
+     "Delta Q | Cafetera Cápsulas IconiQ Negra + 60 Cápsulas Café",
+     "Delta Q | Cafetera Cápsulas IconiQ Azul + 60 Cápsulas Café",
+     "Delta Q Cafetera IconiQ Blanca+ 60 cápsulas"
+    ]
+   }
   },
   "46599142117": {
    "ean": "3045387299064",
@@ -15840,14 +15912,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T06:35:26.610047+00:00",
+ "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
-  "no_esta": 11,
-  "oferta_real": 22,
+  "no_esta": 12,
+  "oferta_real": 23,
   "pvpr_inflado": 3,
   "sin_precio": 7
  },
- "updated": "2026-12-31T06:35:26.610047+00:00"
+ "updated": "2026-12-31T06:50:32.003630+00:00"
 }
