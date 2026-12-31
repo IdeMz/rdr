@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2026-12-31T10:31:05.888054+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
-  "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
+  "Aspiradoras": "2026-12-31T20:31:28.532657+00:00",
   "Audio y hi-fi": "2026-12-30T21:45:53.578557+00:00",
   "Auriculares": "2026-12-31T08:31:09.304318+00:00",
   "Barras de sonido": "2026-12-31T18:31:07.229482+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T20:26:14.306878+00:00",
+ "next_at": "2026-12-31T20:58:46.700417+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -4512,6 +4512,19 @@
    "title": "ROCAM Radio Portátil Dab/Dab+/FM con Bluetooth & 3000mAh Recargable Batería",
    "v": []
   },
+  "B0GMGT447Q": {
+   "c": "Aspiradoras",
+   "d": 44,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/618PaKO+25L._AC_UL320_.jpg",
+   "m": 1781,
+   "op": 889.99,
+   "p": 499.99,
+   "s": "ofertas",
+   "t": "2026-12-31T20:32:33.166619+00:00",
+   "title": "roborock Qrevo Edge 2 Robot Aspirador Succión Extrema de 25000 Pa, Negro",
+   "v": []
+  },
   "B0GNNTX269": {
    "c": "Móviles",
    "d": 26,
@@ -5675,10 +5688,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5782,18 +5792,6 @@
    "r": 4.3,
    "t": "2026-12-31T18:01:15.524962+00:00",
    "title": "BIMANÁN BeSlim Barritas Sustitutivas Cacahuete Crujiente- 2 Barritas Equivalen a una Comida - Dieta Baja en Calorías - Productos para Perder Peso - Caja de 6 Unidades"
-  },
-  {
-   "a": "B0FBGK1C8K",
-   "c": "Juguetes",
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/81ztOhVNIBL._AC_UL320_.jpg",
-   "n": 206,
-   "op": 84.99,
-   "p": 58.83,
-   "r": 4.3,
-   "t": "2026-12-31T16:50:48.662433+00:00",
-   "title": "Coche Teledirigido - 1:18 Coches De Control Remoto 40km/H"
   }
  ],
  "store_skip": {
@@ -5820,6 +5818,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 25
+  "n": 26
  }
 }
