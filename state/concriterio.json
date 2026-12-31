@@ -70,7 +70,7 @@
   "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
   "Relojes": "2026-12-30T18:35:39.386014+00:00",
   "Robots de cocina": "2026-12-31T11:01:38.643870+00:00",
-  "Ropa de abrigo": "2026-12-29T18:35:46.748455+00:00",
+  "Ropa de abrigo": "2026-12-31T19:15:48.864605+00:00",
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
   "Seguridad del hogar": "2026-12-30T08:31:11.188259+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T19:11:11.531522+00:00",
+ "next_at": "2026-12-31T19:44:44.851149+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1649,6 +1649,19 @@
    "s": "busqueda",
    "t": "2026-12-20T07:31:32.110688+00:00",
    "title": "Beurer PO 35 Pulsioxímetro, medición de la saturación de oxígeno (SpO2) y de la frecuencia cardíaca (pulso), uso indoloro, pantalla a color de fácil lectura, visualización de la frecuencia cardíaca",
+   "v": []
+  },
+  "B08MQ2GNZ7": {
+   "c": "Ropa de abrigo",
+   "d": 35,
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/81mm41nnNRL._AC_UL320_.jpg",
+   "m": 1779,
+   "op": 15.99,
+   "p": 10.36,
+   "s": "ofertas",
+   "t": "2026-12-31T19:16:48.914200+00:00",
+   "title": "Invierno Cálido Gorro De Punto y Calentador De Cuello, Gorro De Punto Flexible Con Bola De Pelo, Forro Polar Suave y Grueso, Mascarilla Ajustable Para Mujeres Para Deportes Al Aire Libre",
    "v": []
   },
   "B08PFWQ6NB": {
@@ -3457,19 +3470,6 @@
    "s": "busqueda",
    "t": "2026-12-29T13:36:14.870971+00:00",
    "title": "TCL 65T6C 65 Pulgadas QLED 4K HDR10+ Smart TV con Fire TV, Dolby Atmos",
-   "v": []
-  },
-  "B0DX1XK7ZJ": {
-   "c": "Limpieza del hogar",
-   "d": 35,
-   "e": "🧽",
-   "img": "https://m.media-amazon.com/images/I/71uof+Z5IgL._AC_UL320_.jpg",
-   "m": 1325,
-   "op": 19.99,
-   "p": 12.99,
-   "s": "ambas",
-   "t": "2026-12-17T19:02:06.090933+00:00",
-   "title": "Swiffer Mopa Seco Y Húmedo Kit (1 Mopa, 8 Paños Secos, 3 Paños Húmedos)",
    "v": []
   },
   "B0DXKNBQS6": {
@@ -5675,10 +5675,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5740,10 +5737,6 @@
    "t": "2026-12-31T10:31:05.888054+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GF446459": {
-   "t": "2026-12-30T19:05:53.489007+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GR5W4ZNJ": {
    "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5771,6 +5764,18 @@
  },
  "renew_day": "2026-12-31",
  "reserve": [
+  {
+   "a": "B0FQNQZTR8",
+   "c": "Ropa de abrigo",
+   "e": "🧥",
+   "img": "https://m.media-amazon.com/images/I/61MYdmblu3L._AC_UL320_.jpg",
+   "n": 152,
+   "op": 14.99,
+   "p": 9.49,
+   "r": 4.3,
+   "t": "2026-12-31T19:15:48.864605+00:00",
+   "title": "Pasamontañas Invierno Térmico - Balaclava Sotocasco Cálido Antiviento para Esquí, Moto, Ciclismo, Snowboard, Senderismo Hombre y Mujer"
+  },
   {
    "a": "B0CBFYWF6N",
    "c": "Nutrición deportiva",
@@ -5820,6 +5825,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 23
+  "n": 24
  }
 }
