@@ -9817,28 +9817,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "42093624140": {
-   "ean": "6978602500027",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "KOSPET Magic R10 Negro 1,43 pulgadas AMOLED GPS 13 días +180 deportes 5ATM IP69K Smartwatch",
-   "pp_drop": 31,
-   "pp_median": 158.95,
-   "pp_price": 109.0,
-   "t": "2026-12-17T22:35:27.025225+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "KOSPET Orb 2 Reloj Inteligente Hombre y Mujer, GPS Doble Banda,5 ATM e IP69",
-     "KOSPET TANK T3U2 Special Edition Reloj Inteligente Hombre con GPS Militar",
-     "KOSPET PULSE 2 Reloj Inteligente con GPS, 5 ATM e IP69, Batería 15 Días"
-    ]
-   }
-  },
   "42237370985": {
    "ahorro_vs_amazon": 41,
    "amz_low30": null,
@@ -11451,28 +11429,6 @@
     ]
    }
   },
-  "46009647769": {
-   "ean": "6953281010470",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Imoo Watch Phone X10 Gris 1,6 pulgadas AMOLED GPS Llamadas Bluetooth IP68",
-   "pp_drop": 31,
-   "pp_median": 336.99,
-   "pp_price": 232.95,
-   "t": "2026-12-17T21:31:15.654540+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "ZDD Silla de Oficina Cojín Asiento de Coche Asiento de Estudiante Cojín para computadora (Color : 00"
-    ],
-    "nombre": [
-     "imoo Reloj Inteligente Phone X10, Reloj Inteligente para niños con Video HD",
-     "imoo X10 Reloj Inteligente Niño con Teléfono, Localizador GPS Niños Gris",
-     "imoo X10 Watch Phone, 4G-Smartwatch Kinder mit HD-Videoanrufen, Smartwatch für Kinder mit GPS-Echtze"
-    ]
-   }
-  },
   "46009647838": {
    "ahorro_vs_amazon": 31,
    "amz_low30": null,
@@ -12372,27 +12328,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46239683092": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "SSD Silicon Power 2.5\" 240GB S55 Slim SATA3 550/450MB/S 7MM",
-   "asin": "B00D4AVS6I",
-   "disponible": true,
-   "ean": "4712702629156",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Silicon Power Slim S55 240GB Negro SATA 2,5 pulgadas 550MB/s SSD",
-   "pista": "1441870 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 33,
-   "pp_median": 53.95,
-   "pp_price": 35.95,
-   "t": "2026-12-17T23:05:20.416502+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46239683786": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -12555,26 +12490,6 @@
    "t": "2026-12-28T06:20:40.815542+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
-  },
-  "46239686422": {
-   "ean": "6975377556242",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Ringconn Gen 3 Cepillada Talla 12 Plata Bluetooth Anillo inteligente",
-   "pp_drop": 26,
-   "pp_median": 472.95,
-   "pp_price": 351.95,
-   "t": "2026-12-17T22:05:24.668088+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Funda de silicona para RingConn Gen 3 Smart Ring, resistente a los arañazos, antigolpes, suave, apta"
-    ]
-   }
   },
   "46239687446": {
    "ahorro_vs_amazon": null,
@@ -12879,28 +12794,6 @@
     ]
    }
   },
-  "46256206076": {
-   "ean": "8721008412306",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Kit de montaje universal de antena Segway Navimow resistente a la intemperie Negro",
-   "pp_drop": 45,
-   "pp_median": 63.95,
-   "pp_price": 34.94,
-   "t": "2026-12-17T21:31:15.654540+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Navimow Kit de Montaje de Antena, Compatible con Las Series X4, X3, i2 AWD, i1 de Navimow y Terranox",
-     "Yanmis Soporte de Montaje en Pared para Antena GPS para Segway Navimow",
-     "Segway Kit de extensión de Antena, Accesorio para cortacéspedes robóticos i2 AWD, i105E, i108E, H500"
-    ]
-   }
-  },
   "46599138606": {
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
@@ -13195,26 +13088,6 @@
      "ASUS ROG Strix XG27AQDNG - Monitor Gaming de 27 Pulgadas, 1440p QD-OLED, 360 Hz, Neo Proximity Senso"
     ]
    }
-  },
-  "46599139972": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 96.99,
-   "amz_title": "ASUS VA259HGA Monitor Gaming Eye Care de 25 Pulgadas, IPS, Full HD, sin Marco, 120 Hz, Adaptive-Sync, MPRT de 1 ms, HDMI, VGA, luz Azul Baja, antiparpadeo, Mont",
-   "asin": "B0DSW1V861",
-   "disponible": true,
-   "ean": "4711387740170",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 138.94 en PowerPlanet, pero en Amazon suele estar a 96.99",
-   "name": "Monitor gaming ASUS 24,5 pulgadas FHD IPS 120Hz Negro VA259HGA",
-   "pp_drop": 35,
-   "pp_median": 138.94,
-   "pp_price": 89.9,
-   "t": "2026-12-17T22:05:24.668088+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46599140242": {
    "ahorro_vs_amazon": -6,
@@ -16168,7 +16041,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T06:50:32.003630+00:00",
+ "night_at": "2026-12-31T23:05:24.263499+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -16177,5 +16050,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-31T21:31:02.334359+00:00"
+ "updated": "2026-12-31T23:05:24.263499+00:00"
 }
