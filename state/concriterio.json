@@ -53,7 +53,7 @@
   "Menaje de cocina": "2026-12-31T14:55:56.225767+00:00",
   "Mochilas y maletas": "2026-12-31T07:01:20.603853+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
-  "Muebles": "2026-12-27T18:05:20.270325+00:00",
+  "Muebles": "2026-12-31T16:20:49.150332+00:00",
   "Móviles": "2026-12-31T13:31:08.575585+00:00",
   "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T16:17:05.787143+00:00",
+ "next_at": "2026-12-31T16:47:21.037048+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2886,19 +2886,6 @@
    "title": "Philips 5000 Batidora de Vaso ProBlend Plus, 1200W, vaso de 2L + acc, Negro",
    "v": []
   },
-  "B0CX8MQF7R": {
-   "c": "eReaders",
-   "d": 45,
-   "e": "📖",
-   "img": "https://m.media-amazon.com/images/I/51pmm0EECYL._AC_UL320_.jpg",
-   "m": 1319,
-   "op": 299.99,
-   "p": 164.0,
-   "s": "busqueda",
-   "t": "2026-12-17T16:02:57.298373+00:00",
-   "title": "Kindle Colorsoft de Amazon 16 GB (modelo de 2024): con pantalla a color que da vida a las portadas y al contenido, resaltada ahora en color. Sin publicidad, negro",
-   "v": []
-  },
   "B0CXP12QDQ": {
    "c": "Baño",
    "d": 29,
@@ -4434,6 +4421,19 @@
    "title": "Sartén cerámica 28 cm con tapa Sartenes con mango extraíble-azul claro",
    "v": []
   },
+  "B0G6CYKRPG": {
+   "c": "Muebles",
+   "d": 10,
+   "e": "🪑",
+   "img": "https://m.media-amazon.com/images/I/81ayxifTJtL._AC_UL320_.jpg",
+   "m": 1774,
+   "op": 419.99,
+   "p": 379.04,
+   "s": "busqueda",
+   "t": "2026-12-31T16:21:16.415654+00:00",
+   "title": "YINIX Sofá Cama 3 Plazas de 200cm, Sofá de Suelo Modular de Pana (Sin Montaje), Sofá Nube Plegable Sin Estructura, Funda Lavable, Cama de Invitados",
+   "v": []
+  },
   "B0G6CZ9MFT": {
    "c": "",
    "d": 40,
@@ -5688,10 +5688,6 @@
  },
  "problem": {},
  "rejected": {
-  "B0077NQVZQ": {
-   "t": "2026-12-30T16:05:42.693110+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5707,10 +5703,6 @@
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
-  },
-  "B07R2DDH32": {
-   "t": "2026-12-30T16:05:42.693110+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0844WTQG9": {
    "t": "2026-12-30T18:35:39.386014+00:00",
@@ -5849,6 +5841,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 18
+  "n": 19
  }
 }

@@ -1223,6 +1223,26 @@
     ]
    }
   },
+  "0760557865322": {
+   "a": "",
+   "t": "2026-12-31T16:20:49.150332+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go"
+    ],
+    "modelo": [
+     "Transcend Disco duro Externo Antigolpes StoreJet 25M3 4TB, Backup One-Touch",
+     "Transcend SSD portátil Doble ESD310 128GB, 1050 MB/s, USB-A+C, Memoria USB",
+     "Transcend SSD portátil Doble ESD310 256GB, 1050 MB/s, USB-A+C, Memoria USB"
+    ],
+    "nombre": [
+     "Transcend SSD MTE255S PCIe 4.0 M.2 2280 1TB, 7400 MB/s, con Disipador",
+     "Samsung 990 SSD PCIe 4.0 x4, NVMe M.2(2280), 1TB",
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go"
+    ]
+   }
+  },
   "0760557865339": {
    "a": "",
    "t": "2026-12-25T06:35:24.181313+00:00",
@@ -10481,24 +10501,24 @@
    "veredicto": "amazon_mas_barato"
   },
   "45403205397": {
-   "ahorro_vs_amazon": 7,
+   "ahorro_vs_amazon": 12,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 166.88,
+   "amz_price": 176.5,
    "amz_title": "Corsair Whiit CMW16GX4M2E3200C16W - Memoria para PC de escritorio VENGANCE RGB Series DDR4-3200MHz de 16 GB [2 x 8 GB]",
    "asin": "B096QQXJ92",
    "disponible": true,
    "ean": "840006614692",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "solo 7 % por debajo del habitual en Amazon (166.88)",
+   "motivo": "12 % por debajo del habitual en Amazon (176.50)",
    "name": "Corsair Vengeance RGB Pro 16GB DDR4 3200MHz CL16 DIMM Memoria RAM",
    "pp_drop": 18,
    "pp_median": 187.95,
    "pp_price": 154.95,
-   "t": "2026-12-29T16:01:16.484937+00:00",
+   "t": "2026-12-31T16:20:49.150332+00:00",
    "v": 3,
-   "veredicto": "dudoso"
+   "veredicto": "oferta_real"
   },
   "45403214460": {
    "ahorro_vs_amazon": 10,
@@ -15203,31 +15223,6 @@
     ]
    }
   },
-  "46853995712": {
-   "ean": "6978794731575",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Purificador de aire MOVA Puris P10 Gris HEPA H13 App CADR 380m³/h",
-   "pp_drop": 46,
-   "pp_median": 290.94,
-   "pp_price": 155.94,
-   "t": "2026-12-17T16:01:10.151129+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "AROEVE Purificador de Aire con Filtro HEPA H13 de 3 Etapas, con un Consumo de Energía de tan solo 5W",
-     "Levoit Purificador de Aire con Filtro HEPA, Portátil, Core Mini Blanco",
-     "Philips 600i Purificador de Aire HEPA, 44 m², Ultrasilencioso 19dB*, Blanco"
-    ]
-   }
-  },
   "46853995877": {
    "ean": "6979287180115",
    "lista": "to_verify",
@@ -15998,6 +15993,33 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47154704886": {
+   "ean": "0760557865322",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SSD Transcend 410S 1TB NVMe PCIe 4.0 M.2 2242 Negro",
+   "pp_drop": 11,
+   "pp_median": 393.95,
+   "pp_price": 348.95,
+   "t": "2026-12-31T16:20:49.150332+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go"
+    ],
+    "modelo": [
+     "Transcend Disco duro Externo Antigolpes StoreJet 25M3 4TB, Backup One-Touch",
+     "Transcend SSD portátil Doble ESD310 128GB, 1050 MB/s, USB-A+C, Memoria USB",
+     "Transcend SSD portátil Doble ESD310 256GB, 1050 MB/s, USB-A+C, Memoria USB"
+    ],
+    "nombre": [
+     "Transcend SSD MTE255S PCIe 4.0 M.2 2280 1TB, 7400 MB/s, con Disipador",
+     "Samsung 990 SSD PCIe 4.0 x4, NVMe M.2(2280), 1TB",
+     "Transcend SSD MTE410S PCIe 4.0 M.2 2242 1TB, 5000 MB/s, Lenovo Legion Go"
+    ]
+   }
+  },
   "47154704907": {
    "ean": "0760557843115",
    "lista": "candidates",
@@ -16201,11 +16223,11 @@
  "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
-  "dudoso": 1,
-  "no_esta": 17,
-  "oferta_real": 26,
+  "dudoso": 0,
+  "no_esta": 18,
+  "oferta_real": 27,
   "pvpr_inflado": 4,
   "sin_precio": 9
  },
- "updated": "2026-12-31T15:50:50.402034+00:00"
+ "updated": "2026-12-31T16:20:49.150332+00:00"
 }
