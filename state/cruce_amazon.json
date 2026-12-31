@@ -11603,7 +11603,7 @@
    "pp_drop": 32,
    "pp_median": 73.96,
    "pp_price": 49.95,
-   "t": "2026-12-29T05:10:31.295851+00:00",
+   "t": "2026-12-31T05:35:27.591141+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11689,7 +11689,7 @@
    "pp_drop": 24,
    "pp_median": 320.95,
    "pp_price": 242.96,
-   "t": "2026-12-29T05:10:31.295851+00:00",
+   "t": "2026-12-31T05:35:27.591141+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -11788,26 +11788,6 @@
    "t": "2026-12-18T00:35:27.630974+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
-  },
-  "46239681491": {
-   "ahorro_vs_amazon": 28,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 93.9,
-   "amz_title": "ASUS Placa Base Prime H810M-E-CSM Intel H810 LGA1851 Micro-ATX",
-   "asin": "B09D3C41Q1",
-   "disponible": true,
-   "ean": "4712960688902",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "28 % por debajo del habitual en Amazon (93.90)",
-   "name": "Biostar 2.0 Intel H810 LGA1851 DDR5 mATX Negro H810MT-E Placa base",
-   "pp_drop": 32,
-   "pp_median": 99.95,
-   "pp_price": 67.95,
-   "t": "2026-12-17T05:35:23.346087+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46239681506": {
    "ahorro_vs_amazon": 16,
@@ -13117,7 +13097,7 @@
    "pp_drop": 30,
    "pp_median": 210.0,
    "pp_price": 146.95,
-   "t": "2026-12-29T05:10:31.295851+00:00",
+   "t": "2026-12-31T05:35:27.591141+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15746,7 +15726,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T05:10:25.683633+00:00",
+ "night_at": "2026-12-31T05:35:27.591141+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
@@ -15755,5 +15735,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 6
  },
- "updated": "2026-12-31T05:10:25.683633+00:00"
+ "updated": "2026-12-31T05:35:27.591141+00:00"
 }
