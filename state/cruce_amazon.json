@@ -151,6 +151,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0194644289591": {
+   "a": "B0DV56SXDH",
+   "t": "2026-12-31T06:20:27.786618+00:00",
+   "title": "soundcore Boom 2 Pro - Altavoz para Exteriores (140 W, 2+2 Canales, BassUp 2.0, 20 h, Carga rápida, IP68, Resistente al Polvo y al Agua, Luces RGB, USB-C, Banco",
+   "v": 3,
+   "via": "ean"
+  },
   "0194644293185": {
    "a": "B0F7Y1PZH4",
    "t": "2026-11-27T13:35:33.037664+00:00",
@@ -999,6 +1006,13 @@
    "a": "B0B7CKZGN6",
    "t": "2026-11-27T00:35:32.565296+00:00",
    "title": "WD_BLACK SN850X NVMe SSD, 2TB M.2 2280, NVMe SSD con disipador de calor, Velocidades de lectura hasta 7300 MB/s, escritura 6600 MB/s, SSD para Juegos internos, ",
+   "v": 3,
+   "via": "ean"
+  },
+  "0718037894850": {
+   "a": "B0D7MKQKXZ",
+   "t": "2026-12-31T06:20:27.786618+00:00",
+   "title": "WD Blue SN5000 500GB SSD, M.2 2280 NVMe SSD, Disco duro SSD con velocidad hasta 5000 MB/s, PCIe Gen4, nCache Technology, Acronis True Image para Western Digital",
    "v": 3,
    "via": "ean"
   },
@@ -6203,6 +6217,13 @@
     ]
    }
   },
+  "6956116753221": {
+   "a": "B07C6529CC",
+   "t": "2026-12-31T06:20:27.786618+00:00",
+   "title": "Wireless Speaker Maya RGB Joyroom JR-MS02 (Black)",
+   "v": 3,
+   "via": "ean"
+  },
   "6959422615818": {
    "a": "",
    "t": "2026-11-26T17:30:54.854401+00:00",
@@ -9296,6 +9317,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "37600253249": {
+   "ahorro_vs_amazon": 42,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 51.59,
+   "amz_title": "Wireless Speaker Maya RGB Joyroom JR-MS02 (Black)",
+   "asin": "B07C6529CC",
+   "disponible": true,
+   "ean": "6956116753221",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "42 % por debajo del habitual en Amazon (51.59)",
+   "name": "Joyroom JR-MS02 Maya Series 20W 15h luces RGB Altavoz Bluetooth",
+   "pp_drop": 25,
+   "pp_median": 39.95,
+   "pp_price": 29.9,
+   "t": "2026-12-31T06:20:27.786618+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "37600254899": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -9439,6 +9480,26 @@
    "pp_median": 99.95,
    "pp_price": 51.95,
    "t": "2026-12-17T17:31:01.023186+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "39603326622": {
+   "ahorro_vs_amazon": 27,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 196.5,
+   "amz_title": "WD Blue SN5000 500GB SSD, M.2 2280 NVMe SSD, Disco duro SSD con velocidad hasta 5000 MB/s, PCIe Gen4, nCache Technology, Acronis True Image para Western Digital",
+   "asin": "B0D7MKQKXZ",
+   "disponible": true,
+   "ean": "0718037894850",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "27 % por debajo del habitual en Amazon (196.50)",
+   "name": "WD Blue SN5000 500GB M.2 5000MB/s SSD",
+   "pp_drop": 17,
+   "pp_median": 171.95,
+   "pp_price": 142.95,
+   "t": "2026-12-31T06:20:27.786618+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10490,6 +10551,26 @@
      "Google Pixel 11 - Smartphone Android Libre - Obsidiana, 256GB"
     ]
    }
+  },
+  "45804827578": {
+   "ahorro_vs_amazon": 3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 205.15,
+   "amz_title": "soundcore Boom 2 Pro - Altavoz para Exteriores (140 W, 2+2 Canales, BassUp 2.0, 20 h, Carga rápida, IP68, Resistente al Polvo y al Agua, Luces RGB, USB-C, Banco",
+   "asin": "B0DV56SXDH",
+   "disponible": true,
+   "ean": "0194644289591",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 237.95 en PowerPlanet, pero en Amazon suele estar a 205.15",
+   "name": "Soundcore Boom 2 Pro 140W 20h IP68 luces LED entrada AUX Altavoz Bluetooth 5.3",
+   "pp_drop": 16,
+   "pp_median": 237.95,
+   "pp_price": 199.0,
+   "t": "2026-12-31T06:20:27.786618+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "45886914209": {
    "ahorro_vs_amazon": 52,
@@ -15737,14 +15818,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T06:05:23.110056+00:00",
+ "night_at": "2026-12-31T06:20:27.786618+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 11,
-  "oferta_real": 18,
-  "pvpr_inflado": 2,
+  "oferta_real": 20,
+  "pvpr_inflado": 3,
   "sin_precio": 6
  },
- "updated": "2026-12-31T06:05:23.110056+00:00"
+ "updated": "2026-12-31T06:20:27.786618+00:00"
 }
