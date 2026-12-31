@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-28T08:31:06.351247+00:00",
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
   "Accesorios de portátil": "2026-12-30T14:35:47.671205+00:00",
-  "Afeitado y depilación": "2026-12-29T16:01:16.484937+00:00",
+  "Afeitado y depilación": "2026-12-31T10:31:05.888054+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-29T19:35:49.215405+00:00",
@@ -39,7 +39,7 @@
   "Gaming": "2026-12-30T17:05:40.738753+00:00",
   "Gatos": "2026-12-30T15:35:44.757453+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
-  "Herramientas": "2026-12-29T11:36:00.446005+00:00",
+  "Herramientas": "2026-12-31T10:31:05.888054+00:00",
   "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-30T07:31:08.336702+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T10:30:01.886583+00:00",
+ "next_at": "2026-12-31T10:56:14.854346+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1090,6 +1090,19 @@
    "s": "busqueda",
    "t": "2026-12-26T10:32:10.988099+00:00",
    "title": "De'Longhi Tasciugo AriaDry Light - Deshumidificador 7,5L/Día 16m²",
+   "v": []
+  },
+  "B07J25TF6S": {
+   "c": "Herramientas",
+   "d": 37,
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/41egFBgBIBL._AC_UL320_.jpg",
+   "m": 1763,
+   "op": 39.93,
+   "p": 25.34,
+   "s": "ofertas",
+   "t": "2026-12-31T10:32:07.051056+00:00",
+   "title": "Bosch PRO Herramienta manual - Destornillador",
    "v": []
   },
   "B07KQR9VXG": {
@@ -2547,19 +2560,6 @@
    "s": "ambas",
    "t": "2026-12-27T10:31:39.168307+00:00",
    "title": "HealthTree Pulsioximetro de Dedo Bluetooth,Oximetro Dedo Profesional con PI",
-   "v": []
-  },
-  "B0CHZ523X6": {
-   "c": "Juegos de mesa",
-   "d": 35,
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71Z2xYjFsRL._AC_UL320_.jpg",
-   "m": 1308,
-   "op": 29.99,
-   "p": 19.49,
-   "s": "ofertas",
-   "t": "2026-12-17T10:01:45.852949+00:00",
-   "title": "Retos en Familia - Juegos de Mesa para Niños y Adultos - Regalos Originales",
    "v": []
   },
   "B0CJR7ZJH4": {
@@ -5713,6 +5713,10 @@
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B08J4NMBL2": {
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09BZWZS6S": {
    "t": "2026-12-31T08:01:28.792486+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5741,6 +5745,10 @@
    "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0F5HP24Y8": {
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GF446459": {
    "t": "2026-12-30T19:05:53.489007+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5765,6 +5773,10 @@
    "t": "2026-12-31T09:01:15.710218+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0HMC5LDNG": {
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
@@ -5772,6 +5784,18 @@
  },
  "renew_day": "2026-12-31",
  "reserve": [
+  {
+   "a": "B0BX9DNN6K",
+   "c": "Herramientas",
+   "e": "🔧",
+   "img": "https://m.media-amazon.com/images/I/61P23cC+6IL._AC_UL320_.jpg",
+   "n": 750,
+   "op": 29.98,
+   "p": 19.09,
+   "r": 4.6,
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "title": "Bosch Juego de destornilladores, 8 piezas (8 destornilladores de alto rendimiento para bricolaje; acero S2; empuñadura suave; punta magnética)"
+  },
   {
    "a": "B0H2YWQ1ZZ",
    "c": "Streaming y TV",
@@ -5795,18 +5819,6 @@
    "r": 4.8,
    "t": "2026-12-31T07:31:07.636181+00:00",
    "title": "WaterWipes Sensitive+ Newborn & Baby Wipes, 12 Paquetes"
-  },
-  {
-   "a": "B075Y72PHZ",
-   "c": "Mochilas y maletas",
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/71vlP1liwjL._AC_UL320_.jpg",
-   "n": 38100,
-   "op": 24.9,
-   "p": 16.99,
-   "r": 4.6,
-   "t": "2026-12-31T07:01:20.603853+00:00",
-   "title": "Lenovo Mochila B210 para ordenadores portátiles de 15.6 pulgadas, mochila ligera y repelente al agua, color negro"
   }
  ],
  "store_skip": {
@@ -5834,6 +5846,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 7
+  "n": 8
  }
 }

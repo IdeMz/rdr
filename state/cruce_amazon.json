@@ -6642,6 +6642,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6973137270735": {
+   "a": "",
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "MOZA CRP2 Pedalset",
+     "MOZA SR-P - Pedal de celda de Carga",
+     "Kit de modificación de pedal de freno ABS para MOZA SRP Series Sim Racing"
+    ]
+   }
+  },
   "6973154655317": {
    "a": "B0FZJG6WW9",
    "t": "2026-11-17T00:05:35.720255+00:00",
@@ -11157,6 +11172,28 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "45956992539": {
+   "ean": "6973137270735",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Pedal activo Moza Racing mBooster Active Pedal",
+   "pp_drop": 11,
+   "pp_median": 788.94,
+   "pp_price": 699.9,
+   "t": "2026-12-31T10:31:05.888054+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "MOZA CRP2 Pedalset",
+     "MOZA SR-P - Pedal de celda de Carga",
+     "Kit de modificación de pedal de freno ABS para MOZA SRP Series Sim Racing"
+    ]
+   }
+  },
   "45984943498": {
    "ean": "6975069308517",
    "lista": "candidates",
@@ -14843,11 +14880,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Auriculares EPOS Impact 1060T ANC Híbrido Adaptativo Diadema Bluetooth Negro",
-   "pista": "1033832 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1149103 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 30,
    "pp_median": 198.98,
    "pp_price": 139.95,
-   "t": "2026-12-31T04:05:33.979418+00:00",
+   "t": "2026-12-31T10:31:05.888054+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -16107,10 +16144,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 14,
+  "no_esta": 15,
   "oferta_real": 25,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-31T09:31:11.242686+00:00"
+ "updated": "2026-12-31T10:31:05.888054+00:00"
 }
