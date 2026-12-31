@@ -43,7 +43,7 @@
   "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-30T07:31:08.336702+00:00",
-  "Instrumentos musicales": "2026-12-29T08:01:23.931749+00:00",
+  "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
   "Jardín": "2026-12-29T18:01:19.212029+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
   "Juguetes": "2026-12-29T20:45:51.685237+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T09:29:39.330489+00:00",
+ "next_at": "2026-12-31T10:00:55.473635+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -842,19 +842,6 @@
    "s": "ofertas",
    "t": "2026-12-30T18:06:32.639192+00:00",
    "title": "Asmodee Time's Up! Party Amarillo",
-   "v": []
-  },
-  "B01LYU5FF9": {
-   "c": "Café y cápsulas",
-   "d": 37,
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/71XMHa0C1DL._AC_UL320_.jpg",
-   "m": 1306,
-   "op": 4.79,
-   "p": 3.04,
-   "s": "ambas",
-   "t": "2026-12-17T09:03:35.372446+00:00",
-   "title": "Marcilla Gran Aroma Café Molido Natural | 250 g",
    "v": []
   },
   "B01LZRFWVN": {
@@ -5020,6 +5007,19 @@
    "title": "Saiyin Barra de Sonido de 90 W de Potencia máxima para Smart TV",
    "v": []
   },
+  "B0H755GHMC": {
+   "c": "Instrumentos musicales",
+   "d": 35,
+   "e": "🎸",
+   "img": "https://m.media-amazon.com/images/I/71hfNQDjkPL._AC_UY218_.jpg",
+   "m": 1761,
+   "op": 19.99,
+   "p": 12.99,
+   "s": "ofertas",
+   "t": "2026-12-31T09:31:58.203416+00:00",
+   "title": "Micrófono Inalámbrico de Solapa para iPhone/Android/PC, Sonido Claro, 10 Horas de Batería, Plug & Play, con Protectores para micrófono",
+   "v": []
+  },
   "B0H7K2NZJ5": {
    "c": "Freidoras de aire",
    "d": 21,
@@ -5719,8 +5719,16 @@
    "t": "2026-12-30T20:15:56.267710+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0CMTQPWQ8": {
+   "t": "2026-12-31T09:31:11.242686+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0D2LK46W8": {
    "t": "2026-12-30T19:45:59.919637+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0D9MCK4R8": {
+   "t": "2026-12-31T09:31:11.242686+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0DBL9384Q": {
@@ -5802,17 +5810,16 @@
  "store_skip": {
   "ae:1005006018271876": "2026-12-30T20:15:56.267710+00:00",
   "pp:37600254899": "2026-12-30T20:15:56.267710+00:00",
-  "pp:37877432550": "2026-12-30T08:01:23.167659+00:00",
+  "pp:37877432550": "2026-12-31T09:31:11.242686+00:00",
   "pp:45912508731": "2026-12-30T20:15:56.267710+00:00",
   "pp:46165551771": "2026-12-30T16:05:42.693110+00:00",
   "pp:46186024135": "2026-12-30T20:48:27.687950+00:00",
-  "pp:46186025304": "2026-12-30T08:01:23.167659+00:00",
+  "pp:46186025304": "2026-12-31T09:31:11.242686+00:00",
   "pp:46256205894": "2026-12-30T16:05:42.693110+00:00",
-  "pp:46599140818": "2026-12-29T21:46:00.681706+00:00",
+  "pp:46599140818": "2026-12-31T09:31:11.242686+00:00",
   "pp:46599141167": "2026-12-30T20:48:27.687950+00:00",
   "pp:46599143206": "2026-12-30T20:15:56.267710+00:00",
-  "pp:46853995878": "2026-12-30T16:05:42.693110+00:00",
-  "pp:46853995879": "2026-12-29T21:46:00.681706+00:00"
+  "pp:46853995878": "2026-12-30T16:05:42.693110+00:00"
  },
  "summary_day": "2026-12-30",
  "tg_offset": 511048356,
@@ -5822,6 +5829,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 5
+  "n": 6
  }
 }

@@ -8094,6 +8094,13 @@
     ]
    }
   },
+  "8434388335645": {
+   "a": "B0BPHFKBKF",
+   "t": "2026-12-31T09:31:11.242686+00:00",
+   "title": "Android 12.0 TV Box,TANIX TX68 Smart TV Box 4G RAM 64G ROM H618 Quadcore Cortex-A53 CPU/USB 3.0/ Ultra HD 4K /HDR 10+/ Dual Band WiFi 2.4/5.8Ghz /BT 5.0 Set Top",
+   "v": 3,
+   "via": "modelo"
+  },
   "8434388361248": {
    "a": "",
    "t": "2026-11-19T10:35:44.498929+00:00",
@@ -9763,10 +9770,10 @@
    "lista": "candidates",
    "motivo": "41 % por debajo del habitual en Amazon (1359.00)",
    "name": "Escáner 3D Creality CR-Scan Raptor para impresión 3D, precisión de 0,02 mm, seguimiento antivibración, velocidad de escaneo de hasta 60 fps, soporte d",
-   "pp_drop": 14,
-   "pp_median": 929.0,
+   "pp_drop": 11,
+   "pp_median": 898.99,
    "pp_price": 799.0,
-   "t": "2026-12-27T09:31:04.923261+00:00",
+   "t": "2026-12-31T09:31:11.242686+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -10630,6 +10637,26 @@
    "t": "2026-12-24T04:05:34.092633+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "45769252645": {
+   "ahorro_vs_amazon": 51,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 81.09,
+   "amz_title": "Android 12.0 TV Box,TANIX TX68 Smart TV Box 4G RAM 64G ROM H618 Quadcore Cortex-A53 CPU/USB 3.0/ Ultra HD 4K /HDR 10+/ Dual Band WiFi 2.4/5.8Ghz /BT 5.0 Set Top",
+   "asin": "B0BPHFKBKF",
+   "disponible": true,
+   "ean": "8434388335645",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "51 % por debajo del habitual en Amazon (81.09)",
+   "name": "Tanix TX68 H618 4GB/32GB Android 12 4K, Wi-Fi 6, Bluetooth 5.0 y Ethernet 100 Mbps",
+   "pp_drop": 20,
+   "pp_median": 49.99,
+   "pp_price": 39.99,
+   "t": "2026-12-31T09:31:11.242686+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45781051500": {
    "ahorro_vs_amazon": 19,
@@ -16081,9 +16108,9 @@
   "amazon_mas_barato": 18,
   "dudoso": 1,
   "no_esta": 14,
-  "oferta_real": 24,
+  "oferta_real": 25,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-31T09:01:15.710218+00:00"
+ "updated": "2026-12-31T09:31:11.242686+00:00"
 }
