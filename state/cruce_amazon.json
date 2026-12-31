@@ -48,6 +48,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "0193424051847": {
+   "a": "B07RMJV1LT",
+   "t": "2026-12-31T15:50:50.402034+00:00",
+   "title": "HP Color Laser MFP 179fnw 4ZB97A, Impresora Láser Color Multifunción, Imprime, Escanea, Copia y Fax, Wi-Fi, Ethernet, USB 2.0 Alta Velocidad, Smart App, Panel d",
+   "v": 3,
+   "via": "modelo"
+  },
   "0194252388334": {
    "a": "B096SRYXMP",
    "t": "2026-12-31T06:05:23.110056+00:00",
@@ -1105,6 +1112,13 @@
      "Kingston FURY Renegade 2000G PCIe 4.0 NVMe SSD W/Disipador térmico, Para jugadores, entusiastas y su"
     ]
    }
+  },
+  "0740617352207": {
+   "a": "B0FXY6CZ2Q",
+   "t": "2026-12-31T15:50:50.402034+00:00",
+   "title": "Kingston SSD portátil de Doble Conector 512GB Dual USB-A/C hasta 1050MB/s de Lectura USB 3.2 Gen 2 - SPSD/512GB",
+   "v": 3,
+   "via": "ean"
   },
   "0740617352221": {
    "a": "B0FXY8BYJS",
@@ -9468,26 +9482,6 @@
   }
  },
  "items": {
-  "37600252683": {
-   "ahorro_vs_amazon": 41,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 56.11,
-   "amz_title": "IMILab KW 66 Reloj Inteligente TFT de 1.28 '', IP68 Pantalla táctil a Prueba de Agua Monitor de sueño Entrenamiento Rastreador de Ejercicios Podómetro con notif",
-   "asin": "B08H8HW1H7",
-   "disponible": true,
-   "ean": "6971085310497",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "41 % por debajo del habitual en Amazon (56.11)",
-   "name": "Imilab KW66 Negro 1,28 pulgadas TFT 30 días IP68 Smartwatch",
-   "pp_drop": 55,
-   "pp_median": 73.96,
-   "pp_price": 32.95,
-   "t": "2026-12-17T15:31:03.653746+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "37600253249": {
    "ahorro_vs_amazon": 42,
    "amz_low30": null,
@@ -9527,6 +9521,26 @@
    "t": "2026-12-30T05:10:02.805758+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "37600260416": {
+   "ahorro_vs_amazon": -1,
+   "amz_low30": null,
+   "amz_median": 279.0,
+   "amz_price": 259.0,
+   "amz_title": "HP Color Laser MFP 179fnw 4ZB97A, Impresora Láser Color Multifunción, Imprime, Escanea, Copia y Fax, Wi-Fi, Ethernet, USB 2.0 Alta Velocidad, Smart App, Panel d",
+   "asin": "B07RMJV1LT",
+   "disponible": true,
+   "ean": "0193424051847",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 259.00 frente a 280.95",
+   "name": "HP MFP 179FNW Láser Color WiFi Impresora multifunción",
+   "pp_drop": 12,
+   "pp_median": 320.95,
+   "pp_price": 280.95,
+   "t": "2026-12-31T15:50:50.402034+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "37600260859": {
    "ahorro_vs_amazon": null,
@@ -10927,6 +10941,26 @@
    "pp_median": 456.94,
    "pp_price": 393.95,
    "t": "2026-12-21T05:50:26.500628+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "45956991231": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": 136.07,
+   "amz_price": 128.65,
+   "amz_title": "Kingston SSD portátil de Doble Conector 512GB Dual USB-A/C hasta 1050MB/s de Lectura USB 3.2 Gen 2 - SPSD/512GB",
+   "asin": "B0FXY6CZ2Q",
+   "disponible": true,
+   "ean": "0740617352207",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (136.07)",
+   "name": "Kingston Dual Portable 512GB USB 3.2 Gen 2 1050MB/s SSD externo",
+   "pp_drop": 14,
+   "pp_median": 138.94,
+   "pp_price": 118.96,
+   "t": "2026-12-31T15:50:50.402034+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14799,26 +14833,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599144116": {
-   "ahorro_vs_amazon": 4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 31.17,
-   "amz_title": "Genesis Auriculares con Micrófono Radon 800",
-   "asin": "B0BVZZCB7D",
-   "disponible": true,
-   "ean": "5901969431612",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "antes 61.95 en PowerPlanet, pero en Amazon suele estar a 31.17",
-   "name": "Auriculares Gaming Genesis Radon 800 con Micrófono Negro",
-   "pp_drop": 52,
-   "pp_median": 61.95,
-   "pp_price": 29.95,
-   "t": "2026-12-17T15:31:03.653746+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46599144135": {
    "ahorro_vs_amazon": -25,
    "amz_low30": 39.99,
@@ -16186,12 +16200,12 @@
  },
  "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 1,
   "no_esta": 17,
-  "oferta_real": 25,
+  "oferta_real": 26,
   "pvpr_inflado": 4,
   "sin_precio": 9
  },
- "updated": "2026-12-31T15:21:14.328155+00:00"
+ "updated": "2026-12-31T15:50:50.402034+00:00"
 }

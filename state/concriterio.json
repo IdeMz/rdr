@@ -63,7 +63,7 @@
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
   "Perfumes": "2026-12-30T16:05:42.693110+00:00",
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
-  "Perros": "2026-12-24T21:01:21.343797+00:00",
+  "Perros": "2026-12-31T15:50:50.402034+00:00",
   "Portátiles": "2026-12-31T07:01:20.603853+00:00",
   "Proyectores": "2026-12-31T15:21:14.328155+00:00",
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T15:46:14.984573+00:00",
+ "next_at": "2026-12-31T16:17:05.787143+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1493,19 +1493,6 @@
    "s": "busqueda",
    "t": "2026-12-25T21:46:53.153122+00:00",
    "title": "Men's Heatgearâ® Armour Long Sleeve Camiseta Hombre (Pack de 1)",
-   "v": []
-  },
-  "B087MJ6B9J": {
-   "c": "Perros",
-   "d": 15,
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/61qWOAKGxpL._AC_UL320_.jpg",
-   "m": 1318,
-   "op": 38.22,
-   "p": 32.49,
-   "s": "ofertas",
-   "t": "2026-12-17T15:31:42.132689+00:00",
-   "title": "MjAMjAM - comida húmeda premium para perros - pura carne disfrute - delicioso puro caballo, paquete de 6 (6 x 800 g), sin cereales con carne extra",
    "v": []
   },
   "B0882C9B7F": {
@@ -4473,6 +4460,19 @@
    "title": "Braun Depiladora Luz Pulsada Silk·expert Pro 5, PL5311, Blanco/Oro",
    "v": []
   },
+  "B0GF7MNLLQ": {
+   "c": "Perros",
+   "d": 48,
+   "e": "🐶",
+   "img": "https://m.media-amazon.com/images/I/711B614SSjL._AC_UL320_.jpg",
+   "m": 1773,
+   "op": 22.99,
+   "p": 11.99,
+   "s": "ofertas",
+   "t": "2026-12-31T15:51:24.556820+00:00",
+   "title": "Reflecantes Arnés Anti-Tirón con Correa, Cinturón de Seguridad, Banda de Respaldo, Asa Ajustable y Collar Compatible AirTag para Perros Todas Tallas EU021 (Negro, M)",
+   "v": []
+  },
   "B0GFX2Q3ZD": {
    "c": "Pequeño electrodoméstico",
    "d": 23,
@@ -5849,6 +5849,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 17
+  "n": 18
  }
 }
