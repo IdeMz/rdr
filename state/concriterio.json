@@ -46,7 +46,7 @@
   "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
   "Jardín": "2026-12-29T18:01:19.212029+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
-  "Juguetes": "2026-12-29T20:45:51.685237+00:00",
+  "Juguetes": "2026-12-31T16:50:48.662433+00:00",
   "Lego": "2026-12-30T21:15:59.994199+00:00",
   "Limpieza del hogar": "2026-12-29T17:31:23.323569+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T16:47:21.037048+00:00",
+ "next_at": "2026-12-31T17:18:31.987114+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -959,19 +959,6 @@
    "s": "ambas",
    "t": "2026-12-21T15:31:37.484807+00:00",
    "title": "Chicco Canasta de Baloncesto Electrónica para Niños con Efectos de Luz y Sonido, Altura Ajustable, Pelota Incluida – Juguete Basket 123 Interactivo para Niños de 18 Meses a 5 Años",
-   "v": []
-  },
-  "B073V1SPHP": {
-   "c": "Organización del hogar",
-   "d": 26,
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/41aYFpdiXXL._AC_UL320_.jpg",
-   "m": 1320,
-   "op": 17.99,
-   "p": 13.29,
-   "s": "ofertas",
-   "t": "2026-12-17T16:36:12.215343+00:00",
-   "title": "Amazon Basics Cubos de almacenamiento de tela plegables con asas, 26,6 x 26,6 x 27,9 cm, color negro, paquete de 6 unidades",
    "v": []
   },
   "B075DKMRPS": {
@@ -3093,6 +3080,19 @@
    "s": "ofertas",
    "t": "2026-12-26T12:37:25.130516+00:00",
    "title": "Lector Tarjetas SD iPhone/USB C, Certificado Apple MFi, Lector de Tarjetas SD/TF para iPhone con Puerto de Carga Tipo C, Transmisión bidireccional y Alta Velocidad, para iPad, MacBook etc",
+   "v": []
+  },
+  "B0D86VHPYX": {
+   "c": "Juguetes",
+   "d": 38,
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81PP9x+P78L._AC_UL320_.jpg",
+   "m": 1775,
+   "op": 25.99,
+   "p": 16.14,
+   "s": "ofertas",
+   "t": "2026-12-31T16:51:29.875890+00:00",
+   "title": "Hot Bee Coche Teledirigido Acrobático con Luz LED, Regalos de Unicornio",
    "v": []
   },
   "B0D8B1DQPC": {
@@ -5740,6 +5740,10 @@
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DMWF97XF": {
+   "t": "2026-12-31T16:50:48.662433+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0DZNRZV7D": {
    "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5780,6 +5784,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B0FBGK1C8K",
+   "c": "Juguetes",
+   "e": "🧸",
+   "img": "https://m.media-amazon.com/images/I/81ztOhVNIBL._AC_UL320_.jpg",
+   "n": 206,
+   "op": 84.99,
+   "p": 58.83,
+   "r": 4.3,
+   "t": "2026-12-31T16:50:48.662433+00:00",
+   "title": "Coche Teledirigido - 1:18 Coches De Control Remoto 40km/H"
+  },
+  {
    "a": "B0HMC1WDDH",
    "c": "Proyectores",
    "e": "📽️",
@@ -5802,18 +5818,6 @@
    "r": 4.2,
    "t": "2026-12-31T14:55:56.225767+00:00",
    "title": "KICHLY Sartén de hierro fundido de 32cm, preacondicionada, apta para todo tipo de cocinas"
-  },
-  {
-   "a": "B08BVDP2NB",
-   "c": "Droguería",
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/71duENCx4cS._AC_UL320_.jpg",
-   "n": 480,
-   "op": 10.49,
-   "p": 7.99,
-   "r": 4.4,
-   "t": "2026-12-31T13:31:08.575585+00:00",
-   "title": "Vanish Oxi Action Multipoder Quitamanchas Multibeneficio, Blanqueador y Potenciador de Lavado, para Ropa Blanca, en Polvo, sin Lejía, 800 gr"
   }
  ],
  "store_skip": {
@@ -5841,6 +5845,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 19
+  "n": 20
  }
 }
