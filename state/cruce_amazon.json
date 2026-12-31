@@ -158,6 +158,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0194644290528": {
+   "a": "B0H3P8XTXG",
+   "t": "2026-12-31T06:35:26.610047+00:00",
+   "title": "Anker Innovations Soundcore Rave 3S Bluetooth Partybox AI Karaoke IPX4 Beat-synced Lichtshow - Mikrofon (A31A3012)",
+   "v": 3,
+   "via": "ean"
+  },
   "0194644293185": {
    "a": "B0F7Y1PZH4",
    "t": "2026-11-27T13:35:33.037664+00:00",
@@ -2116,6 +2123,13 @@
      "Reloj Inteligente Hombre, 1,47\" HD pulsera de actividad, Llamadas Bluetooth, Sueño, IP68, Smartwatch"
     ]
    }
+  },
+  "3016661155369": {
+   "a": "B07P6YDWY6",
+   "t": "2026-12-31T06:35:26.610047+00:00",
+   "title": "Krups Nespresso CITIZ & MILK XN761 (XN7615)",
+   "v": 3,
+   "via": "ean"
   },
   "3030050196566": {
    "a": "B0FRGMSZR4",
@@ -8267,6 +8281,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8436609913687": {
+   "a": "B0F9WGQTHP",
+   "t": "2026-12-31T06:35:26.610047+00:00",
+   "title": "SPC SMARTEE Duo Vivo 2 - Smartwatch Inteligente Pantalla AMOLED 1,32\", IP68",
+   "v": 3,
+   "via": "ean"
+  },
   "8437025767908": {
    "a": "B0FKHLK43H",
    "t": "2026-11-16T22:05:20.966983+00:00",
@@ -11443,26 +11464,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46146892178": {
-   "ahorro_vs_amazon": 10,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 211.12,
-   "amz_title": "SALICRU SAI SPS 1650 Soho+",
-   "asin": "B0FQJ11XL5",
-   "disponible": true,
-   "ean": "8436584875734",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "10 % por debajo del habitual en Amazon (211.12)",
-   "name": "Salicru SPS 1650 SOHO+ Línea Interactiva 1650VA 900W Schuko Negro 4 tomas SAI",
-   "pp_drop": 21,
-   "pp_median": 239.96,
-   "pp_price": 189.95,
-   "t": "2026-12-17T06:20:30.392678+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46146892376": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11685,26 +11686,6 @@
     ]
    }
   },
-  "46186036335": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": 66.49,
-   "amz_median": null,
-   "amz_price": 66.49,
-   "amz_title": "NIIMBOT Etiquetadora B21 Pro,Impresora de Etiquetas HD 300DPI-Blanco",
-   "asin": "B0FH562RNQ",
-   "disponible": true,
-   "ean": "6978061950401",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 66.49 frente a 68.95",
-   "name": "Niimbot B4 Azul Impresora de etiquetas",
-   "pp_drop": 26,
-   "pp_median": 92.95,
-   "pp_price": 68.95,
-   "t": "2026-12-17T06:35:21.400818+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46186036340": {
    "ean": "6977388390044",
    "lista": "candidates",
@@ -11898,6 +11879,27 @@
    "pp_median": 129.99,
    "pp_price": 102.95,
    "t": "2026-12-18T22:20:33.247516+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
+  "46239681391": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Anker Innovations Soundcore Rave 3S Bluetooth Partybox AI Karaoke IPX4 Beat-synced Lichtshow - Mikrofon (A31A3012)",
+   "asin": "B0H3P8XTXG",
+   "disponible": true,
+   "ean": "0194644290528",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Anker Soundcore Rave 3S Negro 200W 12h IPX4 luces LED Altavoz de fiesta Bluetooth",
+   "pista": "940439 bytes; 6 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 14,
+   "pp_median": 324.95,
+   "pp_price": 279.0,
+   "t": "2026-12-31T06:35:26.610047+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -12428,26 +12430,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46256205369": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 2799.2,
-   "amz_title": "Canon Objetivo RF 100-500mm F4.5-7.1L IS USM - Lente Zoom Teleobjetivo Serie L, Ideal en Viaje y Naturaleza, Ligero, AF de Motores USM y estabilizador óptico 5 ",
-   "asin": "B08CMQX13F",
-   "disponible": true,
-   "ean": "4549292168037",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 8 % por debajo del habitual en Amazon (2799.20)",
-   "name": "Canon RF 100-500mm F4.5-7.1L IS USM Objetivo fotográfico",
-   "pp_drop": 14,
-   "pp_median": 3004.95,
-   "pp_price": 2577.95,
-   "t": "2026-12-17T06:35:21.400818+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "46256205684": {
    "ahorro_vs_amazon": -45,
    "amz_low30": null,
@@ -12547,6 +12529,26 @@
    "pp_median": 89.95,
    "pp_price": 71.95,
    "t": "2026-12-30T06:35:26.335358+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599138747": {
+   "ahorro_vs_amazon": 16,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 36.85,
+   "amz_title": "SPC SMARTEE Duo Vivo 2 - Smartwatch Inteligente Pantalla AMOLED 1,32\", IP68",
+   "asin": "B0F9WGQTHP",
+   "disponible": true,
+   "ean": "8436609913687",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "16 % por debajo del habitual en Amazon (36.85)",
+   "name": "SPC Smartee Duo Vivo 2 1.32 pulgadas Negro GPS 100 Modos Deportivos Batería 8 Días",
+   "pp_drop": 24,
+   "pp_median": 40.95,
+   "pp_price": 30.95,
+   "t": "2026-12-31T06:35:26.610047+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -15443,6 +15445,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "47131747310": {
+   "ahorro_vs_amazon": 11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 223.94,
+   "amz_title": "Krups Nespresso CITIZ & MILK XN761 (XN7615)",
+   "asin": "B07P6YDWY6",
+   "disponible": true,
+   "ean": "3016661155369",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "11 % por debajo del habitual en Amazon (223.94)",
+   "name": "Cafetera de cápsulas Krups Nespresso Citiz & Milk 1L Aeroccino 19Bar Rojo XN7615",
+   "pp_drop": 15,
+   "pp_median": 234.95,
+   "pp_price": 199.9,
+   "t": "2026-12-31T06:35:26.610047+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "47131747345": {
    "ahorro_vs_amazon": 13,
    "amz_low30": null,
@@ -15818,14 +15840,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T06:20:27.786618+00:00",
+ "night_at": "2026-12-31T06:35:26.610047+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 11,
-  "oferta_real": 20,
+  "oferta_real": 22,
   "pvpr_inflado": 3,
-  "sin_precio": 6
+  "sin_precio": 7
  },
- "updated": "2026-12-31T06:20:27.786618+00:00"
+ "updated": "2026-12-31T06:35:26.610047+00:00"
 }
