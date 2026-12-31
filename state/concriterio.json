@@ -24,7 +24,7 @@
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
   "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
-  "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
+  "Cuidado del coche": "2026-12-31T14:15:52.688716+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2026-12-30T09:31:09.832217+00:00",
   "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T14:11:12.290210+00:00",
+ "next_at": "2026-12-31T14:41:06.022388+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2429,6 +2429,19 @@
    "s": "busqueda",
    "t": "2026-12-31T09:01:46.041733+00:00",
    "title": "DJI Pack Estándar Osmo Action 4, cámara de acción 4K/120 fps",
+   "v": []
+  },
+  "B0C813PVBZ": {
+   "c": "Cuidado del coche",
+   "d": 28,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/81HwaxSMtaL._AC_UL320_.jpg",
+   "m": 1770,
+   "op": 73.74,
+   "p": 53.35,
+   "s": "ambas",
+   "t": "2026-12-31T14:18:20.376434+00:00",
+   "title": "Castrol EDGE 5W-30 LL Aceite de Motor Avanzado Sintético, 5L",
    "v": []
   },
   "B0C8Z8K343": {
@@ -5662,10 +5675,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "8883707206": {
    "t": "2026-12-30T15:05:46.335024+00:00",
@@ -5677,6 +5687,10 @@
   },
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B00LHYGF3E": {
+   "t": "2026-12-31T14:15:52.688716+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B06XDNTN17": {
@@ -5785,18 +5799,6 @@
    "r": 4.5,
    "t": "2026-12-31T11:31:06.107542+00:00",
    "title": "SPF 50+ Crema facial protectora matificante de Ziaja Med"
-  },
-  {
-   "a": "B0GF97K4ZL",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71F01CyS3xL._AC_UY218_.jpg",
-   "n": 614,
-   "op": 19.99,
-   "p": 17.14,
-   "r": 4.2,
-   "t": "2026-12-31T11:01:38.643870+00:00",
-   "title": "Batidora de Varillas Eléctrica 300W con 7 Velocidades"
   }
  ],
  "store_skip": {
@@ -5824,6 +5826,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 14
+  "n": 15
  }
 }
