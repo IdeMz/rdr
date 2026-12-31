@@ -35,7 +35,7 @@
   "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
   "Fotografía": "2026-12-31T09:01:15.710218+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
-  "Gafas de sol": "2026-12-29T07:31:07.284478+00:00",
+  "Gafas de sol": "2026-12-31T21:31:02.334359+00:00",
   "Gaming": "2026-12-30T17:05:40.738753+00:00",
   "Gatos": "2026-12-30T15:35:44.757453+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T21:25:48.056007+00:00",
+ "next_at": "2026-12-31T21:58:07.645390+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -4568,6 +4568,19 @@
    "title": "HP 303 Negro y Tricolor, Pack de 2 Cartuchos de Tinta Originales",
    "v": []
   },
+  "B0GRX22Z8Q": {
+   "c": "Gafas de sol",
+   "d": 37,
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/413YlYVM+pL._AC_UL320_.jpg",
+   "m": 1782,
+   "op": 49.99,
+   "p": 31.34,
+   "s": "ofertas",
+   "t": "2026-12-31T21:33:57.640010+00:00",
+   "title": "Gafas de sol unisex con cristales de protección UV - Modelo Jackson/Hudson - Cuadrado - Para Hombre y Mujer - Sunglasses",
+   "v": []
+  },
   "B0GT1L936M": {
    "c": "Barras de sonido",
    "d": 35,
@@ -5666,10 +5679,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5751,28 +5761,16 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
-   "a": "B0FQNQZTR8",
-   "c": "Ropa de abrigo",
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/61MYdmblu3L._AC_UL320_.jpg",
-   "n": 152,
-   "op": 14.99,
-   "p": 9.49,
+   "a": "B0BS3Y8QK9",
+   "c": "Gafas de sol",
+   "e": "🕶️",
+   "img": "https://m.media-amazon.com/images/I/51WQbk6fTPL._AC_UL320_.jpg",
+   "n": 1600,
+   "op": 21.99,
+   "p": 17.76,
    "r": 4.3,
-   "t": "2026-12-31T19:15:48.864605+00:00",
-   "title": "Pasamontañas Invierno Térmico - Balaclava Sotocasco Cálido Antiviento para Esquí, Moto, Ciclismo, Snowboard, Senderismo Hombre y Mujer"
-  },
-  {
-   "a": "B0CBFYWF6N",
-   "c": "Nutrición deportiva",
-   "e": "💪",
-   "img": "https://m.media-amazon.com/images/I/61XIlGuoxHL._AC_UL320_.jpg",
-   "n": 100,
-   "op": 11.24,
-   "p": 9.56,
-   "r": 4.3,
-   "t": "2026-12-31T18:01:15.524962+00:00",
-   "title": "BIMANÁN BeSlim Barritas Sustitutivas Cacahuete Crujiente- 2 Barritas Equivalen a una Comida - Dieta Baja en Calorías - Productos para Perder Peso - Caja de 6 Unidades"
+   "t": "2026-12-31T21:31:02.334359+00:00",
+   "title": "Cat Eye Sunglasses Women"
   }
  ],
  "store_skip": {
@@ -5799,6 +5797,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 26
+  "n": 27
  }
 }
