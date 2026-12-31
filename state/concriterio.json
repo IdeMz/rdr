@@ -81,13 +81,13 @@
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
   "Textil hogar": "2026-12-30T11:31:05.864909+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
-  "Zapatillas": "2026-12-30T10:01:21.207410+00:00",
+  "Zapatillas": "2026-12-31T19:45:48.922968+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T19:44:44.851149+00:00",
+ "next_at": "2026-12-31T20:15:18.970860+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2548,6 +2548,19 @@
    "title": "HealthTree Pulsioximetro de Dedo Bluetooth,Oximetro Dedo Profesional con PI",
    "v": []
   },
+  "B0CJJ1R4H3": {
+   "c": "Zapatillas",
+   "d": 32,
+   "e": "👟",
+   "img": "https://m.media-amazon.com/images/I/81XO4jZD30L._AC_UL320_.jpg",
+   "m": 1780,
+   "op": 42.99,
+   "p": 29.23,
+   "s": "ofertas",
+   "t": "2026-12-31T19:46:38.014057+00:00",
+   "title": "Barefoot Zapatillas Minimalista Ligera Zapatillas de Trail Running para Zero Drop Soles, Gr.36-48",
+   "v": []
+  },
   "B0CJR7ZJH4": {
    "c": "Seguridad del hogar",
    "d": 11,
@@ -4876,19 +4889,6 @@
    "title": "Blukar Linterna Frontal Gen 2, 1400mAh de Larga Duración, Súper Luminosa",
    "v": []
   },
-  "B0H33GM5KB": {
-   "c": "Patinetes",
-   "d": 19,
-   "e": "🛴",
-   "img": "https://m.media-amazon.com/images/I/61u-HDHQcYL._AC_UL320_.jpg",
-   "m": 1326,
-   "op": 249.99,
-   "p": 201.87,
-   "s": "ambas",
-   "t": "2026-12-17T19:42:15.309437+00:00",
-   "title": "RCB Hoverboard 8.5\" Todo Terreno, Función de App Control, Estándar de la UE- Bluetooth Integrado con Potente Motor, Monopatín Eléctrico Auto-Equilibrio, Regalo para Adolescentes y Adultos",
-   "v": []
-  },
   "B0H4QMKXDB": {
    "c": "Auriculares",
    "d": 33,
@@ -5701,6 +5701,10 @@
    "t": "2026-12-31T08:01:28.792486+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09NS16PP2": {
+   "t": "2026-12-31T19:45:48.922968+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B09SLGZDXH": {
    "t": "2026-12-31T11:31:06.107542+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5735,6 +5739,10 @@
   },
   "B0F5HP24Y8": {
    "t": "2026-12-31T10:31:05.888054+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0G26XJ3KX": {
+   "t": "2026-12-31T19:45:48.922968+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GR5W4ZNJ": {
@@ -5825,6 +5833,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 24
+  "n": 25
  }
 }
