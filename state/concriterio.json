@@ -75,7 +75,7 @@
   "Salud": "2026-12-29T20:15:53.345454+00:00",
   "Seguridad del hogar": "2026-12-30T08:31:11.188259+00:00",
   "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
-  "Streaming y TV": "2026-12-28T21:45:49.968184+00:00",
+  "Streaming y TV": "2026-12-31T08:01:28.792486+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T08:00:12.788562+00:00",
+ "next_at": "2026-12-31T08:28:51.442439+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1756,6 +1756,19 @@
    "title": "Camiseta Deportiva Manga Corta Hombre , 7XS -2XL - Ligera y Transpirable, Ideal para Todo Tipo de Deporte - Academy IV",
    "v": []
   },
+  "B08YX5QMVP": {
+   "c": "Streaming y TV",
+   "d": 35,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/71FP2YS8UcL._AC_UY218_.jpg",
+   "m": 1758,
+   "op": 12.99,
+   "p": 8.44,
+   "s": "ofertas",
+   "t": "2026-12-31T08:02:05.774730+00:00",
+   "title": "UGREEN Cable Alargador HDMI 2.1 8K 10K 60Hz Prolongador Extensión",
+   "v": []
+  },
   "B08ZHSYSSW": {
    "c": "Gafas de sol",
    "d": 23,
@@ -2248,19 +2261,6 @@
    "s": "ambas",
    "t": "2026-12-29T20:16:40.870858+00:00",
    "title": "Beurer BF 500 báscula de baño digital con Bluetooth y aplicación, con medición de grasa corporal, porcentaje muscular, necesidad calórica, etc. transferencia de datos a Apple Health y otros",
-   "v": []
-  },
-  "B0BNJN4W2G": {
-   "c": "Cafeteras",
-   "d": 36,
-   "e": "☕",
-   "img": "https://m.media-amazon.com/images/I/51cPkx5GMpL._AC_UL320_.jpg",
-   "m": 1302,
-   "op": 50.21,
-   "p": 32.3,
-   "s": "busqueda",
-   "t": "2026-12-17T07:31:44.174286+00:00",
-   "title": "Cecotec Cafetera de Goteo Programable Coffee 66 Smart Plus. 950W, Capacidad 12 Cafés, Tecnología ExtemAroma y Función AutoClean, Acabados en Acero Inox, Pantalla LCD, 1,5 L",
    "v": []
   },
   "B0BNW2DQRQ": {
@@ -5732,6 +5732,10 @@
    "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B09BZWZS6S": {
+   "t": "2026-12-31T08:01:28.792486+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0BZD8HP1P": {
    "t": "2026-12-30T20:15:56.267710+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5775,6 +5779,18 @@
  },
  "renew_day": "2026-12-31",
  "reserve": [
+  {
+   "a": "B0H2YWQ1ZZ",
+   "c": "Streaming y TV",
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/71UcGwzAfqL._AC_UY218_.jpg",
+   "n": 211,
+   "op": 15.99,
+   "p": 13.7,
+   "r": 4.4,
+   "t": "2026-12-31T08:01:28.792486+00:00",
+   "title": "Divisor BENFEI HDMI 1 Entrada 2 Salidas 4K@60Hz, Splitter HDMI 2.0 1x2 con HDR, HDCP 2.2, 18Gbps [Alimentado por USB‑C, Carcasa de Aluminio], Solo Espejo para PS5 Xbox Fire Stick"
+  },
   {
    "a": "B08MXSBRSB",
    "c": "Bebé",
@@ -5823,6 +5839,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 2
+  "n": 3
  }
 }
