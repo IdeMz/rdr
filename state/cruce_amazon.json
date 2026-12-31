@@ -6963,6 +6963,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "6977726815987": {
+   "a": "B0HJV81CJB",
+   "t": "2026-12-31T04:50:30.822710+00:00",
+   "title": "Creality K3 Impresora 3D, Impresora Multicolor con 4 Boquillas",
+   "v": 3,
+   "via": "nombre"
+  },
   "6977728943794": {
    "a": "",
    "t": "2026-11-13T23:50:27.854573+00:00",
@@ -10803,26 +10810,6 @@
     ]
    }
   },
-  "45956991967": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 84.06,
-   "amz_title": "Crucial Ct8g4sfra32at SO-Dimm 8 Gb Ram Ddr4 3200 Mhz Cl22",
-   "asin": "B0BJYXPZPQ",
-   "disponible": true,
-   "ean": "649528921611",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 116.95 en PowerPlanet, pero en Amazon suele estar a 84.06",
-   "name": "Crucial CT8G4SFRA32AT DDR4 8GB 1x8GB 3200MHz CL22 SO-DIMM Memoria RAM",
-   "pp_drop": 32,
-   "pp_median": 116.95,
-   "pp_price": 79.94,
-   "t": "2026-12-17T04:50:24.403049+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "45956992104": {
    "ahorro_vs_amazon": 51,
    "amz_low30": null,
@@ -14066,6 +14053,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599143208": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Microsoft Surface Pro (no Incluye el Cargador) | Copilot+ PC | Pantalla táctil OLED 13”| Snapdragon® X Elite | 16GB RAM | 512GB SSD | Último Modelo, 11a edición",
+   "asin": "B0DQV76PH7",
+   "disponible": false,
+   "ean": "0196388419647",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Microsoft Surface Pro 11 Copilot+ PC Snapdragon X Elite 13 pulgadas 16GB/512GB Arena PixelSense Flow 120Hz",
+   "pista": "1836637 bytes; 6 a-price; caja de precio; disponibilidad: No disponible.",
+   "pp_drop": 13,
+   "pp_median": 1259.95,
+   "pp_price": 1099.95,
+   "t": "2026-12-31T04:50:30.822710+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599143210": {
    "ahorro_vs_amazon": -27,
    "amz_low30": null,
@@ -14441,26 +14449,6 @@
    "pp_median": 202.95,
    "pp_price": 159.99,
    "t": "2026-12-20T06:50:52.749114+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46599144544": {
-   "ahorro_vs_amazon": -43,
-   "amz_low30": 89.99,
-   "amz_median": null,
-   "amz_price": 89.99,
-   "amz_title": "Soundcore AeroFit 2 IA-Asistente de Anker Auriculares Open-Ear",
-   "asin": "B0F9XYP69W",
-   "disponible": true,
-   "ean": "0194644242275",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 89.99 frente a 129.00",
-   "name": "Auriculares Anker Soundcore AeroFit 2 AI Open-Ear Bluetooth 5.4 42h con estuche Blanco",
-   "pp_drop": 28,
-   "pp_median": 177.95,
-   "pp_price": 129.0,
-   "t": "2026-12-17T04:50:24.403049+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15259,6 +15247,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "47015973642": {
+   "ahorro_vs_amazon": -4,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 869.0,
+   "amz_title": "Creality K3 Impresora 3D, Impresora Multicolor con 4 Boquillas",
+   "asin": "B0HJV81CJB",
+   "disponible": true,
+   "ean": "6977726815987",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 869.00 frente a 899.99",
+   "name": "Impresora 3D Creality K3 Negro Multicolor KliTek 4 Boquillas FDM",
+   "pp_drop": 13,
+   "pp_median": 1029.0,
+   "pp_price": 899.99,
+   "t": "2026-12-31T04:50:30.822710+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "47041355843": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -15355,11 +15363,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Cafetera Espresso Smeg 1,1L Vaporizador 15bar Crema de color ECF02CREU",
-   "pista": "1638661 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1691068 bytes; 14 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 17,
    "pp_median": 362.95,
    "pp_price": 302.95,
-   "t": "2026-12-30T22:20:32.061877+00:00",
+   "t": "2026-12-31T04:50:30.822710+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15738,14 +15746,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T04:35:28.411581+00:00",
+ "night_at": "2026-12-31T04:50:30.822710+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 1,
   "no_esta": 10,
   "oferta_real": 16,
   "pvpr_inflado": 2,
-  "sin_precio": 5
+  "sin_precio": 6
  },
- "updated": "2026-12-31T04:35:28.411581+00:00"
+ "updated": "2026-12-31T04:50:30.822710+00:00"
 }
