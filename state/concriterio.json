@@ -59,7 +59,7 @@
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
-  "Patinetes": "2026-12-27T21:05:43.523588+00:00",
+  "Patinetes": "2026-12-31T12:01:17.184765+00:00",
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
   "Perfumes": "2026-12-30T16:05:42.693110+00:00",
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T11:59:42.618885+00:00",
+ "next_at": "2026-12-31T12:26:59.618697+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3511,19 +3511,6 @@
    "title": "TCL 65T6C 65 Pulgadas QLED 4K HDR10+ Smart TV con Fire TV, Dolby Atmos",
    "v": []
   },
-  "B0DWT5XL24": {
-   "c": "Gatos",
-   "d": 27,
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/71w0mJlPYtL._AC_UL320_.jpg",
-   "m": 1311,
-   "op": 48.1,
-   "p": 35.26,
-   "s": "ambas",
-   "t": "2026-12-17T11:31:45.690668+00:00",
-   "title": "Purina ONE Bifensis pienso gato Adulto Esterilizado Pollo 1x7,5 kg",
-   "v": []
-  },
   "B0DX1XK7ZJ": {
    "c": "Limpieza del hogar",
    "d": 35,
@@ -4224,6 +4211,19 @@
    "s": "ambas",
    "t": "2026-12-25T12:06:17.957659+00:00",
    "title": "LEGO Star Wars Speeder de Cobb Vanth 75437",
+   "v": []
+  },
+  "B0FQ341SVY": {
+   "c": "Patinetes",
+   "d": 16,
+   "e": "🛴",
+   "img": "https://m.media-amazon.com/images/I/51OHMNfpLYL._AC_UL320_.jpg",
+   "m": 1766,
+   "op": 449.0,
+   "p": 377.99,
+   "s": "busqueda",
+   "t": "2026-12-31T12:01:48.006561+00:00",
+   "title": "Segway-Ninebot, Patinete eléctrico, Modelo E3 Pro E para Adultos, Velocidad máxima de 25km/h, Autonomía de hasta 45km, Suspensión hidráulica Delantera y Trasero de Resorte",
    "v": []
   },
   "B0FQNZWLKC": {
@@ -5389,21 +5389,6 @@
    "u": "https://s.click.aliexpress.com/e/_c3Wl2zaC",
    "v": []
   },
-  "ae:1005006904612618": {
-   "auto": true,
-   "c": "",
-   "d": 8,
-   "e": "",
-   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1609c4ff2524c24aca4bab03d61536eK.jpg",
-   "m": 1312,
-   "op": 34.6,
-   "p": 31.99,
-   "st": "ALIEXPRESS",
-   "t": "2026-12-17T12:01:10.674654+00:00",
-   "title": "Cámara de salpicadero KAWA MINI 3, compacta, 2K, 1296P, con control por voz, visión nocturna a color, cámara de vigilancia de estacionamiento 24 horas, WIFI, se",
-   "u": "https://s.click.aliexpress.com/e/_c3W82jgN",
-   "v": []
-  },
   "ae:1005007096934672": {
    "auto": true,
    "c": "",
@@ -5849,6 +5834,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 10
+  "n": 11
  }
 }
