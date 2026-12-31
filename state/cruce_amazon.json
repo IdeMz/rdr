@@ -492,6 +492,13 @@
     ]
    }
   },
+  "0197029365972": {
+   "a": "B0C9ZXBLV1",
+   "t": "2026-12-31T04:20:30.969693+00:00",
+   "title": "HyperX CloudX Stinger 2, Cascos gaming para Xbox One y Series X/S, Drivers de 50 mm y Audio Envolvente, Giro 90º, 3.5 mm, Micrófono con cancelación de ruido, Li",
+   "v": 3,
+   "via": "ean"
+  },
   "0197497837896": {
    "a": "",
    "t": "2026-12-12T01:35:25.736037+00:00",
@@ -1465,6 +1472,13 @@
    "a": "B0DG37NWCJ",
    "t": "2026-12-03T18:15:44.145116+00:00",
    "title": "CORSAIR K70 CORE TKL RGB Teclado Tenkeyless para Juegos – Negro",
+   "v": 3,
+   "via": "ean"
+  },
+  "0840006694892": {
+   "a": "B0BN6RRD5V",
+   "t": "2026-12-31T04:20:30.969693+00:00",
+   "title": "Corsair TC100 Relaxed Silla para Juegos - Negro",
    "v": 3,
    "via": "ean"
   },
@@ -3433,7 +3447,7 @@
   },
   "4711474702432": {
    "a": "",
-   "t": "2026-11-18T12:01:05.181336+00:00",
+   "t": "2026-12-31T04:20:30.969693+00:00",
    "v": 3,
    "vistos": {
     "ean": [
@@ -3441,13 +3455,13 @@
     ],
     "modelo": [
      "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
-     "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo d",
-     "Acer Nitro ED320QUS3bmiipx (UM.JE0EE.318)"
+     "Acer Nitro ED320QUS3bmiipx (UM.JE0EE.318)",
+     "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo d"
     ],
     "nombre": [
+     "Acer Nitro XV272U W2, Monitor Gaming 27\" WQHD LED (2560x1440, 16:9, 400 Nits, Tiempo de Respuesta 0.",
      "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
-     "Acer Nitro Monitor Gaming 27\" FHD IPS, 200 Hz, AMD FreeSync Premium",
-     "Acer Nitro XZ2 XZ322QU V3, Monitor Gaming Curvo 31,5\" WQHD 180 Hz (2560x1440, 16:9, 400 Nits, Tiempo"
+     "Acer Nitro ED320QR S3, Monitor Gaming Curvo 32\" Full HD LED 180 Hz (81,3 cm, 1920x1080, 16:9, 250 Ni"
     ]
    }
   },
@@ -11928,26 +11942,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239682341": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 102.52,
-   "amz_title": "Logitech G Pro 2 Lightspeed Ratón Inalámbrico Gamer, Negro",
-   "asin": "B0DBZGCQHX",
-   "disponible": true,
-   "ean": "5099206123465",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (102.52)",
-   "name": "Logitech G Pro 2 Lightspeed 32000 DPI RGB Negro 8 botones 80 g Ratón gaming inalámbrico",
-   "pp_drop": 37,
-   "pp_median": 137.95,
-   "pp_price": 86.95,
-   "t": "2026-12-17T04:20:26.442409+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46239683083": {
    "ahorro_vs_amazon": 29,
    "amz_low30": null,
@@ -12685,26 +12679,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599139820": {
-   "ahorro_vs_amazon": 15,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 39.99,
-   "amz_title": "Razer Cobra Pokémon Edition - Ratón de Juego Ligero con Cable - Sensor 8500 dpi - 58g - Interruptores ópticos de ratón 3th Gen - Iluminación Chroma - Speedflex ",
-   "asin": "B0FCMHHCYZ",
-   "disponible": true,
-   "ean": "8886419334897",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "15 % por debajo del habitual en Amazon (39.99)",
-   "name": "Razer Cobra Pokémon Kanto Starters Edition Negro/Amarillo 6 botones USB RGB 58 g Ratón gaming",
-   "pp_drop": 49,
-   "pp_median": 66.95,
-   "pp_price": 33.95,
-   "t": "2026-12-17T04:20:26.442409+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599139856": {
    "ahorro_vs_amazon": -68,
    "amz_low30": null,
@@ -13003,6 +12977,33 @@
      "Acer Predator X32 X5bmiiphuzx - X Series - OLED-Monitor - Gaming - 81.3 cm (32\")",
      "Acer Predator Gaming Monitor | 26,5 Pulgadas WQHD 2560 x 1440 OLED | AMD FreeSync Premium | 240Hz | ",
      "Acer Predator X27U W3bmiiprx - X Series - OLED-Monitor - Gaming - 68.6 cm (27\")"
+    ]
+   }
+  },
+  "46599140633": {
+   "ean": "4711474702432",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Monitor gaming Acer Nitro 31.5 pulgadas 240Hz Curvo FHD VA Negro ED320QW0bmiipx",
+   "pp_drop": 25,
+   "pp_median": 243.95,
+   "pp_price": 182.95,
+   "t": "2026-12-31T04:20:30.969693+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz"
+    ],
+    "modelo": [
+     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
+     "Acer Nitro ED320QUS3bmiipx (UM.JE0EE.318)",
+     "Acer Nitro XZ320QU S3 - Monitor Gaming 31,5\" WQHD 180 Hz (80 cm, 2560x1440, 16:9, 250 Nits, Tiempo d"
+    ],
+    "nombre": [
+     "Acer Nitro XV272U W2, Monitor Gaming 27\" WQHD LED (2560x1440, 16:9, 400 Nits, Tiempo de Respuesta 0.",
+     "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
+     "Acer Nitro ED320QR S3, Monitor Gaming Curvo 32\" Full HD LED 180 Hz (81,3 cm, 1920x1080, 16:9, 250 Ni"
     ]
    }
   },
@@ -13545,26 +13546,6 @@
      "Tefal Fryer Oleoclean Compact 2L (FR701616)"
     ]
    }
-  },
-  "46599142380": {
-   "ahorro_vs_amazon": 34,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 46.89,
-   "amz_title": "F1 25 Standard Edition PS5 | Videojuegos | Castellano + EA SPORTS UFC 5 Standard Edition PS5 | Videojuegos | Castellano",
-   "asin": "B0HC4FMHPV",
-   "disponible": true,
-   "ean": "5030937125380",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "34 % por debajo del habitual en Amazon (46.89)",
-   "name": "EA Sports F1 25 - PlayStation 5",
-   "pp_drop": 47,
-   "pp_median": 58.95,
-   "pp_price": 30.95,
-   "t": "2026-12-17T04:20:26.442409+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
   },
   "46599142385": {
    "ahorro_vs_amazon": -183,
@@ -14970,6 +14951,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46853995936": {
+   "ahorro_vs_amazon": -3,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 206.13,
+   "amz_title": "Corsair TC100 Relaxed Silla para Juegos - Negro",
+   "asin": "B0BN6RRD5V",
+   "disponible": true,
+   "ean": "0840006694892",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 206.13 frente a 212.95",
+   "name": "Silla Gaming Corsair TC100 Relaxed Negro Polipiel Reposabrazos 2D Reclinable",
+   "pp_drop": 22,
+   "pp_median": 273.94,
+   "pp_price": 212.95,
+   "t": "2026-12-31T04:20:30.969693+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46853995972": {
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
@@ -15257,6 +15258,26 @@
    "t": "2026-12-30T06:50:30.816543+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "47007155987": {
+   "ahorro_vs_amazon": 25,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 61.66,
+   "amz_title": "HyperX CloudX Stinger 2, Cascos gaming para Xbox One y Series X/S, Drivers de 50 mm y Audio Envolvente, Giro 90º, 3.5 mm, Micrófono con cancelación de ruido, Li",
+   "asin": "B0C9ZXBLV1",
+   "disponible": true,
+   "ean": "0197029365972",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "25 % por debajo del habitual en Amazon (61.66)",
+   "name": "Auriculares Gaming HyperX CloudX Stinger II Xbox con Micrófono Blanco",
+   "pp_drop": 31,
+   "pp_median": 66.95,
+   "pp_price": 45.96,
+   "t": "2026-12-31T04:20:30.969693+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "47041355843": {
    "ahorro_vs_amazon": 5,
@@ -15737,14 +15758,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T04:05:33.979418+00:00",
+ "night_at": "2026-12-31T04:20:30.969693+00:00",
  "resumen": {
-  "amazon_mas_barato": 14,
+  "amazon_mas_barato": 15,
   "dudoso": 1,
-  "no_esta": 9,
-  "oferta_real": 15,
+  "no_esta": 10,
+  "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 5
  },
- "updated": "2026-12-31T04:05:33.979418+00:00"
+ "updated": "2026-12-31T04:20:30.969693+00:00"
 }
