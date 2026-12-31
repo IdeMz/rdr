@@ -30,7 +30,7 @@
   "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
-  "Droguería": "2026-12-29T12:05:51.834463+00:00",
+  "Droguería": "2026-12-31T13:31:08.575585+00:00",
   "Drones": "2026-12-30T16:35:54.986919+00:00",
   "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
   "Fotografía": "2026-12-31T09:01:15.710218+00:00",
@@ -54,7 +54,7 @@
   "Mochilas y maletas": "2026-12-31T07:01:20.603853+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
-  "Móviles": "2026-12-29T17:01:22.469955+00:00",
+  "Móviles": "2026-12-31T13:31:08.575585+00:00",
   "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T13:30:33.600758+00:00",
+ "next_at": "2026-12-31T13:59:11.052401+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -153,19 +153,6 @@
    "s": "ofertas",
    "t": "2026-12-20T16:01:38.585525+00:00",
    "title": "Polo Blue Edt Vapo 200 Ml",
-   "v": []
-  },
-  "B000EI8596": {
-   "c": "Relojes",
-   "d": 29,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61rCkwYqG-L._AC_UL320_.jpg",
-   "m": 1314,
-   "op": 129.0,
-   "p": 91.66,
-   "s": "busqueda",
-   "t": "2026-12-17T13:01:46.455918+00:00",
-   "title": "Men's Watch",
    "v": []
   },
   "B000OZEY3A": {
@@ -5279,6 +5266,19 @@
    "title": "Lexar E31 Pendrive 128GB, USB 3.2 Gen 1",
    "v": []
   },
+  "B0HKVVFWB6": {
+   "c": "Droguería",
+   "d": 30,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/716D1zuqK1L._AC_UL320_.jpg",
+   "m": 1769,
+   "op": 36.8,
+   "p": 25.76,
+   "s": "ambas",
+   "t": "2026-12-31T13:32:04.984374+00:00",
+   "title": "Flor - Suavizante para la Ropa Concentrado, Fragancia Azul, Frescor Superior - Pack de 10, 660 dosis",
+   "v": []
+  },
   "B0HL93W991": {
    "c": "Tablets",
    "d": 50,
@@ -5788,6 +5788,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B08BVDP2NB",
+   "c": "Droguería",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71duENCx4cS._AC_UL320_.jpg",
+   "n": 480,
+   "op": 10.49,
+   "p": 7.99,
+   "r": 4.4,
+   "t": "2026-12-31T13:31:08.575585+00:00",
+   "title": "Vanish Oxi Action Multipoder Quitamanchas Multibeneficio, Blanqueador y Potenciador de Lavado, para Ropa Blanca, en Polvo, sin Lejía, 800 gr"
+  },
+  {
    "a": "B07NJNRT85",
    "c": "Cuidado de la piel",
    "e": "🧴",
@@ -5810,18 +5822,6 @@
    "r": 4.2,
    "t": "2026-12-31T11:01:38.643870+00:00",
    "title": "Batidora de Varillas Eléctrica 300W con 7 Velocidades"
-  },
-  {
-   "a": "B0BX9DNN6K",
-   "c": "Herramientas",
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/61P23cC+6IL._AC_UL320_.jpg",
-   "n": 750,
-   "op": 29.98,
-   "p": 19.09,
-   "r": 4.6,
-   "t": "2026-12-31T10:31:05.888054+00:00",
-   "title": "Bosch Juego de destornilladores, 8 piezas (8 destornilladores de alto rendimiento para bricolaje; acero S2; empuñadura suave; punta magnética)"
   }
  ],
  "store_skip": {
@@ -5849,6 +5849,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 13
+  "n": 14
  }
 }

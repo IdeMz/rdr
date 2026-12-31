@@ -2911,6 +2911,13 @@
     ]
    }
   },
+  "4549526113833": {
+   "a": "B01MZIL8JV",
+   "t": "2026-12-31T13:31:08.575585+00:00",
+   "title": "Edifice Men's Watch EFR-556D-1AVUEF",
+   "v": 3,
+   "via": "nombre"
+  },
   "4549821073429": {
    "a": "",
    "t": "2026-11-21T13:30:55.681011+00:00",
@@ -12555,6 +12562,26 @@
     ]
    }
   },
+  "46247660831": {
+   "ahorro_vs_amazon": -28,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 116.1,
+   "amz_title": "Edifice Men's Watch EFR-556D-1AVUEF",
+   "asin": "B01MZIL8JV",
+   "disponible": true,
+   "ean": "4549526113833",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 116.10 frente a 148.95",
+   "name": "Casio Edifice EFR-552D-1AVUEF Negro Cronómetro Fecha Batería 3 Años 10ATM",
+   "pp_drop": 14,
+   "pp_median": 172.95,
+   "pp_price": 148.95,
+   "t": "2026-12-31T13:31:08.575585+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46247660853": {
    "ahorro_vs_amazon": -7,
    "amz_low30": null,
@@ -14757,26 +14784,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46599144130": {
-   "ahorro_vs_amazon": 44,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 89.5,
-   "amz_title": "SteelSeries Arctis Nova 1X - Auriculares para Videojuegos - Sonido Arctis Signature - Micrófono ClearCast Gen 2 - Xbox Series X|S, PC, Playstation, Switch y Mob",
-   "asin": "B09ZWBT355",
-   "disponible": true,
-   "ean": "0850014119737",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "44 % por debajo del habitual en Amazon (89.50)",
-   "name": "Auriculares Gaming SteelSeries Arctis Nova 1X con Cable con Micrófono Negro/Verde",
-   "pp_drop": 54,
-   "pp_median": 107.94,
-   "pp_price": 49.95,
-   "t": "2026-12-17T13:31:01.191197+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599144135": {
    "ahorro_vs_amazon": -25,
    "amz_low30": 39.99,
@@ -14794,26 +14801,6 @@
    "pp_median": 75.95,
    "pp_price": 49.95,
    "t": "2026-12-18T04:50:45.383875+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46599144448": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.99,
-   "amz_title": "Corsair HS35 v3 Auriculares para juegos con cable con micrófono - Carbono",
-   "asin": "B0GY5MVXC8",
-   "disponible": true,
-   "ean": "0840440421566",
-   "encontrado_por": "ean",
-   "lista": "to_verify",
-   "motivo": "Amazon 49.99 frente a 51.95",
-   "name": "Auriculares Gaming Corsair HS35 v3 con Micrófono Negro",
-   "pp_drop": 51,
-   "pp_median": 106.95,
-   "pp_price": 51.95,
-   "t": "2026-12-17T13:31:01.191197+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -16123,12 +16110,12 @@
  },
  "night_at": "2026-12-31T06:50:32.003630+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 1,
   "no_esta": 16,
   "oferta_real": 25,
   "pvpr_inflado": 4,
   "sin_precio": 7
  },
- "updated": "2026-12-31T13:01:22.866770+00:00"
+ "updated": "2026-12-31T13:31:08.575585+00:00"
 }
