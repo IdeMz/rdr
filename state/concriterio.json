@@ -55,7 +55,7 @@
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-31T16:20:49.150332+00:00",
   "Móviles": "2026-12-31T13:31:08.575585+00:00",
-  "Nutrición deportiva": "2026-12-29T11:01:19.718732+00:00",
+  "Nutrición deportiva": "2026-12-31T18:01:15.524962+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
   "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T18:01:11.291567+00:00",
+ "next_at": "2026-12-31T18:27:29.071638+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -465,6 +465,19 @@
    "s": "ofertas",
    "t": "2026-12-17T18:01:44.905204+00:00",
    "title": "Unisex 7886 Sunglasses (pack of 1)",
+   "v": []
+  },
+  "B00KAGU8OM": {
+   "c": "Nutrición deportiva",
+   "d": 15,
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/71Cd+lT+weL._AC_UL320_.jpg",
+   "m": 1777,
+   "op": 4.65,
+   "p": 3.95,
+   "s": "ofertas",
+   "t": "2026-12-31T18:02:17.376476+00:00",
+   "title": "Isostar, Barritas Energy Sport con Niacina, Vitaminas B1, B2, C, E y B6. Ayudan a mantener el metabolismo energético normal y a reducir la fatiga. Sabor Chocolate, 3x40gr",
    "v": []
   },
   "B00NBR70DO": {
@@ -5675,10 +5688,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5776,6 +5786,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B0CBFYWF6N",
+   "c": "Nutrición deportiva",
+   "e": "💪",
+   "img": "https://m.media-amazon.com/images/I/61XIlGuoxHL._AC_UL320_.jpg",
+   "n": 100,
+   "op": 11.24,
+   "p": 9.56,
+   "r": 4.3,
+   "t": "2026-12-31T18:01:15.524962+00:00",
+   "title": "BIMANÁN BeSlim Barritas Sustitutivas Cacahuete Crujiente- 2 Barritas Equivalen a una Comida - Dieta Baja en Calorías - Productos para Perder Peso - Caja de 6 Unidades"
+  },
+  {
    "a": "B0FBGK1C8K",
    "c": "Juguetes",
    "e": "🧸",
@@ -5798,18 +5820,6 @@
    "r": 4.2,
    "t": "2026-12-31T15:21:14.328155+00:00",
    "title": "Proyector 4K 2500 ANSI Gira 360 °, Official Apps, Bluetooth Proyectores"
-  },
-  {
-   "a": "B07V5HTR2N",
-   "c": "Menaje de cocina",
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/81asZ5DLR4L._AC_UL320_.jpg",
-   "n": 7000,
-   "op": 22.99,
-   "p": 18.99,
-   "r": 4.2,
-   "t": "2026-12-31T14:55:56.225767+00:00",
-   "title": "KICHLY Sartén de hierro fundido de 32cm, preacondicionada, apta para todo tipo de cocinas"
   }
  ],
  "store_skip": {
@@ -5836,6 +5846,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 21
+  "n": 22
  }
 }
