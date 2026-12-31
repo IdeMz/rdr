@@ -12694,26 +12694,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46247662410": {
-   "ahorro_vs_amazon": -18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 87.99,
-   "amz_title": "OPPO Enco X3s – Auriculares inalámbricos Bluetooth 5.4, Sonido Hi-Fi con Dynaudio, cancelación Activa de Ruido 55 dB, hasta 45 h de batería, Baja latencia 94 ms",
-   "asin": "B0FXBHS5GK",
-   "disponible": true,
-   "ean": "6932169360456",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 87.99 frente a 103.95",
-   "name": "OPPO Enco X3s TWS ANC Bluetooth 5.4 IP55 Auriculares inalámbricos",
-   "pp_drop": 30,
-   "pp_median": 148.99,
-   "pp_price": 103.95,
-   "t": "2026-12-17T23:36:34.973002+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46256205684": {
    "ahorro_vs_amazon": -45,
    "amz_low30": null,
@@ -16014,7 +15994,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T23:35:24.478694+00:00",
+ "night_at": "2026-12-31T23:50:27.073927+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -16023,5 +16003,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-31T23:35:24.478694+00:00"
+ "updated": "2026-12-31T23:50:27.073927+00:00"
 }
