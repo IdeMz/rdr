@@ -65,7 +65,7 @@
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
   "Portátiles": "2026-12-31T07:01:20.603853+00:00",
-  "Proyectores": "2026-12-28T13:01:19.223259+00:00",
+  "Proyectores": "2026-12-31T15:21:14.328155+00:00",
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
   "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
   "Relojes": "2026-12-30T18:35:39.386014+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T15:21:12.470356+00:00",
+ "next_at": "2026-12-31T15:46:14.984573+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -4837,6 +4837,19 @@
    "title": "Irrigador Dental Portatil 13 DIY Modos Irrigador Bucal 5 Boquillas",
    "v": []
   },
+  "B0H29D4R26": {
+   "c": "Proyectores",
+   "d": 48,
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/71G89IHoiWL._AC_UL320_.jpg",
+   "m": 1772,
+   "op": 319.99,
+   "p": 167.99,
+   "s": "ofertas",
+   "t": "2026-12-31T15:21:46.361662+00:00",
+   "title": "【Google TV 14.0 Auténtico/Autoenfoque y 6D Keystone】Proyector 4K Control por Voz 1080P FHD Nativo HDR10,Dolby,WiFi 6 & Bluetooth5.4,Proyector Portatil Tiro ultracorto0,8:1 para Exterior/Techo/HDMI/USB",
+   "v": []
+  },
   "B0H29MCH5T": {
    "c": "Juguetes",
    "d": 37,
@@ -5675,10 +5688,6 @@
  },
  "problem": {},
  "rejected": {
-  "8883707206": {
-   "t": "2026-12-30T15:05:46.335024+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0077NQVZQ": {
    "t": "2026-12-30T16:05:42.693110+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5779,6 +5788,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B0HMC1WDDH",
+   "c": "Proyectores",
+   "e": "📽️",
+   "img": "https://m.media-amazon.com/images/I/81o1UTz8t+L._AC_UL320_.jpg",
+   "n": 199,
+   "op": 399.99,
+   "p": 208.98,
+   "r": 4.2,
+   "t": "2026-12-31T15:21:14.328155+00:00",
+   "title": "Proyector 4K 2500 ANSI Gira 360 °, Official Apps, Bluetooth Proyectores"
+  },
+  {
    "a": "B07V5HTR2N",
    "c": "Menaje de cocina",
    "e": "🍳",
@@ -5828,6 +5849,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 16
+  "n": 17
  }
 }

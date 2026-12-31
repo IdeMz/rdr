@@ -7231,8 +7231,8 @@
   },
   "6978258900134": {
    "a": "",
-   "t": "2026-11-14T02:50:24.306324+00:00",
-   "v": 2,
+   "t": "2026-12-31T15:21:14.328155+00:00",
+   "v": 3,
    "vistos": {
     "ean": [
      "(sin resultados)"
@@ -7784,6 +7784,13 @@
      "De'Longhi Calefactor Vertical Edge 1 Bianco"
     ]
    }
+  },
+  "8004399328686": {
+   "a": "B00MOIE1E2",
+   "t": "2026-12-31T15:21:14.328155+00:00",
+   "title": "De'Longhi Autentica Cappuccino - Cafetera Superautomática, Depósito para Leche, Espumador de Leche, Recetas Automáticas, Pantalla LCD y Panel Táctil, 1450 W, ET",
+   "v": 3,
+   "via": "ean"
   },
   "8006530021791": {
    "a": "",
@@ -12790,6 +12797,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46256205898": {
+   "ean": "6978258900134",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "UREVO Spacewalk E4 6km/h 2,25HP 120kg mando a distancia Cinta de correr",
+   "pp_drop": 13,
+   "pp_median": 239.99,
+   "pp_price": 209.95,
+   "t": "2026-12-31T15:21:14.328155+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "46256206076": {
    "ean": "8721008412306",
    "lista": "candidates",
@@ -15617,6 +15644,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "47041355830": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "De'Longhi Autentica Cappuccino - Cafetera Superautomática, Depósito para Leche, Espumador de Leche, Recetas Automáticas, Pantalla LCD y Panel Táctil, 1450 W, ET",
+   "asin": "B00MOIE1E2",
+   "disponible": true,
+   "ean": "8004399328686",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Cafetera Superautomática De'Longhi Autentica Cappuccino con Molinillo Negro ETAM 29.660.SB",
+   "pista": "2032102 bytes; 23 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 11,
+   "pp_median": 536.95,
+   "pp_price": 479.9,
+   "t": "2026-12-31T15:21:14.328155+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "47098313940": {
    "ean": "6928819513686",
    "lista": "candidates",
@@ -16140,10 +16188,10 @@
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 1,
-  "no_esta": 16,
+  "no_esta": 17,
   "oferta_real": 25,
   "pvpr_inflado": 4,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2026-12-31T14:55:56.225767+00:00"
+ "updated": "2026-12-31T15:21:14.328155+00:00"
 }
