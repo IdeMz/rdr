@@ -69,7 +69,7 @@
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
   "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
   "Relojes": "2026-12-30T18:35:39.386014+00:00",
-  "Robots de cocina": "2026-12-27T18:45:52.495355+00:00",
+  "Robots de cocina": "2026-12-31T11:01:38.643870+00:00",
   "Ropa de abrigo": "2026-12-29T18:35:46.748455+00:00",
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T10:56:14.854346+00:00",
+ "next_at": "2026-12-31T11:30:26.305316+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3148,19 +3148,6 @@
    "title": "Silla Ergonómica de Oficina con Soporte Lumbar y Reposabrazos Abatibles",
    "v": []
   },
-  "B0D9B67WJS": {
-   "c": "Menaje de cocina",
-   "d": 42,
-   "e": "🍳",
-   "img": "https://m.media-amazon.com/images/I/61tm054DWcL._AC_UL320_.jpg",
-   "m": 1309,
-   "op": 16.99,
-   "p": 9.79,
-   "s": "ambas",
-   "t": "2026-12-17T10:31:30.739574+00:00",
-   "title": "TATAY Porta Embutidos Fresh 17x3,2x25,2 cm Set de 4 Estándar Apilable",
-   "v": []
-  },
   "B0DBM5WYJH": {
    "c": "Portátiles",
    "d": 10,
@@ -4147,6 +4134,19 @@
    "s": "ambas",
    "t": "2026-12-29T19:36:28.029429+00:00",
    "title": "Lefant M210 Pro Robot Aspirador 2200Pa,Silenciador 55dB,120min Autonomía",
+   "v": []
+  },
+  "B0FP2RBNXH": {
+   "c": "Robots de cocina",
+   "d": 23,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/51+VFzR2AZL._AC_UL320_.jpg",
+   "m": 1764,
+   "op": 29.99,
+   "p": 22.99,
+   "s": "ambas",
+   "t": "2026-12-31T11:02:19.004891+00:00",
+   "title": "Moulinex Easy Max, Batidora amasadora de 300 W, Varillas acero inoxidable",
    "v": []
   },
   "B0FP93YKVN": {
@@ -5753,10 +5753,6 @@
    "t": "2026-12-30T19:05:53.489007+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0GGXQFT7Q": {
-   "t": "2026-12-30T10:31:10.835955+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GR5W4ZNJ": {
    "t": "2026-12-30T19:45:59.919637+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5785,6 +5781,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B0GF97K4ZL",
+   "c": "Robots de cocina",
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/71F01CyS3xL._AC_UY218_.jpg",
+   "n": 614,
+   "op": 19.99,
+   "p": 17.14,
+   "r": 4.2,
+   "t": "2026-12-31T11:01:38.643870+00:00",
+   "title": "Batidora de Varillas Eléctrica 300W con 7 Velocidades"
+  },
+  {
    "a": "B0BX9DNN6K",
    "c": "Herramientas",
    "e": "🔧",
@@ -5795,30 +5803,6 @@
    "r": 4.6,
    "t": "2026-12-31T10:31:05.888054+00:00",
    "title": "Bosch Juego de destornilladores, 8 piezas (8 destornilladores de alto rendimiento para bricolaje; acero S2; empuñadura suave; punta magnética)"
-  },
-  {
-   "a": "B0H2YWQ1ZZ",
-   "c": "Streaming y TV",
-   "e": "📡",
-   "img": "https://m.media-amazon.com/images/I/71UcGwzAfqL._AC_UY218_.jpg",
-   "n": 211,
-   "op": 15.99,
-   "p": 13.7,
-   "r": 4.4,
-   "t": "2026-12-31T08:01:28.792486+00:00",
-   "title": "Divisor BENFEI HDMI 1 Entrada 2 Salidas 4K@60Hz, Splitter HDMI 2.0 1x2 con HDR, HDCP 2.2, 18Gbps [Alimentado por USB‑C, Carcasa de Aluminio], Solo Espejo para PS5 Xbox Fire Stick"
-  },
-  {
-   "a": "B08MXSBRSB",
-   "c": "Bebé",
-   "e": "🍼",
-   "img": "https://m.media-amazon.com/images/I/81ycKodZSnL._AC_UL320_.jpg",
-   "n": 38000,
-   "op": 41.99,
-   "p": 31.34,
-   "r": 4.8,
-   "t": "2026-12-31T07:31:07.636181+00:00",
-   "title": "WaterWipes Sensitive+ Newborn & Baby Wipes, 12 Paquetes"
   }
  ],
  "store_skip": {
@@ -5846,6 +5830,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 8
+  "n": 9
  }
 }
