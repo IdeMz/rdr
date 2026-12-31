@@ -13062,33 +13062,6 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
-  "46599139910": {
-   "ean": "4711636073097",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Monitor gaming ASUS ROG Strix Ace 24,1 pulgadas 610Hz Full HD TN Negro XG248QSG",
-   "pp_drop": 21,
-   "pp_median": 1138.99,
-   "pp_price": 898.99,
-   "t": "2026-12-17T23:20:38.643374+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "ASUS ROG Strix XG248QSG Ace - Monitor Gaming para Esports de 24,1 Pulgadas, Super TN FHD (1920 x 108"
-    ],
-    "modelo": [
-     "ASUS ROG Strix XG248QSG Ace - Monitor Gaming para Esports de 24,1 Pulgadas, Super TN FHD (1920 x 108",
-     "ASUS ROG Strix OLED XG27AQDPG - Monitor Gaming de 27\", QHD QD-OLED, 500Hz, 0,03ms, Neo Proximity Sen",
-     "ASUS ROG Strix OLED XG27AQWMG - Monitor Gaming de 27, 1440p TrueBlack Glossy Tandem, 280 Hz, 0,03 ms"
-    ],
-    "nombre": [
-     "ASUS ROG Strix XG248QSG Ace - Monitor Gaming para Esports de 24,1 Pulgadas, Super TN FHD (1920 x 108",
-     "ASUS ROG Strix XG27AQDMGR - Monitor Gaming QHD OLED 240Hz de 27\"",
-     "ASUS ROG Strix XG27AQDNG - Monitor Gaming de 27 Pulgadas, 1440p QD-OLED, 360 Hz, Neo Proximity Senso"
-    ]
-   }
-  },
   "46599140242": {
    "ahorro_vs_amazon": -6,
    "amz_low30": null,
@@ -16041,7 +16014,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2026-12-31T23:20:25.876980+00:00",
+ "night_at": "2026-12-31T23:35:24.478694+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -16050,5 +16023,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2026-12-31T23:20:25.876980+00:00"
+ "updated": "2026-12-31T23:35:24.478694+00:00"
 }
