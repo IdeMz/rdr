@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-29T17:31:23.323569+00:00",
   "Maquillaje": "2026-12-25T18:31:18.495601+00:00",
   "Menaje de cocina": "2026-12-29T07:01:21.000599+00:00",
-  "Mochilas y maletas": "2026-12-28T20:15:57.699513+00:00",
+  "Mochilas y maletas": "2026-12-31T07:01:20.603853+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-27T18:05:20.270325+00:00",
   "Móviles": "2026-12-29T17:01:22.469955+00:00",
@@ -64,7 +64,7 @@
   "Perfumes": "2026-12-30T16:05:42.693110+00:00",
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
   "Perros": "2026-12-24T21:01:21.343797+00:00",
-  "Portátiles": "2026-12-27T21:05:43.523588+00:00",
+  "Portátiles": "2026-12-31T07:01:20.603853+00:00",
   "Proyectores": "2026-12-28T13:01:19.223259+00:00",
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
   "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-30T22:13:09.247134+00:00",
+ "next_at": "2026-12-31T07:30:37.780317+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1780,6 +1780,19 @@
    "s": "ofertas",
    "t": "2026-12-24T15:52:09.447056+00:00",
    "title": "Ring Alarm Kit L",
+   "v": []
+  },
+  "B093NY4FT9": {
+   "c": "Mochilas y maletas",
+   "d": 44,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71QkH2OISVL._AC_UL320_.jpg",
+   "m": 1756,
+   "op": 36.99,
+   "p": 20.74,
+   "s": "ambas",
+   "t": "2026-12-31T07:02:06.603836+00:00",
+   "title": "WENIG Mochila Hombre Impermeable Mochila Ordenador Portatil 17.3 Pulgadas Mochilas Escolares Bolso de Escuela Adolescente con Puerto USB Antirrobo Mochila Mujer para Viaje Diario - Negro",
    "v": []
   },
   "B094F93HHL": {
@@ -3824,19 +3837,6 @@
    "title": "Orzly Funda para Nintendo Switch 2 2026 Consola con Acolchado de Pantalla",
    "v": []
   },
-  "B0F4JQVQ84": {
-   "c": "Grandes electrodomésticos",
-   "d": 26,
-   "e": "🧊",
-   "img": "https://m.media-amazon.com/images/I/51fwb3ceB5L._AC_UY218_.jpg",
-   "m": 1298,
-   "op": 214.99,
-   "p": 159.99,
-   "s": "ofertas",
-   "t": "2026-12-16T21:47:50.767425+00:00",
-   "title": "COMFEE' 143L Congelador Arcón Pequeño, Convertible en Refrigerador, Blanco",
-   "v": []
-  },
   "B0F5FKXFDH": {
    "c": "Tablets",
    "d": 40,
@@ -5716,28 +5716,12 @@
    "t": "2026-12-30T16:05:42.693110+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B00BX5FOCK": {
-   "t": "2026-12-29T21:46:00.681706+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B00DQGBYDC": {
-   "t": "2026-12-29T21:46:00.681706+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
-  "B077VYCV37": {
-   "t": "2026-12-29T21:46:00.681706+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B07R2DDH32": {
    "t": "2026-12-30T16:05:42.693110+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B07YYJL21Z": {
-   "t": "2026-12-29T21:46:00.681706+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0844WTQG9": {
@@ -5797,31 +5781,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-30",
+ "renew_day": "2026-12-31",
  "reserve": [
   {
-   "a": "B0BGLTYW59",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81Q7GtEiP8L._AC_UL320_.jpg",
-   "n": 13200,
-   "op": 24.99,
-   "p": 16.44,
-   "r": 4.8,
-   "t": "2026-12-30T21:15:59.994199+00:00",
-   "title": "Bloques Magnéticos de Construcción Juguete Educativo Montessori para Niños y Niñas de 3 y 4 Años Bloques Magnéticos para Construcción Infantil Juguetes para Niños 3 Años Juguetes para Niños 3 Años"
-  },
-  {
-   "a": "B0CXHYN48P",
-   "c": "Smartwatch",
-   "e": "⌚",
-   "img": "https://m.media-amazon.com/images/I/813uh+f9U1L._AC_UL320_.jpg",
-   "n": 82,
-   "op": 869.9,
-   "p": 530.99,
-   "r": 4.4,
-   "t": "2026-12-30T19:05:53.489007+00:00",
-   "title": "Polar Grit X2 Pro Titan Reloj GPS Outdoor Cristal de Zafiro"
+   "a": "B075Y72PHZ",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71vlP1liwjL._AC_UL320_.jpg",
+   "n": 38100,
+   "op": 24.9,
+   "p": 16.99,
+   "r": 4.6,
+   "t": "2026-12-31T07:01:20.603853+00:00",
+   "title": "Lenovo Mochila B210 para ordenadores portátiles de 15.6 pulgadas, mochila ligera y repelente al agua, color negro"
   }
  ],
  "store_skip": {
@@ -5846,7 +5818,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-30",
-  "n": 29
+  "day": "2026-12-31",
+  "n": 1
  }
 }

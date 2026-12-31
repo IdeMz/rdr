@@ -6696,6 +6696,21 @@
    "v": 3,
    "via": "nombre"
   },
+  "6975069308517": {
+   "a": "",
+   "t": "2026-12-31T07:01:20.603853+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "PETKIT EVERSWEET Ultra Fuente para Gatos sin Filtro, con Cámara AI, Separación de Agua Limpia y Suci",
+     "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5",
+     "PETKIT Elemento de Filtro 3.0, 5 Piezas para Bebederos 2.0 & 3.0 & CYBERTAIL Fuente,Filtración Más F"
+    ]
+   }
+  },
   "6975069309002": {
    "a": "",
    "t": "2026-12-01T15:45:51.080649+00:00",
@@ -8341,6 +8356,26 @@
    "title": "Cecotec Freidora de Aire 10L Cecofry DuoLevel 10000 DuoSize Window 2500W",
    "v": 3,
    "via": "ean"
+  },
+  "850062761483": {
+   "a": "",
+   "t": "2026-12-31T07:01:20.603853+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOZA R9 V3 DIRECT DRIVE WHEEL BASE",
+     "MOZA R12 V2 DIRECT DRIVE WHEEL BASE",
+     "MOZA CS V2P Steering Wheel"
+    ],
+    "nombre": [
+     "Wusvive Soporte de pared compacto de 4,1 cm para ruedas Moza Racing",
+     "Para sistema de abrazadera de volante GT compatible con ruedas Logitech Racing, clips de fijación fi",
+     "Soporte de Escritorio Universal para Simulador de Carreras – Abrazadera de Aluminio Resistente para "
+    ]
+   }
   },
   "8592978425982": {
    "a": "B0GL4GQD62",
@@ -10719,6 +10754,33 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45948307621": {
+   "ean": "850062761483",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Abrazadera de mesa Moza Racing AS004 PC Compatible AB9 FFB Base",
+   "pp_drop": 19,
+   "pp_median": 69.9,
+   "pp_price": 56.95,
+   "t": "2026-12-31T07:01:20.603853+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "MOZA R9 V3 DIRECT DRIVE WHEEL BASE",
+     "MOZA R12 V2 DIRECT DRIVE WHEEL BASE",
+     "MOZA CS V2P Steering Wheel"
+    ],
+    "nombre": [
+     "Wusvive Soporte de pared compacto de 4,1 cm para ruedas Moza Racing",
+     "Para sistema de abrazadera de volante GT compatible con ruedas Logitech Racing, clips de fijación fi",
+     "Soporte de Escritorio Universal para Simulador de Carreras – Abrazadera de Aluminio Resistente para "
+    ]
+   }
+  },
   "45956990652": {
    "ahorro_vs_amazon": 4,
    "amz_low30": null,
@@ -11026,6 +11088,28 @@
    "t": "2026-12-30T04:35:24.657007+00:00",
    "v": 3,
    "veredicto": "pvpr_inflado"
+  },
+  "45984943498": {
+   "ean": "6975069308517",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Petkit Eversweet Ultra AI Health Care Pet Water Fountain Blanco acero inoxidable app 26dB 14 días Bebedero automático",
+   "pp_drop": 15,
+   "pp_median": 199.0,
+   "pp_price": 169.0,
+   "t": "2026-12-31T07:01:20.603853+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "PETKIT EVERSWEET Ultra Fuente para Gatos sin Filtro, con Cámara AI, Separación de Agua Limpia y Suci",
+     "PETKIT EVERSWEET MAX 2 Fuente para Gatos sin Cable, Resistente al Calor, con Sensor de Movimiento, 5",
+     "PETKIT Elemento de Filtro 3.0, 5 Piezas para Bebederos 2.0 & 3.0 & CYBERTAIL Fuente,Filtración Más F"
+    ]
+   }
   },
   "45992962774": {
    "ahorro_vs_amazon": null,
@@ -15916,10 +16000,10 @@
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 1,
-  "no_esta": 12,
+  "no_esta": 14,
   "oferta_real": 23,
   "pvpr_inflado": 3,
   "sin_precio": 7
  },
- "updated": "2026-12-31T06:50:32.003630+00:00"
+ "updated": "2026-12-31T07:01:20.603853+00:00"
 }
