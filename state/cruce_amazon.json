@@ -483,6 +483,13 @@
     ]
    }
   },
+  "0196548579136": {
+   "a": "B0BVZQZZ16",
+   "t": "2026-12-31T11:31:06.107542+00:00",
+   "title": "HP 15-fd0075ns - Ordenador portátil de 15.6\" Full HD (Intel Core i5-1335U, 16GB RAM, 512GB SSD, Intel Iris Xe Graphics, Windows 11 Home) Silver - Teclado QWERTY",
+   "v": 3,
+   "via": "modelo"
+  },
   "0196548864997": {
    "a": "",
    "t": "2026-11-14T01:50:35.475157+00:00",
@@ -5317,6 +5324,24 @@
      "AMZCHEF Placa de Inducción 60cm, 4 zonas (2 Flex 2-en-1), 7200W, 9 niveles",
      "AMZCHEF Placa de Inducción 60 cm, 4 Zonas con 2 Flex, Boost 7200W",
      "AMZCHEF Placa de inducción de 60 cm, 7200 W, 4 zonas, con zona flexible 2"
+    ]
+   }
+  },
+  "5907085528496": {
+   "a": "",
+   "t": "2026-12-31T11:31:06.107542+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "RAINPOINT Programador Riego WiFi 3 Zonas con Hub, Programador Riego Automático WiFi, Entrada de Lató",
+     "RAINPOINT Programador de Riego WiFi 4 Zonas con Hub, Temporizador de Riego Inteligente con Medidor d",
+     "RAINPOINT Programador Riego WiFi, Temporizador de Riego Inteligente con Entrada y Salida de Latón y "
     ]
    }
   },
@@ -11832,6 +11857,31 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46186033827": {
+   "ean": "5907085528496",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Programador de riego RainPoint WiFi 1 zona con gateway HTV145FRF+HWG023WBRF",
+   "pp_drop": 20,
+   "pp_median": 44.95,
+   "pp_price": 35.95,
+   "t": "2026-12-31T11:31:06.107542+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "RAINPOINT Programador Riego WiFi 3 Zonas con Hub, Programador Riego Automático WiFi, Entrada de Lató",
+     "RAINPOINT Programador de Riego WiFi 4 Zonas con Hub, Temporizador de Riego Inteligente con Medidor d",
+     "RAINPOINT Programador Riego WiFi, Temporizador de Riego Inteligente con Entrada y Salida de Latón y "
+    ]
+   }
+  },
   "46186033844": {
    "ean": "8720254405223",
    "lista": "candidates",
@@ -16104,10 +16154,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 1,
-  "no_esta": 15,
+  "no_esta": 16,
   "oferta_real": 25,
   "pvpr_inflado": 4,
   "sin_precio": 6
  },
- "updated": "2026-12-31T11:01:38.643870+00:00"
+ "updated": "2026-12-31T11:31:06.107542+00:00"
 }

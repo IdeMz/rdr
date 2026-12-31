@@ -22,7 +22,7 @@
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
-  "Cuidado de la piel": "2026-12-29T15:35:46.615726+00:00",
+  "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
   "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
   "Cuidado del coche": "2026-12-29T09:01:36.672452+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T11:30:26.305316+00:00",
+ "next_at": "2026-12-31T11:59:42.618885+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -556,6 +556,19 @@
    "s": "busqueda",
    "t": "2026-12-24T08:36:22.118534+00:00",
    "title": "Hombre Cartera Eton de Cuero",
+   "v": []
+  },
+  "B00X9TZ0RC": {
+   "c": "Cuidado de la piel",
+   "d": 44,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/61BmmptCGZL._AC_UL320_.jpg",
+   "m": 1765,
+   "op": 14.95,
+   "p": 8.41,
+   "s": "ambas",
+   "t": "2026-12-31T11:31:49.728925+00:00",
+   "title": "Garnier Delial Sensitive Advanced Spray Protector Corporal FPS50, 270 ml",
    "v": []
   },
   "B00X9VT5TO": {
@@ -1311,20 +1324,6 @@
    "s": "ofertas",
    "t": "2026-12-26T21:02:02.629617+00:00",
    "title": "Bulldog - Gel de ducha de limón y bergamota (500 ml)",
-   "v": []
-  },
-  "B07YFR5FJF": {
-   "c": "Decoración navideña",
-   "d": 50,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/91XeQ9wKHjL._AC_UL320_.jpg",
-   "m": 1310,
-   "op": 199.95,
-   "p": 99.95,
-   "pa": 129.95,
-   "s": "ambas",
-   "t": "2026-12-17T11:01:53.432593+00:00",
-   "title": "PURE LIVING INTERIOR DESIGN Árbol de Navidad Artificial, 180 cm, Mezcla de PE y PVC, Sin Luces LED",
    "v": []
   },
   "B07YLP3NNH": {
@@ -5701,6 +5700,10 @@
    "t": "2026-12-30T16:05:42.693110+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00KYOVRLS": {
+   "t": "2026-12-31T11:31:06.107542+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B06XDNTN17": {
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
@@ -5719,6 +5722,10 @@
   },
   "B09BZWZS6S": {
    "t": "2026-12-31T08:01:28.792486+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B09SLGZDXH": {
+   "t": "2026-12-31T11:31:06.107542+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0BZD8HP1P": {
@@ -5781,6 +5788,18 @@
  "renew_day": "2026-12-31",
  "reserve": [
   {
+   "a": "B07NJNRT85",
+   "c": "Cuidado de la piel",
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/41yWl4JEJIL._AC_UL320_.jpg",
+   "n": 265,
+   "op": 7.99,
+   "p": 4.99,
+   "r": 4.5,
+   "t": "2026-12-31T11:31:06.107542+00:00",
+   "title": "SPF 50+ Crema facial protectora matificante de Ziaja Med"
+  },
+  {
    "a": "B0GF97K4ZL",
    "c": "Robots de cocina",
    "e": "🥣",
@@ -5830,6 +5849,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 9
+  "n": 10
  }
 }
