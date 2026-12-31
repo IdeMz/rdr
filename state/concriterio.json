@@ -87,8 +87,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T21:11:18.242812+00:00",
- "offer": null,
+ "next_at": "2026-12-31T21:25:48.056007+00:00",
+ "offer": {
+  "a": "B0FQNQZTR8",
+  "m": 2108,
+  "t": "2026-12-31T21:15:48.056007+00:00"
+ },
  "posted": {
   "B0001IW8TW": {
    "c": "Herramientas",
@@ -2299,19 +2303,6 @@
    "s": "busqueda",
    "t": "2026-12-24T12:06:17.623811+00:00",
    "title": "briebe Radiador Convector Eléctrico Aire Caliente, Regulador de Temperatura, Termostato Para Bajo Consumo, Silencioso, Portátil, Asas de Transporte, 3 Niveles Potencia 750W, 1250W, 2000W (Blanco)",
-   "v": []
-  },
-  "B0BVFMWMVP": {
-   "c": "Juguetes",
-   "d": 34,
-   "e": "🧸",
-   "img": "https://m.media-amazon.com/images/I/81Pqp5Sn50L._AC_UL320_.jpg",
-   "m": 1328,
-   "op": 34.99,
-   "p": 23.21,
-   "s": "ofertas",
-   "t": "2026-12-17T21:01:39.877858+00:00",
-   "title": "60 Piezas Bloques Magnéticos Construcción Niños, STEM Bloques Magnéticos",
    "v": []
   },
   "B0BXH2DLZ6": {
@@ -5676,7 +5667,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
