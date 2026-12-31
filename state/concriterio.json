@@ -11,7 +11,7 @@
   "Auriculares": "2026-12-27T11:31:07.558307+00:00",
   "Barras de sonido": "2026-12-29T21:15:55.005678+00:00",
   "Baño": "2026-12-29T10:01:23.992404+00:00",
-  "Bebé": "2026-12-29T12:35:43.915246+00:00",
+  "Bebé": "2026-12-31T07:31:07.636181+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
   "Bricolaje": "2026-12-30T13:01:16.109435+00:00",
   "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T07:30:37.780317+00:00",
+ "next_at": "2026-12-31T08:00:12.788562+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2406,19 +2406,6 @@
    "title": "Athlyt - Par de Mancuernas de Neopreno",
    "v": []
   },
-  "B0BZD3BMZL": {
-   "c": "Componentes PC",
-   "d": 26,
-   "e": "🧩",
-   "img": "https://m.media-amazon.com/images/I/811+Jj0m5eL._AC_UL320_.jpg",
-   "m": 1301,
-   "op": 159.0,
-   "p": 116.99,
-   "s": "busqueda",
-   "t": "2026-12-17T07:01:58.723251+00:00",
-   "title": "B760 Gaming Plus WiFi",
-   "v": []
-  },
   "B0BZS7CRQ8": {
    "c": "Cuidado de la piel",
    "d": 54,
@@ -4357,6 +4344,19 @@
    "title": "18 Filtros de Fuente para Gatos con Herramienta de Apertura",
    "v": []
   },
+  "B0FT5DLWJN": {
+   "c": "Bebé",
+   "d": 36,
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/81BtyV9CsEL._AC_UL320_.jpg",
+   "m": 1757,
+   "op": 67.5,
+   "p": 42.99,
+   "s": "ambas",
+   "t": "2026-12-31T07:31:43.789512+00:00",
+   "title": "Dodot Toallitas Pure Aqua Para Bebé, 1296 Toallitas (9 Packs de 48 Unidades, Paquete de 3), Ayuda A Restaurar El PH Natural De La Piel, 99% Agua, Sin plástico",
+   "v": []
+  },
   "B0FTFL84J6": {
    "c": "Instrumentos musicales",
    "d": 34,
@@ -5732,10 +5732,6 @@
    "t": "2026-12-30T08:31:11.188259+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B099FH1GXR": {
-   "t": "2026-12-30T07:01:22.849196+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0BZD8HP1P": {
    "t": "2026-12-30T20:15:56.267710+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5750,10 +5746,6 @@
   },
   "B0DZNRZV7D": {
    "t": "2026-12-30T19:45:59.919637+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0F5B611WQ": {
-   "t": "2026-12-30T07:01:22.849196+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GF446459": {
@@ -5783,6 +5775,18 @@
  },
  "renew_day": "2026-12-31",
  "reserve": [
+  {
+   "a": "B08MXSBRSB",
+   "c": "Bebé",
+   "e": "🍼",
+   "img": "https://m.media-amazon.com/images/I/81ycKodZSnL._AC_UL320_.jpg",
+   "n": 38000,
+   "op": 41.99,
+   "p": 31.34,
+   "r": 4.8,
+   "t": "2026-12-31T07:31:07.636181+00:00",
+   "title": "WaterWipes Sensitive+ Newborn & Baby Wipes, 12 Paquetes"
+  },
   {
    "a": "B075Y72PHZ",
    "c": "Mochilas y maletas",
@@ -5819,6 +5823,6 @@
  },
  "x_copy": {
   "day": "2026-12-31",
-  "n": 1
+  "n": 2
  }
 }

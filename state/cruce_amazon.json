@@ -12444,19 +12444,19 @@
    "ahorro_vs_amazon": 24,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 78.9,
+   "amz_price": 79.0,
    "amz_title": "Freidora sin aceite Ariete 4626 6L, 1300 W, Capacidad 6L, Capacidad de cocción 2,5kg, 8 programas preestablecidos, Temperatura hasta 200°, Cesta transparente pa",
    "asin": "B0BVVWBPRR",
    "disponible": true,
    "ean": "8003705122260",
    "encontrado_por": "nombre",
    "lista": "candidates",
-   "motivo": "24 % por debajo del habitual en Amazon (78.90)",
+   "motivo": "24 % por debajo del habitual en Amazon (79.00)",
    "name": "Ariete 6L 1300W 8 programas Blanco 4626/03 pantalla táctil Freidora de aire",
    "pp_drop": 33,
    "pp_median": 88.95,
    "pp_price": 59.96,
-   "t": "2026-12-29T07:01:21.000599+00:00",
+   "t": "2026-12-31T07:31:07.636181+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -14264,25 +14264,24 @@
    "veredicto": "oferta_real"
   },
   "46599143194": {
-   "ahorro_vs_amazon": null,
+   "ahorro_vs_amazon": -148,
    "amz_low30": null,
    "amz_median": 753.89,
-   "amz_price": null,
+   "amz_price": 2142.22,
    "amz_title": "Microsoft Surface Pro For Business - 11th Edition - Tablet - Snapdragon X Plus X1P-64-100 - Win 11 Pro - Qualcomm Adreno - 16 Gb Ram - 512 Gb Ssd - 3",
    "asin": "B0FCXJWSZJ",
    "disponible": true,
    "ean": "0196388558254",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
+   "motivo": "antes 2176.95 en PowerPlanet, pero en Amazon suele estar a 753.89",
    "name": "Microsoft Surface Pro 11 Snapdragon X Plus 5G 16GB/512GB 13 pulgadas Táctil",
-   "pista": "997300 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 14,
    "pp_median": 2176.95,
    "pp_price": 1866.95,
-   "t": "2026-12-31T01:24:15.074568+00:00",
+   "t": "2026-12-31T07:31:07.636181+00:00",
    "v": 3,
-   "veredicto": "sin_precio"
+   "veredicto": "pvpr_inflado"
   },
   "46599143206": {
    "ahorro_vs_amazon": 24,
@@ -16002,8 +16001,8 @@
   "dudoso": 1,
   "no_esta": 14,
   "oferta_real": 23,
-  "pvpr_inflado": 3,
-  "sin_precio": 7
+  "pvpr_inflado": 4,
+  "sin_precio": 6
  },
- "updated": "2026-12-31T07:01:20.603853+00:00"
+ "updated": "2026-12-31T07:31:07.636181+00:00"
 }
