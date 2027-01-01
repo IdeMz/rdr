@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T11:55:13.375596+00:00",
+ "next_at": "2027-01-01T12:05:37.631315+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -4113,19 +4113,6 @@
    "title": "Segway-Ninebot, Patinete eléctrico, Modelo E3 Pro E para Adultos, Velocidad máxima de 25km/h, Autonomía de hasta 45km, Suspensión hidráulica Delantera y Trasero de Resorte",
    "v": []
   },
-  "B0FQNZWLKC": {
-   "c": "Audio y hi-fi",
-   "d": 22,
-   "e": "📻",
-   "img": "https://m.media-amazon.com/images/I/71MgO92E3BL._AC_UL320_.jpg",
-   "m": 1342,
-   "op": 179.0,
-   "p": 138.99,
-   "s": "ambas",
-   "t": "2026-12-18T11:31:39.383103+00:00",
-   "title": "Energy Sistem Woodspin",
-   "v": []
-  },
   "B0FQWJ9K15": {
    "c": "Tablets",
    "d": 19,
@@ -5642,12 +5629,11 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
-  "B00KYOVRLS": {
-   "t": "2026-12-31T11:31:06.107542+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00LHYGF3E": {
    "t": "2026-12-31T14:15:52.688716+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5670,10 +5656,6 @@
   },
   "B09NS16PP2": {
    "t": "2026-12-31T19:45:48.922968+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B09SLGZDXH": {
-   "t": "2026-12-31T11:31:06.107542+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0CRW1DK2M": {
