@@ -4491,6 +4491,26 @@
     ]
    }
   },
+  "4895229108233": {
+   "a": "",
+   "t": "2027-01-01T22:50:43.194167+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da"
+    ],
+    "modelo": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da",
+     "Philips Radiodespertador R3205/12 FM Radio (Alarma Dual, Temporizador, Diseño Compacto, Radio Digita",
+     "TAR3306/12 Philips Despertador Radio con Pantalla para la Cabecera, Radio Digital con Doble Alarma, "
+    ],
+    "nombre": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da",
+     "Panasonic RF-D15EG-K Radio Digital Portátil Dab+/FM con Bluetooth, Pantalla LCD TFT de 2,4\", Altavoz",
+     "Philips Radiodespertador R3205/12 FM Radio (Alarma Dual, Temporizador, Diseño Compacto, Radio Digita"
+    ]
+   }
+  },
   "4895229116641": {
    "a": "B096XZHK49",
    "t": "2027-01-01T20:45:46.915359+00:00",
@@ -4568,6 +4588,13 @@
    "a": "B0GHZBXLPL",
    "t": "2026-11-18T14:01:13.022640+00:00",
    "title": "Iiyama Prolite Xb2491hs?b1 LeD-Monitor 60,5?cm (23,8\") Full Hd ? Hdmi/dp ? Schwarz",
+   "v": 3,
+   "via": "ean"
+  },
+  "4961310152192": {
+   "a": "B08FP5NR6L",
+   "t": "2027-01-01T22:50:43.194167+00:00",
+   "title": "Audio-Technica LPW50PB Giradiscos Totalmente Manual con Transmisión por Correa Negro Piano",
    "v": 3,
    "via": "ean"
   },
@@ -4743,6 +4770,13 @@
    "a": "B0DWS7SR2C",
    "t": "2026-11-19T22:05:23.802139+00:00",
    "title": "Russell Hobbs Freidora de Aire Satisfry, 4,3L, 9 Programas,1300W, 27610-56",
+   "v": 3,
+   "via": "ean"
+  },
+  "5055371621762": {
+   "a": "B07WWH2Q3B",
+   "t": "2027-01-01T22:50:43.194167+00:00",
+   "title": "OTL Technologies - Auriculares Bluetooth Tween Batman (Plegables, Diadema Acolchada, diseño Elegante, autonomía de hasta 30 Horas, para Adolescentes y Adultos),",
    "v": 3,
    "via": "ean"
   },
@@ -10894,6 +10928,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45403196317": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 376.51,
+   "amz_title": "Audio-Technica LPW50PB Giradiscos Totalmente Manual con Transmisión por Correa Negro Piano",
+   "asin": "B08FP5NR6L",
+   "disponible": true,
+   "ean": "4961310152192",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (376.51)",
+   "name": "Audio-Technica AT-LPW50PB Preamplificador Phono/Line RIAA tracción por correa 33/45 rpm Tocadiscos",
+   "pp_drop": 18,
+   "pp_median": 376.95,
+   "pp_price": 309.95,
+   "t": "2027-01-01T22:50:43.194167+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45403202110": {
    "ahorro_vs_amazon": 5,
    "amz_low30": null,
@@ -10994,6 +11048,33 @@
    "t": "2027-01-01T20:45:46.915359+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "45403212340": {
+   "ean": "4895229108233",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Philips TAR3505/12 DAB+/FM AC/Pilas AAA LCD Radio Reloj",
+   "pp_drop": 27,
+   "pp_median": 59.96,
+   "pp_price": 43.95,
+   "t": "2027-01-01T22:50:43.194167+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da"
+    ],
+    "modelo": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da",
+     "Philips Radiodespertador R3205/12 FM Radio (Alarma Dual, Temporizador, Diseño Compacto, Radio Digita",
+     "TAR3306/12 Philips Despertador Radio con Pantalla para la Cabecera, Radio Digital con Doble Alarma, "
+    ],
+    "nombre": [
+     "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Da",
+     "Panasonic RF-D15EG-K Radio Digital Portátil Dab+/FM con Bluetooth, Pantalla LCD TFT de 2,4\", Altavoz",
+     "Philips Radiodespertador R3205/12 FM Radio (Alarma Dual, Temporizador, Diseño Compacto, Radio Digita"
+    ]
+   }
   },
   "45403212373": {
    "ean": "6932172702441",
@@ -12016,6 +12097,26 @@
    "pp_median": 567.95,
    "pp_price": 395.95,
    "t": "2026-12-26T04:20:34.066454+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46009647935": {
+   "ahorro_vs_amazon": 36,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 42.35,
+   "amz_title": "OTL Technologies - Auriculares Bluetooth Tween Batman (Plegables, Diadema Acolchada, diseño Elegante, autonomía de hasta 30 Horas, para Adolescentes y Adultos),",
+   "asin": "B07WWH2Q3B",
+   "disponible": true,
+   "ean": "5055371621762",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "36 % por debajo del habitual en Amazon (42.35)",
+   "name": "OTL Technologies Batman The Dark Knight DC0667 Diadema Bluetooth 5.0 30h Auriculares inalámbricos",
+   "pp_drop": 31,
+   "pp_median": 38.95,
+   "pp_price": 26.95,
+   "t": "2027-01-01T22:50:43.194167+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -16392,14 +16493,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T22:35:34.169119+00:00",
+ "night_at": "2027-01-01T22:50:43.194167+00:00",
  "resumen": {
   "amazon_mas_barato": 16,
   "dudoso": 0,
-  "no_esta": 14,
-  "oferta_real": 24,
+  "no_esta": 15,
+  "oferta_real": 26,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-01T22:35:34.169119+00:00"
+ "updated": "2027-01-01T22:50:43.194167+00:00"
 }
