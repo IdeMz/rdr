@@ -80,14 +80,14 @@
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
   "Textil hogar": "2027-01-01T07:01:16.916665+00:00",
-  "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
+  "Videojuegos": "2027-01-01T08:10:54.627638+00:00",
   "Zapatillas": "2026-12-31T19:45:48.922968+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
  },
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T08:08:41.644854+00:00",
+ "next_at": "2027-01-01T08:40:10.754268+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -664,19 +664,6 @@
    "s": "ofertas",
    "t": "2026-12-20T11:04:16.311452+00:00",
    "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid",
-   "v": []
-  },
-  "B015MSX7QS": {
-   "c": "Deportes de equipo",
-   "d": 32,
-   "e": "⚽",
-   "img": "https://m.media-amazon.com/images/I/81h1O87ZExL._AC_UL320_.jpg",
-   "m": 1334,
-   "op": 49.9,
-   "p": 33.82,
-   "s": "busqueda",
-   "t": "2026-12-18T08:02:04.898680+00:00",
-   "title": "SKLZ Control Baloncesto Pesado, Unisex, Negro-Negro",
    "v": []
   },
   "B015QBT0YE": {
@@ -2355,6 +2342,19 @@
    "s": "ofertas",
    "t": "2026-12-21T18:01:46.975566+00:00",
    "title": "FOREO SUPERCHARGED SERUM 2.0 - Serum Acido Hialuronico- Colágeno Ácido Hialurónico y Vitamina E - Gel Conductor Radiofrecuencia Facial - Escualano - Vegano - Todas las pieles - 30 ml",
+   "v": []
+  },
+  "B0C1NWN2JS": {
+   "c": "Videojuegos",
+   "d": 25,
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/71F5bf8lAZL._AC_UL320_.jpg",
+   "m": 1787,
+   "op": 49.99,
+   "p": 37.52,
+   "s": "ofertas",
+   "t": "2027-01-01T08:12:44.745218+00:00",
+   "title": "HOOBRO Mesa de Entrada Estrecha, Consola de Entrada, Mesa de Sofá, Mesa Auxiliar, Pasillo, Entrada, Salón, Marrón Vintage y Negro EBF73XG01",
    "v": []
   },
   "B0C2KMXRFV": {
@@ -5696,10 +5696,6 @@
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09BZWZS6S": {
-   "t": "2026-12-31T08:01:28.792486+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B09NS16PP2": {
    "t": "2026-12-31T19:45:48.922968+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5756,6 +5752,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B08NWD93BX",
+   "c": "Videojuegos",
+   "e": "🎮",
+   "img": "https://m.media-amazon.com/images/I/61DxXbZInuL._AC_UL320_.jpg",
+   "n": 614,
+   "op": 100.0,
+   "p": 81.31,
+   "r": 4.3,
+   "t": "2027-01-01T08:10:54.627638+00:00",
+   "title": "YAMAZAKI 5164 Tower Console Table, White, Steel/Wood, 60 x 18.5 x 80.5 cm"
+  },
+  {
    "a": "B0DYV31K79",
    "c": "Organización del hogar",
    "e": "🗃️",
@@ -5804,6 +5812,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 2
+  "n": 3
  }
 }
