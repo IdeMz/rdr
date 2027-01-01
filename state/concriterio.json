@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T07:30:55.031575+00:00",
+ "next_at": "2027-01-01T07:41:03.138660+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -4646,19 +4646,6 @@
    "title": "Vipbear 160cm Sofá Cama 2 Plazas con Espuma & Muelles para Salón,Gris",
    "v": []
   },
-  "B0GVKDWMTF": {
-   "c": "Cámaras de seguridad",
-   "d": 27,
-   "e": "📹",
-   "img": "https://m.media-amazon.com/images/I/71AhICdBZpL._AC_UL320_.jpg",
-   "m": 1332,
-   "op": 69.99,
-   "p": 50.99,
-   "s": "busqueda",
-   "t": "2026-12-18T07:01:57.341348+00:00",
-   "title": "Tapo C245D - Cámara vigilancia WiFi Doble Lente, 2K 3MP 360°, detección IA",
-   "v": []
-  },
   "B0GVQGJXK9": {
    "c": "Bricolaje",
    "d": 24,
@@ -5679,7 +5666,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
