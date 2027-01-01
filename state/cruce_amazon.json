@@ -9859,28 +9859,6 @@
     ]
    }
   },
-  "42887633960": {
-   "ean": "6978602500041",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "KOSPET Tank T4 32GB Negro 1,43 pulgadas AMOLED GPS Llamadas Bluetooth 15 días 10ATM IP69K Smartwatch",
-   "pp_drop": 26,
-   "pp_median": 189.0,
-   "pp_price": 139.0,
-   "t": "2026-12-18T01:20:28.816040+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "KOSPET Tank T4 - Reloj inteligente para hombre, acero inoxidable, 6 GPS satelitales y mapas sin cone"
-    ],
-    "nombre": [
-     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
-     "KOSPET Tank T4 Special Edition Reloj Inteligente Hombre,GPS y Mapas Offline",
-     "KOSPET Tank T5 Reloj Inteligente Hombre,GPS, Apto para Buceo,10 ATM / IP69"
-    ]
-   }
-  },
   "43220173148": {
    "ahorro_vs_amazon": -13,
    "amz_low30": null,
@@ -14607,28 +14585,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599144915": {
-   "ean": "0810145320235",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Auriculares Skullcandy Crusher Evo Wireless Cancelación de Ruido Diadema Blanco",
-   "pp_drop": 27,
-   "pp_median": 161.95,
-   "pp_price": 118.96,
-   "t": "2026-12-18T01:20:28.816040+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass, Noise Isolating Over-E",
-     "Skullcandy Crusher ANC 2 Cascos Over-Ear Inalámbricos con Cancelación de Ruido y Sensory Bass, 50 h ",
-     "Skullcandy Crusher EVO Wireless Bluetooth Headphones with Multi-Sensory Bass and Charging Cable, Noi"
-    ]
-   }
-  },
   "46599144954": {
    "ahorro_vs_amazon": -46,
    "amz_low30": null,
@@ -15833,7 +15789,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T01:20:27.045891+00:00",
+ "night_at": "2027-01-01T01:35:19.543813+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -15842,5 +15798,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2027-01-01T01:20:27.045891+00:00"
+ "updated": "2027-01-01T01:35:19.543813+00:00"
 }
