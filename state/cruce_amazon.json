@@ -5557,6 +5557,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "6923520265862": {
+   "a": "B00MXY21LW",
+   "t": "2027-01-01T07:01:16.916665+00:00",
+   "title": "Edifier R1700BT Altavoces de Estante Bluetooth - Monitores de Estudio de Campo Cercano Activos - Altavoces 2.0 - Instalación de gabinete de madera - 66w RMS",
+   "v": 3,
+   "via": "ean"
+  },
   "6923520286775": {
    "a": "B0D9GJ4SZR",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -5633,6 +5640,21 @@
    "title": "Baseus Eli Sport 1 Open-Ear TWS Earbuds bianco",
    "v": 3,
    "via": "ean"
+  },
+  "6932172702441": {
+   "a": "",
+   "t": "2027-01-01T07:01:16.916665+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Baseus Inspire XC1 Auriculares Open-Ear, Sound by Bose",
+     "Baseus MC2 Auriculares Abiertos, Auriculares de Clip",
+     "Soundcore P31i de Anker Auriculares Bluetooth con Cancelación de Ruido"
+    ]
+   }
   },
   "6932554402914": {
    "a": "B0HJZ5ZL6D",
@@ -9771,6 +9793,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "40295136947": {
+   "ahorro_vs_amazon": 18,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 139.0,
+   "amz_title": "Edifier R1700BT Altavoces de Estante Bluetooth - Monitores de Estudio de Campo Cercano Activos - Altavoces 2.0 - Instalación de gabinete de madera - 66w RMS",
+   "asin": "B00MXY21LW",
+   "disponible": true,
+   "ean": "6923520265862",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "18 % por debajo del habitual en Amazon (139.00)",
+   "name": "Edifier R1700BT Marrón 2.0 66W entrada AUX Altavoces PC",
+   "pp_drop": 42,
+   "pp_median": 196.95,
+   "pp_price": 113.95,
+   "t": "2027-01-01T07:01:16.916665+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "40470441031": {
    "ahorro_vs_amazon": 14,
    "amz_low30": null,
@@ -10479,6 +10521,28 @@
    "t": "2026-12-31T16:20:49.150332+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45403212373": {
+   "ean": "6932172702441",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Baseus Inspire XP1 Negro TWS ANC Bluetooth 6.1 45h IP66 Multipunto Auriculares inalámbricos",
+   "pp_drop": 44,
+   "pp_median": 136.95,
+   "pp_price": 76.96,
+   "t": "2027-01-01T07:01:16.916665+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Baseus Inspire XC1 Auriculares Open-Ear, Sound by Bose",
+     "Baseus MC2 Auriculares Abiertos, Auriculares de Clip",
+     "Soundcore P31i de Anker Auriculares Bluetooth con Cancelación de Ruido"
+    ]
+   }
   },
   "45418557923": {
    "ahorro_vs_amazon": null,
@@ -15540,10 +15604,10 @@
  "resumen": {
   "amazon_mas_barato": 8,
   "dudoso": 0,
-  "no_esta": 6,
-  "oferta_real": 10,
+  "no_esta": 7,
+  "oferta_real": 11,
   "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2027-01-01T06:50:26.917118+00:00"
+ "updated": "2027-01-01T07:01:16.916665+00:00"
 }

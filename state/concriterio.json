@@ -79,7 +79,7 @@
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
   "Tablets": "2026-12-26T20:35:36.374709+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
-  "Textil hogar": "2026-12-30T11:31:05.864909+00:00",
+  "Textil hogar": "2027-01-01T07:01:16.916665+00:00",
   "Videojuegos": "2026-12-29T09:31:09.700159+00:00",
   "Zapatillas": "2026-12-31T19:45:48.922968+00:00",
   "eReaders": "2026-12-28T18:31:08.133277+00:00"
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2026-12-31T21:58:07.645390+00:00",
+ "next_at": "2027-01-01T07:30:55.031575+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -781,6 +781,19 @@
    "s": "ofertas",
    "t": "2026-12-29T11:36:35.928870+00:00",
    "title": "BGS 9019 | Juego de llaves fijas dobles | e x tra planas | 6 - 23 mm | 7 piezas",
+   "v": []
+  },
+  "B01EA29CPC": {
+   "c": "Textil hogar",
+   "d": 26,
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/8198HC5nyxL._AC_UL320_.jpg",
+   "m": 1785,
+   "op": 22.45,
+   "p": 16.66,
+   "s": "ofertas",
+   "t": "2027-01-01T07:03:14.506010+00:00",
+   "title": "Deconovo Cortina Opaca Térmica para Dormitorio y Salón, 1 Pieza",
    "v": []
   },
   "B01HFF6BI2": {
@@ -2719,19 +2732,6 @@
    "s": "busqueda",
    "t": "2026-12-25T12:36:14.685755+00:00",
    "title": "Kärcher SC 2 Deluxe Limpiadora de Vapor, 1500 W, Presión de Vapor de 3,2 bar, Boquilla EasyFix, Regulación de Vapor en 2 Niveles, limpieza sin detergentes",
-   "v": []
-  },
-  "B0CNT61VMZ": {
-   "c": "Periféricos",
-   "d": 28,
-   "e": "⌨️",
-   "img": "https://m.media-amazon.com/images/I/61EtsD0mfLL._AC_UY218_.jpg",
-   "m": 1329,
-   "op": 99.99,
-   "p": 72.19,
-   "s": "ofertas",
-   "t": "2026-12-17T21:31:41.001053+00:00",
-   "title": "EPOMAKER x Aula F75 Teclado Gaming Mecánico Inalámbrico con Perilla del 75%",
    "v": []
   },
   "B0CPPLD6B2": {
@@ -5758,19 +5758,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2026-12-31",
+ "renew_day": "2027-01-01",
  "reserve": [
   {
-   "a": "B0BS3Y8QK9",
-   "c": "Gafas de sol",
-   "e": "🕶️",
-   "img": "https://m.media-amazon.com/images/I/51WQbk6fTPL._AC_UL320_.jpg",
-   "n": 1600,
-   "op": 21.99,
-   "p": 17.76,
-   "r": 4.3,
-   "t": "2026-12-31T21:31:02.334359+00:00",
-   "title": "Cat Eye Sunglasses Women"
+   "a": "B07DYJK9D9",
+   "c": "Textil hogar",
+   "e": "🧺",
+   "img": "https://m.media-amazon.com/images/I/61B+zwaEYlL._AC_UL320_.jpg",
+   "n": 12800,
+   "op": 19.99,
+   "p": 14.65,
+   "r": 4.4,
+   "t": "2027-01-01T07:01:16.916665+00:00",
+   "title": "MIULEE Visillos Salon Rayas Blanco y Gris con Ojales Set 2 140x245 cm"
   }
  ],
  "store_skip": {
@@ -5796,7 +5796,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2026-12-31",
-  "n": 27
+  "day": "2027-01-01",
+  "n": 1
  }
 }
