@@ -5643,6 +5643,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6923520266180": {
+   "a": "B07W92YBCQ",
+   "t": "2027-01-01T14:55:52.695069+00:00",
+   "title": "Edifier S360DB - 2.1 Bluetooth v4.1 aptX Biblioteca de Sonidos inalámbricos y Altavoces de subwoofer para Salas Multimedia, Salas de Estar",
+   "v": 3,
+   "via": "ean"
+  },
   "6923520286775": {
    "a": "B0D9GJ4SZR",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -10529,26 +10536,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45368123334": {
-   "ahorro_vs_amazon": 8,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 100.99,
-   "amz_title": "ASUS ROG Gladius III Wireless AimPoint - Ratón Gaming Inalámbrico - Blanco",
-   "asin": "B0BNTLRPFD",
-   "disponible": true,
-   "ean": "4711081757764",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "solo 8 % por debajo del habitual en Amazon (100.99)",
-   "name": "ASUS ROG Gladius III Wireless AimPoint 36000 DPI 6 botones Bluetooth + 2.4GHz RGB 79 g Ratón gaming inalámbrico",
-   "pp_drop": 20,
-   "pp_median": 115.95,
-   "pp_price": 92.95,
-   "t": "2026-12-18T14:30:58.972366+00:00",
-   "v": 3,
-   "veredicto": "dudoso"
-  },
   "45368123356": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -11656,6 +11643,26 @@
      "garett Smartwatch Niños Niñas Niños - 1,83″ - 4G LTE Face Unlock - GPS GEO Valla Videollamada SOS - "
     ]
    }
+  },
+  "46034945832": {
+   "ahorro_vs_amazon": 21,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 359.99,
+   "amz_title": "Edifier S360DB - 2.1 Bluetooth v4.1 aptX Biblioteca de Sonidos inalámbricos y Altavoces de subwoofer para Salas Multimedia, Salas de Estar",
+   "asin": "B07W92YBCQ",
+   "disponible": true,
+   "ean": "6923520266180",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "21 % por debajo del habitual en Amazon (359.99)",
+   "name": "Edifier S360DB Madera 2.1 150W Bluetooth 4.1 Altavoces activos",
+   "pp_drop": 24,
+   "pp_median": 372.95,
+   "pp_price": 282.95,
+   "t": "2027-01-01T14:55:52.695069+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46071185319": {
    "ean": "4548736155756",
@@ -15650,7 +15657,7 @@
    "pp_drop": 21,
    "pp_median": 811.95,
    "pp_price": 644.95,
-   "t": "2026-12-30T04:05:42.831728+00:00",
+   "t": "2027-01-01T14:55:52.695069+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15785,9 +15792,9 @@
   "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 9,
-  "oferta_real": 16,
+  "oferta_real": 17,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2027-01-01T14:25:34.611775+00:00"
+ "updated": "2027-01-01T14:55:52.695069+00:00"
 }

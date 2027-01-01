@@ -31,7 +31,7 @@
   "Despensa": "2026-12-28T13:31:10.546388+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
   "Droguería": "2026-12-31T13:31:08.575585+00:00",
-  "Drones": "2026-12-30T16:35:54.986919+00:00",
+  "Drones": "2027-01-01T14:55:52.695069+00:00",
   "Fitness en casa": "2026-12-29T14:05:48.662739+00:00",
   "Fotografía": "2026-12-31T09:01:15.710218+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T14:54:21.535622+00:00",
+ "next_at": "2027-01-01T15:21:17.046446+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -4360,6 +4360,19 @@
    "title": "UGREEN Nexode Mini Cargador USB C Carga Rapida PPS 45W 1C GAN Enchufe USB",
    "v": []
   },
+  "B0G6Z64P3W": {
+   "c": "Drones",
+   "d": 15,
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/51M+4gUDVfL._AC_UL320_.jpg",
+   "m": 1798,
+   "op": 339.0,
+   "p": 288.9,
+   "s": "busqueda",
+   "t": "2027-01-01T14:56:21.818134+00:00",
+   "title": "DJI Lito 1, dron con cámara 4K para principiantes",
+   "v": []
+  },
   "B0GCZPCMT4": {
    "c": "Afeitado y depilación",
    "d": 50,
@@ -5218,19 +5231,6 @@
    "title": "Cámara Digital 4K 64MP WiFi Autofocus Cámara Vlog, Pantalla Abatible 180°",
    "v": []
   },
-  "B0HQ65DGH1": {
-   "c": "Accesorios de coche",
-   "d": 43,
-   "e": "🚗",
-   "img": "https://m.media-amazon.com/images/I/61jpm3nSEsL._AC_UY218_.jpg",
-   "m": 1348,
-   "op": 59.99,
-   "p": 33.99,
-   "s": "ofertas",
-   "t": "2026-12-18T14:31:31.961168+00:00",
-   "title": "Aspirador de Mano, 32000Pa Aspirador Coche sin Cable Motor sin Escobillas",
-   "v": []
-  },
   "B0HQNN6FDF": {
    "c": "Limpieza del hogar",
    "d": 43,
@@ -5677,6 +5677,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B0G7ZHTRNQ",
+   "c": "Drones",
+   "e": "🚁",
+   "img": "https://m.media-amazon.com/images/I/81h8JDX0YkL._AC_UL320_.jpg",
+   "n": 113,
+   "op": 19.99,
+   "p": 18.04,
+   "r": 4.2,
+   "t": "2027-01-01T14:55:52.695069+00:00",
+   "title": "STARTRC Protector de hélice para accesorios Dji Neo 2, cubierta protectora de hélice EVA con aumento de altura para dron DJI Neo 2 (naranja)"
+  },
+  {
    "a": "B075YGL2QJ",
    "c": "Jardín",
    "e": "🌱",
@@ -5687,18 +5699,6 @@
    "r": 4.3,
    "t": "2027-01-01T14:25:34.611775+00:00",
    "title": "Severin Barbacoa eléctrica exterior con soporte y placa de cocción, 2000 W"
-  },
-  {
-   "a": "B0C4DFB8RH",
-   "c": "Accesorios de portátil",
-   "e": "🖲️",
-   "img": "https://m.media-amazon.com/images/I/61b+rxAhtTL._AC_UL320_.jpg",
-   "n": 2300,
-   "op": 29.99,
-   "p": 21.36,
-   "r": 4.4,
-   "t": "2027-01-01T11:25:36.272560+00:00",
-   "title": "UGREEN 10Gbps Hub USB C 3.2 Gen 2 Adaptador 4 Puertos Tipo C Ladron Type C"
   }
  ],
  "store_skip": {
@@ -5717,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 13
+  "n": 14
  }
 }
