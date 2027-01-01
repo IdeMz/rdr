@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T20:29:59.371002+00:00",
+ "next_at": "2027-01-01T20:41:03.503511+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -274,19 +274,6 @@
    "s": "ofertas",
    "t": "2026-12-19T13:02:14.636154+00:00",
    "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
-   "v": []
-  },
-  "B005VPR688": {
-   "c": "Juegos de mesa",
-   "d": 40,
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/81-v7r5xZyL._AC_UL320_.jpg",
-   "m": 1360,
-   "op": 14.99,
-   "p": 8.99,
-   "s": "busqueda",
-   "t": "2026-12-18T20:13:36.779060+00:00",
-   "title": "Educa - Puzzle 1000 Piezas Mapamundi | Puzzle 14 Años",
    "v": []
   },
   "B006WZDGW6": {
@@ -1276,19 +1263,6 @@
    "s": "ofertas",
    "t": "2026-12-26T21:02:02.629617+00:00",
    "title": "Bulldog - Gel de ducha de limón y bergamota (500 ml)",
-   "v": []
-  },
-  "B07YLP3NNH": {
-   "c": "Relojes",
-   "d": 40,
-   "e": "🕰️",
-   "img": "https://m.media-amazon.com/images/I/61MLasPPJdL._AC_UL320_.jpg",
-   "m": 1361,
-   "op": 109.0,
-   "p": 65.47,
-   "s": "ofertas",
-   "t": "2026-12-18T20:17:31.401482+00:00",
-   "title": "Reloj Carlie para Mujer, Movimiento de Cuarzo de Tres Agujas con Correa de Piel",
    "v": []
   },
   "B07Z3CD6FQ": {
@@ -5633,7 +5607,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B009JVOODA": {
    "t": "2027-01-01T18:55:56.739722+00:00",
