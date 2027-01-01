@@ -5346,6 +5346,21 @@
    "title": "HP LaserJet Tank MFP 1604w 381L0A, Impresora Láser A4 Multifunción con Deposito de Toner, Impresión a Doble Cara Manual, Copiadora y Escaner, Wi-Fi, Smart App, ",
    "via": "nombre"
   },
+  "5715063710517": {
+   "a": "",
+   "t": "2027-01-01T20:01:10.866677+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Plantronics Savi 8220 UC Duo USB Savi 8220 UC Duo USB-A"
+    ],
+    "nombre": [
+     "Plantronics Savi 8220 UC Duo USB Savi 8220 UC Duo USB-A",
+     "POLY Voyager 4320 UC USB-A Headset",
+     "Poly Auriculares con Micrófono Savi 7320 UC Negro"
+    ]
+   }
+  },
   "5715328328174": {
    "a": "B0H7HB8VB3",
    "t": "2026-11-16T11:20:40.607767+00:00",
@@ -10416,7 +10431,7 @@
    "pp_drop": 20,
    "pp_median": 349.0,
    "pp_price": 279.9,
-   "t": "2026-12-30T04:20:32.576823+00:00",
+   "t": "2027-01-01T20:01:10.866677+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -13157,6 +13172,28 @@
     ],
     "nombre": [
      "(sin resultados)"
+    ]
+   }
+  },
+  "46265357406": {
+   "ean": "5715063710517",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Poly Savi 8220 UC DECT USB-A 13h Negro Diadema ANC con micrófono Auriculares",
+   "pp_drop": 21,
+   "pp_median": 275.95,
+   "pp_price": 217.95,
+   "t": "2027-01-01T20:01:10.866677+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Plantronics Savi 8220 UC Duo USB Savi 8220 UC Duo USB-A"
+    ],
+    "nombre": [
+     "Plantronics Savi 8220 UC Duo USB Savi 8220 UC Duo USB-A",
+     "POLY Voyager 4320 UC USB-A Headset",
+     "Poly Auriculares con Micrófono Savi 7320 UC Negro"
     ]
    }
   },
@@ -16147,10 +16184,10 @@
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 12,
+  "no_esta": 13,
   "oferta_real": 21,
   "pvpr_inflado": 1,
   "sin_precio": 8
  },
- "updated": "2027-01-01T19:25:36.897479+00:00"
+ "updated": "2027-01-01T20:01:10.866677+00:00"
 }

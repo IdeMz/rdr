@@ -7,7 +7,7 @@
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-31T20:31:28.532657+00:00",
-  "Audio y hi-fi": "2026-12-30T21:45:53.578557+00:00",
+  "Audio y hi-fi": "2027-01-01T20:01:10.866677+00:00",
   "Auriculares": "2026-12-31T08:31:09.304318+00:00",
   "Barras de sonido": "2026-12-31T18:31:07.229482+00:00",
   "Baño": "2026-12-29T10:01:23.992404+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T19:55:35.418453+00:00",
+ "next_at": "2027-01-01T20:29:59.371002+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1198,6 +1198,19 @@
    "s": "ambas",
    "t": "2026-12-20T18:36:32.042145+00:00",
    "title": "Desire Deluxe Rotuladores de Pintura Acrílica para Piedras, Cerámica, Vidrio, Madera - Marcadores a Base de Agua No Tóxicos - Excelente Material de Arte para Artistas (Doble Punta Multicolor, 12)",
+   "v": []
+  },
+  "B07SJTPNMK": {
+   "c": "Audio y hi-fi",
+   "d": 25,
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/71FZ7isSkAL._AC_UL320_.jpg",
+   "m": 1809,
+   "op": 99.9,
+   "p": 74.99,
+   "s": "busqueda",
+   "t": "2027-01-01T20:04:02.443291+00:00",
+   "title": "Energy Sistem Home Audio 7 Micro Hi-Fi",
    "v": []
   },
   "B07VD39Z36": {
@@ -4763,19 +4776,6 @@
    "title": "Lexar ES3 512 GB SSD Externo, USB 3.2 Gen 2, hasta 1050 MB/s en Lectura",
    "v": []
   },
-  "B0H286S6M3": {
-   "c": "Tablets",
-   "d": 10,
-   "e": "📲",
-   "img": "https://m.media-amazon.com/images/I/81W9DPd+GhL._AC_UY218_.jpg",
-   "m": 1359,
-   "op": 153.77,
-   "p": 137.74,
-   "s": "ofertas",
-   "t": "2026-12-18T19:46:38.795697+00:00",
-   "title": "TABWEE Tablet Android 16 con Teclado, 24 GB RAM+ 256 GB ROM (4 TB TF)",
-   "v": []
-  },
   "B0H28J8BYM": {
    "c": "Higiene personal",
    "d": 50,
@@ -5663,14 +5663,6 @@
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B09NS16PP2": {
-   "t": "2026-12-31T19:45:48.922968+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B0G26XJ3KX": {
-   "t": "2026-12-31T19:45:48.922968+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0GY4QKF99": {
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "alta hace 36 dias"
@@ -5682,6 +5674,18 @@
  },
  "renew_day": "2027-01-01",
  "reserve": [
+  {
+   "a": "B0B8HJL3HM",
+   "c": "Audio y hi-fi",
+   "e": "📻",
+   "img": "https://m.media-amazon.com/images/I/61pCPThhONL._AC_UL320_.jpg",
+   "n": 416,
+   "op": 117.67,
+   "p": 100.07,
+   "r": 4.4,
+   "t": "2027-01-01T20:01:10.866677+00:00",
+   "title": "JVC UX-C25DAB - Sistema Micro Hi-Fi con CD, USB, Bluetooth, Dab+, FM, Line-In e IR, Negro"
+  },
   {
    "a": "B09157BRD9",
    "c": "Despensa",
@@ -5723,6 +5727,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 23
+  "n": 24
  }
 }
