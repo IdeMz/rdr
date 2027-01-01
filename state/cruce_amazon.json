@@ -12834,26 +12834,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599140242": {
-   "ahorro_vs_amazon": -6,
-   "amz_low30": null,
-   "amz_median": 108.99,
-   "amz_price": 99.9,
-   "amz_title": "Lenovo Legion R27s - Monitor Gaming FHD 27\" (IPS, Tasa de Refresco 144 Hz, Tiempo de Respuesta 1 ms, 16:9, HDMI 2.1 - DP 1.2, VESA Media Sync, Montaje VESA 100 ",
-   "asin": "B0FLQ82C5G",
-   "disponible": true,
-   "ean": "0198157195912",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 99.90 frente a 115.00",
-   "name": "Monitor gaming Lenovo Legion R27s 27 pulgadas 144Hz FHD IPS Negro Azabache",
-   "pp_drop": 23,
-   "pp_median": 149.0,
-   "pp_price": 115.0,
-   "t": "2026-12-18T06:20:28.123248+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599140306": {
    "ahorro_vs_amazon": -2,
    "amz_low30": null,
@@ -15576,7 +15556,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T06:05:23.874542+00:00",
+ "night_at": "2027-01-01T06:20:34.947541+00:00",
  "resumen": {
   "amazon_mas_barato": 8,
   "dudoso": 0,
@@ -15585,5 +15565,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2027-01-01T06:05:23.874542+00:00"
+ "updated": "2027-01-01T06:20:34.947541+00:00"
 }
