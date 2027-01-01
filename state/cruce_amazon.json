@@ -5380,6 +5380,19 @@
    "v": 3,
    "via": "ean"
   },
+  "5901969444506": {
+   "a": "",
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Genesis Auriculares Negro Multicolor"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "5901969445664": {
    "a": "",
    "t": "2026-11-14T00:20:27.018416+00:00",
@@ -8558,6 +8571,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "8435833700162": {
+   "a": "B0GSG783XH",
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "title": "VULKKANO TD20 Tocadiscos de Vinilo con Cápsula AT-VM95E MM, Brazo Anti-Skating, Previo Fono/Línea Integrado y Auto-Stop, Reproductor Vinilo 33 y 45 RPM, Marrón",
+   "v": 3,
+   "via": "ean"
+  },
   "843591088541": {
    "a": "B01G26166W",
    "t": "2026-11-14T14:01:05.199813+00:00",
@@ -11026,6 +11046,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45781051233": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "VULKKANO TD20 Tocadiscos de Vinilo con Cápsula AT-VM95E MM, Brazo Anti-Skating, Previo Fono/Línea Integrado y Auto-Stop, Reproductor Vinilo 33 y 45 RPM, Marrón",
+   "asin": "B0GSG783XH",
+   "disponible": true,
+   "ean": "8435833700162",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Vulkkano TD20 Marrón Belt Drive tracción por correa 33/45 rpm Tocadiscos",
+   "pista": "1882590 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 22,
+   "pp_median": 248.95,
+   "pp_price": 192.95,
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "45781051500": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -11692,6 +11733,26 @@
    "t": "2026-12-21T13:01:13.773856+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46001914195": {
+   "ean": "5901969444506",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Genesis Neon 764 Cable USB RGB Diadema con micrófono Boom Auriculares gaming",
+   "pp_drop": 34,
+   "pp_median": 43.95,
+   "pp_price": 28.96,
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Genesis Auriculares Negro Multicolor"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
   },
   "46009647767": {
    "ean": "8021735229193",
@@ -16032,10 +16093,10 @@
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 11,
+  "no_esta": 12,
   "oferta_real": 19,
   "pvpr_inflado": 1,
-  "sin_precio": 7
+  "sin_precio": 8
  },
- "updated": "2027-01-01T18:24:33.430166+00:00"
+ "updated": "2027-01-01T18:55:56.739722+00:00"
 }

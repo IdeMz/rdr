@@ -28,7 +28,7 @@
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2027-01-01T16:51:08.634910+00:00",
   "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
-  "Despensa": "2026-12-28T13:31:10.546388+00:00",
+  "Despensa": "2027-01-01T18:55:56.739722+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
   "Droguería": "2026-12-31T13:31:08.575585+00:00",
   "Drones": "2027-01-01T14:55:52.695069+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T18:53:35.520457+00:00",
+ "next_at": "2027-01-01T19:21:53.076341+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -222,6 +222,19 @@
    "s": "ofertas",
    "t": "2026-12-22T12:02:04.608883+00:00",
    "title": "Tiger GST35-BK - Reposapiés para guitarrista, color negro",
+   "v": []
+  },
+  "B002TGT9IM": {
+   "c": "Despensa",
+   "d": 24,
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/71ADqaQyyDL._AC_UL320_.jpg",
+   "m": 1807,
+   "op": 1.61,
+   "p": 1.23,
+   "s": "busqueda",
+   "t": "2027-01-01T18:56:42.128450+00:00",
+   "title": "Mikado LU, Palitos de Galleta Crujientes, Cubiertos de Chocolate con Leche, 75 g",
    "v": []
   },
   "B0030BG9QA": {
@@ -4880,19 +4893,6 @@
    "title": "Calefactor Cerámico PTC 2000 W de Bajo Consumo, Calefactor Eléctrico Silencioso con 3 Modos, Mando a Distancia, Temporizador 12H, Modo ECO y Oscilación 70°, para Dormitorio, Oficina, Baño y Hogar",
    "v": []
   },
-  "B0H6XHDKSH": {
-   "c": "Móviles",
-   "d": 37,
-   "e": "📱",
-   "img": "https://m.media-amazon.com/images/I/61lf0oTxCEL._AC_UY218_.jpg",
-   "m": 1357,
-   "op": 899.9,
-   "p": 569.9,
-   "s": "ofertas",
-   "t": "2026-12-18T18:46:58.638691+00:00",
-   "title": "POCO F9 Pro, Smartphone 12+256, Verde, batería de 6330mAh, carga de 100 W",
-   "v": []
-  },
   "B0H73L68NL": {
    "c": "Barras de sonido",
    "d": 15,
@@ -5635,6 +5635,14 @@
  },
  "problem": {},
  "rejected": {
+  "B009JVOODA": {
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B009JVOVR4": {
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B018O1VL36": {
    "t": "2027-01-01T17:51:06.791411+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5659,10 +5667,6 @@
    "t": "2026-12-31T19:45:48.922968+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0CRW1DK2M": {
-   "t": "2026-12-31T18:31:07.229482+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0G26XJ3KX": {
    "t": "2026-12-31T19:45:48.922968+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5679,6 +5683,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B09157BRD9",
+   "c": "Despensa",
+   "e": "🥫",
+   "img": "https://m.media-amazon.com/images/I/61IxdtYDaqL._AC_UL320_.jpg",
+   "n": 6200,
+   "op": 5.99,
+   "p": 5.09,
+   "r": 4.3,
+   "t": "2027-01-01T18:55:56.739722+00:00",
+   "title": "Revolution Beauty, Brillo Voluminizador para Labios, Alto Brillo para Labios Más Llenos y Voluminosos con Ácido Hialurónico y Péptidos, Vegano y Libre de Crueldad, Cookie Deep Nude"
+  },
+  {
    "a": "B0GSB4KQXV",
    "c": "Pequeño electrodoméstico",
    "e": "🍞",
@@ -5689,18 +5705,6 @@
    "r": 4.6,
    "t": "2027-01-01T18:24:33.430166+00:00",
    "title": "Kitchen in the box Tostadora Acero Inox, 2 Ranuras Anchas, 7 Niv, Desayuno"
-  },
-  {
-   "a": "B0GKP5G1T2",
-   "c": "Cargadores y baterías",
-   "e": "🔌",
-   "img": "https://m.media-amazon.com/images/I/51TlpfNZV8L._AC_UL320_.jpg",
-   "n": 169,
-   "op": 54.99,
-   "p": 39.99,
-   "r": 4.3,
-   "t": "2027-01-01T15:55:40.107116+00:00",
-   "title": "Belkin BoostCharge Batería Externa Magnética 15W 5000mAh Soporte Abatible"
   }
  ],
  "store_skip": {
@@ -5719,6 +5723,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 21
+  "n": 22
  }
 }
