@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T08:40:10.754268+00:00",
+ "next_at": "2027-01-01T08:50:46.838289+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -664,19 +664,6 @@
    "s": "ofertas",
    "t": "2026-12-20T11:04:16.311452+00:00",
    "title": "REVLON Revlon ColorStay Foundation for Combination/Oily Skin with Saliclyic Acid",
-   "v": []
-  },
-  "B015QBT0YE": {
-   "c": "Textil hogar",
-   "d": 34,
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/91k5NmkxfbL._AC_UL320_.jpg",
-   "m": 1335,
-   "op": 28.49,
-   "p": 18.94,
-   "s": "ofertas",
-   "t": "2026-12-18T08:31:52.229821+00:00",
-   "title": "Amazon Basics Toalla para Playa, Piscina, Gimnasio y Spa, 100% Algodón Rayas Cabana, 76 x 152 cm, Azul Marino, Pack de 2",
    "v": []
   },
   "B016IJ0YY8": {
@@ -5666,7 +5653,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
