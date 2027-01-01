@@ -2196,6 +2196,21 @@
    "v": 3,
    "via": "ean"
   },
+  "197497053968": {
+   "a": "",
+   "t": "2027-01-01T18:20:47.240365+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Auriculares Voyager Free 60 UC de Poly (Plantronics) — Cancelación de ruido para llamadas nítidas — ",
+     "HP Poly Voyager 4320-M, Auriculares inalámbricos estéreo Bluetooth",
+     "Poly Voyager Free 60+ UC Estuche de Carga con Pantalla Táctil para Adaptador BT700 USB-C, Negro"
+    ]
+   }
+  },
   "2067830000028": {
    "a": "",
    "t": "2026-12-18T04:05:30.226320+00:00",
@@ -12150,19 +12165,19 @@
    "ahorro_vs_amazon": 20,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 374.9,
+   "amz_price": 373.69,
    "amz_title": "CUISINART® Máquina de Espresso | Moler, Compactar, Preparar | Espresso, Americano, Cold Brew | Espumador integrado | 16 ajustes | 20 bares | 2,2L | Grano a taza",
    "asin": "B0FRGMSZR4",
    "disponible": true,
    "ean": "3030050196566",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "20 % por debajo del habitual en Amazon (374.90)",
+   "motivo": "20 % por debajo del habitual en Amazon (373.69)",
    "name": "Cuisinart 2,2L Molinillo integrado 16 posiciones Negro/Plata EM640E 20 bares vaporizador de leche Cafetera espresso",
    "pp_drop": 22,
    "pp_median": 383.95,
    "pp_price": 299.9,
-   "t": "2026-12-30T04:20:32.576823+00:00",
+   "t": "2027-01-01T18:20:47.240365+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -12282,6 +12297,28 @@
      "NIIMBOT Etiquetadora B21 Pro,Impresora de Etiquetas HD 300DPI-Blanco",
      "NIIMBOT B21 Pro Pack económico 3 rollos de etiquetas, 300 DPI, blanco",
      "NIIMBOT B21 Pro - Etiquetadora 300 DPI, impresión roja y negra, blanca"
+    ]
+   }
+  },
+  "46186037849": {
+   "ean": "197497053968",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Poly Voyager Free 60 UC Earbuds +BT700 USB-C Negro TWS ANC Bluetooth 5.3 24h Auriculares inalámbricos",
+   "pp_drop": 22,
+   "pp_median": 250.95,
+   "pp_price": 196.95,
+   "t": "2027-01-01T18:20:47.240365+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Auriculares Voyager Free 60 UC de Poly (Plantronics) — Cancelación de ruido para llamadas nítidas — ",
+     "HP Poly Voyager 4320-M, Auriculares inalámbricos estéreo Bluetooth",
+     "Poly Voyager Free 60+ UC Estuche de Carga con Pantalla Táctil para Adaptador BT700 USB-C, Negro"
     ]
    }
   },
@@ -15995,10 +16032,10 @@
  "resumen": {
   "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 10,
+  "no_esta": 11,
   "oferta_real": 19,
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2027-01-01T17:51:06.791411+00:00"
+ "updated": "2027-01-01T18:20:47.240365+00:00"
 }
