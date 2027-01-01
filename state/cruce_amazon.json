@@ -998,6 +998,13 @@
    "v": 3,
    "via": "ean"
   },
+  "0714346352593": {
+   "a": "B0GPWTFZLQ",
+   "t": "2027-01-01T15:55:40.107116+00:00",
+   "title": "Bowers & Wilkins Px8 S2 Auriculares Circumaurales Inalámbricos con Cancelación de Ruido, Bluetooth, y Carga Rápida - Midnight Blue",
+   "v": 3,
+   "via": "ean"
+  },
   "0718037863634": {
    "a": "B07FNK6QMT",
    "t": "2026-11-16T17:40:44.874656+00:00",
@@ -4828,6 +4835,22 @@
    "t": "2026-11-15T00:20:27.121298+00:00",
    "title": "Logitech Lift Ratón Ergonómico Vertical, Inalámbrico, Bluetooth o receptor Logi Bolt USB, clics Silenciosos, 4 botones, ERGO K860 Teclado inalámbrico, ergonómic",
    "via": "ean"
+  },
+  "5099206101548": {
+   "a": "",
+   "t": "2027-01-01T15:55:40.107116+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Astro A10 Auriculares Gaming Gen 2 con Cable",
+     "Astro A10 Auriculares Gaming & SteelSeries Rival 3 Wireless - Raton"
+    ],
+    "nombre": [
+     "Astro A10 Auriculares Gaming Gen 2 con Cable",
+     "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base",
+     "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base"
+    ]
+   }
   },
   "5099206111615": {
    "a": "B0DB5G5QC5",
@@ -12772,6 +12795,29 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46247662248": {
+   "ean": "5099206101548",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Logitech Astro A10 Gen 2 PC/Mac/Xbox/PS Diadema con micrófono Auriculares gaming",
+   "pp_drop": 36,
+   "pp_median": 54.95,
+   "pp_price": 34.94,
+   "t": "2027-01-01T15:55:40.107116+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Astro A10 Auriculares Gaming Gen 2 con Cable",
+     "Astro A10 Auriculares Gaming & SteelSeries Rival 3 Wireless - Raton"
+    ],
+    "nombre": [
+     "Astro A10 Auriculares Gaming Gen 2 con Cable",
+     "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base",
+     "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base"
+    ]
+   }
+  },
   "46247662259": {
    "ahorro_vs_amazon": -13,
    "amz_low30": null,
@@ -14657,6 +14703,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599144942": {
+   "ahorro_vs_amazon": -52,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 626.0,
+   "amz_title": "Bowers & Wilkins Px8 S2 Auriculares Circumaurales Inalámbricos con Cancelación de Ruido, Bluetooth, y Carga Rápida - Midnight Blue",
+   "asin": "B0GPWTFZLQ",
+   "disponible": true,
+   "ean": "0714346352593",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 626.00 frente a 950.95",
+   "name": "Auriculares de diadema Bowers & Wilkins Px8 S2 Cancelación de Ruido Azul Medianoche",
+   "pp_drop": 19,
+   "pp_median": 1169.95,
+   "pp_price": 950.95,
+   "t": "2027-01-01T15:55:40.107116+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144984": {
    "ahorro_vs_amazon": -8,
    "amz_low30": null,
@@ -15816,12 +15882,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 12,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
-  "no_esta": 9,
+  "no_esta": 10,
   "oferta_real": 18,
   "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2027-01-01T15:25:57.111441+00:00"
+ "updated": "2027-01-01T15:55:40.107116+00:00"
 }

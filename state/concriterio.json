@@ -17,7 +17,7 @@
   "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
   "Café y cápsulas": "2026-12-30T18:35:39.386014+00:00",
   "Camping y montaña": "2026-12-30T17:35:41.706887+00:00",
-  "Cargadores y baterías": "2026-12-30T10:31:10.835955+00:00",
+  "Cargadores y baterías": "2027-01-01T15:55:40.107116+00:00",
   "Ciclismo": "2026-12-30T09:01:23.143192+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T15:51:25.710093+00:00",
+ "next_at": "2027-01-01T16:23:54.420663+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -807,19 +807,6 @@
    "s": "ofertas",
    "t": "2026-12-30T18:06:32.639192+00:00",
    "title": "Asmodee Time's Up! Party Amarillo",
-   "v": []
-  },
-  "B01LZRFWVN": {
-   "c": "Climatización",
-   "d": 47,
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/61xfU6Hv1qL._AC_UL320_.jpg",
-   "m": 1350,
-   "op": 147.0,
-   "p": 78.43,
-   "s": "ambas",
-   "t": "2026-12-18T15:31:57.170071+00:00",
-   "title": "De'Longhi TRNS 0808M - Radiador de aceite, 800 w, termostato de seguridad, función Eco, controles digitales, blanco",
    "v": []
   },
   "B01M0OV1EV": {
@@ -1837,19 +1824,6 @@
    "title": "Amazon Echo Show 5 (última generación), Antracita | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
    "v": []
   },
-  "B09BF5QM9Z": {
-   "c": "Gaming",
-   "d": 30,
-   "e": "🕹️",
-   "img": "https://m.media-amazon.com/images/I/61E4GzQZ5SL._AC_UL320_.jpg",
-   "m": 1351,
-   "op": 129.99,
-   "p": 90.99,
-   "s": "busqueda",
-   "t": "2026-12-18T15:47:02.839469+00:00",
-   "title": "RK ROYAL KLUDGE S98ES Teclado mecánico inalámbrico Pantalla, Español",
-   "v": []
-  },
   "B09BHXF7ZQ": {
    "c": "Streaming y TV",
    "d": 32,
@@ -2069,6 +2043,19 @@
    "s": "ofertas",
    "t": "2026-12-22T19:32:05.851297+00:00",
    "title": "Filtre Fontaine à Eau Chat, 6 Pièces Rechange pour 3L",
+   "v": []
+  },
+  "B0B9S1GQ9H": {
+   "c": "Cargadores y baterías",
+   "d": 37,
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/613H++Uw7-L._AC_UL320_.jpg",
+   "m": 1800,
+   "op": 26.99,
+   "p": 16.99,
+   "s": "ofertas",
+   "t": "2027-01-01T15:58:57.861329+00:00",
+   "title": "VEEKTOMX Bateria Externa Carga Rapida 22.5W, Mini Power Bank 10000mAh",
    "v": []
   },
   "B0BD382MFL": {
@@ -5673,6 +5660,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B0GKP5G1T2",
+   "c": "Cargadores y baterías",
+   "e": "🔌",
+   "img": "https://m.media-amazon.com/images/I/51TlpfNZV8L._AC_UL320_.jpg",
+   "n": 169,
+   "op": 54.99,
+   "p": 39.99,
+   "r": 4.3,
+   "t": "2027-01-01T15:55:40.107116+00:00",
+   "title": "Belkin BoostCharge Batería Externa Magnética 15W 5000mAh Soporte Abatible"
+  },
+  {
    "a": "B0G7ZHTRNQ",
    "c": "Drones",
    "e": "🚁",
@@ -5713,6 +5712,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 15
+  "n": 16
  }
 }
