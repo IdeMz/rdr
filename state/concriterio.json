@@ -77,7 +77,7 @@
   "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
   "Streaming y TV": "2026-12-31T08:01:28.792486+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
-  "Tablets": "2026-12-26T20:35:36.374709+00:00",
+  "Tablets": "2027-01-01T09:01:39.298017+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
   "Textil hogar": "2027-01-01T07:01:16.916665+00:00",
   "Videojuegos": "2027-01-01T08:10:54.627638+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T09:00:47.568058+00:00",
+ "next_at": "2027-01-01T09:30:53.143307+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1798,19 +1798,6 @@
    "title": "Avengers Team, Equipaje Para Niños, Marino, 38x55x20 Cms",
    "v": []
   },
-  "B095JQBK6G": {
-   "c": "Muebles",
-   "d": 34,
-   "e": "🪑",
-   "img": "https://m.media-amazon.com/images/I/910d5WDCXDL._AC_UL320_.jpg",
-   "m": 1336,
-   "op": 129.99,
-   "p": 85.48,
-   "s": "ofertas",
-   "t": "2026-12-18T08:58:48.208909+00:00",
-   "title": "GrandCA HOME Juego de 4 Sillas de Comedor, Silla de Cocina con Estructura de Madera, Sillas Tapizadas con Asiento de Tela de Retazos (Marrón)",
-   "v": []
-  },
   "B095KR4LWY": {
    "c": "Accesorios de portátil",
    "d": 19,
@@ -1952,6 +1939,19 @@
    "s": "busqueda",
    "t": "2026-12-28T09:31:41.720137+00:00",
    "title": "Haribo - Calendario de Adviento para regalo con dulces de Navidad, 2021",
+   "v": []
+  },
+  "B09FL24X75": {
+   "c": "Tablets",
+   "d": 15,
+   "e": "📲",
+   "img": "https://m.media-amazon.com/images/I/71mH0V-1uKL._AC_UL320_.jpg",
+   "m": 1788,
+   "op": 129.99,
+   "p": 109.99,
+   "s": "ambas",
+   "t": "2027-01-01T09:02:06.566851+00:00",
+   "title": "TECLAST P30T 120Hz Tablet 10.1 Pulgadas Android 16 Tablet, 2GHz Octa-Core T7250, 32GB RAM+128GB ROM(5TB TF), Widevine L1/GMS, 5G WiFi 6, 6000mAh, GPS/BT 5.4/Face ID/OTG, Gemini AI Tableta con Cargador",
    "v": []
   },
   "B09GS9RPLS": {
@@ -5653,10 +5653,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5725,10 +5722,6 @@
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
-  },
-  "B0HJ463B77": {
-   "t": "2026-12-31T09:01:15.710218+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0HMC5LDNG": {
    "t": "2026-12-31T10:31:05.888054+00:00",
@@ -5802,6 +5795,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 3
+  "n": 4
  }
 }

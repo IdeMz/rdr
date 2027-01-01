@@ -2913,6 +2913,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4548736164598": {
+   "a": "B0DZ75JCD8",
+   "t": "2027-01-01T09:01:39.298017+00:00",
+   "title": "Sony ULT Field 3 - Altavoz Bluetooth portátil con ULT Power Sound, batería de 24 Horas, IP67, Resistente al Agua, al Polvo y a los Golpes, Correa Desmontable pa",
+   "v": 3,
+   "via": "ean"
+  },
   "4548736166950": {
    "a": "B0FLQ1MF47",
    "t": "2026-12-02T23:20:33.263473+00:00",
@@ -7654,6 +7661,13 @@
      "Rapoo MT760M Wireless Mouse Silent - Ratón inalámbrico USB 2.4G y Bluetooth, hasta 4000 dpi, Clic si"
     ]
    }
+  },
+  "7350088305843": {
+   "a": "B0FWRZ1CKX",
+   "t": "2027-01-01T09:01:39.298017+00:00",
+   "title": "Urbanista Auriculares Bluetooth in-ear, con cancelación de ruido",
+   "v": 3,
+   "via": "ean"
   },
   "760557839859": {
    "a": "B075P1LD28",
@@ -14437,6 +14451,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144561": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Urbanista Auriculares Bluetooth in-ear, con cancelación de ruido",
+   "asin": "B0FWRZ1CKX",
+   "disponible": true,
+   "ean": "7350088305843",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Urbanista Palermo Naranja TWS ANC Bluetooth 6.0 32h IPX4 Multipunto Auriculares inalámbricos",
+   "pista": "2042757 bytes; 7 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 50,
+   "pp_median": 65.95,
+   "pp_price": 32.95,
+   "t": "2027-01-01T09:01:39.298017+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599144866": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15649,7 +15684,7 @@
   "no_esta": 8,
   "oferta_real": 13,
   "pvpr_inflado": 1,
-  "sin_precio": 3
+  "sin_precio": 4
  },
- "updated": "2027-01-01T08:10:54.627638+00:00"
+ "updated": "2027-01-01T09:01:39.298017+00:00"
 }
