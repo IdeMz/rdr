@@ -232,6 +232,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "0195161269653": {
+   "a": "B0B6PX3TNB",
+   "t": "2027-01-01T22:35:34.169119+00:00",
+   "title": "HP Impresora LaserJet Pro 4002dw 2Z606F (Impresión a Doble Cara Automática, Wi-Fi Direct de Banda Dual, Bluetooth, 1 Host USB 2.0, HP Smart App, Apple AirPrint,",
+   "v": 3,
+   "via": "ean"
+  },
   "0195348154444": {
    "a": "B08LZFFFRF",
    "t": "2026-12-29T04:05:27.540941+00:00",
@@ -2933,6 +2940,13 @@
    "a": "B0BV2L3WM7",
    "t": "2026-11-13T19:20:42.278458+00:00",
    "title": "instax Square Link. Impresora para teléfonos, Color Blanco. & Fujifilm Square Black, película instantanea, 10 Fotos",
+   "via": "ean"
+  },
+  "4548736146136": {
+   "a": "B0CCYFM3DT",
+   "t": "2027-01-01T22:35:34.169119+00:00",
+   "title": "Sony Altavoz Bluetooth SRS-XB100, Ligero, Compacto, Altavoz Resistente al Agua y al Polvo IP67, hasta 16 h de batería, Correa Adaptable, Gris Claro",
+   "v": 3,
    "via": "ean"
   },
   "4548736155671": {
@@ -10107,6 +10121,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "40248887066": {
+   "ahorro_vs_amazon": 29,
+   "amz_low30": null,
+   "amz_median": 36.37,
+   "amz_price": 31.9,
+   "amz_title": "Sony Altavoz Bluetooth SRS-XB100, Ligero, Compacto, Altavoz Resistente al Agua y al Polvo IP67, hasta 16 h de batería, Correa Adaptable, Gris Claro",
+   "asin": "B0CCYFM3DT",
+   "disponible": true,
+   "ean": "4548736146136",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "29 % por debajo del habitual en Amazon (36.37)",
+   "name": "Sony SRS-XB100 Gris 3W 16h IP67 Altavoz Bluetooth 5.3",
+   "pp_drop": 33,
+   "pp_median": 38.95,
+   "pp_price": 25.95,
+   "t": "2027-01-01T22:35:34.169119+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "40295136947": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -12682,27 +12716,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46239681328": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Trust Gaming GXT 628 Tytan Altavoces PC Gaming 2.1 con Subwoofer LED, 120 W, Jack 3,5 mm, Sistema de Altavoces para Ordenador, Portátil, Smartphone, Tablet - Ne",
-   "asin": "B00YH4BLDK",
-   "disponible": true,
-   "ean": "8713439229448",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Trust GXT 629 Tytan RGB 2.1 Subwoofer 30W 60W RMS Jack 3,5mm Sistema de Altavoces",
-   "pista": "2211289 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 21,
-   "pp_median": 129.99,
-   "pp_price": 102.95,
-   "t": "2026-12-18T22:20:33.247516+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46239681391": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -14992,6 +15005,26 @@
     ]
    }
   },
+  "46599143781": {
+   "ahorro_vs_amazon": -20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 225.16,
+   "amz_title": "HP Impresora LaserJet Pro 4002dw 2Z606F (Impresión a Doble Cara Automática, Wi-Fi Direct de Banda Dual, Bluetooth, 1 Host USB 2.0, HP Smart App, Apple AirPrint,",
+   "asin": "B0B6PX3TNB",
+   "disponible": true,
+   "ean": "0195161269653",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 225.16 frente a 270.96",
+   "name": "HP LaserJet Pro 4002dw Láser Blanco y Negro WiFi Blanco dúplex Ethernet 40ppm AirPrint Impresora",
+   "pp_drop": 19,
+   "pp_median": 332.96,
+   "pp_price": 270.96,
+   "t": "2027-01-01T22:35:34.169119+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599143783": {
    "ahorro_vs_amazon": -1,
    "amz_low30": null,
@@ -15733,7 +15766,7 @@
    "veredicto": "amazon_mas_barato"
   },
   "47007155880": {
-   "ahorro_vs_amazon": -6,
+   "ahorro_vs_amazon": 2,
    "amz_low30": null,
    "amz_median": null,
    "amz_price": 199.99,
@@ -15743,12 +15776,12 @@
    "ean": "5707119069571",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 199.99 frente a 211.96",
+   "motivo": "Amazon 199.99 frente a 196.95",
    "name": "Auriculares gaming SteelSeries Arctis GameBuds Fortnite Edition Multicolor",
-   "pp_drop": 14,
+   "pp_drop": 20,
    "pp_median": 246.95,
-   "pp_price": 211.96,
-   "t": "2026-12-31T09:01:15.710218+00:00",
+   "pp_price": 196.95,
+   "t": "2027-01-01T22:35:34.169119+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -16359,14 +16392,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T22:20:27.596378+00:00",
+ "night_at": "2027-01-01T22:35:34.169119+00:00",
  "resumen": {
-  "amazon_mas_barato": 15,
+  "amazon_mas_barato": 16,
   "dudoso": 0,
   "no_esta": 14,
-  "oferta_real": 23,
+  "oferta_real": 24,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-01T22:20:27.596378+00:00"
+ "updated": "2027-01-01T22:35:34.169119+00:00"
 }
