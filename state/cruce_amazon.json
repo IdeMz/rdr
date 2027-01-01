@@ -6663,6 +6663,21 @@
    "v": 3,
    "via": "ean"
   },
+  "6971331262471": {
+   "a": "",
+   "t": "2027-01-01T21:45:45.654831+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "HiBy R6 Pro Max Reproductor de Música Portátil HD Sin Pérdida (Negro)"
+    ]
+   }
+  },
   "6971337724577": {
    "a": "B0DLVYRSDT",
    "t": "2026-11-17T17:01:11.572901+00:00",
@@ -10544,6 +10559,28 @@
    "t": "2026-12-24T01:50:29.385649+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "44982082333": {
+   "ean": "6971331262471",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "HiBy R6 Pro II 2025 Balanceada 4,4 mm Negro Bluetooth 5.0 128GB DAC Reproductor Hi-Res portátil",
+   "pp_drop": 17,
+   "pp_median": 779.95,
+   "pp_price": 650.96,
+   "t": "2027-01-01T21:45:45.654831+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "HiBy R6 Pro Max Reproductor de Música Portátil HD Sin Pérdida (Negro)"
+    ]
+   }
   },
   "45116397105": {
    "ean": "0840493605371",
@@ -15084,11 +15121,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Urbanista Palermo Naranja TWS ANC Bluetooth 6.0 32h IPX4 Multipunto Auriculares inalámbricos",
-   "pista": "1969274 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1934558 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 65.95,
    "pp_price": 32.95,
-   "t": "2027-01-01T15:25:57.111441+00:00",
+   "t": "2027-01-01T21:45:45.654831+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -16294,10 +16331,10 @@
  "resumen": {
   "amazon_mas_barato": 14,
   "dudoso": 0,
-  "no_esta": 13,
+  "no_esta": 14,
   "oferta_real": 22,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-01T21:15:47.372655+00:00"
+ "updated": "2027-01-01T21:45:45.654831+00:00"
 }

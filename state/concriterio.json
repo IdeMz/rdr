@@ -19,7 +19,7 @@
   "Camping y montaña": "2026-12-30T17:35:41.706887+00:00",
   "Cargadores y baterías": "2027-01-01T15:55:40.107116+00:00",
   "Ciclismo": "2027-01-01T20:45:46.915359+00:00",
-  "Climatización": "2026-12-26T10:31:29.157446+00:00",
+  "Climatización": "2027-01-01T21:45:45.654831+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
   "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T21:45:13.465969+00:00",
+ "next_at": "2027-01-01T22:14:22.484153+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1484,19 +1484,6 @@
    "s": "ofertas",
    "t": "2026-12-29T10:31:44.602149+00:00",
    "title": "TECKNET Timbre Inalámbrico Exterior Impermeable, Modelo Para Pilas, Blanco",
-   "v": []
-  },
-  "B089Z79YM4": {
-   "c": "Ropa deportiva",
-   "d": 36,
-   "e": "🏃",
-   "img": "https://m.media-amazon.com/images/I/51Sk+7+bM0L._AC_UL320_.jpg",
-   "m": 1363,
-   "op": 22.95,
-   "p": 14.63,
-   "s": "ambas",
-   "t": "2026-12-18T21:16:32.502795+00:00",
-   "title": "Camiseta Train All Day Essentials Solid Cat Hombre",
    "v": []
   },
   "B08F7FFRSP": {
@@ -3435,6 +3422,19 @@
    "s": "ofertas",
    "t": "2026-12-24T16:21:24.396068+00:00",
    "title": "Mellerware - Freidora sin aceite Crunchy Plus 5.5L 1500W | 11 Menús Predefinidos | Capacidad para 3-5 raciones | Temporizador Programable | Pantalla para controlar la temperatura | Air Fryer 80-200º",
+   "v": []
+  },
+  "B0DVRGD6M1": {
+   "c": "Climatización",
+   "d": 39,
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/31gY4n1PU1L._AC_UL320_.jpg",
+   "m": 1812,
+   "op": 69.0,
+   "p": 42.0,
+   "s": "busqueda",
+   "t": "2027-01-01T21:47:20.565011+00:00",
+   "title": "Ventilador de techo con luz con mando 3 aspas, Motor DC 30W+Luz LED,temporizador, 6 velocidades, aspas retráctiles, 3 temperaturas de luz, función verano-invierno Silencioso (Blanco puro, 50CM)",
    "v": []
   },
   "B0DW96CFKL": {
@@ -5662,6 +5662,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B0F62W69YC",
+   "c": "Climatización",
+   "e": "🌬️",
+   "img": "https://m.media-amazon.com/images/I/71eq-b77wHL._AC_UL320_.jpg",
+   "n": 3100,
+   "op": 159.99,
+   "p": 128.24,
+   "r": 4.8,
+   "t": "2027-01-01T21:45:45.654831+00:00",
+   "title": "Levoit Ventilador de Pie, Inteligente, 12 Velocidades, 20dB, LPF-R432S"
+  },
+  {
    "a": "B0B8HJL3HM",
    "c": "Audio y hi-fi",
    "e": "📻",
@@ -5684,18 +5696,6 @@
    "r": 4.3,
    "t": "2027-01-01T18:55:56.739722+00:00",
    "title": "Revolution Beauty, Brillo Voluminizador para Labios, Alto Brillo para Labios Más Llenos y Voluminosos con Ácido Hialurónico y Péptidos, Vegano y Libre de Crueldad, Cookie Deep Nude"
-  },
-  {
-   "a": "B0GSB4KQXV",
-   "c": "Pequeño electrodoméstico",
-   "e": "🍞",
-   "img": "https://m.media-amazon.com/images/I/81ToRCgGLUL._AC_UY218_.jpg",
-   "n": 221,
-   "op": 43.99,
-   "p": 35.15,
-   "r": 4.6,
-   "t": "2027-01-01T18:24:33.430166+00:00",
-   "title": "Kitchen in the box Tostadora Acero Inox, 2 Ranuras Anchas, 7 Niv, Desayuno"
   }
  ],
  "store_skip": {
@@ -5714,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 26
+  "n": 27
  }
 }
