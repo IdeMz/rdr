@@ -12268,26 +12268,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46239683083": {
-   "ahorro_vs_amazon": 29,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 361.5,
-   "amz_title": "Adata Legend 900 2 Tb Ssd M.2 2280 Pci Express 4.0 Nvme",
-   "asin": "B0C92C9WYY",
-   "disponible": true,
-   "ean": "4711085939470",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "29 % por debajo del habitual en Amazon (361.50)",
-   "name": "Adata Legend 710 2TB Azul NVMe M.2 PCIe 3.0 2280 2400MB/s SSD",
-   "pp_drop": 24,
-   "pp_median": 338.95,
-   "pp_price": 256.96,
-   "t": "2026-12-18T00:50:35.280531+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46239683786": {
    "ahorro_vs_amazon": 3,
    "amz_low30": null,
@@ -15874,7 +15854,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T00:50:28.837402+00:00",
+ "night_at": "2027-01-01T01:05:24.891118+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -15883,5 +15863,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2027-01-01T00:50:28.837402+00:00"
+ "updated": "2027-01-01T01:05:24.891118+00:00"
 }
