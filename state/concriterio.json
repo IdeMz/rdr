@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T13:53:51.213973+00:00",
+ "next_at": "2027-01-01T14:25:22.567355+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -313,19 +313,6 @@
    "s": "ofertas",
    "t": "2026-12-27T08:31:43.849365+00:00",
    "title": "CLIF BAR Crunchy Peanut Butter Barritas Energéticas, 12 x 68 g",
-   "v": []
-  },
-  "B00CD8AFFW": {
-   "c": "Accesorios de portátil",
-   "d": 25,
-   "e": "🖲️",
-   "img": "https://m.media-amazon.com/images/I/71vYTtpjq9L._AC_UL320_.jpg",
-   "m": 1346,
-   "op": 11.47,
-   "p": 8.6,
-   "s": "ambas",
-   "t": "2026-12-18T13:31:39.605359+00:00",
-   "title": "Amazon Basics Funda para portátiles de hasta 14-Pulgadas, Color Negro",
    "v": []
   },
   "B00D147I84": {
@@ -5463,6 +5450,21 @@
    "u": "https://www.awin1.com/pclick.php?p=40470441031&a=3134713&m=77138",
    "v": []
   },
+  "pp:41357121838": {
+   "auto": true,
+   "c": "",
+   "d": 55,
+   "e": "",
+   "img": "https://www.powerplanetonline.com/cdnassets/products/94701/sharp-dr-p420-bluetooth-radio-digital-01._l_sf.webp",
+   "m": 1796,
+   "op": 79.15,
+   "p": 35.95,
+   "st": "POWERPLANET",
+   "t": "2027-01-01T13:55:34.082990+00:00",
+   "title": "Sharp DR-P420 Bluetooth DAB+ FM 16h 2200mAh Radio digital portátil",
+   "u": "https://www.awin1.com/pclick.php?p=41357121838&a=3134713&m=77138",
+   "v": []
+  },
   "pp:43757357888": {
    "auto": true,
    "c": "",
@@ -5718,11 +5720,10 @@
  "store_skip": {
   "pp:37600254899": "2027-01-01T10:01:17.444873+00:00",
   "pp:45403205397": "2026-12-31T17:20:47.853503+00:00",
+  "pp:45948306677": "2027-01-01T13:55:34.082990+00:00",
   "pp:45956992247": "2027-01-01T10:01:17.444873+00:00",
-  "pp:46239681506": "2026-12-31T10:01:17.818573+00:00",
   "pp:46256205894": "2026-12-31T17:20:47.853503+00:00",
-  "pp:47007155987": "2026-12-31T10:01:17.818573+00:00",
-  "pp:47131747271": "2026-12-31T10:01:17.818573+00:00"
+  "pp:46599140818": "2027-01-01T13:55:34.082990+00:00"
  },
  "summary_day": "2026-12-31",
  "tg_offset": 511048364,
@@ -5732,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 11
+  "n": 12
  }
 }
