@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T12:36:22.723758+00:00",
+ "next_at": "2027-01-01T12:50:48.977140+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -4802,19 +4802,6 @@
    "title": "Anfibio Coche Teledirigido Niño - Coche RC con Pistola de Agua para Niños",
    "v": []
   },
-  "B0H2B6Q4QN": {
-   "c": "Altavoces",
-   "d": 44,
-   "e": "🔊",
-   "img": "https://m.media-amazon.com/images/I/61Jn0yz3d7L._AC_UY218_.jpg",
-   "m": 1344,
-   "op": 179.95,
-   "p": 99.95,
-   "s": "ofertas",
-   "t": "2026-12-18T12:31:43.053709+00:00",
-   "title": "Bose SoundLink Flex (2.ª Gen.), Altavoz portátil inalámbrico con Bluetooth pequeño y Potente para Fiestas al Aire Libre, 12 h de autonomía, IP67, Malva Rosado - Edición Limitada",
-   "v": []
-  },
   "B0H2DNQWSZ": {
    "c": "Bebé",
    "d": 28,
@@ -5627,7 +5614,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B00LHYGF3E": {
    "t": "2026-12-31T14:15:52.688716+00:00",
@@ -5671,10 +5661,6 @@
   },
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
-   "why": "alta hace 29 dias"
-  },
-  "B0HS3QNCDT": {
-   "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
   }
  },
