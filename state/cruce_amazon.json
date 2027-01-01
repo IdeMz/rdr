@@ -5238,6 +5238,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5707119048187": {
+   "a": "B0FNW62K85",
+   "t": "2027-01-01T17:51:06.791411+00:00",
+   "title": "SteelSeries Arctis Nova Elite - Cascos Gaming Inalámbricos - Hi-Res Audio - 96kHz/24bits - Fibra de Carbono - CCR - Supresión de Ruido con IA - App - 2,4GHz + B",
+   "v": 3,
+   "via": "ean"
+  },
   "5707119059206": {
    "a": "B0DFX34VNZ",
    "t": "2026-12-12T01:05:24.861363+00:00",
@@ -5948,6 +5955,13 @@
    "a": "B0HJYW2GT4",
    "t": "2026-11-19T22:20:31.563817+00:00",
    "title": "XIAOMI Clip, auriculares abiertos con clip, 38 h de reproducción, Dorado",
+   "v": 3,
+   "via": "ean"
+  },
+  "6939119020835": {
+   "a": "B09FMJ8VLY",
+   "t": "2027-01-01T17:51:06.791411+00:00",
+   "title": "havit Casque de Jeu H2008d",
    "v": 3,
    "via": "ean"
   },
@@ -10764,6 +10778,26 @@
     ]
    }
   },
+  "45403214510": {
+   "ahorro_vs_amazon": 35,
+   "amz_low30": null,
+   "amz_median": 43.0,
+   "amz_price": 40.92,
+   "amz_title": "havit Casque de Jeu H2008d",
+   "asin": "B09FMJ8VLY",
+   "disponible": true,
+   "ean": "6939119020835",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "35 % por debajo del habitual en Amazon (43.00)",
+   "name": "Havit Gamenote H2008D Diadema con micrófono Auriculares gaming",
+   "pp_drop": 38,
+   "pp_median": 44.95,
+   "pp_price": 27.95,
+   "t": "2027-01-01T17:51:06.791411+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45418557923": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -14677,6 +14711,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144132": {
+   "ahorro_vs_amazon": -17,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 649.0,
+   "amz_title": "SteelSeries Arctis Nova Elite - Cascos Gaming Inalámbricos - Hi-Res Audio - 96kHz/24bits - Fibra de Carbono - CCR - Supresión de Ruido con IA - App - 2,4GHz + B",
+   "asin": "B0FNW62K85",
+   "disponible": true,
+   "ean": "5707119048187",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 649.00 frente a 757.94",
+   "name": "Auriculares Gaming SteelSeries Arctis Nova Elite Inalámbricos con Micrófono Negro",
+   "pp_drop": 19,
+   "pp_median": 930.95,
+   "pp_price": 757.94,
+   "t": "2027-01-01T17:51:06.791411+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599144447": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -15939,12 +15993,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 12,
+  "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 10,
-  "oferta_real": 18,
+  "oferta_real": 19,
   "pvpr_inflado": 1,
   "sin_precio": 7
  },
- "updated": "2027-01-01T17:20:49.849386+00:00"
+ "updated": "2027-01-01T17:51:06.791411+00:00"
 }
