@@ -10103,27 +10103,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "44787551166": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "Android TV Box KM2 Plus Android 11.0 Amlogic S905X4-B 2GB RAM 16GB ROM 2.4G & 5G WiFi BT5.0 USB 3.0 Soporta HDR10+, HDR10, H.265, Prime Video 4K HDR Box (Negro)",
-   "asin": "B0BG7B6Z5J",
-   "disponible": true,
-   "ean": "6975715190008",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Mecool KM2 Plus 2GB/16GB Android 11 4K WiFi doble banda Bluetooth S905X4-B TV Box",
-   "pista": "1429516 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 27,
-   "pp_median": 149.0,
-   "pp_price": 109.0,
-   "t": "2026-12-18T01:05:28.232594+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "44798925662": {
    "ean": "9120124825493",
    "lista": "candidates",
@@ -15854,7 +15833,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T01:05:24.891118+00:00",
+ "night_at": "2027-01-01T01:20:27.045891+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -15863,5 +15842,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2027-01-01T01:05:24.891118+00:00"
+ "updated": "2027-01-01T01:20:27.045891+00:00"
 }
