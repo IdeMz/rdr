@@ -1538,6 +1538,13 @@
    "title": "Corsair M75 Ratón para Juegos FPS Ligero RGB con Cable – 26.000 PPP – Botones Laterales Intercambiables – PC – Negro",
    "via": "ean"
   },
+  "0840006674573": {
+   "a": "B0CZTN664T",
+   "t": "2027-01-01T17:20:49.849386+00:00",
+   "title": "Corsair HS35 v2 Multiplataforma Auriculares con Cable para Juegos – Carbón",
+   "v": 3,
+   "via": "ean"
+  },
   "0840006678427": {
    "a": "B0D47FMZH3",
    "t": "2026-11-27T14:35:44.289056+00:00",
@@ -4776,6 +4783,13 @@
    "title": "iRobot Roomba Plus 415 Combo y Base AutoWash multifunción, Robot Aspirador y Friegasuelos, 20.000Pa, Mopa Extensible, Mopas DualClean Elevables, Secado Calor, L",
    "v": 3,
    "via": "nombre"
+  },
+  "5099206041622": {
+   "a": "B00CGX8IGW",
+   "t": "2027-01-01T17:20:49.849386+00:00",
+   "title": "Logitech H820e Auriculares Inalámbricos, Auriculares Mono con Micrófono con Supresión de Ruido, USB, Controles Integrados, Indicador Led, PC/Mac/Portátil, Negro",
+   "v": 3,
+   "via": "ean"
   },
   "5099206051775": {
    "a": "B00LFBEOUA",
@@ -9730,6 +9744,27 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "37600260635": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Logitech H820e Auriculares Inalámbricos, Auriculares Mono con Micrófono con Supresión de Ruido, USB, Controles Integrados, Indicador Led, PC/Mac/Portátil, Negro",
+   "asin": "B00CGX8IGW",
+   "disponible": false,
+   "ean": "5099206041622",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Logitech H820e Negro Diadema Auriculares inalámbricos",
+   "pista": "2150244 bytes; 16 a-price; caja de precio; sin vendedor destacado",
+   "pp_drop": 25,
+   "pp_median": 209.95,
+   "pp_price": 157.95,
+   "t": "2027-01-01T17:20:49.849386+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "37600260859": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -14642,6 +14677,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599144447": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Corsair HS35 v2 Multiplataforma Auriculares con Cable para Juegos – Carbón",
+   "asin": "B0CZTN664T",
+   "disponible": true,
+   "ean": "0840006674573",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Auriculares Gaming Corsair HS35 v2 con Micrófono Carbono",
+   "pista": "2246296 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 37,
+   "pp_median": 48.94,
+   "pp_price": 30.95,
+   "t": "2027-01-01T17:20:49.849386+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "46599144543": {
    "ahorro_vs_amazon": -14,
    "amz_low30": 139.99,
@@ -15888,7 +15944,7 @@
   "no_esta": 10,
   "oferta_real": 18,
   "pvpr_inflado": 1,
-  "sin_precio": 5
+  "sin_precio": 7
  },
- "updated": "2027-01-01T16:51:08.634910+00:00"
+ "updated": "2027-01-01T17:20:49.849386+00:00"
 }

@@ -23,7 +23,7 @@
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
   "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
-  "Cuidado del cabello": "2026-12-26T18:10:48.932450+00:00",
+  "Cuidado del cabello": "2027-01-01T17:20:49.849386+00:00",
   "Cuidado del coche": "2026-12-31T14:15:52.688716+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2027-01-01T16:51:08.634910+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T17:20:15.730255+00:00",
+ "next_at": "2027-01-01T17:46:02.866219+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -378,19 +378,6 @@
    "s": "ofertas",
    "t": "2026-12-19T11:03:34.801369+00:00",
    "title": "Pellini N.82 Vivace Café en Grano para Espresso, 1 kg",
-   "v": []
-  },
-  "B00FH1WE6K": {
-   "c": "Iluminación",
-   "d": 28,
-   "e": "🪔",
-   "img": "https://m.media-amazon.com/images/I/51vU+sE9ncL._AC_UL320_.jpg",
-   "m": 1354,
-   "op": 78.36,
-   "p": 56.75,
-   "s": "busqueda",
-   "t": "2026-12-18T17:16:43.547422+00:00",
-   "title": "Brilliant 92940/75 Vessa - Lámpara de pie (bombilla E27, máx. 60 W), color cromado y blanco",
    "v": []
   },
   "B00GH52TPQ": {
@@ -859,6 +846,19 @@
    "s": "ambas",
    "t": "2026-12-24T09:36:12.798886+00:00",
    "title": "Optimum Nutrition Gold Standard BCAA en Polvo, Sabor Melocotón y Maracuyá, 266g, 28 Servicios",
+   "v": []
+  },
+  "B06XC29B5G": {
+   "c": "Cuidado del cabello",
+   "d": 35,
+   "e": "💇",
+   "img": "https://m.media-amazon.com/images/I/71LxNbMBh4L._AC_UL320_.jpg",
+   "m": 1803,
+   "op": 122.99,
+   "p": 79.99,
+   "s": "ambas",
+   "t": "2027-01-01T17:21:30.253585+00:00",
+   "title": "Philips Rizador de Pelo Automatico, con Tecnologia Moisture Protect, Iones, Placas Ceramicas con Keratina, 27 opciones de rizado, BHB876/00, Negro",
    "v": []
   },
   "B06Y5KVZXR": {
@@ -5630,6 +5630,10 @@
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B084QZ2RSL": {
+   "t": "2027-01-01T17:20:49.849386+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B08YRDBBYJ": {
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5710,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 18
+  "n": 19
  }
 }
