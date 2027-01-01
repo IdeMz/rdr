@@ -40,7 +40,7 @@
   "Gatos": "2026-12-30T15:35:44.757453+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-31T10:31:05.888054+00:00",
-  "Higiene personal": "2026-12-29T11:05:09.505349+00:00",
+  "Higiene personal": "2027-01-01T10:55:35.909980+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-30T07:31:08.336702+00:00",
   "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T10:54:56.765493+00:00",
+ "next_at": "2027-01-01T11:21:12.871570+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -2396,6 +2396,19 @@
    "title": "DJI Pack Estándar Osmo Action 4, cámara de acción 4K/120 fps",
    "v": []
   },
+  "B0C7H1TX6M": {
+   "c": "Higiene personal",
+   "d": 25,
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/7158fDR8LQL._AC_UL320_.jpg",
+   "m": 1791,
+   "op": 2.25,
+   "p": 1.69,
+   "s": "ofertas",
+   "t": "2027-01-01T10:56:06.939628+00:00",
+   "title": "Tulipán Negro Gel de Baño Unicorn Marshmallow, 650 ml",
+   "v": []
+  },
   "B0C813PVBZ": {
    "c": "Cuidado del coche",
    "d": 28,
@@ -2771,19 +2784,6 @@
    "s": "ambas",
    "t": "2026-12-20T15:31:27.937457+00:00",
    "title": "EVERCROSS XP9 Hoverboards con Silla 6,5 Pulgadas, Bluetooth y Luces LED",
-   "v": []
-  },
-  "B0CRZ7D7FH": {
-   "c": "Pádel y raqueta",
-   "d": 16,
-   "e": "🎾",
-   "img": "https://m.media-amazon.com/images/I/61jLZw1f9cL._AC_UL320_.jpg",
-   "m": 1340,
-   "op": 19.9,
-   "p": 16.8,
-   "s": "ambas",
-   "t": "2026-12-18T10:31:40.117294+00:00",
-   "title": "Team Butterfly - Raqueta de ping pong profesional para principiantes y avanzados con autorización ITTF para competiciones",
    "v": []
   },
   "B0CSFT36D4": {
@@ -5664,10 +5664,6 @@
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B08J4NMBL2": {
-   "t": "2026-12-31T10:31:05.888054+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B08YRDBBYJ": {
    "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5688,10 +5684,6 @@
    "t": "2026-12-31T16:50:48.662433+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B0F5HP24Y8": {
-   "t": "2026-12-31T10:31:05.888054+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0G26XJ3KX": {
    "t": "2026-12-31T19:45:48.922968+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5704,10 +5696,6 @@
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
   },
-  "B0HMC5LDNG": {
-   "t": "2026-12-31T10:31:05.888054+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B0HS3QNCDT": {
    "t": "2026-12-25T12:35:37.533656+00:00",
    "why": "alta hace 29 dias"
@@ -5715,6 +5703,18 @@
  },
  "renew_day": "2027-01-01",
  "reserve": [
+  {
+   "a": "B082SD1RHW",
+   "c": "Higiene personal",
+   "e": "🪥",
+   "img": "https://m.media-amazon.com/images/I/61oh1scJZBL._AC_UL320_.jpg",
+   "n": 307,
+   "op": 2.72,
+   "p": 1.99,
+   "r": 4.4,
+   "t": "2027-01-01T10:55:35.909980+00:00",
+   "title": "Dicora Urban Fit | Gel de Ducha con Vitamina E, Mango & Aguacate | Gel de Baño Nutritivo e Hidratante para Todo Tipo de Piel | Tamaño 825 ml"
+  },
   {
    "a": "B09XFGPTZY",
    "c": "Seguridad del hogar",
@@ -5738,18 +5738,6 @@
    "r": 4.3,
    "t": "2027-01-01T08:10:54.627638+00:00",
    "title": "YAMAZAKI 5164 Tower Console Table, White, Steel/Wood, 60 x 18.5 x 80.5 cm"
-  },
-  {
-   "a": "B0DYV31K79",
-   "c": "Organización del hogar",
-   "e": "🗃️",
-   "img": "https://m.media-amazon.com/images/I/81bgzpsq2aL._AC_UL320_.jpg",
-   "n": 934,
-   "op": 46.99,
-   "p": 40.29,
-   "r": 4.5,
-   "t": "2027-01-01T07:41:04.811855+00:00",
-   "title": "PNNP Paquete 2 Cajones Extraibles para Cocina: Ancho Ajustable (32-53cm)"
   }
  ],
  "store_skip": {
@@ -5769,6 +5757,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 6
+  "n": 7
  }
 }

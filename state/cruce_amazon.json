@@ -4848,6 +4848,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5099206131958": {
+   "a": "B0GX6V8CJF",
+   "t": "2027-01-01T10:55:35.909980+00:00",
+   "title": "Logitech Mobi Fold, ratón de Viaje ultraportátil (Grafito)",
+   "v": 3,
+   "via": "ean"
+  },
   "5099206133334": {
    "a": "B0FJ25ZDNQ",
    "t": "2026-11-19T15:30:55.803469+00:00",
@@ -10937,6 +10944,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45948306677": {
+   "ahorro_vs_amazon": 40,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 66.69,
+   "amz_title": "Logitech Mobi Fold, ratón de Viaje ultraportátil (Grafito)",
+   "asin": "B0GX6V8CJF",
+   "disponible": true,
+   "ean": "5099206131958",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "40 % por debajo del habitual en Amazon (66.69)",
+   "name": "Logitech Mobi Fold 4000 DPI 4 botones Bluetooth + 2.4GHz 79 g Ratón inalámbrico",
+   "pp_drop": 44,
+   "pp_median": 70.95,
+   "pp_price": 39.95,
+   "t": "2027-01-01T10:55:35.909980+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45948307621": {
    "ean": "850062761483",
    "lista": "candidates",
@@ -11820,6 +11847,26 @@
    "t": "2026-12-30T07:01:22.849196+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46186023027": {
+   "ahorro_vs_amazon": -41,
+   "amz_low30": null,
+   "amz_median": 139.99,
+   "amz_price": 258.74,
+   "amz_title": "Intel Core i5-14600T processore 24 MB Cache intelligente Vassoio (Intel S1700 CORE i5 14600T TRAY GEN14)",
+   "asin": "B0CS9P4QQK",
+   "disponible": true,
+   "ean": "4251538816922",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "antes 286.95 en PowerPlanet, pero en Amazon suele estar a 139.99",
+   "name": "Intel Core i5-14600T Tray 14 Núcleos LGA1700 20 hilos 5,1GHz Procesador",
+   "pp_drop": 31,
+   "pp_median": 286.95,
+   "pp_price": 197.96,
+   "t": "2027-01-01T10:55:35.909980+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
   },
   "46186024135": {
    "ahorro_vs_amazon": 20,
@@ -14236,26 +14283,6 @@
     ]
    }
   },
-  "46599143438": {
-   "ean": "7630997900156",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "SoFlow SO2 Air Max 17,4Ah 500W 80km 20km/h 120kg IP65 plegable Patinete eléctrico",
-   "pp_drop": 15,
-   "pp_median": 621.95,
-   "pp_price": 527.95,
-   "t": "2026-12-18T10:31:02.238680+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "(sin resultados)"
-    ]
-   }
-  },
   "46599143481": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -14976,33 +15003,6 @@
     ]
    }
   },
-  "46986289105": {
-   "ean": "8033779082412",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "OPPO Reno14F 5G 8GB/256GB Verde 6,57 pulgadas AMOLED 50MP 6000mAh 45W NFC",
-   "pp_drop": 17,
-   "pp_median": 359.99,
-   "pp_price": 299.0,
-   "t": "2026-12-18T10:31:02.238680+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "modelo": [
-     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
-     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Cámara 50MP, Batería 6000 mAh (Verde)",
-     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater"
-    ],
-    "nombre": [
-     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
-     "OPPO Smartphone Reno14 F 5G 8GB+256GB, Snapdragon 6 Gen 1, Pantalla AMOLED 6,57\", Cámara 50MP, Bater",
-     "RENO13 F 5G/Snapdragon 6 G1/256GB/8GB/6,67\"/50MP/5.800MAH/45W Purple"
-    ]
-   }
-  },
   "46986289395": {
    "ean": "6977076729149",
    "lista": "candidates",
@@ -15680,9 +15680,9 @@
   "amazon_mas_barato": 9,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 13,
-  "pvpr_inflado": 1,
+  "oferta_real": 14,
+  "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2027-01-01T10:26:56.608853+00:00"
+ "updated": "2027-01-01T10:55:35.909980+00:00"
 }
