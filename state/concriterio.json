@@ -37,7 +37,7 @@
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-31T21:31:02.334359+00:00",
   "Gaming": "2026-12-30T17:05:40.738753+00:00",
-  "Gatos": "2026-12-30T15:35:44.757453+00:00",
+  "Gatos": "2027-01-01T13:25:48.372151+00:00",
   "Grandes electrodomésticos": "2026-12-28T17:01:17.270166+00:00",
   "Herramientas": "2026-12-31T10:31:05.888054+00:00",
   "Higiene personal": "2027-01-01T10:55:35.909980+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T13:22:49.746984+00:00",
+ "next_at": "2027-01-01T13:53:51.213973+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -209,19 +209,6 @@
    "s": "ofertas",
    "t": "2026-12-30T08:32:06.063373+00:00",
    "title": "Alberts 116774 Cerrojo porta-candados, Recto, con maneta plana y cerradero fijado, Galvanizado, pasivado con capa gruesa, Pletina 140 x 52 mm",
-   "v": []
-  },
-  "B001LA57ZQ": {
-   "c": "Mochilas y maletas",
-   "d": 36,
-   "e": "🎒",
-   "img": "https://m.media-amazon.com/images/I/51Vn0IIx-3L._AC_UL320_.jpg",
-   "m": 1345,
-   "op": 89.0,
-   "p": 56.87,
-   "s": "ofertas",
-   "t": "2026-12-18T13:02:27.177541+00:00",
-   "title": "Wenger Carbon Mochila para portátil, portátil de hasta 17 pulgadas, organizador de artículos, 30 l, mujer hombre, oficina viajes universidad, negro, 600637",
    "v": []
   },
   "B002GOHD9Y": {
@@ -4568,6 +4555,19 @@
    "title": "Sony BRAVIA Theatre Bar 5 Barra de Sonido 3.1 Canales HT-B500",
    "v": []
   },
+  "B0GT7BLB1G": {
+   "c": "Gatos",
+   "d": 29,
+   "e": "🐱",
+   "img": "https://m.media-amazon.com/images/I/71kUXorUQtL._AC_UL320_.jpg",
+   "m": 1795,
+   "op": 89.99,
+   "p": 63.52,
+   "s": "ofertas",
+   "t": "2027-01-01T13:26:15.592285+00:00",
+   "title": "Heybly Árbol para Gatos 105 cm con 2 Plataformas y 2 Cestas Beige",
+   "v": []
+  },
   "B0GTQDV61C": {
    "c": "Cuidado del coche",
    "d": 30,
@@ -5629,10 +5629,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00LHYGF3E": {
    "t": "2026-12-31T14:15:52.688716+00:00",
@@ -5735,6 +5732,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 10
+  "n": 11
  }
 }

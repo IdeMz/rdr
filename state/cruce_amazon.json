@@ -5071,6 +5071,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5706751063954": {
+   "a": "B09X6KFF3Y",
+   "t": "2027-01-01T13:25:48.372151+00:00",
+   "title": "Denver Altavoz Bluetooth Trolley",
+   "v": 3,
+   "via": "ean"
+  },
   "5706751067112": {
    "a": "B0BZLR766G",
    "t": "2026-11-20T23:35:25.778791+00:00",
@@ -5128,6 +5135,13 @@
    "a": "B0BKH4FX9Y",
    "t": "2026-11-13T21:50:42.988192+00:00",
    "title": "Jabra Evolve2 Buds, Auriculares Bluetooth Intraaurales Inalámbricos, Cancelación Activa de Ruido y Tecnología MultiSensor con 4 Micrófonos, Certificados para MS",
+   "via": "ean"
+  },
+  "5706991027419": {
+   "a": "B0BS1PRZCZ",
+   "t": "2027-01-01T13:25:48.372151+00:00",
+   "title": "Jabra Evolve2 50 Auriculares Estéreo con Cable y Micrófono, Negro",
+   "v": 3,
    "via": "ean"
   },
   "5706998254146": {
@@ -10014,6 +10028,26 @@
     ]
    }
   },
+  "42966639933": {
+   "ahorro_vs_amazon": 3,
+   "amz_low30": null,
+   "amz_median": 167.33,
+   "amz_price": 136.0,
+   "amz_title": "Jabra Evolve2 50 Auriculares Estéreo con Cable y Micrófono, Negro",
+   "asin": "B0BS1PRZCZ",
+   "disponible": true,
+   "ean": "5706991027419",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 136.00 frente a 161.95",
+   "name": "Jabra Evolve2 50 UC Stereo USB-C Negro Diadema con micrófono Auriculares",
+   "pp_drop": 28,
+   "pp_median": 225.96,
+   "pp_price": 161.95,
+   "t": "2027-01-01T13:25:48.372151+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "43220173148": {
    "ahorro_vs_amazon": -13,
    "amz_low30": null,
@@ -12847,6 +12881,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599138904": {
+   "ahorro_vs_amazon": 30,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 106.23,
+   "amz_title": "Denver Altavoz Bluetooth Trolley",
+   "asin": "B09X6KFF3Y",
+   "disponible": true,
+   "ean": "5706751063954",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "30 % por debajo del habitual en Amazon (106.23)",
+   "name": "Altavoz de fiesta Denver 300W Bluetooth Negro BPS-352",
+   "pp_drop": 33,
+   "pp_median": 110.94,
+   "pp_price": 73.96,
+   "t": "2027-01-01T13:25:48.372151+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599138954": {
    "ahorro_vs_amazon": 24,
    "amz_low30": 49.95,
@@ -14552,26 +14606,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46599144954": {
-   "ahorro_vs_amazon": -46,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 106.09,
-   "amz_title": "ASUS ROG Cetra True Wireless SpeedNova - Auriculares Gaming - Blanco",
-   "asin": "B07MB83BZ2",
-   "disponible": true,
-   "ean": "4711387348154",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 106.09 frente a 154.95",
-   "name": "ASUS ROG Cetra Speednova Blanco TWS Bluetooth 5.3 46h IPX4 Auriculares inalámbricos",
-   "pp_drop": 18,
-   "pp_median": 189.95,
-   "pp_price": 154.95,
-   "t": "2026-12-18T13:01:31.888834+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144984": {
    "ahorro_vs_amazon": -8,
    "amz_low30": null,
@@ -15731,12 +15765,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 10,
+  "amazon_mas_barato": 11,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 15,
+  "oferta_real": 16,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2027-01-01T12:10:51.844819+00:00"
+ "updated": "2027-01-01T13:25:48.372151+00:00"
 }
