@@ -42,7 +42,7 @@
   "Herramientas": "2026-12-31T10:31:05.888054+00:00",
   "Higiene personal": "2027-01-01T10:55:35.909980+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
-  "Impresoras": "2026-12-30T07:31:08.336702+00:00",
+  "Impresoras": "2027-01-01T21:15:47.372655+00:00",
   "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
   "Jardín": "2027-01-01T14:25:34.611775+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T21:14:47.854404+00:00",
+ "next_at": "2027-01-01T21:45:13.465969+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -2017,6 +2017,19 @@
    "s": "ambas",
    "t": "2026-12-22T16:31:35.508275+00:00",
    "title": "RIENOK Altavoz Bluetooth 30W Portátil Potente Impermeable IPX7 Negro",
+   "v": []
+  },
+  "B0B488TQ4P": {
+   "c": "Impresoras",
+   "d": 33,
+   "e": "🖨️",
+   "img": "https://m.media-amazon.com/images/I/71BzGR3MsZL._AC_UY218_.jpg",
+   "m": 1811,
+   "op": 15.99,
+   "p": 10.66,
+   "s": "ofertas",
+   "t": "2027-01-01T21:16:19.861322+00:00",
+   "title": "E-104 para Epson 104 103 102 Ecotank Multipack con ET-2710, ET-2711, ET-2712, ET-2714, ET-2715, ET-2720, ET-2721, ET-2726",
    "v": []
   },
   "B0B716HTS1": {
@@ -4308,19 +4321,6 @@
    "title": "Amazon Kindle (última generación), Pantalla de 6\", 16 GB, Morado Ube | Ahora más fino, ligero y rápido, Con publicidad",
    "v": []
   },
-  "B0G4W7Q1F3": {
-   "c": "Oficina",
-   "d": 25,
-   "e": "🖊️",
-   "img": "https://m.media-amazon.com/images/I/613gzRFNqSL._AC_UL320_.jpg",
-   "m": 1362,
-   "op": 79.99,
-   "p": 59.99,
-   "s": "busqueda",
-   "t": "2026-12-18T20:46:25.246043+00:00",
-   "title": "ODK Escritorio con Estantería Reversible, 120x48cm, Blanco",
-   "v": []
-  },
   "B0G4ZX43W4": {
    "c": "Móviles",
    "d": 29,
@@ -5714,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 25
+  "n": 26
  }
 }

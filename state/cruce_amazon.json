@@ -5772,6 +5772,13 @@
    "v": 3,
    "via": "ean"
   },
+  "6923520268436": {
+   "a": "B087CPPHBB",
+   "t": "2027-01-01T21:15:47.372655+00:00",
+   "title": "Edifier Altavoces Activos de estantería con Bluetooth R1280DBs- Entrada óptica - Altavoces de Estudio Tipo Monitor 2.0 Wireless - 42W RMS con Salida de línea pa",
+   "v": 3,
+   "via": "ean"
+  },
   "6923520286775": {
    "a": "B0D9GJ4SZR",
    "t": "2026-11-17T01:05:23.235625+00:00",
@@ -7847,6 +7854,13 @@
      "Rapoo MT760M Wireless Mouse Silent - Ratón inalámbrico USB 2.4G y Bluetooth, hasta 4000 dpi, Clic si"
     ]
    }
+  },
+  "7350088305294": {
+   "a": "B083926HFQ",
+   "t": "2027-01-01T21:15:47.372655+00:00",
+   "title": "Urbanista Auriculares Inalámbricos, Bluetooth 5.3 In Ear IPX4 Auriculares con Micrófonos Duales, 20H de Reproducción, Controles Táctiles, Estuche de Carga TWS U",
+   "v": 3,
+   "via": "nombre"
   },
   "7350088305843": {
    "a": "B0FWRZ1CKX",
@@ -10022,6 +10036,27 @@
    "t": "2026-12-23T02:35:45.484160+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "40001582064": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Edifier Altavoces Activos de estantería con Bluetooth R1280DBs- Entrada óptica - Altavoces de Estudio Tipo Monitor 2.0 Wireless - 42W RMS con Salida de línea pa",
+   "asin": "B087CPPHBB",
+   "disponible": true,
+   "ean": "6923520268436",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Edifier R1280DBs Madera Negro 42W entrada AUX Bluetooth 5.0 Altavoces PC",
+   "pista": "2335353 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 24,
+   "pp_median": 135.96,
+   "pp_price": 103.95,
+   "t": "2027-01-01T21:15:47.372655+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "40167730445": {
    "ahorro_vs_amazon": 11,
@@ -15016,6 +15051,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144556": {
+   "ahorro_vs_amazon": 23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 34.95,
+   "amz_title": "Urbanista Auriculares Inalámbricos, Bluetooth 5.3 In Ear IPX4 Auriculares con Micrófonos Duales, 20H de Reproducción, Controles Táctiles, Estuche de Carga TWS U",
+   "asin": "B083926HFQ",
+   "disponible": true,
+   "ean": "7350088305294",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "23 % por debajo del habitual en Amazon (34.95)",
+   "name": "Urbanista Austin 2 Negro Medianoche TWS Bluetooth 6.0 25h IPX4 Auriculares inalámbricos",
+   "pp_drop": 34,
+   "pp_median": 40.95,
+   "pp_price": 26.95,
+   "t": "2027-01-01T21:15:47.372655+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46599144561": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -16240,9 +16295,9 @@
   "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 13,
-  "oferta_real": 21,
+  "oferta_real": 22,
   "pvpr_inflado": 1,
-  "sin_precio": 9
+  "sin_precio": 10
  },
- "updated": "2027-01-01T20:45:46.915359+00:00"
+ "updated": "2027-01-01T21:15:47.372655+00:00"
 }
