@@ -12571,24 +12571,25 @@
    "veredicto": "oferta_real"
   },
   "46239685099": {
-   "ahorro_vs_amazon": -3,
+   "ahorro_vs_amazon": null,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 76.63,
+   "amz_price": null,
    "amz_title": "Moulinex Easy Fry Mega Compact Air Fryer – 7 programas – 7,5 L – Negro",
    "asin": "B0GXK6RX41",
    "disponible": true,
    "ean": "3045380405639",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 76.63 frente a 78.95",
+   "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Moulinex Easy Fry Mega Compact 7,5L 2020W Programas predefinidos Negro EZ8618 pantalla táctil Freidora de aire",
+   "pista": "1472189 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 118.96,
    "pp_price": 78.95,
-   "t": "2026-12-30T16:05:42.693110+00:00",
+   "t": "2027-01-01T16:51:08.634910+00:00",
    "v": 3,
-   "veredicto": "amazon_mas_barato"
+   "veredicto": "sin_precio"
   },
   "46239685492": {
    "ean": "6970492718919",
@@ -13178,11 +13179,11 @@
    "lista": "to_verify",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Alienware AW410K RGB 100% Completo Negro Teclado gaming mecánico (Inglés US)",
-   "pista": "1276306 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1259352 bytes; 9 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 51,
    "pp_median": 97.95,
    "pp_price": 47.95,
-   "t": "2027-01-01T10:26:56.608853+00:00",
+   "t": "2027-01-01T16:51:08.634910+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15882,12 +15883,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
   "no_esta": 10,
   "oferta_real": 18,
   "pvpr_inflado": 1,
-  "sin_precio": 4
+  "sin_precio": 5
  },
- "updated": "2027-01-01T15:55:40.107116+00:00"
+ "updated": "2027-01-01T16:51:08.634910+00:00"
 }
