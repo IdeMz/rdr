@@ -12168,26 +12168,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46239681410": {
-   "ahorro_vs_amazon": 7,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 307.07,
-   "amz_title": "Denon DP-300F - Giradiscos automático, Plata",
-   "asin": "B000KVWBKQ",
-   "disponible": true,
-   "ean": "4560119536112",
-   "encontrado_por": "modelo",
-   "lista": "candidates",
-   "motivo": "antes 372.95 en PowerPlanet, pero en Amazon suele estar a 307.07",
-   "name": "Denon Belt Drive, Cartucho MM Negro DP-300F 33/45 rpm Giradiscos",
-   "pp_drop": 24,
-   "pp_median": 372.95,
-   "pp_price": 284.96,
-   "t": "2026-12-18T00:35:27.630974+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
-  },
   "46239681506": {
    "ahorro_vs_amazon": 16,
    "amz_low30": null,
@@ -12981,26 +12961,6 @@
    "t": "2026-12-19T01:50:52.558353+00:00",
    "v": 3,
    "veredicto": "sin_precio"
-  },
-  "46599139905": {
-   "ahorro_vs_amazon": 5,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 149.99,
-   "amz_title": "\"asus Tuf Gaming Vg27aqe5a 27\"\" Qhd Ips GaminG-Monitor 165 Hz Schwarz\"",
-   "asin": "B09BNHFDW5",
-   "disponible": true,
-   "ean": "4711636236980",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "antes 194.96 en PowerPlanet, pero en Amazon suele estar a 149.99",
-   "name": "ASUS TUF Gaming VG27AQE5A Negro 27 pulgadas 2K IPS 165Hz 0,3ms Monitor",
-   "pp_drop": 27,
-   "pp_median": 194.96,
-   "pp_price": 141.99,
-   "t": "2026-12-18T00:35:27.630974+00:00",
-   "v": 3,
-   "veredicto": "pvpr_inflado"
   },
   "46599140242": {
    "ahorro_vs_amazon": -6,
@@ -14710,26 +14670,6 @@
     ]
    }
   },
-  "46599144926": {
-   "ahorro_vs_amazon": -22,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 49.99,
-   "amz_title": "Skullcandy Hesh 360 Cascos Inalámbricos Bluetooth Circumaurales, hasta 100 Horas de Autonomía, Ajuste Aislante del Ruido, Diseño Plegable Plano, Micrófono, para",
-   "asin": "B0FJ3VXF3Q",
-   "disponible": true,
-   "ean": "0810145320952",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 49.99 frente a 60.95",
-   "name": "Auriculares Skullcandy Hesh 360 Wireless Diadema Bluetooth 5.3 100h Negro",
-   "pp_drop": 33,
-   "pp_median": 90.96,
-   "pp_price": 60.95,
-   "t": "2026-12-18T00:35:27.630974+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144954": {
    "ahorro_vs_amazon": -46,
    "amz_low30": null,
@@ -15934,7 +15874,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T00:35:22.678844+00:00",
+ "night_at": "2027-01-01T00:50:28.837402+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -15943,5 +15883,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2027-01-01T00:35:22.678844+00:00"
+ "updated": "2027-01-01T00:50:28.837402+00:00"
 }
