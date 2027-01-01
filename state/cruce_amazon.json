@@ -2099,6 +2099,13 @@
    "v": 3,
    "via": "nombre"
   },
+  "195950384505": {
+   "a": "B0FPPVZ3GV",
+   "t": "2027-01-01T19:25:36.897479+00:00",
+   "title": "Beats Auriculares inalámbricos PowerBeats Fit - Negro insuperable",
+   "v": 3,
+   "via": "ean"
+  },
   "195950463330": {
    "a": "B0FQFLQJB1",
    "t": "2026-12-05T23:50:31.085398+00:00",
@@ -2645,6 +2652,13 @@
    "title": "Sennheiser EPOS Impact SC 660 - Auriculares Profesionales de Doble Cara, Optimizados para Teléfonos de Escritorio y Certificados para Microsoft Teams",
    "v": 3,
    "via": "nombre"
+  },
+  "4047443534125": {
+   "a": "B0DY2GXHPN",
+   "t": "2027-01-01T19:25:36.897479+00:00",
+   "title": "Hama | Auriculares inalámbricos para TV, Bluetooth y 2.4GHz - Negro",
+   "v": 3,
+   "via": "ean"
   },
   "4054278048215": {
    "a": "B0794VJ2J1",
@@ -10985,6 +10999,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "45570747935": {
+   "ahorro_vs_amazon": 11,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 77.9,
+   "amz_title": "Hama | Auriculares inalámbricos para TV, Bluetooth y 2.4GHz - Negro",
+   "asin": "B0DY2GXHPN",
+   "disponible": true,
+   "ean": "4047443534125",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "11 % por debajo del habitual en Amazon (77.90)",
+   "name": "Hama TV Station+ Diadema Bluetooth 5.3 16h Auriculares inalámbricos",
+   "pp_drop": 27,
+   "pp_median": 93.94,
+   "pp_price": 68.95,
+   "t": "2027-01-01T19:25:36.897479+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "45626822241": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -12360,6 +12394,26 @@
      "NIIMBOT B21 Pro - Etiquetadora 300 DPI, impresión roja y negra, blanca"
     ]
    }
+  },
+  "46186037202": {
+   "ahorro_vs_amazon": 19,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 219.61,
+   "amz_title": "Beats Auriculares inalámbricos PowerBeats Fit - Negro insuperable",
+   "asin": "B0FPPVZ3GV",
+   "disponible": true,
+   "ean": "195950384505",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "19 % por debajo del habitual en Amazon (219.61)",
+   "name": "Beats Audio Powerbeats Fit Azabache Negro In-Ear ANC IPX4 con micrófono Auriculares",
+   "pp_drop": 22,
+   "pp_median": 227.95,
+   "pp_price": 177.95,
+   "t": "2027-01-01T19:25:36.897479+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46186037849": {
    "ean": "197497053968",
@@ -16094,9 +16148,9 @@
   "amazon_mas_barato": 13,
   "dudoso": 0,
   "no_esta": 12,
-  "oferta_real": 19,
+  "oferta_real": 21,
   "pvpr_inflado": 1,
   "sin_precio": 8
  },
- "updated": "2027-01-01T18:55:56.739722+00:00"
+ "updated": "2027-01-01T19:25:36.897479+00:00"
 }

@@ -15,7 +15,7 @@
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
   "Bricolaje": "2026-12-30T13:01:16.109435+00:00",
   "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
-  "Café y cápsulas": "2026-12-30T18:35:39.386014+00:00",
+  "Café y cápsulas": "2027-01-01T19:25:36.897479+00:00",
   "Camping y montaña": "2026-12-30T17:35:41.706887+00:00",
   "Cargadores y baterías": "2027-01-01T15:55:40.107116+00:00",
   "Ciclismo": "2026-12-30T09:01:23.143192+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T19:21:53.076341+00:00",
+ "next_at": "2027-01-01T19:55:35.418453+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1406,6 +1406,19 @@
    "s": "busqueda",
    "t": "2026-12-24T11:36:43.591912+00:00",
    "title": "Kérastase Genesis Hydra-Fortifiant Champú Anticaída Profesional 250ml",
+   "v": []
+  },
+  "B0844WTQG9": {
+   "c": "Café y cápsulas",
+   "d": 26,
+   "e": "🫘",
+   "img": "https://m.media-amazon.com/images/I/71mbn3WzObL._AC_UL320_.jpg",
+   "m": 1808,
+   "op": 5.35,
+   "p": 3.98,
+   "s": "busqueda",
+   "t": "2027-01-01T19:26:58.763606+00:00",
+   "title": "Kneipp Infusión Buenas Noches Forte, 20 bolsitas",
    "v": []
   },
   "B084DB643R": {
@@ -4971,19 +4984,6 @@
    "title": "1%-6%-12% Inclinación Cinta de Correr Plegable, 6 en 1 Cinta de Correr, 115 CM Pasamanos Telescópicos Ajustables (95°-105°), 2.5HP Walking Pad para Hogar/Oficina, 12KM/H, Pantalla LED, Remoto, App",
    "v": []
   },
-  "B0H9SLT9WH": {
-   "c": "Ropa de abrigo",
-   "d": 30,
-   "e": "🧥",
-   "img": "https://m.media-amazon.com/images/I/71Guop683bL._AC_UL320_.jpg",
-   "m": 1358,
-   "op": 19.99,
-   "p": 13.99,
-   "s": "ambas",
-   "t": "2026-12-18T19:18:42.849254+00:00",
-   "title": "Guantes Termicos Mujer 100% Lana Tactiles Invierno Espesado Doble Forro",
-   "v": []
-  },
   "B0HC7JV5DX": {
    "c": "Barras de sonido",
    "d": 20,
@@ -5723,6 +5723,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 22
+  "n": 23
  }
 }
