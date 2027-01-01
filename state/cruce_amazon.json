@@ -10817,26 +10817,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "45948306726": {
-   "ahorro_vs_amazon": 27,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 54.89,
-   "amz_title": "Endgame Gear XM2 8K V2 Ratón Gaming con Cable, 8000 Hz, White Frost",
-   "asin": "B0FL3NN3TQ",
-   "disponible": true,
-   "ean": "4251442513351",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "27 % por debajo del habitual en Amazon (54.89)",
-   "name": "Endgame Gear XM2 8k v2 30000 DPI 51,5g 6 botones Ratón gaming",
-   "pp_drop": 29,
-   "pp_median": 55.95,
-   "pp_price": 39.95,
-   "t": "2026-12-18T06:35:30.550402+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "45948307621": {
    "ean": "850062761483",
    "lista": "candidates",
@@ -15556,7 +15536,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T06:35:24.212556+00:00",
+ "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
   "amazon_mas_barato": 8,
   "dudoso": 0,
@@ -15565,5 +15545,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2027-01-01T06:35:24.212556+00:00"
+ "updated": "2027-01-01T06:50:26.917118+00:00"
 }
