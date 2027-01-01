@@ -2490,6 +2490,21 @@
    "title": "Russell Hobbs Adventure 24080-56 – Tostadora, 2 Ranuras Anchas, para 2 Rebanadas, Acero Inoxidable, Plata",
    "via": "ean"
   },
+  "4010118004360": {
+   "a": "",
+   "t": "2027-01-01T07:41:04.811855+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "beyerdynamic AMIRON 200 Auriculares Deportivos Abiertos",
+     "beyerdynamic AMIRON 100 Auriculares inalámbricos",
+     "beyerdynamic AMIRON 300 Auriculares inalámbricos Verdaderos"
+    ]
+   }
+  },
   "4015867198926": {
    "a": "B01LFOIFYW",
    "t": "2026-11-17T10:31:06.725588+00:00",
@@ -11217,24 +11232,24 @@
    "veredicto": "oferta_real"
   },
   "45956992247": {
-   "ahorro_vs_amazon": 7,
+   "ahorro_vs_amazon": 19,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 392.81,
+   "amz_price": 451.84,
    "amz_title": "Patinete Eléctrico Youin SC4002 XL3 Negro 800 W",
    "asin": "B0CX7PLYX8",
    "disponible": true,
    "ean": "8436606900024",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 528.95 en PowerPlanet, pero en Amazon suele estar a 392.81",
+   "motivo": "19 % por debajo del habitual en Amazon (451.84)",
    "name": "YOUIN SC4002 XL3 10 500W 25km/h 45km 120kg Patinete eléctrico",
    "pp_drop": 31,
    "pp_median": 528.95,
    "pp_price": 366.94,
-   "t": "2026-12-30T04:35:24.657007+00:00",
+   "t": "2027-01-01T07:41:04.811855+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "oferta_real"
   },
   "45956992539": {
    "ean": "6973137270735",
@@ -11929,28 +11944,6 @@
     ]
    }
   },
-  "46186036340": {
-   "ean": "6977388390044",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Niimbot B31 Térmica 203 dpi Azul Oscuro Impresora de etiquetas",
-   "pp_drop": 27,
-   "pp_median": 61.95,
-   "pp_price": 44.95,
-   "t": "2026-12-18T07:31:01.056022+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "(sin resultados)"
-    ],
-    "nombre": [
-     "NIIMBOT B21 Etiquetadora, Mini etiquetadora térmica sin tinta compatible con iOS y Android, para org",
-     "NIIMBOT B1 Etiquetadora,Impresora Etiquetas Autoadhesivas(Azul)",
-     "NIIMBOT Etiquetadora D11 con Etiquetas-Blanco"
-    ]
-   }
-  },
   "46186036343": {
    "ean": "6977031211689",
    "lista": "candidates",
@@ -11970,6 +11963,28 @@
      "NIIMBOT Etiquetadora B21 Pro,Impresora de Etiquetas HD 300DPI-Blanco",
      "NIIMBOT B21 Pro Pack económico 3 rollos de etiquetas, 300 DPI, blanco",
      "NIIMBOT B21 Pro - Etiquetadora 300 DPI, impresión roja y negra, blanca"
+    ]
+   }
+  },
+  "46186037865": {
+   "ean": "4010118004360",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Beyerdynamic Verio 200 Negro TWS Bluetooth 5.3 35h IP54 con estuche Auriculares inalámbricos",
+   "pp_drop": 38,
+   "pp_median": 180.96,
+   "pp_price": 111.95,
+   "t": "2027-01-01T07:41:04.811855+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "beyerdynamic AMIRON 200 Auriculares Deportivos Abiertos",
+     "beyerdynamic AMIRON 100 Auriculares inalámbricos",
+     "beyerdynamic AMIRON 300 Auriculares inalámbricos Verdaderos"
     ]
    }
   },
@@ -15604,10 +15619,10 @@
  "resumen": {
   "amazon_mas_barato": 8,
   "dudoso": 0,
-  "no_esta": 7,
-  "oferta_real": 11,
-  "pvpr_inflado": 2,
+  "no_esta": 8,
+  "oferta_real": 12,
+  "pvpr_inflado": 1,
   "sin_precio": 3
  },
- "updated": "2027-01-01T07:01:16.916665+00:00"
+ "updated": "2027-01-01T07:41:04.811855+00:00"
 }

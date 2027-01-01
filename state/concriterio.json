@@ -57,7 +57,7 @@
   "Móviles": "2026-12-31T13:31:08.575585+00:00",
   "Nutrición deportiva": "2026-12-31T18:01:15.524962+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
-  "Organización del hogar": "2026-12-28T15:01:20.661201+00:00",
+  "Organización del hogar": "2027-01-01T07:41:04.811855+00:00",
   "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
   "Patinetes": "2026-12-31T12:01:17.184765+00:00",
   "Pequeño electrodoméstico": "2026-12-30T11:01:19.016721+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T07:41:03.138660+00:00",
+ "next_at": "2027-01-01T08:08:41.644854+00:00",
  "offer": {
   "a": "B0FQNQZTR8",
   "m": 2108,
@@ -2929,19 +2929,6 @@
    "title": "Reloj Digital Infantil para Niños y Niñas 5-16 Años con Alarma",
    "v": []
   },
-  "B0CZPMXGSH": {
-   "c": "Auriculares",
-   "d": 53,
-   "e": "🎧",
-   "img": "https://m.media-amazon.com/images/I/51sZFm7L2BL._AC_UL320_.jpg",
-   "m": 1333,
-   "op": 229.95,
-   "p": 109.0,
-   "s": "busqueda",
-   "t": "2026-12-18T07:31:36.254329+00:00",
-   "title": "Beats Solo 4 - Auriculares Wireless Bluetooth on-Ear, compatibles con Apple y Android, con hasta 50 Horas de batería - Nergo Mate",
-   "v": []
-  },
   "B0D319Q42S": {
    "c": "Pequeño electrodoméstico",
    "d": 18,
@@ -3331,6 +3318,19 @@
    "s": "busqueda",
    "t": "2026-12-23T11:31:36.814947+00:00",
    "title": "Furby Minis, Calendario de Adviento",
+   "v": []
+  },
+  "B0DNZ5MD35": {
+   "c": "Organización del hogar",
+   "d": 28,
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/71daBYaamkL._AC_UL320_.jpg",
+   "m": 1786,
+   "op": 14.99,
+   "p": 10.82,
+   "s": "ofertas",
+   "t": "2027-01-01T07:41:52.880799+00:00",
+   "title": "Niviy Organizador Armario Ropa Caja Ordenar Pantalones 44x30x20cm 2PCS",
    "v": []
   },
   "B0DP1MRNXM": {
@@ -5666,10 +5666,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5687,8 +5684,16 @@
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
+  "B07PTY6B4C": {
+   "t": "2027-01-01T07:41:04.811855+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B08J4NMBL2": {
    "t": "2026-12-31T10:31:05.888054+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B08YRDBBYJ": {
+   "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B09BZWZS6S": {
@@ -5751,6 +5756,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B0DYV31K79",
+   "c": "Organización del hogar",
+   "e": "🗃️",
+   "img": "https://m.media-amazon.com/images/I/81bgzpsq2aL._AC_UL320_.jpg",
+   "n": 934,
+   "op": 46.99,
+   "p": 40.29,
+   "r": 4.5,
+   "t": "2027-01-01T07:41:04.811855+00:00",
+   "title": "PNNP Paquete 2 Cajones Extraibles para Cocina: Ancho Ajustable (32-53cm)"
+  },
+  {
    "a": "B07DYJK9D9",
    "c": "Textil hogar",
    "e": "🧺",
@@ -5787,6 +5804,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 1
+  "n": 2
  }
 }
