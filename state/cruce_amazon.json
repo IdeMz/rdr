@@ -4492,6 +4492,13 @@
    "v": 3,
    "via": "ean"
   },
+  "4974019204413": {
+   "a": "B09XXMMQ2X",
+   "t": "2027-01-01T11:25:36.272560+00:00",
+   "title": "Sharp DR-P420(BK) Tokyo Radio Digital Dab+/Dab/FM Bluetooth 5.0, Negro",
+   "v": 3,
+   "via": "ean"
+  },
   "4975769470707": {
    "a": "B0B2CP8722",
    "t": "2026-11-18T18:30:58.613853+00:00",
@@ -4503,6 +4510,13 @@
    "a": "B0D4DYCL3B",
    "t": "2026-12-03T13:45:43.147414+00:00",
    "title": "JVC Auriculares Inalambricos Bluetooth | 27 Horas de batería | Ultraligero | Auriculares Bluetooth Cancelación Ruido y Modo Corte de Viento | Resistente al Sudo",
+   "v": 3,
+   "via": "ean"
+  },
+  "4975769483752": {
+   "a": "B0FKHTM7DL",
+   "t": "2027-01-01T11:25:36.272560+00:00",
+   "title": "JVC Auriculares Inalámbricos Deportivos HA-EC75T, Ganchos Ajustables, 40h Batería, Cancelación de Ruido + Modo Ambiente, Resistencia IP57, Baja Latencia, Micróf",
    "v": 3,
    "via": "ean"
   },
@@ -9918,6 +9932,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "41357121838": {
+   "ahorro_vs_amazon": 22,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 46.36,
+   "amz_title": "Sharp DR-P420(BK) Tokyo Radio Digital Dab+/Dab/FM Bluetooth 5.0, Negro",
+   "asin": "B09XXMMQ2X",
+   "disponible": true,
+   "ean": "4974019204413",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "22 % por debajo del habitual en Amazon (46.36)",
+   "name": "Sharp DR-P420 Bluetooth DAB+ FM 16h 2200mAh Radio digital portátil",
+   "pp_drop": 41,
+   "pp_median": 60.95,
+   "pp_price": 35.95,
+   "t": "2027-01-01T11:25:36.272560+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "41405667926": {
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
@@ -14538,6 +14572,26 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "46599144984": {
+   "ahorro_vs_amazon": -8,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 59.99,
+   "amz_title": "JVC Auriculares Inalámbricos Deportivos HA-EC75T, Ganchos Ajustables, 40h Batería, Cancelación de Ruido + Modo Ambiente, Resistencia IP57, Baja Latencia, Micróf",
+   "asin": "B0FKHTM7DL",
+   "disponible": true,
+   "ean": "4975769483752",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 59.99 frente a 64.95",
+   "name": "Auriculares JVC In-Ear con Gancho Bluetooth 5.4 40h Negro HA-EC75T-B-U",
+   "pp_drop": 36,
+   "pp_median": 101.95,
+   "pp_price": 64.95,
+   "t": "2027-01-01T11:25:36.272560+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599145176": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -15677,12 +15731,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 9,
+  "amazon_mas_barato": 10,
   "dudoso": 0,
   "no_esta": 8,
-  "oferta_real": 14,
+  "oferta_real": 15,
   "pvpr_inflado": 2,
   "sin_precio": 4
  },
- "updated": "2027-01-01T10:55:35.909980+00:00"
+ "updated": "2027-01-01T11:25:36.272560+00:00"
 }

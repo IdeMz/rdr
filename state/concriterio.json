@@ -2,7 +2,7 @@
  "cats": {
   "Accesorios de coche": "2026-12-31T13:01:22.866770+00:00",
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
-  "Accesorios de portátil": "2026-12-30T14:35:47.671205+00:00",
+  "Accesorios de portátil": "2027-01-01T11:25:36.272560+00:00",
   "Afeitado y depilación": "2026-12-31T10:31:05.888054+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T11:21:12.871570+00:00",
+ "next_at": "2027-01-01T11:55:13.375596+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1213,19 +1213,6 @@
    "title": "Desire Deluxe Rotuladores de Pintura Acrílica para Piedras, Cerámica, Vidrio, Madera - Marcadores a Base de Agua No Tóxicos - Excelente Material de Arte para Artistas (Doble Punta Multicolor, 12)",
    "v": []
   },
-  "B07V7Y46TJ": {
-   "c": "Accesorios de móvil",
-   "d": 35,
-   "e": "🤳",
-   "img": "https://m.media-amazon.com/images/I/61xS5c+pTGL._AC_UL320_.jpg",
-   "m": 1341,
-   "op": 19.99,
-   "p": 12.99,
-   "s": "ambas",
-   "t": "2026-12-18T11:01:43.728716+00:00",
-   "title": "UGREEN Soporte Móvil Coche Gravedad con Gancho para Ventilación",
-   "v": []
-  },
   "B07VD39Z36": {
    "c": "Decoración navideña",
    "d": 37,
@@ -2277,6 +2264,19 @@
    "s": "busqueda",
    "t": "2026-12-24T12:06:17.623811+00:00",
    "title": "briebe Radiador Convector Eléctrico Aire Caliente, Regulador de Temperatura, Termostato Para Bajo Consumo, Silencioso, Portátil, Asas de Transporte, 3 Niveles Potencia 750W, 1250W, 2000W (Blanco)",
+   "v": []
+  },
+  "B0BXDSPSPW": {
+   "c": "Accesorios de portátil",
+   "d": 35,
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/71e2jEMcU0L._AC_UL320_.jpg",
+   "m": 1792,
+   "op": 49.99,
+   "p": 32.48,
+   "s": "ofertas",
+   "t": "2027-01-01T11:26:09.810080+00:00",
+   "title": "UGREEN Revodok Pro 109 Hub USB C 10Gbps 9 en 1 Docking Station Multipuerto",
    "v": []
   },
   "B0BXH2DLZ6": {
@@ -5704,6 +5704,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B0C4DFB8RH",
+   "c": "Accesorios de portátil",
+   "e": "🖲️",
+   "img": "https://m.media-amazon.com/images/I/61b+rxAhtTL._AC_UL320_.jpg",
+   "n": 2300,
+   "op": 29.99,
+   "p": 21.36,
+   "r": 4.4,
+   "t": "2027-01-01T11:25:36.272560+00:00",
+   "title": "UGREEN 10Gbps Hub USB C 3.2 Gen 2 Adaptador 4 Puertos Tipo C Ladron Type C"
+  },
+  {
    "a": "B082SD1RHW",
    "c": "Higiene personal",
    "e": "🪥",
@@ -5726,18 +5738,6 @@
    "r": 4.2,
    "t": "2027-01-01T10:26:56.608853+00:00",
    "title": "Detector de humo II Bosch Smart Home con funcionamiento mediante aplicación compatible con Apple HomeKit"
-  },
-  {
-   "a": "B08NWD93BX",
-   "c": "Videojuegos",
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/61DxXbZInuL._AC_UL320_.jpg",
-   "n": 614,
-   "op": 100.0,
-   "p": 81.31,
-   "r": 4.3,
-   "t": "2027-01-01T08:10:54.627638+00:00",
-   "title": "YAMAZAKI 5164 Tower Console Table, White, Steel/Wood, 60 x 18.5 x 80.5 cm"
   }
  ],
  "store_skip": {
@@ -5757,6 +5757,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 7
+  "n": 8
  }
 }
