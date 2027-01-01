@@ -44,7 +44,7 @@
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2026-12-30T07:31:08.336702+00:00",
   "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
-  "Jardín": "2026-12-29T18:01:19.212029+00:00",
+  "Jardín": "2027-01-01T14:25:34.611775+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
   "Juguetes": "2026-12-31T16:50:48.662433+00:00",
   "Lego": "2026-12-30T21:15:59.994199+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T14:25:22.567355+00:00",
+ "next_at": "2027-01-01T14:54:21.535622+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1952,6 +1952,19 @@
    "s": "ambas",
    "t": "2026-12-27T21:06:43.697630+00:00",
    "title": "Finish Ultimate Infinity Shine Pastillas para lavavajillas aroma Limón - 80",
+   "v": []
+  },
+  "B09QXKN451": {
+   "c": "Jardín",
+   "d": 28,
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/81shItoeGmL._AC_UY218_.jpg",
+   "m": 1797,
+   "op": 45.99,
+   "p": 33.24,
+   "s": "ofertas",
+   "t": "2027-01-01T14:27:47.762046+00:00",
+   "title": "Grilliance Juego de Utensilios para Barbacoa de 38 Piezas, Accesorios de Parrilla de Acero Inoxidable para Hombres, Kit de Herramientas Profesionales para Barbacoa con Bolsa de Transporte, marrón",
    "v": []
   },
   "B09T9P4MSL": {
@@ -4711,19 +4724,6 @@
    "title": "21J Depiladora Laser con Función De Refrigeración 600-1200NM, Azul Oscuro",
    "v": []
   },
-  "B0H1M9GBWB": {
-   "c": "Proyectores",
-   "d": 48,
-   "e": "📽️",
-   "img": "https://m.media-amazon.com/images/I/813Y1pEAZ9L._AC_UL320_.jpg",
-   "m": 1347,
-   "op": 339.99,
-   "p": 176.69,
-   "s": "busqueda",
-   "t": "2026-12-18T14:01:54.630728+00:00",
-   "title": "Google TV Proyector Portátil, 1200 ANSI, Decodificación 4K, Dolby Audio 36W",
-   "v": []
-  },
   "B0H1R68J1P": {
    "c": "Almacenamiento",
    "d": 10,
@@ -5633,10 +5633,6 @@
  },
  "problem": {},
  "rejected": {
-  "B00LHYGF3E": {
-   "t": "2026-12-31T14:15:52.688716+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B016MDYMZ2": {
    "t": "2026-12-31T14:55:56.225767+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5681,6 +5677,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B075YGL2QJ",
+   "c": "Jardín",
+   "e": "🌱",
+   "img": "https://m.media-amazon.com/images/I/71KvUPKs4xL._AC_UY218_.jpg",
+   "n": 958,
+   "op": 139.0,
+   "p": 101.9,
+   "r": 4.3,
+   "t": "2027-01-01T14:25:34.611775+00:00",
+   "title": "Severin Barbacoa eléctrica exterior con soporte y placa de cocción, 2000 W"
+  },
+  {
    "a": "B0C4DFB8RH",
    "c": "Accesorios de portátil",
    "e": "🖲️",
@@ -5691,30 +5699,6 @@
    "r": 4.4,
    "t": "2027-01-01T11:25:36.272560+00:00",
    "title": "UGREEN 10Gbps Hub USB C 3.2 Gen 2 Adaptador 4 Puertos Tipo C Ladron Type C"
-  },
-  {
-   "a": "B082SD1RHW",
-   "c": "Higiene personal",
-   "e": "🪥",
-   "img": "https://m.media-amazon.com/images/I/61oh1scJZBL._AC_UL320_.jpg",
-   "n": 307,
-   "op": 2.72,
-   "p": 1.99,
-   "r": 4.4,
-   "t": "2027-01-01T10:55:35.909980+00:00",
-   "title": "Dicora Urban Fit | Gel de Ducha con Vitamina E, Mango & Aguacate | Gel de Baño Nutritivo e Hidratante para Todo Tipo de Piel | Tamaño 825 ml"
-  },
-  {
-   "a": "B09XFGPTZY",
-   "c": "Seguridad del hogar",
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/61LIHrlUY+L._AC_UL320_.jpg",
-   "n": 771,
-   "op": 79.95,
-   "p": 67.14,
-   "r": 4.2,
-   "t": "2027-01-01T10:26:56.608853+00:00",
-   "title": "Detector de humo II Bosch Smart Home con funcionamiento mediante aplicación compatible con Apple HomeKit"
   }
  ],
  "store_skip": {
@@ -5733,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 12
+  "n": 13
  }
 }

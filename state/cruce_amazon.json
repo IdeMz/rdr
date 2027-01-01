@@ -1781,6 +1781,21 @@
    "v": 3,
    "via": "ean"
   },
+  "0840493605371": {
+   "a": "",
+   "t": "2027-01-01T14:25:34.611775+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "Moto Sound Flow Warm Taupe"
+    ],
+    "nombre": [
+     "Motorola Sound ROKR 600 Altavoz Bluetooth 30W IP67 Broadcast 6h Verde",
+     "Motorola Sonic Boost 230 - Altavoz portátil con Asistente de Voz - con - Waterproof y 24H - con Ench",
+     "Motorola ROKR 600 Altavoz Bluetooth portátil inalámbrico, función de enlace de altavoz de transmisió"
+    ]
+   }
+  },
   "0840493615165": {
    "a": "",
    "t": "2026-12-12T02:20:31.432512+00:00",
@@ -10331,6 +10346,28 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "45116397105": {
+   "ean": "0840493605371",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Motorola Sound Flow Warm Taupe 30W 15h IP67 6000mAh WiFi AirPlay Altavoz Bluetooth 5.0",
+   "pp_drop": 31,
+   "pp_median": 136.95,
+   "pp_price": 93.94,
+   "t": "2027-01-01T14:25:34.611775+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "Moto Sound Flow Warm Taupe"
+    ],
+    "nombre": [
+     "Motorola Sound ROKR 600 Altavoz Bluetooth 30W IP67 Broadcast 6h Verde",
+     "Motorola Sonic Boost 230 - Altavoz portátil con Asistente de Voz - con - Waterproof y 24H - con Ench",
+     "Motorola ROKR 600 Altavoz Bluetooth portátil inalámbrico, función de enlace de altavoz de transmisió"
+    ]
+   }
+  },
   "45116397106": {
    "ahorro_vs_amazon": 19,
    "amz_low30": null,
@@ -11060,24 +11097,24 @@
    }
   },
   "45956990652": {
-   "ahorro_vs_amazon": 4,
+   "ahorro_vs_amazon": 1,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 63.25,
+   "amz_price": 61.81,
    "amz_title": "ASUS Prime B760M-K Placa Base Intel B760 (LGA 1700 mATX con PCIe 4.0, Dos Ranuras PCIe 4.0 M.2, DDR5, Realtek 2.5Gb Ethernet, VGA, HDMI, SATA 6 Gbps, USB 3.2 Ge",
    "asin": "B0BVPR7JKN",
    "disponible": true,
    "ean": "4711387198506",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "antes 93.94 en PowerPlanet, pero en Amazon suele estar a 63.25",
+   "motivo": "Amazon 61.81 frente a 60.95",
    "name": "ASUS PRIME B760M-K LGA 1700 micro ATX USB 3.2 Gen 2 Intel B760 2,5G Ethernet 2 ranuras M.2 Placa base",
-   "pp_drop": 35,
-   "pp_median": 93.94,
+   "pp_drop": 34,
+   "pp_median": 92.95,
    "pp_price": 60.95,
-   "t": "2026-12-30T05:50:30.023244+00:00",
+   "t": "2027-01-01T14:25:34.611775+00:00",
    "v": 3,
-   "veredicto": "pvpr_inflado"
+   "veredicto": "amazon_mas_barato"
   },
   "45956990661": {
    "ahorro_vs_amazon": 10,
@@ -13045,26 +13082,6 @@
    "pp_median": 1277.95,
    "pp_price": 1065.95,
    "t": "2026-12-25T06:35:24.181313+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
-  "46599139734": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 405.42,
-   "amz_title": "Sparkle Intel ARC A750 Titan OC Edition, 8 GB GDDR6, ThermalSync, refrigeración Rasgada, Ventilador axial, Placa Trasera de Metal, SA750T-8GOC",
-   "asin": "B0C74VLBH6",
-   "disponible": true,
-   "ean": "4711342290115",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 405.42 frente a 421.95",
-   "name": "SPARKLE Arc A750 TITAN OC Edition 8GB GDDR6 3 ventiladores HDMI 2.0 3 DisplayPort Tarjeta gráfica",
-   "pp_drop": 15,
-   "pp_median": 497.95,
-   "pp_price": 421.95,
-   "t": "2026-12-18T13:31:05.862962+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -15765,12 +15782,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 11,
+  "amazon_mas_barato": 12,
   "dudoso": 0,
-  "no_esta": 8,
+  "no_esta": 9,
   "oferta_real": 16,
-  "pvpr_inflado": 2,
+  "pvpr_inflado": 1,
   "sin_precio": 4
  },
- "updated": "2027-01-01T13:25:48.372151+00:00"
+ "updated": "2027-01-01T14:25:34.611775+00:00"
 }
