@@ -11932,26 +11932,6 @@
     ]
    }
   },
-  "46186036497": {
-   "ahorro_vs_amazon": -2,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 320.99,
-   "amz_title": "Bose QuietComfort Ultra Bluetooth (2.ª generación) Auriculares de Diadema inalámbricos con Audio Espacial, cancelación de Ruido con micrófono, hasta 30 Horas de",
-   "asin": "B0FDKR293G",
-   "disponible": true,
-   "ean": "17817859585",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 320.99 frente a 328.95",
-   "name": "Bose QuietComfort Ultra 2ª Gen Negro Diadema ANC con micrófono Auriculares",
-   "pp_drop": 21,
-   "pp_median": 413.95,
-   "pp_price": 328.95,
-   "t": "2026-12-18T02:20:32.656107+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46217685541": {
    "ean": "5021290102842",
    "lista": "to_verify",
@@ -15725,7 +15705,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T02:20:26.386619+00:00",
+ "night_at": "2027-01-01T02:35:19.266848+00:00",
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
@@ -15734,5 +15714,5 @@
   "pvpr_inflado": 4,
   "sin_precio": 10
  },
- "updated": "2027-01-01T02:20:26.386619+00:00"
+ "updated": "2027-01-01T02:35:19.266848+00:00"
 }
