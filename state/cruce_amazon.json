@@ -4477,6 +4477,13 @@
     ]
    }
   },
+  "4895229116641": {
+   "a": "B096XZHK49",
+   "t": "2027-01-01T20:45:46.915359+00:00",
+   "title": "TAR3306/12 Philips Despertador Radio con Pantalla para la Cabecera, Radio Digital con Doble Alarma, Temporizador para Dormir y Función de Repetición, Negro con ",
+   "v": 3,
+   "via": "ean"
+  },
   "4895229117495": {
    "a": "B093HJMFDW",
    "t": "2026-11-16T21:45:41.113869+00:00",
@@ -4647,6 +4654,13 @@
    "title": "Panasonic ER-GC71 - Cortador de barba / cabello con 39 configuraciones de longitud, para hombres, peinado y cuidado para cabello y barba",
    "v": 3,
    "via": "ean"
+  },
+  "5025232919208": {
+   "a": "B0HXSGHT85",
+   "t": "2027-01-01T20:45:46.915359+00:00",
+   "title": "Clip-Tab EAH-A800 - Almohadillas de repuesto para auriculares, color negro",
+   "v": 3,
+   "via": "modelo"
   },
   "5025232931552": {
    "a": "B0BXMN8VN8",
@@ -10820,6 +10834,27 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45403212339": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "TAR3306/12 Philips Despertador Radio con Pantalla para la Cabecera, Radio Digital con Doble Alarma, Temporizador para Dormir y Función de Repetición, Negro con ",
+   "asin": "B096XZHK49",
+   "disponible": true,
+   "ean": "4895229116641",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Philips TAR3306/12 FM Corriente alterna Radio despertador",
+   "pista": "2294658 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 34,
+   "pp_median": 40.95,
+   "pp_price": 26.95,
+   "t": "2027-01-01T20:45:46.915359+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
+  },
   "45403212373": {
    "ean": "6932172702441",
    "lista": "candidates",
@@ -12866,6 +12901,26 @@
    "pp_median": 287.96,
    "pp_price": 241.95,
    "t": "2026-12-28T06:20:40.815542+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46239687243": {
+   "ahorro_vs_amazon": -1235,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 20.45,
+   "amz_title": "Clip-Tab EAH-A800 - Almohadillas de repuesto para auriculares, color negro",
+   "asin": "B0HXSGHT85",
+   "disponible": true,
+   "ean": "5025232919208",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "Amazon 20.45 frente a 272.95",
+   "name": "Panasonic Technics EAH-A800 Negro Diadema ANC Bluetooth 5.2 60h Auriculares inalámbricos",
+   "pp_drop": 20,
+   "pp_median": 340.95,
+   "pp_price": 272.95,
+   "t": "2027-01-01T20:45:46.915359+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -16182,12 +16237,12 @@
  },
  "night_at": "2027-01-01T06:50:26.917118+00:00",
  "resumen": {
-  "amazon_mas_barato": 13,
+  "amazon_mas_barato": 14,
   "dudoso": 0,
   "no_esta": 13,
   "oferta_real": 21,
   "pvpr_inflado": 1,
-  "sin_precio": 8
+  "sin_precio": 9
  },
- "updated": "2027-01-01T20:01:10.866677+00:00"
+ "updated": "2027-01-01T20:45:46.915359+00:00"
 }

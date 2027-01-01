@@ -18,7 +18,7 @@
   "Café y cápsulas": "2027-01-01T19:25:36.897479+00:00",
   "Camping y montaña": "2026-12-30T17:35:41.706887+00:00",
   "Cargadores y baterías": "2027-01-01T15:55:40.107116+00:00",
-  "Ciclismo": "2026-12-30T09:01:23.143192+00:00",
+  "Ciclismo": "2027-01-01T20:45:46.915359+00:00",
   "Climatización": "2026-12-26T10:31:29.157446+00:00",
   "Colchones y almohadas": "2026-12-23T13:15:52.827849+00:00",
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T20:41:03.503511+00:00",
+ "next_at": "2027-01-01T21:14:47.854404+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -2264,6 +2264,19 @@
    "s": "ambas",
    "t": "2026-12-22T14:01:55.649838+00:00",
    "title": "Gigabyte NVIDIA GeForce RTX 3060 WINDFORCE OC V2 Targeta gráfica - 12GB GDDR6, 192-bit, PCI-E 4.0, 1792MHz Core Clock, 2x DP 1.4, 2 x HDMI 2.1, NVIDIA Ampere - GV-N3060WF2OC-12GD",
+   "v": []
+  },
+  "B0BXRCKKYB": {
+   "c": "Ciclismo",
+   "d": 23,
+   "e": "🚴",
+   "img": "https://m.media-amazon.com/images/I/61le3RX6xSL._AC_UL320_.jpg",
+   "m": 1810,
+   "op": 18.99,
+   "p": 14.65,
+   "s": "ofertas",
+   "t": "2027-01-01T20:46:34.522823+00:00",
+   "title": "Glangeh Luz Bicicleta Ultrafina y Ligera, 4+6 Modos y Resistente IP65",
    "v": []
   },
   "B0BYFRBG53": {
@@ -5607,10 +5620,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B009JVOODA": {
    "t": "2027-01-01T18:55:56.739722+00:00",
@@ -5704,6 +5714,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 24
+  "n": 25
  }
 }
