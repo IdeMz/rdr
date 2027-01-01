@@ -73,7 +73,7 @@
   "Ropa de abrigo": "2026-12-31T19:15:48.864605+00:00",
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
-  "Seguridad del hogar": "2026-12-30T08:31:11.188259+00:00",
+  "Seguridad del hogar": "2027-01-01T10:26:56.608853+00:00",
   "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
   "Streaming y TV": "2026-12-31T08:01:28.792486+00:00",
   "Suplementos": "2026-12-28T15:31:07.172253+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T10:26:26.763320+00:00",
+ "next_at": "2027-01-01T10:54:56.765493+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -3996,6 +3996,19 @@
    "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
    "v": []
   },
+  "B0FNW67XCF": {
+   "c": "Seguridad del hogar",
+   "d": 24,
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/61fsx40JTBL._AC_UL320_.jpg",
+   "m": 1790,
+   "op": 24.99,
+   "p": 18.9,
+   "s": "ofertas",
+   "t": "2027-01-01T10:27:31.238218+00:00",
+   "title": "Safeliveo Detector de Monóxido de Carbono con Pantalla LCD,con Batería Reemplazable y botón de Prueba,Certificado EN 50291,Monitor Detector de CO Portátil para Hogar,Viajar y Caravanas -1 Pieza",
+   "v": []
+  },
   "B0FNWFJ8KK": {
    "c": "Aspiradoras",
    "d": 50,
@@ -5049,19 +5062,6 @@
    "title": "MONSGA Aspiradora Sin Cable, 50 000 Pa / 50 Min, Luz LED Verde",
    "v": []
   },
-  "B0HCZT6663": {
-   "c": "Fotografía",
-   "d": 37,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/71sfOAvvxkL._AC_UL320_.jpg",
-   "m": 1339,
-   "op": 99.99,
-   "p": 63.17,
-   "s": "ambas",
-   "t": "2026-12-18T10:01:44.216394+00:00",
-   "title": "Cámara Digital 4K 64 MP, Cámara Compacta con Autofoco y Zoom 16x Negro",
-   "v": []
-  },
   "B0HDCKNKJK": {
    "c": "Auriculares",
    "d": 40,
@@ -5642,10 +5642,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B00KYOVRLS": {
    "t": "2026-12-31T11:31:06.107542+00:00",
@@ -5719,6 +5716,18 @@
  "renew_day": "2027-01-01",
  "reserve": [
   {
+   "a": "B09XFGPTZY",
+   "c": "Seguridad del hogar",
+   "e": "🔐",
+   "img": "https://m.media-amazon.com/images/I/61LIHrlUY+L._AC_UL320_.jpg",
+   "n": 771,
+   "op": 79.95,
+   "p": 67.14,
+   "r": 4.2,
+   "t": "2027-01-01T10:26:56.608853+00:00",
+   "title": "Detector de humo II Bosch Smart Home con funcionamiento mediante aplicación compatible con Apple HomeKit"
+  },
+  {
    "a": "B08NWD93BX",
    "c": "Videojuegos",
    "e": "🎮",
@@ -5741,18 +5750,6 @@
    "r": 4.5,
    "t": "2027-01-01T07:41:04.811855+00:00",
    "title": "PNNP Paquete 2 Cajones Extraibles para Cocina: Ancho Ajustable (32-53cm)"
-  },
-  {
-   "a": "B07DYJK9D9",
-   "c": "Textil hogar",
-   "e": "🧺",
-   "img": "https://m.media-amazon.com/images/I/61B+zwaEYlL._AC_UL320_.jpg",
-   "n": 12800,
-   "op": 19.99,
-   "p": 14.65,
-   "r": 4.4,
-   "t": "2027-01-01T07:01:16.916665+00:00",
-   "title": "MIULEE Visillos Salon Rayas Blanco y Gris con Ojales Set 2 140x245 cm"
   }
  ],
  "store_skip": {
@@ -5772,6 +5769,6 @@
  },
  "x_copy": {
   "day": "2027-01-01",
-  "n": 5
+  "n": 6
  }
 }
