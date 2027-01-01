@@ -12921,26 +12921,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599140343": {
-   "ahorro_vs_amazon": 16,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 130.89,
-   "amz_title": "Dahua Monitor para juegos DHI-LM25-E231BN FHD de 24.5 pulgadas, Full HD 1080p, frecuencia de actualización de 165 Hz, tiempo de respuesta de 1 ms, juego ultrasu",
-   "asin": "B0FYPBBXFX",
-   "disponible": true,
-   "ean": "6939554961731",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "16 % por debajo del habitual en Amazon (130.89)",
-   "name": "Monitor gaming Dahua Technology 24,5 pulgadas 200Hz FHD IPS 0,5ms Negro LM25-E231BN",
-   "pp_drop": 33,
-   "pp_median": 163.96,
-   "pp_price": 109.95,
-   "t": "2026-12-18T04:50:45.383875+00:00",
-   "v": 3,
-   "veredicto": "oferta_real"
-  },
   "46599140346": {
    "ahorro_vs_amazon": 17,
    "amz_low30": null,
@@ -14371,26 +14351,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46599144135": {
-   "ahorro_vs_amazon": -25,
-   "amz_low30": 39.99,
-   "amz_median": null,
-   "amz_price": 39.99,
-   "amz_title": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros",
-   "asin": "B0B7X66NR5",
-   "disponible": true,
-   "ean": "5707119043595",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 39.99 frente a 49.95",
-   "name": "Auriculares Gaming SteelSeries Arctis Nova 1P con Micrófono Negro",
-   "pp_drop": 34,
-   "pp_median": 75.95,
-   "pp_price": 49.95,
-   "t": "2026-12-18T04:50:45.383875+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599144543": {
    "ahorro_vs_amazon": -14,
    "amz_low30": 139.99,
@@ -15616,7 +15576,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T04:50:29.383902+00:00",
+ "night_at": "2027-01-01T05:10:15.997227+00:00",
  "resumen": {
   "amazon_mas_barato": 8,
   "dudoso": 0,
@@ -15625,5 +15585,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 3
  },
- "updated": "2027-01-01T04:50:29.383902+00:00"
+ "updated": "2027-01-01T05:10:15.997227+00:00"
 }
