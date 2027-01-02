@@ -25,7 +25,7 @@
   "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
   "Cuidado del cabello": "2027-01-01T17:20:49.849386+00:00",
   "Cuidado del coche": "2027-01-02T10:30:59.921083+00:00",
-  "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
+  "Cámaras de seguridad": "2027-01-02T12:35:39.098143+00:00",
   "Decoración navideña": "2027-01-01T16:51:08.634910+00:00",
   "Deportes de equipo": "2027-01-02T12:05:34.565846+00:00",
   "Despensa": "2027-01-01T18:55:56.739722+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T12:34:04.038248+00:00",
+ "next_at": "2027-01-02T13:02:40.406017+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2834,19 +2834,6 @@
    "title": "SHOKZ OpenRun Auriculares Conducción Ósea Open-Ear Bluetooth 5.1,IP67,Negro",
    "v": []
   },
-  "B0CYT2KL98": {
-   "c": "Almacenamiento",
-   "d": 27,
-   "e": "💾",
-   "img": "https://m.media-amazon.com/images/I/51IK3JxkaQL._AC_UY218_.jpg",
-   "m": 1377,
-   "op": 14.99,
-   "p": 10.99,
-   "s": "ofertas",
-   "t": "2026-12-19T12:32:57.049482+00:00",
-   "title": "2 Pack Tarjeta De Memoria 8GB con Adaptador SD, Tarjeta De Memoria De Alta Velocidad, UHS-I C10 A1, Tarjeta TF para Tablet/Móvil/Fotocámara/Audio del Coche/Consola De Juegos (TF162 8GB)",
-   "v": []
-  },
   "B0CZHN4KKF": {
    "c": "Relojes",
    "d": 40,
@@ -3158,6 +3145,19 @@
    "s": "ambas",
    "t": "2026-12-21T14:01:44.942678+00:00",
    "title": "Reloj Inteligente Hombre Mujer, 126+Deportes Smartwatch HD de 1,47\" con Notificaciones Bluetooth, Podómetro, Monitor de Sueño, Monitor de Frecuencia Cardíaca, SpO2, Impermeable IP68 para Android/iOS",
+   "v": []
+  },
+  "B0DK5FH9L8": {
+   "c": "Cámaras de seguridad",
+   "d": 38,
+   "e": "📹",
+   "img": "https://m.media-amazon.com/images/I/61hy6ClVFEL._AC_UY218_.jpg",
+   "m": 1825,
+   "op": 99.99,
+   "p": 62.0,
+   "s": "ofertas",
+   "t": "2027-01-02T12:36:39.865876+00:00",
+   "title": "Anker eufy E30 Camara vigilancia WiFi Exterior, Solar 2K, 360°,Solo",
    "v": []
   },
   "B0DKTD7C8N": {
@@ -5721,6 +5721,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 10
+  "n": 11
  }
 }

@@ -6786,6 +6786,26 @@
    "v": 3,
    "via": "ean"
   },
+  "6971331261962": {
+   "a": "",
+   "t": "2027-01-02T12:35:39.098143+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "FiiO M21 Android 13 Reproductor de música portátil MP3 Snapdragon 680 4* CS43198 DAC Chips de Audio ",
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "Reproductor de música Hi-Res HiBy R4 con DAC ES90182CM, 525mW de Potencia, MQA 16x, Android 12, Pant"
+    ],
+    "nombre": [
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "HiBy R6 Pro Max Reproductor de Música Portátil HD Sin Pérdida (Negro)",
+     "Reproductor de música Hi-Res HiBy R4 con DAC ES90182CM, 525mW de Potencia, MQA 16x, Android 12, Pant"
+    ]
+   }
+  },
   "6971331262471": {
    "a": "",
    "t": "2027-01-01T21:45:45.654831+00:00",
@@ -10786,6 +10806,33 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
+  "44798925556": {
+   "ean": "6971331261962",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Hiby R6 III (Gen 3) 2025 Negro con Dac Cs43198 Android 12 Bluetooth 5.0 64GB 11h Reproductor de audio digital Hi-Res",
+   "pp_drop": 16,
+   "pp_median": 486.95,
+   "pp_price": 407.95,
+   "t": "2027-01-02T12:35:39.098143+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "FiiO M21 Android 13 Reproductor de música portátil MP3 Snapdragon 680 4* CS43198 DAC Chips de Audio ",
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "Reproductor de música Hi-Res HiBy R4 con DAC ES90182CM, 525mW de Potencia, MQA 16x, Android 12, Pant"
+    ],
+    "nombre": [
+     "Reproductor DAP HiBy R6III 2025 de audio de alta resolución con amplificador de Clase A&AB/Android 1",
+     "HiBy R6 Pro Max Reproductor de Música Portátil HD Sin Pérdida (Negro)",
+     "Reproductor de música Hi-Res HiBy R4 con DAC ES90182CM, 525mW de Potencia, MQA 16x, Android 12, Pant"
+    ]
+   }
+  },
   "44798925662": {
    "ean": "9120124825493",
    "lista": "candidates",
@@ -12542,11 +12589,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Marshall Stanmore IV Latón Negro 110W Auracast Altavoz Bluetooth 5.3",
-   "pista": "1643408 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1656844 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 16,
    "pp_median": 397.94,
    "pp_price": 334.95,
-   "t": "2027-01-02T03:35:29.723036+00:00",
+   "t": "2027-01-02T12:35:39.098143+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -16773,10 +16820,10 @@
  "resumen": {
   "amazon_mas_barato": 20,
   "dudoso": 0,
-  "no_esta": 20,
+  "no_esta": 21,
   "oferta_real": 23,
   "pvpr_inflado": 3,
   "sin_precio": 8
  },
- "updated": "2027-01-02T12:05:34.565846+00:00"
+ "updated": "2027-01-02T12:35:39.098143+00:00"
 }
