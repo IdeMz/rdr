@@ -30,7 +30,7 @@
   "Deportes de equipo": "2027-01-02T12:05:34.565846+00:00",
   "Despensa": "2027-01-01T18:55:56.739722+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
-  "Droguería": "2026-12-31T13:31:08.575585+00:00",
+  "Droguería": "2027-01-02T15:11:01.884794+00:00",
   "Drones": "2027-01-01T14:55:52.695069+00:00",
   "Fitness en casa": "2027-01-01T17:51:06.791411+00:00",
   "Fotografía": "2027-01-02T09:01:16.638282+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T15:09:55.093773+00:00",
+ "next_at": "2027-01-02T15:37:22.146087+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -764,19 +764,6 @@
    "s": "busqueda",
    "t": "2026-12-23T17:16:53.465229+00:00",
    "title": "Amazon Basics Perchas de Terciopelo para Trajes - Paquete de 50, Marfil",
-   "v": []
-  },
-  "B01MYEY0LH": {
-   "c": "Suplementos",
-   "d": 30,
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/61YYeb+aAxL._AC_UL320_.jpg",
-   "m": 1382,
-   "op": 19.9,
-   "p": 13.93,
-   "s": "ofertas",
-   "t": "2026-12-19T14:53:03.410601+00:00",
-   "title": "ESN Vitamin Stack, cápsulas multivitamínicas, 120 unidades",
    "v": []
   },
   "B01N5QG0TE": {
@@ -3797,17 +3784,17 @@
    "title": "2 Unidades Lámparas de Mesa de Metal para Interior y Exterior",
    "v": []
   },
-  "B0FFLX6PLH": {
-   "c": "Decoración navideña",
-   "d": 50,
-   "e": "🎄",
-   "img": "https://m.media-amazon.com/images/I/81T6JuYbF5L._AC_UL320_.jpg",
-   "m": 1381,
-   "op": 19.99,
-   "p": 9.99,
-   "s": "busqueda",
-   "t": "2026-12-19T14:49:03.946821+00:00",
-   "title": "Luces Arbol Navidad, 400 LED Impermeables 2Mx16 Hilos, 8 Modos con Temporizador, Luces Navidad Árbol para Decoración Navideña de Interior y Exterior, Blanco Cálido",
+  "B0FDQTCFXY": {
+   "c": "Droguería",
+   "d": 35,
+   "e": "🧴",
+   "img": "https://m.media-amazon.com/images/I/71t1mQrL1IL._AC_UL320_.jpg",
+   "m": 1831,
+   "op": 8.49,
+   "p": 5.52,
+   "s": "ambas",
+   "t": "2027-01-02T15:11:26.798066+00:00",
+   "title": "Lenor Aire Fresco Suavizante Para Ropa Frescor Alpino, 76 Lavados, 1.064L",
    "v": []
   },
   "B0FGQDP7BV": {
@@ -5746,6 +5733,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 15
+  "n": 16
  }
 }
