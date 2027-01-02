@@ -9012,6 +9012,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8437025767144": {
+   "a": "B0C8238XNZ",
+   "t": "2027-01-02T14:40:45.446996+00:00",
+   "title": "VULKKANO S4 Soporte para Altavoces, Compatible con Vulkkano A4 y A4 ARC, Soporte de Escritorio",
+   "v": 3,
+   "via": "ean"
+  },
   "8437025767908": {
    "a": "B0FKHLK43H",
    "t": "2026-11-16T22:05:20.966983+00:00",
@@ -12573,6 +12580,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46034945837": {
+   "ahorro_vs_amazon": 13,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 29.99,
+   "amz_title": "VULKKANO S4 Soporte para Altavoces, Compatible con Vulkkano A4 y A4 ARC, Soporte de Escritorio",
+   "asin": "B0C8238XNZ",
+   "disponible": true,
+   "ean": "8437025767144",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "13 % por debajo del habitual en Amazon (29.99)",
+   "name": "VULKKANO S4 Negro - Soporte para altavoces",
+   "pp_drop": 28,
+   "pp_median": 35.95,
+   "pp_price": 25.95,
+   "t": "2027-01-02T14:40:45.446996+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
   "46071185319": {
    "ean": "4548736155756",
    "lista": "candidates",
@@ -15250,11 +15277,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Microsoft Surface Pro 11 Copilot+ PC Snapdragon X Elite 13 pulgadas 16GB/512GB Arena PixelSense Flow 120Hz",
-   "pista": "1850046 bytes; 12 a-price; caja de precio; disponibilidad: No disponible.",
+   "pista": "1860394 bytes; 6 a-price; caja de precio; disponibilidad: No disponible.",
    "pp_drop": 13,
    "pp_median": 1259.95,
    "pp_price": 1099.95,
-   "t": "2026-12-31T18:01:15.524962+00:00",
+   "t": "2027-01-02T14:40:45.446996+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -16903,9 +16930,9 @@
   "amazon_mas_barato": 21,
   "dudoso": 0,
   "no_esta": 23,
-  "oferta_real": 22,
+  "oferta_real": 23,
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2027-01-02T14:11:08.460303+00:00"
+ "updated": "2027-01-02T14:40:45.446996+00:00"
 }

@@ -69,7 +69,7 @@
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
   "Redes y wifi": "2027-01-02T08:01:09.765245+00:00",
   "Relojes": "2027-01-01T12:10:51.844819+00:00",
-  "Robots de cocina": "2026-12-31T11:01:38.643870+00:00",
+  "Robots de cocina": "2027-01-02T14:40:45.446996+00:00",
   "Ropa de abrigo": "2026-12-31T19:15:48.864605+00:00",
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T14:37:22.528134+00:00",
+ "next_at": "2027-01-02T15:09:55.093773+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1727,6 +1727,19 @@
    "s": "busqueda",
    "t": "2026-12-25T14:37:44.533322+00:00",
    "title": "Philips Lumea serie 8000, dispositivo de depilación IPL, alternativa de depilación láser, tecnología SenseIQ, 4 accesorios para el cuerpo, la cara, la zona del bikini y las axilas, modelo BRI948/00",
+   "v": []
+  },
+  "B099273CX3": {
+   "c": "Robots de cocina",
+   "d": 19,
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/615JTgD8dpL._AC_UY218_.jpg",
+   "m": 1830,
+   "op": 82.99,
+   "p": 67.6,
+   "s": "ofertas",
+   "t": "2027-01-02T14:42:50.592535+00:00",
+   "title": "Klarstein Batidora Amasadora con Bol, 5L para Hornear, Robot Cocina, Amasadora Reposteria 1300W, Gancho y Bol para Mezclar, Electrodomesticos Cocina Varillas Rotación Planetaria con 6 Velocidades",
    "v": []
   },
   "B09B2S8WKD": {
@@ -5682,6 +5695,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B0DJGXF15S",
+   "c": "Robots de cocina",
+   "e": "🥣",
+   "img": "https://m.media-amazon.com/images/I/61DNDfkEBdL._AC_UY218_.jpg",
+   "n": 350,
+   "op": 94.99,
+   "p": 72.99,
+   "r": 4.4,
+   "t": "2027-01-02T14:40:45.446996+00:00",
+   "title": "Moulinex PerfectMix Essential, Batidora de alta velocidad de 1200 W"
+  },
+  {
    "a": "B0DPXPRBYJ",
    "c": "Iluminación",
    "e": "🪔",
@@ -5704,18 +5729,6 @@
    "r": 4.3,
    "t": "2027-01-02T13:40:43.391425+00:00",
    "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-A1820SI, Azul"
-  },
-  {
-   "a": "B0CXDR7B7G",
-   "c": "Juegos de mesa",
-   "e": "🎲",
-   "img": "https://m.media-amazon.com/images/I/71npMU9hXOL._AC_UL320_.jpg",
-   "n": 322,
-   "op": 11.99,
-   "p": 8.19,
-   "r": 4.6,
-   "t": "2027-01-02T11:35:41.277508+00:00",
-   "title": "Asmodee Abalone GO, Juego de Estrategia Abstracta y Táctica"
   }
  ],
  "store_skip": {
@@ -5733,6 +5746,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 14
+  "n": 15
  }
 }
