@@ -9,7 +9,7 @@
   "Aspiradoras": "2027-01-02T16:05:38.701228+00:00",
   "Audio y hi-fi": "2027-01-01T20:01:10.866677+00:00",
   "Auriculares": "2026-12-31T08:31:09.304318+00:00",
-  "Barras de sonido": "2026-12-31T18:31:07.229482+00:00",
+  "Barras de sonido": "2027-01-02T19:45:43.233301+00:00",
   "Baño": "2027-01-02T17:01:13.782732+00:00",
   "Bebé": "2026-12-31T07:31:07.636181+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T19:40:59.085550+00:00",
+ "next_at": "2027-01-02T20:10:49.308556+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -2797,6 +2797,19 @@
    "s": "ofertas",
    "t": "2026-12-28T16:02:08.086479+00:00",
    "title": "Reloj Digital Infantil para Niños y Niñas 5-16 Años con Alarma",
+   "v": []
+  },
+  "B0D185RQ18": {
+   "c": "Barras de sonido",
+   "d": 20,
+   "e": "🎶",
+   "img": "https://m.media-amazon.com/images/I/51xvPqAQGEL._AC_UY218_.jpg",
+   "m": 1839,
+   "op": 899.0,
+   "p": 718.99,
+   "s": "ofertas",
+   "t": "2027-01-02T19:46:51.111772+00:00",
+   "title": "Sony BRAVIA Theatre Bar 9 – Barra de Sonido TV, Dolby Atmos®, 13 Altavoces, Wi-Fi®, Bluetooth®, 360 Spatial Sound Mapping, Modelo 2024",
    "v": []
   },
   "B0D319Q42S": {
@@ -5611,10 +5624,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 1,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000EEJ8CS": {
    "t": "2027-01-02T12:05:34.565846+00:00",
@@ -5712,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 23
+  "n": 24
  }
 }
