@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T15:37:22.146087+00:00",
+ "next_at": "2027-01-02T15:50:44.650885+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -1467,19 +1467,6 @@
    "s": "busqueda",
    "t": "2026-12-23T10:06:22.965744+00:00",
    "title": "Patriot Memory Tarjeta de Memoria Flash MicroSD de la Serie LX de 64GB - PSF64GMDC10",
-   "v": []
-  },
-  "B08L5TWL9D": {
-   "c": "Seguridad del hogar",
-   "d": 36,
-   "e": "🔐",
-   "img": "https://m.media-amazon.com/images/I/51Ywbn43sdL._AC_UL320_.jpg",
-   "m": 1383,
-   "op": 249.99,
-   "p": 159.99,
-   "s": "ambas",
-   "t": "2026-12-19T15:22:14.398907+00:00",
-   "title": "Ring Alarm Kit S | Alarma para el hogar, Vigilancia asistida opcional, Sin permanencia, Compatible con Alexa",
    "v": []
   },
   "B08L7CXSYN": {
@@ -5616,7 +5603,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000EEJ8CS": {
    "t": "2027-01-02T12:05:34.565846+00:00",
