@@ -9092,6 +9092,19 @@
    "title": "Trust Gaming GXT 867 Acira 60% Teclado Mecánico Alemán QWERTZ Layout, Iluminación RGB, Teclas Dobles, USB Mini Portátil Programable Pequeño Teclado Gaming 60% P",
    "via": "nombre"
   },
+  "8713439249705": {
+   "a": "",
+   "t": "2027-01-02T02:50:33.230954+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "GXTrust Cetic Altavoz Bluetooth 2.0 Iluminación RGB, 18W (10W RMS), Negro"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
+  },
   "8713439713633": {
    "a": "B0DTJ9RKKL",
    "t": "2026-12-28T05:50:31.631076+00:00",
@@ -11089,11 +11102,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Philips TAR3306/12 FM Corriente alterna Radio despertador",
-   "pista": "2294658 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2300149 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 40.95,
    "pp_price": 26.95,
-   "t": "2027-01-01T20:45:46.915359+00:00",
+   "t": "2027-01-02T02:50:33.230954+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11369,11 +11382,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Vulkkano TD20 Marrón Belt Drive tracción por correa 33/45 rpm Tocadiscos",
-   "pista": "1882590 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1883292 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 22,
    "pp_median": 248.95,
    "pp_price": 192.95,
-   "t": "2027-01-01T18:55:56.739722+00:00",
+   "t": "2027-01-02T02:50:33.230954+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -13250,6 +13263,26 @@
    "t": "2026-12-30T04:35:24.657007+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46247660881": {
+   "ean": "8713439249705",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Trust GXT 612 Cetic 18W PMPO Batería integrada Bluetooth + Jack 3,5mm Altavoces PC",
+   "pp_drop": 28,
+   "pp_median": 42.96,
+   "pp_price": 30.95,
+   "t": "2027-01-02T02:50:33.230954+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "GXTrust Cetic Altavoz Bluetooth 2.0 Iluminación RGB, 18W (10W RMS), Negro"
+    ],
+    "nombre": [
+     "(sin resultados)"
+    ]
+   }
   },
   "46247660893": {
    "ahorro_vs_amazon": 0,
@@ -16538,14 +16571,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T02:35:19.668492+00:00",
+ "night_at": "2027-01-02T02:50:33.230954+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 15,
+  "no_esta": 16,
   "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-02T02:35:19.668492+00:00"
+ "updated": "2027-01-02T02:50:33.230954+00:00"
 }
