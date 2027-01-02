@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T16:31:39.325629+00:00",
+ "next_at": "2027-01-02T17:00:58.497519+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -1341,19 +1341,6 @@
    "s": "busqueda",
    "t": "2027-01-01T19:26:58.763606+00:00",
    "title": "Kneipp Infusión Buenas Noches Forte, 20 bolsitas",
-   "v": []
-  },
-  "B084DB643R": {
-   "c": "Gafas de sol",
-   "d": 25,
-   "e": "🕶️",
-   "img": "https://m.media-amazon.com/images/I/51O3xr5GO4L._AC_UL320_.jpg",
-   "m": 1385,
-   "op": 29.17,
-   "p": 21.88,
-   "s": "ofertas",
-   "t": "2026-12-19T16:21:24.719166+00:00",
-   "title": "Pld 4089/F/S Sunglasses Mujer (Pack de 1)",
    "v": []
   },
   "B0851CG5MW": {
@@ -5321,6 +5308,21 @@
    "u": "https://s.click.aliexpress.com/e/_c44B8yf6",
    "v": []
   },
+  "ae:1005007602686130": {
+   "auto": true,
+   "c": "",
+   "d": 19,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/Ed96e2f395ae045dda95eb7582320d175z.jpg",
+   "m": 1833,
+   "op": 22.79,
+   "p": 18.46,
+   "st": "ALIEXPRESS",
+   "t": "2027-01-02T16:35:35.479814+00:00",
+   "title": "Perfume Lattafa Yara Rosa - Fragancia Dulce Oriental para Mujer, Notas de Vainilla, Almizcle y Sándalo, 100 ml Eau de Parfum",
+   "u": "https://s.click.aliexpress.com/e/_c34Pp90C",
+   "v": []
+  },
   "ae:1005007857021904": {
    "auto": true,
    "c": "",
@@ -5707,10 +5709,11 @@
  ],
  "store_skip": {
   "pp:37600254899": "2027-01-02T13:10:46.083651+00:00",
+  "pp:37877432550": "2027-01-02T16:35:35.479814+00:00",
   "pp:40295136947": "2027-01-02T13:10:46.083651+00:00",
-  "pp:45948306677": "2027-01-01T13:55:34.082990+00:00",
   "pp:45956992247": "2027-01-02T13:10:46.083651+00:00",
-  "pp:46599140818": "2027-01-01T13:55:34.082990+00:00"
+  "pp:46034945832": "2027-01-02T16:35:35.479814+00:00",
+  "pp:46599138904": "2027-01-02T16:35:35.479814+00:00"
  },
  "summary_day": "2027-01-01",
  "tg_offset": 511048381,
@@ -5720,6 +5723,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 17
+  "n": 18
  }
 }
