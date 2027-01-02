@@ -253,6 +253,21 @@
    "v": 3,
    "via": "ean"
   },
+  "0195697091445": {
+   "a": "",
+   "t": "2027-01-02T14:11:08.460303+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "SSD HPZ 2TB OPAL2 TLC M.2 INT"
+    ],
+    "nombre": [
+     "Kioxia Exceria Basic 2 Tb (pcie 4.0 X4, M.2 2280) (lsf10z002tg8)",
+     "SAMSUNG 990 EVO Plus 2TB hasta 7,250 MB/s PCIe 4.0 x4/ 5.0 x2 NVMe M.2(2280) Disco Duro Interno (SSD",
+     "SANDISK Optimus GX 7100 SSD NVMe 2 TB, lectura hasta 7250 MB/s"
+    ]
+   }
+  },
   "0195892018278": {
    "a": "B09S2B2QX2",
    "t": "2026-11-22T19:30:51.638631+00:00",
@@ -6123,6 +6138,13 @@
    "title": "XGIMI Halo+ GTV Proyector Portátil 1080P, Google TV con Licencia Netflix, 700 Lúmenes ISO, 2 x 5W Altavoces Harman Kardon, ISA, Wi-Fi, Pantalla de 200”, Batería",
    "v": 3,
    "via": "nombre"
+  },
+  "6935670507105": {
+   "a": "B0DY1LHNZW",
+   "t": "2027-01-02T14:11:08.460303+00:00",
+   "title": "XGIMI Pantalla de Proyector Portátil Exterior 70\" para Largo Alcance",
+   "v": 3,
+   "via": "ean"
   },
   "6935670509369": {
    "a": "B0FMXY4ZKG",
@@ -14044,6 +14066,26 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
+  "46599140129": {
+   "ahorro_vs_amazon": -23,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 99.0,
+   "amz_title": "XGIMI Pantalla de Proyector Portátil Exterior 70\" para Largo Alcance",
+   "asin": "B0DY1LHNZW",
+   "disponible": true,
+   "ean": "6935670507105",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 99.00 frente a 121.96",
+   "name": "Pantalla de proyección XGIMI P168S Aluminio",
+   "pp_drop": 19,
+   "pp_median": 150.95,
+   "pp_price": 121.96,
+   "t": "2027-01-02T14:11:08.460303+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "46599140306": {
    "ahorro_vs_amazon": -2,
    "amz_low30": null,
@@ -14496,6 +14538,28 @@
      "Tapo C210 - Cámara de Vigilancia WiFi Interior 360º, 2K 3MP, Detección IA",
      "Tapo C210P2 - Cámara de Vigilancia WiFi Interior 360º, 2K 3MP, Detección IA",
      "GNCC 2.4/5GHz Cámara Vigilancia WiFi Interior 2K 3MP Visión Nocturna 4 Pack"
+    ]
+   }
+  },
+  "46599141446": {
+   "ean": "0195697091445",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "SSD HP Z Turbo Drive M.2 2TB TLC para Z8 G4 NVMe PCIe",
+   "pp_drop": 13,
+   "pp_median": 1340.95,
+   "pp_price": 1161.95,
+   "t": "2027-01-02T14:11:08.460303+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "SSD HPZ 2TB OPAL2 TLC M.2 INT"
+    ],
+    "nombre": [
+     "Kioxia Exceria Basic 2 Tb (pcie 4.0 X4, M.2 2280) (lsf10z002tg8)",
+     "SAMSUNG 990 EVO Plus 2TB hasta 7,250 MB/s PCIe 4.0 x4/ 5.0 x2 NVMe M.2(2280) Disco Duro Interno (SSD",
+     "SANDISK Optimus GX 7100 SSD NVMe 2 TB, lectura hasta 7250 MB/s"
     ]
    }
   },
@@ -16836,12 +16900,12 @@
  },
  "night_at": "2027-01-02T06:50:22.836426+00:00",
  "resumen": {
-  "amazon_mas_barato": 20,
+  "amazon_mas_barato": 21,
   "dudoso": 0,
-  "no_esta": 22,
+  "no_esta": 23,
   "oferta_real": 22,
   "pvpr_inflado": 3,
   "sin_precio": 9
  },
- "updated": "2027-01-02T13:40:43.391425+00:00"
+ "updated": "2027-01-02T14:11:08.460303+00:00"
 }
