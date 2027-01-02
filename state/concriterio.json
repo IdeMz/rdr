@@ -27,7 +27,7 @@
   "Cuidado del coche": "2027-01-02T10:30:59.921083+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2027-01-01T16:51:08.634910+00:00",
-  "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
+  "Deportes de equipo": "2027-01-02T12:05:34.565846+00:00",
   "Despensa": "2027-01-01T18:55:56.739722+00:00",
   "Domótica": "2026-12-30T18:35:39.386014+00:00",
   "Droguería": "2026-12-31T13:31:08.575585+00:00",
@@ -43,7 +43,7 @@
   "Higiene personal": "2027-01-01T10:55:35.909980+00:00",
   "Iluminación": "2026-12-29T14:35:47.199877+00:00",
   "Impresoras": "2027-01-01T21:15:47.372655+00:00",
-  "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
+  "Instrumentos musicales": "2027-01-02T12:05:34.565846+00:00",
   "Jardín": "2027-01-01T14:25:34.611775+00:00",
   "Juegos de mesa": "2027-01-02T11:35:41.277508+00:00",
   "Juguetes": "2026-12-31T16:50:48.662433+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T12:02:37.946644+00:00",
+ "next_at": "2027-01-02T12:34:04.038248+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -3641,6 +3641,19 @@
    "title": "Amazon Alexa Tablet 11 (novedad), 8 GB de RAM, 64 GB, Grafito | Pantalla 2,5K de 11″, Batería para todo el día, Con Google Play, Diseñada para Alexa+",
    "v": []
   },
+  "B0F63SFMPP": {
+   "c": "Deportes de equipo",
+   "d": 30,
+   "e": "⚽",
+   "img": "https://m.media-amazon.com/images/I/51KhBiuQtiL._AC_UL320_.jpg",
+   "m": 1824,
+   "op": 49.95,
+   "p": 34.99,
+   "s": "busqueda",
+   "t": "2027-01-02T12:06:29.645515+00:00",
+   "title": "Attacanto II FG/AG Zapatillas de fútbolHombre",
+   "v": []
+  },
   "B0F6LKKVQQ": {
    "c": "Fitness en casa",
    "d": 41,
@@ -5592,6 +5605,10 @@
  },
  "problem": {},
  "rejected": {
+  "B000EEJ8CS": {
+   "t": "2027-01-02T12:05:34.565846+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B009JVOODA": {
    "t": "2027-01-01T18:55:56.739722+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5630,6 +5647,14 @@
   },
   "B0DY1P85GK": {
    "t": "2027-01-02T11:01:29.018002+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0F34F9F5V": {
+   "t": "2027-01-02T12:05:34.565846+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0FWG5BGLY": {
+   "t": "2027-01-02T12:05:34.565846+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GY4QKF99": {
@@ -5696,6 +5721,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 9
+  "n": 10
  }
 }
