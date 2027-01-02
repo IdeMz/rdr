@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T13:09:18.030520+00:00",
+ "next_at": "2027-01-02T13:35:49.555266+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -257,19 +257,6 @@
    "s": "ofertas",
    "t": "2026-12-23T07:01:56.861907+00:00",
    "title": "Hot Wheels Pack de 50 vehículos a escala 1:64 (modelos surtidos)",
-   "v": []
-  },
-  "B004VRO3DI": {
-   "c": "Herramientas",
-   "d": 25,
-   "e": "🔧",
-   "img": "https://m.media-amazon.com/images/I/710KOsrGAyL._AC_UL320_.jpg",
-   "m": 1378,
-   "op": 27.86,
-   "p": 20.89,
-   "s": "ofertas",
-   "t": "2026-12-19T13:02:14.636154+00:00",
-   "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
    "v": []
   },
   "B0071IK9CI": {
@@ -5345,6 +5332,21 @@
    "u": "https://s.click.aliexpress.com/e/_c3AtEucY",
    "v": []
   },
+  "ae:1005010228901242": {
+   "auto": true,
+   "c": "",
+   "d": 33,
+   "e": "",
+   "img": "https://ae-pic-a1.aliexpress-media.com/kf/S97a2b5336e4c4ba3a9a181c0018cdcefB.jpg",
+   "m": 1827,
+   "op": 21.78,
+   "p": 14.59,
+   "st": "ALIEXPRESS",
+   "t": "2027-01-02T13:10:46.083651+00:00",
+   "title": "Nuevo control remoto Bluetooth con teclado y doble botón para voltear páginas de libros electrónicos en tabletas y teléfonos móviles deslizar y ver videos corto",
+   "u": "https://s.click.aliexpress.com/e/_c2Rkvgs8",
+   "v": []
+  },
   "ae:1005011781311561": {
    "auto": true,
    "c": "",
@@ -5719,11 +5721,10 @@
   }
  ],
  "store_skip": {
-  "pp:37600254899": "2027-01-01T10:01:17.444873+00:00",
-  "pp:45403205397": "2026-12-31T17:20:47.853503+00:00",
+  "pp:37600254899": "2027-01-02T13:10:46.083651+00:00",
+  "pp:40295136947": "2027-01-02T13:10:46.083651+00:00",
   "pp:45948306677": "2027-01-01T13:55:34.082990+00:00",
-  "pp:45956992247": "2027-01-01T10:01:17.444873+00:00",
-  "pp:46256205894": "2026-12-31T17:20:47.853503+00:00",
+  "pp:45956992247": "2027-01-02T13:10:46.083651+00:00",
   "pp:46599140818": "2027-01-01T13:55:34.082990+00:00"
  },
  "summary_day": "2027-01-01",
@@ -5734,6 +5735,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 11
+  "n": 12
  }
 }
