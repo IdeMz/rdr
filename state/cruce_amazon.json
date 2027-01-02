@@ -4709,6 +4709,13 @@
    "title": "Proyector Panasonic PT-LMZ420 4200 LM",
    "via": "ean"
   },
+  "5025232944194": {
+   "a": "B0C7CPYJS6",
+   "t": "2027-01-02T00:05:42.945541+00:00",
+   "title": "Technics EAH-AZ40M2ES Auriculares Inalámbricos con Cancelación De Ruido, Bluetooth Multipunto 3 Dispositivos, Cómodos Intraurales, Micrófono Integrado, Ajuste p",
+   "v": 3,
+   "via": "ean"
+  },
   "5025232962808": {
    "a": "B0DDY3VPPT",
    "t": "2026-12-11T17:31:02.574003+00:00",
@@ -9940,11 +9947,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Logitech H820e Negro Diadema Auriculares inalámbricos",
-   "pista": "2150244 bytes; 16 a-price; caja de precio; sin vendedor destacado",
+   "pista": "2164333 bytes; 16 a-price; caja de precio; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 209.95,
    "pp_price": 157.95,
-   "t": "2027-01-01T17:20:49.849386+00:00",
+   "t": "2027-01-02T00:05:42.945541+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11790,7 +11797,7 @@
    "pp_drop": 18,
    "pp_median": 333.95,
    "pp_price": 272.95,
-   "t": "2026-12-30T06:35:26.335358+00:00",
+   "t": "2027-01-02T00:05:42.945541+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -13121,6 +13128,26 @@
    "t": "2026-12-24T03:20:34.756410+00:00",
    "v": 3,
    "veredicto": "sin_precio"
+  },
+  "46239687585": {
+   "ahorro_vs_amazon": -9,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 117.56,
+   "amz_title": "Technics EAH-AZ40M2ES Auriculares Inalámbricos con Cancelación De Ruido, Bluetooth Multipunto 3 Dispositivos, Cómodos Intraurales, Micrófono Integrado, Ajuste p",
+   "asin": "B0C7CPYJS6",
+   "disponible": true,
+   "ean": "5025232944194",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 117.56 frente a 127.95",
+   "name": "Panasonic Technics EAH-AZ40M2 Plata TWS ANC Bluetooth 5.3 24h IPX4 Auriculares inalámbricos",
+   "pp_drop": 21,
+   "pp_median": 162.95,
+   "pp_price": 127.95,
+   "t": "2027-01-02T00:05:42.945541+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "46247660815": {
    "ean": "6975532171228",
@@ -16472,14 +16499,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-01T23:50:23.052454+00:00",
+ "night_at": "2027-01-02T00:05:42.945541+00:00",
  "resumen": {
-  "amazon_mas_barato": 16,
+  "amazon_mas_barato": 17,
   "dudoso": 0,
   "no_esta": 15,
   "oferta_real": 26,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-01T23:50:23.052454+00:00"
+ "updated": "2027-01-02T00:05:42.945541+00:00"
 }
