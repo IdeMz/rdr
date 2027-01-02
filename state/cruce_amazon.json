@@ -13419,26 +13419,6 @@
     ]
    }
   },
-  "46247662259": {
-   "ahorro_vs_amazon": -13,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 95.99,
-   "amz_title": "JBL Live 680NC, Auriculares Supraaurales Inalámbricos con Bluetooth, Azul",
-   "asin": "B0GLPKD7KL",
-   "disponible": true,
-   "ean": "1200130033193",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 95.99 frente a 107.99",
-   "name": "JBL Live 680NC Azul Diadema ANC Bluetooth 6.0 80h Auriculares inalámbricos",
-   "pp_drop": 28,
-   "pp_median": 149.0,
-   "pp_price": 107.99,
-   "t": "2026-12-19T05:10:38.989700+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46247662345": {
    "ahorro_vs_amazon": 0,
    "amz_low30": null,
@@ -16576,7 +16556,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T05:10:24.066514+00:00",
+ "night_at": "2027-01-02T05:33:04.188065+00:00",
  "resumen": {
   "amazon_mas_barato": 17,
   "dudoso": 0,
@@ -16585,5 +16565,5 @@
   "pvpr_inflado": 1,
   "sin_precio": 8
  },
- "updated": "2027-01-02T05:10:24.066514+00:00"
+ "updated": "2027-01-02T05:33:04.188065+00:00"
 }
