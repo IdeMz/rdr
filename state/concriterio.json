@@ -33,7 +33,7 @@
   "Droguería": "2026-12-31T13:31:08.575585+00:00",
   "Drones": "2027-01-01T14:55:52.695069+00:00",
   "Fitness en casa": "2027-01-01T17:51:06.791411+00:00",
-  "Fotografía": "2026-12-31T09:01:15.710218+00:00",
+  "Fotografía": "2027-01-02T09:01:16.638282+00:00",
   "Freidoras de aire": "2026-12-28T17:31:11.758944+00:00",
   "Gafas de sol": "2026-12-31T21:31:02.334359+00:00",
   "Gaming": "2026-12-30T17:05:40.738753+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T08:55:48.737318+00:00",
+ "next_at": "2027-01-02T09:28:57.863160+00:00",
  "offer": {
   "a": "B0BFV8D1FS",
   "m": 2170,
@@ -5127,6 +5127,19 @@
    "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Allwinner A537, Widevine L1",
    "v": []
   },
+  "B0HK7C27HC": {
+   "c": "Fotografía",
+   "d": 20,
+   "e": "📷",
+   "img": "https://m.media-amazon.com/images/I/61158AdRIgL._AC_UL320_.jpg",
+   "m": 1818,
+   "op": 44.99,
+   "p": 35.99,
+   "s": "busqueda",
+   "t": "2027-01-02T09:03:26.627012+00:00",
+   "title": "Cámara Deportiva con Magnética y Tarjeta de Memoria",
+   "v": []
+  },
   "B0HK8CPTRS": {
    "c": "Almacenamiento",
    "d": 12,
@@ -5594,10 +5607,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B009JVOODA": {
    "t": "2027-01-01T18:55:56.739722+00:00",
@@ -5623,6 +5633,10 @@
    "t": "2027-01-01T17:20:49.849386+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0C2C8YG8B": {
+   "t": "2027-01-02T09:01:16.638282+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GY4QKF99": {
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "alta hace 36 dias"
@@ -5630,6 +5644,10 @@
   "B0H88M3DCQ": {
    "t": "2026-12-26T10:31:29.157446+00:00",
    "why": "alta hace 29 dias"
+  },
+  "B0HJ463B77": {
+   "t": "2027-01-02T09:01:16.638282+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
   }
  },
  "renew_day": "2027-01-02",
@@ -5687,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 3
+  "n": 4
  }
 }
