@@ -5033,6 +5033,13 @@
    "v": 3,
    "via": "ean"
   },
+  "5390660193965": {
+   "a": "B08F5BQZL8",
+   "t": "2027-01-02T00:50:38.839958+00:00",
+   "title": "Altavoces Minimalistas Creative Pebble V3 2.0 USB-C con Audio USB, Mejora con Clear Dialog, Bluetooth 5.0, 8 W de RMS con 16 W de Pico máximo de Potencia, conve",
+   "v": 3,
+   "via": "ean"
+  },
   "5390660195792": {
    "a": "B0C9ZSLNSM",
    "t": "2026-11-17T20:45:44.607165+00:00",
@@ -5285,6 +5292,13 @@
    "a": "B0BKH4FX9Y",
    "t": "2026-11-13T21:50:42.988192+00:00",
    "title": "Jabra Evolve2 Buds, Auriculares Bluetooth Intraaurales Inalámbricos, Cancelación Activa de Ruido y Tecnología MultiSensor con 4 Micrófonos, Certificados para MS",
+   "via": "ean"
+  },
+  "5706991026566": {
+   "a": "B0BKH3K7VJ",
+   "t": "2027-01-02T00:50:38.839958+00:00",
+   "title": "Jabra Evolve2 Buds, Auriculares Bluetooth Intraaurales Inalámbricos, Cancelación Activa de Ruido y Tecnología MultiSensor con 4 Micrófonos, Certificados para MS",
+   "v": 3,
    "via": "ean"
   },
   "5706991027419": {
@@ -7063,6 +7077,13 @@
    "a": "B0FZJG6WW9",
    "t": "2026-11-17T00:05:35.720255+00:00",
    "title": "SHARGE ICEMAG 3 Qi2.2 25W Power Bank MagSafe 10000mAh con Refrigeración Activa",
+   "via": "nombre"
+  },
+  "6973293800630": {
+   "a": "B09TW9KP9J",
+   "t": "2027-01-02T00:50:38.839958+00:00",
+   "title": "PETKIT Arena Mixta para Gatos 5 en 1, Enjuagable, Sin Olores, con Carbón Activado, Ultra Absorbente y de Secado Rápido(Cuatro Bolsas)",
+   "v": 3,
    "via": "nombre"
   },
   "6973626300257": {
@@ -10935,6 +10956,26 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "45368125446": {
+   "ahorro_vs_amazon": -63,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 129.0,
+   "amz_title": "Jabra Evolve2 Buds, Auriculares Bluetooth Intraaurales Inalámbricos, Cancelación Activa de Ruido y Tecnología MultiSensor con 4 Micrófonos, Certificados para MS",
+   "asin": "B0BKH3K7VJ",
+   "disponible": true,
+   "ean": "5706991026566",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 129.00 frente a 209.95",
+   "name": "Jabra Evolve2 Buds TWS ANC Bluetooth 5.2 33h IP57 Multipunto Auriculares inalámbricos",
+   "pp_drop": 18,
+   "pp_median": 254.95,
+   "pp_price": 209.95,
+   "t": "2027-01-02T00:50:38.839958+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
   "45403196317": {
    "ahorro_vs_amazon": 18,
    "amz_low30": null,
@@ -11274,27 +11315,6 @@
    "t": "2027-01-01T19:25:36.897479+00:00",
    "v": 3,
    "veredicto": "oferta_real"
-  },
-  "45626822241": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "eufy by Anker X10 Pro Omni Robot Aspirador con Base Autovaciado",
-   "asin": "B0CPDZ3HD9",
-   "disponible": true,
-   "ean": "194644178093",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "Eufy X10 Pro Omni 8000Pa LiDAR friegasuelos autovaciado autolimpieza secado con aire caliente Robot aspirador",
-   "pista": "2222496 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 39,
-   "pp_median": 699.95,
-   "pp_price": 425.94,
-   "t": "2026-12-19T00:50:27.158424+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
   },
   "45626822255": {
    "ahorro_vs_amazon": 0,
@@ -11919,6 +11939,26 @@
      "PETKIT Elemento de Filtro 3.0, 5 Piezas para Bebederos 2.0 & 3.0 & CYBERTAIL Fuente,Filtración Más F"
     ]
    }
+  },
+  "45984943516": {
+   "ahorro_vs_amazon": 20,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 49.99,
+   "amz_title": "PETKIT Arena Mixta para Gatos 5 en 1, Enjuagable, Sin Olores, con Carbón Activado, Ultra Absorbente y de Secado Rápido(Cuatro Bolsas)",
+   "asin": "B09TW9KP9J",
+   "disponible": true,
+   "ean": "6973293800630",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "20 % por debajo del habitual en Amazon (49.99)",
+   "name": "PETKIT Arena Mixta para Gatos 5 en 1 Enjuagable Sin Olores con Carbón Activado Ultra Absorbente y de Secado Rápido (Pack x4)",
+   "pp_drop": 27,
+   "pp_median": 54.95,
+   "pp_price": 39.99,
+   "t": "2027-01-02T00:50:38.839958+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "45992962774": {
    "ahorro_vs_amazon": null,
@@ -13533,6 +13573,26 @@
    "pp_median": 40.95,
    "pp_price": 30.95,
    "t": "2026-12-31T06:35:26.610047+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
+  },
+  "46599138855": {
+   "ahorro_vs_amazon": 15,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 32.9,
+   "amz_title": "Altavoces Minimalistas Creative Pebble V3 2.0 USB-C con Audio USB, Mejora con Clear Dialog, Bluetooth 5.0, 8 W de RMS con 16 W de Pico máximo de Potencia, conve",
+   "asin": "B08F5BQZL8",
+   "disponible": true,
+   "ean": "5390660193965",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "15 % por debajo del habitual en Amazon (32.90)",
+   "name": "Creative Labs Pebble V3 Negro 8W entrada AUX Bluetooth 5.0 Altavoces PC",
+   "pp_drop": 30,
+   "pp_median": 39.95,
+   "pp_price": 27.95,
+   "t": "2027-01-02T00:50:38.839958+00:00",
    "v": 3,
    "veredicto": "oferta_real"
   },
@@ -16499,14 +16559,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T00:35:43.804128+00:00",
+ "night_at": "2027-01-02T00:50:38.839958+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 0,
   "no_esta": 15,
-  "oferta_real": 26,
+  "oferta_real": 28,
   "pvpr_inflado": 1,
   "sin_precio": 10
  },
- "updated": "2027-01-02T00:35:43.804128+00:00"
+ "updated": "2027-01-02T00:50:38.839958+00:00"
 }
