@@ -6,7 +6,7 @@
   "Afeitado y depilación": "2027-01-02T13:40:43.391425+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
-  "Aspiradoras": "2026-12-31T20:31:28.532657+00:00",
+  "Aspiradoras": "2027-01-02T16:05:38.701228+00:00",
   "Audio y hi-fi": "2027-01-01T20:01:10.866677+00:00",
   "Auriculares": "2026-12-31T08:31:09.304318+00:00",
   "Barras de sonido": "2026-12-31T18:31:07.229482+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T16:05:38.687672+00:00",
+ "next_at": "2027-01-02T16:31:39.325629+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -4932,6 +4932,19 @@
    "title": "1%-6%-12% Inclinación Cinta de Correr Plegable, 6 en 1 Cinta de Correr, 115 CM Pasamanos Telescópicos Ajustables (95°-105°), 2.5HP Walking Pad para Hogar/Oficina, 12KM/H, Pantalla LED, Remoto, App",
    "v": []
   },
+  "B0HBWF7JBY": {
+   "c": "Aspiradoras",
+   "d": 42,
+   "e": "🧹",
+   "img": "https://m.media-amazon.com/images/I/61eSxImrZ7L._AC_UL320_.jpg",
+   "m": 1832,
+   "op": 1199.0,
+   "p": 699.0,
+   "s": "ofertas",
+   "t": "2027-01-02T16:07:58.841608+00:00",
+   "title": "Roomba Max 875 Robot Aspirador 2 en 1 + Base AutoWash Vapor Caliente Blanco",
+   "v": []
+  },
   "B0HC7JV5DX": {
    "c": "Barras de sonido",
    "d": 20,
@@ -5594,10 +5607,7 @@
    "v": []
   }
  },
- "problem": {
-  "fails": 2,
-  "last": "HTTP 503"
- },
+ "problem": {},
  "rejected": {
   "B000EEJ8CS": {
    "t": "2027-01-02T12:05:34.565846+00:00",
@@ -5710,6 +5720,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 16
+  "n": 17
  }
 }
