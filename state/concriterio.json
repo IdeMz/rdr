@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T19:28:45.000736+00:00",
+ "next_at": "2027-01-02T19:40:59.085550+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -924,19 +924,6 @@
    "s": "ofertas",
    "t": "2027-01-01T18:25:28.633199+00:00",
    "title": "Tefal Element, Tostador 1 Ranura larga de 25 cm, 7 niveles de tostado, Inox",
-   "v": []
-  },
-  "B07BGVD8CG": {
-   "c": "Robots de cocina",
-   "d": 42,
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/71pzef7ueuL._AC_UY218_.jpg",
-   "m": 1390,
-   "op": 83.99,
-   "p": 49.0,
-   "s": "ofertas",
-   "t": "2026-12-19T19:07:22.960063+00:00",
-   "title": "Kult X - Picadora Eléctrica, Multifuncion de picar, trocear y mezclar, Cuchillas Desmontables de acero inoxidable, Capacidad 1 l, 2 velocidades, Cristal resistente, 320 W, panel control LED",
    "v": []
   },
   "B07BQD5J18": {
@@ -5624,7 +5611,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B000EEJ8CS": {
    "t": "2027-01-02T12:05:34.565846+00:00",
