@@ -8656,6 +8656,26 @@
    "v": 3,
    "via": "modelo"
   },
+  "8434388432931": {
+   "a": "",
+   "t": "2027-01-02T07:01:13.309412+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "GREENSKY PG-575XL CL-576XL Cartuchos compatibles para Canon 575 576",
+     "ONLYU 575XL 576XL Cartuchos compatibles Negro y Color para Canon 575 576",
+     "305XL Cartuchos de Tinta Remanufacturado para Tinta HP 305 XL, 305XL Cartuchos para HP DeskJet 2820e"
+    ],
+    "nombre": [
+     "Lamshaw Compatible con correas de reloj inteligente Hellibito, correa deportiva de silicona de liber",
+     "RuenTech Compatible con reloj inteligente Cillso T80/Puqo T80, correa de silicona de repuesto para r",
+     "Meliya 3 Piezas Correa para 22mm 20mm Reloj Inteligente Hombre Mujer, Liberación Rápida de Silicona "
+    ]
+   }
+  },
   "8434388447881": {
    "a": "B0DRVDWPV1",
    "t": "2026-11-27T21:15:42.612919+00:00",
@@ -11338,22 +11358,22 @@
    "veredicto": "amazon_mas_barato"
   },
   "45554418796": {
-   "ahorro_vs_amazon": -3,
+   "ahorro_vs_amazon": -14,
    "amz_low30": null,
    "amz_median": null,
-   "amz_price": 166.37,
+   "amz_price": 150.41,
    "amz_title": "Ninja Foodi, Freidora de Aire con Compartimento Doble, 7,6L, Negro",
    "asin": "B08GC1QZ5W",
    "disponible": true,
    "ean": "0622356239561",
    "encontrado_por": "ean",
    "lista": "candidates",
-   "motivo": "Amazon 166.37 frente a 171.95",
+   "motivo": "Amazon 150.41 frente a 171.95",
    "name": "Ninja Foodi Dual Zone AF300EU 7,6L 2470W 6 programas doble cesta pantalla táctil Freidora de aire",
    "pp_drop": 27,
    "pp_median": 236.99,
    "pp_price": 171.95,
-   "t": "2026-12-31T04:35:28.411581+00:00",
+   "t": "2027-01-02T07:01:13.309412+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
@@ -12102,6 +12122,33 @@
      "Reloj Inteligente para Niños, Pulsera Actividad Infantil 3-15 Años Regalo",
      "4G Reloj Inteligente Niño con GPS/5 Modos Deportivos/Modo Escuela, Azul",
      "Reloj Inteligente Niños Smartwatch con Deportivo: 1.47\" TFT Pantalla Táctil Smart Watch Niña Imperme"
+    ]
+   }
+  },
+  "45992962818": {
+   "ean": "8434388432931",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "ET580 Azul Correa de Silicona 2,04 pulgadas Reloj inteligente",
+   "pp_drop": 40,
+   "pp_median": 59.96,
+   "pp_price": 35.99,
+   "t": "2027-01-02T07:01:13.309412+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "modelo": [
+     "GREENSKY PG-575XL CL-576XL Cartuchos compatibles para Canon 575 576",
+     "ONLYU 575XL 576XL Cartuchos compatibles Negro y Color para Canon 575 576",
+     "305XL Cartuchos de Tinta Remanufacturado para Tinta HP 305 XL, 305XL Cartuchos para HP DeskJet 2820e"
+    ],
+    "nombre": [
+     "Lamshaw Compatible con correas de reloj inteligente Hellibito, correa deportiva de silicona de liber",
+     "RuenTech Compatible con reloj inteligente Cillso T80/Puqo T80, correa de silicona de repuesto para r",
+     "Meliya 3 Piezas Correa para 22mm 20mm Reloj Inteligente Hombre Mujer, Liberación Rápida de Silicona "
     ]
    }
   },
@@ -16554,10 +16601,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 16,
+  "no_esta": 17,
   "oferta_real": 23,
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T06:50:22.836426+00:00"
+ "updated": "2027-01-02T07:01:13.309412+00:00"
 }

@@ -47,7 +47,7 @@
   "Jardín": "2027-01-01T14:25:34.611775+00:00",
   "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
   "Juguetes": "2026-12-31T16:50:48.662433+00:00",
-  "Lego": "2026-12-30T21:15:59.994199+00:00",
+  "Lego": "2027-01-02T07:01:13.309412+00:00",
   "Limpieza del hogar": "2026-12-31T18:31:07.229482+00:00",
   "Maquillaje": "2027-01-01T18:20:47.240365+00:00",
   "Menaje de cocina": "2026-12-31T14:55:56.225767+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-01T22:14:22.484153+00:00",
+ "next_at": "2027-01-02T07:26:35.840140+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1120,19 +1120,6 @@
    "s": "ofertas",
    "t": "2026-12-29T15:36:23.302416+00:00",
    "title": "L'Oréal Paris Magic BB Cream 5 en 1 con Color, Tono 03 Medio Claro",
-   "v": []
-  },
-  "B07P6QCPS8": {
-   "c": "Videojuegos",
-   "d": 41,
-   "e": "🎮",
-   "img": "https://m.media-amazon.com/images/I/71yFBLU59HL._AC_UL320_.jpg",
-   "m": 1364,
-   "op": 34.99,
-   "p": 20.58,
-   "s": "ambas",
-   "t": "2026-12-18T21:46:14.174107+00:00",
-   "title": "Hollow Knight",
    "v": []
   },
   "B07P9ZS8PV": {
@@ -3188,6 +3175,19 @@
    "s": "ambas",
    "t": "2026-12-28T08:31:48.903978+00:00",
    "title": "Miracase Soporte Movil Coche [Doble Gancho Metálico Resistente]",
+   "v": []
+  },
+  "B0DHSDMSWQ": {
+   "c": "Lego",
+   "d": 30,
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/71W7zbSfUyL._AC_UL320_.jpg",
+   "m": 1815,
+   "op": 99.99,
+   "p": 69.9,
+   "s": "ofertas",
+   "t": "2027-01-02T07:01:51.655849+00:00",
+   "title": "LEGO Star Wars Grogu con Aerocuna 75403",
    "v": []
   },
   "B0DHSF27HD": {
@@ -5659,43 +5659,19 @@
    "why": "alta hace 29 dias"
   }
  },
- "renew_day": "2027-01-01",
+ "renew_day": "2027-01-02",
  "reserve": [
   {
-   "a": "B0F62W69YC",
-   "c": "Climatización",
-   "e": "🌬️",
-   "img": "https://m.media-amazon.com/images/I/71eq-b77wHL._AC_UL320_.jpg",
-   "n": 3100,
-   "op": 159.99,
-   "p": 128.24,
-   "r": 4.8,
-   "t": "2027-01-01T21:45:45.654831+00:00",
-   "title": "Levoit Ventilador de Pie, Inteligente, 12 Velocidades, 20dB, LPF-R432S"
-  },
-  {
-   "a": "B0B8HJL3HM",
-   "c": "Audio y hi-fi",
-   "e": "📻",
-   "img": "https://m.media-amazon.com/images/I/61pCPThhONL._AC_UL320_.jpg",
-   "n": 416,
-   "op": 117.67,
-   "p": 100.07,
-   "r": 4.4,
-   "t": "2027-01-01T20:01:10.866677+00:00",
-   "title": "JVC UX-C25DAB - Sistema Micro Hi-Fi con CD, USB, Bluetooth, Dab+, FM, Line-In e IR, Negro"
-  },
-  {
-   "a": "B09157BRD9",
-   "c": "Despensa",
-   "e": "🥫",
-   "img": "https://m.media-amazon.com/images/I/61IxdtYDaqL._AC_UL320_.jpg",
-   "n": 6200,
-   "op": 5.99,
-   "p": 5.09,
-   "r": 4.3,
-   "t": "2027-01-01T18:55:56.739722+00:00",
-   "title": "Revolution Beauty, Brillo Voluminizador para Labios, Alto Brillo para Labios Más Llenos y Voluminosos con Ácido Hialurónico y Péptidos, Vegano y Libre de Crueldad, Cookie Deep Nude"
+   "a": "B0FMJVTW7N",
+   "c": "Lego",
+   "e": "🧱",
+   "img": "https://m.media-amazon.com/images/I/81SosGGEzIL._AC_UL320_.jpg",
+   "n": 98,
+   "op": 31.99,
+   "p": 28.87,
+   "r": 4.2,
+   "t": "2027-01-02T07:01:13.309412+00:00",
+   "title": "TYCOLE Juguete de Construcción de Casa de Flores con Luz LED"
   }
  ],
  "store_skip": {
@@ -5713,7 +5689,7 @@
   "hecho": true
  },
  "x_copy": {
-  "day": "2027-01-01",
-  "n": 27
+  "day": "2027-01-02",
+  "n": 1
  }
 }
