@@ -87,8 +87,12 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T15:50:44.650885+00:00",
- "offer": null,
+ "next_at": "2027-01-02T16:05:38.687672+00:00",
+ "offer": {
+  "a": "B0DJGXF15S",
+  "m": 2186,
+  "t": "2027-01-02T15:55:38.687672+00:00"
+ },
  "posted": {
   "B0001IW8TW": {
    "c": "Herramientas",
@@ -1792,19 +1796,6 @@
    "s": "ambas",
    "t": "2027-01-01T09:02:06.566851+00:00",
    "title": "TECLAST P30T 120Hz Tablet 10.1 Pulgadas Android 16 Tablet, 2GHz Octa-Core T7250, 32GB RAM+128GB ROM(5TB TF), Widevine L1/GMS, 5G WiFi 6, 6000mAh, GPS/BT 5.4/Face ID/OTG, Gemini AI Tableta con Cargador",
-   "v": []
-  },
-  "B09GS9RPLS": {
-   "c": "Bricolaje",
-   "d": 36,
-   "e": "🪛",
-   "img": "https://m.media-amazon.com/images/I/5102UpFb1sL._AC_UL320_.jpg",
-   "m": 1384,
-   "op": 147.41,
-   "p": 94.34,
-   "s": "ofertas",
-   "t": "2026-12-19T15:52:18.697217+00:00",
-   "title": "Amig - Escalera Plegable - 8 Peldaños para Uso Doméstico - Carga Máxima 150 kg - Peldaños 28x8 cm - Plataforma 25x25x28 cm - Aluminio",
    "v": []
   },
   "B09GVNX1L8": {
@@ -5604,7 +5595,7 @@
   }
  },
  "problem": {
-  "fails": 1,
+  "fails": 2,
   "last": "HTTP 503"
  },
  "rejected": {
@@ -5627,10 +5618,6 @@
   "B018O1VL36": {
    "t": "2027-01-01T17:51:06.791411+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B06XDNTN17": {
-   "t": "2026-12-26T15:41:46.920295+00:00",
-   "why": "descartada a mano"
   },
   "B084QZ2RSL": {
    "t": "2027-01-01T17:20:49.849386+00:00",
