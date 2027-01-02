@@ -7006,6 +7006,21 @@
    "v": 3,
    "via": "nombre"
   },
+  "6972585503686": {
+   "a": "",
+   "t": "2027-01-02T08:01:09.765245+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Moondrop SKYLAND - Auriculares sobre la oreja con parte trasera abierta de 100 mm, controlador plana",
+     "Moondrop para 2 - Auriculares planar de tamaño Completo de 100 mm, patentados, planar Driver Over-Ea",
+     "Moondrop x Crinacle Dusk IEMs 2DD+2BA+2Planar Auriculares con conector 0.78 2 Pin 3.5mm/USB-C"
+    ]
+   }
+  },
   "6972585503860": {
    "a": "B0H393P7HW",
    "t": "2027-01-02T04:05:41.215314+00:00",
@@ -13972,7 +13987,7 @@
    "pp_drop": 25,
    "pp_median": 243.95,
    "pp_price": 182.95,
-   "t": "2026-12-31T04:20:30.969693+00:00",
+   "t": "2027-01-02T08:01:09.765245+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -15481,6 +15496,28 @@
    "v": 3,
    "veredicto": "pvpr_inflado"
   },
+  "46599145132": {
+   "ean": "6972585503686",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "Moondrop Skyland Planar Open-Back Diadema Auriculares",
+   "pp_drop": 20,
+   "pp_median": 878.94,
+   "pp_price": 699.0,
+   "t": "2027-01-02T08:01:09.765245+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "(sin resultados)"
+    ],
+    "nombre": [
+     "Moondrop SKYLAND - Auriculares sobre la oreja con parte trasera abierta de 100 mm, controlador plana",
+     "Moondrop para 2 - Auriculares planar de tamaño Completo de 100 mm, patentados, planar Driver Over-Ea",
+     "Moondrop x Crinacle Dusk IEMs 2DD+2BA+2Planar Auriculares con conector 0.78 2 Pin 3.5mm/USB-C"
+    ]
+   }
+  },
   "46599145176": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -16601,10 +16638,10 @@
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
-  "no_esta": 17,
+  "no_esta": 18,
   "oferta_real": 23,
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T07:31:02.354274+00:00"
+ "updated": "2027-01-02T08:01:09.765245+00:00"
 }

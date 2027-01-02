@@ -67,7 +67,7 @@
   "Portátiles": "2026-12-31T07:01:20.603853+00:00",
   "Proyectores": "2026-12-31T15:21:14.328155+00:00",
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
-  "Redes y wifi": "2026-12-29T16:31:11.957293+00:00",
+  "Redes y wifi": "2027-01-02T08:01:09.765245+00:00",
   "Relojes": "2027-01-01T12:10:51.844819+00:00",
   "Robots de cocina": "2026-12-31T11:01:38.643870+00:00",
   "Ropa de abrigo": "2026-12-31T19:15:48.864605+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T07:57:26.242316+00:00",
+ "next_at": "2027-01-02T08:29:37.010974+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -1486,19 +1486,6 @@
    "title": "TECKNET Timbre Inalámbrico Exterior Impermeable, Modelo Para Pilas, Blanco",
    "v": []
   },
-  "B08F7FFRSP": {
-   "c": "Afeitado y depilación",
-   "d": 41,
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/71pC-KV8kqL._AC_UL320_.jpg",
-   "m": 1368,
-   "op": 14.49,
-   "p": 8.55,
-   "s": "ambas",
-   "t": "2026-12-19T07:31:42.891346+00:00",
-   "title": "Gillette Blue3 Smooth Maquinillas de Afeitar Desechables Hombre, Pack de 16",
-   "v": []
-  },
   "B08G4R7SG5": {
    "c": "Camping y montaña",
    "d": 27,
@@ -2225,6 +2212,19 @@
    "s": "busqueda",
    "t": "2026-12-25T18:32:00.201915+00:00",
    "title": "essence BASE NATURAL MATTE MOUSSE, matificante, cubriente, expresión del resultado, mate (16g)",
+   "v": []
+  },
+  "B0BRK4BHYD": {
+   "c": "Redes y wifi",
+   "d": 22,
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/51WncMBmWSL._AC_UL320_.jpg",
+   "m": 1817,
+   "op": 49.9,
+   "p": 38.86,
+   "s": "ambas",
+   "t": "2027-01-02T08:02:56.105218+00:00",
+   "title": "Cudy AX3000 Doble Banda Wi-Fi 6 Repetidor, Amplificador Mesh, RE3000",
    "v": []
   },
   "B0BRNJY3YH": {
@@ -5630,6 +5630,10 @@
    "t": "2027-01-01T18:55:56.739722+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B00EYXKTDM": {
+   "t": "2027-01-02T08:01:09.765245+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B018O1VL36": {
    "t": "2027-01-01T17:51:06.791411+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5638,16 +5642,8 @@
    "t": "2026-12-26T15:41:46.920295+00:00",
    "why": "descartada a mano"
   },
-  "B07PTY6B4C": {
-   "t": "2027-01-01T07:41:04.811855+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B084QZ2RSL": {
    "t": "2027-01-01T17:20:49.849386+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B08YRDBBYJ": {
-   "t": "2027-01-01T07:41:04.811855+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
   "B0GY4QKF99": {
@@ -5661,6 +5657,18 @@
  },
  "renew_day": "2027-01-02",
  "reserve": [
+  {
+   "a": "B0BFV8D1FS",
+   "c": "Redes y wifi",
+   "e": "📶",
+   "img": "https://m.media-amazon.com/images/I/51p9dglc6nL._AC_UL320_.jpg",
+   "n": 134,
+   "op": 36.9,
+   "p": 31.26,
+   "r": 4.3,
+   "t": "2027-01-02T08:01:09.765245+00:00",
+   "title": "Cudy AC1200 2-Puerto Gigabit Wi-Fi 5 Sistema WiFi Mesh, 80 m², M1300 1-Pack"
+  },
   {
    "a": "B0BMQTBYKT",
    "c": "Suplementos",
@@ -5702,6 +5710,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 2
+  "n": 3
  }
 }
