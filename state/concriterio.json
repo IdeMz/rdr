@@ -13,7 +13,7 @@
   "Baño": "2027-01-02T17:01:13.782732+00:00",
   "Bebé": "2026-12-31T07:31:07.636181+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
-  "Bricolaje": "2026-12-30T13:01:16.109435+00:00",
+  "Bricolaje": "2027-01-02T19:01:10.799396+00:00",
   "Cafeteras": "2026-12-29T19:05:53.583526+00:00",
   "Café y cápsulas": "2027-01-01T19:25:36.897479+00:00",
   "Camping y montaña": "2026-12-30T17:35:41.706887+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T18:58:10.648659+00:00",
+ "next_at": "2027-01-02T19:28:45.000736+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -4087,6 +4087,19 @@
    "title": "Samsung Galaxy Tab S10 Lite 256 GB - Tablet con IA, Incluye S Pen, 6 GB Memoria, Pantalla 10,9\", Batería de Larga Duración, Gris, Garantía del Fabricante 3 Años + 1 Año Extra (Versión Española)",
    "v": []
   },
+  "B0FR28GGL2": {
+   "c": "Bricolaje",
+   "d": 43,
+   "e": "🪛",
+   "img": "https://m.media-amazon.com/images/I/71dkDh9bwDL._AC_UL320_.jpg",
+   "m": 1838,
+   "op": 49.99,
+   "p": 28.54,
+   "s": "ambas",
+   "t": "2027-01-02T19:04:10.310996+00:00",
+   "title": "UZIRO Escalera Plegable 3 Peldaños -Estructura de Acero y Peldaño Antideslizante - Asa Superior de Goma - Escaleras Plegables Domésticas - Step Ladder para Hogar (Blanco, 3 Peldaños)",
+   "v": []
+  },
   "B0FRFTJKV8": {
    "c": "Gaming",
    "d": 25,
@@ -5617,14 +5630,6 @@
    "t": "2027-01-02T12:05:34.565846+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
-  "B009JVOODA": {
-   "t": "2027-01-01T18:55:56.739722+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
-  "B009JVOVR4": {
-   "t": "2027-01-01T18:55:56.739722+00:00",
-   "why": "referencia: la ficha no trae precio de referencia"
-  },
   "B00EYXKTDM": {
    "t": "2027-01-02T08:01:09.765245+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5717,6 +5722,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 22
+  "n": 23
  }
 }
