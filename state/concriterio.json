@@ -45,7 +45,7 @@
   "Impresoras": "2027-01-01T21:15:47.372655+00:00",
   "Instrumentos musicales": "2026-12-31T09:31:11.242686+00:00",
   "Jardín": "2027-01-01T14:25:34.611775+00:00",
-  "Juegos de mesa": "2026-12-30T18:05:53.517428+00:00",
+  "Juegos de mesa": "2027-01-02T11:35:41.277508+00:00",
   "Juguetes": "2026-12-31T16:50:48.662433+00:00",
   "Lego": "2027-01-02T07:01:13.309412+00:00",
   "Limpieza del hogar": "2026-12-31T18:31:07.229482+00:00",
@@ -64,7 +64,7 @@
   "Perfumes": "2027-01-01T15:25:57.111441+00:00",
   "Periféricos": "2026-12-30T12:01:21.136446+00:00",
   "Perros": "2026-12-31T15:50:50.402034+00:00",
-  "Portátiles": "2026-12-31T07:01:20.603853+00:00",
+  "Portátiles": "2027-01-02T11:35:41.277508+00:00",
   "Proyectores": "2026-12-31T15:21:14.328155+00:00",
   "Pádel y raqueta": "2026-12-29T20:15:53.345454+00:00",
   "Redes y wifi": "2027-01-02T08:01:09.765245+00:00",
@@ -87,12 +87,8 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T11:31:13.572401+00:00",
- "offer": {
-  "a": "B0BFV8D1FS",
-  "m": 2170,
-  "t": "2027-01-02T08:45:48.737318+00:00"
- },
+ "next_at": "2027-01-02T12:02:37.946644+00:00",
+ "offer": null,
  "posted": {
   "B0001IW8TW": {
    "c": "Herramientas",
@@ -341,19 +337,6 @@
    "title": "Logitech Z150 Sistema de Altavoces Compacto",
    "v": []
   },
-  "B00FGK5FPY": {
-   "c": "Café y cápsulas",
-   "d": 20,
-   "e": "🫘",
-   "img": "https://m.media-amazon.com/images/I/61DdKsRPGQL._AC_UL320_.jpg",
-   "m": 1375,
-   "op": 19.9,
-   "p": 15.98,
-   "s": "ofertas",
-   "t": "2026-12-19T11:03:34.801369+00:00",
-   "title": "Pellini N.82 Vivace Café en Grano para Espresso, 1 kg",
-   "v": []
-  },
   "B00GH52TPQ": {
    "c": "Cafeteras",
    "d": 18,
@@ -430,19 +413,6 @@
    "s": "busqueda",
    "t": "2026-12-27T11:31:47.777034+00:00",
    "title": "Sony MDR-ZX110 - Auriculares cerrados, negro",
-   "v": []
-  },
-  "B00QSR9URI": {
-   "c": "Papelería y manualidades",
-   "d": 30,
-   "e": "🎨",
-   "img": "https://m.media-amazon.com/images/I/71yF0u1B+tL._AC_UL320_.jpg",
-   "m": 1376,
-   "op": 14.24,
-   "p": 9.97,
-   "s": "ofertas",
-   "t": "2026-12-19T11:31:37.785201+00:00",
-   "title": "Amazon Basics Cuaderno legal de rayas anchas de 21.6 x 29.8cm, 50 Unidad, Paquete de 12, Letras, Blanco",
    "v": []
   },
   "B00QTJ9D4A": {
@@ -911,6 +881,19 @@
    "s": "ambas",
    "t": "2026-12-21T15:31:37.484807+00:00",
    "title": "Chicco Canasta de Baloncesto Electrónica para Niños con Efectos de Luz y Sonido, Altura Ajustable, Pelota Incluida – Juguete Basket 123 Interactivo para Niños de 18 Meses a 5 Años",
+   "v": []
+  },
+  "B074JFWBVZ": {
+   "c": "Juegos de mesa",
+   "d": 34,
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/816CpelYxBL._AC_UL320_.jpg",
+   "m": 1823,
+   "op": 15.99,
+   "p": 10.59,
+   "s": "ofertas",
+   "t": "2027-01-02T11:36:29.215535+00:00",
+   "title": "Asmodee Cortex² Challenge Kids, ¡Desafia a tu Cerebro!",
    "v": []
   },
   "B075DKMRPS": {
@@ -5633,6 +5616,14 @@
    "t": "2027-01-01T17:20:49.849386+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0922BL1DD": {
+   "t": "2027-01-02T11:35:41.277508+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
+  "B0BFV8D1FS": {
+   "t": "2027-01-02T11:37:06.384511+00:00",
+   "why": "descartada a mano"
+  },
   "B0C2C8YG8B": {
    "t": "2027-01-02T09:01:16.638282+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
@@ -5652,6 +5643,18 @@
  },
  "renew_day": "2027-01-02",
  "reserve": [
+  {
+   "a": "B0CXDR7B7G",
+   "c": "Juegos de mesa",
+   "e": "🎲",
+   "img": "https://m.media-amazon.com/images/I/71npMU9hXOL._AC_UL320_.jpg",
+   "n": 322,
+   "op": 11.99,
+   "p": 8.19,
+   "r": 4.6,
+   "t": "2027-01-02T11:35:41.277508+00:00",
+   "title": "Asmodee Abalone GO, Juego de Estrategia Abstracta y Táctica"
+  },
   {
    "a": "B0H8TCWZYF",
    "c": "Smartwatch",
@@ -5686,13 +5689,13 @@
   "pp:46599140818": "2027-01-01T13:55:34.082990+00:00"
  },
  "summary_day": "2027-01-01",
- "tg_offset": 511048372,
+ "tg_offset": 511048381,
  "web_fotos_tg": {
   "fotos": 415,
   "hecho": true
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 8
+  "n": 9
  }
 }
