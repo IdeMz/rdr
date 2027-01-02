@@ -13044,26 +13044,6 @@
    "v": 3,
    "veredicto": "sin_precio"
   },
-  "46239684598": {
-   "ahorro_vs_amazon": -18,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 289.0,
-   "amz_title": "iRobot Roomba Plus 415 Combo y Base AutoWash multifunción, Robot Aspirador y Friegasuelos, 20.000Pa, Mopa Extensible, Mopas DualClean Elevables, Secado Calor, L",
-   "asin": "B0GXWKR4VD",
-   "disponible": true,
-   "ean": "5061112450973",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 289.00 frente a 341.95",
-   "name": "iRobot Roomba Plus 515 Combo Negro 22000Pa LiDAR friegasuelos autovaciado compatible con Alexa Robot aspirador",
-   "pp_drop": 22,
-   "pp_median": 440.95,
-   "pp_price": 341.95,
-   "t": "2026-12-19T05:50:31.974927+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46239685052": {
    "ahorro_vs_amazon": 21,
    "amz_low30": null,
@@ -14277,26 +14257,6 @@
      "GNCC 2.4/5GHz Cámara Vigilancia WiFi Interior 2K 3MP Visión Nocturna 4 Pack"
     ]
    }
-  },
-  "46599141566": {
-   "ahorro_vs_amazon": -44,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 102.64,
-   "amz_title": "AOPEN QH12a Proyector LED portátil HD 1280x720, 135 lúmenes, Entrada de Gama, Blanco",
-   "asin": "B0CWB4MFJM",
-   "disponible": true,
-   "ean": "4711121768279",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 102.64 frente a 147.95",
-   "name": "Acer AOPEN QH12a 720p HD Ready 135 lúmenes ANSI LED Azul Bluetooth altavoz 3W Proyector",
-   "pp_drop": 26,
-   "pp_median": 200.94,
-   "pp_price": 147.95,
-   "t": "2026-12-19T05:50:31.974927+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
   },
   "46599141601": {
    "ahorro_vs_amazon": null,
@@ -16610,7 +16570,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T05:50:25.045007+00:00",
+ "night_at": "2027-01-02T06:05:19.423456+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
@@ -16619,5 +16579,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T05:50:25.045007+00:00"
+ "updated": "2027-01-02T06:05:19.423456+00:00"
 }
