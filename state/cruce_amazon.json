@@ -9880,6 +9880,13 @@
    "v": 3,
    "via": "ean"
   },
+  "8887910061671": {
+   "a": "B0FF8RF1FG",
+   "t": "2027-01-02T11:01:29.018002+00:00",
+   "title": "Razer BlackShark V2 X - White Special Edition (RZ04-03241700-R3M1)",
+   "v": 3,
+   "via": "ean"
+  },
   "8887910062357": {
    "a": "B0HJCHJJKD",
    "t": "2026-12-11T16:31:01.022005+00:00",
@@ -11212,11 +11219,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Philips TAR3306/12 FM Corriente alterna Radio despertador",
-   "pista": "2300149 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2293840 bytes; 15 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 34,
    "pp_median": 40.95,
    "pp_price": 26.95,
-   "t": "2027-01-02T02:50:33.230954+00:00",
+   "t": "2027-01-02T11:01:29.018002+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11268,6 +11275,26 @@
      "Soundcore P31i de Anker Auriculares Bluetooth con Cancelación de Ruido"
     ]
    }
+  },
+  "45403214459": {
+   "ahorro_vs_amazon": -5,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 50.59,
+   "amz_title": "Razer BlackShark V2 X - White Special Edition (RZ04-03241700-R3M1)",
+   "asin": "B0FF8RF1FG",
+   "disponible": true,
+   "ean": "8887910061671",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "Amazon 50.59 frente a 52.95",
+   "name": "Razer BlackShark V2 X Special Edition Blanco con micrófono Auriculares gaming",
+   "pp_drop": 29,
+   "pp_median": 74.95,
+   "pp_price": 52.95,
+   "t": "2027-01-02T11:01:29.018002+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "45403214510": {
    "ahorro_vs_amazon": 35,
@@ -16670,12 +16697,12 @@
  },
  "night_at": "2027-01-02T06:50:22.836426+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 20,
   "dudoso": 0,
   "no_esta": 19,
   "oferta_real": 23,
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T10:30:59.921083+00:00"
+ "updated": "2027-01-02T11:01:29.018002+00:00"
 }

@@ -74,7 +74,7 @@
   "Ropa deportiva": "2026-12-30T07:01:22.849196+00:00",
   "Salud": "2026-12-29T20:15:53.345454+00:00",
   "Seguridad del hogar": "2027-01-01T10:26:56.608853+00:00",
-  "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
+  "Smartwatch": "2027-01-02T11:01:29.018002+00:00",
   "Streaming y TV": "2027-01-02T10:01:16.796333+00:00",
   "Suplementos": "2027-01-02T07:31:02.354274+00:00",
   "Tablets": "2027-01-01T09:01:39.298017+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T10:59:47.137251+00:00",
+ "next_at": "2027-01-02T11:31:13.572401+00:00",
  "offer": {
   "a": "B0BFV8D1FS",
   "m": 2170,
@@ -274,19 +274,6 @@
    "s": "ofertas",
    "t": "2026-12-19T13:02:14.636154+00:00",
    "title": "BGS 3264 | Amoladora neumática | corta | 170 mm",
-   "v": []
-  },
-  "B006WZDGW6": {
-   "c": "Gatos",
-   "d": 30,
-   "e": "🐱",
-   "img": "https://m.media-amazon.com/images/I/61NMpRq8p8L._AC_UL320_.jpg",
-   "m": 1374,
-   "op": 14.99,
-   "p": 10.48,
-   "s": "ofertas",
-   "t": "2026-12-19T10:31:47.751761+00:00",
-   "title": "Schesir Cat Adult Maintenance, Pienso Seco para Gatos Adultos (1,5 kg)",
    "v": []
   },
   "B0071IK9CI": {
@@ -5127,6 +5114,19 @@
    "title": "DMOAO Tablet Android 17 10 Pulgadas, 30 GB RAM, Allwinner A537, Widevine L1",
    "v": []
   },
+  "B0HJH125WX": {
+   "c": "Smartwatch",
+   "d": 37,
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/819mhHy45EL._AC_UL320_.jpg",
+   "m": 1822,
+   "op": 99.99,
+   "p": 63.17,
+   "s": "ambas",
+   "t": "2027-01-02T11:02:07.716750+00:00",
+   "title": "Reloj Inteligente Hombre Militar con GPS, Batería 1500 mAh, Linterna",
+   "v": []
+  },
   "B0HK7C27HC": {
    "c": "Fotografía",
    "d": 20,
@@ -5637,13 +5637,13 @@
    "t": "2027-01-02T09:01:16.638282+00:00",
    "why": "referencia: la ficha no trae precio de referencia"
   },
+  "B0DY1P85GK": {
+   "t": "2027-01-02T11:01:29.018002+00:00",
+   "why": "referencia: la ficha no trae precio de referencia"
+  },
   "B0GY4QKF99": {
    "t": "2026-12-30T18:35:39.386014+00:00",
    "why": "alta hace 36 dias"
-  },
-  "B0H88M3DCQ": {
-   "t": "2026-12-26T10:31:29.157446+00:00",
-   "why": "alta hace 29 dias"
   },
   "B0HJ463B77": {
    "t": "2027-01-02T09:01:16.638282+00:00",
@@ -5652,6 +5652,18 @@
  },
  "renew_day": "2027-01-02",
  "reserve": [
+  {
+   "a": "B0H8TCWZYF",
+   "c": "Smartwatch",
+   "e": "⌚",
+   "img": "https://m.media-amazon.com/images/I/619J37V+IDL._AC_UL320_.jpg",
+   "n": 1000,
+   "op": 69.99,
+   "p": 56.9,
+   "r": 4.7,
+   "t": "2027-01-02T11:01:29.018002+00:00",
+   "title": "Xiaomi Redmi Watch 6 Lite, hasta 18 días de autonomía, Gris Acero"
+  },
   {
    "a": "B01CG3IVYU",
    "c": "Streaming y TV",
@@ -5663,30 +5675,6 @@
    "r": 4.6,
    "t": "2027-01-02T10:01:16.796333+00:00",
    "title": "suptek Soporte de Pared para TV: Soporte Inclinable para Pantallas de 26 a 65 Pulgadas VESA MAX 400x400mm Carga 45kg Perfil Bajo de 3.3cm para TV LED LCD OLED Curva y Plana, MT4205"
-  },
-  {
-   "a": "B0BFV8D1FS",
-   "c": "Redes y wifi",
-   "e": "📶",
-   "img": "https://m.media-amazon.com/images/I/51p9dglc6nL._AC_UL320_.jpg",
-   "n": 134,
-   "op": 36.9,
-   "p": 31.26,
-   "r": 4.3,
-   "t": "2027-01-02T08:01:09.765245+00:00",
-   "title": "Cudy AC1200 2-Puerto Gigabit Wi-Fi 5 Sistema WiFi Mesh, 80 m², M1300 1-Pack"
-  },
-  {
-   "a": "B0BMQTBYKT",
-   "c": "Suplementos",
-   "e": "💊",
-   "img": "https://m.media-amazon.com/images/I/610GOFynEdL._AC_UL320_.jpg",
-   "n": 416,
-   "op": 21.9,
-   "p": 15.29,
-   "r": 4.6,
-   "t": "2027-01-02T07:31:02.354274+00:00",
-   "title": "Omega 3 6 9 Organico | El Unico Vegano | De Aceite de Chia 1400 mg (Benexia) | Acidos Grasos Para el Colesterol | Originario de Bolivia y Argentina | Vegavero"
   }
  ],
  "store_skip": {
@@ -5705,6 +5693,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 7
+  "n": 8
  }
 }
