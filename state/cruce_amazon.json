@@ -6992,6 +6992,20 @@
    "v": 3,
    "via": "modelo"
   },
+  "6972585500647": {
+   "a": "B0BVB4CXTN",
+   "t": "2027-01-02T05:37:06.900052+00:00",
+   "title": "Moondrop Variations Earphone 1DD+2BA+2EST Tribrid Technology Monitor intrauditivo con cable intercambiable",
+   "v": 3,
+   "via": "modelo"
+  },
+  "6972585501736": {
+   "a": "B0C1ZBTD2V",
+   "t": "2027-01-02T05:37:06.900052+00:00",
+   "title": "Moondrop Blessing 3 - Auriculares in-ear híbridos 2DD+4BA (rango de frecuencia triple, 0,78 mm - 2 pines IEM)",
+   "v": 3,
+   "via": "nombre"
+  },
   "6972585503860": {
    "a": "B0H393P7HW",
    "t": "2027-01-02T04:05:41.215314+00:00",
@@ -15440,6 +15454,46 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
+  "46599145129": {
+   "ahorro_vs_amazon": -110,
+   "amz_low30": null,
+   "amz_median": 356.4,
+   "amz_price": 336.6,
+   "amz_title": "Moondrop Blessing 3 - Auriculares in-ear híbridos 2DD+4BA (rango de frecuencia triple, 0,78 mm - 2 pines IEM)",
+   "asin": "B0C1ZBTD2V",
+   "disponible": true,
+   "ean": "6972585501736",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 336.60 frente a 749.00",
+   "name": "Moondrop Dark Saber 2DD+8BA In-Ear Auriculares",
+   "pp_drop": 24,
+   "pp_median": 989.99,
+   "pp_price": 749.0,
+   "t": "2027-01-02T05:37:06.900052+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
+  },
+  "46599145131": {
+   "ahorro_vs_amazon": 7,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 538.07,
+   "amz_title": "Moondrop Variations Earphone 1DD+2BA+2EST Tribrid Technology Monitor intrauditivo con cable intercambiable",
+   "asin": "B0BVB4CXTN",
+   "disponible": true,
+   "ean": "6972585500647",
+   "encontrado_por": "modelo",
+   "lista": "candidates",
+   "motivo": "antes 658.99 en PowerPlanet, pero en Amazon suele estar a 538.07",
+   "name": "Moondrop Variations 2EST+2BA+1DD Tribrid In-Ear con cable Auriculares",
+   "pp_drop": 24,
+   "pp_median": 658.99,
+   "pp_price": 499.0,
+   "t": "2027-01-02T05:37:06.900052+00:00",
+   "v": 3,
+   "veredicto": "pvpr_inflado"
+  },
   "46599145176": {
    "ahorro_vs_amazon": 12,
    "amz_low30": null,
@@ -16556,14 +16610,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T05:33:04.188065+00:00",
+ "night_at": "2027-01-02T05:37:06.900052+00:00",
  "resumen": {
-  "amazon_mas_barato": 17,
+  "amazon_mas_barato": 18,
   "dudoso": 0,
   "no_esta": 16,
   "oferta_real": 23,
-  "pvpr_inflado": 1,
+  "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T05:33:04.188065+00:00"
+ "updated": "2027-01-02T05:37:06.900052+00:00"
 }
