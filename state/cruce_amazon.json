@@ -12332,26 +12332,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46082386300": {
-   "ahorro_vs_amazon": -6,
-   "amz_low30": 94.0,
-   "amz_median": null,
-   "amz_price": 89.0,
-   "amz_title": "Sony WH-CH730N Auriculares inalámbricos con cancelación de Ruido",
-   "asin": "B0HBRFPTFB",
-   "disponible": true,
-   "ean": "4548736179721",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 89.00 frente a 99.99",
-   "name": "Sony WH-CH730N Negro Diadema ANC Bluetooth 6.0 Multipunto Auriculares inalámbricos",
-   "pp_drop": 24,
-   "pp_median": 131.95,
-   "pp_price": 99.99,
-   "t": "2026-12-19T06:35:21.896829+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46093615448": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -16570,7 +16550,7 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T06:35:20.300045+00:00",
+ "night_at": "2027-01-02T06:50:22.836426+00:00",
  "resumen": {
   "amazon_mas_barato": 18,
   "dudoso": 0,
@@ -16579,5 +16559,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T06:35:20.300045+00:00"
+ "updated": "2027-01-02T06:50:22.836426+00:00"
 }
