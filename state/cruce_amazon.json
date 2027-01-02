@@ -3869,6 +3869,26 @@
    "v": 3,
    "via": "ean"
   },
+  "4713294232380": {
+   "a": "",
+   "t": "2027-01-02T09:31:03.117363+00:00",
+   "v": 3,
+   "vistos": {
+    "ean": [
+     "G.SKILL D5S32GB 4800-34 N K2 GSK F5-4800S3434A16GX2-RS"
+    ],
+    "modelo": [
+     "G.skill Ripjaws Ddr5 SO-Dimm 16 Gb Ram 5600 Mhz Cl46 Schwarz",
+     "G.SKILL D5S32GB 4800-34 N K2 GSK F5-4800S3434A16GX2-RS",
+     "G.Skill Ripjaws F5-4800S3434A16GX1-RS módulo de Memoria 16 GB 1 x 16 GB DDR5 4800 MHz"
+    ],
+    "nombre": [
+     "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32GB (2x16GB) hasta 4800MT/s CL40-39-39-76 1.10V sin bú",
+     "G.skill Ripjaws F5-5600s4040a32gx2-Rs Speichermodul 64 Gb 2 X 32 Gb Ddr5 5600 Mhz (f5-5600s4040a32gx",
+     "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32 GB (1 x 32 GB) 4800MT/s CL38-38-38-76 1.10 V sin búf"
+    ]
+   }
+  },
   "4713294236746": {
    "a": "B0F2J1QT92",
    "t": "2026-12-19T04:35:24.683855+00:00",
@@ -10051,11 +10071,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Logitech H820e Negro Diadema Auriculares inalámbricos",
-   "pista": "2164333 bytes; 16 a-price; caja de precio; sin vendedor destacado",
+   "pista": "2184706 bytes; 17 a-price; caja de precio; sin vendedor destacado",
    "pp_drop": 25,
    "pp_median": 209.95,
    "pp_price": 157.95,
-   "t": "2027-01-02T00:05:42.945541+00:00",
+   "t": "2027-01-02T09:31:03.117363+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -11891,6 +11911,33 @@
    "t": "2026-12-23T06:35:27.691758+00:00",
    "v": 3,
    "veredicto": "oferta_real"
+  },
+  "45956991774": {
+   "ean": "4713294232380",
+   "lista": "candidates",
+   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
+   "name": "G.Skill Ripjaws F5-4800S3434A16GX2-RS DDR5 32GB 4800MHz CL34 SO-DIMM Memoria RAM",
+   "pp_drop": 20,
+   "pp_median": 688.95,
+   "pp_price": 550.95,
+   "t": "2027-01-02T09:31:03.117363+00:00",
+   "v": 3,
+   "veredicto": "no_esta",
+   "vistos": {
+    "ean": [
+     "G.SKILL D5S32GB 4800-34 N K2 GSK F5-4800S3434A16GX2-RS"
+    ],
+    "modelo": [
+     "G.skill Ripjaws Ddr5 SO-Dimm 16 Gb Ram 5600 Mhz Cl46 Schwarz",
+     "G.SKILL D5S32GB 4800-34 N K2 GSK F5-4800S3434A16GX2-RS",
+     "G.Skill Ripjaws F5-4800S3434A16GX1-RS módulo de Memoria 16 GB 1 x 16 GB DDR5 4800 MHz"
+    ],
+    "nombre": [
+     "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32GB (2x16GB) hasta 4800MT/s CL40-39-39-76 1.10V sin bú",
+     "G.skill Ripjaws F5-5600s4040a32gx2-Rs Speichermodul 64 Gb 2 X 32 Gb Ddr5 5600 Mhz (f5-5600s4040a32gx",
+     "G.SKILL Ripjaws DDR5 SO-DIMM Series DDR5 RAM 32 GB (1 x 32 GB) 4800MT/s CL38-38-38-76 1.10 V sin búf"
+    ]
+   }
   },
   "45956991832": {
    "ahorro_vs_amazon": -25,
@@ -14349,26 +14396,6 @@
     ]
    }
   },
-  "46599141772": {
-   "ahorro_vs_amazon": -25,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": 24.74,
-   "amz_title": "Philips Sonicare C1 ProResults, cabezales de cepillo dental de repuesto originales, blanco, paquete de 8, HX6018/87",
-   "asin": "B0DHZQB3SL",
-   "disponible": true,
-   "ean": "8720689036788",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "Amazon 24.74 frente a 30.95",
-   "name": "Cabezal cepillo dental eléctrico Philips Sonicare C1 ProResults Blanco HX6018/87",
-   "pp_drop": 26,
-   "pp_median": 41.95,
-   "pp_price": 30.95,
-   "t": "2026-12-19T09:31:02.022693+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599141976": {
    "ahorro_vs_amazon": null,
    "amz_low30": null,
@@ -16665,10 +16692,10 @@
  "resumen": {
   "amazon_mas_barato": 19,
   "dudoso": 0,
-  "no_esta": 18,
+  "no_esta": 19,
   "oferta_real": 23,
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T09:01:16.638282+00:00"
+ "updated": "2027-01-02T09:31:03.117363+00:00"
 }

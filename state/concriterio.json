@@ -58,7 +58,7 @@
   "Nutrición deportiva": "2026-12-31T18:01:15.524962+00:00",
   "Oficina": "2026-12-30T10:31:10.835955+00:00",
   "Organización del hogar": "2027-01-01T07:41:04.811855+00:00",
-  "Papelería y manualidades": "2026-12-30T15:05:46.335024+00:00",
+  "Papelería y manualidades": "2027-01-02T09:31:03.117363+00:00",
   "Patinetes": "2026-12-31T12:01:17.184765+00:00",
   "Pequeño electrodoméstico": "2027-01-01T18:24:33.430166+00:00",
   "Perfumes": "2027-01-01T15:25:57.111441+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T09:28:57.863160+00:00",
+ "next_at": "2027-01-02T09:56:48.272489+00:00",
  "offer": {
   "a": "B0BFV8D1FS",
   "m": 2170,
@@ -3788,19 +3788,6 @@
    "title": "2 Unidades Lámparas de Mesa de Metal para Interior y Exterior",
    "v": []
   },
-  "B0FDQT2KFR": {
-   "c": "Droguería",
-   "d": 48,
-   "e": "🧴",
-   "img": "https://m.media-amazon.com/images/I/81HHoyPNf7L._AC_UL320_.jpg",
-   "m": 1371,
-   "op": 38.5,
-   "p": 19.99,
-   "s": "ambas",
-   "t": "2026-12-19T09:02:05.083519+00:00",
-   "title": "Lenor Aire Fresco Suavizante Ropa Brisa Limpia, Pack 8x50 Lavados (400)",
-   "v": []
-  },
   "B0FFLX6PLH": {
    "c": "Decoración navideña",
    "d": 50,
@@ -4007,6 +3994,19 @@
    "p": 379.0,
    "t": "2026-12-21T09:01:15.482866+00:00",
    "title": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Nanomatte, Grafito",
+   "v": []
+  },
+  "B0FN3S5126": {
+   "c": "Papelería y manualidades",
+   "d": 40,
+   "e": "🎨",
+   "img": "https://m.media-amazon.com/images/I/91D-WU3hlHL._AC_UL320_.jpg",
+   "m": 1819,
+   "op": 49.99,
+   "p": 29.99,
+   "s": "ambas",
+   "t": "2027-01-02T09:31:29.203806+00:00",
+   "title": "120 Colores Rotuladores Acrílicos Punta Pincel con Tinta Directa",
    "v": []
   },
   "B0FNW67XCF": {
@@ -5705,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 4
+  "n": 5
  }
 }
