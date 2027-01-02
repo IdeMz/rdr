@@ -3,7 +3,7 @@
   "Accesorios de coche": "2026-12-31T13:01:22.866770+00:00",
   "Accesorios de móvil": "2026-12-27T17:31:07.172132+00:00",
   "Accesorios de portátil": "2027-01-01T11:25:36.272560+00:00",
-  "Afeitado y depilación": "2026-12-31T10:31:05.888054+00:00",
+  "Afeitado y depilación": "2027-01-02T13:40:43.391425+00:00",
   "Almacenamiento": "2026-12-29T21:46:00.681706+00:00",
   "Altavoces": "2026-12-29T15:05:41.123304+00:00",
   "Aspiradoras": "2026-12-31T20:31:28.532657+00:00",
@@ -78,7 +78,7 @@
   "Streaming y TV": "2027-01-02T10:01:16.796333+00:00",
   "Suplementos": "2027-01-02T07:31:02.354274+00:00",
   "Tablets": "2027-01-01T09:01:39.298017+00:00",
-  "Televisores": "2026-12-30T19:45:59.919637+00:00",
+  "Televisores": "2027-01-02T13:40:43.391425+00:00",
   "Textil hogar": "2027-01-01T07:01:16.916665+00:00",
   "Videojuegos": "2027-01-01T08:10:54.627638+00:00",
   "Zapatillas": "2026-12-31T19:45:48.922968+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T13:35:49.555266+00:00",
+ "next_at": "2027-01-02T14:06:36.324875+00:00",
  "offer": null,
  "posted": {
   "B0001IW8TW": {
@@ -2002,19 +2002,6 @@
    "title": "Tira de luces LED para TV, kit de retroiluminación USB con control remoto, sincronización de aplicación con música, iluminación LED 5050 RGB para HDTV (2m para TV de 32 a 42 pulgadas)",
    "v": []
   },
-  "B0BFR6WDZG": {
-   "c": "Perros",
-   "d": 39,
-   "e": "🐶",
-   "img": "https://m.media-amazon.com/images/I/91Ix-ewhY4L._AC_UL320_.jpg",
-   "m": 1379,
-   "op": 23.89,
-   "p": 14.48,
-   "s": "ofertas",
-   "t": "2026-12-19T13:37:24.775171+00:00",
-   "title": "Amazon Basics Juguete para Perro, dispensador de Comida, masticable, Juego de 2, tamaño Grande, Azul, Naranja",
-   "v": []
-  },
   "B0BG7N7BXB": {
    "c": "Organización del hogar",
    "d": 42,
@@ -2351,6 +2338,19 @@
    "s": "ambas",
    "t": "2026-12-31T14:18:20.376434+00:00",
    "title": "Castrol EDGE 5W-30 LL Aceite de Motor Avanzado Sintético, 5L",
+   "v": []
+  },
+  "B0C815WY3Z": {
+   "c": "Afeitado y depilación",
+   "d": 45,
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/61WSgCeubvL._AC_UL320_.jpg",
+   "m": 1828,
+   "op": 54.99,
+   "p": 29.99,
+   "s": "ambas",
+   "t": "2027-01-02T13:42:17.332022+00:00",
+   "title": "Philips OneBlade 360 - Maquinilla de Afeitar Híbrida, Barbero Eléctrico y Afeitadora, 2 Cuchillas 360, Peine-Guía Ajustable 5 en 1 (modelo QP2734/30)",
    "v": []
   },
   "B0C8Z8K343": {
@@ -5684,6 +5684,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B0F6YG5P11",
+   "c": "Afeitado y depilación",
+   "e": "🪒",
+   "img": "https://m.media-amazon.com/images/I/81OudrLHpvL._AC_UL320_.jpg",
+   "n": 2100,
+   "op": 154.99,
+   "p": 74.99,
+   "r": 4.3,
+   "t": "2027-01-02T13:40:43.391425+00:00",
+   "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-A1820SI, Azul"
+  },
+  {
    "a": "B0CXDR7B7G",
    "c": "Juegos de mesa",
    "e": "🎲",
@@ -5706,18 +5718,6 @@
    "r": 4.7,
    "t": "2027-01-02T11:01:29.018002+00:00",
    "title": "Xiaomi Redmi Watch 6 Lite, hasta 18 días de autonomía, Gris Acero"
-  },
-  {
-   "a": "B01CG3IVYU",
-   "c": "Streaming y TV",
-   "e": "📡",
-   "img": "https://m.media-amazon.com/images/I/51JjfkAINTL._AC_UY218_.jpg",
-   "n": 7500,
-   "op": 14.99,
-   "p": 11.99,
-   "r": 4.6,
-   "t": "2027-01-02T10:01:16.796333+00:00",
-   "title": "suptek Soporte de Pared para TV: Soporte Inclinable para Pantallas de 26 a 65 Pulgadas VESA MAX 400x400mm Carga 45kg Perfil Bajo de 3.3cm para TV LED LCD OLED Curva y Plana, MT4205"
   }
  ],
  "store_skip": {
@@ -5735,6 +5735,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 12
+  "n": 13
  }
 }
