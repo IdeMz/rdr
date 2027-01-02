@@ -75,7 +75,7 @@
   "Salud": "2026-12-29T20:15:53.345454+00:00",
   "Seguridad del hogar": "2027-01-01T10:26:56.608853+00:00",
   "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
-  "Streaming y TV": "2026-12-31T08:01:28.792486+00:00",
+  "Streaming y TV": "2027-01-02T10:01:16.796333+00:00",
   "Suplementos": "2027-01-02T07:31:02.354274+00:00",
   "Tablets": "2027-01-01T09:01:39.298017+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T09:56:48.272489+00:00",
+ "next_at": "2027-01-02T10:26:47.871603+00:00",
  "offer": {
   "a": "B0BFV8D1FS",
   "m": 2170,
@@ -3320,6 +3320,19 @@
    "title": "CORSAIR Vengeance DDR5 32GB (2 x 16GB) hasta 6000MHz AMD Intel RAM",
    "v": []
   },
+  "B0DQKKMFCK": {
+   "c": "Streaming y TV",
+   "d": 30,
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/61MCjWUn7tL._AC_UY218_.jpg",
+   "m": 1820,
+   "op": 85.99,
+   "p": 60.01,
+   "s": "ofertas",
+   "t": "2027-01-02T10:04:16.980962+00:00",
+   "title": "Soporte TV Pared con 1036mm Brazo Articulado para 13-43 Pulgadas",
+   "v": []
+  },
   "B0DQLCDVVD": {
    "c": "Juguetes",
    "d": 53,
@@ -4594,19 +4607,6 @@
    "title": "URAQT 2 Piezas Escobillas Limpiaparabrisas de Repuesto, 700mm Gomas de Repuesto Universales, Gomas Limpiaparabrisas De Caucho de Primera Calidad Compatible con Todos los Limpiaparabrisas, Recortables",
    "v": []
   },
-  "B0GTR33L2Y": {
-   "c": "Monitores",
-   "d": 30,
-   "e": "🖥️",
-   "img": "https://m.media-amazon.com/images/I/71NL2ats3XL._AC_UL320_.jpg",
-   "m": 1372,
-   "op": 329.0,
-   "p": 229.0,
-   "s": "busqueda",
-   "t": "2026-12-19T09:31:28.587212+00:00",
-   "title": "Xiaomi Monitor Gaming Curvo 2K 34 Pulgadas,180Hz,1ms GTG,1500R,C34WQDA-RGGL",
-   "v": []
-  },
   "B0GVF2P153": {
    "c": "Televisores",
    "d": 37,
@@ -5653,6 +5653,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B01CG3IVYU",
+   "c": "Streaming y TV",
+   "e": "📡",
+   "img": "https://m.media-amazon.com/images/I/51JjfkAINTL._AC_UY218_.jpg",
+   "n": 7500,
+   "op": 14.99,
+   "p": 11.99,
+   "r": 4.6,
+   "t": "2027-01-02T10:01:16.796333+00:00",
+   "title": "suptek Soporte de Pared para TV: Soporte Inclinable para Pantallas de 26 a 65 Pulgadas VESA MAX 400x400mm Carga 45kg Perfil Bajo de 3.3cm para TV LED LCD OLED Curva y Plana, MT4205"
+  },
+  {
    "a": "B0BFV8D1FS",
    "c": "Redes y wifi",
    "e": "📶",
@@ -5675,18 +5687,6 @@
    "r": 4.6,
    "t": "2027-01-02T07:31:02.354274+00:00",
    "title": "Omega 3 6 9 Organico | El Unico Vegano | De Aceite de Chia 1400 mg (Benexia) | Acidos Grasos Para el Colesterol | Originario de Bolivia y Argentina | Vegavero"
-  },
-  {
-   "a": "B0FMJVTW7N",
-   "c": "Lego",
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81SosGGEzIL._AC_UL320_.jpg",
-   "n": 98,
-   "op": 31.99,
-   "p": 28.87,
-   "r": 4.2,
-   "t": "2027-01-02T07:01:13.309412+00:00",
-   "title": "TYCOLE Juguete de Construcción de Casa de Flores con Luz LED"
   }
  ],
  "store_skip": {
@@ -5705,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 5
+  "n": 6
  }
 }
