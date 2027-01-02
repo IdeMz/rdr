@@ -6992,6 +6992,13 @@
    "v": 3,
    "via": "modelo"
   },
+  "6972585503860": {
+   "a": "B0H393P7HW",
+   "t": "2027-01-02T04:05:41.215314+00:00",
+   "title": "Moondrop Armature Art 24 - Auriculares con 24 armaduras equilibradas (perside) con cable intercambiable de 0,78 a 2 pines AA24",
+   "v": 3,
+   "via": "nombre"
+  },
   "6972596104797": {
    "a": "",
    "t": "2026-11-27T18:35:32.648553+00:00",
@@ -12311,27 +12318,6 @@
    "v": 3,
    "veredicto": "oferta_real"
   },
-  "46082385763": {
-   "ahorro_vs_amazon": null,
-   "amz_low30": null,
-   "amz_median": null,
-   "amz_price": null,
-   "amz_title": "MSI mag 255XF Monitor FHD Gaming de 24,5\", Panel IPS rápido de 1920 x 1080, 300 Hz / 0,5 ms (GtG, mín.) sRGB del 120%, Diseño sin Marcos, Preparado para HDR, Di",
-   "asin": "B0BV6TD7DM",
-   "disponible": true,
-   "ean": "4711377251204",
-   "encontrado_por": "ean",
-   "lista": "candidates",
-   "motivo": "en Amazon pero sin precio o no disponible",
-   "name": "MSI MAG 255XF 24,5 pulgadas Full HD Rapid IPS 300Hz 0,5ms Monitor",
-   "pista": "1578616 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
-   "pp_drop": 21,
-   "pp_median": 289.95,
-   "pp_price": 229.99,
-   "t": "2026-12-19T03:50:27.930287+00:00",
-   "v": 3,
-   "veredicto": "sin_precio"
-  },
   "46082386300": {
    "ahorro_vs_amazon": -6,
    "amz_low30": 94.0,
@@ -12812,28 +12798,6 @@
      "beyerdynamic AMIRON 200 Auriculares Deportivos Abiertos",
      "beyerdynamic AMIRON 100 Auriculares inalámbricos",
      "beyerdynamic AMIRON 300 Auriculares inalámbricos Verdaderos"
-    ]
-   }
-  },
-  "46217685541": {
-   "ean": "5021290102842",
-   "lista": "to_verify",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Videojuego Square Enix Final Fantasy VII Rebirth Nintendo Switch 2",
-   "pp_drop": 52,
-   "pp_median": 65.99,
-   "pp_price": 31.94,
-   "t": "2026-12-19T04:05:29.045028+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Final Fantasy VII Rebirth"
-    ],
-    "nombre": [
-     "Final Fantasy VII Rebirth: Material Ultimania",
-     "Final Fantasy VII Rebirth",
-     "Final Fantasy VII Rebirth Poster Collection: Collection of 32 Premium-quality Removable Posters"
     ]
    }
   },
@@ -14023,33 +13987,6 @@
      "Acer Nitro XV272U W2, Monitor Gaming 27\" WQHD LED (2560x1440, 16:9, 400 Nits, Tiempo de Respuesta 0.",
      "Acer Nitro ED320QW0 - Monitor Gaming, 32 Pulgadas, Full HD, 240 Hz",
      "Acer Nitro ED320QR S3, Monitor Gaming Curvo 32\" Full HD LED 180 Hz (81,3 cm, 1920x1080, 16:9, 250 Ni"
-    ]
-   }
-  },
-  "46599140677": {
-   "ean": "4711121979149",
-   "lista": "candidates",
-   "motivo": "no se encuentra en Amazon por EAN, modelo ni nombre",
-   "name": "Monitor Acer Predator Z57 57 pulgadas Mini LED Curvo 7680x2160 VA Negro UM.NZ7EE.001",
-   "pp_drop": 26,
-   "pp_median": 3336.19,
-   "pp_price": 2479.96,
-   "t": "2026-12-19T04:05:29.045028+00:00",
-   "v": 3,
-   "veredicto": "no_esta",
-   "vistos": {
-    "ean": [
-     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C"
-    ],
-    "modelo": [
-     "Acer AL15-54P IC Ultra 7 16G 512G 15.6\" W11H",
-     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
-     "Acer AL15-48P Ryzen 7 5825U 8GB 512GB 15.6\""
-    ],
-    "nombre": [
-     "Acer Predator Z57 57\" Mini LED VA UltraWide UltraHD 4K 120Hz HDR600 FreeSync Premium Curva USB-C",
-     "Samsung Odyssey Neo Monitor - Gaming G9 con x 32:9 FreeSync Pro 240 Hz 1 ms G-Sync de",
-     "TCL 57r94 Monitor 57\" miniled 8k 120hz 1ms curv"
     ]
    }
   },
@@ -15434,11 +15371,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Urbanista Palermo Naranja TWS ANC Bluetooth 6.0 32h IPX4 Multipunto Auriculares inalámbricos",
-   "pista": "1934558 bytes; 11 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2245529 bytes; 38 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 65.95,
    "pp_price": 32.95,
-   "t": "2027-01-01T21:45:45.654831+00:00",
+   "t": "2027-01-02T04:05:41.215314+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15502,6 +15439,26 @@
    "t": "2027-01-01T11:25:36.272560+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46599145125": {
+   "ahorro_vs_amazon": 53,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 1401.65,
+   "amz_title": "Moondrop Armature Art 24 - Auriculares con 24 armaduras equilibradas (perside) con cable intercambiable de 0,78 a 2 pines AA24",
+   "asin": "B0H393P7HW",
+   "disponible": true,
+   "ean": "6972585503860",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "53 % por debajo del habitual en Amazon (1401.65)",
+   "name": "Moondrop Armature Art 12 Auriculares",
+   "pp_drop": 25,
+   "pp_median": 879.98,
+   "pp_price": 659.0,
+   "t": "2027-01-02T04:05:41.215314+00:00",
+   "v": 3,
+   "veredicto": "oferta_real"
   },
   "46599145176": {
    "ahorro_vs_amazon": 12,
@@ -15593,7 +15550,7 @@
    "pp_drop": 29,
    "pp_median": 2263.95,
    "pp_price": 1599.0,
-   "t": "2026-12-31T04:05:33.979418+00:00",
+   "t": "2027-01-02T04:05:41.215314+00:00",
    "v": 3,
    "veredicto": "no_esta",
    "vistos": {
@@ -16619,14 +16576,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T03:50:23.723605+00:00",
+ "night_at": "2027-01-02T04:05:41.215314+00:00",
  "resumen": {
-  "amazon_mas_barato": 19,
+  "amazon_mas_barato": 17,
   "dudoso": 0,
   "no_esta": 16,
-  "oferta_real": 28,
+  "oferta_real": 23,
   "pvpr_inflado": 1,
-  "sin_precio": 11
+  "sin_precio": 8
  },
- "updated": "2027-01-02T03:50:23.723605+00:00"
+ "updated": "2027-01-02T04:05:41.215314+00:00"
 }
