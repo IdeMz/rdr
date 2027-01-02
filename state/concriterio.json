@@ -76,7 +76,7 @@
   "Seguridad del hogar": "2027-01-01T10:26:56.608853+00:00",
   "Smartwatch": "2026-12-30T19:05:53.489007+00:00",
   "Streaming y TV": "2026-12-31T08:01:28.792486+00:00",
-  "Suplementos": "2026-12-28T15:31:07.172253+00:00",
+  "Suplementos": "2027-01-02T07:31:02.354274+00:00",
   "Tablets": "2027-01-01T09:01:39.298017+00:00",
   "Televisores": "2026-12-30T19:45:59.919637+00:00",
   "Textil hogar": "2027-01-01T07:01:16.916665+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T07:26:35.840140+00:00",
+ "next_at": "2027-01-02T07:57:26.242316+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -469,6 +469,19 @@
    "s": "busqueda",
    "t": "2026-12-21T13:31:56.557611+00:00",
    "title": "Home Vida Escalera de 4 peldaños, acero resistente, plegable, portátil con alfombrilla antideslizante",
+   "v": []
+  },
+  "B00RBUM5JQ": {
+   "c": "Suplementos",
+   "d": 44,
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/61ApIgsJ7jL._AC_UL320_.jpg",
+   "m": 1816,
+   "op": 26.9,
+   "p": 15.19,
+   "s": "ofertas",
+   "t": "2027-01-02T07:33:07.051464+00:00",
+   "title": "BIO Moringa Oleifera Vegavero | Dosis Alta: 1800 mg | 270 Cápsulas | SUPERFOOD: Proteínas, Vitaminas, Minerales y Omega 3 | Antioxidante | Sin Aditivos | Vegana | Superalimentos",
    "v": []
   },
   "B00T0C9XRK": {
@@ -3190,19 +3203,6 @@
    "title": "LEGO Star Wars Grogu con Aerocuna 75403",
    "v": []
   },
-  "B0DHSF27HD": {
-   "c": "Lego",
-   "d": 27,
-   "e": "🧱",
-   "img": "https://m.media-amazon.com/images/I/81itIw3IkoL._AC_UL320_.jpg",
-   "m": 1367,
-   "op": 13.62,
-   "p": 9.99,
-   "s": "busqueda",
-   "t": "2026-12-19T07:01:45.455761+00:00",
-   "title": "LEGO City Pack de Coches de Carreras: Pizza vs. Camión de Bomberos de Juguete, Autos Locos de Carreras con Minifigura de Chef y Bombera, Regalo para Niños y Niñas de 5 Años o Más 60458",
-   "v": []
-  },
   "B0DJQDV43M": {
    "c": "Smartwatch",
    "d": 37,
@@ -5662,6 +5662,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B0BMQTBYKT",
+   "c": "Suplementos",
+   "e": "💊",
+   "img": "https://m.media-amazon.com/images/I/610GOFynEdL._AC_UL320_.jpg",
+   "n": 416,
+   "op": 21.9,
+   "p": 15.29,
+   "r": 4.6,
+   "t": "2027-01-02T07:31:02.354274+00:00",
+   "title": "Omega 3 6 9 Organico | El Unico Vegano | De Aceite de Chia 1400 mg (Benexia) | Acidos Grasos Para el Colesterol | Originario de Bolivia y Argentina | Vegavero"
+  },
+  {
    "a": "B0FMJVTW7N",
    "c": "Lego",
    "e": "🧱",
@@ -5690,6 +5702,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 1
+  "n": 2
  }
 }
