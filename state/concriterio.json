@@ -51,7 +51,7 @@
   "Limpieza del hogar": "2026-12-31T18:31:07.229482+00:00",
   "Maquillaje": "2027-01-01T18:20:47.240365+00:00",
   "Menaje de cocina": "2026-12-31T14:55:56.225767+00:00",
-  "Mochilas y maletas": "2026-12-31T07:01:20.603853+00:00",
+  "Mochilas y maletas": "2027-01-02T18:31:03.609059+00:00",
   "Monitores": "2026-12-28T12:01:17.748578+00:00",
   "Muebles": "2026-12-31T16:20:49.150332+00:00",
   "Móviles": "2026-12-31T13:31:08.575585+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T18:29:29.111894+00:00",
+ "next_at": "2027-01-02T18:58:10.648659+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -887,6 +887,19 @@
    "title": "Imex El Zorro - Cajón Barbacoa con Parrilla Inoxidable | 71x41x35 cm | Diseño Robusto y Compacto para Parrilladas al Aire Libre",
    "v": []
   },
+  "B075Y72PHZ": {
+   "c": "Mochilas y maletas",
+   "d": 32,
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/71vlP1liwjL._AC_UL320_.jpg",
+   "m": 1837,
+   "op": 24.9,
+   "p": 16.99,
+   "s": "busqueda",
+   "t": "2027-01-02T18:31:40.344611+00:00",
+   "title": "Lenovo Mochila B210 para ordenadores portátiles de 15.6 pulgadas, mochila ligera y repelente al agua, color negro",
+   "v": []
+  },
   "B078HGD5SN": {
    "c": "Seguridad del hogar",
    "d": 23,
@@ -1172,19 +1185,6 @@
    "s": "ofertas",
    "t": "2026-12-28T21:16:27.364249+00:00",
    "title": "Logitech M240 Silencioso Bluetooth Ratón, inalámbrico, Compacto",
-   "v": []
-  },
-  "B07X56BRZV": {
-   "c": "Fotografía",
-   "d": 24,
-   "e": "📷",
-   "img": "https://m.media-amazon.com/images/I/71Rp9n-suwL._AC_UL320_.jpg",
-   "m": 1389,
-   "op": 298.99,
-   "p": 226.69,
-   "s": "ofertas",
-   "t": "2026-12-19T18:21:24.562862+00:00",
-   "title": "Samyang AF 18MM F2.8 FE SONY E - Objetivo de gran angular para cámaras réflex Sony Alpha (montura tipo E), con formato completo y sensor APS-C, color negro",
    "v": []
   },
   "B07XWW29Y1": {
@@ -5665,6 +5665,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B076M85W1K",
+   "c": "Mochilas y maletas",
+   "e": "🎒",
+   "img": "https://m.media-amazon.com/images/I/81iFYniisCL._AC_UL320_.jpg",
+   "n": 52300,
+   "op": 37.99,
+   "p": 28.49,
+   "r": 4.7,
+   "t": "2027-01-02T18:31:03.609059+00:00",
+   "title": "MATEIN Mochila Portatil 15.6 Hombre, Mochila Ordenador Portatil, Gris"
+  },
+  {
    "a": "B0HMC1WDDH",
    "c": "Proyectores",
    "e": "📽️",
@@ -5687,18 +5699,6 @@
    "r": 4.5,
    "t": "2027-01-02T17:01:13.782732+00:00",
    "title": "Yaheetech Mueble Bajo Lavabo con Cestos para Ropa Sucia sin Lavabo"
-  },
-  {
-   "a": "B0DJGXF15S",
-   "c": "Robots de cocina",
-   "e": "🥣",
-   "img": "https://m.media-amazon.com/images/I/61DNDfkEBdL._AC_UY218_.jpg",
-   "n": 350,
-   "op": 94.99,
-   "p": 72.99,
-   "r": 4.4,
-   "t": "2027-01-02T14:40:45.446996+00:00",
-   "title": "Moulinex PerfectMix Essential, Batidora de alta velocidad de 1200 W"
   }
  ],
  "store_skip": {
@@ -5717,6 +5717,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 21
+  "n": 22
  }
 }
