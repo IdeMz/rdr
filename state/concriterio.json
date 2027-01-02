@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T08:29:37.010974+00:00",
+ "next_at": "2027-01-02T08:41:00.820992+00:00",
  "offer": {
   "a": "B08NWD93BX",
   "m": 2123,
@@ -5010,19 +5010,6 @@
    "title": "KYG Fuente para Gatos sin Cable, Bebedero Gatos con Sensor Movimiento",
    "v": []
   },
-  "B0HCW8ZZGZ": {
-   "c": "Aspiradoras",
-   "d": 46,
-   "e": "🧹",
-   "img": "https://m.media-amazon.com/images/I/71jHI4rQqsL._AC_UL320_.jpg",
-   "m": 1369,
-   "op": 139.99,
-   "p": 74.99,
-   "s": "ambas",
-   "t": "2026-12-19T08:01:50.690330+00:00",
-   "title": "MONSGA Aspiradora Sin Cable, 50 000 Pa / 50 Min, Luz LED Verde",
-   "v": []
-  },
   "B0HDCKNKJK": {
    "c": "Auriculares",
    "d": 40,
@@ -5620,7 +5607,10 @@
    "v": []
   }
  },
- "problem": {},
+ "problem": {
+  "fails": 1,
+  "last": "HTTP 503"
+ },
  "rejected": {
   "B009JVOODA": {
    "t": "2027-01-01T18:55:56.739722+00:00",
