@@ -11492,11 +11492,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Vulkkano TD20 Marrón Belt Drive tracción por correa 33/45 rpm Tocadiscos",
-   "pista": "1883292 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1880093 bytes; 17 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 22,
    "pp_median": 248.95,
    "pp_price": 192.95,
-   "t": "2027-01-02T02:50:33.230954+00:00",
+   "t": "2027-01-02T10:30:59.921083+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -15134,26 +15134,6 @@
    "v": 3,
    "veredicto": "amazon_mas_barato"
   },
-  "46599143485": {
-   "ahorro_vs_amazon": -4,
-   "amz_low30": 429.0,
-   "amz_median": 479.0,
-   "amz_price": 429.0,
-   "amz_title": "Anycubic Kobra 3 Max V2 Impresora 3D, 420 × 420 × 500 mm Gran Tamaño",
-   "asin": "B0HCZYHKLG",
-   "disponible": true,
-   "ean": "6974662353900",
-   "encontrado_por": "nombre",
-   "lista": "candidates",
-   "motivo": "Amazon 429.00 frente a 499.00",
-   "name": "Anycubic Kobra 3 Max v2",
-   "pp_drop": 14,
-   "pp_median": 579.95,
-   "pp_price": 499.0,
-   "t": "2026-12-19T10:30:58.574443+00:00",
-   "v": 3,
-   "veredicto": "amazon_mas_barato"
-  },
   "46599143756": {
    "ean": "4823114030710",
    "lista": "candidates",
@@ -15401,11 +15381,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Urbanista Palermo Naranja TWS ANC Bluetooth 6.0 32h IPX4 Multipunto Auriculares inalámbricos",
-   "pista": "2245529 bytes; 38 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "1978819 bytes; 13 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 50,
    "pp_median": 65.95,
    "pp_price": 32.95,
-   "t": "2027-01-02T04:05:41.215314+00:00",
+   "t": "2027-01-02T10:30:59.921083+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -16697,5 +16677,5 @@
   "pvpr_inflado": 2,
   "sin_precio": 8
  },
- "updated": "2027-01-02T10:01:16.796333+00:00"
+ "updated": "2027-01-02T10:30:59.921083+00:00"
 }

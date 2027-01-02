@@ -24,7 +24,7 @@
   "Componentes PC": "2026-12-30T20:15:56.267710+00:00",
   "Cuidado de la piel": "2026-12-31T11:31:06.107542+00:00",
   "Cuidado del cabello": "2027-01-01T17:20:49.849386+00:00",
-  "Cuidado del coche": "2026-12-31T14:15:52.688716+00:00",
+  "Cuidado del coche": "2027-01-02T10:30:59.921083+00:00",
   "Cámaras de seguridad": "2026-12-28T11:31:04.961063+00:00",
   "Decoración navideña": "2027-01-01T16:51:08.634910+00:00",
   "Deportes de equipo": "2026-12-30T19:45:59.919637+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T10:26:47.871603+00:00",
+ "next_at": "2027-01-02T10:59:47.137251+00:00",
  "offer": {
   "a": "B0BFV8D1FS",
   "m": 2170,
@@ -1068,19 +1068,6 @@
    "s": "ofertas",
    "t": "2026-12-31T10:32:07.051056+00:00",
    "title": "Bosch PRO Herramienta manual - Destornillador",
-   "v": []
-  },
-  "B07KQR9VXG": {
-   "c": "Ciclismo",
-   "d": 27,
-   "e": "🚴",
-   "img": "https://m.media-amazon.com/images/I/71Qa99mgPPL._AC_UL320_.jpg",
-   "m": 1373,
-   "op": 10.99,
-   "p": 8.06,
-   "s": "ofertas",
-   "t": "2026-12-19T10:01:37.772163+00:00",
-   "title": "Guantes Gimnasio, para Hombre y Mujer, los Mejores Guantes Gym para Levantamiento de Pesas, Ciclismo, Gimnasio, Entrenamiento, Transpirable y Ajustado",
    "v": []
   },
   "B07M69276N": {
@@ -4594,6 +4581,19 @@
    "title": "Heybly Árbol para Gatos 105 cm con 2 Plataformas y 2 Cestas Beige",
    "v": []
   },
+  "B0GTQCF91X": {
+   "c": "Cuidado del coche",
+   "d": 25,
+   "e": "🚙",
+   "img": "https://m.media-amazon.com/images/I/61QWdxd6UTL._AC_UY218_.jpg",
+   "m": 1821,
+   "op": 11.99,
+   "p": 8.99,
+   "s": "ofertas",
+   "t": "2027-01-02T10:31:49.232892+00:00",
+   "title": "URAQT Juego de 6 escobillas limpiaparabrisas de goma, 800 mm, repuesto universal, tiras recortables, compatibles con todas las escobillas limpiaparabrisas de vehículos",
+   "v": []
+  },
   "B0GTQDV61C": {
    "c": "Cuidado del coche",
    "d": 30,
@@ -5705,6 +5705,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 6
+  "n": 7
  }
 }
