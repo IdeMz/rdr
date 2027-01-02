@@ -10,7 +10,7 @@
   "Audio y hi-fi": "2027-01-01T20:01:10.866677+00:00",
   "Auriculares": "2026-12-31T08:31:09.304318+00:00",
   "Barras de sonido": "2026-12-31T18:31:07.229482+00:00",
-  "Baño": "2026-12-29T10:01:23.992404+00:00",
+  "Baño": "2027-01-02T17:01:13.782732+00:00",
   "Bebé": "2026-12-31T07:31:07.636181+00:00",
   "Bolsos y carteras": "2026-12-28T12:31:06.888357+00:00",
   "Bricolaje": "2026-12-30T13:01:16.109435+00:00",
@@ -87,7 +87,7 @@
  "manual": {},
  "manual_queue": [],
  "manual_todo": [],
- "next_at": "2027-01-02T17:00:58.497519+00:00",
+ "next_at": "2027-01-02T17:30:15.531521+00:00",
  "offer": {
   "a": "B0DJGXF15S",
   "m": 2186,
@@ -1720,19 +1720,6 @@
    "title": "Amazon Echo Show 5 (última generación), Antracita | Pantalla táctil compacta, Sonido nítido, Videollamadas, Control del Hogar digital, Con acceso anticipado a Alexa+",
    "v": []
   },
-  "B09BHXF7ZQ": {
-   "c": "Streaming y TV",
-   "d": 32,
-   "e": "📡",
-   "img": "https://m.media-amazon.com/images/I/41TbhSNZZzL._AC_UY218_.jpg",
-   "m": 1386,
-   "op": 16.99,
-   "p": 11.5,
-   "s": "ofertas",
-   "t": "2026-12-19T16:51:52.157948+00:00",
-   "title": "elago Soporte de Pared para Mando Apple TV Siri Remote 4.ª/3.ª/2.ª/1.ª Gen.",
-   "v": []
-  },
   "B09BNRS15Q": {
    "c": "Despensa",
    "d": 10,
@@ -1900,6 +1887,19 @@
    "s": "ambas",
    "t": "2026-12-22T16:31:35.508275+00:00",
    "title": "RIENOK Altavoz Bluetooth 30W Portátil Potente Impermeable IPX7 Negro",
+   "v": []
+  },
+  "B0B1J4V1KT": {
+   "c": "Baño",
+   "d": 33,
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/31wJH0Zl4TL._AC_UL320_.jpg",
+   "m": 1834,
+   "op": 75.99,
+   "p": 51.04,
+   "s": "ambas",
+   "t": "2027-01-02T17:01:46.751627+00:00",
+   "title": "Yaheetech Armario Baño con Estante Mueble Baño Suelo de Madera 50x30x92,5cm",
    "v": []
   },
   "B0B488TQ4P": {
@@ -5671,6 +5671,18 @@
  "renew_day": "2027-01-02",
  "reserve": [
   {
+   "a": "B0GBVD8744",
+   "c": "Baño",
+   "e": "🛁",
+   "img": "https://m.media-amazon.com/images/I/51Gc5XjkUxL._AC_UL320_.jpg",
+   "n": 96,
+   "op": 95.99,
+   "p": 77.39,
+   "r": 4.5,
+   "t": "2027-01-02T17:01:13.782732+00:00",
+   "title": "Yaheetech Mueble Bajo Lavabo con Cestos para Ropa Sucia sin Lavabo"
+  },
+  {
    "a": "B0DJGXF15S",
    "c": "Robots de cocina",
    "e": "🥣",
@@ -5693,18 +5705,6 @@
    "r": 4.4,
    "t": "2027-01-02T14:11:08.460303+00:00",
    "title": "GuKKK E27 Bombilla Recargable USB con Mando, 2 PACK RGB Bombilla LED Regulable, 5W Portátiles Recargable con Función De Temporización, 2000 Mah Luz de Emergencia Acampar con Gancho"
-  },
-  {
-   "a": "B0F6YG5P11",
-   "c": "Afeitado y depilación",
-   "e": "🪒",
-   "img": "https://m.media-amazon.com/images/I/81OudrLHpvL._AC_UL320_.jpg",
-   "n": 2100,
-   "op": 154.99,
-   "p": 74.99,
-   "r": 4.3,
-   "t": "2027-01-02T13:40:43.391425+00:00",
-   "title": "Braun Series 5 Afeitadora Eléctrica Hombre, 52-A1820SI, Azul"
   }
  ],
  "store_skip": {
@@ -5723,6 +5723,6 @@
  },
  "x_copy": {
   "day": "2027-01-02",
-  "n": 18
+  "n": 19
  }
 }
