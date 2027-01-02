@@ -76,6 +76,13 @@
    "title": "Apple TV 4K Black, Silver 4K Ultra HD 128 GB Wi-Fi Ethernet LAN, W128291662 (HD 128 GB Wi-Fi Ethernet LAN)",
    "via": "ean"
   },
+  "0194253715269": {
+   "a": "B0C95KFLRF",
+   "t": "2027-01-02T03:35:29.723036+00:00",
+   "title": "Beats Studio Pro Auriculares circumaurales - Arena",
+   "v": 3,
+   "via": "nombre"
+  },
   "0194632497441": {
    "a": "B08G8W175Q",
    "t": "2026-11-14T23:50:25.477607+00:00",
@@ -10168,11 +10175,11 @@
    "lista": "candidates",
    "motivo": "en Amazon pero sin precio o no disponible",
    "name": "Edifier R1280DBs Madera Negro 42W entrada AUX Bluetooth 5.0 Altavoces PC",
-   "pista": "2335353 bytes; 16 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pista": "2332191 bytes; 12 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
    "pp_drop": 24,
    "pp_median": 135.96,
    "pp_price": 103.95,
-   "t": "2027-01-01T21:15:47.372655+00:00",
+   "t": "2027-01-02T03:35:29.723036+00:00",
    "v": 3,
    "veredicto": "sin_precio"
   },
@@ -10379,6 +10386,26 @@
      "Anycubic Cámara de Impresora 3D, Cámara HD 1080P, Vista en Tiempo Real"
     ]
    }
+  },
+  "42718208480": {
+   "ahorro_vs_amazon": -2,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": 189.0,
+   "amz_title": "Beats Studio Pro Auriculares circumaurales - Arena",
+   "asin": "B0C95KFLRF",
+   "disponible": true,
+   "ean": "0194253715269",
+   "encontrado_por": "nombre",
+   "lista": "candidates",
+   "motivo": "Amazon 189.00 frente a 192.95",
+   "name": "Beats Studio Pro Arena Diadema ANC Auriculares inalámbricos",
+   "pp_drop": 18,
+   "pp_median": 234.95,
+   "pp_price": 192.95,
+   "t": "2027-01-02T03:35:29.723036+00:00",
+   "v": 3,
+   "veredicto": "amazon_mas_barato"
   },
   "42966639933": {
    "ahorro_vs_amazon": 3,
@@ -12324,6 +12351,27 @@
    "t": "2026-12-19T06:35:21.896829+00:00",
    "v": 3,
    "veredicto": "amazon_mas_barato"
+  },
+  "46093615448": {
+   "ahorro_vs_amazon": null,
+   "amz_low30": null,
+   "amz_median": null,
+   "amz_price": null,
+   "amz_title": "Marshall Stanmore IV Altavoz Bluetooth - Negro",
+   "asin": "B0H5CX6JHR",
+   "disponible": true,
+   "ean": "7340055416900",
+   "encontrado_por": "ean",
+   "lista": "candidates",
+   "motivo": "en Amazon pero sin precio o no disponible",
+   "name": "Marshall Stanmore IV Latón Negro 110W Auracast Altavoz Bluetooth 5.3",
+   "pista": "1643408 bytes; 10 a-price; caja de precio; disponibilidad: ; sin vendedor destacado",
+   "pp_drop": 16,
+   "pp_median": 397.94,
+   "pp_price": 334.95,
+   "t": "2027-01-02T03:35:29.723036+00:00",
+   "v": 3,
+   "veredicto": "sin_precio"
   },
   "46146890213": {
    "ahorro_vs_amazon": -43,
@@ -16571,14 +16619,14 @@
    "veredicto": "sin_precio"
   }
  },
- "night_at": "2027-01-02T03:20:29.418751+00:00",
+ "night_at": "2027-01-02T03:35:29.723036+00:00",
  "resumen": {
-  "amazon_mas_barato": 18,
+  "amazon_mas_barato": 19,
   "dudoso": 0,
   "no_esta": 16,
   "oferta_real": 28,
   "pvpr_inflado": 1,
-  "sin_precio": 10
+  "sin_precio": 11
  },
- "updated": "2027-01-02T03:20:29.418751+00:00"
+ "updated": "2027-01-02T03:35:29.723036+00:00"
 }
